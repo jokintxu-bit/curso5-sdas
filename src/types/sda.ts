@@ -158,7 +158,11 @@ export type IllustrationSvgId =
   | 'civic-shade'
   | 'civic-crosswalk'
   | 'civic-reading'
-  | 'civic-aggressive-note';
+  | 'civic-aggressive-note'
+  | 'debate-homework'
+  | 'debate-playground'
+  | 'debate-club'
+  | 'debate-shouting';
 
 export interface SimulatorDecisionOption {
   id: string;

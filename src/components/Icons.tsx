@@ -11,12 +11,14 @@ import {
   Landmark,
   Mail,
   Megaphone,
+  Mic,
   Newspaper,
   Scale,
   Search,
   Send,
   SlidersHorizontal,
   Sparkles,
+  Users,
   Video,
 } from 'lucide-react';
 
@@ -48,6 +50,8 @@ export function DynamicIcon({
       return <Video className={className} />;
     case 'Megaphone':
       return <Megaphone className={className} />;
+    case 'Mic':
+      return <Mic className={className} />;
     case 'Newspaper':
       return <Newspaper className={className} />;
     case 'Landmark':
@@ -62,6 +66,8 @@ export function DynamicIcon({
       return <Mail className={className} />;
     case 'ClipboardCheck':
       return <ClipboardCheck className={className} />;
+    case 'Users':
+      return <Users className={className} />;
     default:
       return <Sparkles className={className} />;
   }

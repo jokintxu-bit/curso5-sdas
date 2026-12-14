@@ -40,6 +40,145 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'debate-shouting') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          SIN ESCUCHA · INTERRUPCIONES
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta del Ring de las Ideas
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: en un debate se rebate la idea, nunca a la persona. Escucha, respeta el turno y argumenta.
+        </p>
+      </div>
+    );
+  }
+
+  const isDebateTopic =
+    topicId === 'deberes-tarde' ||
+    topicId === 'patio-juegos' ||
+    topicId === 'huerto-recreo' ||
+    imageId === 'debate-homework' ||
+    imageId === 'debate-playground' ||
+    imageId === 'debate-club';
+
+  if (isDebateTopic) {
+    const debateTheme =
+      topicId === 'patio-juegos'
+        ? 'playground'
+        : topicId === 'huerto-recreo'
+        ? 'club'
+        : topicId === 'deberes-tarde'
+        ? 'homework'
+        : imageId === 'debate-playground'
+        ? 'playground'
+        : imageId === 'debate-club'
+        ? 'club'
+        : 'homework';
+
+    if (debateTheme === 'playground') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-amber-200 bg-gradient-to-b from-sky-100 via-amber-50 to-emerald-100"
+          role="img"
+          aria-label="Ilustración del Torneo de Debate sobre zonas inclusivas de juego en el patio"
+        >
+          <rect x="0" y="122" width="400" height="58" fill="#E2E8F0" />
+          {/* Zona deporte */}
+          <rect x="26" y="68" width="150" height="84" rx="10" fill="#FEF3C7" stroke="#D97706" strokeWidth="2" />
+          <circle cx="101" cy="110" r="18" fill="#FFFFFF" stroke="#1E293B" strokeWidth="2" />
+          <circle cx="101" cy="110" r="6" fill="#1E293B" />
+          <text x="101" y="84" fontSize="9" fontWeight="700" textAnchor="middle" fill="#92400E">
+            ZONA BALÓN
+          </text>
+          {/* Zona juegos tranquilos */}
+          <rect x="218" y="68" width="156" height="84" rx="10" fill="#DCFCE7" stroke="#0D9488" strokeWidth="2" />
+          <rect x="248" y="98" width="40" height="30" rx="5" fill="#FFFFFF" stroke="#0F766E" strokeWidth="1.5" />
+          <circle cx="322" cy="112" r="14" fill="#A7F3D0" stroke="#0F766E" strokeWidth="1.5" />
+          <text x="296" y="84" fontSize="9" fontWeight="700" textAnchor="middle" fill="#065F46">
+            ZONA JUEGOS Y CHARLA
+          </text>
+          {/* Bocadillos de diálogo */}
+          <rect x="164" y="34" width="72" height="24" rx="12" fill="#FFFFFF" stroke="#D97706" strokeWidth="1.5" />
+          <text x="200" y="50" fontSize="9" fontWeight="700" textAnchor="middle" fill="#92400E">
+            DEBATE 4.º
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#92400E">
+            SA4 · Ring de las Ideas: Patio con zonas inclusivas
+          </text>
+        </svg>
+      );
+    }
+
+    if (debateTheme === 'club') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-emerald-200 bg-gradient-to-b from-emerald-50 via-teal-50 to-amber-50"
+          role="img"
+          aria-label="Ilustración del Torneo de Debate sobre club de huerto y biblioteca en el recreo"
+        >
+          <rect x="0" y="132" width="400" height="48" fill="#BBF7D0" />
+          {/* Bancal del huerto */}
+          <rect x="42" y="102" width="132" height="44" rx="6" fill="#92400E" />
+          <rect x="50" y="108" width="116" height="20" rx="3" fill="#78350F" />
+          <circle cx="76" cy="96" r="12" fill="#22C55E" />
+          <circle cx="108" cy="92" r="14" fill="#16A34A" />
+          <circle cx="140" cy="96" r="12" fill="#22C55E" />
+          {/* Estantería biblioteca */}
+          <rect x="228" y="68" width="126" height="78" rx="8" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+          <rect x="242" y="84" width="16" height="42" rx="2" fill="#F59E0B" />
+          <rect x="262" y="90" width="16" height="36" rx="2" fill="#0EA5E9" />
+          <rect x="282" y="82" width="16" height="44" rx="2" fill="#10B981" />
+          <rect x="302" y="88" width="16" height="38" rx="2" fill="#6366F1" />
+          <rect x="322" y="85" width="16" height="41" rx="2" fill="#F43F5E" />
+          <text x="291" y="140" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#0F766E">
+            CLUB DE LECTURA Y HUERTO
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#065F46">
+            SA4 · Ring de las Ideas: Club voluntario en el recreo
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-indigo-200 bg-gradient-to-b from-indigo-50 via-amber-50 to-parchment-100"
+        role="img"
+        aria-label="Ilustración del Torneo de Debate sobre lectura libre y deberes por la tarde"
+      >
+        <rect x="0" y="136" width="400" height="44" fill="#E2E8F0" />
+        {/* Mesa de debate con dos atriles */}
+        <rect x="52" y="86" width="96" height="58" rx="8" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="2" />
+        <text x="100" y="108" fontSize="9" fontWeight="700" textAnchor="middle" fill="#3730A3">
+          EQUIPO A
+        </text>
+        <text x="100" y="124" fontSize="8" textAnchor="middle" fill="#64748B">
+          Razones + «porque»
+        </text>
+        <rect x="252" y="86" width="96" height="58" rx="8" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+        <text x="300" y="108" fontSize="9" fontWeight="700" textAnchor="middle" fill="#115E59">
+          EQUIPO B
+        </text>
+        <text x="300" y="124" fontSize="8" textAnchor="middle" fill="#64748B">
+          «Sin embargo» + respeto
+        </text>
+        {/* Balanza / libro central */}
+        <circle cx="200" cy="84" r="24" fill="#FEF3C7" stroke="#D97706" strokeWidth="2" />
+        <path d="M187 82 Q200 75 213 82 L213 92 Q200 86 187 92 Z" fill="#FFFFFF" stroke="#D97706" strokeWidth="1.5" />
+        <line x1="200" y1="78" x2="200" y2="90" stroke="#D97706" strokeWidth="1.5" />
+        <text x="16" y="24" fontSize="11" fontWeight="700" fill="#312E81">
+          SA4 · Torneo de Debate Cooperativo: Lectura libre y tardes
+        </text>
+      </svg>
+    );
+  }
+
   const isCivicTopic =
     topicId === 'sombra-patio' ||
     topicId === 'paso-seguro' ||
