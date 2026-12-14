@@ -40,6 +40,184 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'poem-mismatch') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          FORMA SIN SENTIDO · RUIDO
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta del Taller Poético
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: la silueta del caligrama debe representar el tema del poema y el texto siempre es el centro.
+        </p>
+      </div>
+    );
+  }
+
+  const isPoemTopic =
+    topicId === 'ola-mar' ||
+    topicId === 'arbol-otono' ||
+    topicId === 'estrella-noche' ||
+    imageId === 'poem-wave' ||
+    imageId === 'poem-tree' ||
+    imageId === 'poem-comet';
+
+  if (isPoemTopic) {
+    const poemTheme =
+      topicId === 'arbol-otono'
+        ? 'tree'
+        : topicId === 'estrella-noche'
+        ? 'comet'
+        : topicId === 'ola-mar'
+        ? 'wave'
+        : imageId === 'poem-tree'
+        ? 'tree'
+        : imageId === 'poem-comet'
+        ? 'comet'
+        : 'wave';
+
+    if (poemTheme === 'tree') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-emerald-200 bg-gradient-to-b from-amber-50 via-emerald-50 to-teal-100"
+          role="img"
+          aria-label="Caligrama poético en forma de árbol con versos sensoriales y QR"
+        >
+          {/* Copa formada por líneas de verso */}
+          <ellipse cx="145" cy="76" rx="78" ry="40" fill="#DCFCE7" stroke="#16A34A" strokeWidth="1.5" strokeDasharray="4 3" />
+          <text x="145" y="56" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#166534">
+            hojas doradas y susurrantes
+          </text>
+          <text x="145" y="71" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#15803D">
+            abrazan la brisa tibia de la tarde
+          </text>
+          <text x="145" y="86" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#166534">
+            como manos verdes hacia el sol
+          </text>
+          <text x="145" y="100" fontSize="8" fontWeight="700" textAnchor="middle" fill="#0F766E">
+            latido vivo del patio
+          </text>
+          {/* Tronco poético */}
+          <rect x="132" y="114" width="26" height="44" rx="4" fill="#FEF3C7" stroke="#92400E" strokeWidth="1.5" />
+          <text x="145" y="131" fontSize="7" fontWeight="700" textAnchor="middle" fill="#78350F">
+            raíz
+          </text>
+          <text x="145" y="143" fontSize="7" fontWeight="700" textAnchor="middle" fill="#78350F">
+            firme
+          </text>
+          <text x="145" y="154" fontSize="7" fontWeight="700" textAnchor="middle" fill="#78350F">
+            savia
+          </text>
+          {/* Tarjeta Antología QR */}
+          <rect x="252" y="54" width="124" height="96" rx="10" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+          <text x="314" y="73" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#115E59">
+            ANTOLOGÍA QR · 4.º
+          </text>
+          <rect x="292" y="82" width="44" height="44" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.5" />
+          <rect x="298" y="88" width="10" height="10" fill="#0F172A" />
+          <rect x="320" y="88" width="10" height="10" fill="#0F172A" />
+          <rect x="298" y="110" width="10" height="10" fill="#0F172A" />
+          <rect x="314" y="104" width="6" height="6" fill="#0F172A" />
+          <rect x="324" y="114" width="6" height="6" fill="#0F172A" />
+          <text x="314" y="141" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0F766E">
+            VOZ · SONIDO · COLOR
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#065F46">
+            SA6 · Caligrama y Videopoema: Latido de las hojas
+          </text>
+        </svg>
+      );
+    }
+
+    if (poemTheme === 'comet') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-300 bg-gradient-to-b from-slate-900 via-indigo-950 to-slate-900"
+          role="img"
+          aria-label="Caligrama poético en forma de cometa nocturno con versos luminosos y QR"
+        >
+          {/* Estrellitas */}
+          <circle cx="48" cy="48" r="2" fill="#FEF08A" />
+          <circle cx="115" cy="42" r="1.5" fill="#E0E7FF" />
+          <circle cx="230" cy="46" r="2" fill="#FEF08A" />
+          <circle cx="72" cy="146" r="1.8" fill="#BAE6FD" />
+          {/* Estela del cometa */}
+          <path d="M36 132 Q118 118 196 76" fill="none" stroke="#818CF8" strokeWidth="14" strokeLinecap="round" opacity="0.28" />
+          <path d="M46 140 Q124 126 198 82" fill="none" stroke="#38BDF8" strokeWidth="5" strokeLinecap="round" opacity="0.55" />
+          {/* Estrella cabeza del cometa */}
+          <polygon points="204,58 210,72 225,74 213,84 216,99 204,91 191,99 195,84 183,74 198,72" fill="#FDE047" />
+          {/* Versos siguiendo la estela */}
+          <text x="50" y="122" fontSize="8.5" fontWeight="700" fill="#E0E7FF" transform="rotate(-17 50 122)">
+            chispa silenciosa que cruza el terciopelo azul
+          </text>
+          <text x="64" y="142" fontSize="8" fontWeight="700" fill="#BAE6FD" transform="rotate(-17 64 142)">
+            faro viajero de la noche serena
+          </text>
+          {/* Tarjeta QR */}
+          <rect x="260" y="54" width="118" height="96" rx="10" fill="#FFFFFF" stroke="#818CF8" strokeWidth="2" />
+          <text x="319" y="73" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#312E81">
+            VIDEOPOEMA QR
+          </text>
+          <rect x="297" y="82" width="44" height="44" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.5" />
+          <rect x="303" y="88" width="10" height="10" fill="#0F172A" />
+          <rect x="325" y="88" width="10" height="10" fill="#0F172A" />
+          <rect x="303" y="110" width="10" height="10" fill="#0F172A" />
+          <rect x="319" y="104" width="6" height="6" fill="#0F172A" />
+          <rect x="329" y="114" width="6" height="6" fill="#0F172A" />
+          <text x="319" y="141" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#4338CA">
+            GALA DE VERSOS
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#E0E7FF">
+            SA6 · Caligrama y Videopoema: Viaje por el cielo nocturno
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-sky-200 bg-gradient-to-b from-sky-100 via-cyan-50 to-blue-100"
+        role="img"
+        aria-label="Caligrama poético en forma de ola marina con versos sensoriales y QR"
+      >
+        {/* Silueta de ola */}
+        <path d="M18 136 Q66 64 134 86 Q188 104 236 136 L236 156 L18 156 Z" fill="#BAE6FD" stroke="#0284C7" strokeWidth="1.5" />
+        <path d="M18 118 Q74 52 142 74 Q190 90 232 118" fill="none" stroke="#0369A1" strokeWidth="1.5" strokeDasharray="3 3" />
+        <text x="34" y="96" fontSize="8.5" fontWeight="700" fill="#075985">
+          ola salada y espumosa
+        </text>
+        <text x="48" y="114" fontSize="8.5" fontWeight="700" fill="#0369A1">
+          canta como caracola despierta
+        </text>
+        <text x="38" y="134" fontSize="8.5" fontWeight="700" fill="#0C4A6E">
+          susurro fresco sobre la arena tibia
+        </text>
+        {/* Tarjeta Antología QR */}
+        <rect x="256" y="54" width="122" height="96" rx="10" fill="#FFFFFF" stroke="#0284C7" strokeWidth="2" />
+        <text x="317" y="73" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#075985">
+          ANTOLOGÍA QR · 4.º
+        </text>
+        <rect x="295" y="82" width="44" height="44" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.5" />
+        <rect x="301" y="88" width="10" height="10" fill="#0F172A" />
+        <rect x="323" y="88" width="10" height="10" fill="#0F172A" />
+        <rect x="301" y="110" width="10" height="10" fill="#0F172A" />
+        <rect x="317" y="104" width="6" height="6" fill="#0F172A" />
+        <rect x="327" y="114" width="6" height="6" fill="#0F172A" />
+        <text x="317" y="141" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0369A1">
+          VOZ · SONIDO · COLOR
+        </text>
+        <text x="16" y="24" fontSize="11" fontWeight="700" fill="#075985">
+          SA6 · Caligrama y Videopoema: El secreto de la marea
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'review-cliche') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

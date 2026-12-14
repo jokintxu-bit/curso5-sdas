@@ -1,0 +1,2958 @@
+{
+  "id": "4-sa6",
+  "code": "SA6",
+  "title": "Versos que viajan",
+  "subtitle": "Crea un caligrama original con grupos nominales ricos, adjetivos sensoriales, símiles y metáforas, y transfórmalo en un videopoema con QR.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "4.º de Primaria · Segundo Ciclo",
+  "trimester": "2.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · La palabra que convence y emociona",
+  "mission": {
+    "badge": "Misión SA6 · Taller de Poesía Visual y Videopoema",
+    "headline": "¡Dibuja un poema con palabras y hazlo viajar con voz, música y color!",
+    "contextStory": "Nuestro aula se ha convertido en un taller de poesía visual. Al proyectar «El poema invisible» descubrimos algo mágico: un poema puede verse, no solo leerse. Tras aprender a debatir con respeto (SA4) y opinar con criterio (SA5), cerramos el segundo trimestre creando con belleza: un caligrama original transformado en videopoema con voz, sonido y color para la Antología QR del aula.",
+    "challengeQuestion": "¿Cómo podemos crear un poema que se dibuje con palabras y viaje con imagen, voz y sonido?",
+    "finalProductTitle": "Caligrama original + Videopoema en Antología QR",
+    "finalProductDescription": "Un caligrama original con grupos nominales ricos y concordados, adjetivos sensoriales, símiles y metáforas propios, revisado en la Mesa de «Arquitectos» y transformado en un videopoema coherente con locución, sonido y color publicado con código QR en la antología del aula.",
+    "emotionalPause": "Atreverse a escribir y compartir algo tan personal como un poema requiere valentía. En la Gala de Versos Viajeros cuidamos cada creación con respeto, se puede recitar en pareja si hay nervios y valoramos la emoción por encima de la perfección.",
+    "campBaseNote": "Supera las 6 estaciones del Taller de Poesía Visual para desbloquear el Atelier del Caligrama y Videopoema. Si dudas en algún reto, tu tutor socrático investigará contigo paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Caligrama",
+      "definition": "Poema visual en el que las palabras se disponen formando una silueta o dibujo relacionado con el tema del poema.",
+      "example": "Un poema sobre el mar cuyos versos se curvan dibujando la forma de una ola.",
+      "supportNote": "EN: Calligram · VA: Cal·ligrama · AR: قصيدة مصورة / كاليغرام (qasida musawwara)"
+    },
+    {
+      "term": "Grupo nominal rico",
+      "definition": "Conjunto de palabras construido alrededor de un sustantivo (núcleo) acompañado de determinantes y adjetivos que concuerdan en género y número.",
+      "example": "«Las olas saladas y espumosas» (femenino plural en todas sus piezas).",
+      "supportNote": "EN: Rich noun phrase · VA: Grup nominal ric · AR: مركب اسمي غني (murakkab ismi)"
+    },
+    {
+      "term": "Adjetivo sensorial",
+      "definition": "Adjetivo que despierta uno de los cinco sentidos (vista, oído, tacto, olfato o gusto) para dar alma y emoción al verso.",
+      "example": "«Brisa tibia» (tacto), «hojas susurrantes» (oído), «cielo dorado» (vista).",
+      "supportNote": "EN: Sensory adjective · VA: Adjectiu sensorial · AR: صفة حسية (sifa hissiyya)"
+    },
+    {
+      "term": "Símil",
+      "definition": "Figura literaria que compara dos elementos usando un nexo comparativo como «como», «parece» o «cual» para crear una imagen nueva.",
+      "example": "«La lluvia golpea el cristal como dedos impacientes de tambor».",
+      "supportNote": "EN: Simile · VA: Símil / Comparació · AR: تشبيه (tashbih)"
+    },
+    {
+      "term": "Metáfora",
+      "definition": "Figura literaria que identifica directamente un elemento real con uno imaginario sin usar «como», creando una imagen sorprendente.",
+      "example": "«El cometa es una chispa viajera cruzando el terciopelo azul de la noche».",
+      "supportNote": "EN: Metaphor · VA: Metàfora · AR: استعارة (isti'ara)"
+    },
+    {
+      "term": "Videopoema",
+      "definition": "Creación multimodal que une poema escrito, forma visual, color, locución expresiva y música ambiental coherente para emocionar al espectador.",
+      "example": "Caligrama de una ola con paleta azul, voz pausada y suave sonido de marea de fondo.",
+      "supportNote": "EN: Video poem · VA: Videopoema · AR: قصيدة مرئية (qasida mar'iyya)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE4",
+      "title": "Comprensión e interpretación de textos multimodales",
+      "officialText": "Comprender e interpretar textos escritos y multimodales, reconociendo el sentido global, las ideas principales y la información explícita, realizando reflexiones elementales sobre aspectos formales y de contenido, para adquirir y construir conocimiento y para responder a necesidades e intereses comunicativos diversos."
+    },
+    {
+      "id": "CE5",
+      "title": "Producción escrita, multimodal y recitado expresivo",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE7",
+      "title": "Lectura autónoma y disfrute compartido",
+      "officialText": "Leer de manera autónoma obras diversas seleccionadas atendiendo a sus gustos e intereses, compartiendo las experiencias de lectura, para iniciar la construcción de la identidad lectora, para fomentar el gusto por la lectura como fuente de placer y para disfrutar de su dimensión social y cultural."
+    },
+    {
+      "id": "CE8",
+      "title": "Educación literaria y creación con intención estética",
+      "officialText": "Leer, interpretar y analizar obras o fragmentos literarios adecuados a su desarrollo, estableciendo relaciones entre ellos e identificando el género literario y sus convenciones fundamentales, para iniciarse en el reconocimiento de la literatura como manifestación artística y fuente de placer, conocimiento e inspiración para crear textos de intención literaria."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión lingüística sobre grupo nominal y léxico sensorial",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "9.1-gn",
+      "competencyId": "CE9",
+      "oaId": "OA1",
+      "oaTitle": "Construir grupos nominales ricos (núcleo + adjetivos) respetando la concordancia",
+      "saberBasico": "D · Grupos nominales ricos (núcleo + adjetivos) con concordancia",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Construir grupos nominales pobres o con adjetivos que no concuerdan en género y número con el sustantivo núcleo.",
+      "teacherInterventionTip": "Mantener visibles las tarjetas manipulativas del grupo nominal (Ficha 3) durante toda la SA y comprobar siempre género y número mirando primero al sustantivo núcleo."
+    },
+    {
+      "id": "9.1-sen",
+      "competencyId": "CE9",
+      "oaId": "OA2",
+      "oaTitle": "Usar adjetivos sensoriales para la descripción poética",
+      "saberBasico": "D · Adjetivos sensoriales para la descripción poética",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCEC3"
+      ],
+      "classroomRisk": "Quedarse en adjetivos genéricos o comodín («bonito», «grande», «chulo») que no despiertan ningún sentido.",
+      "teacherInterventionTip": "Usar el Termómetro Emocional y el glosario visual de adjetivos sensoriales (Ficha 4) pidiendo que cada adjetivo apele a un sentido concreto (tacto, oído, vista, olfato)."
+    },
+    {
+      "id": "8.2-fig",
+      "competencyId": "CE8",
+      "oaId": "OA3",
+      "oaTitle": "Crear símiles y metáforas originales con intención estética",
+      "saberBasico": "C · Símiles y metáforas originales con intención estética",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL4",
+        "CCEC3",
+        "CCEC4"
+      ],
+      "classroomRisk": "Repetir comparaciones tópicas muy gastadas («blanco como la nieve», «rápido como el rayo») en lugar de crear imágenes propias.",
+      "teacherInterventionTip": "Anotar las comparaciones tópicas en un rincón «ya usadas» y retar con el mural de símiles (Ficha 2) a buscar imágenes sorprendentes nacidas de su propia observación."
+    },
+    {
+      "id": "4.2-cal",
+      "competencyId": "CE4",
+      "oaId": "OA4",
+      "oaTitle": "Interpretar y crear un caligrama entendiendo la forma como parte del mensaje",
+      "saberBasico": "C · El caligrama: la forma visual como parte del mensaje",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL2",
+        "CCEC1",
+        "CD2"
+      ],
+      "classroomRisk": "Ver el caligrama solo como un dibujo o caer en el error frecuente «Caligrama sin relación forma-texto» (forma sin poema o silueta ajena al tema).",
+      "teacherInterventionTip": "Si a partir de A5 persiste la falta de relación forma-texto, usar la ficha de refuerzo comprobando que la silueta represente de verdad el tema del poema."
+    },
+    {
+      "id": "5.1-vid",
+      "competencyId": "CE5",
+      "oaId": "OA5",
+      "oaTitle": "Producir un videopoema que integre texto, voz, sonido y color de forma coherente",
+      "saberBasico": "B · Producción multimodal: el videopoema (texto, voz, sonido, color)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD2",
+        "CD3",
+        "CCEC4"
+      ],
+      "classroomRisk": "Pensar que un videopoema es «leer con cualquier música» o añadir tantos efectos y volumen musical que tapan el texto y la voz.",
+      "teacherInterventionTip": "Recordar en el Atelier multimodal (A8) que el texto y la voz son siempre el centro; el color y el sonido acompañan suavemente para reforzar la emoción."
+    },
+    {
+      "id": "5.1-rec",
+      "competencyId": "CE5",
+      "oaId": "OA6",
+      "oaTitle": "Recitar su poema con prosodia y emoción ante el público",
+      "saberBasico": "B · Recitado con prosodia y emoción ante el público",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CCL5",
+        "CCEC1"
+      ],
+      "classroomRisk": "Revisar solo el dibujo visual sin leer en voz alta la sonoridad, o recitar deprisa por vergüenza en la Gala.",
+      "teacherInterventionTip": "Ensayar la lectura en voz alta en la Mesa de «Arquitectos» (A7) y ofrecer recitado en pareja en la Gala (A9), valorando la emoción y no la perfección."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-gn",
+      "criterionId": "9.1-gn",
+      "dimension": "Grupo nominal y concordancia",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Grupos nominales pobres o con errores de concordancia."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Grupos nominales simples; alguna concordancia falla."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Construye grupos nominales ricos con concordancia correcta."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Grupos nominales expresivos y variados, siempre bien concordados."
+        }
+      ]
+    },
+    {
+      "id": "rub-sen",
+      "criterionId": "9.1-sen",
+      "dimension": "Adjetivación sensorial",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Adjetivos comodín o ausentes."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Algún adjetivo sensorial, de forma suelta."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Usa adjetivos sensoriales que evocan sensaciones."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Elige adjetivos sensoriales precisos que dan alma y emoción al verso."
+        }
+      ]
+    },
+    {
+      "id": "rub-fig",
+      "criterionId": "8.2-fig",
+      "dimension": "Símiles y metáforas",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "No usa figuras o son tópicas."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Usa alguna figura poco original."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Crea símiles y metáforas propios con intención estética."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Sus imágenes son originales y sorprendentes; enriquecen el poema."
+        }
+      ]
+    },
+    {
+      "id": "rub-cal",
+      "criterionId": "4.2-cal",
+      "dimension": "Caligrama (forma y sentido)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "La forma no se relaciona con el texto."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Forma y texto se relacionan de forma débil."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "La forma del caligrama refuerza el contenido del poema."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Forma y texto se integran con creatividad; la silueta potencia el sentido."
+        }
+      ]
+    },
+    {
+      "id": "rub-vid",
+      "criterionId": "5.1-vid",
+      "dimension": "Videopoema y recitado",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Producto incoherente o recitado sin preparar."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Integración o recitado irregulares."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Videopoema coherente y recitado con prosodia y emoción."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Videopoema cuidado donde voz, sonido y color se integran; recitado que emociona."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st46-1",
+      "order": 1,
+      "title": "El Poema Invisible: Forma y Sentido",
+      "subtitle": "Descubre cómo un caligrama convierte la forma visual de las palabras en parte viva del significado del poema.",
+      "phase": "Enganchar y Contextualizar",
+      "sessionsRef": "Sesión 1 · A1",
+      "icon": "BookOpen",
+      "accentColor": "rose",
+      "criterionIds": [
+        "4.2-cal"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "El caligrama: relación creativa entre la forma visual y el significado del poema",
+      "introStory": "¡Bienvenidos al Taller de Poesía Visual! Al proyectar los caligramas de «El poema invisible» descubrimos que en poesía el espacio de la página también habla. En esta primera estación aprenderemos a leer la forma visual como parte del mensaje.",
+      "helperPoster": {
+        "title": "Cartel del Caligrama · Ficha 1",
+        "subtitle": "Claves para que forma y texto trabajen juntos:",
+        "items": [
+          {
+            "label": "La forma comunica",
+            "detail": "Un caligrama no es un dibujo con texto pegado al azar: las propias palabras trazan la silueta del tema."
+          },
+          {
+            "label": "Relación forma-texto",
+            "detail": "Si el poema habla de la lluvia, las palabras pueden caer en líneas diagonales como gotas; si habla del viento, en espiral."
+          },
+          {
+            "label": "Siempre legible",
+            "detail": "La silueta sorprende y emociona, pero el lector debe poder seguir el orden de los versos con claridad."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st46-1-c1",
+          "conceptTag": "forma-comunica-caligrama",
+          "conceptLabel": "Comprender que la forma visual de un caligrama añade significado al texto",
+          "type": "source-reading",
+          "typeLabel": "El poema invisible · Ficha 1",
+          "criterionId": "4.2-cal",
+          "oaId": "OA4",
+          "saberBasico": "C · El caligrama: la forma visual como parte del mensaje",
+          "prompt": "Observas un caligrama sobre un caracol cuyos versos giran en espiral desde fuera hacia el centro. ¿Por qué el autor eligió esa forma visual?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 1",
+            "title": "No es solo un dibujo bonito",
+            "body": "En un caligrama la silueta no es un simple adorno: ayuda al lector a sentir el movimiento, la calma o la forma de aquello que describe el poema."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Solo porque le sobraba papel y quiso hacer garabatos en espiral.",
+              "isCorrect": false,
+              "wrongHintBrief": "En un caligrama el trazado no es casualidad ni garabato; responde a una intención estética."
+            },
+            {
+              "id": "b",
+              "text": "Porque la espiral dibuja la concha del caracol y hace que la mirada avance despacio, reforzando el sentido del poema.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Para esconder las palabras de modo que nadie pueda leer el poema.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un buen caligrama siempre permite leer los versos con claridad."
+            },
+            {
+              "id": "d",
+              "text": "Porque todos los poemas de 4.º tienen que escribirse en espiral.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cada poema elige la silueta que mejor encaja con su propio tema."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! La espiral representa la concha y además invita a leer más despacio, como camina un caracol: forma y texto multiplican juntos el mensaje.",
+          "missionConnection": "Cuando diseñes tu propio caligrama, piensa siempre qué movimiento o forma ayuda a sentir tus versos.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-1-c1-s1",
+              "stepTitle": "Paso 1 · Relacionar el tema con el trazo",
+              "question": "¿Qué tiene en común una espiral con un caracol?",
+              "clue": "Fíjate tanto en su concha como en su manera pausada de moverse.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La espiral recuerda la forma de su concha y hace que nuestros ojos recorran el poema con calma.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La forma visual refuerza tanto el objeto como el ritmo del poema."
+                },
+                {
+                  "id": "b",
+                  "text": "No tienen nada en común, es solo un adorno al azar.",
+                  "isRightDirection": false,
+                  "feedback": "En poesía visual la silueta siempre dialoga con el tema de los versos."
+                }
+              ]
+            },
+            {
+              "id": "st46-1-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la explicación poética",
+              "question": "¿Cuál de las opciones explica que la espiral dibuja la concha y refuerza el sentido y ritmo?",
+              "clue": "Mira la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que conecta la espiral con la concha y el avance pausado de la mirada.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice que sirve para esconder las palabras.",
+                  "isRightDirection": false,
+                  "feedback": "El objetivo del caligrama es que el poema se vea y se lea, no esconderlo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-1-c1-ref",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo · Forma y sentido",
+            "prompt": "Un poema habla de la lluvia cayendo suavemente sobre los tejados. ¿Qué disposición visual refuerza mejor su sentido?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Versos inclinados cayendo desde una nube de palabras hacia una línea de tejados.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Versos escritos en forma de balón de baloncesto.",
+                "isCorrect": false,
+                "wrongHintBrief": "Un balón no tiene relación con un poema sobre la lluvia."
+              },
+              {
+                "id": "c",
+                "text": "Versos amontonados unos encima de otros sin que se puedan leer.",
+                "isCorrect": false,
+                "wrongHintBrief": "Si las palabras se pisan, se pierde el poema."
+              }
+            ],
+            "positiveFeedback": "¡Precioso! Las gotas de versos cayendo de la nube hacen que la lluvia se vea y se sienta.",
+            "socraticMiniHint": "Elige la silueta que representa visualmente la lluvia cayendo."
+          }
+        },
+        {
+          "id": "st46-1-c2",
+          "conceptTag": "coherencia-silueta-tema",
+          "conceptLabel": "Detectar y corregir el error «Caligrama sin relación forma-texto»",
+          "type": "decision",
+          "typeLabel": "Error frecuente · Silueta y tema",
+          "criterionId": "4.2-cal",
+          "oaId": "OA4",
+          "saberBasico": "C · El caligrama: la forma visual como parte del mensaje",
+          "prompt": "Cuatro compañeros presentan sus bocetos de caligrama. Tres cometen el error frecuente de la unidad («Caligrama sin relación forma-texto»). ¿Cuál SÍ integra silueta y contenido con acierto?",
+          "contextCard": {
+            "badge": "Indicador clave · SA6",
+            "title": "Coherencia entre silueta y poema",
+            "body": "Si tu poema habla del mar pero lo escribes en forma de zapato, la forma distrae en lugar de emocionar. La silueta siempre nace del tema."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Un poema sobre el silencio del bosque nocturno escrito dentro de la silueta de un coche de carreras.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un coche de carreras transmite ruido y velocidad, justo lo contrario del silencio nocturno."
+            },
+            {
+              "id": "b",
+              "text": "Un poema sobre el latido de las hojas en otoño cuyos versos dibujan la copa y el tronco de un árbol.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Un dibujo precioso de un faro sin ningún verso escrito, solo el título debajo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es una ilustración, no un caligrama: falta el poema formando la silueta."
+            },
+            {
+              "id": "d",
+              "text": "Un poema sobre una ola de mar escrito en un bloque cuadrado normal como una lista de la compra.",
+              "isCorrect": false,
+              "wrongHintBrief": "No aprovecha la forma visual para representar la ola."
+            }
+          ],
+          "positiveFeedback": "¡Ojo de artista! La copa y el tronco del árbol formados por los propios versos sobre el otoño integran perfectamente forma y sentido.",
+          "missionConnection": "Detectar cuándo una silueta no encaja con el poema es el primer indicador de que dominas el caligrama.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-1-c2-s1",
+              "stepTitle": "Paso 1 · Comprobar que haya poema Y silueta coherente",
+              "question": "¿Por qué no sirven ni el faro sin versos ni el bosque nocturno en forma de coche de carreras?",
+              "clue": "Un caligrama necesita a la vez poema escrito y una silueta que coincida con su tema.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Al faro le falta el poema y al bosque nocturno la silueta de coche contradice su tema.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Necesitamos poema + silueta coherente."
+                },
+                {
+                  "id": "b",
+                  "text": "Ambos son caligramas perfectos.",
+                  "isRightDirection": false,
+                  "feedback": "Sin versos no hay poema, y con una silueta incoherente se rompe el sentido."
+                }
+              ]
+            },
+            {
+              "id": "st46-1-c2-s2",
+              "stepTitle": "Paso 2 · Elegir el caligrama coherente",
+              "question": "¿Cuál de las opciones une versos sobre el otoño con una silueta que representa exactamente ese tema?",
+              "clue": "Fíjate en la segunda opción (copa y tronco de un árbol).",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "El poema sobre las hojas en otoño dibujando la copa y el tronco de un árbol.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "El poema del mar escrito como una lista cuadrada.",
+                  "isRightDirection": false,
+                  "feedback": "No transforma la forma visual en silueta de ola."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-1-c2-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Silueta coherente",
+            "prompt": "Vas a escribir un poema sobre un cometa que cruza el cielo nocturno. ¿Qué forma de caligrama potencia mejor tus versos?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Una estrella de cinco puntas al frente con versos largos formando su estela luminosa en diagonal.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "La silueta de una silla del aula.",
+                "isCorrect": false,
+                "wrongHintBrief": "Una silla no se relaciona con el cielo nocturno ni con un cometa."
+              },
+              {
+                "id": "c",
+                "text": "Un dibujo pintado con rotulador sin escribir versos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin versos no existe caligrama."
+              }
+            ],
+            "positiveFeedback": "¡Magnífico! La estrella con estela diagonal hace viajar visualmente tus versos por la página.",
+            "socraticMiniHint": "Elige la silueta que dibuje al cometa y su estela."
+          }
+        },
+        {
+          "id": "st46-1-c3",
+          "conceptTag": "ritmo-visual-lectura",
+          "conceptLabel": "Analizar cómo la disposición visual guía la lectura y la emoción",
+          "type": "case-analysis",
+          "typeLabel": "Lectura visual · Ficha 1",
+          "criterionId": "4.2-cal",
+          "oaId": "OA4",
+          "saberBasico": "C · El caligrama: la forma visual como parte del mensaje",
+          "prompt": "En un caligrama sobre una ola marina, las palabras del principio suben en curva creciendo de tamaño («crece, ruge, salta...») y las del final descienden despacio en letra más suave («...susurra en la arena tibia»). ¿Qué efecto logra esa decisión visual?",
+          "contextCard": {
+            "badge": "Sesión 1 · Análisis visual",
+            "title": "El tamaño y la curva también cantan",
+            "body": "En poesía visual, subir o bajar un verso y jugar suavemente con el tamaño de las palabras guía la voz y transmite la energía o la calma del poema."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Imita visualmente la fuerza con que sube la ola y la calma con que se apaga en la orilla, ayudando también a recitarlo.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Demuestra que al autor se le acabó el espacio y tuvo que encoger la letra sin querer.",
+              "isCorrect": false,
+              "wrongHintBrief": "Al contrario: el cambio de curva y tamaño coincide exactamente con el significado de las palabras."
+            },
+            {
+              "id": "c",
+              "text": "No tiene ningún efecto; daría exactamente igual ponerlo todo en una sola línea recta.",
+              "isCorrect": false,
+              "wrongHintBrief": "En una línea recta se perdería la sensación visual del ascenso y descanso de la ola."
+            },
+            {
+              "id": "d",
+              "text": "Sirve para confundir a quien recita en la Gala.",
+              "isCorrect": false,
+              "wrongHintBrief": "Al revés: sirve como partitura visual para subir o suavizar el tono de voz."
+            }
+          ],
+          "positiveFeedback": "¡Sensibilidad poética de diez! La curva y el tamaño actúan como una partitura visual que nos dice cómo sube la ola y cómo se calma la voz.",
+          "missionConnection": "Esta misma idea te ayudará luego a decidir cómo recitar tus versos en la Gala de Versos Viajeros.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-1-c3-s1",
+              "stepTitle": "Paso 1 · Observar qué pasa con el significado y la forma",
+              "question": "Cuando el texto dice «crece, ruge, salta» la curva sube, y cuando dice «susurra en la arena tibia» baja suavemente. ¿Qué relación hay entre ambos?",
+              "clue": "Piensa en el movimiento real de una ola en la playa.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La forma imita el ascenso fuerte de la ola y su calma final en la arena.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Forma visual, significado y tono de voz van en la misma dirección."
+                },
+                {
+                  "id": "b",
+                  "text": "Es una casualidad sin relación con las palabras.",
+                  "isRightDirection": false,
+                  "feedback": "Que suba justo en «crece, salta» y baje en «susurra» está pensado a propósito."
+                }
+              ]
+            },
+            {
+              "id": "st46-1-c3-s2",
+              "stepTitle": "Paso 2 · Elegir el efecto poético",
+              "question": "¿Cuál de las opciones explica ese efecto visual y sonoro?",
+              "clue": "Mira la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que explica que imita la fuerza y calma de la ola y ayuda a recitarlo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice que no tiene ningún efecto.",
+                  "isRightDirection": false,
+                  "feedback": "En un caligrama cada curva suma emoción y sentido."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-1-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Partitura visual",
+            "prompt": "Si en un caligrama de un pájaro la palabra «vuela» aparece repetida elevándose hacia la esquina superior derecha, ¿qué sugiere al lector?",
+            "options": [
+              {
+                "id": "a",
+                "text": "La sensación de despegue, libertad y altura del vuelo.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Que el pájaro está dormido en el suelo.",
+                "isCorrect": false,
+                "wrongHintBrief": "Un trazo ascendente sugiere movimiento hacia arriba, no reposo en el suelo."
+              },
+              {
+                "id": "c",
+                "text": "Un error de impresión de la hoja.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un recurso visual intencionado del caligrama."
+              }
+            ],
+            "positiveFeedback": "¡Genial! Ya sabes leer y diseñar el movimiento visual de un caligrama.",
+            "socraticMiniHint": "Piensa qué sensación provoca una palabra que sube hacia lo alto de la página."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 1",
+        "prompt": "Imagina un objeto o elemento de la naturaleza (ola, árbol, cometa, luna...) cuya silueta te gustaría dibujar con tus propios versos."
+      }
+    },
+    {
+      "id": "st46-2",
+      "order": 2,
+      "title": "Cazadores de Símiles y Metáforas",
+      "subtitle": "Distingue símiles y metáforas, huye de las comparaciones tópicas y crea imágenes poéticas originales y sorprendentes.",
+      "phase": "Explorar y Creación literaria",
+      "sessionsRef": "Sesión 2 · A2",
+      "icon": "Sparkles",
+      "accentColor": "amber",
+      "criterionIds": [
+        "8.2-fig"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Símiles (con «como») y metáforas originales con intención estética",
+      "introStory": "¡Prepara tu red de cazador de imágenes! En la Sesión 2 salimos a cazar símiles y metáforas. Pero atención: no nos valen frases desgastadas que ya ha dicho todo el mundo («blanco como la nieve»). Buscamos imágenes frescas que hagan abrir los ojos a quien nos lea.",
+      "helperPoster": {
+        "title": "Mural de Símiles y Metáforas · Ficha 2",
+        "subtitle": "Dos herramientas mágicas para pintar con palabras:",
+        "items": [
+          {
+            "label": "Símil (usa «como»)",
+            "detail": "Compara dos elementos usando «como» o «parece»: «Las hojas crujen como cartas secretas bajo mis botas»."
+          },
+          {
+            "label": "Metáfora (identificación directa)",
+            "detail": "Transforma una cosa en otra SIN «como»: «El cometa es una linterna viajera en el tejado de la noche»."
+          },
+          {
+            "label": "Huye de los tópicos",
+            "detail": "Evita «blanco como la nieve» o «duro como una piedra»; inventa comparaciones nacidas de tu mirada."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st46-2-c1",
+          "conceptTag": "distinguir-simil-y-metafora",
+          "conceptLabel": "Distinguir con claridad un símil de una metáfora",
+          "type": "classification",
+          "typeLabel": "Cazadores de figuras · Ficha 2",
+          "criterionId": "8.2-fig",
+          "oaId": "OA3",
+          "saberBasico": "C · Símiles y metáforas originales con intención estética",
+          "prompt": "Estás clasificando versos en el mural de la Sesión 2. ¿Cuál de estos cuatro versos es una METÁFORA (identificación directa sin «como») y NO un símil?",
+          "contextCard": {
+            "badge": "Sesión 2 · Símil vs. Metáfora",
+            "title": "El truco del «como»",
+            "body": "El símil une dos ideas con «como» o «parece». La metáfora da un salto más allá y afirma directamente que una cosa ES la otra."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«La espuma de la ola brilla como un collar de sal recién abierto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Usa la palabra «como» para comparar: es un símil muy bonito, no una metáfora."
+            },
+            {
+              "id": "b",
+              "text": "«Las estrellas son faroles despiertos que vigilan el tejado dormido.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«El viento silba igual que una flauta escondida entre las ramas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Usa el nexo comparativo «igual que»: es un símil."
+            },
+            {
+              "id": "d",
+              "text": "«Las nubes parecen almohadas grises flotando sobre el patio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Usa el verbo comparativo «parecen»: es un símil."
+            }
+          ],
+          "positiveFeedback": "¡Captura de diez! «Las estrellas son faroles despiertos...» identifica directamente ambos mundos sin usar «como»: es una metáfora pura y original.",
+          "missionConnection": "Combinar un símil y una metáfora en tu caligrama enriquecerá muchísimo tus versos.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-2-c1-s1",
+              "stepTitle": "Paso 1 · Buscar las pistas del símil",
+              "question": "¿Qué palabras delatan casi siempre a un símil (comparación)?",
+              "clue": "Mira el cartel de la estación: «como», «parece», «igual que».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Palabras comparativas como «como», «igual que» o «parecen».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Descartando los versos que llevan esas palabras encontrarás la metáfora."
+                },
+                {
+                  "id": "b",
+                  "text": "El verbo «son» cuando transforma directamente una cosa en otra.",
+                  "isRightDirection": false,
+                  "feedback": "Cuando dice directamente «son» sin «como» estamos ante una metáfora."
+                }
+              ]
+            },
+            {
+              "id": "st46-2-c1-s2",
+              "stepTitle": "Paso 2 · Identificar la metáfora directa",
+              "question": "¿Qué verso transforma directamente las estrellas en faroles sin usar «como» ni «parecen»?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Las estrellas son faroles despiertos que vigilan el tejado dormido.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«Las nubes parecen almohadas grises...»",
+                  "isRightDirection": false,
+                  "feedback": "«Parecen» establece una comparación explícita (símil)."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-2-c1-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Símil o metáfora",
+            "prompt": "¿Cuál de estos versos es un SÍMIL?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Las gotas de lluvia saltan como diminutas canicas de cristal sobre el charco.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«El otoño es un pintor silencioso que enciende de oro las hojas.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Identifica directamente el otoño con un pintor: es una metáfora."
+              },
+              {
+                "id": "c",
+                "text": "«Hoy llueve mucho en el patio del colegio.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es lenguaje literal sin figura literaria."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! El «como» une las gotas con las canicas de cristal en un símil muy expresivo.",
+            "socraticMiniHint": "Busca el verso que compara dos cosas usando la palabra «como»."
+          }
+        },
+        {
+          "id": "st46-2-c2",
+          "conceptTag": "evitar-comparaciones-topicas",
+          "conceptLabel": "Sustituir comparaciones tópicas por imágenes originales y sorprendentes",
+          "type": "editing-lab",
+          "typeLabel": "Riesgo de aula · Sesión 2",
+          "criterionId": "8.2-fig",
+          "oaId": "OA3",
+          "saberBasico": "C · Símiles y metáforas originales con intención estética",
+          "prompt": "Quieres describir la espuma blanca de una ola marina evitando tópicos desgastados («blanca como la nieve»). ¿Cuál de estos cuatro símiles resulta más original y poético?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 2",
+            "title": "Huye de los tópicos",
+            "body": "Comparaciones como «blanco como la nieve» o «azul como el cielo» ya no sorprenden a nadie. Observa con tus propios ojos y crea una imagen nueva."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«La espuma de la ola es blanca como la nieve.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es el tópico más repetido; no sorprende ni aporta una mirada propia."
+            },
+            {
+              "id": "b",
+              "text": "«La espuma de la ola se abre como un encaje salado que borda la orilla.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«La espuma de la ola es espuma como la espuma del mar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Comparar una cosa consigo misma no crea ninguna imagen poética."
+            },
+            {
+              "id": "d",
+              "text": "«La espuma de la ola es muy bonita y grande.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Usa adjetivos genéricos y no incluye ningún símil."
+            }
+          ],
+          "positiveFeedback": "¡Imagen de poeta! «Un encaje salado que borda la orilla» hace ver, oler y sentir la espuma con una mirada totalmente original.",
+          "missionConnection": "Buscar imágenes sorprendentes es lo que lleva tus versos al Nivel 4 en Símiles y metáforas.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-2-c2-s1",
+              "stepTitle": "Paso 1 · Reconocer qué hace original a una imagen",
+              "question": "¿Por qué «como un encaje salado que borda la orilla» emociona más que «blanca como la nieve»?",
+              "clue": "Piensa cuál de las dos frases te obliga a imaginar una escena nueva.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque conecta la espuma con el bordado y el sabor salado de una manera inesperada y propia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Lo inesperado y preciso despierta la imaginación del lector."
+                },
+                {
+                  "id": "b",
+                  "text": "No emociona más; «blanca como la nieve» siempre es mejor porque ya la conoce todo el mundo.",
+                  "isRightDirection": false,
+                  "feedback": "Precisamente porque está demasiado usada ya no sorprende ni emociona."
+                }
+              ]
+            },
+            {
+              "id": "st46-2-c2-s2",
+              "stepTitle": "Paso 2 · Elegir el símil original",
+              "question": "¿Cuál de las opciones ofrece esa comparación fresca y visual?",
+              "clue": "Mira la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«...como un encaje salado que borda la orilla.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«...espuma como la espuma del mar.»",
+                  "isRightDirection": false,
+                  "feedback": "Eso no compara dos mundos distintos, solo repite la misma palabra."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-2-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Imagen original",
+            "prompt": "Sustituye el tópico «El sol brilla amarillo como el oro» por una imagen poética más original:",
+            "options": [
+              {
+                "id": "a",
+                "text": "«El sol de la mañana despierta como una naranja tibia recién abierta sobre los tejados.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«El sol brilla mucho como un sol muy brillante.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Se repite en círculo sin imagen nueva."
+              },
+              {
+                "id": "c",
+                "text": "«El sol es amarillo y redondo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una descripción literal sin figura literaria."
+              }
+            ],
+            "positiveFeedback": "¡Qué imagen tan luminosa! Una naranja tibia recién abierta apela a la vista, al tacto y al olfato a la vez.",
+            "socraticMiniHint": "Elige el verso que compara el sol con un objeto cotidiano de forma sorprendente y sensorial."
+          }
+        },
+        {
+          "id": "st46-2-c3",
+          "conceptTag": "transformar-simil-en-metafora",
+          "conceptLabel": "Transformar un símil en metáfora directa con intención estética",
+          "type": "editing-lab",
+          "typeLabel": "Alquimia poética · Metáfora",
+          "criterionId": "8.2-fig",
+          "oaId": "OA3",
+          "saberBasico": "C · Símiles y metáforas originales con intención estética",
+          "prompt": "Tienes este símil en tu borrador: «Las hojas secas de otoño vuelan como barquitos dorados en el viento». ¿Cómo lo transformarías en una METÁFORA directa y poética?",
+          "contextCard": {
+            "badge": "Taller de figuras · Ficha 2",
+            "title": "De símil a metáfora",
+            "body": "Para pasar de símil a metáfora eliminamos el nexo «como» y fusionamos ambas imágenes directamente («Las hojas son barquitos dorados...» o «Barquitos dorados navegan por el viento...»)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Las hojas secas de otoño son barquitos dorados navegando en el río del viento.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Las hojas secas de otoño parecen casi como unos barquitos dorados.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Mantiene «parecen» y «como»; sigue siendo un símil."
+            },
+            {
+              "id": "c",
+              "text": "«Las hojas secas de otoño se caen al suelo del parque cuando hace viento.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Ha desaparecido por completo la figura literaria y queda literal."
+            },
+            {
+              "id": "d",
+              "text": "«Los barquitos son de madera y flotan en el mar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Ya no habla de las hojas de otoño."
+            }
+          ],
+          "positiveFeedback": "¡Pura magia poética! Al quitar el «como» y sumar «navegando en el río del viento» has creado una metáfora doble preciosa.",
+          "missionConnection": "Ya sabes transformar cualquier comparación en una metáfora brillante para tu caligrama.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-2-c3-s1",
+              "stepTitle": "Paso 1 · Quitar el puente «como»",
+              "question": "Si queremos convertir un símil en metáfora directa, ¿qué palabra debemos eliminar?",
+              "clue": "Recuerda la diferencia entre «vuelan como barquitos» y «son barquitos».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Debemos eliminar «como» (o «parecen») e identificar directamente las hojas con los barquitos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así la imagen gana fuerza directa."
+                },
+                {
+                  "id": "b",
+                  "text": "Debemos quitar los barquitos y dejar solo que las hojas se caen.",
+                  "isRightDirection": false,
+                  "feedback": "Si quitas los barquitos desaparece la poesía y vuelve el lenguaje literal."
+                }
+              ]
+            },
+            {
+              "id": "st46-2-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la metáfora resultante",
+              "question": "¿Cuál de las opciones identifica directamente las hojas secas con barquitos dorados?",
+              "clue": "Fíjate en la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Las hojas secas de otoño son barquitos dorados navegando en el río del viento.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«...parecen casi como unos barquitos dorados.»",
+                  "isRightDirection": false,
+                  "feedback": "Sigue usando «parecen» y «como», así que sigue siendo símil."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-2-c3-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Crear metáfora",
+            "prompt": "Transforma el símil «La luna brilla como una moneda de plata en el cielo» en una metáfora directa:",
+            "options": [
+              {
+                "id": "a",
+                "text": "«La luna es una moneda de plata suspendida en el cielo silencioso.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«La luna parece igual que una moneda de plata.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue siendo un símil porque usa «parece igual que»."
+              },
+              {
+                "id": "c",
+                "text": "«La luna sale de noche cuando se va el sol.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No contiene metáfora ni imagen poética."
+              }
+            ],
+            "positiveFeedback": "¡Preciosa metáfora! Directa, clara y llena de calma nocturna.",
+            "socraticMiniHint": "Elimina «como / parece» e identifica directamente la luna con la moneda de plata."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 2",
+        "prompt": "Inventa mentalmente una metáfora original para la lluvia, el viento o una estrella sin usar ningún tópico."
+      }
+    },
+    {
+      "id": "st46-3",
+      "order": 3,
+      "title": "El Laboratorio del Nombre (Grupo Nominal)",
+      "subtitle": "Construye grupos nominales ricos (determinante + sustantivo núcleo + adjetivos) cuidando siempre la concordancia.",
+      "phase": "Construcción",
+      "sessionsRef": "Sesión 3 · A3",
+      "icon": "GitBranch",
+      "accentColor": "teal",
+      "criterionIds": [
+        "9.1-gn"
+      ],
+      "oaIds": [
+        "OA1"
+      ],
+      "saberBasicoSummary": "Grupos nominales ricos (núcleo + adjetivos) respetando la concordancia de género y número",
+      "introStory": "Un verso con solo un nombre desnudo («el mar», «un árbol») dice muy poco. En «El laboratorio del nombre» (Ficha 3) montaremos con tarjetas grupos nominales ricos donde determinante, núcleo y adjetivos concuerden a la perfección.",
+      "helperPoster": {
+        "title": "Fórmula del Grupo Nominal Rico · Ficha 3",
+        "subtitle": "Todas las piezas bailan al ritmo del NÚCLEO (sustantivo):",
+        "items": [
+          {
+            "label": "Núcleo (sustantivo)",
+            "detail": "Es el jefe del grupo nominal: marca el género (masculino/femenino) y el número (singular/plural). Ej.: «olas» (fem. plural)."
+          },
+          {
+            "label": "Determinante + Adjetivos",
+            "detail": "Deben concordar siempre con el núcleo: «aquellas olas saladas y espumosas»."
+          },
+          {
+            "label": "Comprobación rápida",
+            "detail": "Lee el grupo nominal en voz alta: si algo chirría («las nubes ligero»), revisa el género y el número."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st46-3-c1",
+          "conceptTag": "construir-grupo-nominal-rico",
+          "conceptLabel": "Construir un grupo nominal rico y concordado a partir de un núcleo",
+          "type": "editing-lab",
+          "typeLabel": "Tarjetas de piezas · Ficha 3",
+          "criterionId": "9.1-gn",
+          "oaId": "OA1",
+          "saberBasico": "D · Grupos nominales ricos (núcleo + adjetivos) con concordancia",
+          "prompt": "Partes de un nombre simple: «hojas» (femenino plural). ¿Qué combinación de tarjetas forma un grupo nominal rico, expresivo y con concordancia perfecta?",
+          "contextCard": {
+            "badge": "Sesión 3 · Ficha 3",
+            "title": "Enriquecer el grupo nominal",
+            "body": "Añadir determinante + dos adjetivos expresivos convierte una palabra suelta en una imagen poética viva, siempre que todos concuerden con el núcleo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«las hojas dorado y crujiente»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Hojas» es femenino plural; «dorado» y «crujiente» están en singular y «dorado» en masculino."
+            },
+            {
+              "id": "b",
+              "text": "«aquellas hojas doradas y crujientes»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«unos hojas amarillas y suaves»",
+              "isCorrect": false,
+              "wrongHintBrief": "El determinante «unos» (masculino) no concuerda con «hojas» (femenino)."
+            },
+            {
+              "id": "d",
+              "text": "«hojas»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es solo el sustantivo suelto, sin determinante ni adjetivos que lo enriquezcan."
+            }
+          ],
+          "positiveFeedback": "¡Montaje impecable! «Aquellas» (fem. pl.) + «hojas» (núcleo fem. pl.) + «doradas y crujientes» (fem. pl.) suena musical y concuerda al 100 %.",
+          "missionConnection": "Grupos nominales ricos y bien concordados elevan al instante la belleza de tu caligrama.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-3-c1-s1",
+              "stepTitle": "Paso 1 · Identificar género y número del núcleo",
+              "question": "¿Cuál es el género y el número del sustantivo núcleo «hojas»?",
+              "clue": "Prueba diciendo «la hoja / las hojas».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Femenino y plural.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Por eso tanto el determinante como los adjetivos deben ir en femenino plural."
+                },
+                {
+                  "id": "b",
+                  "text": "Masculino y singular.",
+                  "isRightDirection": false,
+                  "feedback": "Decimos «las hojas», así que es femenino plural."
+                }
+              ]
+            },
+            {
+              "id": "st46-3-c1-s2",
+              "stepTitle": "Paso 2 · Comprobar todas las piezas del grupo",
+              "question": "¿En qué opción concuerdan en femenino plural el determinante y los dos adjetivos?",
+              "clue": "Fíjate en «aquellas hojas doradas y crujientes».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«aquellas hojas doradas y crujientes»",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«unos hojas amarillas y suaves»",
+                  "isRightDirection": false,
+                  "feedback": "«Unos» es masculino y choca con «hojas»."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-3-c1-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Grupo nominal concordado",
+            "prompt": "¿Cuál de estos grupos nominales alrededor del núcleo «viento» (masculino singular) está enriquecido y bien concordado?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«este viento fresco y juguetón»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«esta viento fresca y juguetona»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Viento» es masculino, no femenino."
+              },
+              {
+                "id": "c",
+                "text": "«estos viento frescos y juguetones»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Viento» está en singular, pero «estos» y los adjetivos están en plural."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Todas las piezas acompañan al núcleo «viento» en masculino singular.",
+            "socraticMiniHint": "Comprueba que determinante y adjetivos estén en masculino singular como «viento»."
+          }
+        },
+        {
+          "id": "st46-3-c2",
+          "conceptTag": "corregir-errores-concordancia",
+          "conceptLabel": "Detectar y reparar errores de concordancia en versos poéticos",
+          "type": "case-analysis",
+          "typeLabel": "Riesgo de aula · Sesión 3",
+          "criterionId": "9.1-gn",
+          "oaId": "OA1",
+          "saberBasico": "D · Grupos nominales ricos (núcleo + adjetivos) con concordancia",
+          "prompt": "Al revisar un borrador de poema en la Sesión 3 lees estos dos versos: «Bajo unas nubes plateado / despierta la brisa silenciosos». ¿Cuál es la corrección exacta de concordancia?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 3",
+            "title": "Adjetivos que no concuerdan",
+            "body": "Un fallo de concordancia rompe la música del poema. Localiza cada sustantivo núcleo y ajusta sus adjetivos."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Bajo unas nubes plateadas / despierta la brisa silenciosa.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Bajo unos nubes plateados / despierta el brisa silencioso.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Nubes» y «brisa» son sustantivos femeninos; cambiar los artículos a masculino es incorrecto."
+            },
+            {
+              "id": "c",
+              "text": "«Bajo unas nubes plateada / despierta la brisa silenciosas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Siguen cruzados los números: «nubes» es plural y «brisa» es singular."
+            },
+            {
+              "id": "d",
+              "text": "No hace falta cambiar nada porque en poesía no existe la concordancia.",
+              "isCorrect": false,
+              "wrongHintBrief": "En poesía la libertad creativa va acompañada de una concordancia cuidada y musical."
+            }
+          ],
+          "positiveFeedback": "¡Oído afinadísimo! «Unas nubes plateadas» (fem. pl.) y «la brisa silenciosa» (fem. sg.) ahora suenan limpios y musicales.",
+          "missionConnection": "Esta misma revisión te servirá en la Mesa de «Arquitectos» antes de grabar tu videopoema.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-3-c2-s1",
+              "stepTitle": "Paso 1 · Revisar cada núcleo por separado",
+              "question": "¿Cuál es el género y número de «nubes» y de «brisa»?",
+              "clue": "Di en voz alta «las nubes» y «la brisa».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Nubes» es femenino plural y «brisa» es femenino singular.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así que los adjetivos deben ser «plateadas» y «silenciosa»."
+                },
+                {
+                  "id": "b",
+                  "text": "Los dos son masculinos.",
+                  "isRightDirection": false,
+                  "feedback": "Ambos llevan artículos femeninos («las nubes», «la brisa»)."
+                }
+              ]
+            },
+            {
+              "id": "st46-3-c2-s2",
+              "stepTitle": "Paso 2 · Elegir los versos corregidos",
+              "question": "¿Qué opción escribe «unas nubes plateadas» y «la brisa silenciosa»?",
+              "clue": "Mira la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Bajo unas nubes plateadas / despierta la brisa silenciosa.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«Bajo unas nubes plateada / despierta la brisa silenciosas.»",
+                  "isRightDirection": false,
+                  "feedback": "Ahí sigue fallando el singular/plural."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-3-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Reparar concordancia",
+            "prompt": "Corrige el error de concordancia en el verso «El cometa luminosa cruza los cielos oscuro»:",
+            "options": [
+              {
+                "id": "a",
+                "text": "«El cometa luminoso cruza los cielos oscuros.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«El cometa luminosos cruza los cielos oscura.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Todavía fallan el número en «luminosos» y género/número en «oscura»."
+              },
+              {
+                "id": "c",
+                "text": "«Los cometa luminoso cruza el cielos oscuros.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Los determinantes no concuerdan con sus núcleos."
+              }
+            ],
+            "positiveFeedback": "¡Impecable! «El cometa luminoso» (en astronomía es masculino) y «los cielos oscuros» concuerdan a la perfección.",
+            "socraticMiniHint": "Ajusta «luminoso» con «el cometa» (masc. sg.) y «oscuros» con «los cielos» (masc. pl.)."
+          }
+        },
+        {
+          "id": "st46-3-c3",
+          "conceptTag": "identificar-nucleo-grupo-nominal",
+          "conceptLabel": "Identificar el núcleo y los complementos de un grupo nominal poético",
+          "type": "classification",
+          "typeLabel": "Anatomía del grupo nominal",
+          "criterionId": "9.1-gn",
+          "oaId": "OA1",
+          "saberBasico": "D · Grupos nominales ricos (núcleo + adjetivos) con concordancia",
+          "prompt": "Analiza el grupo nominal «aquel murmullo lejano y cristalino». ¿Qué palabra es el NÚCLEO (sustantivo) que manda sobre el género y el número de las demás?",
+          "contextCard": {
+            "badge": "Sesión 3 · Laboratorio del nombre",
+            "title": "Encuentra al jefe del grupo",
+            "body": "El núcleo del grupo nominal siempre es el sustantivo (el nombre de la cosa, ser o sensación). Si lo quitas, la frase pierde el sentido."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«aquel»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Aquel» es el determinante demostrativo que presenta al sustantivo."
+            },
+            {
+              "id": "b",
+              "text": "«murmullo»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«lejano»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Lejano» es un adjetivo que describe cómo es el murmullo."
+            },
+            {
+              "id": "d",
+              "text": "«cristalino»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Cristalino» es el segundo adjetivo sensorial que acompaña al núcleo."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! «Murmullo» es el sustantivo núcleo (masculino singular), y por eso «aquel», «lejano» y «cristalino» van en masculino singular.",
+          "missionConnection": "Localizar el núcleo en un segundo te garantiza cero fallos de concordancia al escribir tus versos.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-3-c3-s1",
+              "stepTitle": "Paso 1 · Probar qué palabra nombra la realidad",
+              "question": "Si quitamos una palabra y queda «aquel lejano y cristalino», ¿sabemos de qué estamos hablando?",
+              "clue": "La palabra imprescindible que nombra el sonido suave es el núcleo.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No: falta «murmullo», que es el sustantivo núcleo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El sustantivo que nombra el sonido es el núcleo."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, el núcleo es «cristalino».",
+                  "isRightDirection": false,
+                  "feedback": "«Cristalino» solo nos dice una cualidad (es un adjetivo), pero necesita un nombre al que acompañar."
+                }
+              ]
+            },
+            {
+              "id": "st46-3-c3-s2",
+              "stepTitle": "Paso 2 · Confirmar el núcleo",
+              "question": "¿Cuál de las opciones señala el sustantivo núcleo de «aquel murmullo lejano y cristalino»?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«murmullo»",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«aquel»",
+                  "isRightDirection": false,
+                  "feedback": "«Aquel» es un determinante que acompaña a «murmullo»."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-3-c3-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Núcleo nominal",
+            "prompt": "¿Cuál es el sustantivo NÚCLEO en el grupo nominal «nuestras tardes tibias y luminosas»?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«tardes»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«nuestras»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es el determinante posesivo."
+              },
+              {
+                "id": "c",
+                "text": "«luminosas»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un adjetivo que describe a las tardes."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! «Tardes» es el núcleo femenino plural que dirige la concordancia.",
+            "socraticMiniHint": "Busca el sustantivo que nombra el momento del día."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 3",
+        "prompt": "Toma el sustantivo «luna» o «bosque» y constrúyele un grupo nominal rico con determinante y dos adjetivos concordados."
+      }
+    },
+    {
+      "id": "st46-4",
+      "order": 4,
+      "title": "El Termómetro Emocional (Adjetivos Sensoriales)",
+      "subtitle": "Descubre cómo un adjetivo sensorial de vista, oído, tacto u olfato cambia por completo el «alma» y la emoción de un verso.",
+      "phase": "Explicar y Práctica guiada",
+      "sessionsRef": "Sesión 4 · A4",
+      "icon": "Feather",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "9.1-sen"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Adjetivos sensoriales (tacto, oído, vista, olfato, gusto) para afinar la emoción poética",
+      "introStory": "¡Enciende el Termómetro Emocional! Un mismo verso puede transmitir calma, alegría o misterio según el adjetivo sensorial que elijas. En la Sesión 4 dejaremos atrás los adjetivos genéricos («bonito», «grande») y despertaremos los cinco sentidos del lector.",
+      "helperPoster": {
+        "title": "Glosario de Adjetivos Sensoriales · Ficha 4",
+        "subtitle": "Apela a un sentido concreto para dar alma al verso:",
+        "items": [
+          {
+            "label": "Vista y luz",
+            "detail": "dorado, plateado, brillante, turquesa, transparente, sombrío."
+          },
+          {
+            "label": "Oído y ritmo",
+            "detail": "susurrante, silencioso, crujiente, retumbante, melodioso."
+          },
+          {
+            "label": "Tacto, olfato y gusto",
+            "detail": "tibio, áspero, aterciopelado, fresco, salado, aromático."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st46-4-c1",
+          "conceptTag": "sustituir-adjetivo-generico-sensorial",
+          "conceptLabel": "Cambiar adjetivos genéricos por adjetivos sensoriales que evoquen sensaciones",
+          "type": "editing-lab",
+          "typeLabel": "Termómetro emocional · Ficha 4",
+          "criterionId": "9.1-sen",
+          "oaId": "OA2",
+          "saberBasico": "D · Adjetivos sensoriales para la descripción poética",
+          "prompt": "Lee este verso apagado con adjetivos genéricos: «Toco una arena bonita bajo un mar grande». ¿Qué versión lo llena de vida usando adjetivos sensoriales?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 4",
+            "title": "Adjetivo genérico vs. sensorial",
+            "body": "«Bonita» y «grande» no hacen sentir ni el calor, ni el sonido, ni el olor del lugar. Cambia el comodín por un adjetivo que se pueda tocar, oír, oler o ver."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Toco una arena súper bonita bajo un mar muy grande y bueno.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue usando solo comodines genéricos que no despiertan ningún sentido."
+            },
+            {
+              "id": "b",
+              "text": "«Toco una arena tibia y aterciopelada frente a un mar salado y susurrante.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Toco una arena normal bajo un mar normal.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Normal» apaga por completo la emoción del verso."
+            },
+            {
+              "id": "d",
+              "text": "«Toco arena y miro mar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Elimina todos los adjetivos y deja el verso seco."
+            }
+          ],
+          "positiveFeedback": "¡Qué cambio de temperatura emocional! «Tibia», «aterciopelada» (tacto), «salado» (olfato/gusto) y «susurrante» (oído) te transportan directo a la playa.",
+          "missionConnection": "Cuando alguien escuche un verso así en la Gala, sentirá la escena con los cinco sentidos.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-4-c1-s1",
+              "stepTitle": "Paso 1 · Probar los cinco sentidos",
+              "question": "¿Cuál de estos adjetivos puedes sentir realmente en las manos o en los oídos?",
+              "clue": "Compara «bonita» con «tibia» y «susurrante».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Tibia» (tacto) y «susurrante» (oído).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Esos son verdaderos adjetivos sensoriales."
+                },
+                {
+                  "id": "b",
+                  "text": "«Bonita» y «normal».",
+                  "isRightDirection": false,
+                  "feedback": "Son adjetivos genéricos: no dicen cómo se siente, suena o huele."
+                }
+              ]
+            },
+            {
+              "id": "st46-4-c1-s2",
+              "stepTitle": "Paso 2 · Elegir el verso sensorial",
+              "question": "¿Qué versión sustituye los comodines por tacto, olfato y oído?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Toco una arena tibia y aterciopelada frente a un mar salado y susurrante.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«Toco arena y miro mar.»",
+                  "isRightDirection": false,
+                  "feedback": "Sin adjetivos sensoriales el verso pierde su riqueza descriptiva."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-4-c1-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Verso sensorial",
+            "prompt": "Enriquece el verso «Cae una lluvia buena sobre el bosque grande» con adjetivos sensoriales:",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Cae una lluvia fresca y melodiosa sobre el bosque húmedo y aromático.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Cae una lluvia chula sobre el bosque muy grande.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Mantiene adjetivos comodín sin sentidos."
+              },
+              {
+                "id": "c",
+                "text": "«Cae agua en los árboles.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No usa ningún adjetivo sensorial."
+              }
+            ],
+            "positiveFeedback": "¡Precioso! Fresca (tacto), melodiosa (oído), húmedo (tacto) y aromático (olfato) dan alma al verso.",
+            "socraticMiniHint": "Elige la frase que despierta tacto, oído y olfato."
+          }
+        },
+        {
+          "id": "st46-4-c2",
+          "conceptTag": "identificar-sentido-adjetivo",
+          "conceptLabel": "Identificar a qué sentido apela un adjetivo sensorial",
+          "type": "classification",
+          "typeLabel": "Mapa de los sentidos · Ficha 4",
+          "criterionId": "9.1-sen",
+          "oaId": "OA2",
+          "saberBasico": "D · Adjetivos sensoriales para la descripción poética",
+          "prompt": "Tu poema describe un paseo por el patio en otoño y quieres activar especialmente el sentido del OÍDO. ¿Qué pareja de adjetivos sensoriales debes elegir del glosario?",
+          "contextCard": {
+            "badge": "Glosario sensorial · Oído",
+            "title": "Escuchar las palabras",
+            "body": "Los adjetivos auditivos hacen que el poema suene en la cabeza del lector incluso antes de recitarlo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«crujientes y susurrantes»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«rojizas y anaranjadas»",
+              "isCorrect": false,
+              "wrongHintBrief": "Esos son adjetivos muy buenos, pero pertenecen a la VISTA (colores), no al oído."
+            },
+            {
+              "id": "c",
+              "text": "«ásperas y húmedas»",
+              "isCorrect": false,
+              "wrongHintBrief": "Esos apelan al sentido del TACTO."
+            },
+            {
+              "id": "d",
+              "text": "«dulces y saladas»",
+              "isCorrect": false,
+              "wrongHintBrief": "Esos apelan al sentido del GUSTO."
+            }
+          ],
+          "positiveFeedback": "¡Oído poético afinado! «Crujientes» (las hojas al pisarlas) y «susurrantes» (las ramas con el viento) llenan de sonido el verso.",
+          "missionConnection": "Elegir adjetivos auditivos también te dará pistas sobre qué sonido ambiental usar luego en tu videopoema.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-4-c2-s1",
+              "stepTitle": "Paso 1 · Relacionar cada pareja con su sentido",
+              "question": "Cuando pisas hojas secas o escuchas el viento suave entre los árboles, ¿qué palabras describen esos sonidos?",
+              "clue": "Crujir y susurrar son verbos de sonido.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«crujientes y susurrantes»",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ambas apelan directamente al oído."
+                },
+                {
+                  "id": "b",
+                  "text": "«rojizas y anaranjadas»",
+                  "isRightDirection": false,
+                  "feedback": "Esos adjetivos describen colores (vista)."
+                }
+              ]
+            },
+            {
+              "id": "st46-4-c2-s2",
+              "stepTitle": "Paso 2 · Confirmar la pareja auditiva",
+              "question": "¿Cuál de las opciones contiene «crujientes y susurrantes»?",
+              "clue": "Es la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La primera opción («crujientes y susurrantes»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«ásperas y húmedas».",
+                  "isRightDirection": false,
+                  "feedback": "Esos dos se sienten con la piel (tacto)."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-4-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Sentido del tacto",
+            "prompt": "¿Qué pareja de adjetivos activa el sentido del TACTO en un verso sobre una bufanda o una manta?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«suave y cálida»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«azul y brillante»",
+                "isCorrect": false,
+                "wrongHintBrief": "Pertenecen a la vista."
+              },
+              {
+                "id": "c",
+                "text": "«ruidosa y aguda»",
+                "isCorrect": false,
+                "wrongHintBrief": "Pertenecen al oído."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Suave y cálida» hacen sentir al instante el abrigo de la bufanda.",
+            "socraticMiniHint": "Piensa qué sientes con las manos o la piel al tocarla."
+          }
+        },
+        {
+          "id": "st46-4-c3",
+          "conceptTag": "adjetivo-cambia-emocion-verso",
+          "conceptLabel": "Comprobar cómo el adjetivo sensorial cambia la emoción de un mismo verso",
+          "type": "case-analysis",
+          "typeLabel": "El alma del verso · Ficha 4",
+          "criterionId": "9.1-sen",
+          "oaId": "OA2",
+          "saberBasico": "D · Adjetivos sensoriales para la descripción poética",
+          "prompt": "Compara: Verso A: «La noche serena y aterciopelada abraza la ciudad». Verso B: «La noche helada y retumbante sacude la ciudad». ¿Qué descubrimos con el Termómetro Emocional?",
+          "contextCard": {
+            "badge": "Sesión 4 · El termómetro emocional",
+            "title": "El poder de dos palabras",
+            "body": "Cambiar únicamente los adjetivos sensoriales puede transformar un poema de paz y refugio en un poema de tormenta e inquietud."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Los dos versos transmiten exactamente la misma emoción porque ambos hablan de la noche.",
+              "isCorrect": false,
+              "wrongHintBrief": "Hablan de la noche, pero las sensaciones y emociones que provocan son opuestas."
+            },
+            {
+              "id": "b",
+              "text": "Los adjetivos sensoriales cambian por completo el alma del verso: el A transmite calma y abrigo («serena», «aterciopelada») y el B transmite tormenta y tensión («helada», «retumbante»).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "El verso B está mal escrito porque un poema solo puede hablar de cosas tranquilas.",
+              "isCorrect": false,
+              "wrongHintBrief": "La poesía puede expresar cualquier emoción: calma, alegría, asombro, fuerza o tormenta."
+            },
+            {
+              "id": "d",
+              "text": "Los adjetivos no influyen en la emoción; solo importa el sustantivo «noche».",
+              "isCorrect": false,
+              "wrongHintBrief": "Precisamente son los adjetivos (y el verbo) los que transforman el clima emocional."
+            }
+          ],
+          "positiveFeedback": "¡Descubrimiento de poeta! Dominar los adjetivos sensoriales te permite ajustar el termómetro emocional de tu poema al grado exacto que quieres provocar.",
+          "missionConnection": "Antes de cerrar tu caligrama, comprueba si tus adjetivos marcan la emoción exacta que quieres compartir.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-4-c3-s1",
+              "stepTitle": "Paso 1 · Sentir cada pareja de adjetivos",
+              "question": "¿Qué sensación te produce «serena y aterciopelada» frente a «helada y retumbante»?",
+              "clue": "Imagina estar en casa oyendo cada una de las dos noches.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La primera da paz y suavidad; la segunda da frío y sonido de tormenta.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Dos adjetivos bastan para cambiar todo el clima emocional."
+                },
+                {
+                  "id": "b",
+                  "text": "Las dos dan exactamente la misma sensación de calma.",
+                  "isRightDirection": false,
+                  "feedback": "«Helada» y «retumbante» evocan frío intenso y truenos, no calma."
+                }
+              ]
+            },
+            {
+              "id": "st46-4-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la conclusión del Termómetro Emocional",
+              "question": "¿Cuál de las opciones resume mejor ese efecto de los adjetivos sensoriales?",
+              "clue": "Revisa la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que explica que cambian el alma del verso entre calma/abrigo y tormenta/tensión.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice que solo importa el sustantivo «noche».",
+                  "isRightDirection": false,
+                  "feedback": "El sustantivo es el mismo, pero los adjetivos transforman por completo la emoción."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-4-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Ajustar la emoción",
+            "prompt": "Si quieres que un verso sobre el viento transmita CALMA y ternura, ¿qué pareja de adjetivos sensoriales encaja mejor?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«viento tibio y susurrante»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«viento furioso y cortante»",
+                "isCorrect": false,
+                "wrongHintBrief": "Transmite fuerza y frío, no calma ni ternura."
+              },
+              {
+                "id": "c",
+                "text": "«viento grande y normal»",
+                "isCorrect": false,
+                "wrongHintBrief": "Son adjetivos genéricos sin matiz emocional."
+              }
+            ],
+            "positiveFeedback": "¡Magnífico! «Tibio y susurrante» acarician al lector con solo leerlos.",
+            "socraticMiniHint": "Busca los adjetivos suaves de tacto y oído."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 4",
+        "prompt": "Piensa qué emoción quieres despertar en tu poema (calma, alegría, asombro, aventura...) y elige dos adjetivos sensoriales que la enciendan."
+      }
+    },
+    {
+      "id": "st46-5",
+      "order": 5,
+      "title": "Arquitectos del Caligrama y Mesa de Sonoridad",
+      "subtitle": "Escribe tu poema completo dentro de una silueta coherente y revísalo en voz alta en la Mesa de «Arquitectos».",
+      "phase": "Elaborar y Revisión",
+      "sessionsRef": "Sesiones 6–7 · A6 y A7",
+      "icon": "ClipboardCheck",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "4.2-cal",
+        "9.1-gn",
+        "5.1-rec"
+      ],
+      "oaIds": [
+        "OA4",
+        "OA1",
+        "OA6"
+      ],
+      "saberBasicoSummary": "Escritura del caligrama y coevaluación «Arquitectos» de sonoridad, concordancia y ortografía",
+      "introStory": "¡Llegó la hora de construir tu obra! En la Sesión 6 damos forma al caligrama con grupos nominales ricos, adjetivos sensoriales y figuras propias; y en la Sesión 7 nos sentamos en la Mesa de «Arquitectos» para leerlo en voz alta y pulir su sonoridad y ortografía cuidando su valor emocional.",
+      "helperPoster": {
+        "title": "Lista de Cotejo «Arquitectos» · Sesiones 6 y 7",
+        "subtitle": "Cuatro pruebas de calidad antes de pasar al Atelier multimodal:",
+        "items": [
+          {
+            "label": "1. Poema + Silueta",
+            "detail": "Ni dibujo sin poema ni poema sin forma: la silueta representa el tema y los versos se leen sin perderse."
+          },
+          {
+            "label": "2. Riqueza poética",
+            "detail": "Incluye grupos nominales bien concordados, adjetivos sensoriales y al menos un símil o metáfora original."
+          },
+          {
+            "label": "3. Prueba de la voz alta",
+            "detail": "No revises solo el dibujo visual: léelo en voz alta para escuchar el ritmo, las pausas y la musicalidad."
+          },
+          {
+            "label": "4. Cuidado emocional y ortográfico",
+            "detail": "Corrige tildes y grafías con respeto hacia el poema personal de tu compañero."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st46-5-c1",
+          "conceptTag": "equilibrio-poema-y-silueta",
+          "conceptLabel": "Evitar «forma sin poema o poema sin forma» al crear el caligrama",
+          "type": "decision",
+          "typeLabel": "Arquitectos del caligrama · A6",
+          "criterionId": "4.2-cal",
+          "oaId": "OA4",
+          "saberBasico": "C · El caligrama: la forma visual como parte del mensaje",
+          "prompt": "En la Sesión 6 vas a construir tu caligrama sobre un árbol. ¿Qué proceso de creación evita el riesgo de «forma sin poema o poema sin forma»?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 6",
+            "title": "Primero nacen los versos, luego toman silueta",
+            "body": "Si empiezas dibujando con rotulador sin tener el poema escrito, acabarás metiendo palabras sueltas para rellenar huecos. Escribir primero el poema y trazar la silueta suave a lápiz garantiza calidad."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Dibujar primero un árbol enorme con rotuladores oscuros y luego rellenar los huecos escribiendo «hoja, hoja, hoja, tronco».",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es «forma sin poema»: repetir palabras sueltas no crea un poema con imágenes ni figuras."
+            },
+            {
+              "id": "b",
+              "text": "Escribir primero el borrador del poema con grupos nominales ricos, adjetivos sensoriales y una metáfora; después trazar a lápiz suave la silueta del árbol, distribuir los versos por copa y tronco y borrar el lápiz.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Escribir el poema en líneas rectas normales sin ninguna silueta porque dibujar cuesta trabajo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es «poema sin forma»: falta el reto del caligrama."
+            },
+            {
+              "id": "d",
+              "text": "Escribir los versos en cualquier dirección cruzándolos encima unos de otros para que parezca un laberinto ilegible.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si los versos se cruzan de forma ilegible, el lector no podrá disfrutar tu poema."
+            }
+          ],
+          "positiveFeedback": "¡Método de arquitecto poético! Escribir primero el poema y pasarlo luego sobre un boceto suave a lápiz logra versos bellos y una silueta impecable.",
+          "missionConnection": "Además, borrar el lápiz al final hace que sean solo tus palabras las que dibujen el árbol como por arte de magia.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-5-c1-s1",
+              "stepTitle": "Paso 1 · Elegir qué va primero",
+              "question": "¿Por qué conviene escribir el borrador del poema ANTES de pasarlo a la silueta definitiva?",
+              "clue": "Piensa si es más fácil ajustar un buen poema a un lápiz suave o inventar versos metidos con calzador.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque así cuidamos primero las figuras, la concordancia y los sentidos, y luego colocamos los versos sobre la silueta a lápiz.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así ni el poema ni la silueta salen perjudicados."
+                },
+                {
+                  "id": "b",
+                  "text": "Da igual, basta con repetir la palabra «hoja» muchas veces dentro del dibujo.",
+                  "isRightDirection": false,
+                  "feedback": "Repetir una sola palabra no es un poema rico ni cumple la rúbrica."
+                }
+              ]
+            },
+            {
+              "id": "st46-5-c1-s2",
+              "stepTitle": "Paso 2 · Elegir el proceso completo",
+              "question": "¿Qué opción combina borrador poético rico + silueta suave a lápiz + borrado final?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que redacta primero el poema, traza el árbol a lápiz suave y luego borra la guía.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que cruza los versos unos encima de otros.",
+                  "isRightDirection": false,
+                  "feedback": "Cruzar versos impide leer el poema con claridad."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-5-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Plan del caligrama",
+            "prompt": "Ya tienes escrito un poema precioso sobre una ola. ¿Cuál es el siguiente paso más inteligente para pasarlo a caligrama?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Trazar suavemente a lápiz las curvas de la ola en la plantilla, colocar cada verso siguiendo el movimiento y borrar el lápiz al terminar.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Pintar primero toda la hoja con tempera azul oscura y luego escribir encima con lápiz gris.",
+                "isCorrect": false,
+                "wrongHintBrief": "No se leerían los versos sobre el fondo oscuro."
+              },
+              {
+                "id": "c",
+                "text": "Copiar el poema en forma de cuadrado normal sin curvas.",
+                "isCorrect": false,
+                "wrongHintBrief": "No aprovecharía la silueta de ola."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! El trazo suave a lápiz te da precisión y limpieza.",
+            "socraticMiniHint": "Busca la opción del boceto suave a lápiz que luego se borra."
+          }
+        },
+        {
+          "id": "st46-5-c2",
+          "conceptTag": "mesa-arquitectos-revision-integral",
+          "conceptLabel": "Coevaluar en la Mesa de «Arquitectos» revisando concordancia, ortografía y sonoridad",
+          "type": "case-analysis",
+          "typeLabel": "Mesa de Arquitectos · A7",
+          "criterionId": "9.1-gn",
+          "oaId": "OA1",
+          "saberBasico": "D · Grupos nominales ricos (núcleo + adjetivos) con concordancia",
+          "prompt": "En la Mesa de «Arquitectos» (Sesión 7) revisas el caligrama de una compañera. La silueta de cometa es preciosa, pero al leerlo en voz alta notas dos cosas: dice «estrellas luminoso» (falta concordancia) y «buela» con b. ¿Cómo le das la devolución?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 7",
+            "title": "No revises solo el dibujo visual",
+            "body": "La Mesa de «Arquitectos» cuida el valor emocional del poema y, leyendo en voz alta, ayuda a pulir concordancia, sonoridad y ortografía."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«¡Qué dibujo de cometa tan chulo! No hace falta leerlo, ya está perfecto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Revisa solo la forma visual y deja pasar un error de concordancia y una falta de ortografía."
+            },
+            {
+              "id": "b",
+              "text": "«Tu metáfora del cometa y la silueta me han emocionado mucho; al leerlo en voz alta hemos visto dos pequeños ajustes: cambiar «estrellas luminoso» por «estrellas luminosas» y escribir «vuela» con v para que quede impecable.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Tienes faltas, tacha todo el caligrama y empieza otro poema diferente.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Daña el valor emocional de su creación personal cuando solo hacían falta dos ajustes concretos."
+            },
+            {
+              "id": "d",
+              "text": "Cambiarle el poema entero por uno que hayas inventado tú sin preguntarle.",
+              "isCorrect": false,
+              "wrongHintBrief": "La autora del poema es ella; el «Arquitecto» sugiere mejoras respetando su voz."
+            }
+          ],
+          "positiveFeedback": "¡Devolución cuidadosa y precisa! Proteges la emoción de su poema, lees en voz alta y señalas dos mejoras claras de concordancia y ortografía.",
+          "missionConnection": "Así es como la Mesa de «Arquitectos» convierte cada borrador en una joya lista para la antología.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-5-c2-s1",
+              "stepTitle": "Paso 1 · Equilibrar cuidado emocional y revisión real",
+              "question": "Cuando revisamos el poema personal de un compañero, ¿qué debemos cuidar a la vez?",
+              "clue": "Piensa en valorar la emoción del poema sin dejar de señalar concordancia y ortografía.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Reconocer lo que emociona del poema y proponer con cariño los ajustes exactos de concordancia y ortografía.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Cuidar el corazón del poema y pulir la lengua van juntos."
+                },
+                {
+                  "id": "b",
+                  "text": "Mirar solo el dibujo para no molestar leyendo los versos.",
+                  "isRightDirection": false,
+                  "feedback": "Dejar errores en la antología publicada no ayuda al compañero."
+                }
+              ]
+            },
+            {
+              "id": "st46-5-c2-s2",
+              "stepTitle": "Paso 2 · Elegir la crítica de «Arquitecto»",
+              "question": "¿Qué devolución valora la metáfora y la silueta y señala «estrellas luminosas» y «vuela» con v?",
+              "clue": "Mira la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que valora su metáfora y propone esos dos ajustes concretos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que le manda tachar todo el poema.",
+                  "isRightDirection": false,
+                  "feedback": "Nunca tiramos un poema valioso por dos pequeños retoques."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-5-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Revisar con cuidado",
+            "prompt": "Al leer en voz alta el caligrama de tu pareja ves «las olas tranquilo» y «brisa suabe». ¿Qué sugerencia de «Arquitecto» es la mejor?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Me encanta el ritmo de tu ola; solo te sugiero cambiar «tranquilo» por «tranquilas» (concordancia con «olas») y «suabe» por «suave» con v.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«El dibujo está bonito, no hace falta cambiar nada.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Deja sin corregir un error de concordancia y una falta de ortografía."
+              },
+              {
+                "id": "c",
+                "text": "«Está mal, bórralo y haz un poema sobre perros.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No respeta el tema ni la sensibilidad del autor."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Respetuoso, concreto y centrado en mejorar el poema.",
+            "socraticMiniHint": "Busca la devolución amable que corrige «tranquilas» y «suave»."
+          }
+        },
+        {
+          "id": "st46-5-c3",
+          "conceptTag": "pulir-sonoridad-voz-alta",
+          "conceptLabel": "Leer el poema en voz alta para pulir su sonoridad, ritmo y pausas",
+          "type": "editing-lab",
+          "typeLabel": "Prueba de sonoridad · A7",
+          "criterionId": "5.1-rec",
+          "oaId": "OA6",
+          "saberBasico": "B · Recitado con prosodia y emoción ante el público",
+          "prompt": "Lees en voz alta este borrador y notas que tropieza y repite palabras duras: «La ola alta salta alta y la ola hace ruido alto en la playa». ¿Qué versión suena mucho más musical y rítmica al recitarla?",
+          "contextCard": {
+            "badge": "Sesión 7 · Sonoridad poética",
+            "title": "El oído es el mejor corrector de poesía",
+            "body": "Leer en voz alta revela enseguida repeticiones pesadas o versos que te dejan sin aire. Ajustar el ritmo y las pausas hace que el poema cante."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«La ola alta salta alta alta y hace mucho ruido alto alto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Añadir aún más repeticiones de «alta/alto» empeora la sonoridad."
+            },
+            {
+              "id": "b",
+              "text": "«Sube la ola espumosa, / canta sobre la orilla / y susurra en la arena tibia.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«La ola del mar es agua salada que se mueve de un lado para otro todos los días.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Suena a definición de enciclopedia, no a verso con ritmo ni sonoridad poética."
+            },
+            {
+              "id": "d",
+              "text": "«Ola, playa, agua, ruido, fin.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una lista telegráfica sin musicalidad ni emoción."
+            }
+          ],
+          "positiveFeedback": "¡Qué musicalidad! Al leerlo en voz alta se notan las pausas suaves, el ritmo ascendente y descendente y los sonidos suaves de «espumosa» y «susurra».",
+          "missionConnection": "Un poema con buena sonoridad es un placer de recitar en la Gala y de grabar en tu videopoema.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-5-c3-s1",
+              "stepTitle": "Paso 1 · Escuchar el tropiezo del borrador original",
+              "question": "¿Por qué tropieza al recitar «La ola alta salta alta y la ola hace ruido alto»?",
+              "clue": "Fíjate cuántas veces se repiten «ola» y «alta/alto» sin pausas suaves.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Repite sin necesidad «alta/alto» y «ola» y le faltan pausas musicales y adjetivos sensoriales.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Pulir esas repeticiones hace que el verso fluya solo."
+                },
+                {
+                  "id": "b",
+                  "text": "No tropieza; repetir «alta» tres veces es la mejor solución.",
+                  "isRightDirection": false,
+                  "feedback": "Repetir sin intención musical cansa el oído al recitar."
+                }
+              ]
+            },
+            {
+              "id": "st46-5-c3-s2",
+              "stepTitle": "Paso 2 · Elegir los versos más musicales",
+              "question": "¿Cuál de las versiones crea pausas claras, ritmo suave e imágenes sensoriales?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Sube la ola espumosa, / canta sobre la orilla / y susurra en la arena tibia.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Precioso! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«La ola del mar es agua salada que se mueve...»",
+                  "isRightDirection": false,
+                  "feedback": "Eso suena a texto informativo, no a poesía."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-5-c3-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Mejorar sonoridad",
+            "prompt": "Mejora la sonoridad del verso «El viento fuerte mueve las hojas y el viento suena fuerte»:",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Despierta el viento travieso / y hace bailar las hojas doradas.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«El viento fuerte mueve fuerte las hojas muy fuertes.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Repite «fuerte» tres veces sin musicalidad."
+              },
+              {
+                "id": "c",
+                "text": "«Viento, hojas, árbol.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es solo una lista de palabras sueltas."
+              }
+            ],
+            "positiveFeedback": "¡Qué buen oído! Esos dos versos fluyen con naturalidad y ritmo.",
+            "socraticMiniHint": "Elige la versión que evita repetir «fuerte» y crea ritmo e imagen viva."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 5",
+        "prompt": "Lee siempre tu poema en voz alta al menos dos veces antes de darlo por terminado: tu oído descubrirá cómo hacerlo sonar aún más bello."
+      }
+    },
+    {
+      "id": "st46-6",
+      "order": 6,
+      "title": "Atelier Multimodal y Gala de Versos Viajeros",
+      "subtitle": "Integra texto, voz, sonido y color en un videopoema coherente y prepárate para recitar con prosodia y emoción.",
+      "phase": "Producción multimodal y Gala",
+      "sessionsRef": "Sesiones 5, 8–10 · A5, A8, A9 y A10",
+      "icon": "Video",
+      "accentColor": "sky",
+      "criterionIds": [
+        "5.1-vid",
+        "5.1-rec"
+      ],
+      "oaIds": [
+        "OA5",
+        "OA6"
+      ],
+      "saberBasicoSummary": "Videopoema coherente (texto, voz, sonido, color) y recitado con prosodia y emoción",
+      "introStory": "¡Entramos en el Atelier multimodal! Aquí tu caligrama cobra vida y se convierte en un videopoema que viajará con QR hasta las familias. Descubriremos cómo elegir música y color con intención, cómo cuidar que la voz sea siempre protagonista y cómo disfrutar recitando en la Gala de Versos Viajeros.",
+      "helperPoster": {
+        "title": "Reglas del Atelier y la Gala · Sesiones 5, 8 y 9",
+        "subtitle": "Para que tu videopoema y tu recitado emocionen de verdad:",
+        "items": [
+          {
+            "label": "Sonido y color con sentido",
+            "detail": "No es «leer con cualquier música»: elige una paleta de colores y un sonido suave que acompañen la emoción del poema."
+          },
+          {
+            "label": "Texto y voz son el centro",
+            "detail": "Nunca dejes que la música alta o efectos rápidos tapen tu voz ni impidan leer el caligrama."
+          },
+          {
+            "label": "Recitar con emoción",
+            "detail": "Haz pausas entre versos, respira con calma y recuerda: si tienes nervios puedes recitar en pareja; valoramos la emoción, no la perfección."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st46-6-c1",
+          "conceptTag": "coherencia-color-sonido-videopoema",
+          "conceptLabel": "Elegir color y sonido coherentes con el sentido emocional del videopoema",
+          "type": "decision",
+          "typeLabel": "Anatomía del videopoema · A5",
+          "criterionId": "5.1-vid",
+          "oaId": "OA5",
+          "saberBasico": "B · Producción multimodal: el videopoema (texto, voz, sonido, color)",
+          "prompt": "Vas a transformar tu caligrama sobre «la noche serena y el cometa silencioso» en un videopoema. ¿Qué combinación de color y sonido refuerza de verdad el sentido del poema?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 5",
+            "title": "Un videopoema no es «leer con cualquier música»",
+            "body": "El color y el sonido funcionan como los adjetivos visuales y auditivos del poema: deben sumar a la misma emoción, nunca contradecirla."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Fondo rojo neón parpadeante y música electrónica a todo volumen con bocinas.",
+              "isCorrect": false,
+              "wrongHintBrief": "El rojo parpadeante y las bocinas contradicen la serenidad y el silencio del poema nocturno."
+            },
+            {
+              "id": "b",
+              "text": "Fondo azul noche profundo con letras claras luminosas, transición pausada siguiendo el trazo del cometa y una melodía suave de piano muy bajita bajo la voz.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Poner una canción con letra cantada muy fuerte encima de mi recitado para rellenar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Dos voces cantando y recitando a la vez se pisan y no dejan entender el poema."
+            },
+            {
+              "id": "d",
+              "text": "Dejar la pantalla totalmente negra sin mostrar nunca el caligrama.",
+              "isCorrect": false,
+              "wrongHintBrief": "Desperdicia la belleza visual del caligrama."
+            }
+          ],
+          "positiveFeedback": "¡Dirección artística de diez! Azul noche, letras claras, ritmo pausado y piano suave hacen que imagen, color, sonido y verso respiren juntos.",
+          "missionConnection": "Esta coherencia multimodal es la clave del Nivel 4 en Videopoema y recitado.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-6-c1-s1",
+              "stepTitle": "Paso 1 · Alinear emoción con color y música",
+              "question": "Si tu poema habla de «noche serena y cometa silencioso», ¿qué paleta y qué volumen musical le acompañan mejor?",
+              "clue": "Piensa en colores nocturnos tranquilos y música instrumental suave que no tape la voz.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Azul noche con letras luminosas y música instrumental muy suave de fondo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así el color y el sonido refuerzan la emoción del poema."
+                },
+                {
+                  "id": "b",
+                  "text": "Música con letra cantada muy fuerte o bocinas.",
+                  "isRightDirection": false,
+                  "feedback": "Eso choca con la calma nocturna y tapa las palabras del poema."
+                }
+              ]
+            },
+            {
+              "id": "st46-6-c1-s2",
+              "stepTitle": "Paso 2 · Elegir el montaje coherente",
+              "question": "¿Cuál de las opciones describe ese montaje sereno y luminoso?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Fondo azul noche con letras claras, transición pausada y piano suave.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "Fondo rojo neón parpadeante.",
+                  "isRightDirection": false,
+                  "feedback": "Eso rompe el ambiente sereno y dificulta leer el texto."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-6-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Sonido y color",
+            "prompt": "Para un videopoema sobre un árbol en otoño con hojas doradas, ¿qué elección multimodal encaja mejor?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Tonos ocres y verdes cálidos, buena legibilidad del caligrama y suave sonido de brisa entre hojas debajo de la voz.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Sonido de sirenas de tráfico muy alto y letras amarillas casi invisibles sobre fondo blanco.",
+                "isCorrect": false,
+                "wrongHintBrief": "El ruido urbano contradice el poema y el contraste amarillo sobre blanco no se lee."
+              },
+              {
+                "id": "c",
+                "text": "Poner quince pegatinas girando sobre el poema.",
+                "isCorrect": false,
+                "wrongHintBrief": "Las pegatinas distraen y tapan los versos."
+              }
+            ],
+            "positiveFeedback": "¡Precioso! Colores cálidos, contraste limpio y brisa suave crean una atmósfera otoñal perfecta.",
+            "socraticMiniHint": "Elige la opción con tonos otoñales legibles y sonido suave de brisa."
+          }
+        },
+        {
+          "id": "st46-6-c2",
+          "conceptTag": "texto-y-voz-en-el-centro",
+          "conceptLabel": "Evitar que los efectos o la música tapen el poema y la voz en el montaje",
+          "type": "case-analysis",
+          "typeLabel": "Atelier multimodal · A8",
+          "criterionId": "5.1-vid",
+          "oaId": "OA5",
+          "saberBasico": "B · Producción multimodal: el videopoema (texto, voz, sonido, color)",
+          "prompt": "Al probar tu videopoema con auriculares en el Atelier (Sesión 8), notas dos fallos: la música de fondo está más alta que tu voz y el texto pasa tan rápido que no da tiempo a leer el caligrama. ¿Cómo lo arreglas?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 8",
+            "title": "El texto y la voz son el centro",
+            "body": "En un videopoema la tecnología está al servicio de tus versos: si la música tapa tu voz o el texto corre demasiado, el espectador se pierde el poema."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Dejarlo así porque lo importante es que tenga muchos efectos y música animada.",
+              "isCorrect": false,
+              "wrongHintBrief": "Los efectos que tapan el poema estropean el sentido de todo el trabajo."
+            },
+            {
+              "id": "b",
+              "text": "Bajar el volumen de la música de fondo para que tu voz se oiga nítida y dar más segundos en pantalla a cada verso del caligrama para que se vea y se lea con calma.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Quitar la voz y borrar el poema para dejar solo la música con fotos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin voz ni poema deja de ser un videopoema."
+            },
+            {
+              "id": "d",
+              "text": "Subir todavía más el volumen de la música y añadir fuegos artificiales girando.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso taparía aún más tu voz y el caligrama."
+            }
+          ],
+          "positiveFeedback": "¡Edición profesional! Bajar la música de fondo y dar aire visual al caligrama devuelven el protagonismo absoluto a tus palabras y a tu voz.",
+          "missionConnection": "Probar siempre tu videopoema con auriculares antes de generar el QR garantiza una obra impecable.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-6-c2-s1",
+              "stepTitle": "Paso 1 · Recordar qué es lo más importante del videopoema",
+              "question": "Entre los efectos especiales, la música y tus versos recitados, ¿qué debe ocupar siempre el centro del videopoema?",
+              "clue": "Recuerda la regla del cartel de la estación.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "El texto del caligrama y la voz que lo recita; la música y los efectos solo acompañan.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Por eso debemos bajar la música y dar tiempo suficiente para leer."
+                },
+                {
+                  "id": "b",
+                  "text": "Los efectos rápidos y la música al máximo volumen.",
+                  "isRightDirection": false,
+                  "feedback": "Cuando la música tapa la voz, el poema se pierde."
+                }
+              ]
+            },
+            {
+              "id": "st46-6-c2-s2",
+              "stepTitle": "Paso 2 · Elegir el ajuste de edición",
+              "question": "¿Cuál de las opciones soluciona a la vez el volumen de la música y la velocidad del texto?",
+              "clue": "Mira la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Bajar la música de fondo y dar más segundos en pantalla a cada verso del caligrama.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "Quitar la voz y dejar solo la música.",
+                  "isRightDirection": false,
+                  "feedback": "Sin el poema ni la locución perderíamos el alma del videopoema."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-6-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Equilibrio audiovisual",
+            "prompt": "¿Cuál es la mejor pista para saber si el equilibrio de audio y texto de tu videopoema está bien ajustado?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Un compañero puede entender cada palabra recitada sin esfuerzo y leer el caligrama completo con calma.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "La música suena tan fuerte que hace vibrar la mesa.",
+                "isCorrect": false,
+                "wrongHintBrief": "Si la música domina tanto, tapa la voz poética."
+              },
+              {
+                "id": "c",
+                "text": "Las imágenes cambian cada medio segundo para que nadie pueda leer.",
+                "isCorrect": false,
+                "wrongHintBrief": "El caligrama necesita tiempo para contemplarse y leerse."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Si el espectador entiende cada verso y disfruta la silueta con calma, el montaje es perfecto.",
+            "socraticMiniHint": "Piensa en la experiencia real del espectador que escucha y lee tu obra."
+          }
+        },
+        {
+          "id": "st46-6-c3",
+          "conceptTag": "recitado-prosodia-emocion-gala",
+          "conceptLabel": "Recitar con prosodia, pausas y emoción superando la vergüenza en la Gala",
+          "type": "decision",
+          "typeLabel": "Gala de versos viajeros · A9",
+          "criterionId": "5.1-rec",
+          "oaId": "OA6",
+          "saberBasico": "B · Recitado con prosodia y emoción ante el público",
+          "prompt": "Llega la Gala de Versos Viajeros (Sesión 9). Sientes un poco de vergüenza al salir a recitar tu poema delante de toda la clase. ¿Qué decisión encaja mejor con la guía y la Pausa Emocional?",
+          "contextCard": {
+            "badge": "Pausa emocional · Sesión 9",
+            "title": "Se valora la emoción, no la perfección",
+            "body": "Tener nervios al compartir algo personal es totalmente normal. Respirar hondo, hacer pausas suaves o apoyarte recitando en pareja te ayuda a emocionar al público."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Recitar todo lo más rápido posible sin respirar mirando al suelo para acabar en cinco segundos.",
+              "isCorrect": false,
+              "wrongHintBrief": "La prisa impide sentir los versos y hace que el público no disfrute tu trabajo."
+            },
+            {
+              "id": "b",
+              "text": "Respirar hondo, apoyarme si lo necesito recitando a dos voces con una pareja, respetar las pausas de cada verso y compartir mi poema con calma y emoción.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Reírme de mi propio poema diciendo «qué tontería he escrito» para disimular los nervios.",
+              "isCorrect": false,
+              "wrongHintBrief": "Tu creación tiene valor emocional; cuídala con el mismo respeto con el que escuchas a los demás."
+            },
+            {
+              "id": "d",
+              "text": "Esconder mi caligrama en la mochila y no compartirlo en la antología QR.",
+              "isCorrect": false,
+              "wrongHintBrief": "Tu voz merece viajar en la antología; existen apoyos DUA (recitado en pareja o grabación previa) para sentirte seguro."
+            }
+          ],
+          "positiveFeedback": "¡Valentía poética de diez! Respirar, respetar las pausas y apoyarse en el grupo cuando hace falta convierte la Gala en un momento inolvidable.",
+          "missionConnection": "¡Estación 6 superada! Ya tienes desbloqueado el Atelier del Caligrama y Videopoema para cerrar el segundo trimestre.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st46-6-c3-s1",
+              "stepTitle": "Paso 1 · Recordar los apoyos de la Gala",
+              "question": "Si sientes nervios antes de recitar un poema personal, ¿qué nos recuerda la guía de la Sesión 9?",
+              "clue": "Se valora la emoción, no la perfección, y existe una opción cooperativa.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Que podemos respirar, usar pausas suaves e incluso recitar en pareja, porque lo que importa es la emoción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La Gala es un espacio seguro para compartir belleza."
+                },
+                {
+                  "id": "b",
+                  "text": "Que hay que recitar súper rápido para terminar cuanto antes.",
+                  "isRightDirection": false,
+                  "feedback": "Recitar con prisa apaga la musicalidad y la emoción de los versos."
+                }
+              ]
+            },
+            {
+              "id": "st46-6-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la actitud de la Gala",
+              "question": "¿Cuál de las opciones aplica la calma, las pausas y el apoyo en pareja?",
+              "clue": "Revisa la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Respirar hondo, apoyarme recitando en pareja si lo necesito y cuidar las pausas con emoción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "Decir que el poema es una tontería para disimular nervios.",
+                  "isRightDirection": false,
+                  "feedback": "Valora y respeta tu propia creación igual que la de tus compañeros."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st46-6-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Escuchar en la Gala",
+            "prompt": "Cuando un compañero sale a recitar su poema en la Gala de Versos Viajeros y se nota que está emocionado, ¿qué actitud demuestra respeto por la creación ajena?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Escuchar en silencio atento, aplaudir con cariño al terminar y compartir en el cierre un verso suyo que me haya emocionado.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Hacer bromas en voz baja con el compañero de al lado mientras recita.",
+                "isCorrect": false,
+                "wrongHintBrief": "Rompe el clima seguro y respetuoso de la Gala."
+              },
+              {
+                "id": "c",
+                "text": "Interrumpirle a mitad del poema para preguntarle qué color usó.",
+                "isCorrect": false,
+                "wrongHintBrief": "Nunca se interrumpe un recitado poético."
+              }
+            ],
+            "positiveFeedback": "¡Maravilloso! Decir al final un verso que te haya emocionado hace que toda la clase crezca unida.",
+            "socraticMiniHint": "Elige la respuesta que combina silencio atento, aplauso y destacar un verso emocionante."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 6",
+        "prompt": "¡Enhorabuena! Has superado las 6 estaciones de «Versos que viajan». Entra al Atelier del Caligrama y Videopoema para crear tu obra final."
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Atelier del Caligrama y Videopoema",
+    "subtitle": "Diseña tu poema visual y hazlo viajar con voz, sonido y color en la Antología QR",
+    "intro": "Elige tu formato multimodal (DUA) y la silueta de tu caligrama. Toma las 5 decisiones clave alineadas con la rúbrica de la SA6 y contempla en directo cómo nace tu obra antes del cierre del segundo trimestre (Sesión 10).",
+    "formats": [
+      {
+        "id": "videopoema-qr",
+        "title": "Videopoema Completo con QR",
+        "subtitle": "Caligrama animado con locución expresiva, paleta cromática y música suave",
+        "icon": "Video",
+        "strengths": "Ideal para la Antología digital del aula: integra texto, silueta, color, voz y sonido ambiental en armonía."
+      },
+      {
+        "id": "audiocaligrama-qr",
+        "title": "Caligrama Impreso + Audiopoema (DUA)",
+        "subtitle": "Lámina artística en papel con código QR que reproduce tu recitado con sonido",
+        "icon": "Mic",
+        "strengths": "Opción DUA perfecta si disfrutas dibujando a mano el caligrama y grabando tu voz pausada con auriculares."
+      },
+      {
+        "id": "lamina-recitado",
+        "title": "Lámina Poética + Recitado en Directo",
+        "subtitle": "Caligrama maquetado para el mural del aula y recitado en solitario o pareja",
+        "icon": "BookOpen",
+        "strengths": "Ideal para la Gala de Versos Viajeros: combina la fuerza visual del papel con la emoción del recitado en vivo."
+      }
+    ],
+    "topics": [
+      {
+        "id": "ola-mar",
+        "title": "Caligrama en forma de ola: «El secreto de la marea»",
+        "globalHook": "La naturaleza viva y el ritmo del océano",
+        "personalHook": "El sonido y el tacto de la orilla al atardecer",
+        "badge": "Silueta · Ola de mar",
+        "emoji": "🌊"
+      },
+      {
+        "id": "arbol-otono",
+        "title": "Caligrama en forma de árbol: «Latido de las hojas»",
+        "globalHook": "Los ciclos de las estaciones y el cuidado de los árboles",
+        "personalHook": "Las hojas doradas del parque o del patio escolar",
+        "badge": "Silueta · Árbol vivo",
+        "emoji": "🌳"
+      },
+      {
+        "id": "estrella-noche",
+        "title": "Caligrama en forma de cometa: «Viaje por el cielo nocturno»",
+        "globalHook": "El asombro ante el universo y los sueños",
+        "personalHook": "Mirar las estrellas desde la ventana antes de dormir",
+        "badge": "Silueta · Cometa nocturno",
+        "emoji": "✨"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim46-1",
+        "order": 1,
+        "title": "1 · Grupo nominal rico y concordancia",
+        "instruction": "Construye los grupos nominales base de tu poema (Ficha 3): elige expresiones ricas y variadas respetando siempre el género y el número del núcleo.",
+        "rubricDimensionId": "rub-gn",
+        "criterionId": "9.1-gn",
+        "tip": "Comprueba en voz alta cada sustantivo núcleo con su determinante y sus adjetivos para que nada chirríe.",
+        "options": [
+          {
+            "id": "s46-1-a",
+            "label": "Usar grupos nominales pobres y con fallos de concordancia.",
+            "previewText": "La agua bonito / unas hojas dorado / el noche silenciosa.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): grupos nominales pobres y con errores claros de concordancia."
+          },
+          {
+            "id": "s46-1-b",
+            "label": "Escribir grupos nominales simples donde alguna concordancia todavía falla.",
+            "previewText": "El viento suave / las estrellas luminoso / un árbol grande.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): grupos nominales sencillos y todavía se escapa un fallo de concordancia («estrellas luminoso»)."
+          },
+          {
+            "id": "s46-1-c",
+            "label": "Construir grupos nominales expresivos, variados y siempre bien concordados en género y número.",
+            "previewText": "«Aquellas ondas saladas y espumosas», «estas hojas doradas y crujientes», «una chispa silenciosa y viajera»: cada sustantivo núcleo brilla acompañado de determinantes y adjetivos en concordancia perfecta.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): grupos nominales expresivos, variados y siempre bien concordados."
+          },
+          {
+            "id": "s46-1-d",
+            "label": "Construir grupos nominales ricos con concordancia correcta.",
+            "previewText": "«Las olas frescas y tranquilas», «las hojas doradas», «el cielo nocturno»: buena riqueza nominal y concordancia cuidada.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): grupos nominales ricos y bien concordados; añadir más variedad de determinantes y parejas de adjetivos te eleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim46-2",
+        "order": 2,
+        "title": "2 · Adjetivación sensorial (El termómetro emocional)",
+        "instruction": "Afina los versos con adjetivos sensoriales de vista, oído, tacto u olfato (Ficha 4) para despertar la emoción exacta de tu poema.",
+        "rubricDimensionId": "rub-sen",
+        "criterionId": "9.1-sen",
+        "tip": "Huye de «bonito», «grande» o «chulo»: cada adjetivo debe apelar a un sentido concreto.",
+        "options": [
+          {
+            "id": "s46-2-a",
+            "label": "Dejar adjetivos comodín o sin ninguna referencia a los sentidos.",
+            "previewText": "Un paisaje muy chulo y bonito que está súper bien y es grande.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): adjetivos comodín que no evocan ninguna sensación."
+          },
+          {
+            "id": "s46-2-b",
+            "label": "Incluir algún adjetivo sensorial suelto mezclado con otros genéricos.",
+            "previewText": "Una brisa fresca pasa por un lugar bonito y muy guay.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): aparece un adjetivo sensorial («fresca»), pero todavía convive con comodines."
+          },
+          {
+            "id": "s46-2-c",
+            "label": "Elegir adjetivos sensoriales precisos (tacto, oído, vista, olfato) que dan alma, temperatura y emoción al verso.",
+            "previewText": "«La brisa tibia y salada susurra sobre la arena aterciopelada mientras el cielo dorado y silencioso respira despacio.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): adjetivos sensoriales precisos que dan alma, temperatura y profunda emoción al verso."
+          },
+          {
+            "id": "s46-2-d",
+            "label": "Usar adjetivos sensoriales claros que evocan sensaciones de vista y tacto.",
+            "previewText": "«El aire fresco y luminoso acaricia las hojas verdes bajo la tarde tranquila.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): usas adjetivos sensoriales que evocan sensaciones; sumar oído u olfato con matiz más personal te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim46-3",
+        "order": 3,
+        "title": "3 · Símiles y metáforas originales",
+        "instruction": "Incorpora tus figuras literarias (Ficha 2): crea un símil («como») y una metáfora directa propios huyendo de los tópicos repetidos.",
+        "rubricDimensionId": "rub-fig",
+        "criterionId": "8.2-fig",
+        "tip": "Evita comparaciones gastadas («blanco como la nieve»): observa con tu propia mirada y sorprende al lector.",
+        "options": [
+          {
+            "id": "s46-3-a",
+            "label": "Escribir solo frases literales o usar un tópico gastado («blanco como la nieve»).",
+            "previewText": "El cielo es azul como el cielo y la espuma es blanca como la nieve.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): comparaciones tópicas o lenguaje literal sin intención estética original."
+          },
+          {
+            "id": "s46-3-b",
+            "label": "Añadir un símil sencillo pero poco sorprendente.",
+            "previewText": "Las estrellas brillan como muchas luces pequeñas en el cielo.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): aparece un símil comprensible, pero todavía es poco original."
+          },
+          {
+            "id": "s46-3-c",
+            "label": "Crear imágenes originales y sorprendentes combinando un símil fresco y una metáfora directa que enriquecen todo el poema.",
+            "previewText": "«Se abre como un encaje salado que borda la orilla (símil) / y el cielo es un terciopelo azul donde viajan faroles despiertos (metáfora).»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): imágenes originales y sorprendentes que enriquecen y dan magia propia al poema."
+          },
+          {
+            "id": "s46-3-d",
+            "label": "Incluir un símil y una metáfora propios con intención estética clara.",
+            "previewText": "«Las hojas vuelan como pequeños barcos dorados; el árbol es el guardián tranquilo del patio.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): creas símiles y metáforas propios con intención estética; afinar una imagen aún más inesperada te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim46-4",
+        "order": 4,
+        "title": "4 · Caligrama: forma visual y sentido",
+        "instruction": "Da forma a tu poema (Sesión 6) y pásalo por la Mesa de «Arquitectos» (Sesión 7): decide cómo se integran tus versos dentro de la silueta.",
+        "rubricDimensionId": "rub-cal",
+        "criterionId": "4.2-cal",
+        "tip": "Recuerda: la silueta debe representar el tema del poema, potenciar el ritmo de lectura y mantenerse siempre legible.",
+        "options": [
+          {
+            "id": "s46-4-a",
+            "label": "Colocar el poema dentro de una silueta sin relación con el tema o hacer solo un dibujo con palabras sueltas.",
+            "previewText": "[Sin relación forma-texto]: Silueta elegida al azar que contradice el tema y dificulta leer los versos.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): la forma no se relaciona con el texto ni potencia el mensaje del poema.",
+            "imageSvgId": "poem-mismatch",
+            "attribution": "Alerta del Taller Poético: ajusta la silueta para que represente y potencie tus versos"
+          },
+          {
+            "id": "s46-4-b",
+            "label": "Dibujar un contorno débil relacionado con el tema, pero dejar casi todo el poema en bloque recto aparte.",
+            "previewText": "[Relación débil]: Pequeño dibujo al margen con el poema escrito aparte en líneas rectas tradicionales.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): forma y texto se relacionan débilmente; integra los versos en la propia silueta.",
+            "imageSvgId": "poem-tree",
+            "attribution": "Boceto inicial · Conviene que sean las propias palabras las que tracen la silueta"
+          },
+          {
+            "id": "s46-4-c",
+            "label": "Integrar creativamente versos y silueta sobre guía a lápiz borrada al final, revisada en voz alta en la Mesa de «Arquitectos» (sonoridad, concordancia y ortografía).",
+            "previewText": "[Caligrama terminado · Revisado en Mesa de Arquitectos]: Los propios versos dibujan con fluidez y legibilidad el movimiento del tema, potenciando el sentido y el ritmo visual de lectura.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): forma y texto se integran con creatividad; la silueta potencia el sentido y emociona con solo mirarla.",
+            "imageSvgId": "poem-wave",
+            "attribution": "Antología Poética 4.º · Caligrama original listo para videopoema QR (CC BY 4.0)"
+          },
+          {
+            "id": "s46-4-d",
+            "label": "Escribir el poema siguiendo una silueta coherente y legible relacionada con el tema.",
+            "previewText": "[Caligrama coherente]: Las palabras forman la silueta del tema de manera clara y legible.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): la forma refuerza el contenido; jugar con el movimiento y la sonoridad revisada te lleva al nivel 4.",
+            "imageSvgId": "poem-comet",
+            "attribution": "Taller de Poesía Visual · Caligrama coherente (CC BY 4.0)"
+          }
+        ]
+      },
+      {
+        "id": "sim46-5",
+        "order": 5,
+        "title": "5 · Videopoema, recitado y publicación en la Antología QR",
+        "instruction": "Monta tu videopoema en el Atelier (Sesión 8) y prepara tu estreno en la Gala de Versos Viajeros (Sesión 9) cuidando voz, sonido, color y emoción.",
+        "rubricDimensionId": "rub-vid",
+        "criterionId": "5.1-vid",
+        "tip": "El texto y la voz son siempre el centro; el color y el sonido acompañan suavemente. En la Gala se valora la emoción, no la perfección.",
+        "options": [
+          {
+            "id": "s46-5-a",
+            "label": "Poner música a todo volumen con efectos llamativos que tapan el texto y recitar deprisa sin preparar.",
+            "previewText": "[Montaje saturado]: Efectos rápidos y música alta que impiden oír la voz; recitado precipitado mirando al suelo.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): producto incoherente donde los efectos tapan el poema y falta preparación del recitado."
+          },
+          {
+            "id": "s46-5-b",
+            "label": "Grabar la voz con alguna prisa y añadir música elegida al azar sin ajustar el tiempo en pantalla.",
+            "previewText": "[Integración irregular]: La música no termina de encajar con la emoción del poema y el ritmo del recitado es irregular.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): integración y recitado irregulares; bajar la música y ensayar pausas lo transformará."
+          },
+          {
+            "id": "s46-5-c",
+            "label": "Integrar en armonía voz expresiva, sonido ambiental suave y paleta cromática coherente, recitar con pausas y emoción (en solitario o pareja) y publicar el QR verificado en la Antología.",
+            "previewText": "[Gala de Versos Viajeros · Antología QR]: Voz nítida en primer plano, música suave y color en sintonía con los versos, recitado pausado que emociona al aula y código QR comprobado para que el poema viaje hasta las familias.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): videopoema cuidado donde voz, sonido y color se integran a la perfección y recitado que emociona de verdad."
+          },
+          {
+            "id": "s46-5-d",
+            "label": "Montar un videopoema coherente con música suave y recitar con prosodia clara y respeto en la Gala.",
+            "previewText": "[Videopoema y recitado listos]: Texto legible, sonido adecuado y recitado claro con pausas respetadas ante la clase.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): videopoema coherente y recitado con buena prosodia; cuidar aún más el matiz emocional de la voz te eleva al nivel 4."
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · Diana de Metacognición y Cierre del Trimestre",
+      "dianaPrompt": "Sitúate en tu proceso creativo de poesía visual y en el viaje del trimestre (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        {
+          "id": "grupo-nominal",
+          "label": "Construir grupos nominales ricos y concordados"
+        },
+        {
+          "id": "adjetivos-figuras",
+          "label": "Usar adjetivos sensoriales, símiles y metáforas"
+        },
+        {
+          "id": "caligrama",
+          "label": "Integrar forma visual y sentido en el caligrama"
+        },
+        {
+          "id": "videopoema-recitado",
+          "label": "Crear el videopoema QR y recitar con emoción"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida (Cierre del 2.º Trimestre · SA4 + SA5 + SA6): ¿qué has descubierto sobre «la palabra que convence y emociona»?",
+      "exitTicketChoices": [
+        "Que la lengua sirve para todo el viaje del trimestre: debatir con respeto (SA4), opinar con criterio (SA5) y crear con belleza (SA6).",
+        "Que un grupo nominal bien concordado, un adjetivo sensorial y una metáfora original pueden hacer sentir al lector con los cinco sentidos.",
+        "Que en un caligrama y un videopoema la forma visual, el color, el sonido y la voz trabajan juntos al servicio del poema.",
+        "Que compartir un poema propio en la Gala y la Antología QR da un poco de vértigo, pero emocionar a los demás y escuchar con respeto merece muchísimo la pena."
+      ]
+    }
+  }
+}

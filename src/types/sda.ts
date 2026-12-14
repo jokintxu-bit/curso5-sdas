@@ -166,7 +166,11 @@ export type IllustrationSvgId =
   | 'review-book'
   | 'review-cinema'
   | 'review-sports'
-  | 'review-cliche';
+  | 'review-cliche'
+  | 'poem-wave'
+  | 'poem-tree'
+  | 'poem-comet'
+  | 'poem-mismatch';
 
 export interface SimulatorDecisionOption {
   id: string;
