@@ -1,0 +1,2940 @@
+{
+  "id": "sa5",
+  "code": "SA5",
+  "title": "Voces por el cambio",
+  "subtitle": "Escribe un editorial que defienda tu causa y una instancia que la lleve a quien puede actuar.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "5.º de Primaria · Tercer Ciclo",
+  "trimester": "2.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · La palabra que explora, reclama y consuela",
+  "mission": {
+    "badge": "Misión SA5 · Consejo Ciudadano Escolar",
+    "headline": "¡Convierte tu causa en palabras que transforman tu entorno!",
+    "contextStory": "Nuestro aula se ha transformado en un consejo ciudadano. Al observar problemas reales y cercanos —falta de sombra en el patio, un paso de peatones poco visible o la necesidad de un rincón tranquilo de lectura— descubrimos una verdad clave: quejarse en el recreo no cambia nada, pero escribir con rigor, cortesía y argumentos a quien puede decidir sí abre puertas.",
+    "challengeQuestion": "¿Cómo podemos escribir un editorial que defienda nuestra causa con argumentos sólidos y una instancia formal que la lleve a quien puede actuar?",
+    "finalProductTitle": "Tu Editorial de Opinión e Instancia Formal",
+    "finalProductDescription": "Un editorial argumentativo (tesis, argumentos y conclusión) y una instancia oficial coherente (encabezado, EXPONE, SOLICITA y cierre), redactados con registro formal, fórmulas de cortesía, conectores de causa, lenguaje asertivo y maquetados para su envío real o simulado.",
+    "emotionalPause": "Sentir indignación ante un problema real es el primer paso para implicarse. El lenguaje asertivo nos ayuda a canalizar el enfado hacia una acción constructiva: reclamar con firmeza sin agredir convence más y cuida la convivencia.",
+    "campBaseNote": "Supera las 6 estaciones del consejo ciudadano para desbloquear el Taller de Editorial e Instancia. Si dudas en algún reto, tu tutor socrático investigará contigo mediante pistas guiadas."
+  },
+  "glossary": [
+    {
+      "term": "Reclamación formal",
+      "definition": "Escrito ordenado y respetuoso dirigido a una persona o institución con capacidad de actuar, donde se explica un problema real y se propone una solución concreta.",
+      "example": "A diferencia de una queja en el recreo, una reclamación formal explica qué ocurre, por qué importa y qué mejora concreta se solicita.",
+      "supportNote": "EN: Formal claim / Civic request"
+    },
+    {
+      "term": "Editorial de opinión",
+      "definition": "Texto periodístico o escolar en el que se defiende una postura clara (tesis) sobre un asunto de interés común mediante argumentos sólidos y una conclusión.",
+      "example": "Tesis: «Nuestro patio necesita zonas de sombra». Argumentos: protección solar y descanso saludable. Conclusión: «Actuar hoy mejora la salud de todo el centro».",
+      "supportNote": "EN: Opinion editorial"
+    },
+    {
+      "term": "Instancia formal",
+      "definition": "Documento oficial con protocolo fijo (encabezado, EXPONE, SOLICITA y cierre con fecha y firma) que sirve para dirigir una petición a la dirección o al ayuntamiento.",
+      "example": "EXPONE: que la zona sur del patio carece de sombra entre mayo y junio. SOLICITA: que se estudie instalar toldos o plantar árboles autóctonos.",
+      "supportNote": "EN: Formal petition / Official application"
+    },
+    {
+      "term": "Fórmulas de cortesía",
+      "definition": "Expresiones respetuosas y tratamiento de «usted» que se emplean al dirigirse a una autoridad o institución para abrir el diálogo y mostrar seriedad.",
+      "example": "«Estimada Sra. Directora», «Le agradecemos de antemano su atención», «Reciba un cordial saludo», «Atentamente».",
+      "supportNote": "EN: Polite formal expressions"
+    },
+    {
+      "term": "Conectores de causa",
+      "definition": "Palabras o expresiones que enlazan un problema o petición con el motivo que lo explica, dando fuerza lógica al texto formal.",
+      "example": "«Debido a» (seguido de un nombre: «debido al calor intenso»), «puesto que» y «ya que» (seguidos de una oración con verbo).",
+      "supportNote": "EN: Causal connectors"
+    },
+    {
+      "term": "Lenguaje asertivo",
+      "definition": "Forma de comunicarse que defiende derechos e ideas con claridad y firmeza, pero siempre con respeto, sin caer ni en la agresividad ni en el silencio pasivo.",
+      "example": "En vez de «¡Nunca nos hacéis caso!», escribir: «Nos preocupa la seguridad a la salida del centro y proponemos revisar la señalización».",
+      "supportNote": "EN: Assertive language"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE5",
+      "title": "Producción de textos escritos y multimodales",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión sobre el lenguaje y conciencia lingüística",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    },
+    {
+      "id": "CE10",
+      "title": "Uso ético y democrático de la palabra",
+      "officialText": "Poner las propias prácticas comunicativas al servicio de la convivencia democrática utilizando un lenguaje no discriminatorio e inclusivo, detectando y rechazando los abusos de poder a través de la palabra para favorecer un uso no solo eficaz sino también ético del lenguaje."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "9.1-gen",
+      "competencyId": "CE9",
+      "oaId": "OA1",
+      "oaTitle": "Distinguir una queja subjetiva de una reclamación formal, identificando sus rasgos",
+      "saberBasico": "D · Distinguir la queja subjetiva de la reclamación formal",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": ["CCL2", "CC2", "CC3"],
+      "classroomRisk": "Quedarse en la queja genérica o elegir una causa demasiado grande e inabordable sin ver las diferencias de registro, tratamiento y estructura.",
+      "teacherInterventionTip": "Mantener visible la comparativa de Ficha 2 (carta informal vs. instancia oficial) y ayudar a acotar la causa a un problema real y abordable del colegio o barrio."
+    },
+    {
+      "id": "5.1-edi",
+      "competencyId": "CE5",
+      "oaId": "OA2",
+      "oaTitle": "Redactar un editorial de opinión con tesis, argumentos y conclusión",
+      "saberBasico": "B · El editorial de opinión: tesis, argumentos y conclusión",
+      "block": "Bloque B · Comunicación",
+      "descriptors": ["CCL1", "CC2", "CPSAA5"],
+      "classroomRisk": "Opinar sin estructura clara, confundir un simple deseo con un argumento o terminar el editorial de golpe sin conclusión.",
+      "teacherInterventionTip": "Usar el esquema de la Ficha 3 (tesis-argumentos-conclusión) antes de redactar el borrador; en SLD permitir partir del esquema visual y usar dictado por voz."
+    },
+    {
+      "id": "5.1-ins",
+      "competencyId": "CE5",
+      "oaId": "OA3",
+      "oaTitle": "Producir una instancia formal con todas sus partes y coherente con el editorial",
+      "saberBasico": "B · La instancia formal: encabezado, expone, solicita",
+      "block": "Bloque B · Comunicación",
+      "descriptors": ["CCL1", "CC3", "CD3"],
+      "classroomRisk": "Saltarse partes del protocolo fijo de la instancia, mezclar hechos (EXPONE) con peticiones (SOLICITA) o redactar una instancia desconectada del editorial.",
+      "teacherInterventionTip": "Trabajar siempre con la plantilla rotulada de la Ficha 4 y comprobar en pareja que editorial e instancia defienden exactamente la misma causa."
+    },
+    {
+      "id": "9.1-cor",
+      "competencyId": "CE9",
+      "oaId": "OA4",
+      "oaTitle": "Emplear registro formal, fórmulas de cortesía y conectores de causa",
+      "saberBasico": "D · Registro formal, cortesía y conectores de causa",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": ["CCL1", "CCL2", "CC3"],
+      "classroomRisk": "Adoptar un tono seco, exigente o tutear a la institución, o emplear mal «debido a» y «puesto que».",
+      "teacherInterventionTip": "Dejar el cartel de cortesía y conectores de causa (Ficha 5) visible durante toda la secuencia y practicar sustituciones en voz alta."
+    },
+    {
+      "id": "10.2-ase",
+      "competencyId": "CE10",
+      "oaId": "OA5",
+      "oaTitle": "Usar un lenguaje asertivo y ético, sustituyendo términos agresivos por respetuosos",
+      "saberBasico": "B · Lenguaje asertivo y ético: de lo agresivo a lo respetuoso",
+      "block": "Bloque B · Comunicación",
+      "descriptors": ["CCL5", "CC2", "CC3"],
+      "classroomRisk": "Confundir firmeza con agresividad o rebajar la petición hasta volverse pasivo; hacer coevaluaciones vagas sin mejoras concretas.",
+      "teacherInterventionTip": "Guiar la Mesa de Revisión Ética (A8) con la lista de cotejo del ciudadano obligando a proponer dos mejoras concretas de tono por texto."
+    },
+    {
+      "id": "10.2-env",
+      "competencyId": "CE10",
+      "oaId": "OA6",
+      "oaTitle": "Revisar y maquetar el producto con calidad para su envío real o simulado",
+      "saberBasico": "B · Revisión, maquetación y envío del producto",
+      "block": "Bloque B · Comunicación",
+      "descriptors": ["CCL5", "CD2", "CD3"],
+      "classroomRisk": "Dejar el trabajo en un borrador desordenado dentro del aula sin formalizar el envío ni reflexionar sobre el valor cívico del proceso.",
+      "teacherInterventionTip": "Cerrar A9 con envío real al buzón de Dirección/Ayuntamiento o una simulación rigurosa con registro de entrada, y vincular A10 con el puente hacia SA6."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-gen",
+      "criterionId": "9.1-gen",
+      "dimension": "Género formal (queja vs. reclamación)",
+      "levels": [
+        { "level": 1, "label": "En inicio", "range": "1 – 4,9", "descriptor": "Presenta una queja informal o general sin distinguir los rasgos de la reclamación formal." },
+        { "level": 2, "label": "En desarrollo", "range": "5 – 6,4", "descriptor": "Distingue queja y reclamación de forma superficial, con mezcla de rasgos informales." },
+        { "level": 3, "label": "Consolidado", "range": "6,5 – 8,4", "descriptor": "Reconoce los rasgos de la reclamación formal y enfoca una causa concreta." },
+        { "level": 4, "label": "Avanzado", "range": "8,5 – 10", "descriptor": "Domina las diferencias entre queja y reclamación formal y las aplica con precisión en sus textos." }
+      ]
+    },
+    {
+      "id": "rub-edi",
+      "criterionId": "5.1-edi",
+      "dimension": "Editorial (estructura argumentativa)",
+      "levels": [
+        { "level": 1, "label": "En inicio", "range": "1 – 4,9", "descriptor": "Expresa una opinión suelta sin tesis clara ni argumentos diferenciados." },
+        { "level": 2, "label": "En desarrollo", "range": "5 – 6,4", "descriptor": "Presenta una estructura incompleta o desordenada del editorial." },
+        { "level": 3, "label": "Consolidado", "range": "6,5 – 8,4", "descriptor": "Redacta un editorial claro con tesis, argumentos pertinentes y conclusión." },
+        { "level": 4, "label": "Avanzado", "range": "8,5 – 10", "descriptor": "Redacta un editorial sólido y persuasivo, con argumentos bien encadenados y cierre memorable." }
+      ]
+    },
+    {
+      "id": "rub-ins",
+      "criterionId": "5.1-ins",
+      "dimension": "Instancia (partes y protocolo)",
+      "levels": [
+        { "level": 1, "label": "En inicio", "range": "1 – 4,9", "descriptor": "Omite partes esenciales del protocolo de la instancia oficial." },
+        { "level": 2, "label": "En desarrollo", "range": "5 – 6,4", "descriptor": "Incluye algunas partes de la instancia, pero incompletas o mal ordenadas." },
+        { "level": 3, "label": "Consolidado", "range": "6,5 – 8,4", "descriptor": "Produce una instancia con todas sus partes (encabezado, EXPONE, SOLICITA, cierre) y formato correcto." },
+        { "level": 4, "label": "Avanzado", "range": "8,5 – 10", "descriptor": "Elabora una instancia impecable, plenamente coherente con el editorial y lista para enviar." }
+      ]
+    },
+    {
+      "id": "rub-cor",
+      "criterionId": "9.1-cor",
+      "dimension": "Registro, cortesía y conectores",
+      "levels": [
+        { "level": 1, "label": "En inicio", "range": "1 – 4,9", "descriptor": "Emplea un registro informal o coloquial, sin fórmulas de cortesía ni conectores de causa." },
+        { "level": 2, "label": "En desarrollo", "range": "5 – 6,4", "descriptor": "Muestra un registro irregular con cortesía escasa o conectores repetitivos." },
+        { "level": 3, "label": "Consolidado", "range": "6,5 – 8,4", "descriptor": "Usa registro formal, fórmulas de cortesía adecuadas y conectores de causa («debido a», «puesto que»)." },
+        { "level": 4, "label": "Avanzado", "range": "8,5 – 10", "descriptor": "Despliega un registro formal preciso y cortés con conectores causales que refuerzan la fuerza de la reclamación." }
+      ]
+    },
+    {
+      "id": "rub-ase",
+      "criterionId": "10.2-ase",
+      "dimension": "Lenguaje asertivo y ética",
+      "levels": [
+        { "level": 1, "label": "En inicio", "range": "1 – 4,9", "descriptor": "Adopta un tono agresivo, acusatorio o pasivo que dificulta la escucha." },
+        { "level": 2, "label": "En desarrollo", "range": "5 – 6,4", "descriptor": "Mantiene un tono irregular en el que todavía aparece algún término agresivo o seco." },
+        { "level": 3, "label": "Consolidado", "range": "6,5 – 8,4", "descriptor": "Usa un lenguaje asertivo y respetuoso orientado a resolver el problema." },
+        { "level": 4, "label": "Avanzado", "range": "8,5 – 10", "descriptor": "Reclama con firmeza y respeto ejemplares; transforma el enfado en argumentos que cuidan la convivencia." }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st5-1",
+      "order": 1,
+      "title": "Detectives de Géneros: ¿Queja o Reclamación?",
+      "subtitle": "Acotar una causa real y descubrir los rasgos del registro formal",
+      "phase": "Activación y Exploración",
+      "sessionsRef": "Sesiones 1 y 2 · Fichas 1 y 2",
+      "icon": "Search",
+      "accentColor": "teal",
+      "criterionIds": ["9.1-gen"],
+      "oaIds": ["OA1"],
+      "saberBasicoSummary": "Distinguir la queja subjetiva de la reclamación formal y elegir una causa abordable.",
+      "introStory": "¡Bienvenidos al Consejo Ciudadano! Antes de redactar, analizamos cartas informales e instancias oficiales como auténticos detectives para descubrir qué convierte una protesta suelta en una reclamación capaz de generar cambios.",
+      "helperPoster": {
+        "title": "Cartel de aula · Queja informal vs. Reclamación formal",
+        "subtitle": "Tres claves para que te tomen en serio",
+        "items": [
+          { "label": "1. Causa concreta", "detail": "Un problema real y cercano del cole o el barrio que una institución pueda mejorar." },
+          { "label": "2. Destinatario adecuado", "detail": "Dirigir el escrito a quien tiene capacidad de actuar (Dirección, Consejo Escolar o Ayuntamiento)." },
+          { "label": "3. Registro y estructura", "detail": "Trato de «usted», lenguaje claro, datos objetivos y petición concreta en lugar de desahogo." }
+        ]
+      },
+      "starReflection": {
+        "title": "Reto Estrella del Consejo",
+        "prompt": "Piensa en un rincón de tu colegio o tu calle que podrías mejorar con una propuesta sencilla: ¿a qué persona o institución concreta tendrías que escribir para que pueda estudiarlo?"
+      },
+      "challenges": [
+        {
+          "id": "st5-1-c1",
+          "conceptTag": "causa-concreta-abordable",
+          "conceptLabel": "Elegir una causa concreta y abordable del entorno",
+          "type": "decision",
+          "typeLabel": "Decisión ciudadana",
+          "criterionId": "9.1-gen",
+          "oaId": "OA1",
+          "saberBasico": "D · Distinguir la queja subjetiva de la reclamación formal",
+          "prompt": "Tu equipo quiere lanzar una campaña con editorial e instancia real. ¿Cuál de estas causas está mejor acotada para dirigirla a la Dirección del colegio o al Ayuntamiento?",
+          "contextCard": {
+            "badge": "Consejo Ciudadano · Ficha 1",
+            "title": "Alerta de la sesión 1",
+            "body": "Si la causa es gigantesca y vaga, nadie sabrá qué hacer con ella. Una buena causa ciudadana es concreta, observable y abordable en vuestro entorno."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Arreglar todos los problemas del mundo entero antes de que acabe el curso.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es un deseo enorme e imposible de concretar en una petición a una institución local."
+            },
+            {
+              "id": "b",
+              "text": "«Que las clases duren cinco minutos y haya recreo toda la mañana.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una ocurrencia personal, no una necesidad real de mejora comunitaria."
+            },
+            {
+              "id": "c",
+              "text": "«Instalar toldos o plantar árboles en la zona soleada del patio donde en mayo y junio hace demasiado calor.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Quejarse porque a veces hace mal tiempo y nos aburrimos los lunes.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Nadie controla el tiempo atmosférico; esto es una queja sin solución institucional."
+            }
+          ],
+          "positiveFeedback": "¡Excelente elección ciudadana! Es un problema real, observable en el propio colegio y con una propuesta concreta que Dirección o el Ayuntamiento pueden estudiar.",
+          "missionConnection": "A partir de una causa concreta como esta podrás construir argumentos reales y una petición clara en tu instancia.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-1-c1-s1",
+              "stepTitle": "Paso 1 · Comprobar si alguien puede actuar",
+              "question": "Para que una reclamación tenga efecto real, ¿qué condición debe cumplir el problema elegido?",
+              "clue": "Piensa en lo que puede decidir realmente la Dirección del colegio o el Ayuntamiento.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Debe abarcar todo el planeta para parecer más importante.",
+                  "isRightDirection": false,
+                  "feedback": "Si es demasiado amplio, la institución local no puede resolverlo. Conviene acotar."
+                },
+                {
+                  "id": "b",
+                  "text": "Debe ser un problema concreto de nuestro entorno sobre el que la institución pueda tomar medidas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Lo cercano y concreto permite pedir soluciones viables."
+                },
+                {
+                  "id": "c",
+                  "text": "Debe ser solo algo que nos aburre un lunes.",
+                  "isRightDirection": false,
+                  "feedback": "Una queja pasajera no justifica una campaña ciudadana formal."
+                }
+              ]
+            },
+            {
+              "id": "st5-1-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la propuesta viable",
+              "question": "Entre las cuatro opciones del reto, ¿cuál describe un problema real del colegio y sugiere una mejora concreta?",
+              "clue": "Fíjate en la opción que menciona una zona específica del patio y medidas reales.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de los toldos o árboles en la zona soleada del patio.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Ya tienes la clave para volver al reto y marcarla."
+                },
+                {
+                  "id": "b",
+                  "text": "La de reducir todas las clases a cinco minutos.",
+                  "isRightDirection": false,
+                  "feedback": "Eso no resuelve una necesidad comunitaria ni es viable legalmente."
+                },
+                {
+                  "id": "c",
+                  "text": "La de cambiar el tiempo los lunes.",
+                  "isRightDirection": false,
+                  "feedback": "El clima de un día concreto no depende de una institución."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-1-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Causa abordable",
+            "prompt": "Otro equipo de 5.º busca su causa para escribir al Ayuntamiento. ¿Cuál de estas propuestas es concreta y abordable?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Repintar y señalizar mejor el paso de peatones de la puerta norte del colegio, que está muy borroso.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Eliminar todos los coches de todas las ciudades del mundo mañana mismo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es demasiado amplia e imposible para un ayuntamiento en un día."
+              },
+              {
+                "id": "c",
+                "text": "«Protestar porque las calles de la ciudad son aburridas.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una queja subjetiva sin petición concreta."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Un paso de peatones concreto frente al colegio es un ejemplo perfecto de causa real y abordable.",
+            "socraticMiniHint": "Busca la opción que señala un lugar exacto del barrio y una mejora real que el Ayuntamiento puede ejecutar."
+          }
+        },
+        {
+          "id": "st5-1-c2",
+          "conceptTag": "carta-informal-vs-instancia",
+          "conceptLabel": "Identificar rasgos formales frente a informales",
+          "type": "source-reading",
+          "typeLabel": "Detectives de géneros",
+          "criterionId": "9.1-gen",
+          "oaId": "OA1",
+          "saberBasico": "D · Distinguir la queja subjetiva de la reclamación formal",
+          "prompt": "Comparando dos textos sobre la mesa (Ficha 2), ¿cuál de estos fragmentos presenta rasgos propios de una reclamación formal institucional?",
+          "contextCard": {
+            "badge": "Análisis contrastivo · Ficha 2",
+            "title": "Lupa de detective de géneros",
+            "body": "Fíjate en tres pistas: cómo saluda y trata al destinatario (tú vs. usted), si explica hechos o solo emociones, y si usa una estructura cuidada."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«¡Hola, qué pasa! Te escribo rápido porque en el patio nos asamos de calor y ya estamos hartos, haz algo porfa.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Usa saludo coloquial, tuteo («te escribo», «haz») y expresiones informales («porfa», «nos asamos»)."
+            },
+            {
+              "id": "b",
+              "text": "«Estimada Sra. Directora: El alumnado de 5.º de Primaria desea trasladarle su preocupación por la falta de sombra en la pista sur y solicitar medidas de protección solar.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Oye, que el otro día en el recreo nadie aguantaba el sol y mis amigos dijeron que esto es un rollo total.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Parece una conversación de pasillo: falta tratamiento formal, estructura y petición clara."
+            },
+            {
+              "id": "d",
+              "text": "«¡Más sombra ya! ¡Basta de pasar calor en el cole! #PatioFresco»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es un eslogan o publicación breve de red social, no un texto formal institucional."
+            }
+          ],
+          "positiveFeedback": "¡Ojo de detective! Has detectado el saludo institucional («Estimada Sra. Directora»), el tratamiento de usted («trasladarle»), la identificación de quien escribe y una petición clara.",
+          "missionConnection": "Reconocer estos rasgos desde el principio te permitirá cambiar de registro en cuanto escribas a Dirección o al Ayuntamiento.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-1-c2-s1",
+              "stepTitle": "Paso 1 · Observar el tratamiento",
+              "question": "Cuando escribimos a la Dirección del colegio o al Ayuntamiento, ¿cómo debemos dirigirnos al destinatario?",
+              "clue": "Compara «¡Hola, qué pasa!» con «Estimada Sra. Directora».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "De «tú» y con abreviaturas como «porfa», como en un chat.",
+                  "isRightDirection": false,
+                  "feedback": "Eso sirve entre amigos, pero en una institución resulta inadecuado."
+                },
+                {
+                  "id": "b",
+                  "text": "Con saludo formal, tratamiento de «usted» y vocabulario preciso.",
+                  "isRightDirection": true,
+                  "feedback": "¡Correcto! El tratamiento de «usted» y el saludo cuidado muestran respeto y seriedad."
+                },
+                {
+                  "id": "c",
+                  "text": "Solo con hashtags y signos de exclamación.",
+                  "isRightDirection": false,
+                  "feedback": "Los hashtags son de redes sociales, no de documentos oficiales."
+                }
+              ]
+            },
+            {
+              "id": "st5-1-c2-s2",
+              "stepTitle": "Paso 2 · Aplicar la lupa al reto",
+              "question": "Sabiendo esto, ¿qué fragmento combina saludo formal, trato de usted y exposición clara de la petición?",
+              "clue": "Busca el texto que comienza por «Estimada Sra. Directora».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "El que comienza con «¡Hola, qué pasa!».",
+                  "isRightDirection": false,
+                  "feedback": "Ese es claramente informal."
+                },
+                {
+                  "id": "b",
+                  "text": "El que se dirige a «Estimada Sra. Directora» en nombre del alumnado de 5.º.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Ahora vuelve al reto y selecciona esa opción."
+                },
+                {
+                  "id": "c",
+                  "text": "El del eslogan con hashtag.",
+                  "isRightDirection": false,
+                  "feedback": "Es un lema, no una reclamación formal."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-1-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Rasgos formales",
+            "prompt": "¿Cuál de estos cierres pertenece a una reclamación formal dirigida al Ayuntamiento?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Bueno, ya me dirás algo pronto, ¡un abrazo fuerte!»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un cierre cercano y familiar, propio de una carta entre amigos."
+              },
+              {
+                "id": "b",
+                "text": "«Agradeciendo de antemano su atención, reciba un cordial saludo. Atentamente, el alumnado de 5.º B.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "c",
+                "text": "«Venga, chao, espero que lo arregléis rápido.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Usa expresiones coloquiales («venga, chao») impropias de un documento oficial."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! El cierre cortés con «Atentamente» y la firma del grupo identifica un escrito formal.",
+            "socraticMiniHint": "Fíjate en qué despedida usa tratamiento de usted («su atención», «reciba») y fórmula oficial («Atentamente»)."
+          }
+        },
+        {
+          "id": "st5-1-c3",
+          "conceptTag": "queja-vs-reclamacion",
+          "conceptLabel": "Transformar una queja subjetiva en reclamación formal",
+          "type": "case-analysis",
+          "typeLabel": "Análisis de caso",
+          "criterionId": "9.1-gen",
+          "oaId": "OA1",
+          "saberBasico": "D · Distinguir la queja subjetiva de la reclamación formal",
+          "prompt": "En el recreo alguien dice: «¡Qué fastidio, nunca hay dónde sentarse a leer en silencio!». ¿Qué transformación convierte esa queja en una reclamación formal útil?",
+          "contextCard": {
+            "badge": "Error frecuente a evitar",
+            "title": "No quedarse en la queja",
+            "body": "La queja solo expresa malestar. La reclamación describe el hecho con datos u observación, explica el beneficio común y plantea una petición concreta."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Repetir la misma queja más fuerte para que la escuche todo el patio.",
+              "isCorrect": false,
+              "wrongHintBrief": "Subir el volumen no añade datos ni propuestas concretas."
+            },
+            {
+              "id": "b",
+              "text": "Escribir en una hoja suelta: «Todo el recreo es demasiado ruidoso y no me gusta nada».",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue siendo una queja subjetiva sin destinatario ni propuesta de solución."
+            },
+            {
+              "id": "c",
+              "text": "Dejar de traer libros al colegio para evitar el problema.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es renunciar al problema, no reclamar una mejora."
+            },
+            {
+              "id": "d",
+              "text": "Explicar al Consejo Escolar que muchos alumnos desean leer o charlar tranquilos en el recreo y solicitar habilitar dos bancos como «Rincón de lectura».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            }
+          ],
+          "positiveFeedback": "¡Gran transformación cívica! Has pasado de un desahogo personal a una propuesta dirigida al órgano adecuado, basada en una necesidad compartida y con una solución concreta.",
+          "missionConnection": "Esta diferencia entre quejarse y proponer será el motor tanto de tu editorial como de tu instancia.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-1-c3-s1",
+              "stepTitle": "Paso 1 · ¿Qué le falta a la queja?",
+              "question": "Si solo decimos «¡Qué fastidio, hay mucho ruido!», ¿qué necesita saber el colegio para poder ayudar?",
+              "clue": "Ponte en el lugar de quien recibe el mensaje y quiere buscar una solución.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Necesita saber qué mejora concreta proponemos y a quién beneficia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Sin una propuesta concreta, el destinatario no sabe qué acción estudiar."
+                },
+                {
+                  "id": "b",
+                  "text": "Necesita más signos de exclamación y quejas más largas.",
+                  "isRightDirection": false,
+                  "feedback": "Más exclamaciones muestran enfado, pero no aportan ninguna solución."
+                },
+                {
+                  "id": "c",
+                  "text": "No necesita saber nada, debería adivinarlo.",
+                  "isRightDirection": false,
+                  "feedback": "Una reclamación eficaz explica con claridad tanto el problema como la propuesta."
+                }
+              ]
+            },
+            {
+              "id": "st5-1-c3-s2",
+              "stepTitle": "Paso 2 · Identificar la propuesta completa",
+              "question": "De las cuatro opciones, ¿cuál nombra a la institución, explica el interés común y propone una solución viable?",
+              "clue": "Busca la opción dirigida al Consejo Escolar que propone habilitar un rincón concreto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de repetir la queja más fuerte.",
+                  "isRightDirection": false,
+                  "feedback": "Eso sigue siendo protestar sin proponer."
+                },
+                {
+                  "id": "b",
+                  "text": "La de solicitar al Consejo Escolar habilitar dos bancos como «Rincón de lectura».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y elige esa respuesta."
+                },
+                {
+                  "id": "c",
+                  "text": "La de dejar de traer libros.",
+                  "isRightDirection": false,
+                  "feedback": "Eso no mejora el entorno escolar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-1-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · De queja a reclamación",
+            "prompt": "¿Cuál de estos mensajes es una reclamación formal y NO una simple queja subjetiva?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«¡Qué desastre de fuentes, siempre están fatal y da mucha rabia!»",
+                "isCorrect": false,
+                "wrongHintBrief": "Solo expresa malestar general sin concretar qué falla ni qué se solicita."
+              },
+              {
+                "id": "b",
+                "text": "«Comunicamos a Dirección que dos fuentes del patio pierden agua desde hace una semana y solicitamos su reparación para evitar desperdicios y resbalones.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "c",
+                "text": "«Las fuentes de este colegio son las peores que he visto en mi vida.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una exageración subjetiva sin petición concreta."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Detalla el hecho observado (dos fuentes pierden agua), el motivo (ahorro y seguridad) y la solicitud concreta.",
+            "socraticMiniHint": "Elige el texto que describe un hecho comprobable y pide una acción concreta a quien puede resolverlo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st5-2",
+      "order": 2,
+      "title": "Arquitectos del Fondo: El Editorial de Opinión",
+      "subtitle": "Construir una arquitectura sólida: tesis, argumentos y conclusión",
+      "phase": "Construcción",
+      "sessionsRef": "Sesiones 3 y 6 · Ficha 3",
+      "icon": "Newspaper",
+      "accentColor": "indigo",
+      "criterionIds": ["5.1-edi"],
+      "oaIds": ["OA2"],
+      "saberBasicoSummary": "Reconocer y esquematizar la estructura del editorial: tesis, argumentos y conclusión.",
+      "introStory": "Antes de enviar una instancia, un buen ciudadano publica un editorial de opinión para explicar a toda la comunidad por qué su causa importa. Aquí aprenderás a levantar un texto persuasivo que no se quede en opinar sin orden.",
+      "helperPoster": {
+        "title": "Cartel de aula · Arquitectura del Editorial",
+        "subtitle": "Las tres piezas que sostienen una opinión convincente",
+        "items": [
+          { "label": "1. Tesis clara", "detail": "La idea principal o postura que defiendes sobre el problema (se entiende en una frase)." },
+          { "label": "2. Argumentos sólidos", "detail": "Razones, datos o ejemplos concretos que demuestran por qué tu tesis beneficia a todos." },
+          { "label": "3. Conclusión", "detail": "Cierre que resume tu postura y lanza una invitación positiva a la comunidad." }
+        ]
+      },
+      "starReflection": {
+        "title": "Reto Estrella del Editorialista",
+        "prompt": "Piensa en un argumento que podría dar alguien que opine distinto sobre tu causa (por ejemplo, «plantar árboles cuesta dinero»): ¿qué respuesta respetuosa y razonada le darías en tu editorial?"
+      },
+      "challenges": [
+        {
+          "id": "st5-2-c1",
+          "conceptTag": "identificar-tesis-editorial",
+          "conceptLabel": "Identificar la tesis de un editorial de opinión",
+          "type": "source-reading",
+          "typeLabel": "Lectura de modelo",
+          "criterionId": "5.1-edi",
+          "oaId": "OA2",
+          "saberBasico": "B · El editorial de opinión: tesis, argumentos y conclusión",
+          "prompt": "Lee este editorial modelo del periódico escolar (Ficha 3). ¿Qué oración expresa con claridad la TESIS del texto?",
+          "contextCard": {
+            "badge": "Editorial modelo · Ficha 3",
+            "title": "«Un paso seguro para todos cada mañana»",
+            "body": "«Cada día, más de 300 escolares cruzamos la calle del Parque para llegar al colegio. Sin embargo, las líneas blancas del paso de peatones están casi borradas. Por ello, defendemos que el Ayuntamiento debe renovar urgentemente la señalización del cruce escolar. Una pintura reflectante y una señal luminosa reducirían los frenazos bruscos. Cuidar ese cruce es proteger la vida de todo el barrio.»"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Cada día, más de 300 escolares cruzamos la calle del Parque para llegar al colegio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Esa frase introduce un dato de contexto, pero todavía no formula la postura que defiende el editorial."
+            },
+            {
+              "id": "b",
+              "text": "«Defendemos que el Ayuntamiento debe renovar urgentemente la señalización del cruce escolar.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Las líneas blancas del paso de peatones están casi borradas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Describe el problema observado, pero no enuncia todavía la propuesta o postura central."
+            },
+            {
+              "id": "d",
+              "text": "«Una pintura reflectante y una señal luminosa reducirían los frenazos bruscos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es un argumento que explica por qué conviene actuar, no la tesis principal."
+            }
+          ],
+          "positiveFeedback": "¡Diana! La tesis enuncia de forma clara e inequívoca la postura que el editorial defiende y va a demostrar con argumentos.",
+          "missionConnection": "Cuando redactes tu borrador del editorial en la Sesión 6, coloca tu tesis bien visible al inicio para guiar al lector.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-2-c1-s1",
+              "stepTitle": "Paso 1 · ¿Qué hace la tesis?",
+              "question": "¿Cuál es la función de la tesis dentro de un editorial de opinión?",
+              "clue": "Piensa en la pregunta: «¿Qué postura defiende exactamente quien escribe?».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Contar una anécdota graciosa del patio.",
+                  "isRightDirection": false,
+                  "feedback": "Una anécdota puede ilustrar, pero no es la postura central."
+                },
+                {
+                  "id": "b",
+                  "text": "Formular con claridad la postura o propuesta principal que se defiende.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La tesis dice qué se defiende; los argumentos explican por qué."
+                },
+                {
+                  "id": "c",
+                  "text": "Poner la fecha y la firma al final del texto.",
+                  "isRightDirection": false,
+                  "feedback": "Eso pertenece al cierre de una carta o instancia, no a la tesis."
+                }
+              ]
+            },
+            {
+              "id": "st5-2-c1-s2",
+              "stepTitle": "Paso 2 · Localizarla en el texto",
+              "question": "En el editorial modelo, ¿qué frase incluye el verbo «defendemos» y formula directamente lo que el Ayuntamiento debería hacer?",
+              "clue": "Vuelve a mirar la tercera oración del editorial.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Defendemos que el Ayuntamiento debe renovar urgentemente la señalización del cruce escolar.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Ya puedes seleccionarla en el reto."
+                },
+                {
+                  "id": "b",
+                  "text": "«Cada día, más de 300 escolares cruzamos la calle del Parque.»",
+                  "isRightDirection": false,
+                  "feedback": "Eso es un dato inicial que sitúa el problema."
+                },
+                {
+                  "id": "c",
+                  "text": "«Las líneas blancas están casi borradas.»",
+                  "isRightDirection": false,
+                  "feedback": "Es la descripción de un hecho, todavía no la postura."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-2-c1-ref",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo · Reconocer la tesis",
+            "prompt": "En un editorial sobre la sombra en el patio, ¿cuál de estas frases funciona como TESIS principal?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«El termómetro del patio marcó 31 grados el martes a las 11:30.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un dato muy útil como argumento, pero no formula la postura que se defiende."
+              },
+              {
+                "id": "b",
+                "text": "«Consideramos necesario crear zonas de sombra natural y toldos en el patio para garantizar un recreo saludable para todo el alumnado.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "c",
+                "text": "«En verano suele hacer más calor que en invierno.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una obviedad general, no una postura defendible."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Esa frase formula con precisión la postura que el editorial defenderá.",
+            "socraticMiniHint": "Busca la oración que dice claramente qué postura defiende el grupo («Consideramos necesario...»)."
+          }
+        },
+        {
+          "id": "st5-2-c2",
+          "conceptTag": "argumentos-solidos-editorial",
+          "conceptLabel": "Seleccionar argumentos sólidos que apoyen la tesis",
+          "type": "case-analysis",
+          "typeLabel": "Taller de argumentos",
+          "criterionId": "5.1-edi",
+          "oaId": "OA2",
+          "saberBasico": "B · El editorial de opinión: tesis, argumentos y conclusión",
+          "prompt": "Tu tesis es: «Necesitamos crear un rincón tranquilo de lectura en el recreo». ¿Qué pareja de argumentos sostiene mejor esa tesis ante familias y profesorado?",
+          "contextCard": {
+            "badge": "Arquitectos del fondo · Ficha 3",
+            "title": "Regla de oro del buen argumento",
+            "body": "Un argumento sólido explica beneficios comprobables para la comunidad, no se apoya solo en «porque sí» ni en ataques a los demás."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Porque nos apetece mucho y porque a los que juegan al fútbol hay que prohibirles correr.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Mezcla un deseo sin razones con un ataque a otros compañeros; no busca convivencia."
+            },
+            {
+              "id": "b",
+              "text": "«Porque lo decimos nosotros y si no nos lo ponen nos enfadaremos todos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Una amenaza o un «porque sí» nunca es un argumento válido."
+            },
+            {
+              "id": "c",
+              "text": "«1) Ofrece un espacio inclusivo para alumnado que necesita menos ruido para descansar; 2) Fomenta el hábito lector voluntario sin reducir la zona de juegos deportivos.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Porque los libros tienen hojas de papel y en el patio hay bancos de madera.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Son afirmaciones ciertas pero no demuestran por qué el rincón beneficia al colegio."
+            }
+          ],
+          "positiveFeedback": "¡Argumentación de nivel 4! Has elegido razones basadas en la inclusión, el bienestar, el fomento de la lectura y el respeto a quienes juegan a deportes.",
+          "missionConnection": "Anotar 2 o 3 argumentos así en tu Ficha 3 hará que redactar el editorial resulte fluido y convincente.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-2-c2-s1",
+              "stepTitle": "Paso 1 · Descartar falsos argumentos",
+              "question": "¿Por qué «porque nos apetece» o «porque sí» no funcionan como argumentos en un editorial?",
+              "clue": "Piensa en alguien que lee el editorial sin conocerte: ¿qué necesita para convencerse?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque no explican ningún beneficio real ni aportan razones que cualquier lector pueda comprender.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Un argumento ofrece razones objetivas que conectan con el bien común."
+                },
+                {
+                  "id": "b",
+                  "text": "Porque son frases demasiado largas.",
+                  "isRightDirection": false,
+                  "feedback": "El problema no es la longitud, sino la falta de razones reales."
+                },
+                {
+                  "id": "c",
+                  "text": "Sí funcionan muy bien si se escriben en mayúsculas.",
+                  "isRightDirection": false,
+                  "feedback": "Las mayúsculas no convierten un capricho en una razón sólida."
+                }
+              ]
+            },
+            {
+              "id": "st5-2-c2-s2",
+              "stepTitle": "Paso 2 · Escoger las razones de bien común",
+              "question": "¿Qué opción aporta dos beneficios claros (inclusión y lectura) respetando además los demás usos del patio?",
+              "clue": "Fíjate en la opción numerada 1) y 2).",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de prohibir correr a los del fútbol.",
+                  "isRightDirection": false,
+                  "feedback": "Esa opción enfrenta a los alumnos en vez de sumar soluciones."
+                },
+                {
+                  "id": "b",
+                  "text": "La que destaca el descanso inclusivo y el fomento de la lectura sin quitar espacio deportivo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Magnífico! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "c",
+                  "text": "La de que los libros tienen papel.",
+                  "isRightDirection": false,
+                  "feedback": "Eso no explica ningún beneficio para el recreo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-2-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Argumentos sólidos",
+            "prompt": "Para defender la tesis «Necesitamos más sombra en el patio», ¿qué argumento es más sólido y verificable?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«El 80 % de la pista principal queda a pleno sol a mediodía y los pediatras recomiendan limitar la exposición directa en horas centrales.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«A mi primo no le gusta el color amarillo del sol.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un gusto personal sin valor argumentativo."
+              },
+              {
+                "id": "c",
+                "text": "«Otros colegios tienen cosas mejores que el nuestro y no es justo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una comparación vaga sin datos sobre la necesidad real de vuestro patio."
+              }
+            ],
+            "positiveFeedback": "¡Muy sólido! Unes una observación medible del patio con un criterio de salud reconocido.",
+            "socraticMiniHint": "Elige el argumento que combina un dato real del patio con una razón de salud."
+          }
+        },
+        {
+          "id": "st5-2-c3",
+          "conceptTag": "conclusion-editorial",
+          "conceptLabel": "Construir una conclusión coherente que cierre el editorial",
+          "type": "editing-lab",
+          "typeLabel": "Laboratorio de cierre",
+          "criterionId": "5.1-edi",
+          "oaId": "OA2",
+          "saberBasico": "B · El editorial de opinión: tesis, argumentos y conclusión",
+          "prompt": "Un compañero ya escribió su tesis y dos buenos argumentos sobre la seguridad del paso de peatones, pero no sabe cómo cerrarlo. ¿Cuál es la mejor CONCLUSIÓN para su editorial?",
+          "contextCard": {
+            "badge": "Esquema editorial · Cierre",
+            "title": "Cómo cerrar sin cortar de golpe",
+            "body": "La conclusión de un editorial recoge la idea principal con otras palabras y deja una invitación constructiva a la comunidad educativa."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Y bueno, pues eso era todo lo que quería contaros hoy, adiós.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es un cierre coloquial y apresurado que hace perder fuerza a los argumentos."
+            },
+            {
+              "id": "b",
+              "text": "«Por cierto, también deberían cambiar el menú del comedor los jueves.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Introduce un tema completamente distinto al final y rompe la coherencia."
+            },
+            {
+              "id": "c",
+              "text": "«En definitiva, mejorar la señalización del cruce escolar es una medida sencilla que protege cada mañana a familias y escolares; sumar nuestras voces hoy es cuidar la seguridad de todo el barrio.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Fin del editorial.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Corta el texto de golpe sin sintetizar ni invitar a reflexionar."
+            }
+          ],
+          "positiveFeedback": "¡Cierre memorable! Empieza con un marcador de cierre («En definitiva»), recoge la tesis y apela a la responsabilidad compartida de todo el barrio.",
+          "missionConnection": "Una buena conclusión es el puente natural entre tu editorial público y la instancia oficial que enviarás después.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-2-c3-s1",
+              "stepTitle": "Paso 1 · ¿Qué debe evitarse en la conclusión?",
+              "question": "Al cerrar un editorial, ¿qué error debilita todo el trabajo previo?",
+              "clue": "Piensa en cambiar de tema de repente o despedirse como en una nota rápida.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Resumir la idea principal con claridad.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: resumir la idea principal fortalece la conclusión."
+                },
+                {
+                  "id": "b",
+                  "text": "Cambiar de tema al final o cortar de golpe con «Fin» o «y eso es todo».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La conclusión debe mantenerse fiel al tema y cerrar con fuerza."
+                },
+                {
+                  "id": "c",
+                  "text": "Invitar a la comunidad a implicarse de forma positiva.",
+                  "isRightDirection": false,
+                  "feedback": "Esa invitación es precisamente un acierto en un editorial."
+                }
+              ]
+            },
+            {
+              "id": "st5-2-c3-s2",
+              "stepTitle": "Paso 2 · Reconocer el cierre completo",
+              "question": "¿Cuál de las opciones retoma la señalización del cruce y termina con un mensaje para todo el barrio?",
+              "clue": "Fíjate en la que empieza por «En definitiva».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que habla del menú del comedor.",
+                  "isRightDirection": false,
+                  "feedback": "Esa cambia de tema."
+                },
+                {
+                  "id": "b",
+                  "text": "La que empieza por «En definitiva, mejorar la señalización...».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y selecciona esa conclusión."
+                },
+                {
+                  "id": "c",
+                  "text": "La de «Fin del editorial».",
+                  "isRightDirection": false,
+                  "feedback": "No resume ni concluye ninguna idea."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-2-c3-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Cierre del editorial",
+            "prompt": "Elige la conclusión adecuada para un editorial que defiende plantar árboles de sombra en el patio.",
+            "options": [
+              {
+                "id": "a",
+                "text": "«En conclusión, llenar de sombra nuestro patio es invertir en salud, juego y naturaleza para las próximas generaciones del colegio.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Bueno, ya no se me ocurren más cosas que escribir sobre los árboles.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es informal y muestra improvisación."
+              },
+              {
+                "id": "c",
+                "text": "«Además, mañana tenemos excursión al museo de ciencias.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Rompe el tema del editorial."
+              }
+            ],
+            "positiveFeedback": "¡Brillante! Sintetiza los beneficios (salud, juego y naturaleza) y deja un mensaje inspirador.",
+            "socraticMiniHint": "Busca el cierre que utiliza un conector de cierre («En conclusión») y resume por qué la causa importa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st5-3",
+      "order": 3,
+      "title": "El Protocolo Escrito: La Instancia Formal",
+      "subtitle": "Dominar sus partes fijas y mantener coherencia con el editorial",
+      "phase": "Construcción",
+      "sessionsRef": "Sesiones 4 y 7 · Fichas 4 y 6",
+      "icon": "Landmark",
+      "accentColor": "amber",
+      "criterionIds": ["5.1-ins"],
+      "oaIds": ["OA3"],
+      "saberBasicoSummary": "Conocer y aplicar el protocolo fijo de la instancia: encabezado, EXPONE, SOLICITA y cierre.",
+      "introStory": "El editorial convence a la comunidad, pero la instancia es el documento oficial que entra por registro y llega a la mesa de quien decide. Como todo protocolo oficial, tiene partes fijas que no podemos saltarnos.",
+      "helperPoster": {
+        "title": "Cartel de aula · Plantilla de la Instancia Oficial",
+        "subtitle": "Cuatro bloques en orden fijo (Ficha 4)",
+        "items": [
+          { "label": "1. Encabezado", "detail": "Quién escribe (datos del solicitante) y a qué cargo o institución se dirige." },
+          { "label": "2. EXPONE + SOLICITA", "detail": "EXPONE: hechos objetivos y motivos. SOLICITA: petición concreta, clara y viable." },
+          { "label": "3. Cierre oficial", "detail": "Fórmula de cortesía, lugar, fecha y firma de quien presenta la instancia." }
+        ]
+      },
+      "starReflection": {
+        "title": "Reto Estrella de Secretaría",
+        "prompt": "¿Por qué crees que las administraciones públicas usan siempre los verbos «EXPONE» y «SOLICITA» en mayúsculas? ¿Cómo ayuda eso a quien tiene que leer decenas de documentos al día?"
+      },
+      "challenges": [
+        {
+          "id": "st5-3-c1",
+          "conceptTag": "partes-protocolo-instancia",
+          "conceptLabel": "Ordenar las partes obligatorias de una instancia",
+          "type": "classification",
+          "typeLabel": "Protocolo escrito",
+          "criterionId": "5.1-ins",
+          "oaId": "OA3",
+          "saberBasico": "B · La instancia formal: encabezado, expone, solicita",
+          "prompt": "Están rotulando una instancia modelo en parejas (Ficha 4). ¿Cuál es el orden correcto de las cuatro partes obligatorias de una instancia oficial?",
+          "contextCard": {
+            "badge": "Plantilla oficial · Ficha 4",
+            "title": "Riesgo de la sesión 4",
+            "body": "La instancia tiene un protocolo fijo: si falta alguna parte (como quién la presenta, la fecha o la petición concreta), la institución no puede tramitarla."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "1. SOLICITA → 2. Firma → 3. Encabezado → 4. EXPONE",
+              "isCorrect": false,
+              "wrongHintBrief": "No se puede pedir y firmar antes de identificarse ni explicar los hechos."
+            },
+            {
+              "id": "b",
+              "text": "1. Encabezado (datos y destinatario) → 2. EXPONE (hechos) → 3. SOLICITA (petición) → 4. Cierre (lugar, fecha y firma)",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "1. Título llamativo → 2. Chiste inicial → 3. Opinión libre → 4. Posdata",
+              "isCorrect": false,
+              "wrongHintBrief": "Esa estructura no corresponde a una instancia oficial."
+            },
+            {
+              "id": "d",
+              "text": "1. Cierre y fecha → 2. Encabezado → 3. EXPONE (sin SOLICITA)",
+              "isCorrect": false,
+              "wrongHintBrief": "El cierre va al final y nunca puede faltar el bloque SOLICITA."
+            }
+          ],
+          "positiveFeedback": "¡Protocolo dominado! Primero nos identificamos y señalamos el destinatario; después exponemos los hechos, formulamos la solicitud y cerramos con lugar, fecha y firma.",
+          "missionConnection": "Esta secuencia exacta será tu plantilla para redactar tu propia instancia en la Sesión 7.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-3-c1-s1",
+              "stepTitle": "Paso 1 · ¿Por dónde empieza y termina una instancia?",
+              "question": "Al abrir un documento oficial, ¿qué necesita ver primero el destinatario y qué va siempre al final?",
+              "clue": "Piensa en el orden lógico: primero quién escribe y a quién; al final, cuándo y quién firma.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Empieza con el encabezado (solicitante y destinatario) y termina con el cierre (lugar, fecha y firma).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así el documento queda identificado desde el principio y validado al final."
+                },
+                {
+                  "id": "b",
+                  "text": "Empieza con la firma y termina con el encabezado.",
+                  "isRightDirection": false,
+                  "feedback": "La firma siempre valida el texto una vez escrito, al final."
+                },
+                {
+                  "id": "c",
+                  "text": "No necesita ni fecha ni firma.",
+                  "isRightDirection": false,
+                  "feedback": "Sin fecha ni firma, una instancia oficial queda incompleta."
+                }
+              ]
+            },
+            {
+              "id": "st5-3-c1-s2",
+              "stepTitle": "Paso 2 · Orden del cuerpo central",
+              "question": "En el centro de la instancia, ¿qué va antes: explicar los hechos (EXPONE) o hacer la petición (SOLICITA)?",
+              "clue": "Para que alguien entienda qué pides, primero debes explicar qué ocurre.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Primero EXPONE los hechos y después SOLICITA la medida concreta.",
+                  "isRightDirection": true,
+                  "feedback": "¡Correcto! Encabezado → EXPONE → SOLICITA → Cierre. Ya puedes marcarlo en el reto."
+                },
+                {
+                  "id": "b",
+                  "text": "Solo hace falta EXPONE; SOLICITA sobra.",
+                  "isRightDirection": false,
+                  "feedback": "Sin SOLICITA no hay ninguna petición oficial."
+                },
+                {
+                  "id": "c",
+                  "text": "Primero SOLICITA y al final del todo se pone el encabezado.",
+                  "isRightDirection": false,
+                  "feedback": "El encabezado siempre abre la instancia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-3-c1-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Partes de la instancia",
+            "prompt": "A una instancia ya escrita le falta una parte obligatoria: tiene encabezado, EXPONE y SOLICITA, pero termina justo después de la petición. ¿Qué bloque esencial falta?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Falta el cierre oficial con despedida cortés, lugar, fecha y firma del solicitante.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Falta añadir un dibujo divertido en la esquina.",
+                "isCorrect": false,
+                "wrongHintBrief": "Los dibujos informales no forman parte del protocolo de la instancia."
+              },
+              {
+                "id": "c",
+                "text": "No falta nada, con tres partes ya está terminada.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin fecha ni firma no se sabe cuándo ni quién la respalda."
+              }
+            ],
+            "positiveFeedback": "¡Muy atento! Sin el cierre oficial (lugar, fecha y firma), la instancia no está lista para entregarse.",
+            "socraticMiniHint": "Revisa los 4 bloques del cartel de aula: encabezado, EXPONE, SOLICITA y..."
+          }
+        },
+        {
+          "id": "st5-3-c2",
+          "conceptTag": "diferenciar-expone-solicita",
+          "conceptLabel": "Separar hechos (EXPONE) de peticiones (SOLICITA)",
+          "type": "editing-lab",
+          "typeLabel": "Laboratorio de instancia",
+          "criterionId": "5.1-ins",
+          "oaId": "OA3",
+          "saberBasico": "B · La instancia formal: encabezado, expone, solicita",
+          "prompt": "Observa estas dos parejas de bloques para una instancia dirigida a la Dirección. ¿Cuál separa correctamente el contenido de EXPONE y el de SOLICITA?",
+          "contextCard": {
+            "badge": "Distinción clave · Ficha 4",
+            "title": "Cada dato en su casilla",
+            "body": "En EXPONE se cuentan los hechos objetivos y el motivo del problema. En SOLICITA se formula exactamente la acción o medida que se pide."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "EXPONE: Que se compren dos toldos azules mañana. / SOLICITA: Que en mayo hace mucho sol en el patio.",
+              "isCorrect": false,
+              "wrongHintBrief": "Están al revés: la petición aparece en EXPONE y el hecho en SOLICITA."
+            },
+            {
+              "id": "b",
+              "text": "EXPONE: Que no nos gusta el calor. / SOLICITA: Que hagan algo pronto.",
+              "isCorrect": false,
+              "wrongHintBrief": "Ambos bloques son demasiado vagos y no aportan hechos precisos ni una petición concreta."
+            },
+            {
+              "id": "c",
+              "text": "EXPONE: Que en el patio sur no existe actualmente ningún elemento de sombra y que en mayo y junio la temperatura supera los 28 °C durante el recreo. / SOLICITA: Que se estudie instalar un toldo o plantar arbolado de sombra antes del próximo verano.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "EXPONE: Estimada Directora, hola. / SOLICITA: Firmado en abril por 5.º A.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso mezcla el saludo del encabezado y la firma del cierre, sin hechos ni petición."
+            }
+          ],
+          "positiveFeedback": "¡Impecable! En EXPONE presentas hechos comprobables y en SOLICITA concretas una petición realista y respetuosa.",
+          "missionConnection": "Separar bien hechos y petición evita malentendidos y hace que tu instancia parezca redactada por profesionales.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-3-c2-s1",
+              "stepTitle": "Paso 1 · ¿Qué va dentro de EXPONE?",
+              "question": "Si lees la palabra «EXPONE», ¿qué tipo de información debe ir justo debajo?",
+              "clue": "Exponer significa explicar con claridad qué situación ocurre.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Los hechos objetivos y motivos que describen el problema.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En EXPONE explicamos la realidad que motiva el escrito."
+                },
+                {
+                  "id": "b",
+                  "text": "La firma y la fecha de entrega.",
+                  "isRightDirection": false,
+                  "feedback": "Eso corresponde al cierre del documento."
+                },
+                {
+                  "id": "c",
+                  "text": "Únicamente la petición final.",
+                  "isRightDirection": false,
+                  "feedback": "La petición tiene su propio bloque: SOLICITA."
+                }
+              ]
+            },
+            {
+              "id": "st5-3-c2-s2",
+              "stepTitle": "Paso 2 · ¿Qué va dentro de SOLICITA?",
+              "question": "Entonces, ¿cuál de las opciones coloca los hechos del calor en EXPONE y la medida propuesta (toldo o arbolado) en SOLICITA?",
+              "clue": "Revisa cuidadosamente el orden de los dos bloques en cada opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que pone los toldos en EXPONE y el sol en SOLICITA.",
+                  "isRightDirection": false,
+                  "feedback": "Esa tiene los bloques intercambiados."
+                },
+                {
+                  "id": "b",
+                  "text": "La que detalla la falta de sombra y los 28 °C en EXPONE y pide estudiar un toldo o arbolado en SOLICITA.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "c",
+                  "text": "La que solo dice «que hagan algo pronto».",
+                  "isRightDirection": false,
+                  "feedback": "«Algo» no es una petición concreta."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-3-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · EXPONE vs. SOLICITA",
+            "prompt": "Lee esta frase de una instancia: «Que se repinten las franjas blancas del paso de peatones de la calle del Parque y se coloque una señal de zona escolar». ¿En qué bloque debe ir?",
+            "options": [
+              {
+                "id": "a",
+                "text": "En el bloque EXPONE, porque cuenta el pasado.",
+                "isCorrect": false,
+                "wrongHintBrief": "No describe cómo está ahora la calle, sino la acción concreta que se pide."
+              },
+              {
+                "id": "b",
+                "text": "En el bloque SOLICITA, porque expresa la petición concreta dirigida al Ayuntamiento.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "c",
+                "text": "En el cierre, junto a la firma.",
+                "isCorrect": false,
+                "wrongHintBrief": "En el cierre van la despedida, el lugar, la fecha y la firma."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Toda acción concreta que se pide a la institución corresponde al bloque SOLICITA.",
+            "socraticMiniHint": "Pregúntate: ¿esta frase explica lo que pasa o pide lo que queremos que se haga?"
+          }
+        },
+        {
+          "id": "st5-3-c3",
+          "conceptTag": "coherencia-editorial-instancia",
+          "conceptLabel": "Mantener coherencia entre el editorial y la instancia",
+          "type": "case-analysis",
+          "typeLabel": "Coherencia del producto",
+          "criterionId": "5.1-ins",
+          "oaId": "OA3",
+          "saberBasico": "B · La instancia formal: encabezado, expone, solicita",
+          "prompt": "En tu editorial defendiste crear un «Rincón de lectura tranquilo» en dos bancos del patio. Al pasar a redactar la instancia (Sesión 7), ¿qué bloque SOLICITA mantiene plena coherencia con tu editorial?",
+          "contextCard": {
+            "badge": "Alerta de la sesión 7 · Ficha 6",
+            "title": "Dos textos, una misma causa",
+            "body": "El editorial y la instancia forman una pareja inseparable: si el editorial defiende una causa y la instancia pide otra diferente, la campaña pierde credibilidad."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "SOLICITA: Que se compren balones nuevos para las canastas de baloncesto.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso cambia por completo de causa respecto al editorial sobre el rincón de lectura."
+            },
+            {
+              "id": "b",
+              "text": "SOLICITA: Que se habiliten dos bancos de la zona arbolada como «Rincón de lectura» durante el recreo y se coloque un cartel de uso respetuoso.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "SOLICITA: Que se pinte el paso de peatones de la avenida principal.",
+              "isCorrect": false,
+              "wrongHintBrief": "Esa causa es válida en sí misma, pero no coincide con lo que defendiste en tu editorial."
+            },
+            {
+              "id": "d",
+              "text": "SOLICITA: Que el alumnado pueda leer cualquier libro que quiera en su casa.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso no requiere permiso del colegio ni responde a la necesidad del recreo."
+            }
+          ],
+          "positiveFeedback": "¡Coherencia total! Editorial e instancia reman en la misma dirección: lo que defendiste públicamente se convierte en una petición concreta y viable.",
+          "missionConnection": "En el Taller Final comprobarás que todos los pasos de tu editorial y tu instancia responden a la misma causa elegida.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-3-c3-s1",
+              "stepTitle": "Paso 1 · Comprobar la causa común",
+              "question": "Si tu editorial convence a la comunidad sobre un «Rincón de lectura en el recreo», ¿de qué debe tratar tu instancia?",
+              "clue": "Editorial e instancia son dos caras de la misma campaña.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "De otro tema cualquiera para aprovechar el papel.",
+                  "isRightDirection": false,
+                  "feedback": "Cambiar de tema confunde al destinatario y rompe la campaña."
+                },
+                {
+                  "id": "b",
+                  "text": "Exactamente de la misma causa: pedir formalmente habilitar ese rincón de lectura en el patio.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así los argumentos del editorial respaldan directamente la solicitud."
+                },
+                {
+                  "id": "c",
+                  "text": "De lo que hacemos en casa por la tarde.",
+                  "isRightDirection": false,
+                  "feedback": "La instancia pide una medida concreta en el espacio escolar."
+                }
+              ]
+            },
+            {
+              "id": "st5-3-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la solicitud coherente",
+              "question": "¿Cuál de las opciones del reto solicita exactamente habilitar dos bancos como rincón de lectura?",
+              "clue": "Busca la petición que nombra el «Rincón de lectura» y la zona arbolada del patio.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de los balones nuevos.",
+                  "isRightDirection": false,
+                  "feedback": "Eso pertenece a otra causa diferente."
+                },
+                {
+                  "id": "b",
+                  "text": "La de habilitar dos bancos de la zona arbolada como «Rincón de lectura».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y selecciona esa respuesta."
+                },
+                {
+                  "id": "c",
+                  "text": "La del paso de peatones.",
+                  "isRightDirection": false,
+                  "feedback": "Esa era otra causa distinta."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-3-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Coherencia editorial-instancia",
+            "prompt": "Un equipo escribió su editorial sobre la falta de aparcabicis seguros en la entrada del cole. ¿Qué instancia es coherente con ese editorial?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Una instancia al Ayuntamiento solicitando instalar un módulo de aparcabicis junto a la puerta principal del colegio.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Una instancia a Dirección pidiendo cambiar las cortinas del aula de música.",
+                "isCorrect": false,
+                "wrongHintBrief": "No tiene ninguna relación con el editorial sobre los aparcabicis."
+              },
+              {
+                "id": "c",
+                "text": "Una nota a un amigo invitándole a dar un paseo en bicicleta el domingo.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ni es una instancia formal ni resuelve la causa del editorial."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Ambos textos defienden la misma causa y se dirigen a la institución competente.",
+            "socraticMiniHint": "Elige la instancia que pide exactamente la solución al problema presentado en el editorial (los aparcabicis)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st5-4",
+      "order": 4,
+      "title": "Bisturí de Cortesía y Conectores de Causa",
+      "subtitle": "Usar fórmulas formales y enlazar razones con «debido a» y «puesto que»",
+      "phase": "Práctica guiada",
+      "sessionsRef": "Sesión 5 · Ficha 5",
+      "icon": "Feather",
+      "accentColor": "sky",
+      "criterionIds": ["9.1-cor"],
+      "oaIds": ["OA4"],
+      "saberBasicoSummary": "Aplicar fórmulas de cortesía, tratamiento de usted y conectores de causa en textos formales.",
+      "introStory": "Un tono seco o exigente puede cerrar una puerta incluso cuando tienes razón. Con el «Bisturí de cortesía» aprenderás a pulir tus frases con fórmulas respetuosas y conectores de causa que demuestran claridad y madurez.",
+      "helperPoster": {
+        "title": "Cartel de aula · Cortesía y Conectores de Causa",
+        "subtitle": "Herramientas lingüísticas de la Ficha 5",
+        "items": [
+          { "label": "Cortesía formal", "detail": "«Estimado/a...», «Nos dirigimos a usted...», «Le rogamos que valore...», «Atentamente»." },
+          { "label": "«Debido a» + nombre", "detail": "Va seguido de un sustantivo o grupo nominal: «Debido al calor intenso...», «Debido al desgaste de la pintura...»." },
+          { "label": "«Puesto que» / «Ya que» + verbo", "detail": "Va seguido de una oración con verbo: «...puesto que más de 300 niños cruzan cada día»." }
+        ]
+      },
+      "starReflection": {
+        "title": "Reto Estrella de Cortesía",
+        "prompt": "Reescribe mentalmente esta frase seca usando una fórmula de cortesía y un conector de causa: «Poned sombra en el patio porque hace calor»."
+      },
+      "challenges": [
+        {
+          "id": "st5-4-c1",
+          "conceptTag": "formulas-cortesia-institucional",
+          "conceptLabel": "Aplicar tratamiento de usted y fórmulas de cortesía",
+          "type": "editing-lab",
+          "typeLabel": "Bisturí de cortesía",
+          "criterionId": "9.1-cor",
+          "oaId": "OA4",
+          "saberBasico": "D · Registro formal, cortesía y conectores de causa",
+          "prompt": "Queremos pedir al Ayuntamiento una reunión para presentar nuestra propuesta de seguridad vial. ¿Qué formulación emplea correctamente la cortesía formal y el tratamiento de «usted»?",
+          "contextCard": {
+            "badge": "Cartel de cortesía · Ficha 5",
+            "title": "La cortesía formal abre puertas",
+            "body": "En los textos institucionales se evita el imperativo seco («haced», «poned») y se usan fórmulas de cortesía con trato de «usted» («le solicitamos», «agradeceríamos»)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Oye, alcalde, pásate por el cole esta semana que tenemos que hablar contigo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Usa tuteo («pásate», «contigo») y un trato coloquial inapropiado para una institución."
+            },
+            {
+              "id": "b",
+              "text": "«Exigimos que vengáis al colegio inmediatamente a escuchar nuestras quejas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "El tono exigente y el «vengáis» carecen de cortesía institucional."
+            },
+            {
+              "id": "c",
+              "text": "«Estimado Sr. Alcalde: Le agradeceríamos que valorase recibir a una representación de 5.º de Primaria para presentarle nuestra propuesta de seguridad vial.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Hola, ¿te importaría venir un ratito si no estás muy liado?»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es amable, pero sigue usando registro informal («hola», «te», «un ratito», «liado»)."
+            }
+          ],
+          "positiveFeedback": "¡Cortesía impecable! El saludo formal, el trato de usted («le agradeceríamos», «valorase», «presentarle») y el condicional de cortesía invitan al diálogo y transmiten seriedad.",
+          "missionConnection": "Estas fórmulas te servirán directamente en el encabezado, la solicitud y la despedida de tu instancia.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-4-c1-s1",
+              "stepTitle": "Paso 1 · Revisar el tratamiento",
+              "question": "Cuando nos dirigimos a un alcalde o directora en una instancia, ¿qué pronombre y formas verbales debemos usar?",
+              "clue": "Compara «te importaría» / «pásate» con «le agradeceríamos» / «valorase».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "El tratamiento formal de «usted» («le», «su», «valorase»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El trato de usted marca el registro formal institucional."
+                },
+                {
+                  "id": "b",
+                  "text": "El tuteo con expresiones como «un ratito» o «liado».",
+                  "isRightDirection": false,
+                  "feedback": "Eso pertenece al registro coloquial de confianza."
+                },
+                {
+                  "id": "c",
+                  "text": "Órdenes directas como «exigimos que vengáis».",
+                  "isRightDirection": false,
+                  "feedback": "Un tono autoritario dificulta que escuchen nuestra propuesta."
+                }
+              ]
+            },
+            {
+              "id": "st5-4-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la frase cortés y formal",
+              "question": "¿Cuál de las opciones del reto combina saludo institucional, trato de usted y condicional de cortesía?",
+              "clue": "Busca la que empieza por «Estimado Sr. Alcalde».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que comienza con «Estimado Sr. Alcalde: Le agradeceríamos...».",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y elige esa opción."
+                },
+                {
+                  "id": "b",
+                  "text": "La de «¿te importaría venir un ratito?».",
+                  "isRightDirection": false,
+                  "feedback": "Aunque es simpática, tutea y usa léxico coloquial."
+                },
+                {
+                  "id": "c",
+                  "text": "La de «Oye, alcalde».",
+                  "isRightDirection": false,
+                  "feedback": "Es demasiado informal."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-4-c1-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Cortesía formal",
+            "prompt": "Sustituye esta frase seca: «Tenéis que arreglar el columpio roto». ¿Cuál es la versión formal y cortés adecuada para una instancia?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Solicitamos respetuosamente que se revise y repare el columpio averiado del patio infantil para garantizar la seguridad del alumnado.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Porfa, arreglad el columpio cuando podáis que está fatal.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Usa «porfa», «arreglad» y «fatal», propios del registro informal."
+              },
+              {
+                "id": "c",
+                "text": "«Arreglen el columpio ya o no salimos más al patio.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Suena a orden y amenaza, sin cortesía."
+              }
+            ],
+            "positiveFeedback": "¡Excelente bisturí de cortesía! Firme en el objetivo, clara en el motivo y plenamente respetuosa.",
+            "socraticMiniHint": "Busca la frase que usa «Solicitamos respetuosamente» y un lenguaje formal sin órdenes secas ni coloquialismos."
+          }
+        },
+        {
+          "id": "st5-4-c2",
+          "conceptTag": "conectores-causa-uso",
+          "conceptLabel": "Emplear correctamente «debido a» y «puesto que»",
+          "type": "editing-lab",
+          "typeLabel": "Gramática en contexto",
+          "criterionId": "9.1-cor",
+          "oaId": "OA4",
+          "saberBasico": "D · Registro formal, cortesía y conectores de causa",
+          "prompt": "Completa estas dos frases formales eligiendo la pareja que emplea correctamente los conectores de causa «debido a» y «puesto que»:",
+          "contextCard": {
+            "badge": "Conectores de causa · Ficha 5",
+            "title": "Truco infalible del conector causal",
+            "body": "1) «_______ el desgaste de la pintura, el paso de peatones apenas se distingue.»  |  2) «Proponemos actuar pronto, _______ la seguridad escolar es prioritaria.»"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "1) Puesto que  |  2) debido a",
+              "isCorrect": false,
+              "wrongHintBrief": "Fíjate: «Puesto que el desgaste...» no lleva verbo detrás, y «debido a la seguridad escolar es prioritaria» lleva una oración con verbo («es»)."
+            },
+            {
+              "id": "b",
+              "text": "1) Debido a (Debido al desgaste...)  |  2) puesto que (...puesto que la seguridad escolar es prioritaria)",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "1) Sin embargo  |  2) aunque",
+              "isCorrect": false,
+              "wrongHintBrief": "Esos conectores indican contraste, no causa."
+            },
+            {
+              "id": "d",
+              "text": "1) Y  |  2) pues nada",
+              "isCorrect": false,
+              "wrongHintBrief": "No expresan causa ni pertenecen al registro formal."
+            }
+          ],
+          "positiveFeedback": "¡Dominio gramatical excelente! «Debido a» introduce un grupo nominal («el desgaste de la pintura») y «puesto que» introduce una oración completa con verbo («la seguridad escolar es prioritaria»).",
+          "missionConnection": "Alternar «debido a», «puesto que» y «ya que» en lugar de repetir siempre «porque» elevará inmediatamente el estilo de tu editorial e instancia.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-4-c2-s1",
+              "stepTitle": "Paso 1 · Mirar qué viene detrás del hueco",
+              "question": "Observa lo que sigue al primer hueco: «el desgaste de la pintura». ¿Hay algún verbo conjugado ahí o es un grupo nominal (nombre)?",
+              "clue": "Compara «el desgaste de la pintura» con «la seguridad escolar es prioritaria».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Es un grupo nominal (sin verbo conjugado), por eso necesita «debido a».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! «Debido a» (o «debido al») siempre va delante de un sustantivo o grupo nominal."
+                },
+                {
+                  "id": "b",
+                  "text": "Tiene dos verbos conjugados.",
+                  "isRightDirection": false,
+                  "feedback": "«Desgaste» y «pintura» son sustantivos, no verbos conjugados."
+                },
+                {
+                  "id": "c",
+                  "text": "Da igual qué venga detrás, todos los conectores sirven para todo.",
+                  "isRightDirection": false,
+                  "feedback": "Si decimos «puesto que el desgaste», la frase queda coja porque falta el verbo."
+                }
+              ]
+            },
+            {
+              "id": "st5-4-c2-s2",
+              "stepTitle": "Paso 2 · Comprobar el segundo hueco",
+              "question": "En «_______ la seguridad escolar es prioritaria» sí aparece el verbo «es». ¿Qué conector causal encaja ahí?",
+              "clue": "Revisa el cartel: ¿cuál va seguido de una oración con verbo?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Puesto que» (o «ya que»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! 1) Debido a · 2) puesto que. Ya puedes marcar la respuesta correcta."
+                },
+                {
+                  "id": "b",
+                  "text": "«Sin embargo».",
+                  "isRightDirection": false,
+                  "feedback": "«Sin embargo» indica oposición, no causa."
+                },
+                {
+                  "id": "c",
+                  "text": "«Debido a».",
+                  "isRightDirection": false,
+                  "feedback": "Delante de una oración con verbo («es»), usamos «puesto que» o «ya que»."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-4-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Conectores de causa",
+            "prompt": "¿Cuál de estas oraciones utiliza CORRECTAMENTE el conector de causa?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Solicitamos plantar árboles en el patio sur, puesto que el calor extremo dificulta el juego al aire libre en junio.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Solicitamos plantar árboles, debido a hace mucho calor en junio.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Debido a» no se une directamente a un verbo conjugado («hace»); sería «debido al calor» o «puesto que hace calor»."
+              },
+              {
+                "id": "c",
+                "text": "«Solicitamos plantar árboles, puesto que el calor extremo de junio.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Falta un verbo después de «puesto que»."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! «Puesto que» enlaza de maravilla con la oración «el calor extremo dificulta el juego...».",
+            "socraticMiniHint": "Comprueba la regla: «debido a» + sustantivo; «puesto que» + oración con verbo."
+          }
+        },
+        {
+          "id": "st5-4-c3",
+          "conceptTag": "elevar-registro-peticion",
+          "conceptLabel": "Mejorar la formalidad y precisión de un borrador",
+          "type": "editing-lab",
+          "typeLabel": "Pulido de registro",
+          "criterionId": "9.1-cor",
+          "oaId": "OA4",
+          "saberBasico": "D · Registro formal, cortesía y conectores de causa",
+          "prompt": "Un alumno escribió este borrador para su instancia: «Pedimos poner sombras porque pega mucho el sol y nos agobiamos un montón». ¿Qué versión lo eleva al registro formal con cortesía y conector causal?",
+          "contextCard": {
+            "badge": "Bisturí de cortesía · Ficha 5",
+            "title": "De borrador oral a texto oficial",
+            "body": "No hace falta usar palabras rarísimas: el registro formal busca claridad, precisión léxica, cortesía y conectores bien elegidos."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Queremos que pongáis sombra ya porque hace un solazo tremendo y es insoportable.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue en registro coloquial («pongáis», «solazo») y con tono exigente."
+            },
+            {
+              "id": "b",
+              "text": "«Pedimos que se considere instalar elementos de sombra en el patio, puesto que la exposición solar intensa en los meses cálidos afecta al bienestar del alumnado.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Se impetra la erección inmediata de cubiertas fotoprotectoras contra la radiación heliocéntrica.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Resulta artificialmente rebuscado; formal significa preciso y claro, no incomprensible."
+            },
+            {
+              "id": "d",
+              "text": "«Hola, a ver si nos ponéis algo para el sol porque nos agobiamos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Mantiene el tuteo, el «hola» y palabras imprecisas («algo»)."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! Cambiaste «pega mucho el sol» y «nos agobiamos un montón» por expresiones precisas, corteses y enlazadas con «puesto que».",
+          "missionConnection": "Esta técnica de «pasar el bisturí» hará que tus borradores de las sesiones 6 y 7 brillen en la rúbrica.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-4-c3-s1",
+              "stepTitle": "Paso 1 · Ni callejero ni incomprensible",
+              "question": "Al mejorar un texto para una institución, ¿qué equilibrio buscamos en el registro formal?",
+              "clue": "Compara «solazo tremendo», «radiación heliocéntrica» y «exposición solar intensa».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Un vocabulario preciso, cortés y totalmente comprensible para quien lo lee.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La claridad y la precisión convencen mucho más que las palabras raras."
+                },
+                {
+                  "id": "b",
+                  "text": "Palabras tan raras que necesiten diccionario en cada línea.",
+                  "isRightDirection": false,
+                  "feedback": "El rebuscamiento artificial oscurece el mensaje."
+                },
+                {
+                  "id": "c",
+                  "text": "Dejar las expresiones de patio como «un montón» o «solazo».",
+                  "isRightDirection": false,
+                  "feedback": "En una instancia oficial conviene sustituir las expresiones coloquiales."
+                }
+              ]
+            },
+            {
+              "id": "st5-4-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la versión equilibrada",
+              "question": "¿Cuál de las opciones elimina los coloquialismos, usa «puesto que» y resulta clara y cortés?",
+              "clue": "Busca la que habla de «elementos de sombra» y «bienestar del alumnado».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de «cubiertas fotoprotectoras contra la radiación heliocéntrica».",
+                  "isRightDirection": false,
+                  "feedback": "Esa cae en el rebuscamiento artificial."
+                },
+                {
+                  "id": "b",
+                  "text": "La que pide considerar elementos de sombra «puesto que la exposición solar intensa... afecta al bienestar del alumnado».",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "c",
+                  "text": "La de «a ver si nos ponéis algo».",
+                  "isRightDirection": false,
+                  "feedback": "Sigue siendo coloquial e imprecisa."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-4-c3-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Registro formal",
+            "prompt": "¿Cuál de estas frases transforma mejor «Hay un montón de coches que van súper rápido y da miedo cruzar» en lenguaje formal con conector causal?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Debido a la elevada velocidad de algunos vehículos en horario escolar, cruzar la calle genera inseguridad en las familias.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Los coches corren mogollón y la gente flipa al cruzar.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Usa expresiones muy coloquiales («mogollón», «flipa»)."
+              },
+              {
+                "id": "c",
+                "text": "«Los bólidos motorizados exceden la celeridad cinética admisible.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Resulta artificial y poco natural."
+              }
+            ],
+            "positiveFeedback": "¡Estupendo! Precisa, natural, formal y con «Debido a» perfectamente empleado.",
+            "socraticMiniHint": "Elige la versión clara y precisa que sustituye «un montón» y «súper rápido» usando «Debido a»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st5-5",
+      "order": 5,
+      "title": "Mesa de Revisión Ética: Lenguaje Asertivo",
+      "subtitle": "Transformar el enfado en argumentos firmes y respetuosos",
+      "phase": "Revisión",
+      "sessionsRef": "Sesión 8 · Lista de cotejo del ciudadano",
+      "icon": "Scale",
+      "accentColor": "rose",
+      "criterionIds": ["10.2-ase"],
+      "oaIds": ["OA5"],
+      "saberBasicoSummary": "Detectar términos agresivos y sustituirlos por lenguaje asertivo y respetuoso.",
+      "introStory": "Llegamos a la Mesa de Revisión Ética. A veces, cuando una causa nos importa mucho, el enfado se cuela en nuestras palabras. Aquí aprenderás a distinguir firmeza de agresividad para reclamar con respeto ejemplar.",
+      "helperPoster": {
+        "title": "Cartel de aula · La Brújula de la Asertividad",
+        "subtitle": "Firme con el problema, respetuoso con las personas",
+        "items": [
+          { "label": "Tono agresivo (evitar)", "detail": "Ataca, culpa o generaliza («nunca hacéis caso», «es una vergüenza»). Cierra puertas." },
+          { "label": "Tono pasivo (evitar)", "detail": "Se disculpa por opinar o renuncia a defender la causa («da igual, no importa»)." },
+          { "label": "Tono asertivo (objetivo)", "detail": "Expone el problema con calma, firmeza y respeto, y propone soluciones constructivas." }
+        ]
+      },
+      "starReflection": {
+        "title": "Reto Estrella de Convivencia",
+        "prompt": "Recuerda una ocasión en la que alguien te pidió algo enfadado frente a otra en la que te lo pidió con calma y respeto: ¿por qué nos cuesta menos escuchar y colaborar cuando hay asertividad?"
+      },
+      "challenges": [
+        {
+          "id": "st5-5-c1",
+          "conceptTag": "identificar-lenguaje-asertivo",
+          "conceptLabel": "Distinguir tono asertivo frente a agresivo y pasivo",
+          "type": "classification",
+          "typeLabel": "Brújula ética",
+          "criterionId": "10.2-ase",
+          "oaId": "OA5",
+          "saberBasico": "B · Lenguaje asertivo y ético: de lo agresivo a lo respetuoso",
+          "prompt": "Tres equipos quieren reclamar que se repare una fuente estropeada del patio. ¿Cuál de estos mensajes emplea un LENGUAJE ASERTIVO (firme y respetuoso a la vez)?",
+          "contextCard": {
+            "badge": "Mesa de revisión ética · Sesión 8",
+            "title": "Firmeza sin agresividad",
+            "body": "Ser asertivo no significa callarse ni pedir perdón por reclamar; significa defender un derecho con serenidad y sin faltar al respeto."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Es vergonzoso que a nadie le importe si pasamos sed; siempre pasáis de los alumnos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es un tono agresivo: acusa, generaliza con «siempre» y ataca a las personas."
+            },
+            {
+              "id": "b",
+              "text": "«Perdón por molestar, seguro que tenéis cosas más importantes y da igual si no se arregla nunca...»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es un tono pasivo: resta valor a una necesidad real y casi renuncia a pedir ayuda."
+            },
+            {
+              "id": "c",
+              "text": "«Hemos observado que la fuente del patio norte lleva diez días averiada y necesitamos acceso a agua potable en el recreo; por ello solicitamos valorar su reparación prioritaria.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«¡O la arregláis mañana mismo o montamos un lío enorme!»",
+              "isCorrect": false,
+              "wrongHintBrief": "Usa amenazas y agresividad, lo contrario de la comunicación democrática."
+            }
+          ],
+          "positiveFeedback": "¡Asertividad de 10! No atacas ni te encoges: presentas el hecho con precisión, explicas la necesidad y solicitas una solución con respeto.",
+          "missionConnection": "Este equilibrio entre firmeza y respeto hará que quien lea tu editorial y tu instancia quiera escucharte.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-5-c1-s1",
+              "stepTitle": "Paso 1 · Descartar los extremos",
+              "question": "¿Cuál es la diferencia entre un tono agresivo, uno pasivo y uno asertivo?",
+              "clue": "Piensa en un punto de equilibrio: defender la causa sin herir ni rendirse.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "El asertivo defiende la petición con claridad y firmeza, manteniendo siempre el respeto hacia las personas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ni ataca con reproches ni dice «da igual»."
+                },
+                {
+                  "id": "b",
+                  "text": "El asertivo consiste en decir «da igual, perdón por molestar» para no incomodar.",
+                  "isRightDirection": false,
+                  "feedback": "Eso es estilo pasivo: renuncia a defender un derecho legítimo."
+                },
+                {
+                  "id": "c",
+                  "text": "El asertivo usa palabras duras como «vergonzoso» o «siempre pasáis» para demostrar firmeza.",
+                  "isRightDirection": false,
+                  "feedback": "Esas expresiones son agresivas y ponen al receptor a la defensiva."
+                }
+              ]
+            },
+            {
+              "id": "st5-5-c1-s2",
+              "stepTitle": "Paso 2 · Identificar el mensaje asertivo",
+              "question": "Entre las cuatro opciones, ¿cuál describe el problema de la fuente con datos y pide su reparación con calma y respeto?",
+              "clue": "Busca la opción que menciona «diez días averiada» y «reparación prioritaria».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que dice «Hemos observado que la fuente del patio norte lleva diez días averiada...».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "La de «Perdón por molestar... da igual».",
+                  "isRightDirection": false,
+                  "feedback": "Esa es pasiva."
+                },
+                {
+                  "id": "c",
+                  "text": "La de «montamos un lío enorme».",
+                  "isRightDirection": false,
+                  "feedback": "Esa es agresiva."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-5-c1-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Tono asertivo",
+            "prompt": "¿Cuál de estas frases defiende una causa de forma ASERTIVA?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Nos preocupa la visibilidad del paso de peatones en días de lluvia y proponemos añadir señalización reflectante para proteger al alumnado.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Los responsables del barrio no hacen nada bien y luego pasan desgracias.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un reproche agresivo y generalizador."
+              },
+              {
+                "id": "c",
+                "text": "«Bueno, si no queréis pintarlo tampoco pasa nada, ya correremos al cruzar.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es pasivo y renuncia a la seguridad."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Expresa preocupación legítima y propone una medida concreta sin atacar a nadie.",
+            "socraticMiniHint": "Busca la frase que une firmeza en la propuesta y respeto hacia el destinatario."
+          }
+        },
+        {
+          "id": "st5-5-c2",
+          "conceptTag": "sustituir-terminos-agresivos",
+          "conceptLabel": "Detectar y sustituir términos agresivos en un borrador",
+          "type": "editing-lab",
+          "typeLabel": "Revisión ética",
+          "criterionId": "10.2-ase",
+          "oaId": "OA5",
+          "saberBasico": "B · Lenguaje asertivo y ético: de lo agresivo a lo respetuoso",
+          "prompt": "En el borrador de un editorial aparece esta frase: «Los mayores nunca escuchan a los niños y tienen el patio hecho una pena por pura dejadez». ¿Cómo la reescribirías en la Mesa de Revisión Ética?",
+          "contextCard": {
+            "badge": "Lista de cotejo del ciudadano · Sesión 8",
+            "title": "Detectar palabras que cierran puertas",
+            "body": "Palabras como «nunca», «siempre», «dejadez» o «hecho una pena» atacan a las personas. Sustitúyelas por hechos concretos y propuestas de colaboración."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Los adultos jamás nos hacen caso y deberían avergonzarse de cómo está el patio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Mantiene o incluso aumenta el ataque personal («jamás», «deberían avergonzarse»)."
+            },
+            {
+              "id": "b",
+              "text": "«El patio escolar ofrece grandes posibilidades, pero necesita mejorar sus zonas de sombra; como alumnado de 5.º queremos aportar nuestra mirada y colaborar en posibles soluciones.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«No tenemos nada que decir sobre el patio porque los niños no podemos opinar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Cae en la pasividad y abandona la causa ciudadana."
+            },
+            {
+              "id": "d",
+              "text": "«El patio está fatal, aunque bueno, suponemos que tampoco es tan culpa vuestra.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue usando términos vagos («fatal») y un reproche encubierto («culpa vuestra»)."
+            }
+          ],
+          "positiveFeedback": "¡Transformación ejemplar! Has cambiado la acusación por un enfoque constructivo que valora el espacio, señala la mejora necesaria y ofrece colaboración.",
+          "missionConnection": "Esta habilidad de transformar el enfado en argumentos es la esencia ética de la SA5.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-5-c2-s1",
+              "stepTitle": "Paso 1 · Localizar las palabras agresivas",
+              "question": "En la frase original, ¿qué expresiones generan rechazo y ponen a la defensiva al lector?",
+              "clue": "Fíjate en las acusaciones hacia las personas en vez de hablar del espacio.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Nunca escuchan», «hecho una pena» y «pura dejadez».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Son generalizaciones y acusaciones que desvían la atención del problema real."
+                },
+                {
+                  "id": "b",
+                  "text": "Las palabras «patio» y «niños».",
+                  "isRightDirection": false,
+                  "feedback": "Esas son palabras neutras."
+                },
+                {
+                  "id": "c",
+                  "text": "No hay ninguna expresión agresiva en la frase.",
+                  "isRightDirection": false,
+                  "feedback": "Acusar de «pura dejadez» y decir «nunca escuchan» resulta muy acusatorio."
+                }
+              ]
+            },
+            {
+              "id": "st5-5-c2-s2",
+              "stepTitle": "Paso 2 · Elegir la reescritura constructiva",
+              "question": "¿Qué versión se centra en la mejora del patio y ofrece colaboración respetuosa sin acusar a nadie?",
+              "clue": "Busca la opción que reconoce posibilidades, señala la necesidad de sombra y propone colaborar.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de «deberían avergonzarse».",
+                  "isRightDirection": false,
+                  "feedback": "Esa sigue atacando a las personas."
+                },
+                {
+                  "id": "b",
+                  "text": "La que señala que el patio necesita mejorar sus zonas de sombra y ofrece la colaboración del alumnado.",
+                  "isRightDirection": true,
+                  "feedback": "¡Excelente! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "c",
+                  "text": "La que renuncia a opinar.",
+                  "isRightDirection": false,
+                  "feedback": "Renunciar es pasividad, no asertividad."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-5-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Sustituir agresividad",
+            "prompt": "Sustituye de forma asertiva esta frase de un borrador: «Es ridículo que no haya bancos para leer tranquilos».",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Creemos que habilitar dos bancos como zona tranquila de lectura enriquecería la convivencia durante el recreo.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Es absurdo e intolerable que nadie haya pensado en esto.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Solo cambia «ridículo» por otras palabras igual de agresivas."
+              },
+              {
+                "id": "c",
+                "text": "«Bueno, da igual, nos sentaremos en el suelo aunque moleste.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Cae en la pasividad sin proponer solución."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Eliminas la descalificación («ridículo») y planteas el beneficio positivo para la convivencia.",
+            "socraticMiniHint": "Elige la reescritura que quita descalificaciones y propone la mejora en positivo."
+          }
+        },
+        {
+          "id": "st5-5-c3",
+          "conceptTag": "coevaluacion-lista-cotejo-ciudadano",
+          "conceptLabel": "Dar feedback concreto con la lista de cotejo del ciudadano",
+          "type": "decision",
+          "typeLabel": "Coevaluación guiada",
+          "criterionId": "10.2-ase",
+          "oaId": "OA5",
+          "saberBasico": "B · Lenguaje asertivo y ético: de lo agresivo a lo respetuoso",
+          "prompt": "En la Mesa de Revisión Ética revisas en pareja el borrador de un compañero (tiene buenos argumentos, pero tutea a la directora y escribe «es injustísimo»). Según la lista de cotejo, ¿cuál es el mejor feedback que puedes devolverle?",
+          "contextCard": {
+            "badge": "Coevaluación · Sesión 8",
+            "title": "Regla de la Mesa de Revisión",
+            "body": "La lista de cotejo del ciudadano pide devolver dos mejoras concretas y respetuosas que ayuden al autor a mejorar su texto sin desanimarlo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Está todo súper bien, no cambies nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Un comentario vago no ayuda al compañero a detectar el tuteo ni el tono emocional excesivo."
+            },
+            {
+              "id": "b",
+              "text": "«Esto está mal escrito y no sirve para mandarlo a nadie.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es destructivo y no explica qué cambiar ni cómo mejorarlo."
+            },
+            {
+              "id": "c",
+              "text": "«Tus argumentos son muy claros. Te propongo dos mejoras concretas: 1) cambiar el tuteo por tratamiento de usted («le solicitamos»); 2) sustituir «es injustísimo» por una frase asertiva como «consideramos necesario mejorarlo».»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Cambia el color del bolígrafo para que quede más bonito.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Se fija solo en lo decorativo y pasa por alto el registro y el tono ético."
+            }
+          ],
+          "positiveFeedback": "¡Feedback de oro! Empiezas reconociendo una fortaleza real y propones dos mejoras concretas, respetuosas y accionables.",
+          "missionConnection": "Aprender a revisar con criterio convierte a toda la clase en un verdadero consejo editorial.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-5-c3-s1",
+              "stepTitle": "Paso 1 · ¿Para qué sirve la coevaluación?",
+              "question": "Cuando revisamos el texto de un compañero con la lista de cotejo, ¿qué le ayuda más a aprender?",
+              "clue": "Piensa en cómo te gustaría que te dieran sugerencias sobre tu propio borrador.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Decirle «todo perfecto» aunque haya fallos, para terminar rápido.",
+                  "isRightDirection": false,
+                  "feedback": "Eso le impide mejorar antes de entregar el producto final."
+                },
+                {
+                  "id": "b",
+                  "text": "Señalar qué funciona bien y darle dos mejoras concretas y respetuosas sobre tono, registro o estructura.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El feedback concreto y amable convierte la revisión en aprendizaje real."
+                },
+                {
+                  "id": "c",
+                  "text": "Criticarle sin darle ninguna solución.",
+                  "isRightDirection": false,
+                  "feedback": "Criticar sin orientar desanima y no enseña cómo mejorar."
+                }
+              ]
+            },
+            {
+              "id": "st5-5-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la devolución útil",
+              "question": "¿Qué opción del reto señala una fortaleza y propone arreglar tanto el tuteo como la expresión «es injustísimo»?",
+              "clue": "Busca el comentario que numera dos mejoras concretas: 1) y 2).",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que valora los argumentos y propone cambiar el tuteo y sustituir «es injustísimo».",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Ya puedes seleccionarla en el reto."
+                },
+                {
+                  "id": "b",
+                  "text": "La de cambiar el color del bolígrafo.",
+                  "isRightDirection": false,
+                  "feedback": "Eso no resuelve los problemas de registro y asertividad."
+                },
+                {
+                  "id": "c",
+                  "text": "La de «está todo súper bien».",
+                  "isRightDirection": false,
+                  "feedback": "Es demasiado vaga."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-5-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Feedback ciudadano",
+            "prompt": "Al revisar la instancia de una compañera ves que falta la fecha y que escribió «puesto que el calor». ¿Qué sugerencia es más útil?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Tu petición está muy bien planteada. Como mejoras: añade el lugar y la fecha antes de la firma, y cambia «puesto que el calor» por «debido al calor» o añade un verbo.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Tiene fallos, repítela entera desde cero.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No concreta qué mejorar ni reconoce lo que ya está bien hecho."
+              },
+              {
+                "id": "c",
+                "text": "«Me gusta mucho tu letra, ya está lista para enviar.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Deja pasar dos fallos claros del protocolo y del conector."
+              }
+            ],
+            "positiveFeedback": "¡Gran labor de editor ciudadano! Concreto, respetuoso y muy útil.",
+            "socraticMiniHint": "Elige la devolución que felicita lo bueno y da instrucciones exactas para corregir la fecha y el conector."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st5-6",
+      "order": 6,
+      "title": "Taller Multimodal y Envío a la Institución",
+      "subtitle": "Maquetación formal, envío real o simulado y defensa oral cívica",
+      "phase": "Producción y Socialización",
+      "sessionsRef": "Sesiones 9 y 10 · Fichas 9 y 10",
+      "icon": "Send",
+      "accentColor": "emerald",
+      "criterionIds": ["10.2-env"],
+      "oaIds": ["OA6"],
+      "saberBasicoSummary": "Maquetar con calidad editorial e instancia, tramitar el envío y defender la causa oralmente.",
+      "introStory": "¡Última estación antes del Taller Final! Tus textos ya tienen fondo, protocolo, cortesía y ética. Ahora toca cuidarlos en su presentación formal, asegurarnos de que llegan a quien puede decidir y preparar tu defensa oral.",
+      "helperPoster": {
+        "title": "Cartel de aula · Maquetación, Envío y Defensa",
+        "subtitle": "Cómo hacer que tu escrito salga del aula con rigor",
+        "items": [
+          { "label": "1. Maquetación limpia", "detail": "Tipografía legible, márgenes ordenados, bloques visuales claros (EXPONE / SOLICITA destacados)." },
+          { "label": "2. Destinatario y canal", "detail": "Envío real al buzón de Dirección o registro municipal, o simulación rigurosa con acuse de recibo." },
+          { "label": "3. Defensa oral breve", "detail": "Explicar en 1 minuto tu causa, tu argumento principal y cómo la palabra formal mejora la convivencia." }
+        ]
+      },
+      "starReflection": {
+        "title": "Reto Estrella · Puente hacia la SA6",
+        "prompt": "En SA4 usaste la palabra para explorar, en SA5 para reclamar mejoras justas; ¿en qué momento de la vida escolar crees que necesitaremos «la palabra que consuela» (SA6)?"
+      },
+      "challenges": [
+        {
+          "id": "st5-6-c1",
+          "conceptTag": "maquetacion-formal-instancia",
+          "conceptLabel": "Elegir una maquetación formal clara y legible",
+          "type": "decision",
+          "typeLabel": "Taller de maquetación",
+          "criterionId": "10.2-env",
+          "oaId": "OA6",
+          "saberBasico": "B · Revisión, maquetación y envío del producto",
+          "prompt": "Vas a maquetar tu editorial y tu instancia en el Chromebook (o en papel limpio) antes de enviarlos. ¿Qué decisión de diseño corresponde a una presentación formal y eficaz?",
+          "contextCard": {
+            "badge": "Taller multimodal · Sesión 9",
+            "title": "La forma también comunica respeto",
+            "body": "Una instancia oficial o un editorial bien maquetado facilita la lectura a quien tiene que estudiarlo y refleja el cuidado del equipo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Usar seis tipos de letra distintos, colores fosforescentes y emojis en cada párrafo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Recarga visualmente el documento y le resta seriedad institucional."
+            },
+            {
+              "id": "b",
+              "text": "Escribir todo en un solo bloque gigante sin párrafos ni espacios para ahorrar papel.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un muro de texto dificulta distinguir el encabezado, EXPONE y SOLICITA."
+            },
+            {
+              "id": "c",
+              "text": "Usar una tipografía clara, márgenes limpios, titular visible en el editorial y apartados diferenciados en negrita (EXPONE / SOLICITA) en la instancia.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "Entregar el primer borrador con tachones y flechas porque lo único que importa es la idea.",
+              "isCorrect": false,
+              "wrongHintBrief": "Los tachones dificultan la lectura; editar y presentar limpio forma parte del respeto al destinatario."
+            }
+          ],
+          "positiveFeedback": "¡Maquetación de nivel profesional! Una jerarquía visual limpia hace que los argumentos y la petición se comprendan en segundos.",
+          "missionConnection": "En el Taller Final podrás elegir entre tres formatos multimodales (Dossier impreso, Envío digital o Defensa oral guiada) manteniendo siempre el rigor.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-6-c1-s1",
+              "stepTitle": "Paso 1 · Pensar en quien lee el documento",
+              "question": "Si la directora o un concejal abre tu instancia en su despacho, ¿qué formato le ayuda a entenderla con rapidez y respeto?",
+              "clue": "Compara un texto con muchos emojis o sin párrafos frente a un documento limpio con apartados claros.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Un diseño sobrio, con tipografía legible, párrafos ordenados y apartados destacados (EXPONE / SOLICITA).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La claridad visual multiplica la fuerza de tu contenido."
+                },
+                {
+                  "id": "b",
+                  "text": "Muchos colores neón y emojis para que llame la atención.",
+                  "isRightDirection": false,
+                  "feedback": "Eso sirve quizá para un cartel festivo, pero no para un documento oficial."
+                },
+                {
+                  "id": "c",
+                  "text": "Un único bloque apretado sin saltos de línea.",
+                  "isRightDirection": false,
+                  "feedback": "Eso dificulta leer y encontrar rápidamente la solicitud."
+                }
+              ]
+            },
+            {
+              "id": "st5-6-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la maquetación correcta",
+              "question": "¿Cuál de las opciones aplica la tipografía clara, márgenes limpios y bloques diferenciados?",
+              "clue": "Busca la que destaca los apartados EXPONE y SOLICITA en negrita.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de tipografía clara, márgenes limpios y apartados diferenciados en negrita.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y selecciona esa opción."
+                },
+                {
+                  "id": "b",
+                  "text": "La del borrador con tachones.",
+                  "isRightDirection": false,
+                  "feedback": "El borrador debe pasarse a limpio antes del envío."
+                },
+                {
+                  "id": "c",
+                  "text": "La de seis tipos de letra distintos.",
+                  "isRightDirection": false,
+                  "feedback": "Mezclar demasiadas tipografías desordena el texto."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-6-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Maquetación formal",
+            "prompt": "Antes de imprimir o enviar en PDF tu editorial e instancia, ¿qué comprobación final es imprescindible?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Comprobar que el título del editorial, los bloques de la instancia, la fecha y la firma se leen completos sin cortes de página ni tachones.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Añadir pegatinas de colores encima del bloque SOLICITA.",
+                "isCorrect": false,
+                "wrongHintBrief": "Taparía el texto y rompería la formalidad del documento."
+              },
+              {
+                "id": "c",
+                "text": "Enviarlo sin abrir la vista previa para acabar dos minutos antes.",
+                "isCorrect": false,
+                "wrongHintBrief": "Saltarse la revisión final puede dejar errores de formato."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Revisar la vista previa garantiza un envío impecable.",
+            "socraticMiniHint": "Elige la comprobación que asegura que todas las partes se leen limpias y completas."
+          }
+        },
+        {
+          "id": "st5-6-c2",
+          "conceptTag": "envio-institucional-destinatario",
+          "conceptLabel": "Elegir el destinatario y canal de envío adecuados",
+          "type": "case-analysis",
+          "typeLabel": "Ruta de envío",
+          "criterionId": "10.2-env",
+          "oaId": "OA6",
+          "saberBasico": "B · Revisión, maquetación y envío del producto",
+          "prompt": "Vuestro equipo ya tiene maquetados el editorial y la instancia para mejorar la señalización del paso de peatones frente al colegio. ¿Cuál es el paso correcto para cerrar la Sesión 9?",
+          "contextCard": {
+            "badge": "Riesgo de la sesión 9 · Envío real o simulado",
+            "title": "Que la palabra salga del aula",
+            "body": "La guía recuerda que una instancia no puede quedarse guardada en la mochila: debe enviarse por el canal adecuado (real o mediante simulación rigurosa con registro)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Guardar la instancia en el fondo de la carpeta y olvidarse de ella.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si se queda en la carpeta, la palabra formal nunca cumple su función ciudadana."
+            },
+            {
+              "id": "b",
+              "text": "Enviar la instancia al profesor de Educación Física porque es muy majo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un paso de peatones en la vía pública es competencia del Ayuntamiento, no de un docente concreto."
+            },
+            {
+              "id": "c",
+              "text": "Publicar el editorial en el tablón/blog escolar y registrar la instancia en el buzón o sede del Ayuntamiento (con mediación del centro o simulación rigurosa con sello de entrada).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "Pegar la instancia en una farola de la calle con celo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso ensucia la vía pública y no sigue ningún cauce institucional."
+            }
+          ],
+          "positiveFeedback": "¡Cierre ciudadano de primera! El editorial informa y moviliza a la comunidad educativa, y la instancia entra por el cauce oficial que corresponde al Ayuntamiento.",
+          "missionConnection": "Cuando tu texto llega a quien puede decidir, descubres que escribir bien te da voz real en tu ciudad.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-6-c2-s1",
+              "stepTitle": "Paso 1 · ¿Quién puede pintar un paso de peatones?",
+              "question": "Para que una petición sobre una calle pública tenga respuesta, ¿a qué institución debe llegar?",
+              "clue": "Distingue entre asuntos internos del colegio (Dirección/Consejo Escolar) y asuntos de la calle (Ayuntamiento).",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Al Ayuntamiento (área de movilidad o registro municipal), con el acompañamiento del centro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El Ayuntamiento gestiona la señalización de las calles."
+                },
+                {
+                  "id": "b",
+                  "text": "Al fondo de nuestra mochila.",
+                  "isRightDirection": false,
+                  "feedback": "Allí nadie podrá leerla ni actuar."
+                },
+                {
+                  "id": "c",
+                  "text": "A una farola pegada con celo.",
+                  "isRightDirection": false,
+                  "feedback": "Ese no es un canal oficial ni respetuoso con el entorno."
+                }
+              ]
+            },
+            {
+              "id": "st5-6-c2-s2",
+              "stepTitle": "Paso 2 · Combinar editorial e instancia",
+              "question": "¿Cuál de las opciones combina la difusión del editorial en el centro con el envío formal de la instancia al Ayuntamiento?",
+              "clue": "Fíjate en la opción que menciona el tablón/blog escolar y el registro o buzón del Ayuntamiento.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de publicar el editorial y registrar la instancia para el Ayuntamiento.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Ya puedes marcar la respuesta correcta."
+                },
+                {
+                  "id": "b",
+                  "text": "La de entregársela al profe de Educación Física.",
+                  "isRightDirection": false,
+                  "feedback": "No es la institución competente para la calle."
+                },
+                {
+                  "id": "c",
+                  "text": "La de guardarla en la carpeta.",
+                  "isRightDirection": false,
+                  "feedback": "Así el texto nunca sale del aula."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-6-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Destinatario adecuado",
+            "prompt": "Si tu instancia pide habilitar dos bancos del patio como «Rincón de lectura tranquilo», ¿cuál es el destinatario institucional adecuado?",
+            "options": [
+              {
+                "id": "a",
+                "text": "La Dirección del colegio y el Consejo Escolar, mediante el buzón o secretaría del centro.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "El Ministerio de Transportes.",
+                "isCorrect": false,
+                "wrongHintBrief": "No gestiona la organización del patio de tu colegio."
+              },
+              {
+                "id": "c",
+                "text": "Ninguno, basta con comentarlo en voz baja en clase.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin destinatario formal no se tramita ninguna propuesta."
+              }
+            ],
+            "positiveFeedback": "¡Acertaste! La organización de los espacios del recreo corresponde a la Dirección y al Consejo Escolar.",
+            "socraticMiniHint": "Piensa qué órgano del propio colegio decide cómo se organizan los espacios del patio."
+          }
+        },
+        {
+          "id": "st5-6-c3",
+          "conceptTag": "defensa-oral-convivencia",
+          "conceptLabel": "Defender la causa oralmente valorando la convivencia democrática",
+          "type": "decision",
+          "typeLabel": "Defensa oral · Sesión 10",
+          "criterionId": "10.2-env",
+          "oaId": "OA6",
+          "saberBasico": "B · Revisión, maquetación y envío del producto",
+          "prompt": "En la Sesión 10 tienes un minuto para presentar ante la clase tu causa y explicar qué has aprendido sobre el poder de la palabra formal. ¿Qué intervención oral resulta más completa y reflexiva?",
+          "contextCard": {
+            "badge": "Diana del ciudadano · Sesión 10",
+            "title": "El poder de la palabra para la convivencia",
+            "body": "Una buena defensa oral resume la causa, comparte el argumento más fuerte y reflexiona sobre cómo reclamar con respeto mejora la convivencia."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Hola, elegimos lo de la sombra y ya está, gracias.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es demasiado superficial: falta el argumento y la reflexión sobre lo aprendido."
+            },
+            {
+              "id": "b",
+              "text": "«Defendemos crear sombra en el patio sur porque protege la salud en los meses cálidos. Al escribir el editorial y la instancia descubrimos que cambiar las quejas por argumentos corteses y asertivos hace que nuestra voz se escuche y cuida la convivencia.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Leeré en voz baja toda la instancia de arriba abajo mirando el suelo sin explicar nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Leer sin mirar al público ni reflexionar no es una defensa oral."
+            },
+            {
+              "id": "d",
+              "text": "«Hemos escrito esto solo porque tocaba tarea en Lengua y espero que nos pongan buena nota.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No conecta con el sentido cívico de la causa ni con lo aprendido."
+            }
+          ],
+          "positiveFeedback": "¡Defensa oral brillante! Resumes causa, argumento y el aprendizaje profundo de la SA5: la palabra formal y asertiva transforma la convivencia.",
+          "missionConnection": "¡Has completado las 6 estaciones! Ya estás listo para abrir el Taller de Editorial e Instancia Ciudadana.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-6-c3-s1",
+              "stepTitle": "Paso 1 · ¿Qué hace profunda una reflexión final?",
+              "question": "Para evitar una reflexión superficial en la Sesión 10, ¿qué elementos conviene incluir en tu intervención oral?",
+              "clue": "Piensa en unir lo que defendiste con lo que aprendiste sobre comunicarte con respeto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La causa elegida, el argumento principal y qué aporta la palabra formal y asertiva a la convivencia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso demuestra una comprensión real y personal de toda la unidad."
+                },
+                {
+                  "id": "b",
+                  "text": "Solo decir «ya está, gracias».",
+                  "isRightDirection": false,
+                  "feedback": "Eso deja fuera tus argumentos y tu aprendizaje."
+                },
+                {
+                  "id": "c",
+                  "text": "Hablar únicamente de la nota que esperas sacar.",
+                  "isRightDirection": false,
+                  "feedback": "El foco de la defensa es la causa ciudadana y el poder del lenguaje."
+                }
+              ]
+            },
+            {
+              "id": "st5-6-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la mejor intervención",
+              "question": "¿Cuál de las opciones une causa, argumento de salud y reflexión sobre el lenguaje asertivo y la convivencia?",
+              "clue": "Busca la intervención que menciona cambiar las quejas por argumentos corteses y asertivos.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que empieza con «Defendemos crear sombra en el patio sur...».",
+                  "isRightDirection": true,
+                  "feedback": "¡Excelente! Vuelve al reto y márcala para completar la estación."
+                },
+                {
+                  "id": "b",
+                  "text": "La de leer mirando al suelo.",
+                  "isRightDirection": false,
+                  "feedback": "No conecta con el público ni reflexiona."
+                },
+                {
+                  "id": "c",
+                  "text": "La de «elegimos lo de la sombra y ya está».",
+                  "isRightDirection": false,
+                  "feedback": "Es demasiado breve y superficial."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-6-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Reflexión cívica",
+            "prompt": "¿Cuál de estas frases resume mejor el aprendizaje ciudadano de la SA5 al cerrar la defensa oral?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Aprendimos que cuando ordenamos nuestras ideas en un editorial y una instancia con respeto, dejamos de protestar en vacío y participamos activamente en mejorar nuestro entorno.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Aprendimos que cuanto más fuerte protestas, antes te hacen caso.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Justo lo contrario: la agresividad cierra puertas."
+              },
+              {
+                "id": "c",
+                "text": "«Aprendimos que las instancias son solo papeles aburridos que no sirven para nada.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No reconoce el valor real de los textos formales para lograr mejoras."
+              }
+            ],
+            "positiveFeedback": "¡Cierre sobresaliente! Resume con claridad el valor democrático de la palabra.",
+            "socraticMiniHint": "Elige la frase que conecta la estructura formal y el respeto con la participación ciudadana real."
+          }
+        }
+      ]
+    }
+  ],
+  "finalSimulator": {
+    "title": "Taller de Editorial e Instancia Ciudadana",
+    "subtitle": "Aplica lo aprendido en las 6 estaciones para construir, revisar y preparar el envío de tu editorial y tu instancia formal",
+    "intro": "Ha llegado el momento de pasar de la queja a la acción cívica. Elige el formato de entrega y una causa real de tu entorno, y toma 5 decisiones clave mientras ves tomar forma a tu Editorial de Opinión y tu Instancia Formal. Al terminar recibirás una valoración formativa basada en la rúbrica oficial de la SA5.",
+    "formats": [
+      {
+        "id": "dossier-impreso",
+        "title": "Dossier Formal Impreso",
+        "subtitle": "Editorial + instancia maquetados para entregar en buzón oficial",
+        "icon": "FileText",
+        "strengths": "Ideal para entregar en papel limpio con firma manuscrita en Secretaría o en el buzón del Consejo Escolar."
+      },
+      {
+        "id": "envio-digital",
+        "title": "Sede Digital y Blog Escolar",
+        "subtitle": "Editorial web + instancia en PDF lista para envío electrónico",
+        "icon": "Mail",
+        "strengths": "Ideal para difundir el editorial a las familias y tramitar la instancia por correo institucional o sede electrónica."
+      },
+      {
+        "id": "defensa-audiovisual",
+        "title": "Editorial + Defensa Oral Guiada",
+        "subtitle": "Guion estructurado con apoyo oral (opción DUA) y plantilla formal",
+        "icon": "Megaphone",
+        "strengths": "Ideal si te expresas mejor hablando (DUA): combina tu defensa oral del editorial con la instancia oficial."
+      }
+    ],
+    "topics": [
+      {
+        "id": "sombra-patio",
+        "title": "Más sombra natural y toldos en el patio escolar",
+        "globalHook": "Adaptación al calor y salud infantil",
+        "personalHook": "La pista sur del colegio en mayo y junio",
+        "badge": "Dirección · Salud escolar",
+        "emoji": "🌳"
+      },
+      {
+        "id": "paso-seguro",
+        "title": "Paso de peatones visible frente al colegio",
+        "globalHook": "Movilidad segura y ciudades amigables",
+        "personalHook": "El cruce de entrada y salida cada mañana",
+        "badge": "Ayuntamiento · Seguridad vial",
+        "emoji": "🚸"
+      },
+      {
+        "id": "rincon-lectura",
+        "title": "Rincón de lectura tranquilo en el recreo",
+        "globalHook": "Convivencia inclusiva y fomento lector",
+        "personalHook": "Dos bancos de la zona arbolada del patio",
+        "badge": "Consejo Escolar · Convivencia",
+        "emoji": "📚"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim5-1",
+        "order": 1,
+        "title": "1 · Género formal: de la queja a la reclamación",
+        "instruction": "Define cómo presentarás tu causa ante la comunidad y la institución: evita quedarte en la queja y enfoca una reclamación concreta.",
+        "rubricDimensionId": "rub-gen",
+        "criterionId": "9.1-gen",
+        "tip": "Recuerda la Ficha 2: causa concreta, destinatario competente y rasgos de registro formal desde el primer momento.",
+        "options": [
+          {
+            "id": "s5-1-a",
+            "label": "Lanzar una queja general sin destinatario ni propuesta concreta.",
+            "previewText": "¡Qué rollo de situación! Todo el mundo se queja en el patio y nadie hace nada por cambiar las cosas.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): te quedas en una queja informal sin distinguir los rasgos de la reclamación formal."
+          },
+          {
+            "id": "s5-1-b",
+            "label": "Mencionar el problema del entorno, pero mezclando expresiones informales y sin aclarar quién puede actuar.",
+            "previewText": "Hola a todos, queremos contaros que en nuestra zona hace falta arreglar este tema cuanto antes porque nos molesta bastante.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): apuntas el problema, pero todavía mezclas rasgos informales y falta precisión institucional."
+          },
+          {
+            "id": "s5-1-c",
+            "label": "Acotar la causa con claridad y dirigirla al órgano competente usando rasgos propios del género formal.",
+            "previewText": "El alumnado de 5.º de Primaria presenta esta iniciativa ciudadana ante el órgano competente con el fin de atender una necesidad concreta y comprobada de nuestro entorno escolar y comunitario.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): dominas con precisión la diferencia entre queja subjetiva y reclamación formal."
+          },
+          {
+            "id": "s5-1-d",
+            "label": "Identificar la causa concreta y explicar brevemente que se dirige a la institución.",
+            "previewText": "Desde 5.º de Primaria exponemos un problema concreto de nuestro entorno para solicitar una mejora formal a la institución responsable.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): reconoces los rasgos de la reclamación formal; precisar más el contexto te llevará al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim5-2",
+        "order": 2,
+        "title": "2 · Editorial de opinión: tesis, argumentos y conclusión",
+        "instruction": "Construye el cuerpo de tu editorial siguiendo la arquitectura de la Ficha 3 (tesis clara, argumentos sólidos y conclusión).",
+        "rubricDimensionId": "rub-edi",
+        "criterionId": "5.1-edi",
+        "tip": "Comprueba que se distingan las tres piezas: qué defiendes (tesis), por qué beneficia a todos (argumentos) y cómo cierras.",
+        "options": [
+          {
+            "id": "s5-2-a",
+            "label": "Escribir una opinión suelta sin explicar razones ni conclusión.",
+            "previewText": "A mí me parece que esto tendría que cambiar ya porque sí y porque nos gustaría mucho.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no hay tesis bien formulada ni argumentos que la respalden."
+          },
+          {
+            "id": "s5-2-b",
+            "label": "Presentar una tesis clara, dos argumentos encadenados de bien común y una conclusión persuasiva.",
+            "previewText": "Tesis: Defendemos impulsar una mejora concreta y sostenible para nuestro entorno escolar. Argumentos: En primer lugar, protege el bienestar diario y la seguridad de todo el alumnado; además, fomenta la participación y el cuidado compartido de los espacios comunes. Conclusión: En definitiva, actuar hoy con medidas viables demuestra que escuchar a la infancia mejora la vida de toda la comunidad.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): editorial sólido y persuasivo, con tesis, argumentos bien encadenados y conclusión memorable."
+          },
+          {
+            "id": "s5-2-c",
+            "label": "Incluir tesis, un argumento razonable y una conclusión sencilla.",
+            "previewText": "Creemos que es necesario mejorar este espacio del entorno porque beneficia a las familias y al alumnado. Por eso, animamos a toda la comunidad a apoyar esta propuesta.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): tiene tesis, argumento y conclusión; encadenar varios argumentos específicos elevaría la persuasión."
+          },
+          {
+            "id": "s5-2-d",
+            "label": "Dar una razón suelta pero sin formular tesis clara ni cerrar el texto.",
+            "previewText": "Muchas personas pasan por allí todos los días y a veces resulta incómodo, y ya está.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): estructura incompleta; conviene marcar tesis, argumentos y conclusión."
+          }
+        ]
+      },
+      {
+        "id": "sim5-3",
+        "order": 3,
+        "title": "3 · Instancia formal: encabezado, EXPONE, SOLICITA y cierre",
+        "instruction": "Aplica el protocolo fijo de la Ficha 4 asegurando que la instancia sea plenamente coherente con la causa de tu editorial.",
+        "rubricDimensionId": "rub-ins",
+        "criterionId": "5.1-ins",
+        "tip": "No te saltes ninguna parte: Encabezado + EXPONE (hechos) + SOLICITA (petición concreta) + Cierre con fecha y firma.",
+        "options": [
+          {
+            "id": "s5-3-a",
+            "label": "Escribir una nota breve sin encabezado, sin EXPONE/SOLICITA ni fecha.",
+            "previewText": "Queremos pedir que se arregle esto cuando se pueda. Gracias.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): faltan partes esenciales del protocolo de la instancia."
+          },
+          {
+            "id": "s5-3-b",
+            "label": "Poner EXPONE y SOLICITA pero mezclando hechos con peticiones y olvidando la firma y la fecha.",
+            "previewText": "EXPONE: Que se arregle pronto el problema. SOLICITA: Que en clase hablamos de esto la semana pasada.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): la instancia está incompleta y los bloques EXPONE y SOLICITA aparecen intercambiados."
+          },
+          {
+            "id": "s5-3-c",
+            "label": "Incluir todas las partes en orden con una petición breve y correcta.",
+            "previewText": "A la atención del órgano responsable. Alumnado de 5.º de Primaria. EXPONE: Que existe una necesidad concreta en el entorno escolar. SOLICITA: Que se estudie aplicar la mejora propuesta. Fecha y firma de 5.º de Primaria.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): respetas todas las partes y el orden oficial; concretar hechos y propuesta te lleva al nivel 4."
+          },
+          {
+            "id": "s5-3-d",
+            "label": "Completar el protocolo íntegro con datos precisos en EXPONE, petición viable coherente con el editorial en SOLICITA y cierre oficial completo.",
+            "previewText": "ENCABEZADO: Alumnado de 5.º de Primaria, dirigido a la Dirección / Ayuntamiento competente. EXPONE: Que tras observar y recoger datos sobre nuestra causa comunitaria, se constata una necesidad real que afecta al bienestar y la seguridad diaria. SOLICITA: Que se valore y planifique la medida concreta defendida en nuestro editorial adjunto. CIERRE: En nuestra localidad, a fecha actual. Firma: Consejo Ciudadano de 5.º de Primaria.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): instancia impecable, completa, coherente con el editorial y lista para entrar por registro."
+          }
+        ]
+      },
+      {
+        "id": "sim5-4",
+        "order": 4,
+        "title": "4 · Registro formal, cortesía y conectores de causa",
+        "instruction": "Pasa tus textos por el Bisturí de Cortesía (Ficha 5): elige el fragmento con mejor tratamiento formal y conectores causales.",
+        "rubricDimensionId": "rub-cor",
+        "criterionId": "9.1-cor",
+        "tip": "Comprueba el trato de «usted», las fórmulas de cortesía y el uso preciso de «debido a» (+ nombre) y «puesto que» (+ verbo).",
+        "options": [
+          {
+            "id": "s5-4-a",
+            "label": "Tutear a la institución y enlazar todo solo con «porque».",
+            "previewText": "Oye, te pedimos que hagas esto porque hace falta y porque ya llevamos tiempo esperando.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): registro informal, sin fórmulas de cortesía ni variedad causal."
+          },
+          {
+            "id": "s5-4-b",
+            "label": "Usar trato de usted pero con tono algo seco y conectores poco cuidados.",
+            "previewText": "Estimada autoridad: Tiene que revisar este asunto debido a afecta a los alumnos.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): el tono es algo exigente y «debido a» no puede ir seguido directamente de un verbo («afecta»)."
+          },
+          {
+            "id": "s5-4-c",
+            "label": "Combinar saludo formal, cortesía institucional y conectores «debido a» y «puesto que» con total precisión.",
+            "previewText": "Estimada autoridad competente: Nos dirigimos respetuosamente a usted debido a la importancia cotidiana de esta mejora, puesto que repercute directamente en el bienestar y la convivencia escolar. Le agradecemos de antemano su tiempo y atención. Atentamente.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): registro formal preciso y cortés con conectores de causa empleados de forma ejemplar."
+          },
+          {
+            "id": "s5-4-d",
+            "label": "Emplear fórmulas de cortesía correctas y un conector de causa bien construido.",
+            "previewText": "Estimado responsable: Le solicitamos que estudie esta propuesta, puesto que beneficiará a toda la comunidad educativa. Reciba un cordial saludo.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): registro formal, cortesía y conector correctos; combinar también «debido a» enriquecería aún más el texto."
+          }
+        ]
+      },
+      {
+        "id": "sim5-5",
+        "order": 5,
+        "title": "5 · Revisión ética, tono asertivo y maquetación de envío",
+        "instruction": "Aplica la Mesa de Revisión Ética (Sesión 8) y prepara el envío formal (Sesión 9) asegurando firmeza, respeto y presentación impecable.",
+        "rubricDimensionId": "rub-ase",
+        "criterionId": "10.2-ase",
+        "tip": "Recuerda: asertivo es firme y respetuoso a la vez. Cierra preparando un envío limpio y serio a la institución.",
+        "options": [
+          {
+            "id": "s5-5-a",
+            "label": "Dejar reproches agresivos en el texto y entregar un borrador desordenado sin revisar.",
+            "previewText": "¡Es una vergüenza que nunca nos hagáis caso! Entregamos esta nota rápida porque ya estamos hartos.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): tono agresivo y presentación descuidada que cierran las puertas al diálogo.",
+            "imageSvgId": "civic-aggressive-note",
+            "attribution": "Alerta ética: un escrito agresivo y sin maquetar dificulta ser escuchado"
+          },
+          {
+            "id": "s5-5-b",
+            "label": "Quitar insultos, pero dejar un tono pasivo y poco convincente.",
+            "previewText": "Perdón por escribir, sabemos que es una molestia y si no se puede hacer nada no importa.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): evitas la agresividad, pero el tono pasivo debilita el valor de tu causa.",
+            "imageSvgId": "civic-reading",
+            "attribution": "Revisión ética pendiente: falta firmeza asertiva en la propuesta"
+          },
+          {
+            "id": "s5-5-c",
+            "label": "Revisar en pareja con la lista de cotejo del ciudadano, sustituir todo tono agresivo por lenguaje asertivo ejemplar y maquetar el envío formal con registro de salida.",
+            "previewText": "[Sello del Consejo Ciudadano · Revisión Ética Superada]: Hemos sustituido cualquier reproche por argumentos constructivos, comprobado la coherencia entre editorial e instancia y maquetado ambos documentos limpios para su envío oficial. Defendemos nuestra causa con firmeza, respeto y compromiso con la convivencia.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): reclamas con firmeza y respeto ejemplares; transformas la indignación en argumentos y maquetas un envío impecable.",
+            "imageSvgId": "civic-shade",
+            "attribution": "Maquetación oficial escolar · Editorial + Instancia listos para envío institucional (CC BY 4.0)"
+          },
+          {
+            "id": "s5-5-d",
+            "label": "Mantener un lenguaje respetuoso y pasar a limpio los documentos para entregarlos.",
+            "previewText": "[Revisión completada]: Texto revisado con tono respetuoso y pasado a limpio para su entrega al destinatario correspondiente.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): usas un lenguaje respetuoso y limpio; detallar las mejoras de coevaluación y la defensa oral te lleva al nivel 4.",
+            "imageSvgId": "civic-crosswalk",
+            "attribution": "Documento formal escolar · Listo para entrega (CC BY 4.0)"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · Diana del Ciudadano",
+      "dianaPrompt": "Valora sinceramente tu crecimiento en formalidad, argumentación y asertividad (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        { "id": "formalidad", "label": "Distinguir queja y reclamación formal" },
+        { "id": "estructura", "label": "Estructurar editorial e instancia" },
+        { "id": "cortesia", "label": "Usar cortesía y conectores de causa" },
+        { "id": "asertividad", "label": "Reclamar con lenguaje asertivo y respeto" }
+      ],
+      "exitTicketPrompt": "Ticket de salida: ¿qué has descubierto sobre el poder de la palabra formal para la convivencia?",
+      "exitTicketChoices": [
+        "Que quejarse no cambia el entorno, pero una instancia bien argumentada y respetuosa sí abre puertas.",
+        "Que ser asertivo significa defender lo que importa con firmeza sin atacar ni faltar al respeto.",
+        "Que usar fórmulas de cortesía y conectores de causa («debido a», «puesto que») hace que nos tomen en serio.",
+        "Que nuestra voz como alumnado de 5.º cuenta de verdad cuando la ponemos al servicio del bien común."
+      ]
+    }
+  }
+}

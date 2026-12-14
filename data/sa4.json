@@ -1,0 +1,2744 @@
+{
+  "id": "sa4",
+  "code": "SA4",
+  "title": "Bitácora de exploración",
+  "subtitle": "Investiga un tema global que te importe y escribe tu bitácora personal sobre él, con voz propia.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "5.º de Primaria · Tercer Ciclo",
+  "trimester": "2.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · La palabra que explora, reclama y consuela",
+  "mission": {
+    "badge": "Misión SA4 · Campamento Base de Exploradores",
+    "headline": "¡Abre tu cuaderno de campo y conecta tu mirada con el mundo!",
+    "contextStory": "Nuestro aula se ha transformado en un campamento base de exploradores. Al abrir cuadernos de campo reales descubrimos un secreto: no son listas frías de datos ni diarios íntimos sin rumbo, sino páginas vivas donde se entrelazan los datos investigados, la observación con los cinco sentidos y lo que piensas y sientes.",
+    "challengeQuestion": "¿Cómo podemos investigar un tema global que nos importe de verdad y escribir una bitácora personal con voz propia para compartirla con la comunidad?",
+    "finalProductTitle": "Tu Bitácora Multimodal de Exploración",
+    "finalProductDescription": "Una entrada de bitácora (en formato cuaderno artístico, blog digital o guion de videoblog) que une dato contrastado, observación sensorial, conectores de orden superior, registro culto y claro, edición autónoma e imágenes de banco libre con autoría citada.",
+    "emotionalPause": "Escribir una bitácora es poner palabras a lo que observas y sientes. Confía en tus borradores: editar no es señalar fallos, sino pulir tu voz para que llegue más lejos.",
+    "campBaseNote": "Supera las 6 estaciones del campamento base para desbloquear el Constructor de tu Bitácora Multimodal. Si tropiezas en un reto, tu tutor de exploración investigará contigo mediante pistas socráticas."
+  },
+  "glossary": [
+    {
+      "term": "Bitácora de exploración",
+      "definition": "Cuaderno o publicación donde un explorador une datos investigados, observaciones detalladas con los sentidos y reflexiones personales.",
+      "example": "Hoy observé el cauce seco del río; según el informe municipal llovió un 30 % menos, y eso me hizo pensar en cómo usamos el agua en casa.",
+      "supportNote": "EN: Field logbook / Journal"
+    },
+    {
+      "term": "Conectores de orden superior",
+      "definition": "Palabras o expresiones que muestran la relación lógica entre dos ideas (consecuencia, contraste o adición) para no unirlo todo solo con «y».",
+      "example": "Por tanto (consecuencia), sin embargo (contraste), además (adición).",
+      "supportNote": "EN: Linking words / Connectors"
+    },
+    {
+      "term": "Registro culto y preciso",
+      "definition": "Manera cuidada, clara y exacta de expresarse ante lectores, evitando palabras comodín («cosa», «un montón») y sin resultar rebuscado.",
+      "example": "En vez de «hay un montón de bichos raros», escribir «habitan numerosos insectos polinizadores».",
+      "supportNote": "EN: Formal and precise register"
+    },
+    {
+      "term": "Edición autónoma",
+      "definition": "Revisar y mejorar tu propio borrador con ayuda de una lista de cotejo fijándote en claridad, conectores, estilo y precisión, no solo en la ortografía.",
+      "example": "Releo mi texto, cambio tres «y» repetidos por «sin embargo» y «por tanto» y mejoro una palabra imprecisa.",
+      "supportNote": "EN: Independent editing"
+    },
+    {
+      "term": "Uso ético de imágenes",
+      "definition": "Elegir fotografías o ilustraciones de bancos libres de derechos y citar siempre quién es su autor o autora y su licencia.",
+      "example": "Ilustración: Parque de polinizadores. Autoría: Banco Libre Escolar (CC BY 4.0).",
+      "supportNote": "EN: Ethical image attribution"
+    },
+    {
+      "term": "Moraleja global",
+      "definition": "Reflexión final de la bitácora que conecta lo que tú has vivido u observado con una invitación que importa a toda la comunidad.",
+      "example": "Cuidar una sola fuente del barrio parece pequeño, pero sumado entre todos protege el agua de todo el planeta.",
+      "supportNote": "EN: Global takeaway"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE5",
+      "title": "Producción de textos escritos y multimodales",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE6",
+      "title": "Alfabetización informacional e investigación",
+      "officialText": "Buscar, seleccionar y contrastar información procedente de dos o más fuentes, de forma planificada, evaluando su fiabilidad y reconociendo algunos riesgos de manipulación y desinformación, para transformarla en conocimiento y comunicarla de manera creativa, adoptando un punto de vista personal y respetuoso con la propiedad intelectual."
+    },
+    {
+      "id": "CE7",
+      "title": "Lectura autónoma y dimensión social",
+      "officialText": "Leer de manera autónoma obras diversas seleccionadas atendiendo a sus gustos e intereses, compartiendo las experiencias de lectura, para iniciar la construcción de la identidad lectora y disfrutar de su dimensión social y cultural."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión sobre el lenguaje y conciencia lingüística",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "9.1",
+      "competencyId": "CE9",
+      "oaId": "OA1",
+      "oaTitle": "Escribir de forma reflexiva y sensorial dando palabras a la experiencia propia",
+      "saberBasico": "D · Escritura reflexiva: dar palabras a la experiencia propia y observación sensorial",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": ["CCL1", "CPSAA1", "CPSAA5"],
+      "classroomRisk": "Confundir la bitácora con un diario íntimo sin datos o con una lista fría de datos sin mirada personal; descripciones planas sin sentidos.",
+      "teacherInterventionTip": "Retomar en el aula el modelo de Ficha 1 y 3: pedir al alumnado que añada explícitamente qué observa con los sentidos y qué piensa o siente junto a cada dato."
+    },
+    {
+      "id": "6.1-inv",
+      "competencyId": "CE6",
+      "oaId": "OA2",
+      "oaTitle": "Investigar un tema global en fuentes diversas y conectarlo con la mirada personal",
+      "saberBasico": "B · Investigación de un tema global en fuentes diversas y conexión personal",
+      "block": "Bloque B · Comunicación",
+      "descriptors": ["CCL3", "CD1", "CD2"],
+      "classroomRisk": "Elegir temas demasiado amplios o fiarse de rumores sin contrastar en al menos dos fuentes fiables.",
+      "teacherInterventionTip": "Mantener visible la tarjeta de ayuda «Conectar lo personal y lo global» (Ficha 2) y acotar juntos el tema a un fenómeno observable en el entorno."
+    },
+    {
+      "id": "5.1-con",
+      "competencyId": "CE5",
+      "oaId": "OA3",
+      "oaTitle": "Estructurar el texto con conectores de orden superior (consecuencia, contraste, adición)",
+      "saberBasico": "D · Conectores de orden superior (consecuencia, contraste, adición)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": ["CCL1", "CCL2", "STEM2"],
+      "classroomRisk": "Encadenar todas las ideas con «y» o emplear conectores de forma mecánica sin respetar la relación lógica.",
+      "teacherInterventionTip": "Trabajar en parejas con el cartel de conectores (Ficha 4): leer dos frases en voz alta y probar qué relación lógica las une antes de elegir el conector."
+    },
+    {
+      "id": "6.1-reg",
+      "competencyId": "CE6",
+      "oaId": "OA4",
+      "oaTitle": "Adecuar el registro pasando del lenguaje coloquial a un lenguaje culto y preciso",
+      "saberBasico": "D · Adecuación del registro: del coloquial a un lenguaje culto y preciso",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": ["CCL1", "CCL2"],
+      "classroomRisk": "Usar palabras comodín coloquiales o caer en el rebuscamiento artificial que oscurece la comprensión.",
+      "teacherInterventionTip": "Practicar con el cartel de registro (Ficha 5) recordando la regla de oro: «culto es preciso y claro, no complicado»."
+    },
+    {
+      "id": "9.2",
+      "competencyId": "CE9",
+      "oaId": "OA5",
+      "oaTitle": "Revisar y editar el texto de forma autónoma con guías de estilo",
+      "saberBasico": "D · Revisión y edición autónoma con guías de estilo",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": ["CCL2", "CPSAA5"],
+      "classroomRisk": "Limitar la revisión solo a la ortografía, olvidando conectores, precisión léxica y feedback concreto.",
+      "teacherInterventionTip": "Modelar en gran grupo la lista de cotejo del editor (Actividad 7) marcando dos mejoras concretas de estilo por borrador; en SLD la ortografía no penaliza las ideas."
+    },
+    {
+      "id": "5.1-mul",
+      "competencyId": "CE5",
+      "oaId": "OA6",
+      "oaTitle": "Producir y compartir una bitácora multimodal con uso ético de imágenes y moraleja global",
+      "saberBasico": "B · Producción multimodal de la bitácora con uso ético de imágenes (y socialización 7.2)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": ["CCL1", "CD2", "CD3", "CC2"],
+      "classroomRisk": "Insertar imágenes con derechos de autor sin citar o presentar la bitácora de forma monótona sin moraleja global.",
+      "teacherInterventionTip": "Usar únicamente el banco libre escolar con plantilla de pie de foto y ensayar la frase de «moraleja global» antes de la presentación a la comunidad (A8–A9)."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-inv",
+      "criterionId": "6.1-inv",
+      "dimension": "Investigación y conexión personal",
+      "levels": [
+        { "level": 1, "label": "En inicio", "range": "1 – 4,9", "descriptor": "Aporta una idea general sobre el tema sin contrastar fuentes ni conectar con su experiencia." },
+        { "level": 2, "label": "En desarrollo", "range": "5 – 6,4", "descriptor": "Aporta algún dato relevante sobre el tema, con un vínculo personal todavía breve." },
+        { "level": 3, "label": "Consolidado", "range": "6,5 – 8,4", "descriptor": "Investiga en fuentes diversas y conecta el tema global con su mirada personal." },
+        { "level": 4, "label": "Avanzado", "range": "8,5 – 10", "descriptor": "Integra datos contrastados y una mirada personal rica, sensorial y matizada." }
+      ]
+    },
+    {
+      "id": "rub-con",
+      "criterionId": "5.1-con",
+      "dimension": "Conectores de orden superior",
+      "levels": [
+        { "level": 1, "label": "En inicio", "range": "1 – 4,9", "descriptor": "Presenta ideas sueltas o enlazadas únicamente mediante «y»." },
+        { "level": 2, "label": "En desarrollo", "range": "5 – 6,4", "descriptor": "Usa algún conector de orden superior de forma mecánica." },
+        { "level": 3, "label": "Consolidado", "range": "6,5 – 8,4", "descriptor": "Enlaza hechos y opiniones con conectores adecuados de consecuencia, contraste y adición." },
+        { "level": 4, "label": "Avanzado", "range": "8,5 – 10", "descriptor": "Estructura el pensamiento con cohesión y variedad; el texto fluye con lógica." }
+      ]
+    },
+    {
+      "id": "rub-reg",
+      "criterionId": "6.1-reg",
+      "dimension": "Registro y estilo",
+      "levels": [
+        { "level": 1, "label": "En inicio", "range": "1 – 4,9", "descriptor": "Emplea un registro coloquial con palabras comodín poco precisas." },
+        { "level": 2, "label": "En desarrollo", "range": "5 – 6,4", "descriptor": "Muestra un registro irregular, incorporando ya algún término preciso." },
+        { "level": 3, "label": "Consolidado", "range": "6,5 – 8,4", "descriptor": "Adecua el registro a un lenguaje culto, preciso y claro para sus lectores." },
+        { "level": 4, "label": "Avanzado", "range": "8,5 – 10", "descriptor": "Despliega un estilo cuidado, preciso y natural, propio de una bitácora de investigación." }
+      ]
+    },
+    {
+      "id": "rub-edi",
+      "criterionId": "9.2",
+      "dimension": "Edición autónoma",
+      "levels": [
+        { "level": 1, "label": "En inicio", "range": "1 – 4,9", "descriptor": "Entrega el primer borrador sin aplicar mejoras con la guía." },
+        { "level": 2, "label": "En desarrollo", "range": "5 – 6,4", "descriptor": "Realiza una revisión superficial centrada sobre todo en pequeños detalles ortográficos." },
+        { "level": 3, "label": "Consolidado", "range": "6,5 – 8,4", "descriptor": "Edita su texto con la lista de cotejo y mejora conectores y registro." },
+        { "level": 4, "label": "Avanzado", "range": "8,5 – 10", "descriptor": "Edita con autonomía y criterio; el texto final gana claridad, coherencia y elegancia." }
+      ]
+    },
+    {
+      "id": "rub-mul",
+      "criterionId": "5.1-mul",
+      "dimension": "Bitácora multimodal y ética",
+      "levels": [
+        { "level": 1, "label": "En inicio", "range": "1 – 4,9", "descriptor": "Usa imágenes sin relación clara con el texto ni mención a la autoría." },
+        { "level": 2, "label": "En desarrollo", "range": "5 – 6,4", "descriptor": "Combina texto e imagen de forma correcta pero poco integrada." },
+        { "level": 3, "label": "Consolidado", "range": "6,5 – 8,4", "descriptor": "Crea una bitácora multimodal cuidada con banco libre y cita de autoría." },
+        { "level": 4, "label": "Avanzado", "range": "8,5 – 10", "descriptor": "Logra una bitácora atractiva donde texto e imagen dialogan y la «moraleja global» destaca." }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "El Secreto del Cuaderno de Campo",
+      "subtitle": "Dato + observación sensorial + emoción reflexiva",
+      "phase": "Activación y Exploración",
+      "sessionsRef": "Sesiones 1 y 3 · Fichas 1 y 3",
+      "icon": "Compass",
+      "accentColor": "amber",
+      "criterionIds": ["9.1"],
+      "oaIds": ["OA1"],
+      "saberBasicoSummary": "Escritura reflexiva: unir dato, observación sensorial y voz propia.",
+      "introStory": "¡Bienvenido al Campamento Base! Antes de salir a investigar un tema global, los exploradores examinamos cuadernos de campo reales para descubrir qué hace que una bitácora cobre vida y atrape a quien la lee.",
+      "helperPoster": {
+        "title": "Cartel de aula · Los 3 ingredientes de una bitácora",
+        "subtitle": "Guarda esta brújula siempre a la vista",
+        "items": [
+          { "label": "1. Dato real", "detail": "Una cifra, hecho o información comprobada que conecta con el mundo." },
+          { "label": "2. Observación sensorial", "detail": "Detalles concretos de lo que ves, oyes, hueles o sientes al tacto." },
+          { "label": "3. Emoción y pensamiento", "detail": "Qué te hace sentir y qué pregunta o reflexión despierta en ti." }
+        ]
+      },
+      "starReflection": {
+        "title": "Reto Estrella de Explorador",
+        "prompt": "Mira por la ventana de tu aula o tu casa durante 20 segundos: ¿qué detalle pequeño que casi nadie nota anotarías hoy en tu cuaderno usando dos sentidos distintos?"
+      },
+      "challenges": [
+        {
+          "id": "st1-c1",
+          "conceptTag": "rasgos-cuaderno-campo",
+          "conceptLabel": "Identificar los 3 rasgos del cuaderno de campo",
+          "type": "source-reading",
+          "typeLabel": "Lectura de fuentes",
+          "criterionId": "9.1",
+          "oaId": "OA1",
+          "saberBasico": "D · Escritura reflexiva: dar palabras a la experiencia propia",
+          "prompt": "Has encontrado cuatro cuadernos en la biblioteca del campamento. ¿Cuál de estos fragmentos es una verdadera entrada de bitácora de exploración?",
+          "contextCard": {
+            "badge": "Biblioteca del campamento · Ficha 1",
+            "title": "Pista de explorador",
+            "body": "Recuerda que una bitácora no es solo una ficha de enciclopedia ni un diario secreto: en ella conviven lo que pasa en el mundo, lo que observas y lo que piensas."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Hoy me lo pasé genial con mis amigos en el patio y luego merendé un bocadillo de queso. ¡Qué día tan divertido!»",
+              "isCorrect": false,
+              "wrongHintBrief": "Esto se parece más a un diario personal íntimo: cuenta tu día, pero no explora ningún tema global ni aporta datos."
+            },
+            {
+              "id": "b",
+              "text": "«Al tocar las hojas secas junto a la fuente del parque noté que crujían como papel. Según el mapa meteorológico, este invierno ha llovido un 25 % menos en la comarca. Me inquieta pensar cómo afectará esta sequía a los pájaros del barrio.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Agua: sustancia líquida formada por hidrógeno y oxígeno. Cubre el 71 % de la Tierra. Hierve a 100 grados centígrados.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Aquí hay datos correctos, pero es una entrada de enciclopedia: falta la observación personal y la emoción."
+            },
+            {
+              "id": "d",
+              "text": "«Lista de la mochila: cantimplora, lupa, lápiz, gorra, cuaderno azul y brújula.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una lista de equipaje, pero todavía no cuenta ninguna exploración ni reflexión."
+            }
+          ],
+          "positiveFeedback": "¡Ojo de explorador experto! Has descubierto la fórmula secreta: observación con los sentidos (hojas que crujen), dato real (25 % menos de lluvia) y emoción reflexiva (inquietud por los pájaros).",
+          "missionConnection": "Esta mezcla exacta será el corazón de tu bitácora final: tus lectores sentirán que caminaron contigo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st1-c1-s1",
+              "stepTitle": "Paso 1 · Observamos las pistas",
+              "question": "Si solo escribimos datos científicos como «el agua hierve a 100 grados», ¿qué falta para que el lector conozca tu voz de explorador?",
+              "clue": "Compara una enciclopedia con el cuaderno de alguien que viaja y mira el mundo.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Falta poner títulos más largos y difíciles.",
+                  "isRightDirection": false,
+                  "feedback": "Un título largo no cambia el alma del texto. Piensa en lo que el explorador ve, siente y piensa."
+                },
+                {
+                  "id": "b",
+                  "text": "Falta lo que observó en persona y lo que le hizo sentir o pensar.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Sin mirada personal ni emoción, solo tenemos una lista fría de datos."
+                },
+                {
+                  "id": "c",
+                  "text": "No falta nada, una bitácora solo debe copiar datos.",
+                  "isRightDirection": false,
+                  "feedback": "Fíjate bien: si solo copias datos, cualquiera podría haber escrito ese texto sin vivirlo."
+                }
+              ]
+            },
+            {
+              "id": "st1-c1-s2",
+              "stepTitle": "Paso 2 · Descartamos el otro extremo",
+              "question": "Y ahora mira el extremo opuesto: «Hoy merendé un bocadillo de queso y fue divertido». ¿Por qué tampoco sirve como bitácora de investigación global?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque hablar de comida está prohibido en lengua.",
+                  "isRightDirection": false,
+                  "feedback": "No es por la comida: podrías investigar sobre el origen de los alimentos. Fíjate en qué falta."
+                },
+                {
+                  "id": "b",
+                  "text": "Porque solo cuenta una anécdota privada sin dato investigado ni relación con un tema del mundo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien deducido! Un diario íntimo se queda solo en lo privado; la bitácora tiende un puente hacia un tema global."
+                }
+              ]
+            },
+            {
+              "id": "st1-c1-s3",
+              "stepTitle": "Paso 3 · ¡A por la respuesta!",
+              "question": "Entonces, cuando vuelvas a leer las cuatro opciones, ¿en cuál aparecen juntos un detalle sentido con las manos, un porcentaje investigado y una reflexión personal?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "En la que describe las hojas secas, el 25 % menos de lluvia y la preocupación por los pájaros.",
+                  "isRightDirection": true,
+                  "feedback": "¡Lo tienes clarísimo! Ahora elige esa opción en el reto."
+                },
+                {
+                  "id": "b",
+                  "text": "En la lista de objetos de la mochila.",
+                  "isRightDirection": false,
+                  "feedback": "La mochila es el equipo, pero busca el texto que habla de la lluvia, las hojas y los pájaros."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st1-c1-ref",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo · Nuevo cuaderno",
+            "prompt": "Caso nuevo en el campamento: elige cuál de estas tres notas sobre los océanos combina de verdad dato, observación y reflexión personal.",
+            "contextCard": {
+              "badge": "Misión de refuerzo",
+              "title": "Comprueba que ya dominas la fórmula",
+              "body": "Busca los tres ingredientes juntos: lo que se observa, un dato comprobado y lo que despierta en quien escribe."
+            },
+            "options": [
+              {
+                "id": "a",
+                "text": "«El mar Mediterráneo tiene una superficie aproximada de 2,5 millones de kilómetros cuadrados y baña tres continentes.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Solo aporta datos geográficos, falta la observación y la voz personal."
+              },
+              {
+                "id": "b",
+                "text": "«Ayer fui a la playa con mis primos, hicimos un castillo gigante y nos bañamos hasta tarde.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Cuenta una experiencia bonita, pero sin dato investigado ni reflexión sobre un tema global."
+              },
+              {
+                "id": "c",
+                "text": "«En la orilla distinguí decenas de tapones azules mezclados con algas húmedas. Leí que más del 80 % de la basura marina llega desde tierra firme, y me sorprendió descubrir que el problema empieza lejos del mar, en nuestras calles.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              }
+            ],
+            "positiveFeedback": "¡Fantástico! Ya distingues al instante una bitácora completa de un texto puramente informativo o personal.",
+            "socraticMiniHint": "Fíjate qué opción menciona algo visto en la orilla, un porcentaje real (80 %) y una sorpresa personal."
+          }
+        },
+        {
+          "id": "st1-c2",
+          "conceptTag": "observacion-sensorial",
+          "conceptLabel": "Observación detallada con los sentidos (Bocetos de campo)",
+          "type": "case-analysis",
+          "typeLabel": "Boceto sensorial",
+          "criterionId": "9.1",
+          "oaId": "OA1",
+          "saberBasico": "D · Escritura reflexiva: observación con detalle sensorial",
+          "prompt": "Nora anotó esta frase muy plana en su borrador: «El parque estaba muy bonito y había árboles». ¿Qué transformación aplica mejor la observación con los sentidos de un cuaderno de campo?",
+          "contextCard": {
+            "badge": "Actividad 3 · Bocetos de campo",
+            "title": "Evita las descripciones planas",
+            "body": "Palabras como «bonito», «feo» o «bien» casi no dejan imaginar la escena. Un buen explorador presta sus ojos, oídos, olfato y tacto al lector."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«El parque era súper bonito, tenía muchos árboles muy grandes y todo estaba guay.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Añade adjetivos genéricos («súper bonito», «guay»), pero seguimos sin ver ni oír nada concreto."
+            },
+            {
+              "id": "b",
+              "text": "«En el parque municipal número 4 existen 38 árboles plantados en fila.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Da un dato numérico, pero no describe qué perciben los sentidos."
+            },
+            {
+              "id": "c",
+              "text": "«Bajo la sombra fresca de los plátanos, el aire olía a tierra recién regada y el zumbido constante de las abejas recorría las flores amarillas.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Los árboles son plantas muy importantes porque producen oxígeno para respirar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una definición escolar general, no una observación real de una escena concreta."
+            }
+          ],
+          "positiveFeedback": "¡Qué escena tan viva! Tacto (sombra fresca), olfato (tierra recién regada), oído (zumbido de abejas) y vista (flores amarillas): has trasladado al lector directo al parque.",
+          "missionConnection": "Cuando redactes tu bitácora, un solo párrafo sensorial hará que tu tema global parezca real y cercano.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st1-c2-s1",
+              "stepTitle": "Paso 1 · Cerramos los ojos",
+              "question": "Si lees «el parque era súper bonito y guay», ¿puedes imaginar a qué huele o qué sonidos se escuchan allí?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No, «bonito» y «guay» no dicen ni colores, ni olores, ni sonidos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Son palabras tan generales que cada persona imaginaría una cosa distinta."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, «súper bonito» ya explica exactamente cómo suenan los pájaros.",
+                  "isRightDirection": false,
+                  "feedback": "Vuelve a leerlo: ¿aparece algún sonido o algún olor en «súper bonito»? Ninguno."
+                }
+              ]
+            },
+            {
+              "id": "st1-c2-s2",
+              "stepTitle": "Paso 2 · Activamos los sentidos",
+              "question": "En las cuatro opciones hay una frase que menciona un olor («tierra recién regada»), un sonido («zumbido») y una sensación en la piel («sombra fresca»). ¿Qué consigue eso?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Hace el texto más aburrido y lento.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: esos detalles concretos funcionan como una cámara de cine dentro del texto."
+                },
+                {
+                  "id": "b",
+                  "text": "Permite que el lector viva la escena con sus propios sentidos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Justo eso es un boceto de campo sensorial! Ya puedes volver y señalar la respuesta correcta."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st1-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Escena sensorial",
+            "prompt": "Otro compañero escribió: «El río de mi pueblo está mal». ¿Qué frase lo convierte en una verdadera observación sensorial de campo?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«El río de mi pueblo está fatal y da mucha pena verlo así todos los días.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Expresa pena, pero todavía no muestra con los sentidos qué se ve o huele en el río."
+              },
+              {
+                "id": "b",
+                "text": "«El agua bajaba turbia, de color marrón verdoso, arrastrando envases blancos que chocaban contra las piedras con un ruido hueco.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "c",
+                "text": "«Los ríos nacen en las montañas y desembocan en el mar.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una definición general de geografía, no una observación del río real."
+              }
+            ],
+            "positiveFeedback": "¡Genial! Color marrón verdoso, envases blancos y ruido hueco contra las piedras: una observación de diez.",
+            "socraticMiniHint": "Busca la frase donde puedas VER colores concretos y OÍR un sonido real del río."
+          }
+        },
+        {
+          "id": "st1-c3",
+          "conceptTag": "error-solo-datos",
+          "conceptLabel": "Detectar el error «Bitácora que solo da datos»",
+          "type": "decision",
+          "typeLabel": "Diagnóstico de borrador",
+          "criterionId": "9.1",
+          "oaId": "OA1",
+          "saberBasico": "D · Escritura reflexiva: unir lo vivido con lo pensado y lo global",
+          "prompt": "Leo te enseña su borrador sobre el reciclaje en el colegio. Léelo en la tarjeta y decide qué diagnóstico es el más acertado.",
+          "contextCard": {
+            "badge": "Borrador de Leo",
+            "title": "El reciclaje en mi colegio",
+            "body": "«En España cada persona genera unos 480 kg de residuos al año. El contenedor amarillo es para envases, el azul para papel y el verde para vidrio. En nuestro colegio hay 12 contenedores de colores en el patio.»"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Está terminado y perfecto: cuantos más números y definiciones tenga, mejor es una bitácora.",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Cuidado! Has caído en el error típico de la unidad: una bitácora no es solo una suma de cifras."
+            },
+            {
+              "id": "b",
+              "text": "Debe borrar todos los datos y hablar solo de qué color de contenedor le gusta más.",
+              "isCorrect": false,
+              "wrongHintBrief": "Los datos son valiosos porque sostienen el tema; no hay que borrarlos, sino acompañarlos."
+            },
+            {
+              "id": "c",
+              "text": "El problema es que solo tiene tres frases y debe copiar diez datos más de Internet.",
+              "isCorrect": false,
+              "wrongHintBrief": "Añadir más datos copiados haría el texto aún más frío y sin voz propia."
+            },
+            {
+              "id": "d",
+              "text": "Los datos son buenos, pero falta su mirada personal: qué observa al salir al recreo y qué piensa o siente ante ese dato.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            }
+          ],
+          "positiveFeedback": "¡Bingo! Has detectado el error más famoso de toda la SA4: la «bitácora que solo da datos». Acompañar el dato con mirada y reflexión es lo que le da alma.",
+          "missionConnection": "Cuando escribas tu entrada final, pregúntate tras cada dato: «¿Y qué observo o pienso yo sobre esto?»",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st1-c3-s1",
+              "stepTitle": "Paso 1 · Revisamos qué SÍ tiene Leo",
+              "question": "En el borrador de Leo aparecen «480 kg de residuos» y «12 contenedores». ¿Tiene buena información?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No tiene ningún dato útil.",
+                  "isRightDirection": false,
+                  "feedback": "Sí tiene datos claros y útiles (los 480 kg y los 12 contenedores)."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, los datos están bien y no hace falta borrarlos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien visto! Los datos son una base estupenda; el problema no es lo que sobra, sino lo que falta."
+                }
+              ]
+            },
+            {
+              "id": "st1-c3-s2",
+              "stepTitle": "Paso 2 · Buscamos la voz de Leo",
+              "question": "Al terminar de leer a Leo, ¿sabes qué vio él en el recreo o qué emoción le produce tanta basura?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No sabemos nada de lo que siente ni de lo que observa en el patio.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Falta su mirada personal y su reflexión. Con esa pista ya puedes elegir el diagnóstico correcto."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, cuenta con detalle cómo suenan los envoltorios en el suelo.",
+                  "isRightDirection": false,
+                  "feedback": "Relee la tarjeta de Leo: solo menciona cifras y colores de contenedores, nada de lo que vivió."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st1-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Dar voz al dato",
+            "prompt": "Sofía escribió este dato en su bitácora: «Una sola pila botón puede contaminar miles de litros de agua». ¿Qué frase debe añadir justo después para evitar una bitácora fría que solo da datos?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Al mirar el cajón de casa encontré tres pilas viejas olvidadas, y sentí alivio al saber que llevarlas al punto limpio del barrio evita un daño enorme.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Las pilas alcalinas contienen zinc y dióxido de manganeso en su interior.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Añade otro dato técnico, pero seguimos sin escuchar la experiencia ni el pensamiento de Sofía."
+              },
+              {
+                "id": "c",
+                "text": "«Las pilas se inventaron hace más de doscientos años.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un dato histórico interesante, pero no aporta mirada personal ni emoción."
+              }
+            ],
+            "positiveFeedback": "¡Bravo! Sofía une el dato científico con su propio cajón de casa y su sentimiento de responsabilidad.",
+            "socraticMiniHint": "Elige la opción donde aparece la experiencia personal de Sofía («en casa», «sentí...»)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Rastreadores de Temas Globales",
+      "subtitle": "Acotar el tema, contrastar fuentes fiables y conectar con tu vida",
+      "phase": "Exploración",
+      "sessionsRef": "Sesión 2 · Ficha 2",
+      "icon": "Search",
+      "accentColor": "teal",
+      "criterionIds": ["6.1-inv"],
+      "oaIds": ["OA2"],
+      "saberBasicoSummary": "Investigación en fuentes diversas, evaluación de fiabilidad y conexión personal-global.",
+      "introStory": "Ya conocemos el alma del cuaderno de campo. Ahora salimos de rastreo: un explorador no investiga «todo el universo a la vez» ni se cree el primer vídeo viral que aparece en la pantalla. ¡Vamos a afilar nuestra brújula informativa!",
+      "helperPoster": {
+        "title": "Cartel de aula · Regla de las 3 C del investigador",
+        "subtitle": "Antes de anotar un dato en tu bitácora",
+        "items": [
+          { "label": "Concreto", "detail": "Acota el tema global a algo cercano que puedas observar y comprender bien." },
+          { "label": "Contrastado", "detail": "Comprueba cada dato en al menos dos fuentes fiables (instituciones, libros, ciencia)." },
+          { "label": "Conectado", "detail": "Explica qué relación tiene ese reto del planeta con tu barrio, tu cole o tu vida." }
+        ]
+      },
+      "starReflection": {
+        "title": "Reto Estrella de Explorador",
+        "prompt": "Piensa en una noticia reciente que hayas escuchado sobre el medioambiente o la convivencia: ¿qué dos fuentes distintas consultarías para saber si es cierta?"
+      },
+      "challenges": [
+        {
+          "id": "st2-c1",
+          "conceptTag": "acotar-tema-global",
+          "conceptLabel": "Acotar un tema global a un enfoque concreto y cercano",
+          "type": "decision",
+          "typeLabel": "Toma de decisiones",
+          "criterionId": "6.1-inv",
+          "oaId": "OA2",
+          "saberBasico": "B · Investigación de un tema global en fuentes diversas y conexión personal",
+          "prompt": "Tu equipo quiere investigar sobre la naturaleza, pero la profesora avisa: «Un tema demasiado amplio os bloqueará». ¿Qué tema está mejor acotado para una bitácora de 5.º de Primaria?",
+          "contextCard": {
+            "badge": "Sesión 2 · Riesgo de aula",
+            "title": "¡Cuidado con los temas gigantes!",
+            "body": "Un tema demasiado grande («todo el planeta») impide observar con tus propios ojos. Un buen enfoque une un reto global con algo concreto y cercano."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Todos los animales, plantas, océanos y volcanes del planeta Tierra.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es tan gigantesco que necesitarías una enciclopedia entera y no podrías observarlo de cerca."
+            },
+            {
+              "id": "b",
+              "text": "«Cosas de la naturaleza que salen por la tele.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es muy vago y poco preciso: no define qué problema global se investiga."
+            },
+            {
+              "id": "c",
+              "text": "«Cómo ayudan las flores urbanas a las abejas y mariposas de los parques de mi barrio.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Mi perro Toby y sus juguetes favoritos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es cercano y tierno, pero no aborda un tema global que afecte a la comunidad."
+            }
+          ],
+          "positiveFeedback": "¡Enfoque de precisión! La pérdida de polinizadores es un gran reto global, y observar las flores de tu barrio lo hace cercano, real e investigable.",
+          "missionConnection": "Cuando elijas tu tema en el simulador final, verás qué fácil es escribir cuando el foco es concreto.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st2-c1-s1",
+              "stepTitle": "Paso 1 · Medimos el tamaño del tema",
+              "question": "Si eliges «todos los animales, plantas, océanos y volcanes de la Tierra», ¿podrías investigarlo a fondo y observarlo en una sola bitácora?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Sí, en dos párrafos cabe todo el planeta.",
+                  "isRightDirection": false,
+                  "feedback": "Piensa: solo sobre volcanes hay cientos de libros. En una bitácora te quedarías muy en la superficie."
+                },
+                {
+                  "id": "b",
+                  "text": "No, es demasiado amplio; necesito elegir una parte concreta.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Acotar es elegir una lupa en lugar de intentar fotografiar todo el universo a la vez."
+                }
+              ]
+            },
+            {
+              "id": "st2-c1-s2",
+              "stepTitle": "Paso 2 · Comprobamos el puente global-personal",
+              "question": "Entre «Mi perro Toby» y «Las abejas y flores de los parques de mi barrio», ¿cuál conecta un reto mundial (proteger a los polinizadores) con tu entorno cercano?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Las abejas y flores de los parques de mi barrio.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Une biodiversidad global y observación diaria. Ya puedes responder al reto."
+                },
+                {
+                  "id": "b",
+                  "text": "Mi perro Toby y sus juguetes.",
+                  "isRightDirection": false,
+                  "feedback": "Toby es muy personal, pero ¿es un tema global que afecte al planeta? Busca la opción con abejas y flores."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st2-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Lupa de enfoque",
+            "prompt": "Otro equipo quería escribir sobre «El agua en el mundo». ¿Cuál de estas propuestas acota mejor el tema para su bitácora?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Todo el agua que ha existido desde los dinosaurios.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue siendo un tema inmenso y alejado de su experiencia."
+              },
+              {
+                "id": "b",
+                "text": "«Cuánto agua podemos ahorrar en los grifos y patios de nuestro colegio cada semana.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "c",
+                "text": "«Lo divertido que es saltar en los charcos cuando llueve.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es solo una anécdota lúdica sin enfoque de investigación global."
+              }
+            ],
+            "positiveFeedback": "¡Excelente lupa! El ahorro de agua es un reto planetario visto desde un lugar que conoces muy bien: tu cole.",
+            "socraticMiniHint": "Elige la opción que une un problema global (ahorrar agua) con un espacio concreto y observable."
+          }
+        },
+        {
+          "id": "st2-c2",
+          "conceptTag": "fiabilidad-fuentes",
+          "conceptLabel": "Evaluar la fiabilidad y contrastar dos fuentes",
+          "type": "source-reading",
+          "typeLabel": "Detector de fuentes",
+          "criterionId": "6.1-inv",
+          "oaId": "OA2",
+          "saberBasico": "B · Contraste de información en fuentes diversas y detección de desinformación",
+          "prompt": "Estás investigando por qué desaparecen algunas abejas y encuentras cuatro resultados. ¿Qué pareja de fuentes debes elegir para contrastar tus datos con seguridad?",
+          "contextCard": {
+            "badge": "Competencia CE6 · Contraste",
+            "title": "Regla de oro contra bulos",
+            "body": "Un buen investigador comprueba quién firma la información, si cita estudios reales y contrasta al menos DOS fuentes fiables."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Un vídeo anónimo de 15 segundos titulado «¡LAS ABEJAS SON ROBOTS!» y un comentario en un foro de videojuegos.",
+              "isCorrect": false,
+              "wrongHintBrief": "El titular busca llamar la atención sin pruebas ni autoría reconocida."
+            },
+            {
+              "id": "b",
+              "text": "Un libro de divulgación científica de la biblioteca del aula y un artículo divulgativo de un museo de ciencias naturales con autoría clara.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Solo la primera frase que aparece en un anuncio publicitario de una marca de miel.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un anuncio quiere vender un producto y además sería una única fuente."
+            },
+            {
+              "id": "d",
+              "text": "Lo que escribió un desconocido sin firma en una cadena reenviada por mensajería.",
+              "isCorrect": false,
+              "wrongHintBrief": "Las cadenas anónimas suelen propagar bulos sin ninguna verificación."
+            }
+          ],
+          "positiveFeedback": "¡Radar antibulos activado! Consultar un libro de divulgación y un museo científico te da dos fuentes fiables, con autoría y contrastables.",
+          "missionConnection": "Cuando la comunidad lea tu bitácora, confiará en tus palabras porque tus datos vienen de fuentes serias.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st2-c2-s1",
+              "stepTitle": "Paso 1 · ¿Quién firma el dato?",
+              "question": "Si una noticia viene en un vídeo anónimo con letras mayúsculas y exclamaciones exageradas, ¿por qué debemos desconfiar?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque no sabemos quién es el autor ni de dónde saca las pruebas, y busca provocar emoción rápida.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy buen criterio! El sensacionalismo y el anonimato son señales clásicas de posible desinformación."
+                },
+                {
+                  "id": "b",
+                  "text": "Porque los vídeos cortos siempre dicen la verdad.",
+                  "isRightDirection": false,
+                  "feedback": "Cuidado: cualquier persona puede subir un vídeo corto sin comprobar los hechos."
+                }
+              ]
+            },
+            {
+              "id": "st2-c2-s2",
+              "stepTitle": "Paso 2 · ¿Una fuente o dos?",
+              "question": "Un anuncio comercial solo busca vender. En cambio, ¿qué ventaja tiene contrastar un libro de biblioteca con un museo de ciencias naturales?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Ninguna, es perder el tiempo.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: contrastar dos fuentes rigurosas confirma que el dato es sólido."
+                },
+                {
+                  "id": "b",
+                  "text": "Son dos fuentes independientes y creadas por especialistas para informar, no para vender.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Ya sabes exactamente qué pareja de fuentes elegir en el reto."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st2-c2-ref",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo · Comprobar una fuente",
+            "prompt": "Buscas un dato sobre cuántos litros gasta una ducha de 5 minutos. ¿Cuál de estas opciones es la forma más fiable de confirmarlo?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Quedarte con el número que puso un perfil anónimo en un meme gracioso.",
+                "isCorrect": false,
+                "wrongHintBrief": "Un meme busca hacer reír, no ofrecer datos comprobados."
+              },
+              {
+                "id": "b",
+                "text": "Inventar una cifra que suene redonda, como 1000 litros.",
+                "isCorrect": false,
+                "wrongHintBrief": "Una bitácora de investigación nunca inventa datos."
+              },
+              {
+                "id": "c",
+                "text": "Comparar la guía de ahorro del consorcio de aguas de tu ciudad con un informe de una organización medioambiental reconocida.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              }
+            ],
+            "positiveFeedback": "¡Impecable! Contrastar dos entidades reconocidas garantiza rigor en tu bitácora.",
+            "socraticMiniHint": "Busca la opción donde se comparen dos fuentes serias y con autoría reconocible."
+          }
+        },
+        {
+          "id": "st2-c3",
+          "conceptTag": "conexion-personal-global",
+          "conceptLabel": "Conectar el dato global con una experiencia personal auténtica",
+          "type": "case-analysis",
+          "typeLabel": "Puente personal-global",
+          "criterionId": "6.1-inv",
+          "oaId": "OA2",
+          "saberBasico": "B · Conexión de un tema global con la mirada personal",
+          "prompt": "Has comprobado en dos fuentes que cada año se desperdician millones de toneladas de alimentos en buen estado. ¿Cuál de estas frases construye el mejor puente entre ese dato global y tu experiencia personal?",
+          "contextCard": {
+            "badge": "Ficha 2 · Conexión personal",
+            "title": "Del planeta a tu mesa",
+            "body": "La pregunta clave de Ficha 2 es: ¿dónde veo yo este tema global en mi día a día y por qué me importa?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Este dato me golpeó al pensar en el comedor escolar: ayer vi cuatro bandejas con medias manzanas intactas en la basura, y me pregunté qué pasaría si pidiéramos solo la ración que podemos comer.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«El desperdicio alimentario es un problema mundial muy malo que afecta a muchos países del mundo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una frase muy general; todavía no aparece tu mirada ni tu experiencia concreta."
+            },
+            {
+              "id": "c",
+              "text": "«A mí me encanta la pasta con tomate, pero las acelgas no me gustan nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Habla de gustos personales, pero desconecta del dato global sobre el desperdicio."
+            },
+            {
+              "id": "d",
+              "text": "«Según la ONU, un tercio de la comida producida se pierde entre el campo y las tiendas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Añade otro dato fiable, pero aún no lo enlaza con tu propia experiencia."
+            }
+          ],
+          "positiveFeedback": "¡Qué conexión tan auténtica! Has llevado una cifra mundial directamente al comedor del colegio con una pregunta valiosa para mejorar.",
+          "missionConnection": "Ese vínculo personal-global es exactamente lo que hará memorable tu bitácora cuando la presentes a la comunidad.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st2-c3-s1",
+              "stepTitle": "Paso 1 · ¿Dónde apareces tú?",
+              "question": "Mira las dos partes de un puente: un lado es el dato del mundo (desperdicio de alimentos) y el otro eres TÚ. ¿Qué falla en «es un problema mundial muy malo»?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Que habla de comida.",
+                  "isRightDirection": false,
+                  "feedback": "El tema sí es correcto, pero fíjate si aparece alguna escena vivida por el autor."
+                },
+                {
+                  "id": "b",
+                  "text": "Que se queda solo en lo general y no cuenta nada que el autor haya visto o vivido.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Falta el lado personal del puente."
+                }
+              ]
+            },
+            {
+              "id": "st2-c3-s2",
+              "stepTitle": "Paso 2 · ¿Está conectado con el problema?",
+              "question": "Y entre hablar solo de «me encanta la pasta» o recordar «las medias manzanas en el comedor escolar», ¿cuál conecta de verdad con el desperdicio de alimentos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Recordar las medias manzanas en el comedor y hacerse una pregunta para mejorar.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Ahí el puente queda firme por ambos lados. Ahora selecciona esa opción."
+                },
+                {
+                  "id": "b",
+                  "text": "Decir que las acelgas no me gustan.",
+                  "isRightDirection": false,
+                  "feedback": "Eso es solo un gusto personal, no responde al problema del desperdicio."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st2-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Puente propio",
+            "prompt": "Dato global: «La contaminación lumínica impide ver la Vía Láctea a la mayoría de los habitantes de las ciudades». ¿Qué frase crea una conexión personal auténtica?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«La luz artificial proviene de farolas, escaparates y edificios urbanos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es información útil, pero no hay mirada personal."
+              },
+              {
+                "id": "b",
+                "text": "«Cuando miré el cielo desde el pueblo de mis abuelos me asombré al ver cientos de estrellas que nunca había distinguido desde el balcón de mi ciudad.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "c",
+                "text": "«Las estrellas son esferas de gas muy calientes situadas a millones de kilómetros.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una definición científica, pero no conecta con tu experiencia."
+              }
+            ],
+            "positiveFeedback": "¡Qué imagen tan poderosa! El contraste entre el cielo del pueblo y el balcón de la ciudad da vida al dato.",
+            "socraticMiniHint": "Busca la opción donde la persona relata una vivencia real ligada a mirar las estrellas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Arquitectura del Pensamiento",
+      "subtitle": "Conectores de orden superior: consecuencia, contraste y adición",
+      "phase": "Práctica guiada",
+      "sessionsRef": "Sesión 4 · Ficha 4",
+      "icon": "GitBranch",
+      "accentColor": "indigo",
+      "criterionIds": ["5.1-con"],
+      "oaIds": ["OA3"],
+      "saberBasicoSummary": "Uso preciso de conectores de contraste, consecuencia y adición para cohesionar hechos y opiniones.",
+      "introStory": "Ya tenemos datos y observaciones. Pero si unimos todas nuestras ideas solo con «y... y... y...», el edificio del texto se tambalea. En esta estación entrenamos las vigas lógicas del lenguaje: los conectores de orden superior.",
+      "helperPoster": {
+        "title": "Cartel de aula · Conectores de orden superior",
+        "subtitle": "Elige la pieza según la relación entre las dos ideas",
+        "items": [
+          { "label": "Contraste (oponen ideas)", "detail": "Sin embargo, no obstante, en cambio, aunque." },
+          { "label": "Consecuencia (resultado lógico)", "detail": "Por tanto, en consecuencia, así que, por consiguiente." },
+          { "label": "Adición (suman razones o datos)", "detail": "Además, asimismo, igualmente, por otra parte." }
+        ]
+      },
+      "starReflection": {
+        "title": "Reto Estrella de Explorador",
+        "prompt": "Intenta crear mentalmente una sola frase sobre tu patio escolar que use DOS conectores distintos: uno de contraste («sin embargo») y otro de consecuencia («por tanto»)."
+      },
+      "challenges": [
+        {
+          "id": "st3-c1",
+          "conceptTag": "conector-contraste",
+          "conceptLabel": "Elegir conectores de contraste (sin embargo / no obstante)",
+          "type": "classification",
+          "typeLabel": "Arquitectura lógica",
+          "criterionId": "5.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Conectores de orden superior (contraste)",
+          "prompt": "Queremos mejorar este texto que abusa de «y»: «En el barrio hay cinco fuentes públicas, y tres de ellas pierden agua todo el día». ¿Qué conector expresa mejor el contraste entre ambas ideas?",
+          "contextCard": {
+            "badge": "Ficha 4 · Relación entre ideas",
+            "title": "Observa el giro de la frase",
+            "body": "Idea 1 (positiva): «Hay cinco fuentes públicas». Idea 2 (problema inesperado): «Tres pierden agua todo el día»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Por tanto», porque perder agua es la consecuencia buena de tener fuentes.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Por tanto» indica consecuencia lógica, pero que se rompan tres fuentes es un choque con lo positivo anterior."
+            },
+            {
+              "id": "b",
+              "text": "«Sin embargo», porque contrapone un hecho positivo con un problema inesperado.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Además», porque simplemente suma una segunda ventaja igual que la primera.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Además» suma ideas en la misma dirección, pero aquí la segunda idea frena o contradice la primera."
+            },
+            {
+              "id": "d",
+              "text": "«Es decir», porque solo explica con otras palabras qué es una fuente.",
+              "isCorrect": false,
+              "wrongHintBrief": "La segunda parte no define qué es una fuente; presenta un problema nuevo que choca con la primera."
+            }
+          ],
+          "positiveFeedback": "¡Viga colocada con precisión! «Sin embargo» avisa al lector de que viene un giro o problema que contrasta con lo anterior.",
+          "missionConnection": "Usar «sin embargo» o «no obstante» dará madurez y ritmo lógico a tu bitácora.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st3-c1-s1",
+              "stepTitle": "Paso 1 · ¿Van en la misma dirección?",
+              "question": "Tener cinco fuentes públicas es una buena noticia. Que tres pierdan agua todo el día es una mala noticia. ¿Las dos ideas empujan en el mismo sentido o chocan?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Empujan en el mismo sentido: las dos son buenas noticias.",
+                  "isRightDirection": false,
+                  "feedback": "Piénsalo otra vez: desperdiciar agua potable todo el día es un problema, no una ventaja."
+                },
+                {
+                  "id": "b",
+                  "text": "Chocan entre sí: la segunda introduce un obstáculo o contraste.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Cuando una idea choca con la anterior, necesitamos un conector de contraste."
+                }
+              ]
+            },
+            {
+              "id": "st3-c1-s2",
+              "stepTitle": "Paso 2 · Elegimos la pieza del cartel",
+              "question": "Si buscamos un conector de contraste (similar a «pero», pero de orden superior), ¿cuál encaja mejor?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Por tanto»",
+                  "isRightDirection": false,
+                  "feedback": "«Por tanto» sirve para consecuencias (causa -> efecto), no para contrastes."
+                },
+                {
+                  "id": "b",
+                  "text": "«Sin embargo»",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! «Sin embargo» marca el contraste con elegancia. Vuelve al reto y escógelo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st3-c1-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Conector de contraste",
+            "prompt": "Completa esta nota de campo con el conector adecuado: «Muchos estudiantes traen el almuerzo en fiambreras reutilizables; ________, todavía aparecen decenas de papeles de aluminio en el suelo del patio.»",
+            "options": [
+              {
+                "id": "a",
+                "text": "en consecuencia",
+                "isCorrect": false,
+                "wrongHintBrief": "«En consecuencia» significaría que usar fiambreras provoca basura de aluminio, ¡y es lo contrario!"
+              },
+              {
+                "id": "b",
+                "text": "asimismo",
+                "isCorrect": false,
+                "wrongHintBrief": "«Asimismo» suma una idea del mismo tipo, pero aquí hay un choque entre lo bueno y lo que aún falla."
+              },
+              {
+                "id": "c",
+                "text": "no obstante",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              }
+            ],
+            "positiveFeedback": "¡Dominado! «No obstante» funciona igual que «sin embargo» para señalar un contraste con estilo culto.",
+            "socraticMiniHint": "La primera idea es positiva (fiambreras) y la segunda es un problema (aluminio en el suelo): busca el conector de contraste."
+          }
+        },
+        {
+          "id": "st3-c2",
+          "conceptTag": "conector-consecuencia",
+          "conceptLabel": "Elegir conectores de consecuencia (por tanto / en consecuencia)",
+          "type": "classification",
+          "typeLabel": "Causa y efecto",
+          "criterionId": "5.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Conectores de orden superior (consecuencia)",
+          "prompt": "Lee estas dos ideas de una bitácora sobre energía solar y elige el enlace lógico correcto: «Las aulas situadas al sur reciben luz natural toda la mañana; ________, podemos mantener apagados los tubos fluorescentes hasta el mediodía.»",
+          "contextCard": {
+            "badge": "Ficha 4 · Relación de consecuencia",
+            "title": "Observa causa y resultado",
+            "body": "Causa: entra mucha luz natural por las ventanas. Resultado lógico: podemos apagar las luces eléctricas."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "sin embargo",
+              "isCorrect": false,
+              "wrongHintBrief": "«Sin embargo» marcaría oposición, pero apagar la luz cuando hay sol es totalmente lógico."
+            },
+            {
+              "id": "b",
+              "text": "en cambio",
+              "isCorrect": false,
+              "wrongHintBrief": "«En cambio» compara dos situaciones opuestas, no muestra un resultado."
+            },
+            {
+              "id": "c",
+              "text": "aunque",
+              "isCorrect": false,
+              "wrongHintBrief": "«Aunque» introduce un obstáculo, pero aquí tener sol es justamente la razón que lo hace posible."
+            },
+            {
+              "id": "d",
+              "text": "por tanto",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            }
+          ],
+          "positiveFeedback": "¡Lógica impecable! «Por tanto» demuestra claramente que ahorrar electricidad es la consecuencia directa de aprovechar la luz natural.",
+          "missionConnection": "Cuando propongas soluciones en tu bitácora, «por tanto» o «en consecuencia» harán que tus argumentos convenzan de verdad.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st3-c2-s1",
+              "stepTitle": "Paso 1 · Descubrimos la relación",
+              "question": "¿Por qué podemos apagar los fluorescentes hasta el mediodía?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Como resultado directo de que entra mucha luz natural.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La primera idea es la causa y la segunda es la consecuencia."
+                },
+                {
+                  "id": "b",
+                  "text": "A pesar de que no haya nada de luz.",
+                  "isRightDirection": false,
+                  "feedback": "Vuelve a leer la primera parte: ¡las aulas reciben luz natural toda la mañana!"
+                }
+              ]
+            },
+            {
+              "id": "st3-c2-s2",
+              "stepTitle": "Paso 2 · Probamos el significado",
+              "question": "Si quieres decir «como resultado de eso», ¿qué conector de orden superior significa exactamente eso?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«En cambio»",
+                  "isRightDirection": false,
+                  "feedback": "«En cambio» sirve para contrastar dos cosas distintas."
+                },
+                {
+                  "id": "b",
+                  "text": "«Por tanto»",
+                  "isRightDirection": true,
+                  "feedback": "¡Justo ese! «Por tanto» conecta causa y consecuencia. ¡A marcarlo en el reto!"
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st3-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Conector de consecuencia",
+            "prompt": "Elige el conector correcto: «Durante el mes de agosto apenas cayeron precipitaciones en el valle; ________, el nivel del embalse bajó a su mínimo histórico.»",
+            "options": [
+              {
+                "id": "a",
+                "text": "en consecuencia",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "sin embargo",
+                "isCorrect": false,
+                "wrongHintBrief": "Que baje el embalse cuando no llueve no es un contraste: es el efecto natural."
+              },
+              {
+                "id": "c",
+                "text": "por el contrario",
+                "isCorrect": false,
+                "wrongHintBrief": "No hay oposición entre falta de lluvia y menos agua en el embalse."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! «En consecuencia» enlaza la sequía con la bajada del embalse con total precisión.",
+            "socraticMiniHint": "Falta de lluvia (causa) -> baja el embalse (resultado). Elige el conector de consecuencia."
+          }
+        },
+        {
+          "id": "st3-c3",
+          "conceptTag": "conector-adicion",
+          "conceptLabel": "Sumar argumentos y evidencias con conectores de adición",
+          "type": "editing-lab",
+          "typeLabel": "Taller de cohesión",
+          "criterionId": "5.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Conectores de orden superior (adición)",
+          "prompt": "Lee el borrador de Martín y elige la versión que evita repetir «y» usando correctamente un conector de adición.",
+          "contextCard": {
+            "badge": "Borrador de Martín",
+            "title": "Demasiadas «y» seguidas",
+            "body": "«Plantar árboles en el patio da sombra en verano y absorbe dióxido de carbono y ofrece refugio a las aves urbanas.»"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Plantar árboles en el patio da sombra en verano; sin embargo, absorbe dióxido de carbono y ofrece refugio a las aves.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Sin embargo» introduce un contraste, pero absorber CO2 es otra ventaja, no un problema."
+            },
+            {
+              "id": "b",
+              "text": "«Plantar árboles en el patio da sombra en verano; en cambio, ofrece refugio a las aves urbanas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«En cambio» opone dos ideas distintas, pero aquí queremos sumar beneficios."
+            },
+            {
+              "id": "c",
+              "text": "«Plantar árboles en el patio da sombra en verano y absorbe dióxido de carbono. Además, ofrece refugio a las aves urbanas.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Plantar árboles en el patio da sombra en verano; no obstante, absorbe dióxido de carbono.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«No obstante» significa «pero», y aquí no hay contradicción."
+            }
+          ],
+          "positiveFeedback": "¡Qué fluidez! Dividir la frase y añadir un beneficio nuevo con «Además» hace que el lector respire y entienda cada razón.",
+          "missionConnection": "Tu bitácora ganará claridad si alternas puntos seguidos y conectores como «además» o «asimismo».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st3-c3-s1",
+              "stepTitle": "Paso 1 · Analizamos las tres ideas",
+              "question": "Dar sombra, absorber dióxido de carbono y dar refugio a las aves: ¿son todas ventajas de plantar árboles o alguna es un inconveniente?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Son tres ventajas que se suman una a otra.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Cuando sumamos argumentos a favor, usamos conectores de ADICIÓN."
+                },
+                {
+                  "id": "b",
+                  "text": "Dar refugio a las aves contradice dar sombra.",
+                  "isRightDirection": false,
+                  "feedback": "Al revés: ambas son cosas muy buenas que hacen los árboles al mismo tiempo."
+                }
+              ]
+            },
+            {
+              "id": "st3-c3-s2",
+              "stepTitle": "Paso 2 · Descartamos los conectores intrusos",
+              "question": "«Sin embargo», «en cambio» y «no obstante» son conectores de contraste. ¿Cuál es el único conector de ADICIÓN que aparece en las opciones?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«No obstante»",
+                  "isRightDirection": false,
+                  "feedback": "«No obstante» equivale a «sin embargo» (contraste). Busca el que significa «también / y por si fuera poco»."
+                },
+                {
+                  "id": "b",
+                  "text": "«Además»",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! «Además» suma una nueva idea con claridad. Ya puedes marcar la opción correcta."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st3-c3-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Sumar evidencias",
+            "prompt": "Completa esta reflexión de bitácora sumando una segunda ventaja: «Ir en bici al colegio reduce el humo de los coches en la entrada. ________, nos ayuda a empezar la mañana con energía.»",
+            "options": [
+              {
+                "id": "a",
+                "text": "No obstante",
+                "isCorrect": false,
+                "wrongHintBrief": "«No obstante» indicaría un problema, pero empezar con energía es otra ventaja."
+              },
+              {
+                "id": "b",
+                "text": "Asimismo",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "c",
+                "text": "En cambio",
+                "isCorrect": false,
+                "wrongHintBrief": "«En cambio» contrapone ideas en vez de sumarlas."
+              }
+            ],
+            "positiveFeedback": "¡Nivel de escritor experto! «Asimismo» es un conector de adición culto y elegante, hermano de «además».",
+            "socraticMiniHint": "Las dos frases hablan de ventajas de la bicicleta: busca el conector que suma («también / además»)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "El Taller de Estilo y Precisión",
+      "subtitle": "Del lenguaje coloquial a un registro culto, preciso y claro",
+      "phase": "Práctica guiada",
+      "sessionsRef": "Sesión 5 · Ficha 5",
+      "icon": "Feather",
+      "accentColor": "rose",
+      "criterionIds": ["6.1-reg"],
+      "oaIds": ["OA4"],
+      "saberBasicoSummary": "Adecuación del registro y precisión léxica sin caer en el rebuscamiento.",
+      "introStory": "Tu bitácora no se queda en el cajón: la leerán familias, compañeros y profesoras. En el Taller de Estilo aprendemos a cambiar palabras comodín como «cosa» o «un montón» por palabras exactas, recordando siempre una regla de oro: culto es preciso y claro, nunca complicado.",
+      "helperPoster": {
+        "title": "Cartel de aula · Del coloquial al registro de investigación",
+        "subtitle": "Preciso y claro, nunca rebuscado",
+        "items": [
+          { "label": "Evita palabras baúl", "detail": "Cambia «cosa», «hacer», «un montón», «mola» por sustantivos y verbos precisos." },
+          { "label": "Busca claridad", "detail": "Si una palabra rara impide entender la frase, sobra. La elegancia es claridad." },
+          { "label": "Piensa en tus lectores", "detail": "Una bitácora es cercana y personal, pero cuidada y respetuosa con quien lee." }
+        ]
+      },
+      "starReflection": {
+        "title": "Reto Estrella de Explorador",
+        "prompt": "Piensa en la palabra comodín que más repites al hablar («cosa», «super», «literal», «un montón»). ¿Qué tres palabras exactas podrías usar en su lugar en tu bitácora?"
+      },
+      "challenges": [
+        {
+          "id": "st4-c1",
+          "conceptTag": "precision-lexica",
+          "conceptLabel": "Sustituir palabras coloquiales y comodín por léxico preciso",
+          "type": "editing-lab",
+          "typeLabel": "Transformación de estilo",
+          "criterionId": "6.1-reg",
+          "oaId": "OA4",
+          "saberBasico": "D · Adecuación del registro: del coloquial al lenguaje culto y preciso",
+          "prompt": "Ayuda a Hugo a elevar el registro de esta frase de su borrador: «En la playa hay un montón de cosas de plástico que fastidian a los bichos del mar». ¿Qué reescritura es más adecuada?",
+          "contextCard": {
+            "badge": "Ficha 5 · Taller de estilo",
+            "title": "Caza de palabras comodín",
+            "body": "Fíjate en las expresiones subrayadas: «un montón», «cosas», «fastidian» y «bichos». Podemos decir lo mismo con mucha más exactitud."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«En la playa hay mogollón de movidas de plástico que molestan un huevo a los animales.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es incluso más coloquial que el borrador original; no encaja en una bitácora para la comunidad."
+            },
+            {
+              "id": "b",
+              "text": "«En el litoral coexisten ingentes polímeros sintéticos que perjudican sobremanera la ictiofauna bentónica.»",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Cuidado con el rebuscamiento! Suena tan complicado que la mayoría de los lectores no lo entendería."
+            },
+            {
+              "id": "c",
+              "text": "«En la costa se acumulan numerosos residuos plásticos que dañan gravemente a la fauna marina.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Hay plásticos en la playa y los animales están mal.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es correcta pero muy pobre y plana: pierde fuerza expresiva y precisión."
+            }
+          ],
+          "positiveFeedback": "¡Estilo de primera! «Numerosos residuos plásticos» y «dañan gravemente a la fauna marina» es culto, preciso y completamente comprensible.",
+          "missionConnection": "Cuando tus lectores lean frases así, sentirán que te tomas muy en serio el tema que investigas.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st4-c1-s1",
+              "stepTitle": "Paso 1 · Descartamos lo demasiado informal",
+              "question": "¿Usarías expresiones como «mogollón de movidas» en una bitácora expuesta para familias y compañeros?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No, esas expresiones son de charla informal y poco precisas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Ya hemos descartado la primera opción."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, cuanto más callejero, más claro se entiende.",
+                  "isRightDirection": false,
+                  "feedback": "Recuerda que «movidas» no aclara si son redes, botellas o residuos; es muy impreciso."
+                }
+              ]
+            },
+            {
+              "id": "st4-c1-s2",
+              "stepTitle": "Paso 2 · Esquivamos la trampa del rebuscamiento",
+              "question": "Mira ahora «ingentes polímeros sintéticos que perjudican la ictiofauna bentónica». ¿Crees que un compañero de 5.º lo entendería con facilidad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No, suena artificial y difícil de entender.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La guía nos recuerda: culto significa preciso y claro, no complicado."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, usar palabras que casi nadie conoce siempre es mejor.",
+                  "isRightDirection": false,
+                  "feedback": "Si tu público no entiende lo que escribes, la comunicación falla. Buscamos precisión clara."
+                }
+              ]
+            },
+            {
+              "id": "st4-c1-s3",
+              "stepTitle": "Paso 3 · Elegimos la claridad precisa",
+              "question": "Entre «hay plásticos y los animales están mal» y «se acumulan numerosos residuos plásticos que dañan gravemente a la fauna marina», ¿cuál combina rigor y claridad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Se acumulan numerosos residuos plásticos que dañan gravemente a la fauna marina.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Vuelve al reto y elige esa joya de estilo."
+                },
+                {
+                  "id": "b",
+                  "text": "«Hay plásticos y los animales están mal.»",
+                  "isRightDirection": false,
+                  "feedback": "Esa frase es demasiado simple («están mal»). La otra es mucho más precisa sin ser difícil."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st4-c1-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Elevar el registro",
+            "prompt": "Mejora esta frase coloquial: «Hicimos una cosa súper chula para que no se tire comida». Elige la opción culta, precisa y clara.",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Implementamos una estrategia logística hipercompleja de optimización nutricional.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Resulta artificial y demasiado rebuscada para una bitácora escolar."
+              },
+              {
+                "id": "b",
+                "text": "«Organizamos una campaña práctica para reducir el desperdicio de alimentos en el comedor.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "c",
+                "text": "«Montamos un plan muy guay para que sobre menos comida.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Montamos» y «muy guay» siguen perteneciendo al registro coloquial."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Organizamos una campaña práctica para reducir el desperdicio» es clarísimo y cuidado.",
+            "socraticMiniHint": "Descarta tanto «muy guay» (coloquial) como «logística hipercompleja» (rebuscado)."
+          }
+        },
+        {
+          "id": "st4-c2",
+          "conceptTag": "evitar-rebuscamiento",
+          "conceptLabel": "Distinguir registro culto claro frente al rebuscamiento",
+          "type": "case-analysis",
+          "typeLabel": "Brújula de claridad",
+          "criterionId": "6.1-reg",
+          "oaId": "OA4",
+          "saberBasico": "D · Adecuación del registro: precisión sin rebuscamiento",
+          "prompt": "Inés buscó sinónimos difíciles en el diccionario y escribió: «Procedí a deambular por la arboleda contigua con el propósito de contemplar el ocaso crepuscular». ¿Qué consejo le darías como compañero editor?",
+          "contextCard": {
+            "badge": "Sesión 5 · Riesgo de rebuscamiento",
+            "title": "Regla del Taller de Estilo",
+            "body": "Escribir con registro culto NO consiste en disfrazar el texto con palabras rarísimas que tú nunca usarías."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Que busque palabras aún más largas en latín para impresionar a la profesora.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso alejaría todavía más el texto de su voz propia y de sus lectores."
+            },
+            {
+              "id": "b",
+              "text": "Que mantenga un lenguaje cuidado pero natural y claro, por ejemplo: «Paseé por el bosque cercano para observar la puesta de sol».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Que lo cambie por «fui a dar un rulo por los árboles a ver cuando se hace de noche».",
+              "isCorrect": false,
+              "wrongHintBrief": "«Dar un rulo» cae de nuevo en el registro demasiado coloquial."
+            },
+            {
+              "id": "d",
+              "text": "Que borre esa escena porque en una bitácora no se pueden describir paseos.",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Las observaciones de paseos son estupendas en una bitácora! Solo hay que cuidar el estilo."
+            }
+          ],
+          "positiveFeedback": "¡Qué gran consejo editorial! «Paseé por el bosque cercano para observar la puesta de sol» conserva la elegancia y suena auténtico.",
+          "missionConnection": "Tu bitácora debe sonar a ti mismo en tu mejor versión: clara, cuidada y honesta.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st4-c2-s1",
+              "stepTitle": "Paso 1 · Escuchamos cómo suena",
+              "question": "Lee en voz alta «procedí a deambular para contemplar el ocaso crepuscular». ¿Suena natural y cercano a la voz de un estudiante de 5.º?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Suena muy forzado y artificial, como un robot antiguo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Además «ocaso crepuscular» repite la misma idea dos veces."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, suena exactamente como hablamos cuando explicamos algo con claridad.",
+                  "isRightDirection": false,
+                  "feedback": "Fíjate: nadie necesita decir «procedí a deambular» cuando «paseé» o «caminé» es mucho más claro y elegante."
+                }
+              ]
+            },
+            {
+              "id": "st4-c2-s2",
+              "stepTitle": "Paso 2 · Encontramos el equilibrio",
+              "question": "Si quitamos lo rebuscado, pero tampoco queremos caer en «dar un rulo», ¿qué opción representa el punto justo de registro culto y claro?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Paseé por el bosque cercano para observar la puesta de sol.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Equilibrio perfecto! Vuelve al reto y marca ese consejo."
+                },
+                {
+                  "id": "b",
+                  "text": "Añadir palabras en latín.",
+                  "isRightDirection": false,
+                  "feedback": "Eso aumentaría el rebuscamiento. Elige la frase clara y natural."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st4-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Claridad elegante",
+            "prompt": "¿Cuál de estas frases sobre el ruido urbano tiene un estilo culto, preciso y natural (ni coloquial ni rebuscado)?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Los coches meten una tralla brutal que no deja ni empollar en clase.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Meten una tralla brutal» y «empollar» son coloquialismos."
+              },
+              {
+                "id": "b",
+                "text": "«La estridencia decibélica vehicular obstaculiza la cognición discente en el recinto áulico.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es excesivamente rebuscada y opaca."
+              },
+              {
+                "id": "c",
+                "text": "«El ruido constante del tráfico dificulta la concentración dentro de las aulas.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              }
+            ],
+            "positiveFeedback": "¡Soberbio! Preciso, directo y elegante: así escribe un verdadero autor de bitácoras.",
+            "socraticMiniHint": "Busca la frase que cualquier familia entendería a la primera y que no tiene expresiones de charla informal."
+          }
+        },
+        {
+          "id": "st4-c3",
+          "conceptTag": "adecuacion-lector-voz",
+          "conceptLabel": "Mantener voz propia dentro de un registro adecuado al lector",
+          "type": "decision",
+          "typeLabel": "Tono para la comunidad",
+          "criterionId": "6.1-reg",
+          "oaId": "OA4",
+          "saberBasico": "D · Adecuación del registro a la situación comunicativa",
+          "prompt": "Vas a abrir tu bitácora sabiendo que la leerán tus compañeros, las familias y el profesorado. ¿Qué frase de inicio combina mejor cercanía con registro cuidado?",
+          "contextCard": {
+            "badge": "Situación comunicativa",
+            "title": "¿Para quién escribimos?",
+            "body": "El registro cambia según quién nos lee. Para nuestra comunidad escolar buscamos respeto, claridad y voz propia."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«¡Ey peña! Os voy a soltar una chapa sobre los árboles del parque, a ver si os enteráis.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es demasiado brusco e informal para una publicación dirigida a toda la comunidad."
+            },
+            {
+              "id": "b",
+              "text": "«ARTÍCULO 1.º: Se notifica mediante el presente documento la existencia de zonas verdes.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Suena a documento legal frío, no a una bitácora personal con voz propia."
+            },
+            {
+              "id": "c",
+              "text": "«Hola. Esto trata de los árboles. Fin de la introducción.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Resulta demasiado seco y no invita al lector a seguir explorando contigo."
+            },
+            {
+              "id": "d",
+              "text": "«Durante semanas crucé el parque del colegio sin fijarme en sus árboles, hasta que una investigación me hizo descubrir cuánto cuidan el aire que respiramos.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            }
+          ],
+          "positiveFeedback": "¡Qué comienzo tan magnético! Invita a leer, muestra tu voz personal y mantiene un español cuidado y respetuoso.",
+          "missionConnection": "Un inicio así engancha a la comunidad desde la primera línea de tu bitácora.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st4-c3-s1",
+              "stepTitle": "Paso 1 · Revisamos quién nos lee",
+              "question": "Si la bitácora la van a leer familias, profes y compañeros, ¿qué problema tiene empezar diciendo «¡Ey peña! Os voy a soltar una chapa»?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Usa un registro demasiado informal y poco respetuoso para un público amplio.",
+                  "isRightDirection": true,
+                  "feedback": "¡Correcto! Ese tono serviría quizá en una broma privada, no en una publicación de aula."
+                },
+                {
+                  "id": "b",
+                  "text": "Ninguno, a las familias les encanta leer «os voy a soltar una chapa».",
+                  "isRightDirection": false,
+                  "feedback": "Piensa cómo te sentirías si un libro o exposición empezara diciendo que te va a dar «una chapa»."
+                }
+              ]
+            },
+            {
+              "id": "st4-c3-s2",
+              "stepTitle": "Paso 2 · ¿Ley fría o voz de explorador?",
+              "question": "Y entre «ARTÍCULO 1.º: Se notifica...» y contar cómo cruzabas el parque sin fijarte hasta que investigaste, ¿cuál suena a bitácora personal cuidada?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«ARTÍCULO 1.º: Se notifica...»",
+                  "isRightDirection": false,
+                  "feedback": "Eso parece una multa o una ley, no una bitácora con emoción y voz propia."
+                },
+                {
+                  "id": "b",
+                  "text": "La que cuenta tu cambio de mirada al cruzar el parque.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Cercana, cuidada y personal. Vuelve al reto y selecciónala."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st4-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Adecuar el cierre",
+            "prompt": "¿Qué frase despide mejor una entrada de bitácora pensada para la exposición del colegio?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Bueno, pues ya estaría todo, adiós muy buenas.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Demasiado coloquial y repentina."
+              },
+              {
+                "id": "b",
+                "text": "«Fdo.: El abajo firmante en cumplimiento de la normativa escolar vigente.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Demasiado rígida y burocrática para una bitácora personal."
+              },
+              {
+                "id": "c",
+                "text": "«Espero que este recorrido os anime a mirar con nuevos ojos el agua que llega cada día a nuestras casas.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              }
+            ],
+            "positiveFeedback": "¡Cierre memorable! Adecuado al público, cálido y con intención comunicativa.",
+            "socraticMiniHint": "Elige la despedida que se dirige con respeto y cercanía a los lectores, sin ser ni callejera ni burocrática."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "La Mesa del Editor Autónomo",
+      "subtitle": "Revisar estilo, conectores y registro con la lista de cotejo",
+      "phase": "Revisión",
+      "sessionsRef": "Sesión 7 · Lista de cotejo de edición",
+      "icon": "SlidersHorizontal",
+      "accentColor": "emerald",
+      "criterionIds": ["9.2"],
+      "oaIds": ["OA5"],
+      "saberBasicoSummary": "Revisión y edición autónoma con guías de estilo más allá de la ortografía superficial.",
+      "introStory": "Los grandes escritores nunca publican su primer borrador tal cual: se ponen las gafas de editor. Con nuestra lista de cotejo aprendemos a mejorar el texto de forma autónoma sin depender siempre de que el profesor marque cada línea.",
+      "helperPoster": {
+        "title": "Lista de cotejo del editor autónomo",
+        "subtitle": "4 preguntas antes de dar un borrador por terminado",
+        "items": [
+          { "label": "1. ¿Tiene voz y datos?", "detail": "Comprueba que se unen dato contrastado, observación sensorial y reflexión." },
+          { "label": "2. ¿Usa conectores variados?", "detail": "Sustituye los «y» repetidos por «sin embargo», «por tanto» o «además»." },
+          { "label": "3. ¿El registro es preciso?", "detail": "Elimina palabras comodín («cosa», «un montón») manteniendo claridad." },
+          { "label": "4. ¿Feedback concreto?", "detail": "Al ayudar a un compañero, propón siempre dos mejoras claras y respetuosas." }
+        ]
+      },
+      "starReflection": {
+        "title": "Reto Estrella de Explorador",
+        "prompt": "Imagina que eres el editor jefe de la revista del colegio: ¿por qué crees que revisar un texto al día siguiente (en frío) ayuda a detectar mejoras que el primer día no vimos?"
+      },
+      "challenges": [
+        {
+          "id": "st5-c1",
+          "conceptTag": "editar-mas-alla-ortografia",
+          "conceptLabel": "Entender que editar va más allá de corregir solo faltas de ortografía",
+          "type": "case-analysis",
+          "typeLabel": "Diagnóstico editorial",
+          "criterionId": "9.2",
+          "oaId": "OA5",
+          "saberBasico": "D · Revisión y edición autónoma con guías de estilo",
+          "prompt": "Álex pasó el corrector ortográfico a su borrador y no salió ninguna línea roja, así que dijo: «¡Ya terminé la edición!». Lee su texto y decide qué parte de la guía de edición olvidó revisar.",
+          "contextCard": {
+            "badge": "Borrador de Álex (sin faltas de ortografía)",
+            "title": "El patio del colegio",
+            "body": "«En el patio hay cosas de plástico y los niños tiran cosas y nadie hace nada y está mal y hay que cambiar muchas cosas.»"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Tiene razón: si no hay ninguna falta de ortografía, el texto ya está editado al máximo nivel.",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Ojo! Un texto sin faltas puede seguir siendo pobre en conectores, vocabulario y claridad."
+            },
+            {
+              "id": "b",
+              "text": "Olvidó revisar el estilo: repite «cosas» y «y» constantemente, le faltan conectores de orden superior, vocabulario preciso y algún dato u observación concreta.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Solo necesita cambiar el tipo de letra a negrita y poner un color llamativo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cambiar el color no mejora la calidad ni la claridad de las ideas."
+            },
+            {
+              "id": "d",
+              "text": "Debe borrar todo el texto y copiar uno de Internet.",
+              "isCorrect": false,
+              "wrongHintBrief": "Editar es mejorar TU borrador, nunca copiar el de otra persona."
+            }
+          ],
+          "positiveFeedback": "¡Mirada de editor profesional! Corregir tildes es útil, pero editar de verdad significa pulir conectores, precisión léxica y contenido.",
+          "missionConnection": "Esta mirada te hará cada vez más autónomo al revisar tu propia bitácora.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-c1-s1",
+              "stepTitle": "Paso 1 · Escaneamos repeticiones",
+              "question": "Cuenta cuántas veces aparece la palabra «y» y la palabra «cosas» en una sola frase de Álex. ¿Qué notas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Repite «y» cuatro veces y «cosas» tres veces; el texto suena repetitivo e impreciso.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Aunque no haya faltas de ortografía, el estilo necesita mucho cariño."
+                },
+                {
+                  "id": "b",
+                  "text": "No repite ninguna palabra importante.",
+                  "isRightDirection": false,
+                  "feedback": "Vuelve a leer la tarjeta despacio: «cosas... y... cosas y... y... y... cosas»."
+                }
+              ]
+            },
+            {
+              "id": "st5-c1-s2",
+              "stepTitle": "Paso 2 · ¿Qué hace la lista de cotejo?",
+              "question": "Si la lista de cotejo del editor mira estilo, conectores y registro, ¿es suficiente con mirar solo que no salgan rayas rojas de ortografía?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Sí, el corrector automático ya arregla el estilo.",
+                  "isRightDirection": false,
+                  "feedback": "El corrector no sabe si usaste buenos conectores o si repetiste «cosas» tres veces."
+                },
+                {
+                  "id": "b",
+                  "text": "No: hay que mejorar conectores, precisión léxica y detalles concretos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Totalmente cierto! Ya puedes volver al reto y elegir el diagnóstico correcto."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-c1-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Lista de cotejo",
+            "prompt": "Tienes delante tu propio borrador sin faltas ortográficas. ¿Cuál de estas acciones demuestra verdadera edición autónoma según la guía?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Cerrarlo enseguida para ser el primero en entregar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Entregar rápido sin releer desaprovecha la oportunidad de mejorar tu voz."
+              },
+              {
+                "id": "b",
+                "text": "Cambiar el título de azul a rojo sin tocar ninguna palabra del texto.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso es decoración, no edición del estilo."
+              },
+              {
+                "id": "c",
+                "text": "Releerlo en voz alta con la lista de cotejo, sustituir dos palabras comodín y añadir un conector de contraste donde las ideas chocan.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              }
+            ],
+            "positiveFeedback": "¡Así trabaja un editor autónomo! Releer en voz alta y aplicar mejoras concretas transforma cualquier borrador.",
+            "socraticMiniHint": "Elige la acción que mejora las palabras y los conectores usando la lista de cotejo."
+          }
+        },
+        {
+          "id": "st5-c2",
+          "conceptTag": "aplicar-mejora-estilo",
+          "conceptLabel": "Aplicar una mejora integral de estilo y cohesión a un borrador",
+          "type": "editing-lab",
+          "typeLabel": "Antes y después",
+          "criterionId": "9.2",
+          "oaId": "OA5",
+          "saberBasico": "D · Mejora autónoma del estilo, conectores y registro",
+          "prompt": "Aplica la lista de cotejo a este borrador inicial: «Muchas bicicletas pasan por la calle y no hay carril bici y a mí me da un poco de miedo venir en bici al cole». ¿Qué versión editada aplica MEJOR la guía?",
+          "contextCard": {
+            "badge": "Sesión 7 · Mesa de edición",
+            "title": "Objetivo de la edición",
+            "body": "Mejorar conectores + elevar precisión léxica + conservar la emoción genuina de quien escribe."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Hay bicis en la calle. No hay carril. Tengo miedo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Quitó las «y», pero dejó frases cortadas sin conectores que muestren la relación lógica."
+            },
+            {
+              "id": "b",
+              "text": "«El número de ciclistas es alto en la vía pública sin infraestructura ciclista.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eliminó completamente la mirada personal y la emoción del autor."
+            },
+            {
+              "id": "c",
+              "text": "«Cada mañana circulan numerosas bicicletas por nuestra avenida; sin embargo, la falta de carril bici hace que sienta inseguridad al acudir al colegio pedaleando.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Pasan un montón de bicis por la calle y además no hay carril bici y me da miedo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue teniendo «un montón» y usa «además» donde en realidad hay un contraste."
+            }
+          ],
+          "positiveFeedback": "¡Edición magistral! Mantuvo su emoción («sienta inseguridad»), elevó el léxico («circulan numerosas bicicletas») y eligió el conector exacto («sin embargo»).",
+          "missionConnection": "Cuando termines tu borrador, podrás compararlo así con su versión editada y ver cuánto creciste como escritor.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-c2-s1",
+              "stepTitle": "Paso 1 · Protegemos la voz personal",
+              "question": "Una de las opciones borra por completo lo que siente el autor y habla solo de «infraestructura ciclista». ¿Debemos borrar la emoción al editar una bitácora?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No, la emoción y la mirada personal son esenciales; solo hay que expresarlas con precisión.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Pasar de «me da un poco de miedo» a «sienta inseguridad» conserva la emoción elevando el registro."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, en un texto editado nunca se puede hablar en primera persona.",
+                  "isRightDirection": false,
+                  "feedback": "Recuerda que es una BITÁCORA personal: tu voz propia debe seguir viva."
+                }
+              ]
+            },
+            {
+              "id": "st5-c2-s2",
+              "stepTitle": "Paso 2 · Conectamos con lógica",
+              "question": "Que haya muchas bicis pero falte carril bici es un contraste. ¿Qué versión usa «sin embargo» y además mejora el vocabulario?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Cada mañana circulan numerosas bicicletas por nuestra avenida; sin embargo, la falta de carril bici...»",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Cumple todos los puntos de la lista de cotejo. Elígela ahora en el reto."
+                },
+                {
+                  "id": "b",
+                  "text": "«Hay bicis en la calle. No hay carril. Tengo miedo.»",
+                  "isRightDirection": false,
+                  "feedback": "Ahí no hay ningún conector de orden superior ni mejora de vocabulario."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Pulir un borrador",
+            "prompt": "Edita este borrador: «En el parque quitaron papeleras y ahora hay mucha basura en el césped y me da rabia». Elige la mejor versión editada.",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Quitaron papeleras. Hay basura. Me da rabia.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Frases demasiado telegráficas y sin conectores."
+              },
+              {
+                "id": "b",
+                "text": "«Retiraron varias papeleras del parque; en consecuencia, los residuos se acumulan sobre el césped, lo cual me produce indignación.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "c",
+                "text": "«Quitaron un montón de papeleras y sin embargo hay basura en el suelo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Mantiene «un montón» y usa «sin embargo» en lugar de un conector de consecuencia."
+              }
+            ],
+            "positiveFeedback": "¡Excelente edición! Conector de consecuencia («en consecuencia»), léxico preciso («retiraron», «residuos», «indignación») y voz propia intacta.",
+            "socraticMiniHint": "Quitar papeleras es la causa y la basura el resultado: busca el conector de consecuencia y un vocabulario cuidado."
+          }
+        },
+        {
+          "id": "st5-c3",
+          "conceptTag": "coevaluacion-concreta",
+          "conceptLabel": "Ofrecer feedback constructivo con mejoras concretas entre iguales",
+          "type": "decision",
+          "typeLabel": "Coevaluación entre iguales",
+          "criterionId": "9.2",
+          "oaId": "OA5",
+          "saberBasico": "D · Revisión colaborativa y lista de cotejo entre iguales",
+          "prompt": "Tu compañera Carla te presta su borrador para que la ayudes con la lista de cotejo. ¿Qué comentario de coevaluación la ayudará DE VERDAD a mejorar su bitácora?",
+          "contextCard": {
+            "badge": "Guía de aula · Coevaluación útil",
+            "title": "Regla de la lista de cotejo del editor",
+            "body": "Un buen feedback nunca es vago («está genial» o «está mal»): reconoce algo bien hecho y propone dos mejoras concretas."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Me ha gustado mucho tu observación del olor de la lluvia. Te propongo dos mejoras concretas: sustituir el segundo “y” por “por tanto”, y cambiar “muchas cosas” por “residuos metálicos”.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Está súper bien, no cambies nada, un 10.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es amable, pero vago: no le dice qué funciona bien ni cómo puede subir de nivel."
+            },
+            {
+              "id": "c",
+              "text": "«No me gusta nada, es aburrido y deberías empezarlo de cero.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Desanima y no da ninguna pista concreta de qué mejorar."
+            },
+            {
+              "id": "d",
+              "text": "«Te falta una coma en la tercera línea, todo lo demás me da igual.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Se fija en un detalle suelto y no ayuda con el estilo ni el contenido."
+            }
+          ],
+          "positiveFeedback": "¡Qué compañerismo y qué rigor! Valoras un acierto real y ofreces dos mejoras accionables que Carla puede aplicar en dos minutos.",
+          "missionConnection": "En la presentación a la comunidad, este tipo de feedback ayuda a que todo el grupo mejore junto.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st5-c3-s1",
+              "stepTitle": "Paso 1 · Ponernos en el lugar de Carla",
+              "question": "Si alguien te devuelve tu cuaderno diciendo solo «está súper bien, no cambies nada», ¿sabes exactamente qué hiciste bien o qué podrías pulir?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No, es demasiado vago y no me enseña nada nuevo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Decir solo «bien» o «mal» no ayuda a crecer."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, con eso ya sé mejorar mis conectores.",
+                  "isRightDirection": false,
+                  "feedback": "Fíjate que ni siquiera menciona los conectores ni el vocabulario."
+                }
+              ]
+            },
+            {
+              "id": "st5-c3-s2",
+              "stepTitle": "Paso 2 · El ingrediente del buen feedback",
+              "question": "¿Cuál de las opciones combina respeto (destaca un logro real) con dos sugerencias claras y prácticas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que elogia la observación de la lluvia y sugiere cambiar un «y» y la palabra «cosas».",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Eso es coevaluación de calidad. Vuelve y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice que lo empiece de cero.",
+                  "isRightDirection": false,
+                  "feedback": "Eso bloquea al compañero en vez de acompañarlo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st5-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Buen feedback",
+            "prompt": "Debes escribir una nota de feedback para el borrador de Diego. ¿Cuál cumple la regla de devolver mejoras concretas y constructivas?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Muy chulo todo, sigue así.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es cordial, pero demasiado vago."
+              },
+              {
+                "id": "b",
+                "text": "«Tu dato de las dos fuentes es muy sólido; para mejorarlo, añade qué sentiste al observar el parque y cambia “un montón” por “numerosos”.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "c",
+                "text": "«Tu letra es un poco grande y no me gustó el tema.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No aporta pistas útiles sobre los criterios de la bitácora."
+              }
+            ],
+            "positiveFeedback": "¡Feedback de oro! Destacas la fortaleza y ofreces dos pasos claros para llevar el borrador al siguiente nivel.",
+            "socraticMiniHint": "Busca el comentario que reconoce un acierto y sugiere dos mejoras precisas de bitácora."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "Ética Visual y Bitácora Multimodal",
+      "subtitle": "Imágenes libres, cita de autoría y la «moraleja global»",
+      "phase": "Producción multimodal y Socialización",
+      "sessionsRef": "Sesiones 8 y 9 · Fichas 8 y 9",
+      "icon": "Image",
+      "accentColor": "sky",
+      "criterionIds": ["5.1-mul"],
+      "oaIds": ["OA6"],
+      "saberBasicoSummary": "Producción multimodal con uso ético de imágenes, diálogo texto-imagen y moraleja global.",
+      "introStory": "¡Última estación antes de construir tu gran obra! Una bitácora multimodal combina texto e imagen de forma ética y responsable, y se despide regalando a la comunidad una «moraleja global» que invite a pensar.",
+      "helperPoster": {
+        "title": "Cartel de aula · Ética visual y moraleja global",
+        "subtitle": "Claves para la maquetación y la presentación",
+        "items": [
+          { "label": "Banco libre + autoría", "detail": "Usa fotos propias o de bancos libres (Creative Commons) y cita siempre al autor." },
+          { "label": "Diálogo texto-imagen", "detail": "La imagen no es un adorno al azar: aporta información o emoción ligada al texto." },
+          { "label": "Moraleja global", "detail": "Cierra destacando qué une tu experiencia personal con el cuidado del mundo." }
+        ]
+      },
+      "starReflection": {
+        "title": "Reto Estrella de Explorador",
+        "prompt": "Si alguien usara un dibujo tuyo en un blog sin pedirte permiso y sin poner tu nombre, ¿cómo te sentirías? ¿Por qué citar la autoría es también una forma de cuidar a los demás?"
+      },
+      "challenges": [
+        {
+          "id": "st6-c1",
+          "conceptTag": "uso-etico-imagenes",
+          "conceptLabel": "Elegir imágenes de banco libre y citar correctamente la autoría",
+          "type": "decision",
+          "typeLabel": "Ética digital",
+          "criterionId": "5.1-mul",
+          "oaId": "OA6",
+          "saberBasico": "B · Producción multimodal de la bitácora con uso ético de imágenes",
+          "prompt": "Necesitas una fotografía de abejas polinizando para tu bitácora digital. ¿Cuál de estas cuatro decisiones cumple el uso ético de imágenes?",
+          "contextCard": {
+            "badge": "Sesión 8 · Propiedad intelectual",
+            "title": "Riesgo de aula: imágenes con derechos",
+            "body": "Que una imagen aparezca en un buscador de Internet NO significa que sea libre para copiarla sin permiso ni autoría."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Hacer captura de pantalla a la primera foto que salga en el buscador y recortar la firma del fotógrafo para que quede más limpia.",
+              "isCorrect": false,
+              "wrongHintBrief": "Recortar la firma vulnera los derechos del autor; ¡nunca debe hacerse!"
+            },
+            {
+              "id": "b",
+              "text": "Descargar una fotografía con marca de agua de una agencia de pago sin poner de dónde salió.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una marca de agua indica precisamente que la imagen está protegida y requiere licencia."
+            },
+            {
+              "id": "c",
+              "text": "Copiar una ilustración de un blog cualquiera y escribir debajo «Fuente: Internet».",
+              "isCorrect": false,
+              "wrongHintBrief": "Escribir «Fuente: Internet» no reconoce a la autora ni comprueba si la imagen tiene permiso libre."
+            },
+            {
+              "id": "d",
+              "text": "Elegir una imagen del banco libre escolar (licencia Creative Commons) o hacer una foto/dibujo propio, e incluir un pie de foto citando autoría y licencia.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            }
+          ],
+          "positiveFeedback": "¡Ciudadanía digital ejemplar! Respetar a quien crea fotos o dibujos y citar su nombre hace tu bitácora honesta y profesional.",
+          "missionConnection": "En el simulador final tendrás que elegir una imagen ética con su pie de foto completo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-c1-s1",
+              "stepTitle": "Paso 1 · El mito de «si está en Internet es gratis»",
+              "question": "Si escribes «Fuente: Internet» debajo de una foto copiada de un blog, ¿sabe el lector quién la creó o si dio permiso para usarla?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Sí, Internet es el autor de todas las fotos.",
+                  "isRightDirection": false,
+                  "feedback": "Internet es solo la red donde se publican: detrás de cada foto o dibujo hay una persona autora."
+                },
+                {
+                  "id": "b",
+                  "text": "No: «Internet» no es un autor y además no hemos comprobado si la licencia permite usarla.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Citar correctamente exige saber quién la creó y usar bancos libres o creaciones propias."
+                }
+              ]
+            },
+            {
+              "id": "st6-c1-s2",
+              "stepTitle": "Paso 2 · Nuestra solución ética",
+              "question": "Entonces, ¿qué dos caminos respetan siempre la propiedad intelectual en el colegio?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Usar un banco de imágenes libres (Creative Commons) citando autoría y licencia, o crear nuestra propia foto/dibujo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahora vuelve al reto y selecciona la opción ética."
+                },
+                {
+                  "id": "b",
+                  "text": "Recortar las marcas de agua para que no se vean.",
+                  "isRightDirection": false,
+                  "feedback": "Borrar marcas de agua o firmas es quitar el crédito a su creador."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Pie de foto ético",
+            "prompt": "Has elegido una ilustración de licencia libre hecha por «Marta Ruiz» en el Banco Libre Escolar. ¿Cuál es el pie de foto correcto?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Foto sacada del ordenador.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No indica ni el título, ni la autora ni la licencia."
+              },
+              {
+                "id": "b",
+                "text": "«Ilustración: Ciclo urbano del agua. Autoría: Marta Ruiz · Banco Libre Escolar (CC BY 4.0).»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "c",
+                "text": "No poner ningún pie de foto porque ocupa espacio.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin pie de foto nadie conoce a la autora ni el sentido de la imagen."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Título, autora, origen y licencia: un pie de foto digno de cualquier revista.",
+            "socraticMiniHint": "Busca el pie de foto que nombra a la autora (Marta Ruiz) y la licencia libre."
+          }
+        },
+        {
+          "id": "st6-c2",
+          "conceptTag": "dialogo-texto-imagen",
+          "conceptLabel": "Lograr que imagen y texto dialoguen en la bitácora multimodal",
+          "type": "case-analysis",
+          "typeLabel": "Maquetación multimodal",
+          "criterionId": "5.1-mul",
+          "oaId": "OA6",
+          "saberBasico": "B · Producción multimodal donde texto e imagen dialogan",
+          "prompt": "Tu entrada de bitácora explica cómo las plantas aromáticas del patio atraen mariposas y ayudan a la biodiversidad del barrio. ¿Qué elemento visual dialoga MEJOR con tu texto?",
+          "contextCard": {
+            "badge": "Rúbrica Nivel 4 · Multimodal",
+            "title": "Imagen con sentido, no solo adorno",
+            "body": "En una bitácora multimodal avanzada, la imagen o el dibujo aportan claridad y conversan con lo que explicas."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Un dibujo de un coche de carreras porque es tu dibujo favorito y queda llamativo.",
+              "isCorrect": false,
+              "wrongHintBrief": "No tiene ninguna relación con las plantas ni con las mariposas: distrae al lector."
+            },
+            {
+              "id": "b",
+              "text": "Un boceto propio o fotografía libre de una lavanda del patio con una pequeña leyenda que señala qué insectos la visitan.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Diez pegatinas parpadeantes distintas pegadas encima del texto para llenar los huecos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Recargar la página dificulta la lectura y no aporta información."
+            },
+            {
+              "id": "d",
+              "text": "Una foto borrosa de una calle vacía donde no se ve ninguna planta ni insecto.",
+              "isCorrect": false,
+              "wrongHintBrief": "No ayuda a comprender ni visualizar el tema de la entrada."
+            }
+          ],
+          "positiveFeedback": "¡Qué gran diálogo multimodal! La imagen con leyenda amplía lo que cuentas y convierte tu bitácora en un auténtico cuaderno de naturalista.",
+          "missionConnection": "Cuando maquetes tu bitácora, recuerda que una buena imagen con pie explicativo vale más que diez adornos sueltos.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-c2-s1",
+              "stepTitle": "Paso 1 · ¿Ayuda a entender el texto?",
+              "question": "Si tu texto trata sobre lavandas y mariposas en el patio, ¿qué pensaría el lector si pones un coche de carreras o diez pegatinas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Se confundiría porque la imagen no tiene nada que ver con lo que está leyendo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En una bitácora multimodal la imagen debe sumar significado al texto."
+                },
+                {
+                  "id": "b",
+                  "text": "Entendería mucho mejor cómo viven las mariposas.",
+                  "isRightDirection": false,
+                  "feedback": "Un coche de carreras no explica nada sobre plantas ni insectos."
+                }
+              ]
+            },
+            {
+              "id": "st6-c2-s2",
+              "stepTitle": "Paso 2 · ¿Qué imagen enriquece tu página?",
+              "question": "Entre una foto borrosa de una calle vacía y un boceto/foto libre de una lavanda con leyenda explicativa, ¿cuál dialoga de verdad con tu escritura?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La foto borrosa sin plantas.",
+                  "isRightDirection": false,
+                  "feedback": "Si no se ven plantas ni insectos, no aporta nada al lector."
+                },
+                {
+                  "id": "b",
+                  "text": "El boceto o foto libre de la lavanda con su leyenda.",
+                  "isRightDirection": true,
+                  "feedback": "¡Justo eso! Vuelve al reto y elige la opción que hace dialogar texto e imagen."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Elegir recurso visual",
+            "prompt": "Estás preparando un guion de videoblog o blog sobre cuánto agua gasta un grifo que gotea. ¿Qué apoyo visual refuerza mejor tu mensaje?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Un fondo de estrellas espaciales sin relación con el agua.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es decorativo pero desconectado del tema."
+              },
+              {
+                "id": "b",
+                "text": "Llenar la pantalla con cinco gifs cómicos a la vez mientras hablas.",
+                "isCorrect": false,
+                "wrongHintBrief": "Distrae al público de tu mensaje principal."
+              },
+              {
+                "id": "c",
+                "text": "Un esquema claro y limpio (creado por ti) que compara las gotas de un día con el número de botellas llenas de agua.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              }
+            ],
+            "positiveFeedback": "¡Magnífico! Ese esquema visual hace comprensible el dato en un solo segundo.",
+            "socraticMiniHint": "Elige el recurso visual que ayuda al público a comprender el dato del agua de un vistazo."
+          }
+        },
+        {
+          "id": "st6-c3",
+          "conceptTag": "moraleja-global",
+          "conceptLabel": "Formular una «moraleja global» al presentar la bitácora a la comunidad",
+          "type": "decision",
+          "typeLabel": "Presentación y moraleja global",
+          "criterionId": "5.1-mul",
+          "oaId": "OA6",
+          "saberBasico": "B · Socialización de la bitácora destacando el vínculo personal-global (CE7 · 7.2)",
+          "prompt": "Llega la Sesión 9: presentas tu bitácora ante el grupo y quieres evitar una exposición monótona destacando tu «moraleja global». ¿Qué cierre deja pensando a la comunidad?",
+          "contextCard": {
+            "badge": "Sesión 9 · Presentación a la comunidad",
+            "title": "¿Qué es la «moraleja global»?",
+            "body": "Es la idea final que responde: ¿qué aprendí yo al investigar este tema y qué pequeña acción o reflexión comparto con el mundo?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Y ya está, esto era lo que tenía que hacer para aprobar Lengua.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No transmite el sentido real de la investigación ni deja ninguna reflexión."
+            },
+            {
+              "id": "b",
+              "text": "«El 70 % de la Tierra es agua y el 3 % es dulce. Fin.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Cierra solo con un dato frío, sin reflexión personal ni invitación a la comunidad."
+            },
+            {
+              "id": "c",
+              "text": "«Al medir el agua que perdía la fuente del patio comprendí que un gesto pequeño, multiplicado por todo un colegio, protege un recurso que compartimos con todo el planeta. ¿Qué gesto vas a cuidar tú hoy?»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Espero que os hayan gustado los colores del cuaderno, gracias.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Solo menciona la decoración, olvidando el vínculo entre lo personal y lo global."
+            }
+          ],
+          "positiveFeedback": "¡Aplauso de campamento! Has unido tu vivencia concreta con el planeta entero y has lanzado una pregunta que hace pensar a todos.",
+          "missionConnection": "¡Has completado las 6 estaciones! Ya tienes todas las llaves para entrar al Constructor de tu Bitácora Multimodal.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-c3-s1",
+              "stepTitle": "Paso 1 · ¿Por qué compartimos nuestra bitácora?",
+              "question": "Si cierras diciendo solo «esto era para aprobar» o «el 3 % es agua dulce. Fin», ¿consigues que tus compañeros se queden pensando en el tema?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No, suena mecánico y no conecta con nadie.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Queremos un cierre vivo que deje huella."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, terminar diciendo «Fin» tras un dato es lo más emocionante.",
+                  "isRightDirection": false,
+                  "feedback": "Piensa cuando escuchas una exposición: lo que más recuerdas es la reflexión que te toca por dentro."
+                }
+              ]
+            },
+            {
+              "id": "st6-c3-s2",
+              "stepTitle": "Paso 2 · El puente final",
+              "question": "¿Cuál de las opciones une algo que hiciste en el patio con el planeta entero e invita a los oyentes a actuar?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que habla de la fuente del patio, el planeta y pregunta qué gesto cuidarás hoy.",
+                  "isRightDirection": true,
+                  "feedback": "¡Esa es la verdadera moraleja global! Vuelve y márcala para completar todas las estaciones."
+                },
+                {
+                  "id": "b",
+                  "text": "La que solo pregunta si gustaron los colores.",
+                  "isRightDirection": false,
+                  "feedback": "Los colores acompañan, pero la moraleja global trata del vínculo entre tu vida y el mundo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Moraleja global",
+            "prompt": "Elige la mejor «moraleja global» para cerrar una bitácora sobre los polinizadores del barrio:",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Cuidar una maceta con flores en el balcón o el patio parece diminuto, pero para una abeja es un oasis y para nosotros es proteger el alimento de todo el mundo.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Las abejas tienen seis patas y dos pares de alas. Gracias por escuchar.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un dato anatómico sin reflexión personal ni mensaje comunitario."
+              },
+              {
+                "id": "c",
+                "text": "«Y aquí se acaba mi trabajo porque ya no tengo más espacio en la hoja.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Cierra por falta de espacio en vez de dejar una idea inspiradora."
+              }
+            ],
+            "positiveFeedback": "¡Precioso cierre! Una frase así hace que toda la clase recuerde tu bitácora.",
+            "socraticMiniHint": "Elige el cierre que une un gesto cercano (una maceta con flores) con su impacto en el mundo."
+          }
+        }
+      ]
+    }
+  ],
+  "finalSimulator": {
+    "title": "Constructor de tu Bitácora Multimodal",
+    "subtitle": "Aplica lo aprendido en las 6 estaciones para tomar las decisiones clave de tu producto final",
+    "intro": "Ha llegado el momento de crear tu entrada de bitácora para la comunidad. Elige formato y tema, y toma 5 decisiones editoriales clave mientras ves cómo cobra vida tu publicación. Al terminar recibirás una valoración formativa basada en la rúbrica oficial de la SA4.",
+    "formats": [
+      {
+        "id": "cuaderno",
+        "title": "Cuaderno de Campo Artístico",
+        "subtitle": "Papel ilustrado con bocetos y anotaciones al margen",
+        "icon": "BookOpen",
+        "strengths": "Ideal para combinar escritura reflexiva, bocetos sensoriales e ilustraciones propias."
+      },
+      {
+        "id": "blog",
+        "title": "Blog Digital Escolar",
+        "subtitle": "Artículo web con fotografía libre y pie de autoría",
+        "icon": "Globe",
+        "strengths": "Ideal para compartir con familias mediante código QR y enlazar datos contrastados."
+      },
+      {
+        "id": "videoblog",
+        "title": "Guion de Videoblog Explorador",
+        "subtitle": "Narración oral con voz propia y apoyos visuales",
+        "icon": "Video",
+        "strengths": "Ideal si prefieres expresarte con la voz (opción DUA) apoyándote en imágenes libres."
+      }
+    ],
+    "topics": [
+      {
+        "id": "agua",
+        "title": "El viaje del agua en nuestro barrio",
+        "globalHook": "Sequía y uso responsable del agua dulce",
+        "personalHook": "Las fuentes del parque y los grifos del colegio",
+        "badge": "ODS 6 · Agua limpia",
+        "emoji": "💧"
+      },
+      {
+        "id": "polinizadores",
+        "title": "Refugios para abejas y mariposas urbanas",
+        "globalHook": "Pérdida global de insectos polinizadores",
+        "personalHook": "Las flores del patio escolar y los balcones vecinos",
+        "badge": "ODS 15 · Vida terrestre",
+        "emoji": "🐝"
+      },
+      {
+        "id": "residuos",
+        "title": "La segunda vida de los envases en el recreo",
+        "globalHook": "Contaminación por plásticos de un solo uso",
+        "personalHook": "Los almuerzos y contenedores del patio",
+        "badge": "ODS 12 · Consumo responsable",
+        "emoji": "♻️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-1",
+        "order": 1,
+        "title": "1 · Investigación y mirada sensorial",
+        "instruction": "Elige cómo abrir tu bitácora combinando fuentes contrastadas con tu observación sensorial personal.",
+        "rubricDimensionId": "rub-inv",
+        "criterionId": "6.1-inv",
+        "tip": "Recuerda la fórmula: dato contrastado en dos fuentes + detalle con los sentidos + emoción personal.",
+        "options": [
+          {
+            "id": "s1-a",
+            "label": "Copiar una cifra de un vídeo viral anónimo sin contar qué observaste tú.",
+            "previewText": "En Internet dicen que este problema es súper grave y afecta a muchísima gente en el planeta.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): falta contrastar fuentes fiables y falta tu propia mirada."
+          },
+          {
+            "id": "s1-b",
+            "label": "Incluir un dato de la biblioteca escolar, pero sin conectarlo con ninguna escena de tu entorno.",
+            "previewText": "Según el libro de la biblioteca escolar, los recursos naturales del entorno disminuyen cada década si no los cuidamos.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): aportas un dato fiable, pero aún falta el vínculo personal y sensorial."
+          },
+          {
+            "id": "s1-c",
+            "label": "Contrastar dos fuentes fiables (libro de aula e informe oficial) y unir el dato con una observación sensorial del entorno.",
+            "previewText": "Al recorrer el patio a primera hora sentí el aire fresco y observé con detalle lo que antes pasaba por alto. Al contrastar la guía municipal con un libro de divulgación del aula descubrí que este fenómeno local forma parte de un reto global, y me emocionó ver que podemos estudiarlo de cerca.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): integras dos fuentes contrastadas con observación sensorial y voz personal matizada."
+          },
+          {
+            "id": "s1-d",
+            "label": "Citar una fuente fiable y añadir una breve opinión personal.",
+            "previewText": "Según el informe ambiental que leí, este problema crece cada año, y a mí me parece importante prestarle atención en nuestro barrio.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): conectas investigación y mirada personal; añadir detalles sensoriales lo llevaría al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim-2",
+        "order": 2,
+        "title": "2 · Conectores de orden superior",
+        "instruction": "Ahora enlaza tus observaciones y propuestas evitando repetir «y». Elige el párrafo con mejor arquitectura lógica.",
+        "rubricDimensionId": "rub-con",
+        "criterionId": "5.1-con",
+        "tip": "Comprueba que contraste («sin embargo»), consecuencia («por tanto») y adición («además») respondan al sentido real.",
+        "options": [
+          {
+            "id": "s2-a",
+            "label": "Unir todas las frases con «y» para terminar rápido.",
+            "previewText": "Muchas personas quieren ayudar y a veces nos olvidamos de pequeños gestos y debemos organizarnos en clase y podemos mejorar el entorno.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): las ideas dependen únicamente de «y» y pierden fuerza lógica."
+          },
+          {
+            "id": "s2-b",
+            "label": "Combinar contraste, consecuencia y adición con variedad y fluidez.",
+            "previewText": "Muchas personas desean cuidar el entorno; sin embargo, las prisas diarias hacen que descuidemos pequeños hábitos. Por tanto, nuestro grupo ha decidido medir y mejorar lo que ocurre en el colegio. Además, compartiremos nuestras ideas con las familias.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): enlazas contraste, consecuencia y adición con total naturalidad y lógica."
+          },
+          {
+            "id": "s2-c",
+            "label": "Usar un único conector de contraste bien colocado.",
+            "previewText": "Muchas personas quieren cuidar el entorno; sin embargo, a veces se nos olvidan los pequeños gestos y debemos organizarnos en clase.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): usas bien el contraste; incorporar también consecuencia o adición enriquecería la estructura."
+          },
+          {
+            "id": "s2-d",
+            "label": "Añadir conectores sin fijarse en si significan contraste o consecuencia.",
+            "previewText": "Muchas personas quieren ayudar; por tanto, a veces se nos olvidan los pequeños gestos, sin embargo compartiremos las ideas.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): intentas usar conectores superiores, pero están empleados de forma mecánica."
+          }
+        ]
+      },
+      {
+        "id": "sim-3",
+        "order": 3,
+        "title": "3 · Registro culto y precisión léxica",
+        "instruction": "Pasa tu texto por el Taller de Estilo: elige el tono más adecuado para los lectores de tu comunidad.",
+        "rubricDimensionId": "rub-reg",
+        "criterionId": "6.1-reg",
+        "tip": "Recuerda: culto significa preciso y claro, ni callejero ni artificialmente rebuscado.",
+        "options": [
+          {
+            "id": "s3-a",
+            "label": "Mantener un tono muy informal con palabras comodín.",
+            "previewText": "Hay un montón de cosas chungas que fastidian mogollón el medioambiente y habría que hacer algo guay ya.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): abundan los coloquialismos y palabras baúl poco precisas."
+          },
+          {
+            "id": "s3-b",
+            "label": "Usar palabras rarísimas del diccionario aunque nadie las entienda.",
+            "previewText": "Los factores antropogénicos deletéreos perturban la homeostasis ecosistémica del perímetro escolar contiguo.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): caes en el rebuscamiento; un lenguaje culto debe ser claro para tus lectores."
+          },
+          {
+            "id": "s3-c",
+            "label": "Combinar alguna palabra precisa con expresiones todavía coloquiales.",
+            "previewText": "Existen varios problemas ambientales importantes en el barrio que dan mucha rabia y hay que arreglar pronto.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): elevas el registro, aunque todavía puedes precisar «arreglar» y «dan mucha rabia»."
+          },
+          {
+            "id": "s3-d",
+            "label": "Elegir léxico preciso, natural y claro propio de una bitácora de investigación.",
+            "previewText": "Nuestras observaciones revelan hábitos cotidianos mejorables que afectan al equilibrio del entorno; transformarlos con pequeñas acciones colectivas está a nuestro alcance.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): estilo cuidado, preciso, natural y completamente comprensible."
+          }
+        ]
+      },
+      {
+        "id": "sim-4",
+        "order": 4,
+        "title": "4 · Edición autónoma con la lista de cotejo",
+        "instruction": "Antes de maquetar, decide cómo vas a revisar tu borrador en la Mesa del Editor.",
+        "rubricDimensionId": "rub-edi",
+        "criterionId": "9.2",
+        "tip": "Editar con autonomía es revisar contenido, conectores y registro, y aceptar feedback concreto.",
+        "options": [
+          {
+            "id": "s4-a",
+            "label": "Revisar solo dos tildes rápidas y darlo por terminado sin releer.",
+            "previewText": "[Nota de edición: revisión superficial de dos tildes sin revisar conectores ni claridad.]",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): la revisión es todavía superficial y se centra solo en ortografía."
+          },
+          {
+            "id": "s4-b",
+            "label": "No revisar nada para entregar la bitácora antes que nadie.",
+            "previewText": "[Nota de edición: primer borrador sin revisión.]",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): saltarse la edición impide pulir tu voz de escritor."
+          },
+          {
+            "id": "s4-c",
+            "label": "Aplicar la lista de cotejo punto por punto, releer en voz alta, marcar dos mejoras concretas de estilo y escuchar el feedback de un compañero.",
+            "previewText": "[Sello de Editor Autónomo: revisados conectores, precisión léxica, observación sensorial y dos mejoras aplicadas tras coevaluación.]",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): editas con criterio y autonomía; tu bitácora gana claridad y elegancia."
+          },
+          {
+            "id": "s4-d",
+            "label": "Usar la lista de cotejo para corregir un conector y una palabra repetida.",
+            "previewText": "[Nota de edición: revisado con la lista de cotejo y aplicada una mejora de registro.]",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): utilizas bien la guía de edición; releer en voz alta y sumar coevaluación te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim-5",
+        "order": 5,
+        "title": "5 · Imagen ética y «moraleja global»",
+        "instruction": "Completa tu bitácora eligiendo una ilustración ética con su cita y redactando tu moraleja global para la comunidad.",
+        "rubricDimensionId": "rub-mul",
+        "criterionId": "5.1-mul",
+        "tip": "Elige siempre banco libre con autoría citada y cierra conectando tu mirada personal con el planeta.",
+        "options": [
+          {
+            "id": "s5-a",
+            "label": "Pegar una foto bajada al azar sin autoría y cerrar con «Fin del trabajo».",
+            "previewText": "Fin del trabajo. (Imagen sin autoría ni licencia comprobada).",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): faltan el uso ético de imágenes y la moraleja global.",
+            "imageSvgId": "no-credit-photo",
+            "attribution": "Sin cita de autoría (no recomendado)"
+          },
+          {
+            "id": "s5-b",
+            "label": "Incluir una ilustración del banco libre con autoría citada, pero cerrar solo con un dato frío.",
+            "previewText": "En conclusión, cuidar el entorno es un objetivo mundial importante.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): cumples la ética visual; una moraleja global personal haría brillar el cierre.",
+            "imageSvgId": "water-cycle",
+            "attribution": "Ilustración: Observación de campo · Banco Libre Escolar (CC BY 4.0)"
+          },
+          {
+            "id": "s5-c",
+            "label": "Integrar una ilustración del banco libre escolar citando autoría y licencia, y cerrar con una moraleja global que invita a actuar.",
+            "previewText": "Moraleja global: Observar con atención lo que ocurre en nuestro propio patio me enseñó que lo global empieza a dos pasos de casa. Cada gesto cuidado aquí resuena en todo el planeta: ¿qué pequeño cambio empezarás hoy?",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): texto e imagen dialogan éticamente y tu moraleja global emociona e invita a pensar.",
+            "imageSvgId": "urban-bees",
+            "attribution": "Ilustración: Cuaderno de Campo · Banco Libre Escolar (CC BY 4.0)"
+          },
+          {
+            "id": "s5-d",
+            "label": "Poner una imagen libre pero sin pie de foto ni relación clara con el texto.",
+            "previewText": "Gracias por leer mi entrada de bitácora.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): conviene citar siempre la autoría y explicar qué aporta la imagen.",
+            "imageSvgId": "coastal-care",
+            "attribution": "Falta indicar autoría y licencia"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · Círculo de Metacognición",
+      "dianaPrompt": "Valora sinceramente cómo te has sentido en tu crecimiento como explorador (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        { "id": "reflexion", "label": "Dar palabras a lo que observo y siento" },
+        { "id": "fuentes", "label": "Investigar y contrastar fuentes fiables" },
+        { "id": "estilo", "label": "Usar conectores y registro preciso" },
+        { "id": "edicion", "label": "Editar mi texto con autonomía" }
+      ],
+      "exitTicketPrompt": "Ticket de salida: ¿qué has descubierto sobre ti mismo al construir esta bitácora?",
+      "exitTicketChoices": [
+        "Que escribir sobre un tema que me importa hace que pensar sea mucho más emocionante.",
+        "Que equivocarme al principio y seguir pistas me ayuda a entenderlo mejor por mí mismo.",
+        "Que elegir bien las palabras y los conectores hace que mi voz llegue más lejos.",
+        "Que un tema gigante del planeta puede empezar observando con calma mi propio colegio."
+      ]
+    }
+  }
+}

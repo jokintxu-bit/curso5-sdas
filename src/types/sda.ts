@@ -1,0 +1,292 @@
+export type ChallengeType =
+  | 'source-reading'
+  | 'case-analysis'
+  | 'decision'
+  | 'classification'
+  | 'editing-lab';
+
+export interface GlossaryItem {
+  term: string;
+  definition: string;
+  example: string;
+  supportNote?: string;
+}
+
+export interface CompetencyDef {
+  id: string;
+  title: string;
+  officialText: string;
+}
+
+export interface CriterionDef {
+  id: string;
+  competencyId: string;
+  oaId: string;
+  oaTitle: string;
+  saberBasico: string;
+  block: string;
+  descriptors: string[];
+  classroomRisk: string;
+  teacherInterventionTip: string;
+}
+
+export interface RubricLevel {
+  level: 1 | 2 | 3 | 4;
+  label: string;
+  range: string;
+  descriptor: string;
+}
+
+export interface RubricDimension {
+  id: string;
+  criterionId: string;
+  dimension: string;
+  levels: RubricLevel[];
+}
+
+export interface SocraticStepOption {
+  id: string;
+  text: string;
+  isRightDirection: boolean;
+  feedback: string;
+}
+
+export interface SocraticStep {
+  id: string;
+  stepTitle: string;
+  question: string;
+  clue?: string;
+  options: SocraticStepOption[];
+}
+
+export interface ChallengeOption {
+  id: string;
+  text: string;
+  isCorrect: boolean;
+  wrongHintBrief: string;
+}
+
+export interface ContextCard {
+  badge: string;
+  title: string;
+  body: string;
+  highlight?: string;
+}
+
+export interface ReinforcementChallenge {
+  id: string;
+  type: ChallengeType;
+  typeLabel: string;
+  prompt: string;
+  contextCard?: ContextCard;
+  options: ChallengeOption[];
+  positiveFeedback: string;
+  socraticMiniHint: string;
+}
+
+export interface ChallengeItem {
+  id: string;
+  conceptTag: string;
+  conceptLabel: string;
+  type: ChallengeType;
+  typeLabel: string;
+  criterionId: string;
+  oaId: string;
+  saberBasico: string;
+  prompt: string;
+  contextCard?: ContextCard;
+  options: ChallengeOption[];
+  positiveFeedback: string;
+  missionConnection: string;
+  points: number;
+  socraticTree: SocraticStep[];
+  reinforcementChallenge: ReinforcementChallenge;
+}
+
+export interface HelperPoster {
+  title: string;
+  subtitle: string;
+  items: {
+    label: string;
+    detail: string;
+  }[];
+}
+
+export interface StationDefinition {
+  id: string;
+  order: number;
+  title: string;
+  subtitle: string;
+  phase: string;
+  sessionsRef: string;
+  icon: string;
+  accentColor: 'amber' | 'teal' | 'indigo' | 'rose' | 'emerald' | 'sky';
+  criterionIds: string[];
+  oaIds: string[];
+  saberBasicoSummary: string;
+  introStory: string;
+  helperPoster: HelperPoster;
+  challenges: ChallengeItem[];
+  starReflection?: {
+    title: string;
+    prompt: string;
+  };
+}
+
+export interface SimulatorFormatOption {
+  id: string;
+  title: string;
+  subtitle: string;
+  icon: string;
+  strengths: string;
+}
+
+export interface SimulatorTopicOption {
+  id: string;
+  title: string;
+  globalHook: string;
+  personalHook: string;
+  badge: string;
+  emoji: string;
+}
+
+export type IllustrationSvgId =
+  | 'water-cycle'
+  | 'urban-bees'
+  | 'coastal-care'
+  | 'no-credit-photo'
+  | 'civic-shade'
+  | 'civic-crosswalk'
+  | 'civic-reading'
+  | 'civic-aggressive-note';
+
+export interface SimulatorDecisionOption {
+  id: string;
+  label: string;
+  previewText: string;
+  score: 1 | 2 | 3 | 4;
+  feedback: string;
+  imageSvgId?: IllustrationSvgId;
+  attribution?: string;
+}
+
+export interface SimulatorDecisionStep {
+  id: string;
+  order: number;
+  title: string;
+  instruction: string;
+  rubricDimensionId: string;
+  criterionId: string;
+  tip: string;
+  options: SimulatorDecisionOption[];
+}
+
+export interface FinalSimulatorDefinition {
+  title: string;
+  subtitle: string;
+  intro: string;
+  formats: SimulatorFormatOption[];
+  topics: SimulatorTopicOption[];
+  steps: SimulatorDecisionStep[];
+  metacognition: {
+    title: string;
+    dianaPrompt: string;
+    dianaAxes: { id: string; label: string }[];
+    exitTicketPrompt: string;
+    exitTicketChoices: string[];
+  };
+}
+
+export interface SdaMission {
+  badge: string;
+  headline: string;
+  contextStory: string;
+  challengeQuestion: string;
+  finalProductTitle: string;
+  finalProductDescription: string;
+  emotionalPause: string;
+  campBaseNote: string;
+}
+
+export interface SdaDefinition {
+  id: string;
+  code: string;
+  title: string;
+  subtitle: string;
+  subject: string;
+  stage: string;
+  grade: string;
+  trimester: string;
+  sessionsCount: number;
+  thread: string;
+  mission: SdaMission;
+  glossary: GlossaryItem[];
+  competencies: CompetencyDef[];
+  criteria: CriterionDef[];
+  rubric: RubricDimension[];
+  stations: StationDefinition[];
+  finalSimulator: FinalSimulatorDefinition;
+}
+
+// --- Progress & Evaluation Models (localStorage now, Firebase-ready) ---
+
+export type AttemptOutcome = 'first_try' | 'with_scaffolding' | 'needs_support';
+
+export interface ChallengeAttemptRecord {
+  challengeId: string;
+  stationId: string;
+  criterionId: string;
+  oaId: string;
+  conceptTag: string;
+  conceptLabel: string;
+  firstTryCorrect: boolean;
+  socraticDialogTriggered: boolean;
+  socraticStepsCompleted: number;
+  reinforcementRequired: boolean;
+  reinforcementPassed: boolean;
+  reinforcementFirstTry?: boolean;
+  outcome: AttemptOutcome;
+  pointsEarned: number;
+  maxPoints: number;
+  timestamp: string;
+}
+
+export interface SimulatorResultRecord {
+  completed: boolean;
+  formatId: string;
+  topicId: string;
+  selections: Record<string, string>; // stepId -> optionId
+  dimensionScores: Record<string, number>; // rubricDimensionId -> 1..4
+  averageScore: number;
+  dianaRatings: Record<string, number>; // axisId -> 1..4
+  exitTicketChoice: string;
+  completedAt?: string;
+}
+
+export interface StudentSdaProgress {
+  sdaId: string;
+  studentAlias: string;
+  startedAt: string;
+  updatedAt: string;
+  unlockedStationIndex: number;
+  completedStationIds: string[];
+  attempts: Record<string, ChallengeAttemptRecord>;
+  simulatorResult: SimulatorResultRecord | null;
+}
+
+export interface SdaCatalogEntry {
+  id: string;
+  code: string;
+  title: string;
+  subtitle: string;
+  subject: string;
+  grade: string;
+  trimester: string;
+  thread: string;
+  sessionsCount: number;
+  icon: string;
+  accentColor: 'amber' | 'teal' | 'indigo' | 'rose' | 'emerald' | 'sky';
+  status: 'available' | 'coming_soon';
+  expectedFile: string;
+  sda?: SdaDefinition;
+}
