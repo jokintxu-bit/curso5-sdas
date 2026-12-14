@@ -40,6 +40,186 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'review-cliche') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          «SÚPER CHULO» · SIN RAZONES
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de Redacción · Palabra comodín
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: «chulo» o «guay» no convencen. Usa adjetivos precisos, conectores causales y estructura clara.
+        </p>
+      </div>
+    );
+  }
+
+  const isReviewTopic =
+    topicId === 'libro-aventuras' ||
+    topicId === 'peli-animacion' ||
+    topicId === 'partido-torneo' ||
+    imageId === 'review-book' ||
+    imageId === 'review-cinema' ||
+    imageId === 'review-sports';
+
+  if (isReviewTopic) {
+    const reviewTheme =
+      topicId === 'peli-animacion'
+        ? 'cinema'
+        : topicId === 'partido-torneo'
+        ? 'sports'
+        : topicId === 'libro-aventuras'
+        ? 'book'
+        : imageId === 'review-cinema'
+        ? 'cinema'
+        : imageId === 'review-sports'
+        ? 'sports'
+        : 'book';
+
+    if (reviewTheme === 'cinema') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-200 bg-gradient-to-b from-slate-900 via-indigo-950 to-slate-800"
+          role="img"
+          aria-label="Ilustración del boletín escolar con reseña de cine y código QR"
+        >
+          {/* Claqueta */}
+          <rect x="28" y="64" width="112" height="78" rx="8" fill="#1E293B" stroke="#818CF8" strokeWidth="2" />
+          <polygon points="28,64 140,64 140,80 28,80" fill="#E0E7FF" />
+          <polygon points="42,64 56,64 46,80 32,80" fill="#1E293B" />
+          <polygon points="74,64 88,64 78,80 64,80" fill="#1E293B" />
+          <polygon points="106,64 120,64 110,80 96,80" fill="#1E293B" />
+          <text x="84" y="108" fontSize="9.5" fontWeight="700" textAnchor="middle" fill="#F8FAFC">
+            CRÍTICA DE CINE
+          </text>
+          <text x="84" y="124" fontSize="9" textAnchor="middle" fill="#FDE047">
+            ★★★★☆
+          </text>
+          {/* Tarjeta boletín + QR */}
+          <rect x="166" y="48" width="206" height="100" rx="10" fill="#FFFFFF" stroke="#6366F1" strokeWidth="2" />
+          <text x="180" y="70" fontSize="9.5" fontWeight="700" fill="#312E81">
+            BOLETÍN 4.º · RESEÑA CULTURAL
+          </text>
+          <rect x="180" y="80" width="112" height="7" rx="3" fill="#C7D2FE" />
+          <rect x="180" y="94" width="96" height="7" rx="3" fill="#E2E8F0" />
+          <rect x="180" y="108" width="106" height="7" rx="3" fill="#E2E8F0" />
+          <rect x="180" y="122" width="76" height="12" rx="6" fill="#DCFCE7" />
+          <text x="218" y="131" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#166534">
+            FICHA · RESUMEN · OPINIÓN
+          </text>
+          {/* Mini QR */}
+          <rect x="312" y="82" width="44" height="44" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.5" />
+          <rect x="318" y="88" width="10" height="10" fill="#0F172A" />
+          <rect x="340" y="88" width="10" height="10" fill="#0F172A" />
+          <rect x="318" y="110" width="10" height="10" fill="#0F172A" />
+          <rect x="334" y="104" width="6" height="6" fill="#0F172A" />
+          <rect x="344" y="114" width="6" height="6" fill="#0F172A" />
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#E0E7FF">
+            SA5 · Gala de Recomendaciones: Reseña de película con QR
+          </text>
+        </svg>
+      );
+    }
+
+    if (reviewTheme === 'sports') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-emerald-200 bg-gradient-to-b from-amber-50 via-orange-50 to-emerald-100"
+          role="img"
+          aria-label="Ilustración del boletín escolar con crónica deportiva y marcador"
+        >
+          <rect x="0" y="132" width="400" height="48" fill="#BBF7D0" />
+          {/* Marcador deportivo */}
+          <rect x="26" y="54" width="128" height="86" rx="10" fill="#0F172A" stroke="#F59E0B" strokeWidth="2" />
+          <text x="90" y="74" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#FDE047">
+            TORNEO ESCOLAR 4.º
+          </text>
+          <text x="58" y="106" fontSize="20" fontWeight="800" textAnchor="middle" fill="#38BDF8">
+            24
+          </text>
+          <text x="90" y="104" fontSize="14" fontWeight="700" textAnchor="middle" fill="#94A3B8">
+            –
+          </text>
+          <text x="122" y="106" fontSize="20" fontWeight="800" textAnchor="middle" fill="#4ADE80">
+            22
+          </text>
+          <text x="90" y="128" fontSize="8" fontWeight="700" textAnchor="middle" fill="#E2E8F0">
+            PARTIDO TREPIDANTE
+          </text>
+          {/* Tarjeta crónica + QR */}
+          <rect x="174" y="48" width="198" height="98" rx="10" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+          <text x="188" y="69" fontSize="9.5" fontWeight="700" fill="#0F766E">
+            CRÓNICA DEPORTIVA · 6W
+          </text>
+          <rect x="188" y="78" width="108" height="7" rx="3" fill="#99F6E4" />
+          <rect x="188" y="92" width="96" height="7" rx="3" fill="#E2E8F0" />
+          <rect x="188" y="106" width="102" height="7" rx="3" fill="#E2E8F0" />
+          <rect x="188" y="120" width="94" height="14" rx="6" fill="#FEF3C7" />
+          <text x="235" y="130" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            HECHOS + VALORACIÓN
+          </text>
+          {/* Mini QR */}
+          <rect x="314" y="80" width="44" height="44" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.5" />
+          <rect x="320" y="86" width="10" height="10" fill="#0F172A" />
+          <rect x="342" y="86" width="10" height="10" fill="#0F172A" />
+          <rect x="320" y="108" width="10" height="10" fill="#0F172A" />
+          <rect x="336" y="102" width="6" height="6" fill="#0F172A" />
+          <rect x="346" y="112" width="6" height="6" fill="#0F172A" />
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#065F46">
+            SA5 · Boletín Escolar: Crónica deportiva con código QR
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-teal-200 bg-gradient-to-b from-amber-50 via-parchment-100 to-teal-100"
+        role="img"
+        aria-label="Ilustración del boletín escolar con reseña de libro y código QR"
+      >
+        {/* Portada libro */}
+        <rect x="28" y="48" width="108" height="102" rx="8" fill="#0F766E" stroke="#134E4A" strokeWidth="2" />
+        <rect x="38" y="48" width="8" height="102" fill="#115E59" />
+        <circle cx="86" cy="86" r="18" fill="#FEF3C7" />
+        <polygon points="86,72 91,98 81,98" fill="#D97706" />
+        <text x="86" y="122" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#FFFFFF">
+          EL FARO DE LOS
+        </text>
+        <text x="86" y="134" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#FDE047">
+          VIENTOS ★★★★★
+        </text>
+        {/* Boletín con QR */}
+        <rect x="158" y="48" width="214" height="102" rx="10" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+        <text x="172" y="69" fontSize="9.5" fontWeight="700" fill="#92400E">
+          BOLETÍN DEL AULA · RESEÑA
+        </text>
+        <rect x="172" y="79" width="118" height="7" rx="3" fill="#FDE68A" />
+        <rect x="172" y="93" width="106" height="7" rx="3" fill="#E2E8F0" />
+        <rect x="172" y="107" width="112" height="7" rx="3" fill="#E2E8F0" />
+        <rect x="172" y="122" width="108" height="14" rx="6" fill="#CCFBF1" />
+        <text x="226" y="132" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#115E59">
+          ADJETIVOS PRECISOS + QR
+        </text>
+        {/* Mini QR */}
+        <rect x="314" y="82" width="44" height="44" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.5" />
+        <rect x="320" y="88" width="10" height="10" fill="#0F172A" />
+        <rect x="342" y="88" width="10" height="10" fill="#0F172A" />
+        <rect x="320" y="110" width="10" height="10" fill="#0F172A" />
+        <rect x="336" y="104" width="6" height="6" fill="#0F172A" />
+        <rect x="346" y="114" width="6" height="6" fill="#0F172A" />
+        <text x="16" y="24" fontSize="11" fontWeight="700" fill="#92400E">
+          SA5 · Boletín de Recomendaciones: Reseña literaria con QR
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'debate-shouting') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

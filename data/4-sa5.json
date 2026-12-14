@@ -1,0 +1,2949 @@
+{
+  "id": "4-sa5",
+  "code": "SA5",
+  "title": "Periodismo de opinión",
+  "subtitle": "Escribe una reseña cultural o crónica deportiva con estructura periodística, conectores causales y adjetivos valorativos precisos, y publícala con QR.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "4.º de Primaria · Segundo Ciclo",
+  "trimester": "2.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · La palabra que convence y emociona",
+  "mission": {
+    "badge": "Misión SA5 · Redacción de Crítica y Crónica",
+    "headline": "¡Convierte tus gustos en reseñas y crónicas que convenzan de verdad!",
+    "contextStory": "Nuestro aula se ha transformado en una redacción periodística. Al intentar convencer al profe de elegir un postre o un juego solo con «me gusta», descubrimos enseguida que eso no basta: para que otros compañeros y familias nos hagan caso hace falta separar lo que ocurre de lo que opinamos, unir cada juicio con un conector causal y sustituir palabras comodín como «chulo» por adjetivos precisos.",
+    "challengeQuestion": "¿Cómo podemos recomendar algo (un libro, una peli, un partido) para que los demás nos hagan caso?",
+    "finalProductTitle": "Reseña cultural o Crónica deportiva + Boletín QR",
+    "finalProductDescription": "Una reseña cultural o crónica deportiva escrita con estructura periodística (ficha/inicio – resumen – valoración), conectores causales y adjetivos valorativos precisos, acompañada de un producto multimodal publicado con código QR en el boletín del aula.",
+    "emotionalPause": "Exponer algo que te apasiona y defenderlo con razones ante los demás requiere valentía y honestidad: valoramos de verdad sin exagerar y respetamos siempre que otras personas puedan tener gustos distintos en la Gala de Recomendaciones.",
+    "campBaseNote": "Supera las 6 estaciones de la redacción periodística para desbloquear el Taller de Reseña, Crónica y Boletín QR. Si dudas en algún reto, tu tutor socrático investigará contigo paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Reseña cultural",
+      "definition": "Texto de opinión sobre un libro, película, cómic o juego que presenta una ficha técnica, un resumen sin destripar el final y una valoración razonada.",
+      "example": "Ficha del libro + resumen breve de la aventura + valoración con conectores causales y adjetivos precisos.",
+      "supportNote": "EN: Cultural review · VA: Ressenya cultural · AR: مراجعة ثقافية (muraja'a thaqafiyya)"
+    },
+    {
+      "term": "Crónica deportiva",
+      "definition": "Texto periodístico que relata un partido o evento deportivo combinando datos objetivos (6W), resumen de momentos clave y valoración final del cronista.",
+      "example": "Inicio con marcador y fecha + desarrollo de las jugadas clave + valoración del juego en equipo.",
+      "supportNote": "EN: Sports chronicle · VA: Crònica esportiva · AR: تقرير رياضي (taqrir riyadi)"
+    },
+    {
+      "term": "Resumen vs. Valoración",
+      "definition": "El resumen cuenta objetivamente qué ocurre (hechos comprobables); la valoración explica tu juicio personal respaldado con razones.",
+      "example": "Resumen: «El equipo remontó en el último cuarto». Valoración: «Fue una remontada memorable porque defendieron unidos».",
+      "supportNote": "EN: Summary vs. Evaluation · VA: Resum vs. Valoració · AR: ملخص مقابل تقييم (mulakhkhas muqabil taqyim)"
+    },
+    {
+      "term": "Palabra comodín",
+      "definition": "Palabra demasiado general («chulo», «guay», «muy bueno», «cosa») que vale para todo pero no describe ningún rasgo concreto del libro, película o partido.",
+      "example": "«La peli es muy guay» no explica si es divertida, emocionante, ingeniosa o conmovedora.",
+      "supportNote": "EN: Vague / filler word · VA: Paraula comodí · AR: كلمة عامة غامضة (kalima 'amma)"
+    },
+    {
+      "term": "Adjetivo valorativo preciso",
+      "definition": "Adjetivo específico («trepidante», «entrañable», «reñido», «ingenioso») que aporta un matiz exacto y hace creíble tu recomendación.",
+      "example": "Sustituir «un libro muy chulo» por «un libro trepidante e ingenioso».",
+      "supportNote": "EN: Precise evaluative adjective · VA: Adjectiu valoratiu precís · AR: صفة تقييمية دقيقة (sifa daqiqa)"
+    },
+    {
+      "term": "Organizador 6W + Opinión",
+      "definition": "Esquema previo a la redacción que ordena los hechos (Qué, Quién, Cuándo, Dónde, Cómo y Por qué) antes de planificar la valoración razonada.",
+      "example": "Completar las 6W del partido en la Ficha 6 y reservar el bloque final para la valoración con «porque».",
+      "supportNote": "EN: 6W + Opinion planner · VA: Organitzador 6W + Opinió · AR: مخطط الأسئلة الستة والرأي (mukhattat 6W)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE3",
+      "title": "Producción oral formal y multimodal",
+      "officialText": "Producir textos orales y multimodales con coherencia, claridad y registro adecuados para expresar ideas, sentimientos y conceptos; construir conocimiento; establecer vínculos personales; y participar con autonomía y una actitud cooperativa y empática en interacciones orales variadas."
+    },
+    {
+      "id": "CE5",
+      "title": "Producción escrita y multimodal estructurada",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE7",
+      "title": "Lectura crítica y recomendación cultural compartida",
+      "officialText": "Leer de manera autónoma obras diversas seleccionadas atendiendo a sus gustos e intereses, compartiendo las experiencias de lectura, para iniciar la construcción de la identidad lectora, para fomentar el gusto por la lectura como fuente de placer y para disfrutar de su dimensión social y cultural."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión lingüística sobre cohesión y léxico preciso",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "7.2-res",
+      "competencyId": "CE7",
+      "oaId": "OA1",
+      "oaTitle": "Distinguir el resumen de un hecho de la valoración personal",
+      "saberBasico": "B · Distinguir el resumen de un hecho de la valoración personal",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL2",
+        "CC2",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Mezclar lo que pasa (resumen) con lo que se opina (valoración), o quedarse en «me gusta porque sí» sin justificar.",
+      "teacherInterventionTip": "Marcar con dos colores diferentes lo que ocurre (hecho) y lo que se opina (valoración) en la Ficha 2. Si a partir de A5 persiste la mezcla, usar la ficha de refuerzo separando físicamente ambos bloques."
+    },
+    {
+      "id": "5.1-est",
+      "competencyId": "CE5",
+      "oaId": "OA2",
+      "oaTitle": "Respetar la estructura del género: ficha/inicio – resumen – valoración",
+      "saberBasico": "B · Estructura del género de opinión: ficha/inicio – resumen – valoración",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD3"
+      ],
+      "classroomRisk": "Saltar directamente a escribir sin esquema previo o redactar un texto corrido sin diferenciar ficha/inicio, resumen y valoración.",
+      "teacherInterventionTip": "Modelar paso a paso la crónica (A4) y mantener visible en la pared el cartel «ficha/inicio – resumen – valoración». Con alumnado con TDAH, avanzar bloque por bloque con temporizador."
+    },
+    {
+      "id": "9.1-cau",
+      "competencyId": "CE9",
+      "oaId": "OA3",
+      "oaTitle": "Emplear conectores causales para fundamentar sus juicios",
+      "saberBasico": "D · Conectores causales para fundamentar los juicios",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Escribir juicios valorativos sin razón detrás («es genial», «me encantó») olvidando conectar el motivo con «porque», «ya que» o «debido a».",
+      "teacherInterventionTip": "Usar las tarjetas manipulativas de juicios y razones (Ficha 3) y comprobar en la Mesa de «Críticos Amigos» (A8) que cada valoración lleva su conector causal."
+    },
+    {
+      "id": "9.1-adj",
+      "competencyId": "CE9",
+      "oaId": "OA4",
+      "oaTitle": "Usar adjetivos valorativos precisos en lugar de palabras comodín",
+      "saberBasico": "D · Adjetivación valorativa precisa frente a las palabras comodín",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "CCEC3"
+      ],
+      "classroomRisk": "Abusar de comodines («chulo», «guay», «muy bueno») o elegir un adjetivo rebuscado del diccionario que no encaja con el objeto reseñado.",
+      "teacherInterventionTip": "Tener siempre visible el banco de adjetivos valorativos clasificados por ámbito (libros, cine, deporte) y comprobar que el adjetivo dice algo concreto del objeto."
+    },
+    {
+      "id": "5.1-pro",
+      "competencyId": "CE5",
+      "oaId": "OA5",
+      "oaTitle": "Planificar con 6W + opinión, redactar la reseña o crónica y crear un producto multimodal valorativo",
+      "saberBasico": "B · Producción escrita y multimodal: planificación (6W) y redacción",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD2",
+        "CD3",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Empezar a redactar sin completar el organizador 6W o crear un producto multimodal desconectado del texto escrito.",
+      "teacherInterventionTip": "Exigir el organizador 6W + opinión completo (Ficha 6) antes de pasar al borrador y ofrecer triple canal DUA (boletín ilustrado, podcast o videorreseña con QR)."
+    },
+    {
+      "id": "3.1-ora",
+      "competencyId": "CE3",
+      "oaId": "OA6",
+      "oaTitle": "Presentar su recomendación con prosodia y registro formal periodístico",
+      "saberBasico": "B · Presentación oral con registro formal periodístico y prosodia",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CCL5",
+        "CD3"
+      ],
+      "classroomRisk": "Caer en registro coloquial improvisado («bueno pues nada, os traigo una cosa súper guay») o leer deprisa sin entonación en la Gala de Recomendaciones.",
+      "teacherInterventionTip": "Ensayar la apertura y el cierre con tono periodístico claro y respetuoso, usando fichas-guía breves y celebrando el respeto hacia los gustos ajenos."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-res",
+      "criterionId": "7.2-res",
+      "dimension": "Resumen frente a valoración",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Mezcla lo que pasa con lo que opina."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Los separa a veces, con confusión."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Distingue el resumen del hecho de la valoración."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Integra hecho y valoración con equilibrio; el lector sabe siempre qué es cada cosa."
+        }
+      ]
+    },
+    {
+      "id": "rub-est",
+      "criterionId": "5.1-est",
+      "dimension": "Estructura del género",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "No sigue la estructura de la reseña/crónica."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Estructura incompleta o desordenada."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Respeta ficha/inicio – resumen – valoración."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Estructura clara y bien encadenada, propia del género periodístico."
+        }
+      ]
+    },
+    {
+      "id": "rub-len",
+      "criterionId": "9.1-adj",
+      "dimension": "Conectores y adjetivación",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Juicios sin razones; adjetivos comodín."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Algún conector o adjetivo preciso, de forma suelta."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Fundamenta con conectores causales y usa adjetivos precisos."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Argumenta con soltura y elige adjetivos que dan fuerza y matiz a la valoración."
+        }
+      ]
+    },
+    {
+      "id": "rub-mul",
+      "criterionId": "5.1-pro",
+      "dimension": "Producción multimodal",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Producto pobre o incoherente con el texto."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Producto correcto pero poco cuidado."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Producto multimodal claro y coherente con la recomendación."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Producto atractivo y convincente que refuerza la recomendación."
+        }
+      ]
+    },
+    {
+      "id": "rub-ora",
+      "criterionId": "3.1-ora",
+      "dimension": "Presentación oral",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Registro coloquial, sin preparar."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Registro irregular o prosodia plana."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Presenta con registro formal y prosodia adecuada."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Expone con soltura periodística que capta y convence a la audiencia."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st45-1",
+      "order": 1,
+      "title": "«Me gusta» vs. Recomiendo y Anatomía de la Crítica",
+      "subtitle": "Descubre por qué «me gusta» no convence y aprende a separar el resumen de un hecho de la valoración personal.",
+      "phase": "Enganchar y Explorar",
+      "sessionsRef": "Sesiones 1–2 · A1 y A2",
+      "icon": "Newspaper",
+      "accentColor": "teal",
+      "criterionIds": [
+        "7.2-res",
+        "5.1-est"
+      ],
+      "oaIds": [
+        "OA1",
+        "OA2"
+      ],
+      "saberBasicoSummary": "Distinguir resumen de valoración e identificar las partes de reseñas y crónicas",
+      "introStory": "¡Bienvenidos a la Redacción de 4.º! En la Sesión 1 probamos a convencer al profe diciendo solo «me gusta mucho», y no funcionó. Para que los demás nos hagan caso necesitamos conocer la anatomía de una reseña o crónica y distinguir siempre qué pasó (hecho) de qué opinamos (valoración).",
+      "helperPoster": {
+        "title": "Cartel de Redacción · Anatomía de la Crítica (Fichas 1 y 2)",
+        "subtitle": "Dos colores para no mezclar nunca hecho y opinión:",
+        "items": [
+          {
+            "label": "1. Ficha técnica o Inicio",
+            "detail": "Datos básicos: título, autor/director o equipos, fecha y lugar."
+          },
+          {
+            "label": "2. Resumen (AZUL · Hechos)",
+            "detail": "Cuenta de forma objetiva qué sucede o de qué trata, sin opiniones ni destripar el final."
+          },
+          {
+            "label": "3. Valoración (ÁMBAR · Opinión)",
+            "detail": "Explica si lo recomiendas y por qué, con conectores causales y adjetivos precisos."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st45-1-c1",
+          "conceptTag": "me-gusta-vs-recomiendo",
+          "conceptLabel": "Superar el «me gusta porque sí» con una recomendación razonada",
+          "type": "source-reading",
+          "typeLabel": "Reto de redacción · Ficha 1",
+          "criterionId": "7.2-res",
+          "oaId": "OA1",
+          "saberBasico": "B · Distinguir el resumen de un hecho de la valoración personal",
+          "prompt": "En el reto de la Sesión 1 intentáis convencer al profe y a la clase de leer un libro de aventuras en el club de lectura. ¿Cuál de estas recomendaciones convence de verdad?",
+          "contextCard": {
+            "badge": "Sesión 1 · Ficha 1",
+            "title": "Me gusta vs. Recomiendo",
+            "body": "Decir «es súper bueno, léelo porque sí» no da pistas al lector. Recomendar con criterio significa contar brevemente qué ofrece y dar razones concretas."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Léelo porque a mí me gusta muchísimo y ya está.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Se queda en «me gusta porque sí»; no explica qué tiene el libro para interesar a otros."
+            },
+            {
+              "id": "b",
+              "text": "«Es el mejor libro del universo y quien no lo lea se equivoca.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Exagera y no respeta los gustos ajenos ni da ninguna razón real."
+            },
+            {
+              "id": "c",
+              "text": "«Recomiendo este libro porque combina enigmas ingeniosos con capítulos cortos que enganchan desde la primera página.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Tiene 140 páginas y la portada es de color azul.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Da solo dos datos sueltos, pero no explica ninguna razón para recomendarlo."
+            }
+          ],
+          "positiveFeedback": "¡Titular de primera plana! Das razones concretas (enigmas ingeniosos y capítulos cortos) que ayudan a cualquier compañero a decidir si le apetece leerlo.",
+          "missionConnection": "En toda la SA5 convertiremos gustos personales en recomendaciones creíbles que convenzan a otras clases y familias.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-1-c1-s1",
+              "stepTitle": "Paso 1 · Comprobar qué necesita un lector para decidir",
+              "question": "Si alguien te dice solo «me gusta porque sí», ¿sabes por qué podría interesarte ese libro?",
+              "clue": "Piensa qué te gustaría saber antes de empezar a leer un libro nuevo.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No, necesito saber qué tiene de especial (ritmo, historia, estilo) y por qué merece la pena.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Las razones concretas son lo que hace creíble una recomendación."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, basta con que le guste a un amigo.",
+                  "isRightDirection": false,
+                  "feedback": "Cada lector tiene gustos distintos; explicar el porqué ayuda a elegir con criterio."
+                }
+              ]
+            },
+            {
+              "id": "st45-1-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la recomendación fundamentada",
+              "question": "¿Cuál de las opciones explica con razones concretas por qué engancha el libro?",
+              "clue": "Busca la que habla de enigmas ingeniosos y capítulos cortos.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que destaca los enigmas ingeniosos y los capítulos cortos con «porque».",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Ya puedes volver al reto y marcarla."
+                },
+                {
+                  "id": "b",
+                  "text": "La que solo indica que la portada es azul.",
+                  "isRightDirection": false,
+                  "feedback": "El color de la portada no explica por qué merece la pena leer la historia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-1-c1-ref",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo · Recomendar con criterio",
+            "prompt": "¿Cuál de estas frases recomienda mejor una película familiar a las familias del colegio?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Recomendamos esta película porque mezcla humor respetuoso y una historia emotiva sobre la amistad que disfrutan tanto niños como adultos.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Vedla sí o sí porque a mí me encantó un montón.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No da ninguna razón sobre la película."
+              },
+              {
+                "id": "c",
+                "text": "«Dura noventa minutos y sale en el cine.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es solo un dato técnico sin valoración razonada."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Explicar el humor, la historia y a quién puede gustar convence de inmediato.",
+            "socraticMiniHint": "Elige la recomendación que explica por qué disfrutarán la película distintos públicos."
+          }
+        },
+        {
+          "id": "st45-1-c2",
+          "conceptTag": "separar-resumen-y-valoracion",
+          "conceptLabel": "Distinguir con claridad el resumen de un hecho de la valoración personal",
+          "type": "classification",
+          "typeLabel": "Dos colores · Ficha 2",
+          "criterionId": "7.2-res",
+          "oaId": "OA1",
+          "saberBasico": "B · Distinguir el resumen de un hecho de la valoración personal",
+          "prompt": "En la Ficha 2 subrayas en AZUL el resumen (hechos) y en ÁMBAR la valoración (opinión). ¿Cuál de estas cuatro frases pertenece EXCLUSIVAMENTE al resumen de hechos (AZUL), sin mezclar valoración?",
+          "contextCard": {
+            "badge": "Error frecuente · Ficha 2",
+            "title": "No mezcles resumen y opinión",
+            "body": "El resumen cuenta lo que ocurrió y cualquiera puede comprobarlo (datos, acciones, resultado). La valoración añade adjetivos de juicio («espectacular», «aburrido», «merece la pena»)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«El partido de baloncesto entre 4.º A y 4.º B terminó 24-22 tras una canasta en los últimos diez segundos.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«El partido de baloncesto fue increíble y la mejor final que hemos visto jamás.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Increíble» y «la mejor final» son valoraciones personales, no resumen objetivo."
+            },
+            {
+              "id": "c",
+              "text": "«Recomiendo ver la repetición del partido porque el equipo jugó de maravilla.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Recomiendo» y «de maravilla» pertenecen a la valoración."
+            },
+            {
+              "id": "d",
+              "text": "«Metieron una canasta brutalísima al final que nos dejó a todos alucinados.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Mezcla el hecho de la canasta con valoraciones coloquiales («brutalísima», «alucinados»)."
+            }
+          ],
+          "positiveFeedback": "¡Precisión de periodista! Esa frase cuenta exactamente lo que pasó (equipos, marcador y momento de la canasta) sin colar opiniones en el resumen.",
+          "missionConnection": "Separar bien lo que pasa de lo que opinas es la primera dimensión de la rúbrica de la SA5.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-1-c2-s1",
+              "stepTitle": "Paso 1 · Aplicar la prueba del hecho comprobable",
+              "question": "Si dos personas de equipos contrarios ven el partido, ¿en cuál de estas afirmaciones estarían obligatoriamente de acuerdo porque es un hecho objetivo?",
+              "clue": "Un marcador y un cronómetro se pueden comprobar; si fue «increíble» depende de cada persona.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "En el marcador final (24-22) y en que la canasta ocurrió en los últimos diez segundos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso es resumen objetivo de hechos (AZUL)."
+                },
+                {
+                  "id": "b",
+                  "text": "En que fue la mejor final que han visto jamás.",
+                  "isRightDirection": false,
+                  "feedback": "Eso es una opinión o valoración personal (ÁMBAR)."
+                }
+              ]
+            },
+            {
+              "id": "st45-1-c2-s2",
+              "stepTitle": "Paso 2 · Descartar las frases mezcladas",
+              "question": "¿Cuál de las opciones cuenta solo los hechos sin palabras valorativas como «increíble» o «brutalísima»?",
+              "clue": "Fíjate en la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«El partido de baloncesto entre 4.º A y 4.º B terminó 24-22...»",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Vuelve al reto y selecciona esa respuesta."
+                },
+                {
+                  "id": "b",
+                  "text": "«Metieron una canasta brutalísima al final...»",
+                  "isRightDirection": false,
+                  "feedback": "Ahí se cuela una valoración personal junto al hecho."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-1-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Resumen vs. Valoración",
+            "prompt": "En una reseña de libro, ¿cuál de estas frases corresponde a la parte de VALORACIÓN (ÁMBAR) y no al resumen?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Destaco especialmente el ritmo ágil de la novela porque mantiene la intriga sin resultar complicada para lectores de 4.º.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«La protagonista se llama Clara y viaja con su abuelo a un faro de la costa.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Esto resume el argumento (hecho objetivo), no expresa opinión."
+              },
+              {
+                "id": "c",
+                "text": "«El libro fue publicado en 2024 y tiene ilustraciones en blanco y negro.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Son datos objetivos de la ficha técnica."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Ya distingues con soltura qué es ficha, qué es resumen y qué es valoración.",
+            "socraticMiniHint": "Busca la frase que emite un juicio («destaco especialmente...») y lo justifica con «porque»."
+          }
+        },
+        {
+          "id": "st45-1-c3",
+          "conceptTag": "anatomia-resena-cronica",
+          "conceptLabel": "Identificar la estructura completa: ficha/inicio – resumen – valoración",
+          "type": "case-analysis",
+          "typeLabel": "Anatomía del género · Ficha 2",
+          "criterionId": "5.1-est",
+          "oaId": "OA2",
+          "saberBasico": "B · Estructura del género de opinión: ficha/inicio – resumen – valoración",
+          "prompt": "Lees este borrador de reseña de una película: «Título: Robot en el patio. Director: L. Martín. Duración: 88 min. Me ha parecido entrañable porque enseña el valor de ayudar sin esperar nada a cambio». ¿Qué bloque esencial de la estructura falta?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 2",
+            "title": "Las tres piezas obligatorias",
+            "body": "Toda reseña cultural o crónica deportiva necesita tres bloques ordenados: 1) Ficha/Inicio, 2) Resumen del contenido o del partido, y 3) Valoración fundamentada."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Falta la ficha técnica con el título y la duración.",
+              "isCorrect": false,
+              "wrongHintBrief": "La ficha técnica sí aparece al principio (título, director y duración)."
+            },
+            {
+              "id": "b",
+              "text": "Falta el resumen de qué trata la película antes de dar la valoración.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Falta la valoración personal con conector causal.",
+              "isCorrect": false,
+              "wrongHintBrief": "La valoración sí está («Me ha parecido entrañable porque...»)."
+            },
+            {
+              "id": "d",
+              "text": "No falta nada; ya tiene los tres bloques completos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Quien lee esa reseña no sabe todavía de qué trata la película."
+            }
+          ],
+          "positiveFeedback": "¡Ojo de editor! Sin el bloque de resumen, el lector lee tu valoración pero no tiene ni idea de qué va la historia.",
+          "missionConnection": "Comprobar que están los tres bloques (ficha/inicio – resumen – valoración) te garantiza una estructura periodística sólida.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-1-c3-s1",
+              "stepTitle": "Paso 1 · Revisar qué piezas SÍ están en el borrador",
+              "question": "En el texto aparecen el título/director/duración (ficha) y «Me ha parecido entrañable porque...» (valoración). ¿Cuál de los tres bloques del cartel no aparece por ningún lado?",
+              "clue": "Repasa: 1) Ficha/Inicio, 2) Resumen, 3) Valoración.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "El resumen breve de la trama (de qué trata la película).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Falta contar brevemente qué ocurre en la película."
+                },
+                {
+                  "id": "b",
+                  "text": "La ficha técnica.",
+                  "isRightDirection": false,
+                  "feedback": "El título, el director y la duración ya están justo al inicio."
+                }
+              ]
+            },
+            {
+              "id": "st45-1-c3-s2",
+              "stepTitle": "Paso 2 · Confirmar el orden correcto",
+              "question": "¿Dónde deberíamos insertar ese resumen para respetar la estructura del género?",
+              "clue": "Va justo entre la ficha técnica y la valoración.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Entre la ficha técnica y la valoración personal.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y marca que falta el resumen."
+                },
+                {
+                  "id": "b",
+                  "text": "No hace falta poner resumen en una reseña.",
+                  "isRightDirection": false,
+                  "feedback": "Sin resumen el lector no entiende sobre qué estás opinando."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-1-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Bloques de la crónica",
+            "prompt": "Un compañero escribe una crónica deportiva con el inicio (equipos, fecha y resultado) y el resumen de los cuatro cuartos, y ahí pone el punto final. ¿Qué bloque le falta para que sea periodismo de opinión?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Le falta la valoración final fundamentada con su opinión como cronista.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Le falta el marcador del partido.",
+                "isCorrect": false,
+                "wrongHintBrief": "El resultado ya estaba incluido en el inicio."
+              },
+              {
+                "id": "c",
+                "text": "Le sobra el resumen del partido.",
+                "isCorrect": false,
+                "wrongHintBrief": "El resumen de los momentos clave es una pieza indispensable de la crónica."
+              }
+            ],
+            "positiveFeedback": "¡Genial! Sin la valoración final sería solo una noticia; al añadir el juicio razonado se convierte en una crónica completa.",
+            "socraticMiniHint": "Recuerda los tres bloques: inicio, resumen y..."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 1",
+        "prompt": "Piensa en tu libro, película o partido favorito: ¿qué contarías en dos líneas de resumen objetivo antes de dar tu opinión?"
+      }
+    },
+    {
+      "id": "st45-2",
+      "order": 2,
+      "title": "El Laboratorio del «Porque» (Juicios con Razón)",
+      "subtitle": "Suelda cada valoración escrita con su razón real usando conectores causales variados («porque», «ya que», «debido a»).",
+      "phase": "Explorar y Práctica guiada",
+      "sessionsRef": "Sesión 3 · A3",
+      "icon": "GitBranch",
+      "accentColor": "amber",
+      "criterionIds": [
+        "9.1-cau"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Conectores causales para fundamentar los juicios en reseñas y crónicas",
+      "introStory": "¡Volvemos a conectar con lo que aprendimos en la SA4, pero ahora sobre el papel! En «El Laboratorio del porque» (Ficha 3) emparejaremos tarjetas de juicios valorativos con sus razones para que ninguna opinión de nuestra reseña o crónica quede colgada en el aire.",
+      "helperPoster": {
+        "title": "Banco de Conectores Causales para Críticos · Ficha 3",
+        "subtitle": "Cada juicio en una reseña o crónica necesita su razón conectada:",
+        "items": [
+          {
+            "label": "Juicio + «porque»",
+            "detail": "«Recomiendo esta novela porque sus diálogos son ágiles y divertidos»."
+          },
+          {
+            "label": "Juicio + «ya que / puesto que»",
+            "detail": "«El segundo tiempo resultó emocionante, ya que ambos equipos empataron tres veces»."
+          },
+          {
+            "label": "Juicio + «debido a» + nombre",
+            "detail": "«La película atrapa desde el inicio debido a su banda sonora vibrante y a su humor cercano»."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st45-2-c1",
+          "conceptTag": "unir-juicio-y-razon-resena",
+          "conceptLabel": "Fundamentar un juicio de reseña uniendo juicio y razón con conector causal",
+          "type": "editing-lab",
+          "typeLabel": "Tarjetas de juicio y razón · Ficha 3",
+          "criterionId": "9.1-cau",
+          "oaId": "OA3",
+          "saberBasico": "D · Conectores causales para fundamentar los juicios",
+          "prompt": "Tienes dos tarjetas de la Ficha 3: [Juicio: «Esta novela gráfica merece mucho la pena para lectores de 4.º»] + [Razón: «combina ilustraciones expresivas con capítulos breves y misteriosos»]. ¿Cuál es la mejor unión?",
+          "contextCard": {
+            "badge": "Sesión 3 · Ficha 3",
+            "title": "El laboratorio del «porque»",
+            "body": "Un juicio unido a una razón con un conector causal («porque», «ya que», «puesto que») convence al lector de que tu recomendación tiene fundamento."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Esta novela gráfica merece mucho la pena para lectores de 4.º, ya que combina ilustraciones expresivas con capítulos breves y misteriosos.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Esta novela gráfica merece mucho la pena para lectores de 4.º, aunque combina ilustraciones expresivas con capítulos breves.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Aunque» expresa un obstáculo o contraste, pero aquí las ilustraciones y capítulos breves son la razón a favor."
+            },
+            {
+              "id": "c",
+              "text": "«Esta novela gráfica merece mucho la pena para lectores de 4.º. Ilustraciones expresivas. Capítulos breves.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Falta el conector causal y el texto queda telegráfico."
+            },
+            {
+              "id": "d",
+              "text": "«Esta novela gráfica merece mucho la pena porque vale mucho la pena leerla.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No usa la razón real de la tarjeta; solo repite la misma idea."
+            }
+          ],
+          "positiveFeedback": "¡Conexión impecable! «Ya que» enlaza la valoración con dos razones concretas que hacen que cualquiera quiera abrir ese libro.",
+          "missionConnection": "Variar conectores causales en tu reseña evita repetir «porque» en cada línea y sube tu valoración en la rúbrica.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-2-c1-s1",
+              "stepTitle": "Paso 1 · Identificar el tipo de relación",
+              "question": "El hecho de que tenga ilustraciones expresivas y capítulos breves, ¿apoya el juicio o lo contradice?",
+              "clue": "Piensa si es un motivo a favor de leerla.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Lo apoya: es la causa por la que merece la pena.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Por eso necesitamos un conector causal («porque» o «ya que»), no «aunque»."
+                },
+                {
+                  "id": "b",
+                  "text": "Lo contradice.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: las ilustraciones expresivas y los capítulos breves son puntos fuertes."
+                }
+              ]
+            },
+            {
+              "id": "st45-2-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la frase con conector causal y razón real",
+              "question": "¿Cuál de las opciones une ambas tarjetas usando «ya que»?",
+              "clue": "Revisa la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que enlaza el juicio y la razón con «, ya que combina...».",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que repite «porque vale mucho la pena leerla».",
+                  "isRightDirection": false,
+                  "feedback": "Esa opción desperdicia la razón concreta de la tarjeta."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-2-c1-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Juicio con conector causal",
+            "prompt": "Une correctamente este juicio con su razón: «Destaco el trabajo de la portera» + «detuvo tres lanzamientos decisivos en la segunda parte».",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Destaco el trabajo de la portera porque detuvo tres lanzamientos decisivos en la segunda parte.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Destaco el trabajo de la portera, sin embargo detuvo tres lanzamientos decisivos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Sin embargo» introduce contraste, no causa."
+              },
+              {
+                "id": "c",
+                "text": "«Destaco el trabajo de la portera porque fue muy buena portera.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No incluye el hecho concreto de los tres lanzamientos detenidos."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! El dato concreto conectado con «porque» hace irrebatible tu crónica.",
+            "socraticMiniHint": "Usa «porque» seguido del hecho exacto de los tres lanzamientos."
+          }
+        },
+        {
+          "id": "st45-2-c2",
+          "conceptTag": "detectar-juicio-sin-razon",
+          "conceptLabel": "Detectar y corregir el riesgo de «juicio sin razón» en una crítica",
+          "type": "case-analysis",
+          "typeLabel": "Riesgo de aula · Sesión 3",
+          "criterionId": "9.1-cau",
+          "oaId": "OA3",
+          "saberBasico": "D · Conectores causales para fundamentar los juicios",
+          "prompt": "En el borrador de una crítica de cine lees: «El final de la película me decepcionó un poco». ¿Qué revisión aplica mejor la regla de la Sesión 3 («cada valoración necesita su porqué») sin destripar el final?",
+          "contextCard": {
+            "badge": "Sesión 3 · Crítica honesta",
+            "title": "También lo mejorable se razona",
+            "body": "En el periodismo de opinión puedes señalar un punto flojo con honestidad, siempre que expliques el motivo con respeto y sin hacer spoilers."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«El final de la película me decepcionó un poco porque fue muy malo y aburrido.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Repite la opinión negativa con adjetivos vagos, sin explicar qué ocurrió con el ritmo o la trama."
+            },
+            {
+              "id": "b",
+              "text": "«El final de la película me decepcionó un poco, puesto que se resuelve demasiado rápido y deja sin explicar qué pasa con el personaje secundario.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«El final me decepcionó porque el robot se apaga en la escena final y encuentran la llave debajo de la fuente.»",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Cuidado! Eso destripa el final de la película (spoiler) a quien todavía no la ha visto."
+            },
+            {
+              "id": "d",
+              "text": "«Mejor borro esa frase y digo que todo es perfecto aunque no lo piense.»",
+              "isCorrect": false,
+              "wrongHintBrief": "La Pausa Emocional nos recuerda ser honestos: valorar de verdad, sin exagerar ni mentir."
+            }
+          ],
+          "positiveFeedback": "¡Crítica de periodista profesional! Explicas con honestidad y «puesto que» el motivo concreto (ritmo precipitado y un hilo sin cerrar) sin destripar el final.",
+          "missionConnection": "Una reseña honesta que razona tanto lo mejor como lo mejorable genera muchísima confianza en los lectores.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-2-c2-s1",
+              "stepTitle": "Paso 1 · Comprobar honestidad + sin spoiler",
+              "question": "Si quieres razonar un punto mejorable de una película en tu reseña, ¿qué dos errores debes evitar?",
+              "clue": "Piensa en el lector que aún no la ha visto y en dar una razón real.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Evitar quedarse en «porque es malo» (sin razón) y evitar contar el final secreto (spoiler).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Hay que explicar el motivo técnico (ritmo, personajes) sin arruinar la sorpresa."
+                },
+                {
+                  "id": "b",
+                  "text": "Evitar decir nada crítico y fingir que todo es perfecto.",
+                  "isRightDirection": false,
+                  "feedback": "Una valoración honesta puede señalar un matiz mejorable si lo hace con respeto y razones."
+                }
+              ]
+            },
+            {
+              "id": "st45-2-c2-s2",
+              "stepTitle": "Paso 2 · Elegir la valoración honesta y razonada",
+              "question": "¿Cuál de las opciones explica por qué decepciona el cierre sin contar el secreto final?",
+              "clue": "Busca la que usa «puesto que» para hablar del ritmo rápido y del personaje secundario.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que explica con «puesto que» que se resuelve rápido y deja un personaje sin cerrar.",
+                  "isRightDirection": true,
+                  "feedback": "¡Excelente! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que revela dónde está la llave y qué pasa con el robot.",
+                  "isRightDirection": false,
+                  "feedback": "Eso arruinaría la película a los lectores del boletín."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-2-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Razonar sin spoiler",
+            "prompt": "¿Cuál de estas valoraciones señala con honestidad un aspecto mejorable de un libro sin destripar la historia?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«El primer capítulo resulta algo lento, ya que presenta a muchos personajes a la vez; sin embargo, a partir del segundo engancha muchísimo.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«El primer capítulo es un rollo porque sí.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No explica ninguna razón real y usa registro demasiado informal."
+              },
+              {
+                "id": "c",
+                "text": "«No me gustó que el culpable del robo fuera el vecino del faro en la última página.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Cuenta el secreto final del libro."
+              }
+            ],
+            "positiveFeedback": "¡Fantástico! Honesto, razonado con «ya que» y respetuoso con los futuros lectores.",
+            "socraticMiniHint": "Elige la crítica que explica por qué el inicio es lento sin revelar el final."
+          }
+        },
+        {
+          "id": "st45-2-c3",
+          "conceptTag": "conector-debido-a-cronica",
+          "conceptLabel": "Usar «debido a» correctamente para fundamentar una valoración en la crónica",
+          "type": "editing-lab",
+          "typeLabel": "Cohesión en la crónica",
+          "criterionId": "9.1-cau",
+          "oaId": "OA3",
+          "saberBasico": "D · Conectores causales para fundamentar los juicios",
+          "prompt": "En tu crónica deportiva quieres explicar la causa del gran resultado de tu equipo usando «debido a». ¿Qué frase está redactada con corrección y fuerza periodística?",
+          "contextCard": {
+            "badge": "Mural de Conectores · Precisión",
+            "title": "Cómo encaja «debido a»",
+            "body": "Recuerda: «debido a» (o «debido al») va seguido de un sustantivo o grupo nominal («debido al esfuerzo colectivo», «debido a su precisión en los pases»)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«El equipo de 4.º B mereció el aplauso del público debido a defendieron muy bien.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Detrás de «debido a» no va un verbo conjugado directo («defendieron»)."
+            },
+            {
+              "id": "b",
+              "text": "«El equipo de 4.º B mereció el aplauso del público debido a su defensa solidaria y a su deportividad durante todo el encuentro.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«El equipo de 4.º B mereció el aplauso del público debido que jugaron limpio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Falta la preposición «a»; con verbo conjugado es mejor «porque» o «ya que»."
+            },
+            {
+              "id": "d",
+              "text": "«El equipo de 4.º B mereció el aplauso del público pero su defensa solidaria.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Pero» no introduce una causa ni encaja con ese grupo nominal."
+            }
+          ],
+          "positiveFeedback": "¡Redacción de prensa deportiva! «Debido a su defensa solidaria y a su deportividad» suena impecable, formal y convincente.",
+          "missionConnection": "Combinar «porque», «ya que» y «debido a» dará un toque periodístico de Nivel 4 a tu texto.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-2-c3-s1",
+              "stepTitle": "Paso 1 · Comprobar qué acompaña a «debido a»",
+              "question": "¿Qué estructura funciona correctamente justo detrás de «debido a»?",
+              "clue": "Compara «debido a defendieron» con «debido a su defensa solidaria».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Un sustantivo o grupo nominal («su defensa solidaria», «el esfuerzo»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso le da elegancia y corrección gramatical."
+                },
+                {
+                  "id": "b",
+                  "text": "Un verbo conjugado directo («defendieron»).",
+                  "isRightDirection": false,
+                  "feedback": "Con un verbo conjugado deberíamos usar «porque» o «ya que»."
+                }
+              ]
+            },
+            {
+              "id": "st45-2-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la crónica bien construida",
+              "question": "¿Cuál de las opciones usa «debido a» seguido de grupos nominales claros?",
+              "clue": "Mira la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«...debido a su defensa solidaria y a su deportividad...»",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«...debido que jugaron limpio.»",
+                  "isRightDirection": false,
+                  "feedback": "A esa construcción le falta la preposición y no sigue la regla del grupo nominal."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-2-c3-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · «Debido a» en reseña",
+            "prompt": "¿Cuál de estas frases usa correctamente «debido a» en una reseña de libro?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«La lectura resulta muy amena debido a la agilidad de sus diálogos y al humor de los protagonistas.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«La lectura resulta muy amena debido a hablan muy gracioso.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Hablan» es un verbo conjugado; ahí correspondería «porque hablan»."
+              },
+              {
+                "id": "c",
+                "text": "«La lectura resulta muy amena debido a pero tiene humor.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No se pueden mezclar «debido a» y «pero»."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! «Debido a la agilidad... y al humor...» es una redacción de nivel avanzado.",
+            "socraticMiniHint": "Busca la opción donde «debido a» va seguido de sustantivos («la agilidad», «el humor»)."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 2",
+        "prompt": "Escribe en tu mente un juicio sobre tu último libro o partido favorito unido con «ya que» o «debido a»."
+      }
+    },
+    {
+      "id": "st45-3",
+      "order": 3,
+      "title": "El Crítico de Hierro: Esquema de Crónica y Reseña",
+      "subtitle": "Aprende a modelar paso a paso una crónica o reseña antes de redactar: ficha/inicio, resumen sin spoilers y cierre valorativo.",
+      "phase": "Construcción",
+      "sessionsRef": "Sesión 4 · A4",
+      "icon": "FileText",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "5.1-est"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Modelado y esquema de reseña cultural y crónica deportiva (ficha/inicio – resumen – valoración)",
+      "introStory": "Un periodista nunca se lanza a escribir a ciegas: primero traza el esqueleto del artículo. En la Sesión 4 («El crítico de hierro») analizaremos cómo se arma el esquema de una crónica y de una reseña para que cada dato esté en su sitio exacto.",
+      "helperPoster": {
+        "title": "Esquema del Crítico de Hierro · Ficha 4",
+        "subtitle": "Qué poner en cada bloque antes de escribir el borrador:",
+        "items": [
+          {
+            "label": "Bloque 1 · Ficha o Inicio",
+            "detail": "Reseña: título, autor/director, género, editorial/año. Crónica: titular llamativo + quién jugó, cuándo, dónde y marcador."
+          },
+          {
+            "label": "Bloque 2 · Resumen objetivo",
+            "detail": "Reseña: planteamiento y conflicto SIN destripar el final. Crónica: 2 o 3 momentos decisivos en orden cronológico."
+          },
+          {
+            "label": "Bloque 3 · Valoración razonada",
+            "detail": "Opinión honesta + 2 o 3 razones con conectores causales + recomendación final (a quién le gustará)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st45-3-c1",
+          "conceptTag": "planificar-esquema-antes-de-escribir",
+          "conceptLabel": "Elaborar el esquema guiado antes de pasar a la redacción final",
+          "type": "decision",
+          "typeLabel": "Modelado paso a paso · Ficha 4",
+          "criterionId": "5.1-est",
+          "oaId": "OA2",
+          "saberBasico": "B · Estructura del género de opinión: ficha/inicio – resumen – valoración",
+          "prompt": "Vas a escribir la crónica de la final de baloncesto escolar. ¿Qué orden de trabajo sigue el método de «El crítico de hierro» (Sesión 4)?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 4",
+            "title": "No saltes al texto sin esquema",
+            "body": "Escribir de golpe sin esquema suele provocar párrafos desordenados donde se mezclan datos del inicio, goles del final y opiniones sueltas."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Escribir todo seguido tal como me vaya acordando y al final ponerle un título cualquiera.",
+              "isCorrect": false,
+              "wrongHintBrief": "Saltar al texto sin esquema suele desordenar la crónica y mezclar hechos con opiniones."
+            },
+            {
+              "id": "b",
+              "text": "Completar primero el esquema en 3 bloques (Inicio con titular y datos básicos → Resumen cronológico de 3 momentos clave → Valoración razonada) y luego redactar bloque a bloque.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Empezar por la valoración diciendo quién fue el mejor y dejar los equipos y el resultado para la última línea.",
+              "isCorrect": false,
+              "wrongHintBrief": "En una crónica el lector necesita saber desde el inicio qué partido se jugó y cómo quedó."
+            },
+            {
+              "id": "d",
+              "text": "Copiar la lista de todos los jugadores sin contar qué ocurrió en el partido ni dar mi opinión.",
+              "isCorrect": false,
+              "wrongHintBrief": "Faltan tanto el resumen de los momentos clave como la valoración periodística."
+            }
+          ],
+          "positiveFeedback": "¡Proceso de redacción perfecto! Trabajar primero el esquema en tres bloques te ahorra tachones y hace que tu crónica enganche de principio a fin.",
+          "missionConnection": "Dividir el texto en tres bloques también ayuda muchísimo a mantener la concentración paso a paso.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-3-c1-s1",
+              "stepTitle": "Paso 1 · Entender para qué sirve el esquema previo",
+              "question": "¿Por qué en la Sesión 4 hacemos un esquema en la Ficha 4 antes de redactar el texto definitivo?",
+              "clue": "Piensa qué pasa si empiezas a escribir una crónica sin ordenar antes inicio, resumen y valoración.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque ordena los tres bloques y evita mezclar hechos, datos y opiniones sin control.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El esquema hace visible el mapa del artículo antes de escribir."
+                },
+                {
+                  "id": "b",
+                  "text": "Solo para tardar más tiempo antes de escribir.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: con un buen esquema redactas mucho más rápido y con mejor calidad."
+                }
+              ]
+            },
+            {
+              "id": "st45-3-c1-s2",
+              "stepTitle": "Paso 2 · Comprobar el orden de los 3 bloques",
+              "question": "¿Cuál de las opciones propone el orden correcto: Inicio → Resumen cronológico → Valoración?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que completa primero el esquema en 3 bloques y luego redacta bloque a bloque.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que deja los equipos y el resultado para la última línea.",
+                  "isRightDirection": false,
+                  "feedback": "Esos datos van en el inicio (primer bloque) de toda crónica."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-3-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Orden de la reseña",
+            "prompt": "¿En qué orden debes colocar estas tres tarjetas para construir el esquema correcto de una reseña literaria?",
+            "options": [
+              {
+                "id": "a",
+                "text": "1. Ficha técnica (título, autora, editorial) → 2. Resumen breve de la historia → 3. Valoración razonada y recomendación.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "1. Valoración final → 2. Ficha técnica → 3. Resumen del final secreto.",
+                "isCorrect": false,
+                "wrongHintBrief": "Está desordenado y además no se debe destripar el final."
+              },
+              {
+                "id": "c",
+                "text": "1. Resumen largo con spoilers → 2. Un adjetivo suelto sin ficha.",
+                "isCorrect": false,
+                "wrongHintBrief": "Falta la ficha técnica y una valoración fundamentada."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Ficha → Resumen → Valoración es el esqueleto ganador de toda reseña.",
+            "socraticMiniHint": "Primero sitúa la obra (ficha), luego resume sin spoilers y al final valora."
+          }
+        },
+        {
+          "id": "st45-3-c2",
+          "conceptTag": "datos-ficha-tecnica-inicio",
+          "conceptLabel": "Seleccionar los datos adecuados para la ficha técnica o el inicio periodístico",
+          "type": "classification",
+          "typeLabel": "Bloque 1 · Ficha e Inicio",
+          "criterionId": "5.1-est",
+          "oaId": "OA2",
+          "saberBasico": "B · Estructura del género de opinión: ficha/inicio – resumen – valoración",
+          "prompt": "Estás preparando el Bloque 1 (Inicio / Entradilla) de una crónica sobre el torneo escolar de baloncesto. ¿Cuál de estos cuatro textos cumple mejor la función del inicio periodístico?",
+          "contextCard": {
+            "badge": "Sesión 4 · Inicio de crónica",
+            "title": "Qué debe responder el inicio",
+            "body": "El inicio de una crónica sitúa al lector en 2 o 3 líneas: qué ocurrió, quiénes jugaron, cuándo, dónde y cuál fue el resultado principal."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«El viernes 14 de marzo, en la pista cubierta del colegio, 4.º A venció por 24-22 a 4.º B en la final del torneo escolar de baloncesto.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Hola amigos, hoy os voy a contar un partido que estuvo súper guay y me lo pasé genial.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Usa tono coloquial y no aporta ni quién jugó, ni cuándo, ni dónde ni el resultado."
+            },
+            {
+              "id": "c",
+              "text": "«En el tercer cuarto pitaron una falta y luego alguien pidió tiempo muerto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es un detalle suelto del desarrollo, no el inicio que sitúa el partido."
+            },
+            {
+              "id": "d",
+              "text": "«Opino que todos los partidos del colegio deberían jugarse los viernes porque hay más público.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una opinión general, no el inicio informativo de la crónica."
+            }
+          ],
+          "positiveFeedback": "¡Entradilla de diez! En una sola frase clara el lector ya sabe qué, quién, cuándo, dónde y el marcador final.",
+          "missionConnection": "Un buen inicio atrapa la atención del lector en los primeros cinco segundos y deja todo ordenado para el resumen.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-3-c2-s1",
+              "stepTitle": "Paso 1 · Comprobar los datos básicos del inicio",
+              "question": "Cuando abres una crónica deportiva, ¿qué información concreta necesita el lector en las primeras líneas?",
+              "clue": "Piensa en las preguntas básicas: ¿qué?, ¿quiénes?, ¿cuándo?, ¿dónde? y ¿resultado?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Equipos, fecha, lugar y resultado principal del encuentro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así el lector se sitúa al instante."
+                },
+                {
+                  "id": "b",
+                  "text": "Un saludo informal diciendo que te lo pasaste genial.",
+                  "isRightDirection": false,
+                  "feedback": "Eso suena coloquial y no informa sobre el evento."
+                }
+              ]
+            },
+            {
+              "id": "st45-3-c2-s2",
+              "stepTitle": "Paso 2 · Elegir la entradilla completa",
+              "question": "¿Cuál de las opciones reúne fecha, lugar, equipos y marcador con tono periodístico?",
+              "clue": "Fíjate en la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«El viernes 14 de marzo, en la pista cubierta del colegio, 4.º A venció por 24-22 a 4.º B...»",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«En el tercer cuarto pitaron una falta...»",
+                  "isRightDirection": false,
+                  "feedback": "Eso pertenece al resumen del desarrollo, no al inicio."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-3-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Ficha técnica de reseña",
+            "prompt": "¿Cuál de estos bloques corresponde a una ficha técnica completa para abrir una reseña de libro?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Título: El misterio del faro de los vientos · Autora: Marina Soler · Género: Aventuras y misterio · Editorial: Brújula Juvenil (2024).»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Este libro es súper divertido y le pongo un diez.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Esto es una valoración muy simple, no la ficha técnica."
+              },
+              {
+                "id": "c",
+                "text": "«Al final encuentran el mapa escondido dentro de la linterna del faro.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un spoiler del desenlace, no datos de ficha."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Esa ficha técnica ofrece de un vistazo todos los datos para encontrar el libro en la biblioteca.",
+            "socraticMiniHint": "Elige la opción con título, autora, género y editorial."
+          }
+        },
+        {
+          "id": "st45-3-c3",
+          "conceptTag": "resumen-breve-sin-spoilers",
+          "conceptLabel": "Redactar un resumen claro que presente la trama sin destripar el final",
+          "type": "case-analysis",
+          "typeLabel": "Bloque 2 · Resumen sin spoilers",
+          "criterionId": "5.1-est",
+          "oaId": "OA2",
+          "saberBasico": "B · Estructura del género de opinión: ficha/inicio – resumen – valoración",
+          "prompt": "Vas a escribir el Bloque 2 (Resumen) de tu reseña sobre «El misterio del faro de los vientos». ¿Cuál de estos resúmenes despierta curiosidad sin destripar el final ni mezclar todavía la valoración?",
+          "contextCard": {
+            "badge": "Regla de oro de la reseña",
+            "title": "Resume el punto de partida, nunca el final",
+            "body": "Un buen resumen presenta a los protagonistas y el misterio o reto inicial en 3-4 líneas, dejando la intriga viva para quien vaya a leer el libro."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Clara pasa el verano con su abuelo en un faro costero donde aparecen mensajes cifrados en botellas. Junto a su vecino Hugo investiga las pistas para descubrir quién las envía antes de que cierre el verano.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Clara llega al faro y al final descubre que las botellas las enviaba el antiguo farero para regalarle un catalejo escondido en la torre.»",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Spoiler total! Cuenta el secreto final y quita la emoción al lector."
+            },
+            {
+              "id": "c",
+              "text": "«Este libro es una maravilla increíble que te va a encantar muchísimo desde el minuto uno.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No resume nada de la historia; solo lanza opiniones generales."
+            },
+            {
+              "id": "d",
+              "text": "«En el capítulo 1 desayunan tostadas, en el 2 bajan a la playa, en el 3 llueve, en el 4 buscan un paraguas y en el 5...»",
+              "isCorrect": false,
+              "wrongHintBrief": "Enumerar detalles menores capítulo a capítulo no es resumir lo esencial."
+            }
+          ],
+          "positiveFeedback": "¡Resumen de diez! Sitúa a los personajes y el misterio con claridad, mantiene el suspense y respeta la separación entre hecho y valoración.",
+          "missionConnection": "Con un resumen así, tus compañeros de otras clases correrán a pedir el libro en la biblioteca.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-3-c3-s1",
+              "stepTitle": "Paso 1 · Comprobar las dos trampas del resumen",
+              "question": "¿Qué dos errores estropean el resumen de una reseña cultural?",
+              "clue": "Piensa en contar el final secreto o en contar detalles irrelevantes de cada página.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Destripar el final (spoiler) o perderse en detalles secundarios sin resumir el conflicto central.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Lo ideal es presentar protagonistas y conflicto principal en pocas líneas."
+                },
+                {
+                  "id": "b",
+                  "text": "Dejar la intriga abierta sin contar quién era el culpable.",
+                  "isRightDirection": false,
+                  "feedback": "Mantener la intriga abierta es precisamente un gran acierto en una reseña."
+                }
+              ]
+            },
+            {
+              "id": "st45-3-c3-s2",
+              "stepTitle": "Paso 2 · Elegir el resumen equilibrado",
+              "question": "¿Cuál de las opciones presenta a Clara, a Hugo y el misterio de las botellas sin revelar el desenlace?",
+              "clue": "Mira la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Clara pasa el verano con su abuelo en un faro costero donde aparecen mensajes cifrados...»",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que revela que las botellas las enviaba el antiguo farero.",
+                  "isRightDirection": false,
+                  "feedback": "Eso destripa la sorpresa principal del libro."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-3-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Resumen de película",
+            "prompt": "¿Cuál de estos textos es un buen resumen (sin spoilers ni opiniones mezcladas) para la película «Robot en el patio»?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Un pequeño robot de reciclaje se avería y acaba escondido en el patio de un colegio. Un grupo de niños intenta repararlo en secreto para devolverlo a su taller antes del concurso de ciencias.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Al final el robot gana el concurso, salva al director y se queda a vivir en la biblioteca.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Destripa completamente el final de la película."
+              },
+              {
+                "id": "c",
+                "text": "«Es una peli súper tierna que me hizo reír muchísimo y recomiendo un diez sobre diez.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso es valoración personal, no resumen de la historia."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Presenta la situación inicial y el reto dejando intacta la emoción de verla.",
+            "socraticMiniHint": "Elige la opción que cuenta el inicio de la trama sin revelar el final ni dar todavía tu nota."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 3",
+        "prompt": "Recuerda los tres escalones de tu artículo: Ficha/Inicio → Resumen objetivo sin spoilers → Valoración fundamentada."
+      }
+    },
+    {
+      "id": "st45-4",
+      "order": 4,
+      "title": "Cacería de Adjetivos Valorativos",
+      "subtitle": "Sustituye palabras comodín («chulo», «guay», «muy bueno») por adjetivos valorativos precisos que den fuerza y matiz.",
+      "phase": "Explicar y Práctica guiada",
+      "sessionsRef": "Sesión 5 · A5",
+      "icon": "Feather",
+      "accentColor": "rose",
+      "criterionIds": [
+        "9.1-adj"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "Adjetivación valorativa precisa frente a las palabras comodín",
+      "introStory": "¡Abre bien los ojos y prepara la lupa léxica! En la redacción tenemos prohibidos los comodines vagos como «chulo» o «guay»: no dicen nada concreto. Hoy cazaremos adjetivos valorativos precisos que pinten de verdad cómo es ese libro, esa película o ese partido.",
+      "helperPoster": {
+        "title": "Banco de Adjetivos Valorativos · Ficha 5",
+        "subtitle": "Cambia el comodín por un adjetivo que diga algo real del objeto:",
+        "items": [
+          {
+            "label": "En vez de «chulo / guay» (acción)",
+            "detail": "trepidante, emocionante, vertiginoso, ágil, reñido."
+          },
+          {
+            "label": "En vez de «bonito / bueno» (emoción)",
+            "detail": "entrañable, conmovedor, ingenioso, inspirador, cuidado."
+          },
+          {
+            "label": "En vez de «malo / aburrido» (matiz)",
+            "detail": "previsible, lento, repetitivo, confuso (siempre razonado con respeto)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st45-4-c1",
+          "conceptTag": "sustituir-comodines-adjetivos",
+          "conceptLabel": "Sustituir palabras comodín por adjetivos valorativos precisos",
+          "type": "editing-lab",
+          "typeLabel": "Cacería léxica · Ficha 5",
+          "criterionId": "9.1-adj",
+          "oaId": "OA4",
+          "saberBasico": "D · Adjetivación valorativa precisa frente a las palabras comodín",
+          "prompt": "Lee esta frase cargada de comodines: «Es un libro muy chulo con una trama súper guay y unos personajes muy buenos». ¿Qué mejora sustituye los comodines por adjetivos valorativos precisos?",
+          "contextCard": {
+            "badge": "Sesión 5 · Ficha 5",
+            "title": "«Chulo» no dice nada; «trepidante» sí",
+            "body": "Un adjetivo preciso informa al lector de qué sensación produce la obra: intriga, humor, ternura, rapidez o ingenio."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Es un libro súper mega chulo con una trama guayísima y unos personajes buenísimos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Añadir «súper mega» o «-ísimo» a comodines sigue sin aportar ninguna precisión."
+            },
+            {
+              "id": "b",
+              "text": "«Es una novela trepidante, con una trama ingeniosa y unos personajes entrañables que evolucionan a lo largo de la aventura.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Es un libro cosa que tiene páginas y letras muy buenas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Usa «cosa» y «muy buenas», que son palabras comodín muy pobres."
+            },
+            {
+              "id": "d",
+              "text": "«Es un libro normal con una trama normal y unos personajes normales.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Repite «normal» tres veces sin describir ninguna cualidad concreta."
+            }
+          ],
+          "positiveFeedback": "¡Cacería exitosa! «Trepidante», «ingeniosa» y «entrañables» transmiten tres cualidades distintas y hacen que el lector visualice el libro al instante.",
+          "missionConnection": "Elegir adjetivos con matiz exacto es clave para lograr el Nivel 4 en Conectores y adjetivación.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-4-c1-s1",
+              "stepTitle": "Paso 1 · Probar si el adjetivo informa de algo concreto",
+              "question": "Si lees «una trama ingeniosa y personajes entrañables», ¿te haces una idea más clara que con «trama guay y personajes buenos»?",
+              "clue": "Piensa qué significa «ingeniosa» (llena de ideas brillantes) y «entrañable» (que despierta cariño).",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Sí, cada adjetivo describe un rasgo concreto y real del libro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso es precisamente un adjetivo valorativo preciso."
+                },
+                {
+                  "id": "b",
+                  "text": "No, «súper mega chulo» explica más cosas.",
+                  "isRightDirection": false,
+                  "feedback": "«Chulo» sirve para unas zapatillas, un partido o un libro, así que no describe nada específico."
+                }
+              ]
+            },
+            {
+              "id": "st45-4-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la frase enriquecida",
+              "question": "¿Cuál de las opciones reemplaza todos los comodines por adjetivos precisos?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que usa «trepidante», «ingeniosa» y «entrañables».",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que repite «normal» tres veces.",
+                  "isRightDirection": false,
+                  "feedback": "Repetir «normal» empobrece la recomendación y no convence a nadie."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-4-c1-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Adjetivos en crónica",
+            "prompt": "Sustituye los comodines de «Fue un partido muy guay con un final muy bueno» por adjetivos precisos:",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Fue un partido reñido con un final trepidante decidido en los últimos segundos.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Fue un partido súper guay con un final genialísimo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue usando palabras comodín sin precisar cómo fue el partido."
+              },
+              {
+                "id": "c",
+                "text": "«Fue un partido cosa con un final bueno.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Mantiene palabras comodín muy vagas."
+              }
+            ],
+            "positiveFeedback": "¡Genial! «Reñido» y «trepidante» describen al instante un encuentro deportivo emocionante.",
+            "socraticMiniHint": "Elige la frase que describe la igualdad y el ritmo del encuentro con adjetivos concretos."
+          }
+        },
+        {
+          "id": "st45-4-c2",
+          "conceptTag": "evitar-adjetivo-rebuscado",
+          "conceptLabel": "Evitar adjetivos rebuscados que no encajan con el objeto reseñado",
+          "type": "case-analysis",
+          "typeLabel": "Riesgo de aula · Sesión 5",
+          "criterionId": "9.1-adj",
+          "oaId": "OA4",
+          "saberBasico": "D · Adjetivación valorativa precisa frente a las palabras comodín",
+          "prompt": "Al buscar sinónimos en el diccionario para una película de comedia infantil, un compañero escribe: «Fue una comedia fúnebre y arquitectónica». ¿Qué fallo detectas y qué corrección encaja de verdad?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 5",
+            "title": "¡Cuidado con los adjetivos rebuscados!",
+            "body": "Un adjetivo preciso NO es una palabra difícil elegida al azar en el diccionario: debe encajar con el significado real de lo que estás recomendando."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Está perfecta porque usa palabras largas y difíciles que suenan muy cultas.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Fúnebre» (triste, de funeral) y «arquitectónica» (de edificios) no tienen nada que ver con una comedia divertida."
+            },
+            {
+              "id": "b",
+              "text": "Son adjetivos que no encajan con una comedia; conviene sustituirlos por adjetivos precisos y coherentes como «ocurrente y luminosa» o «divertida e ingeniosa».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Mejor volver a poner «una comedia muy chula y guay» para no equivocarse.",
+              "isCorrect": false,
+              "wrongHintBrief": "No hay que renunciar a la precisión; basta con elegir un adjetivo cuyo significado conozcamos bien."
+            },
+            {
+              "id": "d",
+              "text": "Quitar todos los adjetivos del texto para que no haya valoraciones.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin adjetivos valorativos la reseña pierde fuerza y expresividad."
+            }
+          ],
+          "positiveFeedback": "¡Excelente criterio léxico! Usar bien el diccionario significa comprobar que la palabra significa de verdad lo que quieres expresar.",
+          "missionConnection": "Antes de incluir un adjetivo nuevo en tu borrador, hazte siempre esta pregunta: «¿Describe realmente mi libro, película o partido?».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-4-c2-s1",
+              "stepTitle": "Paso 1 · Comprobar el significado real",
+              "question": "Si «fúnebre» significa triste u oscuro como un entierro, ¿encaja para describir una comedia infantil alegre?",
+              "clue": "La precisión exige que el significado coincida con lo que viste en la película.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No encaja en absoluto; contradice el tono alegre de la comedia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Palabra difícil no significa palabra precisa."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, cualquier palabra larga queda bien en una reseña.",
+                  "isRightDirection": false,
+                  "feedback": "Si una palabra no encaja con el sentido, confunde al lector y resta credibilidad."
+                }
+              ]
+            },
+            {
+              "id": "st45-4-c2-s2",
+              "stepTitle": "Paso 2 · Elegir la sustitución coherente",
+              "question": "¿Cuál de las opciones propone adjetivos precisos que SÍ describen una buena comedia?",
+              "clue": "Fíjate en «ocurrente y luminosa» o «divertida e ingeniosa».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Sustituirlos por «ocurrente y luminosa» o «divertida e ingeniosa».",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "Volver a usar «chula y guay».",
+                  "isRightDirection": false,
+                  "feedback": "Eso nos devolvería a los comodines vagos."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-4-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Adjetivo que encaja",
+            "prompt": "¿Qué pareja de adjetivos encaja con precisión para valorar un cuento emotivo sobre la amistad entre un niño y su abuelo?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«entrañable y conmovedor»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«metálico y deportivo»",
+                "isCorrect": false,
+                "wrongHintBrief": "No encajan con el tema ni el tono de un cuento familiar emotivo."
+              },
+              {
+                "id": "c",
+                "text": "«súper guay y chulísimo»",
+                "isCorrect": false,
+                "wrongHintBrief": "Son palabras comodín poco precisas."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! «Entrañable y conmovedor» transmite exactamente la emoción de esa lectura.",
+            "socraticMiniHint": "Elige los adjetivos que expresan cariño y emoción con precisión."
+          }
+        },
+        {
+          "id": "st45-4-c3",
+          "conceptTag": "adjetivos-matiz-ambito",
+          "conceptLabel": "Elegir el adjetivo valorativo más exacto según el género (libro, cine o deporte)",
+          "type": "classification",
+          "typeLabel": "Banco de adjetivos · Matiz",
+          "criterionId": "9.1-adj",
+          "oaId": "OA4",
+          "saberBasico": "D · Adjetivación valorativa precisa frente a las palabras comodín",
+          "prompt": "En tu crónica deportiva quieres destacar que el equipo perdedor felicitó al ganador y ayudó a levantarse a un rival que se cayó. ¿Qué adjetivo valorativo describe mejor ese comportamiento?",
+          "contextCard": {
+            "badge": "Sesión 5 · Matiz preciso",
+            "title": "Un adjetivo para cada cualidad",
+            "body": "Cuando eliges el adjetivo exacto («ejemplar», «deportivo», «solidario»), el lector comprende al instante qué estás valorando."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Un gesto ejemplar y deportivo»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Un gesto misterioso e intrigante»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Misterioso» e «intrigante» encajan en una novela de detectives, no en una muestra de juego limpio."
+            },
+            {
+              "id": "c",
+              "text": "«Un gesto normalito»",
+              "isCorrect": false,
+              "wrongHintBrief": "No refleja el valor ético del juego limpio."
+            },
+            {
+              "id": "d",
+              "text": "«Un gesto muy cosa»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Cosa» no es un adjetivo y resulta totalmente impreciso."
+            }
+          ],
+          "positiveFeedback": "¡Elección de diez! «Ejemplar y deportivo» captura con exactitud el valor del juego limpio en la crónica.",
+          "missionConnection": "Acertar con el matiz de cada adjetivo prepara además nuestra sensibilidad por las palabras bellas de la próxima SA6.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-4-c3-s1",
+              "stepTitle": "Paso 1 · Identificar qué cualidad queremos destacar",
+              "question": "Felicitar al ganador y ayudar a levantarse a un rival demuestra juego limpio y respeto. ¿Qué familia de adjetivos expresa eso?",
+              "clue": "Descarta adjetivos de misterio o intriga.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Adjetivos de respeto y juego limpio, como «ejemplar» y «deportivo».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Dicen algo concreto y positivo del comportamiento en pista."
+                },
+                {
+                  "id": "b",
+                  "text": "Adjetivos de suspense, como «misterioso» e «intrigante».",
+                  "isRightDirection": false,
+                  "feedback": "No hay ningún misterio en felicitar al rival; ahí hablamos de deportividad."
+                }
+              ]
+            },
+            {
+              "id": "st45-4-c3-s2",
+              "stepTitle": "Paso 2 · Seleccionar la expresión más precisa",
+              "question": "¿Cuál de las opciones del reto usa «ejemplar y deportivo»?",
+              "clue": "Fíjate en la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Un gesto ejemplar y deportivo».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«Un gesto normalito».",
+                  "isRightDirection": false,
+                  "feedback": "Se queda corto y no transmite el valor de la acción."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-4-c3-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Elegir el matiz exacto",
+            "prompt": "¿Qué pareja de adjetivos describe mejor un libro de detectives con pistas escondidas y giros inesperados?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«intrigante e ingenioso»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«deportivo y soleado»",
+                "isCorrect": false,
+                "wrongHintBrief": "Esos adjetivos no describen una trama de detectives."
+              },
+              {
+                "id": "c",
+                "text": "«chulo y bueno»",
+                "isCorrect": false,
+                "wrongHintBrief": "Son comodines sin precisión."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! «Intrigante e ingenioso» da una pista clarísima de qué encontrará el lector.",
+            "socraticMiniHint": "Busca los adjetivos que sugieren misterio e inteligencia en la trama."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 4",
+        "prompt": "Elige dos adjetivos precisos del banco («trepidante», «entrañable», «ingenioso», «reñido»...) que quieras usar en tu reseña o crónica."
+      }
+    },
+    {
+      "id": "st45-5",
+      "order": 5,
+      "title": "Arquitectos del Borrador, 6W y «Críticos Amigos»",
+      "subtitle": "Planifica con el organizador 6W + opinión, redacta por bloques cohesionados y mejora los juicios con «Críticos Amigos».",
+      "phase": "Elaborar y Revisión",
+      "sessionsRef": "Sesiones 6–8 · A6, A7 y A8",
+      "icon": "ClipboardCheck",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "5.1-pro",
+        "7.2-res"
+      ],
+      "oaIds": [
+        "OA5",
+        "OA1"
+      ],
+      "saberBasicoSummary": "Planificación (6W + opinión), textualización por bloques y coevaluación «Críticos Amigos»",
+      "introStory": "¡Manos a la obra en la redacción! Entre las sesiones 6 y 8 pasamos del organizador 6W + opinión al borrador completo de nuestra reseña o crónica, y luego lo pasamos por la Mesa de «Críticos Amigos» para pulir la claridad de los juicios.",
+      "helperPoster": {
+        "title": "Organizador 6W + Opinión y Cotejo «Críticos Amigos»",
+        "subtitle": "Tres pasos clave antes de publicar en el boletín:",
+        "items": [
+          {
+            "label": "1. Organizador 6W (Hechos)",
+            "detail": "Qué, Quién, Cuándo, Dónde, Cómo y Por qué. Ordena todos los datos reales antes de opinar."
+          },
+          {
+            "label": "2. Redacción en 3 bloques",
+            "detail": "Ficha/Inicio + Resumen objetivo + Valoración con conectores causales y adjetivos precisos."
+          },
+          {
+            "label": "3. Mesa de «Críticos Amigos»",
+            "detail": "No revises solo faltas de ortografía: comprueba si hecho y opinión están separados y si cada juicio lleva su «porque»."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st45-5-c1",
+          "conceptTag": "planificar-organizador-6w",
+          "conceptLabel": "Planificar hechos y opinión con el organizador 6W + opinión (Ficha 6)",
+          "type": "decision",
+          "typeLabel": "Planificación 6W · Ficha 6",
+          "criterionId": "5.1-pro",
+          "oaId": "OA5",
+          "saberBasico": "B · Producción escrita y multimodal: planificación (6W) y redacción",
+          "prompt": "Vas a completar el organizador 6W + opinión (Ficha 6) para tu crónica deportiva. ¿Qué plan ordena correctamente los hechos en las 6W y deja la valoración en su propio apartado?",
+          "contextCard": {
+            "badge": "Sesión 6 · Ficha 6",
+            "title": "El organizador 6W ordena hechos y valoración",
+            "body": "Las 6W (Qué, Quién, Cuándo, Dónde, Cómo, Por qué) recogen datos verificables; el apartado «Opinión» recoge tus juicios fundamentados y adjetivos precisos."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Poner «súper chulo» en las casillas de Qué, Quién y Cómo, y dejar en blanco el apartado de Opinión.",
+              "isCorrect": false,
+              "wrongHintBrief": "Mezcla comodines en los hechos y no planifica los datos reales ni la valoración."
+            },
+            {
+              "id": "b",
+              "text": "Rellenar las 6W con hechos reales (final 4.º A vs. 4.º B, viernes 14, pista cubierta, marcador 24-22, remontada por pases en equipo) y escribir aparte la valoración con conectores («ya que», «debido a») y adjetivos («reñido», «ejemplar»).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Saltarse la Ficha 6 y ponerse a escribir directamente en el ordenador para acabar antes.",
+              "isCorrect": false,
+              "wrongHintBrief": "Empezar sin planificar suele provocar olvidos de datos importantes y mezcla de partes."
+            },
+            {
+              "id": "d",
+              "text": "Rellenar solo el «Cuándo» y el «Dónde» y escribir luego cinco páginas sin revisar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un plan incompleto deja sin ordenar qué pasó y cuál es tu juicio."
+            }
+          ],
+          "positiveFeedback": "¡Planificación de redactor jefe! Con las 6W claras y el bloque de valoración aparte, pasar al borrador será facilísimo.",
+          "missionConnection": "Completar la Ficha 6 antes de redactar evita bloqueos y te permite avanzar bloque a bloque.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-5-c1-s1",
+              "stepTitle": "Paso 1 · Separar qué va en las 6W y qué va en Opinión",
+              "question": "En el organizador 6W + opinión, ¿qué tipo de información colocamos en las seis casillas 6W?",
+              "clue": "Qué, Quién, Cuándo, Dónde, Cómo, Por qué.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Los hechos y datos comprobables del evento o de la obra.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y la valoración personal va en su propio bloque aparte."
+                },
+                {
+                  "id": "b",
+                  "text": "Solo adjetivos comodín como «chulo» o «genial».",
+                  "isRightDirection": false,
+                  "feedback": "Las 6W recogen datos concretos, no comodines."
+                }
+              ]
+            },
+            {
+              "id": "st45-5-c1-s2",
+              "stepTitle": "Paso 2 · Elegir el plan completo",
+              "question": "¿Cuál de las opciones completa las 6W con hechos reales y planifica aparte conectores y adjetivos para la valoración?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que rellena las 6W con datos del partido y separa la valoración con conectores y adjetivos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que propone saltarse la Ficha 6.",
+                  "isRightDirection": false,
+                  "feedback": "Saltarse la planificación es justo el riesgo que queremos evitar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-5-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Planificar con 6W",
+            "prompt": "Si usas el organizador 6W + opinión para una reseña de libro, ¿en qué apartado anotarías «Recomiendo el libro porque los acertijos son ingeniosos»?",
+            "options": [
+              {
+                "id": "a",
+                "text": "En el apartado de Opinión / Valoración fundamentada.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "En la casilla de «Cuándo» o «Dónde».",
+                "isCorrect": false,
+                "wrongHintBrief": "«Cuándo» y «Dónde» recogen datos de tiempo y lugar, no tu recomendación."
+              },
+              {
+                "id": "c",
+                "text": "No hay que anotarlo en ningún sitio.",
+                "isCorrect": false,
+                "wrongHintBrief": "Planificar tus juicios y conectores es esencial para una buena reseña."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Así nunca mezclarás hechos y opinión al escribir.",
+            "socraticMiniHint": "Fíjate en que «Recomiendo... porque...» es un juicio valorativo."
+          }
+        },
+        {
+          "id": "st45-5-c2",
+          "conceptTag": "textualizacion-por-bloques",
+          "conceptLabel": "Redactar el borrador en bloques claros con cohesión y adjetivos precisos",
+          "type": "editing-lab",
+          "typeLabel": "Textualización dirigida · A7",
+          "criterionId": "5.1-pro",
+          "oaId": "OA5",
+          "saberBasico": "B · Producción escrita y multimodal: planificación (6W) y redacción",
+          "prompt": "Estás redactando tu reseña en la Sesión 7 (Textualización dirigida). ¿Cuál de estos cuatro borradores mantiene los bloques bien separados, usa conectores causales y evita comodines?",
+          "contextCard": {
+            "badge": "Sesión 7 · Del esquema al texto",
+            "title": "Texto con partes claras",
+            "body": "Un lector que abre el boletín debe distinguir a primera vista: Ficha/Inicio, Resumen objetivo y Valoración fundamentada."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Robot en el patio es una peli súper chula donde un robot se esconde y es muy guay y al final todo sale genial y os la recomiendo mucho porque sí.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es un solo bloque sin pausas, mezcla resumen y opinión, usa comodines y dice «porque sí»."
+            },
+            {
+              "id": "b",
+              "text": "«FICHA: Robot en el patio (Dir. L. Martín, 88 min). · RESUMEN: Un robot de reciclaje averiado se esconde en el patio de un colegio y varios niños intentan repararlo antes del concurso de ciencias. · VALORACIÓN: Recomiendo esta película entrañable y ocurrente porque combina humor respetuoso con un mensaje inspirador sobre el trabajo en equipo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«FICHA: Robot en el patio. · RESUMEN: Me encantó un montón y lloré de risa. · VALORACIÓN: Dura 88 minutos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Intercambia el contenido de los bloques: mete la opinión en el resumen y un dato de ficha en la valoración."
+            },
+            {
+              "id": "d",
+              "text": "«Robot en el patio. Duración: 88 min. Fin.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Faltan tanto el resumen como la valoración."
+            }
+          ],
+          "positiveFeedback": "¡Borrador listo para imprenta! Tres bloques cristalinos, cero spoilers, conectores causales y adjetivos precisos («entrañable», «ocurrente», «inspirador»).",
+          "missionConnection": "Este es exactamente el nivel de claridad que brillará en el boletín de recomendaciones con QR.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-5-c2-s1",
+              "stepTitle": "Paso 1 · Comprobar que cada bloque contiene lo suyo",
+              "question": "Si en «RESUMEN» alguien escribe «Me encantó un montón» y en «VALORACIÓN» pone «Dura 88 minutos», ¿está bien estructurado?",
+              "clue": "Recuerda: hechos en ficha y resumen; juicios razonados en valoración.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No, ha cruzado los bloques: la duración va en la ficha y el juicio razonado en la valoración.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Cada bloque debe cumplir su función."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, mientras aparezcan las palabras «RESUMEN» y «VALORACIÓN» vale cualquier cosa.",
+                  "isRightDirection": false,
+                  "feedback": "Las etiquetas solo sirven si el contenido dentro de cada bloque corresponde realmente a su nombre."
+                }
+              ]
+            },
+            {
+              "id": "st45-5-c2-s2",
+              "stepTitle": "Paso 2 · Elegir el borrador coherente y preciso",
+              "question": "¿Cuál de las opciones cumple los tres bloques, sin comodines y con «porque»?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que separa FICHA, RESUMEN objetivo y VALORACIÓN con «entrañable y ocurrente porque...».",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice «es súper chula... porque sí».",
+                  "isRightDirection": false,
+                  "feedback": "Mezcla todo en una sola frase llena de comodines."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-5-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Cohesión por bloques",
+            "prompt": "¿Cuál de estas frases cerraría mejor el bloque de VALORACIÓN de una reseña?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Por todo ello, recomiendo esta lectura ingeniosa a quienes disfrutan resolviendo misterios, ya que mantiene la intriga hasta la última página.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Y ya está, adiós, espero que os guste mucho.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Cierre coloquial sin razón ni recomendación clara."
+              },
+              {
+                "id": "c",
+                "text": "«Tiene 128 páginas y editorial Brújula.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Esos datos pertenecen a la ficha técnica del inicio, no al cierre valorativo."
+              }
+            ],
+            "positiveFeedback": "¡Cierre periodístico perfecto! Resume a quién va dirigida la obra y lo justifica con «ya que».",
+            "socraticMiniHint": "Busca el cierre que usa adjetivo preciso, público destinatario y conector causal."
+          }
+        },
+        {
+          "id": "st45-5-c3",
+          "conceptTag": "criticos-amigos-foco-juicios",
+          "conceptLabel": "Coevaluar en «Críticos Amigos» centrándose en hechos, juicios y razones",
+          "type": "case-analysis",
+          "typeLabel": "Mesa de Críticos Amigos · A8",
+          "criterionId": "7.2-res",
+          "oaId": "OA1",
+          "saberBasico": "B · Distinguir el resumen de un hecho de la valoración personal",
+          "prompt": "En la Mesa de «Críticos Amigos» (Sesión 8) revisas la reseña de tu compañera. No tiene faltas de ortografía, pero mezcla opiniones dentro del resumen y usa tres veces «muy chulo» sin dar razones. ¿Qué devolución cumple el objetivo de la Sesión 8?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 8",
+            "title": "No revises solo ortografía",
+            "body": "La ortografía importa, pero en la Mesa de «Críticos Amigos» el foco principal es comprobar si resumen y valoración están separados y si los juicios están bien fundamentados."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Como no tienes faltas de ortografía ni de tildes, ya está de diez, no toques nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Se queda solo en la ortografía y deja sin corregir el resumen mezclado y los comodines."
+            },
+            {
+              "id": "b",
+              "text": "«Tu texto está muy limpio y la ficha técnica está completa; te sugiero mover tus opiniones al bloque final de valoración, cambiar «muy chulo» por adjetivos precisos y añadir un «porque» con una razón concreta.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«No me gusta nada el libro que has elegido, cambia de libro.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No respeta el gusto personal de tu compañera ni evalúa la calidad de su escritura."
+            },
+            {
+              "id": "d",
+              "text": "«Está bien, me ha gustado.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una devolución vaga que no ofrece ninguna mejora concreta."
+            }
+          ],
+          "positiveFeedback": "¡Crítica amiga de nivel experto! Valoras la limpieza y la ficha, y das tres mejoras concretas sobre el corazón del género: separar bloques, precisar adjetivos y fundamentar con «porque».",
+          "missionConnection": "Una buena revisión entre compañeros convierte un primer borrador en una publicación digna del boletín escolar.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-5-c3-s1",
+              "stepTitle": "Paso 1 · Recordar el foco de la Sesión 8",
+              "question": "Si una reseña no tiene faltas de ortografía pero mezcla resumen y opinión y usa «muy chulo» sin razones, ¿está lista para publicarse?",
+              "clue": "Piensa en los criterios de la rúbrica de la SA5.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Todavía no: hay que ayudarle a separar resumen y valoración, precisar adjetivos y añadir conectores causales.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ese es el verdadero foco de «Críticos Amigos»."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, sin faltas de ortografía ya es suficiente.",
+                  "isRightDirection": false,
+                  "feedback": "La corrección ortográfica no sustituye la estructura ni la argumentación."
+                }
+              ]
+            },
+            {
+              "id": "st45-5-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la devolución concreta y amable",
+              "question": "¿Cuál de las opciones valora un acierto y sugiere mejoras concretas respetando el libro elegido?",
+              "clue": "Revisa la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que destaca la ficha completa y sugiere mover las opiniones, precisar adjetivos y añadir «porque».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que le pide cambiar de libro porque a ti no te gusta.",
+                  "isRightDirection": false,
+                  "feedback": "Siempre respetamos los gustos ajenos; revisamos cómo está escrita la reseña."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-5-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Revisar juicios",
+            "prompt": "Un compañero tiene una crónica deportiva muy clara, pero su valoración final dice solo: «El partido fue increíble». ¿Qué consejo de «Críticos Amigos» le ayuda más?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«El inicio y el resumen están clarísimos; en la valoración final añade un «porque» o «debido a» explicando qué jugada o actitud hizo increíble el partido.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Cambia el color del título a verde y ya está.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Cambiar un color no fundamenta el juicio valorativo."
+              },
+              {
+                "id": "c",
+                "text": "«Está fatal, bórralo todo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No es respetuoso ni reconoce lo que ya está bien hecho."
+              }
+            ],
+            "positiveFeedback": "¡Excelente devolución! Concreta, respetuosa y enfocada en el argumento.",
+            "socraticMiniHint": "Elige el consejo que reconoce lo bueno y propone fundamentar «increíble» con un conector causal."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 5",
+        "prompt": "Piensa en una mejora que revisarías primero al leer el borrador de un compañero: ¿bloques separados, conectores causales o adjetivos precisos?"
+      }
+    },
+    {
+      "id": "st45-6",
+      "order": 6,
+      "title": "Gala de Recomendaciones y Boletín QR",
+      "subtitle": "Presenta tu recomendación con registro formal periodístico y prosodia, cuida tu producto multimodal y publica el boletín con QR.",
+      "phase": "Socialización y Publicación",
+      "sessionsRef": "Sesiones 9–10 · A9 y A10",
+      "icon": "Megaphone",
+      "accentColor": "sky",
+      "criterionIds": [
+        "3.1-ora",
+        "5.1-pro"
+      ],
+      "oaIds": [
+        "OA6",
+        "OA5"
+      ],
+      "saberBasicoSummary": "Presentación oral con registro formal periodístico, producto multimodal y publicación con QR",
+      "introStory": "¡Llega el gran estreno! En la Gala de Recomendaciones (Sesión 9) y el Cierre del Boletín QR (Sesión 10), nuestras reseñas y crónicas salen del aula hacia otras clases y familias. Vamos a afinar el tono periodístico, el formato multimodal y el respeto por los gustos ajenos.",
+      "helperPoster": {
+        "title": "Guía de la Gala y del Boletín QR · Sesiones 9 y 10",
+        "subtitle": "Cómo presentar y publicar para que nos hagan caso de verdad:",
+        "items": [
+          {
+            "label": "Registro formal periodístico",
+            "detail": "Saluda al público con claridad, evita muletillas coloquiales («bueno pues nada», «súper guay») y presenta con orden."
+          },
+          {
+            "label": "Coherencia multimodal + QR",
+            "detail": "Tu infografía, podcast o videorreseña debe reforzar exactamente la recomendación escrita y llevar un QR que funcione."
+          },
+          {
+            "label": "Honestidad y respeto",
+            "detail": "Escucha las recomendaciones ajenas con respeto aunque no coincidan con tus gustos."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st45-6-c1",
+          "conceptTag": "registro-formal-periodistico",
+          "conceptLabel": "Presentar la recomendación oral con registro formal periodístico y prosodia",
+          "type": "decision",
+          "typeLabel": "Gala de recomendaciones · A9",
+          "criterionId": "3.1-ora",
+          "oaId": "OA6",
+          "saberBasico": "B · Presentación oral con registro formal periodístico y prosodia",
+          "prompt": "Subes al atril en la Gala de Recomendaciones (Sesión 9) para presentar tu reseña ante compañeros y familias. ¿Qué apertura emplea un registro formal periodístico y capta a la audiencia?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 9",
+            "title": "Evita el registro coloquial improvisado",
+            "body": "En la Gala eres periodista cultural o deportivo: saluda con cortesía, presenta el título con voz clara y despierta la curiosidad con adjetivos precisos."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Bueno, pues nada, hola a todos, yo traigo aquí una cosa de un libro que está bastante guay y tal.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Está llena de muletillas coloquiales («bueno pues nada», «una cosa», «y tal») y comodines."
+            },
+            {
+              "id": "b",
+              "text": "«Buenos días a todos. Desde la redacción de 4.º hoy os recomendamos la novela «El misterio del faro de los vientos», una aventura intrigante e ingeniosa que atrapa desde el primer capítulo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Leer en voz muy bajita y sin levantar la vista del papel todas las líneas de la ficha técnica seguidas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una lectura plana y sin contacto visual hace que la audiencia desconecte."
+            },
+            {
+              "id": "d",
+              "text": "«Mi libro es mucho mejor que todos los que han salido antes, así que hacedme caso solo a mí.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Falta al respeto al resto de compañeros y rompe el espíritu de la Gala."
+            }
+          ],
+          "positiveFeedback": "¡Arranque digno de un programa cultural! Tono formal, voz cercana, adjetivos precisos y una presentación que engancha desde el primer segundo.",
+          "missionConnection": "Esta soltura periodística es la clave del Nivel 4 en Presentación oral.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-6-c1-s1",
+              "stepTitle": "Paso 1 · Detectar muletillas coloquiales",
+              "question": "Expresiones como «bueno pues nada», «una cosa» o «y tal», ¿encajan en una presentación periodística preparada?",
+              "clue": "Piensa cómo habla un presentador de radio o televisión cultural.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No: conviene sustituirlas por un saludo claro, el título exacto y adjetivos precisos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso transmite preparación y credibilidad."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, cuanto más improvisado suene mejor.",
+                  "isRightDirection": false,
+                  "feedback": "En un contexto formal la preparación y la claridad hacen que el público te tome en serio."
+                }
+              ]
+            },
+            {
+              "id": "st45-6-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la apertura periodística",
+              "question": "¿Cuál de las opciones saluda con cortesía, nombra la redacción de 4.º y presenta la obra con adjetivos precisos?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Buenos días a todos. Desde la redacción de 4.º hoy os recomendamos...»",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice «Mi libro es mucho mejor que todos los demás».",
+                  "isRightDirection": false,
+                  "feedback": "Despreciar otras recomendaciones nunca es respetuoso ni periodístico."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-6-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Tono periodístico",
+            "prompt": "¿Cómo cerrarías con registro formal periodístico tu presentación de una crónica deportiva en la Gala?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Os invitamos a escanear el código QR del boletín para leer la crónica completa y revivir este encuentro ejemplar. Muchas gracias por vuestra atención.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Pues nada, ya he acabado, me siento.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un cierre brusco y demasiado coloquial."
+              },
+              {
+                "id": "c",
+                "text": "«Y si no leéis mi crónica me enfado.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No es un tono respetuoso ni convincente."
+              }
+            ],
+            "positiveFeedback": "¡Cierre impecable! Invita a explorar el boletín QR y agradece con cortesía.",
+            "socraticMiniHint": "Elige el cierre que invita a leer la crónica en el QR y agradece con formalidad."
+          }
+        },
+        {
+          "id": "st45-6-c2",
+          "conceptTag": "producto-multimodal-coherente-qr",
+          "conceptLabel": "Crear un producto multimodal coherente y accesible para el boletín QR",
+          "type": "case-analysis",
+          "typeLabel": "Boletín multimodal · A9 y A10",
+          "criterionId": "5.1-pro",
+          "oaId": "OA5",
+          "saberBasico": "B · Producción escrita y multimodal: planificación (6W) y redacción",
+          "prompt": "Vas a publicar tu recomendación en el boletín del aula con código QR (Sesiones 9–10). ¿Cuál de estos productos multimodales refuerza mejor tu reseña escrita y cumple el Nivel 4?",
+          "contextCard": {
+            "badge": "Sesiones 9–10 · Boletín con QR",
+            "title": "Lo digital entra cuando suma",
+            "body": "Un buen producto multimodal (infografía, podcast o videorreseña) mantiene coherencia total con tu texto escrito, es visual o sonoramente claro y comprueba que el QR funciona antes de cerrar."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Un cartel lleno de pegatinas y texto minúsculo que habla de una película distinta a la de mi reseña.",
+              "isCorrect": false,
+              "wrongHintBrief": "Es recargado e incoherente con el texto escrito."
+            },
+            {
+              "id": "b",
+              "text": "Una píldora en audio (podcast) o infografía limpia con portada, 3 palabras clave, valoración en estrellas coherente con mi texto y un código QR comprobado que abre la recomendación.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Pegar un código QR sin probar si el enlace abre el archivo y sin poner ni el título del libro.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si el QR no funciona o no tiene título, nadie podrá acceder a tu trabajo en el boletín."
+            },
+            {
+              "id": "d",
+              "text": "Poner solo cinco estrellas en una hoja en blanco sin explicación ni texto.",
+              "isCorrect": false,
+              "wrongHintBrief": "Unas estrellas sueltas no explican nada ni reflejan el trabajo escrito."
+            }
+          ],
+          "positiveFeedback": "¡Publicación lista para el boletín! Limpia, coherente con tu texto, atractiva para otras clases y con el código QR verificado.",
+          "missionConnection": "Comprobar que el boletín queda publicado y accesible evita el riesgo de cierre apresurado de la Sesión 10.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-6-c2-s1",
+              "stepTitle": "Paso 1 · Comprobar coherencia y accesibilidad",
+              "question": "Antes de colgar tu producto en el boletín del aula con QR, ¿qué dos cosas debes verificar sí o sí?",
+              "clue": "Piensa en la persona que pasará por el pasillo y escaneará tu QR.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Que sea claro y coherente con mi reseña escrita y que el código QR funcione correctamente.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así tu recomendación llega de verdad a otras clases y familias."
+                },
+                {
+                  "id": "b",
+                  "text": "Que tenga muchísimas pegatinas aunque tape las letras.",
+                  "isRightDirection": false,
+                  "feedback": "Recargar el diseño dificulta la lectura y resta claridad."
+                }
+              ]
+            },
+            {
+              "id": "st45-6-c2-s2",
+              "stepTitle": "Paso 2 · Elegir el producto multimodal cuidado",
+              "question": "¿Qué opción combina diseño claro, coherencia con el texto y QR comprobado?",
+              "clue": "Revisa la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "El podcast o infografía limpia con portada, palabras clave, valoración coherente y QR comprobado.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "Un código QR sin probar y sin título.",
+                  "isRightDirection": false,
+                  "feedback": "Sin título ni comprobación nadie sabrá de qué trata ni podrá abrirlo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-6-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Coherencia multimodal",
+            "prompt": "Si en tu reseña escrita valoras un libro con 4 estrellas sobre 5 y destacas su misterio, ¿qué debe aparecer en tu videorreseña o infografía con QR?",
+            "options": [
+              {
+                "id": "a",
+                "text": "La misma valoración (4/5), el título claro y las mismas razones principales sobre su misterio, en formato visual o sonoro atractivo.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Una nota distinta (1/5) para sorprender al público.",
+                "isCorrect": false,
+                "wrongHintBrief": "Contradecir tu propio texto rompe la coherencia del producto."
+              },
+              {
+                "id": "c",
+                "text": "Una foto sin relación con el libro y sin mencionar de qué va.",
+                "isCorrect": false,
+                "wrongHintBrief": "La imagen y el mensaje deben reforzar siempre tu recomendación."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Texto y soporte multimodal hablan siempre con la misma voz.",
+            "socraticMiniHint": "Elige la opción que mantiene coherencia total entre la reseña escrita y el soporte QR."
+          }
+        },
+        {
+          "id": "st45-6-c3",
+          "conceptTag": "honestidad-respeto-gustos-gala",
+          "conceptLabel": "Practicar la honestidad valorativa y el respeto por los gustos ajenos",
+          "type": "decision",
+          "typeLabel": "Pausa emocional · Gala",
+          "criterionId": "3.1-ora",
+          "oaId": "OA6",
+          "saberBasico": "B · Presentación oral con registro formal periodístico y prosodia",
+          "prompt": "En la Gala de Recomendaciones, un compañero recomienda con entusiasmo un cómic que a ti personalmente no te atrae demasiado. ¿Cuál es la reacción que refleja nuestra Pausa Emocional?",
+          "contextCard": {
+            "badge": "Pausa emocional · SA5",
+            "title": "Honestidad y respeto por los gustos ajenos",
+            "body": "Compartir lo que nos apasiona nos expone ante la clase. Escuchar con respeto las recomendaciones de los demás enriquece la diversidad lectora y cuida la convivencia."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Resoplar y decir en voz alta «¡qué aburrido, yo eso no lo leo ni loco!».",
+              "isCorrect": false,
+              "wrongHintBrief": "Falta al respeto al gusto y al esfuerzo de tu compañero."
+            },
+            {
+              "id": "b",
+              "text": "Escuchar con atención su defensa, valorar cómo ha argumentado con razones y, si comentas algo, decir con respeto: «Aunque suelo preferir libros de deporte, has explicado muy bien por qué ese cómic puede gustar».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Mentir exagerando que es tu cómic favorito de toda la vida aunque no sea verdad.",
+              "isCorrect": false,
+              "wrongHintBrief": "No hace falta fingir ni exagerar: se puede ser honesto y respetuoso a la vez."
+            },
+            {
+              "id": "d",
+              "text": "Hablar con tu pareja de mesa mientras él presenta para que termine rápido.",
+              "isCorrect": false,
+              "wrongHintBrief": "No escuchar en la Gala rompe la cortesía y el respeto del aula."
+            }
+          ],
+          "positiveFeedback": "¡Respeto y honestidad ejemplares! Puedes tener gustos distintos y, al mismo tiempo, reconocer un buen trabajo de argumentación.",
+          "missionConnection": "¡Estación 6 superada! Ya tienes desbloqueado el Simulador del Boletín de Recomendaciones QR.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st45-6-c3-s1",
+              "stepTitle": "Paso 1 · Distinguir tener gustos distintos de faltar al respeto",
+              "question": "Si no compartes el gusto de un compañero por un cómic, ¿puedes ser honesto sin herirle?",
+              "clue": "Recuerda: valoramos el esfuerzo y las razones aunque prefiramos otro género.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Sí, escuchando con atención y reconociendo sus buenas razones aunque yo prefiera otro género.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso une honestidad y respeto."
+                },
+                {
+                  "id": "b",
+                  "text": "No, o digo que es aburrido o tengo que mentir.",
+                  "isRightDirection": false,
+                  "feedback": "Existe un punto medio respetuoso y sincero."
+                }
+              ]
+            },
+            {
+              "id": "st45-6-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la actitud de la Gala",
+              "question": "¿Cuál de las opciones muestra escucha, honestidad y respeto hacia el compañero?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Escuchar con atención y reconocer que explicó muy bien sus razones aunque yo prefiera otro género.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "Hablar con tu pareja de mesa mientras presenta.",
+                  "isRightDirection": false,
+                  "feedback": "En la Gala escuchamos todas las recomendaciones con respeto."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st45-6-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Honestidad valorativa",
+            "prompt": "¿Cuál de estas actitudes refleja la honestidad periodística al puntuar un libro en el boletín del aula?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Poner una nota sincera (por ejemplo 4/5) explicando con razones tanto lo que más me gustó como un pequeño detalle mejorable.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Poner siempre 10/10 a todo sin leerlo siquiera para acabar antes.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso no es honesto y hace que los lectores dejen de fiarse del boletín."
+              },
+              {
+                "id": "c",
+                "text": "Burlarme del autor para hacer reír a la clase.",
+                "isCorrect": false,
+                "wrongHintBrief": "La crítica respetuosa valora la obra con argumentos, nunca con burlas."
+              }
+            ],
+            "positiveFeedback": "¡Fantástico! La honestidad razonada es el sello de los grandes críticos.",
+            "socraticMiniHint": "Busca la opción que combina sinceridad y razones claras."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 6",
+        "prompt": "¡Enhorabuena! Has superado las 6 estaciones de la Redacción. Ya puedes entrar al Simulador de Reseña, Crónica y Boletín QR."
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Redacción del Boletín de Recomendaciones QR",
+    "subtitle": "Construye tu reseña cultural o crónica deportiva y prepara su publicación multimodal",
+    "intro": "Elige tu canal multimodal (DUA) y el tema que vas a recomendar (un libro, una película o un partido escolar). Toma las 5 decisiones clave alineadas con la rúbrica de la SA5 y observa en directo cómo queda tu pieza para el Boletín QR antes de cerrar en la Sesión 10.",
+    "formats": [
+      {
+        "id": "boletin-ilustrado",
+        "title": "Boletín Impreso + QR (Infografía)",
+        "subtitle": "Reseña o crónica maquetada con ficha técnica, valoración y QR para el pasillo",
+        "icon": "Newspaper",
+        "strengths": "Ideal para el panel-boletín del aula: combina lectura clara por bloques, valoración visual y enlace QR."
+      },
+      {
+        "id": "podcast-critica",
+        "title": "Podcast de Recomendaciones (Audio DUA)",
+        "subtitle": "Píldora sonora de radio escolar con tono formal periodístico enlazada por QR",
+        "icon": "Mic",
+        "strengths": "Opción DUA excelente si te expresas mejor hablando: transmite tu entusiasmo con prosodia y pausas claras."
+      },
+      {
+        "id": "videorresena-qr",
+        "title": "Videorreseña / Videocrónica con QR",
+        "subtitle": "Presentación breve en vídeo con portada, palabras clave y cierre periodístico",
+        "icon": "Video",
+        "strengths": "Ideal para compartir con familias y otras clases mediante el código QR del boletín digital."
+      }
+    ],
+    "topics": [
+      {
+        "id": "libro-aventuras",
+        "title": "Reseña de libro: «El misterio del faro de los vientos»",
+        "globalHook": "Fomento lector y recomendaciones entre iguales",
+        "personalHook": "La biblioteca del aula y lecturas de 4.º",
+        "badge": "Reseña literaria · Biblioteca",
+        "emoji": "📚"
+      },
+      {
+        "id": "peli-animacion",
+        "title": "Reseña de película: «Robot en el patio»",
+        "globalHook": "Cine familiar, empatía y tecnología",
+        "personalHook": "Una recomendación para ver en casa en familia",
+        "badge": "Reseña de cine · Cultura",
+        "emoji": "🎬"
+      },
+      {
+        "id": "partido-torneo",
+        "title": "Crónica deportiva: Final de baloncesto 4.º A vs. 4.º B",
+        "globalHook": "Deportividad y juego en equipo",
+        "personalHook": "El torneo escolar de primavera en nuestra pista",
+        "badge": "Crónica deportiva · Deporte",
+        "emoji": "🏀"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim45-1",
+        "order": 1,
+        "title": "1 · Resumen frente a valoración (Separar hecho y opinión)",
+        "instruction": "Decide cómo presentarás los hechos del libro, película o partido sin mezclar todavía tus opiniones ni destripar el final.",
+        "rubricDimensionId": "rub-res",
+        "criterionId": "7.2-res",
+        "tip": "Recuerda la Ficha 2 (dos colores): primero cuenta objetivamente qué ocurre; después, en otro bloque, emite tu juicio.",
+        "options": [
+          {
+            "id": "s45-1-a",
+            "label": "Mezclar todo en una sola frase opinando sin contar qué pasa.",
+            "previewText": "Esto me ha parecido súper guay y es lo mejor del mundo, además pasan cosas geniales que os van a flipar un montón.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): mezclas lo que pasa con lo que opinas y el lector no sabe de qué trata realmente."
+          },
+          {
+            "id": "s45-1-b",
+            "label": "Intentar resumir el hecho, pero colar valoraciones y algún detalle del final en medio.",
+            "previewText": "Trata de una historia muy chula que empieza en el colegio y al final se resuelve genial, aunque una parte es un poco lenta.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): intentas separar resumen y valoración, pero todavía se confunden ambos planos."
+          },
+          {
+            "id": "s45-1-c",
+            "label": "Integrar un resumen objetivo claro (sin spoilers) y reservar aparte el juicio personal para que el lector distinga siempre qué es hecho y qué es opinión.",
+            "previewText": "[Hechos verificables · Sin spoilers]: Situamos los datos clave (6W) y los momentos principales con claridad objetiva, dejando la valoración razonada en un bloque diferenciado para que el lector sepa siempre qué ocurrió y cuál es nuestro criterio.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): integras hecho y valoración con equilibrio ejemplar; el lector distingue siempre qué es cada cosa."
+          },
+          {
+            "id": "s45-1-d",
+            "label": "Resumir brevemente lo que sucede y dejar la valoración personal para el siguiente bloque.",
+            "previewText": "[Resumen objetivo]: Presento brevemente a los protagonistas y la situación principal sin incluir todavía mi nota ni mis opiniones.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): distingues bien resumen y valoración; enlazar ambos bloques con datos 6W más concretos te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim45-2",
+        "order": 2,
+        "title": "2 · Estructura del género (Ficha/Inicio – Resumen – Valoración)",
+        "instruction": "Organiza tu reseña o crónica siguiendo el esquema modelado en las Fichas 4 y 6 (6W + opinión).",
+        "rubricDimensionId": "rub-est",
+        "criterionId": "5.1-est",
+        "tip": "Comprueba los tres bloques del cartel de aula: 1) Ficha técnica o Inicio 6W, 2) Resumen breve, 3) Valoración final.",
+        "options": [
+          {
+            "id": "s45-2-a",
+            "label": "Escribir un párrafo suelto sin ficha técnica, sin inicio informativo ni cierre.",
+            "previewText": "Pues a mí me gustó mucho y os lo recomiendo. Fin.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no sigue la estructura de la reseña ni de la crónica."
+          },
+          {
+            "id": "s45-2-b",
+            "label": "Poner el título y la valoración, pero olvidar la ficha completa o el resumen central.",
+            "previewText": "Título de la obra. Me ha gustado bastante y se la recomiendo a mis amigos de clase.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): estructura incompleta; faltan datos de ficha/inicio y el bloque de resumen."
+          },
+          {
+            "id": "s45-2-c",
+            "label": "Encadenar con fluidez periodística los tres bloques completos: Titular + Ficha/Inicio (6W) → Resumen claro → Valoración fundamentada y público recomendado.",
+            "previewText": "1) TITULAR Y FICHA / INICIO (6W): Datos exactos de autoría, lugar, fecha y contexto. · 2) RESUMEN: Planteamiento o momentos clave bien ordenados. · 3) VALORACIÓN Y CIERRE: Juicio honesto con razones y recomendación dirigida al público del boletín.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): estructura clara, completa y bien encadenada, propia del género periodístico."
+          },
+          {
+            "id": "s45-2-d",
+            "label": "Incluir los tres bloques en orden: ficha/inicio, resumen y valoración.",
+            "previewText": "Ficha básica inicial, párrafo de resumen del contenido y párrafo final con mi opinión.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): respetas ficha/inicio – resumen – valoración; añadir titular atractivo y transiciones limpias te eleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim45-3",
+        "order": 3,
+        "title": "3 · Conectores causales y adjetivación valorativa precisa",
+        "instruction": "Redacta el corazón de tu valoración (Fichas 3 y 5): elimina comodines («chulo», «guay») y fundamenta tus juicios con conectores causales y adjetivos precisos.",
+        "rubricDimensionId": "rub-len",
+        "criterionId": "9.1-adj",
+        "tip": "Recuerda: cada juicio lleva su «porque», «ya que» o «debido a», y cada adjetivo debe decir algo concreto del libro, película o partido.",
+        "options": [
+          {
+            "id": "s45-3-a",
+            "label": "Usar solo palabras comodín sin explicar ninguna razón.",
+            "previewText": "Es súper chulo, muy guay y buenísimo. A mí me encantó porque sí.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): juicios sin razones y abuso de adjetivos comodín."
+          },
+          {
+            "id": "s45-3-b",
+            "label": "Añadir un único «porque» corto y dejar todavía algún comodín suelto.",
+            "previewText": "Es una propuesta bastante chula porque entretiene y tiene cosas buenas.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): aparece algún conector suelto, pero todavía faltan adjetivos precisos y razones más ricas."
+          },
+          {
+            "id": "s45-3-c",
+            "label": "Argumentar con soltura combinando «porque», «ya que» y «debido a», y elegir adjetivos precisos que dan fuerza y matiz honesto a la valoración.",
+            "previewText": "Recomendamos esta experiencia trepidante e ingeniosa porque mantiene el interés de principio a fin, ya que combina ritmo ágil con momentos entrañables y destaca debido a la calidad de sus detalles. Incluso si prefieres otros géneros, su enfoque honesto y cercano merece una oportunidad.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): argumentas con soltura y eliges adjetivos valorativos precisos que dan enorme fuerza y credibilidad."
+          },
+          {
+            "id": "s45-3-d",
+            "label": "Fundamentar el juicio con un conector causal claro y dos adjetivos precisos.",
+            "previewText": "Lo recomiendo porque resulta entretenido e ingenioso y mantiene la atención durante todo el recorrido.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): fundamentas con conectores causales y usas adjetivos precisos; variar conectores («ya que», «debido a») te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim45-4",
+        "order": 4,
+        "title": "4 · Producción multimodal y publicación en el Boletín QR",
+        "instruction": "Prepara la pieza multimodal que acompañará a tu reseña o crónica en el Boletín del Aula con código QR (Sesiones 9–10).",
+        "rubricDimensionId": "rub-mul",
+        "criterionId": "5.1-pro",
+        "tip": "Asegúrate de que tu infografía, podcast o videorreseña sea coherente con tu texto escrito y de que el código QR funcione.",
+        "options": [
+          {
+            "id": "s45-4-a",
+            "label": "Subir una nota desordenada con comodines y sin comprobar el enlace QR.",
+            "previewText": "[Borrador sin maquetar]: «¡Muy chulo!» sin ficha técnica, sin estructura y con el código QR roto.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): producto pobre, sin coherencia con el texto y sin accesibilidad en el boletín.",
+            "imageSvgId": "review-cliche",
+            "attribution": "Alerta de Redacción: revisa comodines, coherencia y funcionamiento del código QR"
+          },
+          {
+            "id": "s45-4-b",
+            "label": "Crear un soporte básico con el título, pero poco cuidado y sin destacar las razones clave.",
+            "previewText": "[Soporte básico]: Incluye el título y el código QR, aunque falta claridad visual y conexión con los argumentos escritos.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): producto correcto pero poco cuidado; destacar los bloques y adjetivos clave lo hará mucho más atractivo.",
+            "imageSvgId": "review-cinema",
+            "attribution": "Borrador multimodal · Conviene reforzar el diseño y la conexión con el texto"
+          },
+          {
+            "id": "s45-4-c",
+            "label": "Maquetar una pieza atractiva (infografía, podcast o videorreseña) 100 % coherente con tu texto, revisada con «Críticos Amigos» y con QR verificado en el Boletín del Aula.",
+            "previewText": "[Boletín de 4.º · Publicación QR verificada]: Producto multimodal atractivo y limpio que refuerza nuestra recomendación con ficha clara, valoración honesta y código QR comprobado para familias y otras clases.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): producto multimodal atractivo, cuidado y convincente que multiplica el alcance de tu recomendación.",
+            "imageSvgId": "review-book",
+            "attribution": "Boletín de Recomendaciones 4.º · Publicación multimodal con código QR verificado (CC BY 4.0)"
+          },
+          {
+            "id": "s45-4-d",
+            "label": "Diseñar un producto multimodal claro y coherente con la recomendación escrita y enlazarlo con QR.",
+            "previewText": "[Producto publicado]: Infografía o grabación clara y coherente con la reseña escrita, lista para el boletín del aula.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): producto claro y coherente; cuidar más el gancho visual/sonoro te lleva al nivel 4.",
+            "imageSvgId": "review-sports",
+            "attribution": "Boletín escolar · Recurso multimodal con código QR (CC BY 4.0)"
+          }
+        ]
+      },
+      {
+        "id": "sim45-5",
+        "order": 5,
+        "title": "5 · Presentación oral en la Gala de Recomendaciones",
+        "instruction": "Define cómo presentarás tu recomendación ante el grupo (Sesión 9) cuidando el registro formal periodístico, la prosodia y el respeto por los gustos ajenos.",
+        "rubricDimensionId": "rub-ora",
+        "criterionId": "3.1-ora",
+        "tip": "Recuerda el riesgo de la Sesión 9: evita el tono coloquial improvisado y habla como periodista cultural o deportivo con claridad y respeto.",
+        "options": [
+          {
+            "id": "s45-5-a",
+            "label": "Improvisar en tono coloquial («bueno pues nada...») sin haber ensayado ni mirar al público.",
+            "previewText": "[Registro coloquial]: «Bueno, pues nada, yo traigo esto que está muy guay y ya está.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): registro coloquial y falta de preparación oral."
+          },
+          {
+            "id": "s45-5-b",
+            "label": "Leer el papel con tono plano y mezclar algunas expresiones informales.",
+            "previewText": "[Prosodia plana]: Leo el texto casi sin pausas ni contacto visual, alternando frases formales con muletillas.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): registro irregular y prosodia plana que restan atractivo a tu recomendación."
+          },
+          {
+            "id": "s45-5-c",
+            "label": "Exponer con soltura periodística, saludo formal, voz expresiva, contacto visual y cierre invitando a escanear el QR respetando todos los gustos.",
+            "previewText": "[Gala de Recomendaciones · Soltura periodística]: «Buenos días. Desde la redacción de 4.º compartimos hoy una recomendación razonada y honesta. Os invitamos a escanear nuestro código QR en el boletín para descubrir todos los detalles. Muchas gracias por vuestra atención.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): expones con soltura periodística, registro impecable y expresividad que captan y convencen a toda la audiencia."
+          },
+          {
+            "id": "s45-5-d",
+            "label": "Presentar la recomendación con registro formal, volumen claro y prosodia adecuada.",
+            "previewText": "[Presentación formal]: Saludo al aula, expongo brevemente mi recomendación con claridad y agradezco la escucha al terminar.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): presentas con registro formal y prosodia adecuada; ganar soltura y contacto visual expresivo te lleva al nivel 4."
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · Cierre del Boletín QR",
+      "dianaPrompt": "Valora con sinceridad tu avance como periodista de opinión (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        {
+          "id": "hecho-valoracion",
+          "label": "Separar resumen de hechos y valoración"
+        },
+        {
+          "id": "estructura-6w",
+          "label": "Aplicar 6W y ficha–resumen–valoración"
+        },
+        {
+          "id": "conectores-adjetivos",
+          "label": "Usar conectores causales y adjetivos precisos"
+        },
+        {
+          "id": "gala-multimodal",
+          "label": "Crear producto QR y exponer con registro formal"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida (Sesión 10): ¿qué has aprendido sobre recomendar con criterio antes de pasar a la SA6 (crear con belleza)?",
+      "exitTicketChoices": [
+        "Que «me gusta» no basta: separar resumen y valoración y dar razones con «porque» hace que nos hagan caso de verdad.",
+        "Que cambiar palabras comodín («chulo», «guay») por adjetivos precisos («trepidante», «entrañable») da fuerza a lo que escribo.",
+        "Que planificar primero con 6W y revisar con «Críticos Amigos» mejora muchísimo el texto antes de publicarlo con QR.",
+        "Que elegir las palabras con cuidado y sensibilidad me prepara ya para disfrutar creando con belleza en la próxima SA6."
+      ]
+    }
+  }
+}

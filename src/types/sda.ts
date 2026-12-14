@@ -162,7 +162,11 @@ export type IllustrationSvgId =
   | 'debate-homework'
   | 'debate-playground'
   | 'debate-club'
-  | 'debate-shouting';
+  | 'debate-shouting'
+  | 'review-book'
+  | 'review-cinema'
+  | 'review-sports'
+  | 'review-cliche';
 
 export interface SimulatorDecisionOption {
   id: string;
