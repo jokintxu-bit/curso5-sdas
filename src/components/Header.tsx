@@ -12,12 +12,15 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { SdaDefinition, StudentSdaProgress } from '@/types/sda';
+import { formatCourseLabel, formatShortGrade } from '@/lib/course';
 
 interface HeaderProps {
   sda: SdaDefinition | null;
   progress: StudentSdaProgress | null;
   activeView: 'catalog' | 'home' | 'station' | 'simulator' | 'teacher';
   easyRead: boolean;
+  classroomMode?: boolean;
+  activeCourse?: string | null;
   onToggleEasyRead: () => void;
   onOpenGlossary: () => void;
   onGoCatalog: () => void;
@@ -30,6 +33,8 @@ export function Header({
   progress,
   activeView,
   easyRead,
+  classroomMode = false,
+  activeCourse = null,
   onToggleEasyRead,
   onOpenGlossary,
   onGoCatalog,
@@ -59,7 +64,11 @@ export function Header({
           <div>
             <div className="flex items-center gap-2">
               <span className="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200">
-                {isCatalog ? 'Plataforma EdTech · LOMLOE' : `${sda.code} · 5.º Primaria`}
+                {isCatalog
+                  ? activeCourse
+                    ? `Plataforma EdTech · ${formatCourseLabel(activeCourse)}`
+                    : 'Plataforma EdTech · LOMLOE'
+                  : `${sda.code} · ${formatShortGrade(sda.grade)}`}
               </span>
               <span className="hidden md:inline-flex items-center gap-1 text-[11px] font-medium text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
                 <ShieldCheck className="w-3 h-3" />
@@ -74,8 +83,8 @@ export function Header({
 
         {/* Controles y progreso */}
         <div className="flex items-center gap-2 flex-wrap">
-          {/* Botón volver al Selector Multi-SdA */}
-          {!isCatalog && (
+          {/* Botón volver al Selector Multi-SdA (oculto en modo aula de Google Classroom) */}
+          {!isCatalog && !classroomMode && (
             <button
               type="button"
               onClick={onGoCatalog}

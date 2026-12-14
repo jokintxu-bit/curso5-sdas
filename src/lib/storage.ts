@@ -4,6 +4,7 @@ import {
   SdaDefinition,
   StudentSdaProgress,
 } from '@/types/sda';
+import { extractCourseCode } from '@/lib/course';
 
 /**
  * Adaptador de persistencia preparado para migrar a Firebase Firestore en Fase 2.
@@ -17,7 +18,7 @@ export interface ProgressRepository {
 
 const STORAGE_PREFIX = 'edtech_lomloe_sda_progress_v1_';
 
-export function createEmptyProgress(sdaId: string, alias = 'Estudiante 5.º'): StudentSdaProgress {
+export function createEmptyProgress(sdaId: string, alias = 'Estudiante'): StudentSdaProgress {
   const now = new Date().toISOString();
   return {
     sdaId,
@@ -178,7 +179,7 @@ export function createDemoStudentProgress(sda: SdaDefinition): StudentSdaProgres
 
   sda.stations.forEach((station, stIdx) => {
     station.challenges.forEach((ch, chIdx) => {
-      // Simular un perfil realista de 5.º de Primaria:
+      // Simular un perfil realista de Educación Primaria:
       // - Estaciones 1, 2 y 6 muy sólidas
       // - Estación 3 (conectores) y Estación 4 (registro) con andamiaje socrático
       // - Un reto en Estación 3 requiere intervención en el aula
@@ -255,9 +256,14 @@ export function createDemoStudentProgress(sda: SdaDefinition): StudentSdaProgres
     dianaRatings[ax.id] = idx === 2 ? 3 : 4;
   });
 
+  const courseCode = extractCourseCode(sda.grade);
+  const demoAlias = courseCode
+    ? `Lucía M. (Ejemplo ${courseCode}.º)`
+    : 'Lucía M. (Ejemplo)';
+
   return {
     sdaId: sda.id,
-    studentAlias: 'Lucía M. (Ejemplo 5.º B)',
+    studentAlias: demoAlias,
     startedAt: now,
     updatedAt: now,
     unlockedStationIndex: sda.stations.length,

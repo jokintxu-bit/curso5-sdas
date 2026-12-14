@@ -13,6 +13,7 @@ import {
   progressRepository,
 } from '@/lib/storage';
 import { getSdaById } from '@/lib/sda-registry';
+import { normalizeCourseParam } from '@/lib/course';
 import { Header } from './Header';
 import { GlossaryModal } from './GlossaryModal';
 import { SdaCatalogView } from './SdaCatalogView';
@@ -29,6 +30,8 @@ type AppView = 'catalog' | 'home' | 'station' | 'simulator' | 'teacher';
 
 export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
   const [selectedSdaId, setSelectedSdaId] = useState<string | null>(null);
+  const [selectedCourse, setSelectedCourse] = useState<string>('all');
+  const [classroomMode, setClassroomMode] = useState<boolean>(false);
   const [progressBySda, setProgressBySda] = useState<Record<string, StudentSdaProgress>>({});
   const [hydrated, setHydrated] = useState(false);
   const [activeView, setActiveView] = useState<AppView>('catalog');
@@ -36,7 +39,8 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
   const [easyRead, setEasyRead] = useState(false);
   const [glossaryOpen, setGlossaryOpen] = useState(false);
 
-  // Hidrata progreso de todas las SdA activas y respeta el enlace directo /?sda=<id>
+  // Hidrata progreso de todas las SdA activas y respeta enlaces de Classroom:
+  // /?curso=4, /?curso=5, /?sda=<id> y /?sda=<id>&modo=aula
   useEffect(() => {
     const map: Record<string, StudentSdaProgress> = {};
     for (const entry of catalogEntries) {
@@ -48,6 +52,12 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
 
     const params = new URLSearchParams(window.location.search);
     const sdaParam = params.get('sda');
+    const courseParam = normalizeCourseParam(params.get('curso'));
+    const modoAula = params.get('modo')?.trim().toLowerCase() === 'aula';
+
+    setSelectedCourse(courseParam ?? 'all');
+    setClassroomMode(modoAula);
+
     if (sdaParam && getSdaById(sdaParam)) {
       setSelectedSdaId(sdaParam);
       setActiveView('home');
@@ -59,10 +69,29 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
     setHydrated(true);
   }, [catalogEntries]);
 
-  function syncUrl(sdaId: string | null) {
+  function syncUrl(options: {
+    sdaId: string | null;
+    course: string;
+    modoAula: boolean;
+  }) {
     if (typeof window === 'undefined') return;
-    const url = sdaId ? `/?sda=${encodeURIComponent(sdaId)}` : '/';
-    window.history.replaceState(null, '', url);
+    const params = new URLSearchParams();
+    if (options.sdaId) {
+      params.set('sda', options.sdaId);
+    }
+    if (options.course && options.course !== 'all') {
+      params.set('curso', options.course);
+    }
+    if (options.modoAula) {
+      params.set('modo', 'aula');
+    }
+    const qs = params.toString();
+    window.history.replaceState(null, '', qs ? `/?${qs}` : '/');
+  }
+
+  function handleSelectCourse(course: string) {
+    setSelectedCourse(course);
+    syncUrl({ sdaId: selectedSdaId, course, modoAula: classroomMode });
   }
 
   function handleSelectSda(sdaId: string) {
@@ -75,15 +104,16 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
     }));
     setActiveStationId(null);
     setActiveView('home');
-    syncUrl(sdaId);
+    syncUrl({ sdaId, course: selectedCourse, modoAula: classroomMode });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   function handleGoCatalog() {
+    if (classroomMode) return;
     setSelectedSdaId(null);
     setActiveStationId(null);
     setActiveView('catalog');
-    syncUrl(null);
+    syncUrl({ sdaId: null, course: selectedCourse, modoAula: false });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -180,6 +210,8 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
         progress={activeProgress}
         activeView={activeView}
         easyRead={easyRead}
+        classroomMode={classroomMode}
+        activeCourse={selectedCourse !== 'all' ? selectedCourse : null}
         onToggleEasyRead={() => setEasyRead((v) => !v)}
         onOpenGlossary={() => setGlossaryOpen(true)}
         onGoCatalog={handleGoCatalog}
@@ -199,6 +231,8 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
           <SdaCatalogView
             entries={catalogEntries}
             progressBySda={progressBySda}
+            selectedCourse={selectedCourse}
+            onSelectCourse={handleSelectCourse}
             onSelectSda={handleSelectSda}
           />
         ) : activeView === 'home' ? (

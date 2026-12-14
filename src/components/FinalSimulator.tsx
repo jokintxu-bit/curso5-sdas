@@ -13,6 +13,7 @@ import {
   Target,
 } from 'lucide-react';
 import { SdaDefinition, SimulatorResultRecord } from '@/types/sda';
+import { formatShortGrade } from '@/lib/course';
 import { DynamicIcon } from './Icons';
 import { FreeBankIllustration } from './FreeBankIllustration';
 
@@ -563,7 +564,7 @@ export function FinalSimulator({
                     {selectedTopic.title}
                   </h4>
                   <p className="text-xs opacity-75">
-                    Por {studentAlias || 'Estudiante 5.º'} · 5.º de Primaria · {selectedTopic.badge}
+                    Por {studentAlias || 'Estudiante'} · {formatShortGrade(sda.grade)} · {selectedTopic.badge}
                   </p>
                 </div>
               </div>

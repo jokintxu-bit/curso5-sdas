@@ -11,6 +11,7 @@ import {
   Compass,
   FileJson,
   Filter,
+  GraduationCap,
   Layers,
   Link2,
   Search,
@@ -18,11 +19,18 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { SdaCatalogEntry, StudentSdaProgress } from '@/types/sda';
+import {
+  DEFAULT_CLASSROOM_COURSES,
+  extractCourseCode,
+  formatCourseLabel,
+} from '@/lib/course';
 import { DynamicIcon } from './Icons';
 
 interface SdaCatalogViewProps {
   entries: SdaCatalogEntry[];
   progressBySda: Record<string, StudentSdaProgress>;
+  selectedCourse: string;
+  onSelectCourse: (course: string) => void;
   onSelectSda: (sdaId: string) => void;
 }
 
@@ -71,19 +79,33 @@ const ACCENT_STYLES: Record<
 export function SdaCatalogView({
   entries,
   progressBySda,
+  selectedCourse,
+  onSelectCourse,
   onSelectSda,
 }: SdaCatalogViewProps) {
-  const [selectedGrade, setSelectedGrade] = useState<string>('all');
   const [selectedTrimester, setSelectedTrimester] = useState<string>('all');
   const [selectedSubject, setSelectedSubject] = useState<string>('all');
   const [query, setQuery] = useState('');
-  const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [copiedKey, setCopiedKey] = useState<string | null>(null);
   const [showHowToAdd, setShowHowToAdd] = useState(false);
 
-  const grades = useMemo(
-    () => Array.from(new Set(entries.map((e) => e.grade))),
-    [entries]
-  );
+  const courseOptions = useMemo(() => {
+    const set = new Set<string>(DEFAULT_CLASSROOM_COURSES);
+    for (const entry of entries) {
+      const code = extractCourseCode(entry.grade);
+      if (code) set.add(code);
+    }
+    if (selectedCourse !== 'all') {
+      set.add(selectedCourse);
+    }
+    return Array.from(set).sort((a, b) => {
+      const na = Number(a);
+      const nb = Number(b);
+      if (!Number.isNaN(na) && !Number.isNaN(nb)) return na - nb;
+      return a.localeCompare(b, 'es');
+    });
+  }, [entries, selectedCourse]);
+
   const trimesters = useMemo(
     () => Array.from(new Set(entries.map((e) => e.trimester.split('·')[0].trim()))),
     [entries]
@@ -96,7 +118,10 @@ export function SdaCatalogView({
   const filteredEntries = useMemo(() => {
     const q = query.trim().toLowerCase();
     return entries.filter((entry) => {
-      if (selectedGrade !== 'all' && entry.grade !== selectedGrade) return false;
+      if (selectedCourse !== 'all') {
+        const entryCourse = extractCourseCode(entry.grade);
+        if (entryCourse !== selectedCourse) return false;
+      }
       if (
         selectedTrimester !== 'all' &&
         !entry.trimester.startsWith(selectedTrimester)
@@ -105,23 +130,53 @@ export function SdaCatalogView({
       }
       if (selectedSubject !== 'all' && entry.subject !== selectedSubject) return false;
       if (q) {
-        const hay = `${entry.code} ${entry.title} ${entry.subtitle} ${entry.thread} ${entry.subject}`.toLowerCase();
+        const hay = `${entry.code} ${entry.title} ${entry.subtitle} ${entry.thread} ${entry.subject} ${entry.grade}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
-  }, [entries, selectedGrade, selectedTrimester, selectedSubject, query]);
+  }, [entries, selectedCourse, selectedTrimester, selectedSubject, query]);
 
-  const availableCount = entries.filter((e) => e.status === 'available').length;
+  const courseEntries = useMemo(() => {
+    if (selectedCourse === 'all') return entries;
+    return entries.filter((entry) => extractCourseCode(entry.grade) === selectedCourse);
+  }, [entries, selectedCourse]);
 
-  function handleCopyDirectLink(sdaId: string) {
+  const availableCount = courseEntries.filter((e) => e.status === 'available').length;
+  const upcomingCount = courseEntries.length - availableCount;
+
+  function copyLinkToClipboard(relativePath: string, key: string) {
     if (typeof window === 'undefined') return;
-    const url = `${window.location.origin}/?sda=${encodeURIComponent(sdaId)}`;
+    const url = `${window.location.origin}${relativePath}`;
     if (navigator.clipboard?.writeText) {
       navigator.clipboard.writeText(url).catch(() => {});
+    } else {
+      try {
+        const textarea = document.createElement('textarea');
+        textarea.value = url;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textarea);
+      } catch {
+        // Ignore clipboard fallback errors
+      }
     }
-    setCopiedId(sdaId);
-    window.setTimeout(() => setCopiedId((prev) => (prev === sdaId ? null : prev)), 2200);
+    setCopiedKey(key);
+    window.setTimeout(() => setCopiedKey((prev) => (prev === key ? null : prev)), 2200);
+  }
+
+  function handleCopyCourseLink(courseCode: string) {
+    copyLinkToClipboard(`/?curso=${encodeURIComponent(courseCode)}`, `course:${courseCode}`);
+  }
+
+  function handleCopyClassroomSdaLink(sdaId: string) {
+    copyLinkToClipboard(
+      `/?sda=${encodeURIComponent(sdaId)}&modo=aula`,
+      `sda:${sdaId}`
+    );
   }
 
   return (
@@ -134,7 +189,9 @@ export function SdaCatalogView({
             <div className="flex flex-wrap items-center gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-950 text-xs font-extrabold uppercase tracking-wider">
                 <Layers className="w-3.5 h-3.5 text-amber-700" />
-                Plataforma Modular LOMLOE
+                {selectedCourse !== 'all'
+                  ? `Catálogo · ${formatCourseLabel(selectedCourse)}`
+                  : 'Plataforma Modular LOMLOE'}
               </span>
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold">
                 <ShieldCheck className="w-3.5 h-3.5" />
@@ -147,14 +204,16 @@ export function SdaCatalogView({
             </h2>
             <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
               Elige la Situación de Aprendizaje que vais a trabajar hoy en clase. Cada aventura
-              guarda su progreso por separado y permite compartir un enlace directo con tu alumnado
-              para entrar sin distracciones.
+              guarda su progreso por separado y permite compartir enlaces por curso o en modo aula
+              para Google Classroom sin distracciones.
             </p>
           </div>
 
           <div className="rounded-2xl bg-white/95 border border-amber-200 p-4 sm:p-5 shadow-sm min-w-[230px] space-y-2">
             <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
-              Estado del catálogo
+              {selectedCourse !== 'all'
+                ? `Estado · ${formatCourseLabel(selectedCourse)}`
+                : 'Estado del catálogo'}
             </p>
             <div className="flex items-baseline gap-2">
               <span className="font-display font-extrabold text-3xl text-amber-700">
@@ -165,7 +224,7 @@ export function SdaCatalogView({
               </span>
             </div>
             <p className="text-xs text-slate-500">
-              +{entries.length - availableCount} planificadas en el hilo conductor del curso
+              +{upcomingCount} planificadas en el hilo conductor del curso
             </p>
           </div>
         </div>
@@ -198,14 +257,14 @@ export function SdaCatalogView({
 
             <select
               aria-label="Filtrar por curso"
-              value={selectedGrade}
-              onChange={(e) => setSelectedGrade(e.target.value)}
+              value={selectedCourse}
+              onChange={(e) => onSelectCourse(e.target.value)}
               className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-bold text-slate-700 focus:border-amber-500 focus:outline-none"
             >
               <option value="all">Todos los cursos</option>
-              {grades.map((g) => (
-                <option key={g} value={g}>
-                  {g}
+              {courseOptions.map((courseCode) => (
+                <option key={courseCode} value={courseCode}>
+                  {formatCourseLabel(courseCode)}
                 </option>
               ))}
             </select>
@@ -239,6 +298,50 @@ export function SdaCatalogView({
             </select>
           </div>
         </div>
+
+        {/* Enlaces rápidos por curso para Google Classroom */}
+        <div className="pt-3 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+          <div className="flex items-center gap-2 text-xs text-slate-600">
+            <GraduationCap className="w-4 h-4 text-emerald-700 shrink-0" />
+            <span>
+              <strong className="text-slate-800">Enlaces por curso para Google Classroom:</strong>{' '}
+              abren el catálogo filtrado al grupo correspondiente.
+            </span>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            {courseOptions.map((courseCode) => {
+              const key = `course:${courseCode}`;
+              const isCopied = copiedKey === key;
+              return (
+                <button
+                  key={courseCode}
+                  type="button"
+                  onClick={() => handleCopyCourseLink(courseCode)}
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border transition-colors ${
+                    isCopied
+                      ? 'bg-emerald-50 text-emerald-800 border-emerald-300'
+                      : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-amber-50 hover:text-amber-900 hover:border-amber-300'
+                  }`}
+                  title={`Copiar enlace de Google Classroom para ${formatCourseLabel(courseCode)} (/?curso=${courseCode})`}
+                >
+                  {isCopied ? (
+                    <>
+                      <Check className="w-3.5 h-3.5 text-emerald-600" />
+                      <span>Copiado (/?curso={courseCode})</span>
+                    </>
+                  ) : (
+                    <>
+                      <Link2 className="w-3.5 h-3.5" />
+                      <span>
+                        {formatCourseLabel(courseCode)} (/?curso={courseCode})
+                      </span>
+                    </>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        </div>
       </section>
 
       {/* TARJETAS DE SITUACIONES DE APRENDIZAJE */}
@@ -247,14 +350,14 @@ export function SdaCatalogView({
           <h3 id="catalog-grid-title" className="font-display font-extrabold text-xl text-slate-900">
             Situaciones de Aprendizaje ({filteredEntries.length})
           </h3>
-          {(selectedGrade !== 'all' ||
+          {(selectedCourse !== 'all' ||
             selectedTrimester !== 'all' ||
             selectedSubject !== 'all' ||
             query.trim() !== '') && (
             <button
               type="button"
               onClick={() => {
-                setSelectedGrade('all');
+                onSelectCourse('all');
                 setSelectedTrimester('all');
                 setSelectedSubject('all');
                 setQuery('');
@@ -267,8 +370,24 @@ export function SdaCatalogView({
         </div>
 
         {filteredEntries.length === 0 ? (
-          <div className="rounded-2xl bg-white border border-slate-200 p-8 text-center text-sm text-slate-600">
-            No se encontró ninguna Situación de Aprendizaje con los filtros actuales.
+          <div className="rounded-2xl bg-white border border-slate-200 p-8 text-center space-y-3">
+            <p className="text-sm font-semibold text-slate-700">
+              {selectedCourse !== 'all'
+                ? `No hay Situaciones de Aprendizaje disponibles todavía para ${formatCourseLabel(selectedCourse)} con los filtros actuales.`
+                : 'No se encontró ninguna Situación de Aprendizaje con los filtros actuales.'}
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                onSelectCourse('all');
+                setSelectedTrimester('all');
+                setSelectedSubject('all');
+                setQuery('');
+              }}
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 text-xs font-bold transition-colors"
+            >
+              Ver todas las Situaciones de Aprendizaje
+            </button>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -392,21 +511,27 @@ export function SdaCatalogView({
                         </button>
                         <button
                           type="button"
-                          onClick={() => handleCopyDirectLink(entry.id)}
-                          className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold text-slate-600 bg-slate-100 hover:bg-amber-50 hover:text-amber-900 transition-colors"
-                          title="Copiar enlace directo para compartir en Classroom, Moodle o código QR"
+                          onClick={() => handleCopyClassroomSdaLink(entry.id)}
+                          className={`w-full inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-colors ${
+                            copiedKey === `sda:${entry.id}`
+                              ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
+                              : 'text-slate-600 bg-slate-100 hover:bg-amber-50 hover:text-amber-900'
+                          }`}
+                          title={`Copiar enlace para Google Classroom (/?sda=${entry.id}&modo=aula, oculta «Otras SdA»)`}
                         >
-                          {copiedId === entry.id ? (
+                          {copiedKey === `sda:${entry.id}` ? (
                             <>
-                              <Check className="w-3.5 h-3.5 text-emerald-600" />
-                              <span className="text-emerald-700">
-                                Enlace copiado (/?sda={entry.id})
+                              <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                              <span>
+                                Copiado (/?sda={entry.id}&amp;modo=aula)
                               </span>
                             </>
                           ) : (
                             <>
-                              <Link2 className="w-3.5 h-3.5" />
-                              <span>Copiar enlace directo de aula (/?sda={entry.id})</span>
+                              <Link2 className="w-3.5 h-3.5 shrink-0" />
+                              <span>
+                                Copiar enlace Classroom (/?sda={entry.id}&amp;modo=aula)
+                              </span>
                             </>
                           )}
                         </button>
@@ -441,10 +566,10 @@ export function SdaCatalogView({
             <FileJson className="w-5 h-5 text-teal-700" />
             <div>
               <p className="text-xs font-extrabold uppercase tracking-wider text-teal-700">
-                Arquitectura modular preparada para crecer
+                Arquitectura modular multi-curso preparada para crecer
               </p>
               <h3 className="font-display font-bold text-slate-900 text-sm sm:text-base">
-                ¿Cómo añadir la SA5, SA6 u otra materia sin reescribir la aplicación?
+                ¿Cómo añadir nuevas SdA de 4.º, 5.º u otra materia sin reescribir la aplicación?
               </h3>
             </div>
           </div>
@@ -459,7 +584,8 @@ export function SdaCatalogView({
           <div className="px-5 pb-5 border-t border-slate-100 text-xs sm:text-sm text-slate-700 space-y-2.5 pt-4">
             <p>
               <strong>1. Crea el JSON de datos:</strong> guarda el nuevo archivo siguiendo el mismo
-              esquema en <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">data/sa5.json</code>.
+              esquema en <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">data/sa6.json</code>{' '}
+              (o <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">data/4-sa1.json</code> para 4.º).
             </p>
             <p>
               <strong>2. Regístralo en una línea:</strong> impórtalo en{' '}
@@ -469,10 +595,12 @@ export function SdaCatalogView({
               el simulador final y el Panel Docente LOMLOE se generarán solos.
             </p>
             <p>
-              <strong>3. Enlace directo para el alumnado:</strong> comparte{' '}
-              <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">/?sda=sa4</code> (o{' '}
-              <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">/?sda=sa5</code>) para que tus
-              alumnos entren directamente a la misión del día sin pasar por el catálogo.
+              <strong>3. Enlaces para Google Classroom:</strong> comparte por curso (
+              <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">/?curso=4</code> o{' '}
+              <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">/?curso=5</code>) o por
+              SdA en modo aula (
+              <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">/?sda=sa4&amp;modo=aula</code>
+              ) para abrir directamente la misión del día ocultando el botón «Otras SdA».
             </p>
           </div>
         )}
