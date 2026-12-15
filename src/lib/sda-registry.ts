@@ -5,19 +5,21 @@ import sa5CuartoData from '@data/4-sa5.json';
 import sa6CuartoData from '@data/4-sa6.json';
 import sa4TerceroData from '@data/3-sa4.json';
 import sa5TerceroData from '@data/3-sa5.json';
+import sa6TerceroData from '@data/3-sa6.json';
 import { SdaCatalogEntry, SdaDefinition } from '@/types/sda';
 
 /**
  * Registro Modular de Situaciones de Aprendizaje (SdA).
  *
  * Para añadir una nueva SdA en el futuro (sin reescribir ninguna pantalla):
- * 1. Crea el archivo JSON en `data/` (por ejemplo `data/3-sa6.json` o `data/sa6.json`).
- * 2. Impórtalo arriba y añádelo a `SDA_REGISTRY` (p. ej. `'3-sa6': sa6TerceroData as SdaDefinition`).
+ * 1. Crea el archivo JSON en `data/` (por ejemplo `data/3-sa7.json` o `data/sa6.json`).
+ * 2. Impórtalo arriba y añádelo a `SDA_REGISTRY` (p. ej. `'sa6': sa6Data as SdaDefinition`).
  * 3. El selector, los filtros, las estaciones, el simulador y el panel docente la activarán automáticamente.
  */
 export const SDA_REGISTRY: Record<string, SdaDefinition> = {
   '3-sa4': sa4TerceroData as SdaDefinition,
   '3-sa5': sa5TerceroData as SdaDefinition,
+  '3-sa6': sa6TerceroData as SdaDefinition,
   '4-sa4': sa4CuartoData as SdaDefinition,
   '4-sa5': sa5CuartoData as SdaDefinition,
   '4-sa6': sa6CuartoData as SdaDefinition,

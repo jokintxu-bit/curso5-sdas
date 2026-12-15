@@ -40,6 +40,210 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'press-fake-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          BULO · SIN FUENTES · SIN RIGOR
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de Prensa Libre · Imagen o titular sin rigor
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: una noticia veraz necesita titular claro, datos contrastados en dos fuentes e imagen que sintetice el sentido.
+        </p>
+      </div>
+    );
+  }
+
+  const isPressTopic =
+    topicId === 'patio-envases' ||
+    topicId === 'papel-aulas' ||
+    topicId === 'comedor-compost' ||
+    imageId === 'press-recycling' ||
+    imageId === 'press-paper' ||
+    imageId === 'press-compost';
+
+  if (isPressTopic) {
+    const pressTheme =
+      topicId === 'papel-aulas'
+        ? 'paper'
+        : topicId === 'comedor-compost'
+        ? 'compost'
+        : topicId === 'patio-envases'
+        ? 'recycling'
+        : imageId === 'press-paper'
+        ? 'paper'
+        : imageId === 'press-compost'
+        ? 'compost'
+        : 'recycling';
+
+    if (pressTheme === 'paper') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-sky-300 bg-gradient-to-b from-sky-50 via-white to-slate-100"
+          role="img"
+          aria-label="Portada de Prensa Libre de 3.º de Primaria sobre reutilización de papel en las aulas (ODS 12)"
+        >
+          {/* Cabecera del periódico */}
+          <rect x="16" y="12" width="368" height="26" rx="6" fill="#0369A1" />
+          <text x="28" y="29" fontSize="10" fontWeight="700" fill="#FFFFFF">
+            PRENSA LIBRE · 3.º PRIMARIA
+          </text>
+          <text x="372" y="29" fontSize="8" fontWeight="700" textAnchor="end" fill="#BAE6FD">
+            ODS 12 · VERIFICADO (2 FUENTES)
+          </text>
+          {/* Contenedor azul y hojas reutilizadas */}
+          <rect x="24" y="50" width="154" height="114" rx="10" fill="#E0F2FE" stroke="#0284C7" strokeWidth="1.5" />
+          <rect x="52" y="72" width="44" height="58" rx="5" fill="#0284C7" stroke="#075985" strokeWidth="1.5" />
+          <rect x="48" y="66" width="52" height="8" rx="3" fill="#075985" />
+          <text x="74" y="105" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#FFFFFF">
+            PAPEL
+          </text>
+          {/* Gráfico de barras de ahorro */}
+          <rect x="112" y="104" width="14" height="26" rx="2" fill="#38BDF8" />
+          <rect x="132" y="84" width="14" height="46" rx="2" fill="#0284C7" />
+          <rect x="152" y="68" width="14" height="62" rx="2" fill="#10B981" />
+          <text x="101" y="152" fontSize="7" fontWeight="700" textAnchor="middle" fill="#075985">
+            FOTO + DATO CONTRASTADO
+          </text>
+          {/* Columna de noticia */}
+          <rect x="192" y="50" width="192" height="114" rx="10" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.5" />
+          <text x="204" y="68" fontSize="8.5" fontWeight="700" fill="#0F172A">
+            3.º reduce a la mitad el papel
+          </text>
+          <text x="204" y="80" fontSize="8.5" fontWeight="700" fill="#0F172A">
+            desperdiciado en las aulas
+          </text>
+          <text x="204" y="98" fontSize="7" fill="#475569">
+            5W · Qué, quién, cuándo, dónde, por qué
+          </text>
+          <text x="204" y="112" fontSize="7" fill="#334155">
+            Fuentes: conteo de aulas + conserjería.
+          </text>
+          <text x="204" y="125" fontSize="7" fill="#334155">
+            Mejora: bandeja de hojas reutilizables.
+          </text>
+          <rect x="204" y="137" width="166" height="17" rx="5" fill="#E0F2FE" />
+          <text x="287" y="148" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0369A1">
+            GALA DE LA PRENSA LIBRE · SA6
+          </text>
+        </svg>
+      );
+    }
+
+    if (pressTheme === 'compost') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-emerald-300 bg-gradient-to-b from-emerald-50 via-white to-amber-50"
+          role="img"
+          aria-label="Portada de Prensa Libre de 3.º de Primaria sobre compostaje escolar de restos de fruta (ODS 12)"
+        >
+          {/* Cabecera del periódico */}
+          <rect x="16" y="12" width="368" height="26" rx="6" fill="#047857" />
+          <text x="28" y="29" fontSize="10" fontWeight="700" fill="#FFFFFF">
+            PRENSA LIBRE · 3.º PRIMARIA
+          </text>
+          <text x="372" y="29" fontSize="8" fontWeight="700" textAnchor="end" fill="#A7F3D0">
+            ODS 12 · VERIFICADO (2 FUENTES)
+          </text>
+          {/* Ilustración compostera + brote */}
+          <rect x="24" y="50" width="154" height="114" rx="10" fill="#ECFDF5" stroke="#10B981" strokeWidth="1.5" />
+          <rect x="46" y="88" width="54" height="44" rx="6" fill="#92400E" stroke="#78350F" strokeWidth="1.5" />
+          <text x="73" y="114" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#FEF3C7">
+            COMPOST
+          </text>
+          {/* Brote verde saliendo */}
+          <line x1="134" y1="132" x2="134" y2="86" stroke="#15803D" strokeWidth="3" strokeLinecap="round" />
+          <ellipse cx="122" cy="94" rx="12" ry="6" fill="#22C55E" transform="rotate(-24 122 94)" />
+          <ellipse cx="146" cy="94" rx="12" ry="6" fill="#16A34A" transform="rotate(24 146 94)" />
+          <text x="101" y="152" fontSize="7" fontWeight="700" textAnchor="middle" fill="#065F46">
+            DE RESTO ORGÁNICO A HUERTO
+          </text>
+          {/* Columna de noticia */}
+          <rect x="192" y="50" width="192" height="114" rx="10" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.5" />
+          <text x="204" y="68" fontSize="8.5" fontWeight="700" fill="#0F172A">
+            Los restos de fruta del patio
+          </text>
+          <text x="204" y="80" fontSize="8.5" fontWeight="700" fill="#0F172A">
+            darán abono al huerto escolar
+          </text>
+          <text x="204" y="98" fontSize="7" fill="#475569">
+            5W · Qué, quién, cuándo, dónde, por qué
+          </text>
+          <text x="204" y="112" fontSize="7" fill="#334155">
+            Fuentes: comedor + guía municipal ODS 12.
+          </text>
+          <text x="204" y="125" fontSize="7" fill="#334155">
+            Mejora: cubo marrón junto al porche.
+          </text>
+          <rect x="204" y="137" width="166" height="17" rx="5" fill="#D1FAE5" />
+          <text x="287" y="148" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#065F46">
+            GALA DE LA PRENSA LIBRE · SA6
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-amber-300 bg-gradient-to-b from-amber-50 via-white to-emerald-50"
+        role="img"
+        aria-label="Portada de Prensa Libre de 3.º de Primaria sobre envases y reciclaje en el recreo (ODS 12)"
+      >
+        {/* Cabecera del periódico */}
+        <rect x="16" y="12" width="368" height="26" rx="6" fill="#B45309" />
+        <text x="28" y="29" fontSize="10" fontWeight="700" fill="#FFFFFF">
+          PRENSA LIBRE · 3.º PRIMARIA
+        </text>
+        <text x="372" y="29" fontSize="8" fontWeight="700" textAnchor="end" fill="#FDE68A">
+          ODS 12 · VERIFICADO (2 FUENTES)
+        </text>
+        {/* Tres contenedores ODS 12 */}
+        <rect x="24" y="50" width="154" height="114" rx="10" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.5" />
+        <rect x="38" y="78" width="34" height="52" rx="4" fill="#FACC15" stroke="#A16207" strokeWidth="1.5" />
+        <rect x="84" y="78" width="34" height="52" rx="4" fill="#38BDF8" stroke="#0369A1" strokeWidth="1.5" />
+        <rect x="130" y="78" width="34" height="52" rx="4" fill="#34D399" stroke="#047857" strokeWidth="1.5" />
+        <text x="55" y="108" fontSize="6.5" fontWeight="700" textAnchor="middle" fill="#713F12">
+          ENVASES
+        </text>
+        <text x="101" y="108" fontSize="6.5" fontWeight="700" textAnchor="middle" fill="#0C4A6E">
+          PAPEL
+        </text>
+        <text x="147" y="108" fontSize="6.5" fontWeight="700" textAnchor="middle" fill="#064E3B">
+          ORGÁN.
+        </text>
+        <text x="101" y="152" fontSize="7" fontWeight="700" textAnchor="middle" fill="#92400E">
+          PATIO LIMPIO · SEPARACIÓN REAL
+        </text>
+        {/* Columna de noticia */}
+        <rect x="192" y="50" width="192" height="114" rx="10" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.5" />
+        <text x="204" y="68" fontSize="8.5" fontWeight="700" fill="#0F172A">
+          El alumnado de 3.º impulsa
+        </text>
+        <text x="204" y="80" fontSize="8.5" fontWeight="700" fill="#0F172A">
+          recreos con menos envases
+        </text>
+        <text x="204" y="98" fontSize="7" fill="#475569">
+          5W · Qué, quién, cuándo, dónde, por qué
+        </text>
+        <text x="204" y="112" fontSize="7" fill="#334155">
+          Fuentes: conteo de patio + equipo eco.
+        </text>
+        <text x="204" y="125" fontSize="7" fill="#334155">
+          Mejora: bocadillo en fiambrera reutilizable.
+        </text>
+        <rect x="204" y="137" width="166" height="17" rx="5" fill="#FEF3C7" />
+        <text x="287" y="148" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+          GALA DE LA PRENSA LIBRE · SA6
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'conclave-no-consensus') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

@@ -178,7 +178,11 @@ export type IllustrationSvgId =
   | 'conclave-ball'
   | 'conclave-turns'
   | 'conclave-quiet'
-  | 'conclave-no-consensus';
+  | 'conclave-no-consensus'
+  | 'press-recycling'
+  | 'press-paper'
+  | 'press-compost'
+  | 'press-fake-alert';
 
 export interface SimulatorDecisionOption {
   id: string;
