@@ -182,7 +182,11 @@ export type IllustrationSvgId =
   | 'press-recycling'
   | 'press-paper'
   | 'press-compost'
-  | 'press-fake-alert';
+  | 'press-fake-alert'
+  | 'club-iceberg-loyalty'
+  | 'club-iceberg-justice'
+  | 'club-iceberg-freedom'
+  | 'club-literal-only';
 
 export interface SimulatorDecisionOption {
   id: string;

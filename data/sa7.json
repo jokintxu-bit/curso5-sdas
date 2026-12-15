@@ -1,0 +1,2978 @@
+{
+  "id": "sa7",
+  "code": "SA7",
+  "title": "Club de lectura",
+  "subtitle": "Conviértete en detective de lo invisible: lee entre líneas, nombra valores abstractos con precisión y comparte tu portfolio digital y podcast en la tertulia dialógica.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "5.º de Primaria · Tercer Ciclo",
+  "trimester": "3.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · Leer entre líneas y decidir",
+  "mission": {
+    "badge": "Misión SA7 · El Iceberg Literario",
+    "headline": "¡Sumérgete bajo la punta del iceberg y descifra lo que los libros callan!",
+    "contextStory": "Nuestro aula se ha transformado en un club de lectura de detectives de lo invisible. Al leer un microrrelato hemos descubierto una verdad fascinante: lo que está escrito en la página es solo la punta del iceberg. Debajo del agua se esconden las emociones, los valores, los dilemas y los silencios de los personajes. Nuestra misión en este arranque del tercer trimestre será leer entre líneas apoyándonos en pistas textuales, nombrar los valores con léxico abstracto preciso, redactar reseñas críticas con conectores de contraste y causa en un portfolio digital y debatir nuestras interpretaciones en una tertulia dialógica grabada en podcast para el «Rincón lector».",
+    "challengeQuestion": "Conviértete en detective de lo invisible: lee entre líneas y comparte tus hallazgos en una tertulia.",
+    "finalProductTitle": "Portfolio Digital de Lectura y Podcast de la Tertulia Dialógica («Rincón lector»)",
+    "finalProductDescription": "Un portfolio digital organizado con reseñas críticas (que integran inferencias apoyadas en pistas, léxico abstracto de valores y conectores de contraste y causa) y un podcast dialogado con las conclusiones de la tertulia sobre el gran dilema del libro, publicados en el «Rincón lector».",
+    "emotionalPause": "Atreverse a interpretar una obra y defender tu propia lectura ante el grupo exige valentía y apertura: un mismo libro admite lecturas distintas y enriquecedoras. En la tertulia dialógica escuchamos activamente, respetamos turnos y discrepamos con asertividad sobre las interpretaciones sin descalificar jamás a quien lee de otra manera.",
+    "campBaseNote": "Supera las 6 estaciones del Club de Lectura para desbloquear el Simulador del Portfolio Digital y Podcast. Si dudas en algún reto, tu tutor socrático investigará contigo entre líneas paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Inferencia",
+      "definition": "Conclusión lógica que construye el lector combinando las pistas concretas del texto con su conocimiento del mundo para descubrir lo que no está escrito de forma directa.",
+      "example": "Pista: «Escondió la nota bajo el cuaderno y evitó mirar a su amigo». → Inferencia: siente culpa o miedo a decepcionarlo.",
+      "supportNote": "EN: Inference · VA: Inferència · AR: استنتاج (istintaj)"
+    },
+    {
+      "term": "Sentido implícito",
+      "definition": "Significado, emoción o valor que la obra transmite entre líneas mediante gestos, acciones o silencios sin decirlo abiertamente.",
+      "example": "Un personaje que comparte su único abrigo en silencio muestra solidaridad sin que el narrador use esa palabra.",
+      "supportNote": "EN: Implicit meaning · VA: Sentit implícit · AR: المعنى الضمني (al-ma'na al-dimni)"
+    },
+    {
+      "term": "Léxico abstracto de valores",
+      "definition": "Sustantivos que nombran cualidades, principios éticos o dilemas que no se pueden tocar con la mano, pero que guían las decisiones humanas: justicia, lealtad, libertad, honestidad, empatía, valentía.",
+      "example": "En lugar de decir «hizo una cosa buena», precisar: «demostró lealtad y valentía».",
+      "supportNote": "EN: Abstract value vocabulary · VA: Lèxic abstracte de valors · AR: مفردات القيم المجردة (mufradat al-qiyam)"
+    },
+    {
+      "term": "Conectores de contraste y causa",
+      "definition": "Enlaces que dan rigor y cohesión a una opinión crítica: los de causa («porque», «ya que», «puesto que») la justifican; los de contraste («pero», «sin embargo», «aunque») la matizan.",
+      "example": "«Comprendo su miedo; sin embargo, actuó con valentía porque defendió a quien no podía hablar.»",
+      "supportNote": "EN: Contrast and causal connectors · VA: Connectors de contrast i causa · AR: روابط السبب والمقابلة (rawabit)"
+    },
+    {
+      "term": "Reseña crítica",
+      "definition": "Texto de análisis lector que va más allá de resumir el argumento: interpreta lo implícito, analiza los valores y dilemas de la obra y justifica una valoración personal con pistas del texto.",
+      "example": "Una reseña que cita una escena clave, nombra el dilema de la justicia y razona por qué recomienda el libro.",
+      "supportNote": "EN: Critical book review · VA: Ressenya crítica · AR: مراجعة نقدية (muraja'a naqdiya)"
+    },
+    {
+      "term": "Tertulia dialógica",
+      "definition": "Espacio de diálogo igualitario en círculo donde los lectores comparten fragmentos e interpretaciones, respetan turnos mediante roles y construyen juntos nuevas comprensiones del libro.",
+      "example": "Debatir el dilema de la obra respetando el turno de palabra, parafraseando al compañero e integrando distintas lecturas.",
+      "supportNote": "EN: Dialogic literary gathering · VA: Tertúlia dialògica · AR: حلقة قراءة حوارية (halqat qira'a)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE3",
+      "title": "Interacción oral cooperativa y asertiva en la tertulia dialógica",
+      "officialText": "Producir textos orales y multimodales con coherencia, claridad y registro adecuados para expresar ideas, sentimientos y conceptos; construir conocimiento; establecer vínculos personales; y participar con autonomía y una actitud cooperativa y empática en interacciones orales variadas."
+    },
+    {
+      "id": "CE4",
+      "title": "Comprensión lectora inferencial e interpretación de valores implícitos",
+      "officialText": "Comprender e interpretar textos escritos y multimodales, reconociendo el sentido global, las ideas principales y la información explícita, realizando reflexiones elementales sobre aspectos formales y de contenido, para adquirir y construir conocimiento y para responder a necesidades e intereses comunicativos diversos."
+    },
+    {
+      "id": "CE7",
+      "title": "Identidad lectora compartida y gestión del portfolio digital",
+      "officialText": "Leer de manera autónoma obras diversas seleccionadas atendiendo a sus gustos e intereses, compartiendo las experiencias de lectura, para iniciar la construcción de la identidad lectora, para fomentar el gusto por la lectura como fuente de placer y para disfrutar de su dimensión social y cultural."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión lingüística: cohesión argumentativa y léxico abstracto",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.1-inf",
+      "competencyId": "CE4",
+      "oaId": "OA1",
+      "oaTitle": "Realizar inferencias, superando la lectura literal para captar lo implícito",
+      "saberBasico": "B · Inferencia: superar la lectura literal para captar lo implícito",
+      "block": "Bloque B · Comunicación y Lectura profunda",
+      "descriptors": [
+        "CCL2",
+        "CCEC2",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Quedarse en la lectura literal (repetir solo la punta del iceberg) o suponer cosas sin ninguna pista del texto.",
+      "teacherInterventionTip": "Mantener visible el organizador del iceberg (hechos arriba / inferencias abajo) durante toda la SA. Si a partir de A5 alguien sigue en lo literal, preguntar: «¿qué siente o esconde el personaje y en qué pista lo ves?»."
+    },
+    {
+      "id": "4.1-val",
+      "competencyId": "CE4",
+      "oaId": "OA2",
+      "oaTitle": "Detectar los valores y dilemas éticos que la obra plantea sin enunciarlos",
+      "saberBasico": "C · Detección de valores y dilemas éticos implícitos en la obra",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL2",
+        "CCEC2",
+        "CC2"
+      ],
+      "classroomRisk": "Inventar valores que no aparecen en la obra sin apoyarlos en una pista textual concreta.",
+      "teacherInterventionTip": "Exigir siempre la flecha completa en la Ficha 2: «Pista textual literal → Valor o dilema implícito»."
+    },
+    {
+      "id": "9.1-con",
+      "competencyId": "CE9",
+      "oaId": "OA3",
+      "oaTitle": "Emplear conectores de contraste y causa para dar rigor y cohesión a su opinión",
+      "saberBasico": "D · Conectores de contraste y causa para dar rigor a la opinión",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Escribir opiniones sin argumentar o usar conectores sueltos sin matizar la postura.",
+      "teacherInterventionTip": "Dejar el cartel de conectores visible («porque», «ya que», «puesto que» sostienen; «pero», «sin embargo», «aunque» matizan) y revisar su uso en la reseña."
+    },
+    {
+      "id": "9.1-lex",
+      "competencyId": "CE9",
+      "oaId": "OA4",
+      "oaTitle": "Reflexionar sobre el vocabulario abstracto que nombra los valores",
+      "saberBasico": "D · Vocabulario abstracto de los valores (justicia, lealtad…)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "CC2"
+      ],
+      "classroomRisk": "Emplear vocabulario vago («hizo algo bueno», «fue mal amigo») en lugar del término abstracto exacto del dilema.",
+      "teacherInterventionTip": "Consultar el mural de valores abstractos (Ficha 4) para precisar y distinguir matices entre justicia, lealtad, honestidad, libertad, empatía o valentía."
+    },
+    {
+      "id": "7.2-por",
+      "competencyId": "CE7",
+      "oaId": "OA5",
+      "oaTitle": "Crear y gestionar un portfolio digital de lectura con reseñas y reflexiones",
+      "saberBasico": "B · Portfolio digital de lectura con reseñas y reflexiones",
+      "block": "Bloque B · Comunicación e Identidad lectora",
+      "descriptors": [
+        "CCL1",
+        "CD2",
+        "CD3",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Construir un portfolio caótico, escribir reseñas que solo resumen sin valorar o centrar la revisión solo en la ortografía.",
+      "teacherInterventionTip": "Partir de la plantilla del portfolio y del planificador de reseña (apoyo clave para alumnado con SLD, donde la ortografía no penaliza la profundidad de la inferencia) y pedir dos mejoras concretas en coevaluación."
+    },
+    {
+      "id": "3.2-ter",
+      "competencyId": "CE3",
+      "oaId": "OA6",
+      "oaTitle": "Participar en una tertulia dialógica con escucha activa, turnos y asertividad",
+      "saberBasico": "B · Tertulia dialógica con escucha activa, turnos y asertividad",
+      "block": "Bloque B · Comunicación y Sentido socioafectivo",
+      "descriptors": [
+        "CCL5",
+        "CC3",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Monopolizar el turno en la tertulia o grabar el podcast leyendo de corrido sin naturalidad dialogada.",
+      "teacherInterventionTip": "Repartir tarjetas de rol para equilibrar turnos (Sesión 8) y usar un guion de puntos clave en el podcast (Sesión 9) para recoger conclusiones dialogadas con naturalidad."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-inf",
+      "criterionId": "4.1-inf",
+      "dimension": "Inferencia y valores implícitos",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Se queda en la lectura literal."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Hace alguna inferencia superficial."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Infiere lo implícito y detecta los valores de la obra."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Interpreta con profundidad y apoya cada inferencia en pistas del texto."
+        }
+      ]
+    },
+    {
+      "id": "rub-con",
+      "criterionId": "9.1-con",
+      "dimension": "Conectores y cohesión de la opinión",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Opinión sin argumentar ni conectar."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Usa algún conector de forma suelta."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Justifica con conectores de contraste y causa."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Argumenta con cohesión y matiz; su opinión resulta rigurosa."
+        }
+      ]
+    },
+    {
+      "id": "rub-lex",
+      "criterionId": "9.1-lex",
+      "dimension": "Léxico abstracto de valores",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Vocabulario vago para los valores."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Nombra algún valor de forma imprecisa."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Nombra los dilemas con términos abstractos precisos."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Maneja con soltura un léxico rico de valores y matiza los dilemas."
+        }
+      ]
+    },
+    {
+      "id": "rub-por",
+      "criterionId": "7.2-por",
+      "dimension": "Portfolio digital",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Portfolio incompleto o desordenado."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Portfolio correcto pero poco cuidado."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Portfolio estructurado con reseñas y reflexiones."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Portfolio rico y bien organizado que muestra un recorrido lector personal."
+        }
+      ]
+    },
+    {
+      "id": "rub-ter",
+      "criterionId": "3.2-ter",
+      "dimension": "Tertulia dialógica",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "No respeta turnos ni escucha."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Participa de forma irregular."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Participa con escucha activa, turnos y asertividad."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Dinamiza el diálogo, integra otras voces y aporta con criterio y respeto."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st7-1",
+      "order": 1,
+      "title": "El Iceberg Literario: Hechos e Inferencias",
+      "subtitle": "Supera la lectura literal y descubre lo que un microrrelato esconde bajo el agua apoyándote en pistas.",
+      "phase": "Enganchar y Contextualizar",
+      "sessionsRef": "Sesión 1 · A1 · Ficha 1",
+      "icon": "Compass",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "4.1-inf"
+      ],
+      "oaIds": [
+        "OA1"
+      ],
+      "saberBasicoSummary": "Distinción entre información literal (punta del iceberg) e inferencia profunda fundamentada en pistas textuales",
+      "introStory": "¡Bienvenidos al Club de Lectura de 5.º! Hoy leemos microrrelatos con el organizador del iceberg: arriba del agua apuntamos los hechos literales que dice el texto; debajo del agua buceamos para descubrir lo implícito. ¡Cuidado con el error más frecuente de la unidad: quedarse en lo literal!",
+      "helperPoster": {
+        "title": "Cartel de aula · El Organizador del Iceberg (Ficha 1)",
+        "subtitle": "Cómo leer entre líneas sin inventar ni quedarte en la superficie:",
+        "items": [
+          {
+            "label": "Punta del iceberg (Hecho literal)",
+            "detail": "Lo que el texto dice exactamente con sus palabras y puedes subrayar de forma directa."
+          },
+          {
+            "label": "Bajo el agua (Inferencia)",
+            "detail": "Lo que el texto NO enuncia, pero deduces combinando pistas (gestos, objetos, silencios) con tu experiencia."
+          },
+          {
+            "label": "Prueba de rigor",
+            "detail": "Una buena inferencia siempre responde: «¿Qué siente o esconde el personaje y en qué pista concreta me apoyo?»."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st7-1-c1",
+          "conceptTag": "hecho-literal-vs-inferencia",
+          "conceptLabel": "Separar un hecho literal (punta del iceberg) de una inferencia apoyada en pistas",
+          "type": "source-reading",
+          "typeLabel": "El iceberg literario · Ficha 1",
+          "criterionId": "4.1-inf",
+          "oaId": "OA1",
+          "saberBasico": "B · Inferencia: superar la lectura literal para captar lo implícito",
+          "prompt": "Lee este microrrelato: «Cada mañana, Hugo dejaba la mitad de su bocadillo en el muro junto al callejón y se marchaba sin mirar atrás. El viernes, sobre la piedra, encontró una pluma azul y ni una sola miga». ¿Qué afirmación pertenece a la parte SUMERGIDA del iceberg (una INFERENCIA apoyada en pistas)?",
+          "contextCard": {
+            "badge": "Sesión 1 · Organizador del Iceberg",
+            "title": "¿Qué NO dice el texto directamente?",
+            "body": "Riesgo de la Sesión 1: quedarse en lo literal repitiendo las mismas frases del relato. Pregúntate qué historia ocurre fuera de plano.",
+            "highlight": "Pistas: «dejaba la mitad cada mañana», «se marchaba sin mirar atrás», «pluma azul y ni una sola miga»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Hugo dejaba medio bocadillo en el muro y el viernes halló una pluma azul.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso está escrito palabra por palabra: es la punta literal del iceberg, no una inferencia."
+            },
+            {
+              "id": "b",
+              "text": "Un ave (probablemente tímida o desconfiada) comía cada día el alimento de Hugo y la pluma azul simboliza un vínculo silencioso de confianza y agradecimiento.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Hugo tenía diez años y su color favorito era el rojo.",
+              "isCorrect": false,
+              "wrongHintBrief": "No hay ninguna pista en el microrrelato sobre su edad ni sobre el color rojo: eso es inventar."
+            },
+            {
+              "id": "d",
+              "text": "El microrrelato tiene dos frases y ocurre de lunes a viernes.",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una observación superficial de forma, no una inferencia sobre el sentido implícito."
+            }
+          ],
+          "positiveFeedback": "¡Buceo literario de nivel 4! Has unido las pistas («sin mirar atrás», «ni una miga», «pluma azul») para inferir al ave tímida y el vínculo de confianza que el texto sugiere sin nombrarlo.",
+          "missionConnection": "Esta capacidad de bajar bajo el agua del iceberg será el corazón de tus reseñas en el portfolio digital.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-1-c1-s1",
+              "stepTitle": "Paso 1 · Separar lo literal de lo deducido",
+              "question": "Si respondemos «Hugo dejaba medio bocadillo y encontró una pluma azul», ¿hemos añadido alguna deducción o solo hemos repetido la punta del iceberg?",
+              "clue": "Comprueba si esas palabras ya aparecen escritas en el microrrelato.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Solo hemos repetido el hecho literal que ya dice el texto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Para inferir debemos deducir algo que el texto sugiere sin decirlo directamente."
+                },
+                {
+                  "id": "b",
+                  "text": "Es una inferencia profunda porque resume el texto.",
+                  "isRightDirection": false,
+                  "feedback": "Resumir lo que ya está escrito sigue siendo lectura literal."
+                }
+              ]
+            },
+            {
+              "id": "st7-1-c1-s2",
+              "stepTitle": "Paso 2 · Unir las pistas concretas",
+              "question": "¿Por qué Hugo se marchaba sin mirar atrás y qué explica que aparecieran una pluma azul y ni una sola miga?",
+              "clue": "Piensa qué ser tiene plumas y se asusta si alguien lo observa de cerca.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Un ave tímida se comía el bocadillo cuando él se iba y dejó la pluma como señal de vínculo silencioso.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Eso es leer entre líneas con pistas reales. Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "Que a Hugo le gusta el color rojo y tiene diez años.",
+                  "isRightDirection": false,
+                  "feedback": "Eso no se apoya en ninguna pista del relato; inferir nunca es inventar sin base."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-1-c1-ref",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo · Inferir desde una pista",
+            "prompt": "Lee: «Nadia cerró la puerta de su habitación con suavidad, miró las dos entradas rotas sobre el escritorio y apagó la luz sin cenar». ¿Qué inferencia se apoya mejor en esas pistas?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Nadia está triste o decepcionada porque se ha estropeado un plan importante que esperaba compartir con alguien.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Nadia cerró la puerta y apagó la luz de su cuarto.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso solo repite los hechos literales de la punta del iceberg."
+              },
+              {
+                "id": "c",
+                "text": "Nadia se fue de viaje en barco a una isla tropical.",
+                "isCorrect": false,
+                "wrongHintBrief": "No existe ninguna pista en el texto que sostenga eso."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Dos entradas rotas + acostarse sin cenar nos permiten inferir con rigor su decepción.",
+            "socraticMiniHint": "Pregúntate qué emoción esconden las dos entradas rotas y el quedarse sin cenar."
+          }
+        },
+        {
+          "id": "st7-1-c2",
+          "conceptTag": "inferencia-valida-vs-invencion",
+          "conceptLabel": "Distinguir una inferencia rigurosa (basada en pistas) de una suposición inventada",
+          "type": "classification",
+          "typeLabel": "Pistas frente a invenciones · Ficha 1",
+          "criterionId": "4.1-inf",
+          "oaId": "OA1",
+          "saberBasico": "B · Inferencia fundamentada en evidencias textuales",
+          "prompt": "Leer entre líneas NO significa inventar cualquier cosa. Lee: «Al oír que buscaban al autor del cristal roto, Leo apretó los puños dentro de los bolsillos y miró fijamente las zapatillas de su hermano pequeño, que todavía llevaban restos de barro del jardín». ¿Qué interpretación es una INFERENCIA RIGUROSA?",
+          "contextCard": {
+            "badge": "Sesión 1 · Rigor inferencial",
+            "title": "Toda inferencia necesita ancla",
+            "body": "Una inferencia sólida se sujeta siempre a una pista concreta del texto; si la afirmación contradice el texto o sale de la nada, es una invención.",
+            "highlight": "Observa las dos pistas: puños apretados de Leo + barro del jardín en las zapatillas de su hermano."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Leo sospecha o sabe que el cristal lo rompió su hermano pequeño y vive una tensión interna entre protegerlo o decir la verdad.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Un vecino extranjero rompió el cristal con una pelota de tenis verde.",
+              "isCorrect": false,
+              "wrongHintBrief": "El texto no menciona a ningún vecino ni ninguna pelota verde: es pura invención."
+            },
+            {
+              "id": "c",
+              "text": "Leo apretó los puños porque tenía frío en las manos y quería comprarse zapatillas nuevas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Ignora la relación directa entre la pregunta por el cristal roto y la mirada al barro del hermano."
+            },
+            {
+              "id": "d",
+              "text": "El hermano pequeño estaba muy orgulloso de haber roto la ventana.",
+              "isCorrect": false,
+              "wrongHintBrief": "No hay ninguna pista sobre si el hermano siente orgullo."
+            }
+          ],
+          "positiveFeedback": "¡Precisión de detective! Has conectado el momento exacto («al oír que buscaban al autor»), el gesto de tensión («apretó los puños») y el detalle del barro para inferir el dilema de Leo.",
+          "missionConnection": "En la tertulia dialógica de la Sesión 8, defender una inferencia citando sus pistas te dará autoridad ante todo el grupo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-1-c2-s1",
+              "stepTitle": "Paso 1 · Conectar las dos pistas del texto",
+              "question": "¿Por qué mira Leo justamente las zapatillas con barro de su hermano en el instante en que preguntan quién rompió el cristal?",
+              "clue": "El cristal probablemente da al jardín donde está el barro.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque ese barro delata que su hermano estuvo fuera junto al cristal roto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Esa conexión tiene una base textual indiscutible."
+                },
+                {
+                  "id": "b",
+                  "text": "Porque solo quería fijarse en la marca de las zapatillas.",
+                  "isRightDirection": false,
+                  "feedback": "No encajaría con que apriete los puños justo al oír la pregunta por el cristal."
+                }
+              ]
+            },
+            {
+              "id": "st7-1-c2-s2",
+              "stepTitle": "Paso 2 · Interpretar el gesto («apretó los puños»)",
+              "question": "Si Leo sospecha de su hermano pequeño y aprieta los puños en silencio, ¿qué conflicto interior podemos inferir?",
+              "clue": "Piensa en el dilema entre proteger a un hermano y ser sincero.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Siente tensión y duda entre proteger a su hermano pequeño o contar la verdad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Magistral! Vuelve al reto y selecciona esa inferencia rigurosa."
+                },
+                {
+                  "id": "b",
+                  "text": "Que lo rompió un vecino con una pelota verde.",
+                  "isRightDirection": false,
+                  "feedback": "Eso sale de la nada y contradice la pista del barro del hermano."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-1-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Inferencia con ancla textual",
+            "prompt": "Texto: «Durante todo el discurso, la alcaldesa evitó pronunciar el nombre del barrio norte, aunque era el único que seguía sin parque». ¿Qué inferencia está bien fundamentada?",
+            "options": [
+              {
+                "id": "a",
+                "text": "La alcaldesa evita hablar de un problema pendiente o incómodo para no comprometerse ante los vecinos.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "A la alcaldesa le encanta plantar tulipanes en primavera.",
+                "isCorrect": false,
+                "wrongHintBrief": "No hay pista alguna de tulipanes en el fragmento."
+              },
+              {
+                "id": "c",
+                "text": "La alcaldesa dio un discurso y no nombró el barrio norte.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso solo repite lo literal sin inferir la intención."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Has interpretado el silencio de la alcaldesa apoyándote en la pista de que es el único barrio sin parque.",
+            "socraticMiniHint": "Pregúntate por qué alguien callaría justo el nombre del único barrio sin parque."
+          }
+        },
+        {
+          "id": "st7-1-c3",
+          "conceptTag": "inferir-silencios-y-emociones",
+          "conceptLabel": "Descifrar qué siente o calla un personaje a través de sus silencios y acciones indirectas",
+          "type": "case-analysis",
+          "typeLabel": "Leer silencios · Ficha 1",
+          "criterionId": "4.1-inf",
+          "oaId": "OA1",
+          "saberBasico": "B · Interpretación de silencios y subtexto emocional",
+          "prompt": "En una novela del club de lectura leemos: «—¿Te da miedo cruzar el puente viejo? —preguntó Sara. —No —respondió Darío, pero tardó demasiado en soltar la barandilla y no dejó de tragar saliva». ¿Qué descubrimos al leer entre líneas?",
+          "contextCard": {
+            "badge": "Sesión 1 · Subtexto emocional",
+            "title": "Cuando el cuerpo contradice a las palabras",
+            "body": "En literatura, muchas veces un personaje dice una cosa con la boca mientras sus actos revelan justo lo contrario. Ese contraste es oro para el detective lector.",
+            "highlight": "Compara lo que dice («No») con lo que hace («tardó en soltar la barandilla», «tragar saliva»)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Darío no siente ningún miedo porque ha dicho claramente «No».",
+              "isCorrect": false,
+              "wrongHintBrief": "Quedarse solo con el «No» es lectura literal; ignora las pistas del cuerpo."
+            },
+            {
+              "id": "b",
+              "text": "Darío sí tiene miedo, pero intenta disimularlo ante Sara para parecer valiente o no mostrar debilidad.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Darío tiene sed porque hacía mucho calor en el puente.",
+              "isCorrect": false,
+              "wrongHintBrief": "No hay pistas de calor; tragar saliva junto a aferrarse a la barandilla indica nerviosismo."
+            },
+            {
+              "id": "d",
+              "text": "A Darío le encanta tocar barandillas de hierro viejo.",
+              "isCorrect": false,
+              "wrongHintBrief": "No interpreta el significado emocional de la escena."
+            }
+          ],
+          "positiveFeedback": "¡Lectura fina de subtexto! Has captado el contraste entre sus palabras («No») y su cuerpo (aferrarse a la barandilla y tragar saliva): sí tiene miedo, pero quiere ocultarlo.",
+          "missionConnection": "Detectar estos contrastes humanos hará que tus intervenciones en la tertulia emocionen y hagan pensar al club.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-1-c3-s1",
+              "stepTitle": "Paso 1 · Contrastar palabras y gestos",
+              "question": "Si una persona dice «no tengo miedo», pero se agarra fuerte a la barandilla y traga saliva nerviosa, ¿qué pista pesa más para saber cómo se siente de verdad?",
+              "clue": "El cuerpo suele delatar emociones que intentamos esconder.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Los gestos de su cuerpo delatan que sí está nervioso o asustado.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien visto! Las acciones hablan más fuerte que un simple «no»."
+                },
+                {
+                  "id": "b",
+                  "text": "Siempre debemos creer solo la palabra «No» y olvidar el resto.",
+                  "isRightDirection": false,
+                  "feedback": "Si ignoramos las pistas del narrador, nos quedamos en la lectura literal superficial."
+                }
+              ]
+            },
+            {
+              "id": "st7-1-c3-s2",
+              "stepTitle": "Paso 2 · Preguntarse por qué lo niega",
+              "question": "¿Por qué crees que Darío dice «No» delante de Sara aunque esté asustado?",
+              "clue": "Piensa en el orgullo o en el deseo de mostrarse valiente ante una amiga.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque intenta disimular su miedo y parecer valiente delante de Sara.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Vuelve al reto y elige esa interpretación."
+                },
+                {
+                  "id": "b",
+                  "text": "Porque simplemente tenía sed en ese momento.",
+                  "isRightDirection": false,
+                  "feedback": "El texto no habla de calor ni sed; el gesto responde directamente a la pregunta sobre el miedo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-1-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Leer lo que calla un personaje",
+            "prompt": "«—No importa que no me hayáis invitado —dijo Clara con una sonrisa tensa, guardando rápido el dibujo que había preparado toda la tarde». ¿Qué infieres?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Sí le duele no haber sido invitada, pero oculta su tristeza para no hacer sentir mal a los demás ni mostrarse herida.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Está muy contenta porque dijo que no importa.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ignora «sonrisa tensa» y que había preparado un dibujo toda la tarde."
+              },
+              {
+                "id": "c",
+                "text": "No le gusta dibujar por las tardes.",
+                "isCorrect": false,
+                "wrongHintBrief": "Al contrario, le dedicó toda la tarde con ilusión."
+              }
+            ],
+            "positiveFeedback": "¡Sensibilidad lectora de diez! La sonrisa tensa y el dibujo guardado rápido revelan todo su dolor silencioso.",
+            "socraticMiniHint": "Fíjate en la contradicción entre «no importa» y guardar el dibujo en el que trabajó toda la tarde."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 1",
+        "prompt": "¡Iceberg descifrado! Ya superas la lectura literal y sabes justificar cada inferencia con pistas del texto. ¡Pasamos a rastrear valores implícitos en la Estación 2!"
+      }
+    },
+    {
+      "id": "st7-2",
+      "order": 2,
+      "title": "Rastreadores de Mensajes y Valores Implícitos",
+      "subtitle": "Descubre cómo las obras muestran valores y dilemas éticos a través de acciones concretas, sin enunciarlos.",
+      "phase": "Explorar",
+      "sessionsRef": "Sesión 2 · A2 · Ficha 2",
+      "icon": "Search",
+      "accentColor": "teal",
+      "criterionIds": [
+        "4.1-val"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Detección de valores y dilemas éticos implícitos vinculando siempre cada valor a una pista textual concreta",
+      "introStory": "Los grandes libros rara vez escriben «Moraleja: sé solidario». En lugar de dar sermones, muestran decisiones difíciles y dejan que tú rastrees los valores ocultos. En esta estación trabajamos con la Ficha 2 (Pista textual → Valor implícito) evitando siempre inventar valores sin apoyo del texto.",
+      "helperPoster": {
+        "title": "Cartel de aula · Pista Textual → Valor Implícito (Ficha 2)",
+        "subtitle": "Reglas de los Rastreadores de Mensajes (Sesión 2):",
+        "items": [
+          {
+            "label": "Mostrar vs. Enunciar",
+            "detail": "Una obra muestra un valor cuando un personaje actúa con justicia, lealtad o empatía aunque esas palabras nunca aparezcan escritas."
+          },
+          {
+            "label": "Ancla obligatoria",
+            "detail": "Riesgo de la S2: inventar valores. Cada valor debe ir acompañado de la escena o cita exacta que lo demuestra."
+          },
+          {
+            "label": "Dilema ético",
+            "detail": "Aparece cuando dos valores positivos chocan entre sí (por ejemplo, lealtad hacia un amigo frente a honestidad con el grupo)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st7-2-c1",
+          "conceptTag": "pista-textual-valor-implicito",
+          "conceptLabel": "Relacionar una escena literaria con el valor implícito que muestra sin enunciarlo",
+          "type": "case-analysis",
+          "typeLabel": "Rastreadores de mensajes · Ficha 2",
+          "criterionId": "4.1-val",
+          "oaId": "OA2",
+          "saberBasico": "C · Detección de valores y dilemas éticos implícitos en la obra",
+          "prompt": "Lee este fragmento de una novela del club: «Cuando el entrenador anunció que solo los seis más rápidos viajarían al torneo, Martín propuso entrenar media hora extra cada tarde con Tomás, que acababa de recuperarse de una lesión, aunque eso pusiera en riesgo su propia plaza». ¿Qué ficha completa mejor la relación PISTA TEXTUAL → VALOR IMPLÍCITO?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 2",
+            "title": "Valores en acción",
+            "body": "El texto nunca dice las palabras «compañerismo» ni «generosidad», pero la decisión de Martín habla por sí sola.",
+            "highlight": "Fíjate en el coste personal de su gesto: «aunque eso pusiera en riesgo su propia plaza»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Pista: Martín dedica tiempo extra a ayudar a Tomás aun arriesgando su propia plaza. → Valor implícito: solidaridad y compañerismo por encima del interés propio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Pista: El torneo es de atletismo. → Valor implícito: puntualidad.",
+              "isCorrect": false,
+              "wrongHintBrief": "No hay ninguna pista sobre puntualidad en el fragmento."
+            },
+            {
+              "id": "c",
+              "text": "Pista: Martín quiere ganar solo y dejar fuera a Tomás. → Valor implícito: egoísmo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Contradice por completo la acción de Martín."
+            },
+            {
+              "id": "d",
+              "text": "No hay ningún valor porque el texto no dice la palabra «solidaridad».",
+              "isCorrect": false,
+              "wrongHintBrief": "Los valores literarios casi siempre están implícitos en las acciones, no escritos literalmente."
+            }
+          ],
+          "positiveFeedback": "¡Rastreo brillante! Has visto que entrenar con Tomás arriesgando su propia plaza muestra solidaridad y compañerismo auténtico sin necesidad de que el autor lo enuncie.",
+          "missionConnection": "Esta pareja «Pista → Valor» es la materia prima de tus futuras fichas de portfolio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-2-c1-s1",
+              "stepTitle": "Paso 1 · Analizar la acción de Martín",
+              "question": "Si Martín ayuda a un compañero lesionado sabiendo que eso podría dejarle a él mismo sin plaza, ¿está pensando solo en sí mismo o en el bien del compañero?",
+              "clue": "Fíjate en la frase «aunque eso pusiera en riesgo su propia plaza».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Pone el apoyo a su compañero por encima de su ventaja personal.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahí brilla el valor implícito."
+                },
+                {
+                  "id": "b",
+                  "text": "Solo está pensando en ser puntual.",
+                  "isRightDirection": false,
+                  "feedback": "El fragmento no trata sobre llegar a tiempo, sino sobre ayudar desinteresadamente a Tomás."
+                }
+              ]
+            },
+            {
+              "id": "st7-2-c1-s2",
+              "stepTitle": "Paso 2 · Nombrar el valor que revela la pista",
+              "question": "¿Qué valor se esconde tras ayudar a quien lo necesita incluso asumiendo un coste personal?",
+              "clue": "Solidaridad y compañerismo.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Solidaridad y compañerismo por encima del interés propio.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y selecciona esa ficha."
+                },
+                {
+                  "id": "b",
+                  "text": "Ninguno, porque la palabra no aparece escrita.",
+                  "isRightDirection": false,
+                  "feedback": "Justamente lo implícito es lo que el texto muestra con hechos sin escribir la etiqueta."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-2-c1-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Pista → Valor",
+            "prompt": "En un relato, la bibliotecaria descubre que un niño ha devuelto un libro con retraso porque lo leía a su abuela enferma, y en vez de multarlo le presta dos libros más con letra grande. ¿Qué valor implícito muestra?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Empatía y comprensión hacia las circunstancias de los demás.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Falta de interés por los libros.",
+                "isCorrect": false,
+                "wrongHintBrief": "Al contrario, confía en el poder de la lectura y cuida a los lectores."
+              },
+              {
+                "id": "c",
+                "text": "Rivalidad deportiva.",
+                "isCorrect": false,
+                "wrongHintBrief": "No tiene ninguna relación con la escena de la biblioteca."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Prestarle libros con letra grande para la abuela muestra empatía en estado puro.",
+            "socraticMiniHint": "Fíjate en cómo la bibliotecaria se pone en el lugar del niño y de su abuela."
+          }
+        },
+        {
+          "id": "st7-2-c2",
+          "conceptTag": "evitar-inventar-valores-sin-pista",
+          "conceptLabel": "Detectar cuándo una interpretación inventa valores sin respaldo textual",
+          "type": "classification",
+          "typeLabel": "Control de pistas · Ficha 2",
+          "criterionId": "4.1-val",
+          "oaId": "OA2",
+          "saberBasico": "C · Justificación textual de los valores detectados",
+          "prompt": "Riesgo de la Sesión 2: inventar valores que suenan bonitos pero no tienen pista en la obra. Lee: «En la isla prohibida, todos debían apagar sus lámparas a las ocho. Sin embargo, Alba encendió una vela en su ventana para guiar a los barcos que no conocían los escollos». ¿Qué pareja comete el error de INVENTAR un valor sin respaldo textual?",
+          "contextCard": {
+            "badge": "Sesión 2 · Evitar invenciones",
+            "title": "Regla de oro del rastreador",
+            "body": "No basta con escribir palabras bonitas («paz mundial», «cuidado de animales»): si el texto no ofrece una pista real para ese valor, no vale en la Ficha 2.",
+            "highlight": "Busca la opción que menciona un valor completamente ajeno a la escena del faro y los barcos."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Valentía y responsabilidad hacia otros, porque desobedece una norma injusta encendiendo la vela para evitar que los barcos choquen con los escollos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Esa interpretación SÍ está muy bien apoyada en pistas concretas del texto."
+            },
+            {
+              "id": "b",
+              "text": "«Protección de los animales salvajes y cuidado del reciclaje de plásticos en los bosques.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Espíritu crítico ante las normas, porque cuestiona la prohibición cuando está en juego la seguridad de los marineros.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Esa lectura también se apoya directamente en el contraste entre la prohibición y salvar a los barcos."
+            },
+            {
+              "id": "d",
+              "text": "«Generosidad, porque arriesga ser descubierta para ayudar a desconocidos en el mar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Tiene respaldo claro en el texto: enciende la luz para barcos que ni siquiera conoce."
+            }
+          ],
+          "positiveFeedback": "¡Ojo crítico impecable! Aunque proteger animales y reciclar sean valores estupendos, no existe ni una sola pista de ellos en la escena de Alba y los escollos.",
+          "missionConnection": "Aprender a exigir pruebas textuales te evitará interpretaciones vacías en tu portfolio y te entrenará para la SA8.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-2-c2-s1",
+              "stepTitle": "Paso 1 · Comprobar qué ocurre realmente en el fragmento",
+              "question": "En la escena de Alba, ¿de qué trata su decisión: de apagar luces frente a guiar barcos entre escollos, o de reciclar plásticos en bosques?",
+              "clue": "Vuelve a mirar las palabras clave: «lámparas», «vela», «barcos», «escollos».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Trata de arriesgarse desobedeciendo una prohibición para salvar barcos; no menciona bosques ni plásticos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ya sabemos qué afirmación se ha inventado sin respaldo."
+                },
+                {
+                  "id": "b",
+                  "text": "Habla directamente de animales salvajes en el bosque.",
+                  "isRightDirection": false,
+                  "feedback": "Relee el fragmento: estamos en una isla junto al mar, no en un bosque con animales."
+                }
+              ]
+            },
+            {
+              "id": "st7-2-c2-s2",
+              "stepTitle": "Paso 2 · Confirmar qué pide la pregunta",
+              "question": "Recuerda que el reto te pide señalar la opción que COMETE EL ERROR de inventar un valor sin respaldo. ¿Cuál es?",
+              "clue": "Es la de los animales salvajes y el reciclaje de plásticos.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de «protección de animales salvajes y reciclaje de plásticos en los bosques».",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La de «valentía y responsabilidad para evitar que los barcos choquen».",
+                  "isRightDirection": false,
+                  "feedback": "Esa está perfectamente respaldada por el texto."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-2-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Comprobar respaldo textual",
+            "prompt": "En un relato, un aprendiz devuelve una moneda de oro que encontró olvidada en el mostrador aunque nadie lo vio. ¿Qué valor SÍ está respaldado por esa pista?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Honestidad e integridad, porque actúa bien incluso cuando nadie lo vigila.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Amor por la música clásica.",
+                "isCorrect": false,
+                "wrongHintBrief": "No hay ninguna pista sobre música en el relato."
+              },
+              {
+                "id": "c",
+                "text": "Ahorro energético.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ese valor no guarda relación con devolver una moneda."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Devolver la moneda cuando nadie miraba» es la pista perfecta de la honestidad.",
+            "socraticMiniHint": "Relaciona devolver algo valioso sin ser visto con el valor ético que demuestra."
+          }
+        },
+        {
+          "id": "st7-2-c3",
+          "conceptTag": "detectar-dilema-etico-choque-valores",
+          "conceptLabel": "Identificar un dilema ético cuando dos valores legítimos entran en conflicto en la obra",
+          "type": "case-analysis",
+          "typeLabel": "El gran dilema de la obra · Ficha 2",
+          "criterionId": "4.1-val",
+          "oaId": "OA2",
+          "saberBasico": "C · Identificación de dilemas éticos implícitos para la tertulia",
+          "prompt": "Las mejores obras para una tertulia dialógica no enfrentan a un «bueno perfecto» contra un «malo absoluto», sino que plantean un DILEMA ÉTICO donde dos valores chocan. Lee: «El mejor amigo de Sofía copió el diseño de la maqueta ganadora. Si Sofía habla, su amigo perderá el premio y se enfadará; si calla, otra compañera perderá el reconocimiento que merecía». ¿Qué dilema ético plantea la obra?",
+          "contextCard": {
+            "badge": "Sesión 2 · Dilemas para la tertulia",
+            "title": "Cuando dos valores chocan",
+            "body": "En un dilema ético verdadero cuesta decidir porque las dos opciones defienden algo valioso. Reconocer ese choque prepara el debate de la Sesión 8.",
+            "highlight": "Identifica qué dos valores tiran de Sofía en direcciones opuestas."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Un dilema entre la lealtad personal hacia un amigo y la justicia/honestidad hacia la compañera perjudicada.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Un problema técnico sobre qué pegamento usar en las maquetas.",
+              "isCorrect": false,
+              "wrongHintBrief": "No es un problema técnico, sino una decisión moral difícil."
+            },
+            {
+              "id": "c",
+              "text": "No existe ningún dilema porque las maquetas no son importantes.",
+              "isCorrect": false,
+              "wrongHintBrief": "El premio y la confianza entre amigos sí generan un conflicto ético real."
+            },
+            {
+              "id": "d",
+              "text": "Un dilema entre ir de excursión a la montaña o a la playa.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso sería una preferencia de ocio, no el conflicto moral del fragmento."
+            }
+          ],
+          "positiveFeedback": "¡Dilema identificado con precisión quirúrgica! El choque entre lealtad al amigo y justicia/honestidad hacia la autora real es exactamente lo que hace apasionante una tertulia dialógica.",
+          "missionConnection": "Ahora aprenderemos en la Estación 3 a nombrar estos valores con léxico abstracto y a matizarlos con «pero» y «porque».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-2-c3-s1",
+              "stepTitle": "Paso 1 · Mirar los dos lados de la balanza",
+              "question": "Si Sofía calla, ¿qué valor está intentando proteger? ¿Y si habla, qué otro valor defiende?",
+              "clue": "Callar protege la amistad (lealtad); hablar defiende la verdad y a la autora real (justicia/honestidad).",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Por un lado tira la lealtad a su amigo; por el otro, la justicia y la honestidad hacia la compañera.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Dos valores importantes tiran en sentidos contrarios: eso es un dilema ético."
+                },
+                {
+                  "id": "b",
+                  "text": "Solo duda sobre qué material comprar para la maqueta.",
+                  "isRightDirection": false,
+                  "feedback": "El problema no es de materiales, sino de decidir entre proteger a su amigo o hacer justicia."
+                }
+              ]
+            },
+            {
+              "id": "st7-2-c3-s2",
+              "stepTitle": "Paso 2 · Confirmar la formulación del dilema",
+              "question": "¿Cuál de las opciones nombra con claridad el choque entre lealtad y justicia/honestidad?",
+              "clue": "Es la primera opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "El dilema entre la lealtad hacia un amigo y la justicia/honestidad hacia la compañera perjudicada.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "Un dilema entre ir a la montaña o a la playa.",
+                  "isRightDirection": false,
+                  "feedback": "Eso no tiene relación con la escena de Sofía."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-2-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Reconocer un dilema ético",
+            "prompt": "En «La jaula de cristal», un padre mantiene encerrado a un pájaro raro para que no lo hieran los halcones, pero el pájaro deja de cantar cada día más triste. ¿Qué dos valores chocan?",
+            "options": [
+              {
+                "id": "a",
+                "text": "La protección (seguridad) frente a la libertad y el bienestar del pájaro.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "La puntualidad frente a la memoria.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ninguno de esos dos valores aparece en el dilema del pájaro."
+              },
+              {
+                "id": "c",
+                "text": "No hay ningún dilema porque la jaula es bonita.",
+                "isCorrect": false,
+                "wrongHintBrief": "Aunque la jaula sea de cristal, el pájaro pierde la alegría al perder su libertad."
+              }
+            ],
+            "positiveFeedback": "¡Excelente lectura profunda! Protección frente a libertad es uno de los grandes dilemas universales de la literatura.",
+            "socraticMiniHint": "Piensa qué busca el padre al encerrarlo y qué pierde el pájaro al estar dentro."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 2",
+        "prompt": "¡Rastreador de valores certificado! Ya sabes conectar pistas textuales con valores implícitos y dilemas éticos. ¡Vamos a la Estación 3: La fuerza del «pero» y el «porque» + Valores abstractos!"
+      }
+    },
+    {
+      "id": "st7-3",
+      "order": 3,
+      "title": "La Fuerza del «Pero» y el «Porque» + Valores Abstractos",
+      "subtitle": "Cohesiona tu opinión lectora con conectores de contraste y causa y nombra los dilemas con precisión léxica.",
+      "phase": "Explicar y Práctica guiada",
+      "sessionsRef": "Sesiones 3–4 · A3 y A4 · Fichas 3 y 4",
+      "icon": "GitBranch",
+      "accentColor": "amber",
+      "criterionIds": [
+        "9.1-con",
+        "9.1-lex"
+      ],
+      "oaIds": [
+        "OA3",
+        "OA4"
+      ],
+      "saberBasicoSummary": "Conectores de causa y contraste para dar rigor a la opinión y sustantivos abstractos precisos para nombrar valores",
+      "introStory": "Ya sabes descubrir lo invisible; ahora toca contarlo con rigor de 5.º de Primaria. En las Sesiones 3 y 4 entrenamos dos herramientas inseparables: los conectores de causa («porque», «ya que») y contraste («pero», «sin embargo», «aunque»), y el Mural de Valores Abstractos para jubilar frases vagas como «hizo una cosa buena».",
+      "helperPoster": {
+        "title": "Cartel de aula · Conectores y Mural de Valores (Fichas 3 y 4)",
+        "subtitle": "Herramientas lingüísticas para dar profundidad a tu opinión:",
+        "items": [
+          {
+            "label": "Conectores de causa (sostienen)",
+            "detail": "«porque», «ya que», «puesto que», «debido a que» → justifican tu interpretación con pistas del libro."
+          },
+          {
+            "label": "Conectores de contraste (matizan)",
+            "detail": "«pero», «sin embargo», «aunque», «no obstante» → muestran las dos caras de un dilema o matizan tu juicio."
+          },
+          {
+            "label": "Mural de valores abstractos",
+            "detail": "Justicia, lealtad, honestidad, libertad, empatía, valentía, solidaridad, integridad, coherencia."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st7-3-c1",
+          "conceptTag": "conectores-causa-contraste-opinion",
+          "conceptLabel": "Combinar conectores de contraste y causa para argumentar y matizar una interpretación literaria",
+          "type": "editing-lab",
+          "typeLabel": "La fuerza del «pero» y el «porque» · Ficha 3",
+          "criterionId": "9.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Conectores de contraste y causa para dar rigor a la opinión",
+          "prompt": "Riesgo de la Sesión 3: soltar una opinión sin argumentar ni matizar. Completa esta reflexión sobre el dilema de Sofía con conectores de CONTRASTE y CAUSA:\n«___ comprendo que Sofía quiera proteger a su amigo, considero que debe decir la verdad, ___ guardar silencio perjudicaría injustamente a la autora real de la maqueta; ___, hablar primero con su amigo en privado podría ayudarle a reconocer el error.»",
+          "contextCard": {
+            "badge": "Sesión 3 · Ficha 3",
+            "title": "El «porque» sostiene; el «pero» matiza",
+            "body": "Una opinión madura en 5.º no es de blanco o negro: reconoce la complejidad del dilema usando conectores de contraste y fundamenta su postura con conectores de causa.",
+            "highlight": "Comprueba la función de cada hueco: 1) concesión/contraste · 2) causa · 3) matiz/contraste."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Aunque / porque (o ya que) / sin embargo",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Porque / aunque / porque",
+              "isCorrect": false,
+              "wrongHintBrief": "«Porque comprendo...» y «aunque guardar silencio perjudicaría» invierten las relaciones de causa y contraste."
+            },
+            {
+              "id": "c",
+              "text": "Y / y / y",
+              "isCorrect": false,
+              "wrongHintBrief": "Encadenar «y» no expresa ni el contraste ni la justificación causal."
+            },
+            {
+              "id": "d",
+              "text": "Entonces / luego / después",
+              "isCorrect": false,
+              "wrongHintBrief": "Son conectores temporales de orden, no de causa ni de contraste."
+            }
+          ],
+          "positiveFeedback": "¡Cohesión argumentativa magistral! «Aunque» concede el valor de la amistad, «porque / ya que» sostiene el argumento de la justicia y «sin embargo» añade un matiz empático y constructivo.",
+          "missionConnection": "Cuando redactes tu reseña crítica en la Sesión 6, encadenar contraste y causa así te llevará directo al nivel 4.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-3-c1-s1",
+              "stepTitle": "Paso 1 · Analizar el primer y segundo hueco",
+              "question": "«Comprender que quiera proteger a su amigo» choca con «considerar que debe decir la verdad». ¿Qué conector abre esa idea opuesta? ¿Y cuál explica la razón («guardar silencio perjudicaría»)?",
+              "clue": "Contraste inicial = «Aunque»; causa = «porque» o «ya que».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Aunque» abre la concesión de contraste y «porque / ya que» introduce la razón.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ya tenemos las dos piezas principales encajadas."
+                },
+                {
+                  "id": "b",
+                  "text": "«Entonces» y «luego» porque cuentan el orden del tiempo.",
+                  "isRightDirection": false,
+                  "feedback": "Aquí no narramos qué pasó después, sino que argumentamos y contrastamos ideas."
+                }
+              ]
+            },
+            {
+              "id": "st7-3-c1-s2",
+              "stepTitle": "Paso 2 · El matiz final tras punto y coma",
+              "question": "Tras «; ___, hablar primero con su amigo en privado...» queremos introducir un matiz elegante. ¿Qué conector encaja?",
+              "clue": "Busca un conector de contraste muy usado tras punto y coma.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«sin embargo».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y elige «Aunque / porque (o ya que) / sin embargo»."
+                },
+                {
+                  "id": "b",
+                  "text": "«y».",
+                  "isRightDirection": false,
+                  "feedback": "«Y» no marca ningún matiz ni contraste."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-3-c1-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Causa y contraste",
+            "prompt": "Completa la reseña: «El final del relato sorprende al lector ___ rompe lo esperado; ___, resulta coherente ___ el autor dejó pistas desde el primer capítulo».",
+            "options": [
+              {
+                "id": "a",
+                "text": "porque / sin embargo / ya que",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "pero / porque / aunque",
+                "isCorrect": false,
+                "wrongHintBrief": "Invierte las relaciones de causa y contraste en los tres huecos."
+              },
+              {
+                "id": "c",
+                "text": "y / además / después",
+                "isCorrect": false,
+                "wrongHintBrief": "No marca ni la causa ni el contraste entre sorprender y ser coherente."
+              }
+            ],
+            "positiveFeedback": "¡Excelente dominio de conectores! Tu frase suena rigurosa y llena de matiz.",
+            "socraticMiniHint": "Usa causa en el primero y el tercero, y contraste tras el punto y coma."
+          }
+        },
+        {
+          "id": "st7-3-c2",
+          "conceptTag": "lexico-abstracto-precision",
+          "conceptLabel": "Sustituir expresiones vagas por sustantivos abstractos precisos de valores",
+          "type": "editing-lab",
+          "typeLabel": "Valores abstractos · Ficha 4",
+          "criterionId": "9.1-lex",
+          "oaId": "OA4",
+          "saberBasico": "D · Vocabulario abstracto de los valores (justicia, lealtad…)",
+          "prompt": "Riesgo de la Sesión 4: usar vocabulario vago («fue buena gente», «hizo una cosa fea»). Mejora esta frase de ficha de lectura sustituyendo las partes vagas por TÉRMINOS ABSTRACTOS PRECISOS del mural:\n«En el capítulo 4, el protagonista demuestra una cosa muy buena al defender al alumno nuevo, aunque se enfrenta a lo malo que hace el grupo por miedo.»",
+          "contextCard": {
+            "badge": "Sesión 4 · Mural de valores abstractos",
+            "title": "Nombrar con exactitud el dilema",
+            "body": "El léxico abstracto (valentía, justicia, solidaridad, cobardía, intolerancia, empatía, lealtad, libertad) nos permite pensar y hablar con mucha mayor claridad.",
+            "highlight": "Cambia «una cosa muy buena» y «lo malo que hace el grupo» por sustantivos abstractos exactos."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«En el capítulo 4, el protagonista demuestra valentía y solidaridad al defender al alumno nuevo, aunque se enfrenta a la injusticia y al silencio cómplice del grupo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«En el capítulo 4, el protagonista hace algo súper guay aunque el grupo hace cosas feas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue usando expresiones vagas e infantiles («súper guay», «cosas feas»)."
+            },
+            {
+              "id": "c",
+              "text": "«En el capítulo 4, el protagonista demuestra mochila y cuaderno frente a la pizarra del grupo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Mochila», «cuaderno» y «pizarra» son sustantivos concretos (objetos), no valores abstractos."
+            },
+            {
+              "id": "d",
+              "text": "«En el capítulo 4 pasa algo bueno y algo malo a la vez.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es todavía más vago que la frase original."
+            }
+          ],
+          "positiveFeedback": "¡Qué salto de calidad expresiva! «Valentía», «solidaridad», «injusticia» y «silencio cómplice» enfocan el dilema con nitidez de 5.º de Primaria.",
+          "missionConnection": "Cuando en la tertulia uses términos abstractos así de exactos, todo el club entenderá al instante el fondo ético de tu lectura.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-3-c2-s1",
+              "stepTitle": "Paso 1 · Distinguir sustantivos abstractos de concretos y palabras comodín",
+              "question": "¿Cuál de estos grupos contiene verdaderos SUSTANTIVOS ABSTRACTOS de valores?",
+              "clue": "Los abstractos nombran ideas, sentimientos o principios que no se pueden tocar físicamente.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Valentía, solidaridad, justicia, lealtad, libertad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Esas palabras nombran con precisión los valores y dilemas humanos."
+                },
+                {
+                  "id": "b",
+                  "text": "«Cosa buena», «súper guay» o «mochila».",
+                  "isRightDirection": false,
+                  "feedback": "«Cosa buena» es vago y «mochila» es un objeto concreto."
+                }
+              ]
+            },
+            {
+              "id": "st7-3-c2-s2",
+              "stepTitle": "Paso 2 · Elegir la frase que precisa ambos lados del capítulo",
+              "question": "¿Qué versión sustituye «una cosa muy buena» por «valentía y solidaridad» y «lo malo del grupo» por «la injusticia y el silencio cómplice»?",
+              "clue": "Es la primera opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que emplea «valentía», «solidaridad», «injusticia» y «silencio cómplice».",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice «pasa algo bueno y algo malo a la vez».",
+                  "isRightDirection": false,
+                  "feedback": "Eso mantiene el vocabulario vago que queremos superar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-3-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Elegir el término abstracto exacto",
+            "prompt": "Un personaje devuelve el mérito de un invento a su compañera aunque el jurado ya le aplaudía a él. ¿Qué término abstracto nombra con más exactitud su actitud?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Honestidad e integridad.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Una cosa bonita.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una expresión vaga, no un término abstracto preciso."
+              },
+              {
+                "id": "c",
+                "text": "Velocidad física.",
+                "isCorrect": false,
+                "wrongHintBrief": "No corresponde al valor ético de reconocer la autoría ajena."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Honestidad e integridad nombran con total precisión ese gesto.",
+            "socraticMiniHint": "Busca el sustantivo abstracto que define decir la verdad y reconocer lo que es justo."
+          }
+        },
+        {
+          "id": "st7-3-c3",
+          "conceptTag": "matizar-dilema-lexico-y-conectores",
+          "conceptLabel": "Matizar un dilema ético combinando léxico abstracto rico y conectores de causa y contraste",
+          "type": "decision",
+          "typeLabel": "Nivel 4 · Rigor y matiz",
+          "criterionId": "9.1-lex",
+          "oaId": "OA4",
+          "saberBasico": "D · Integración de léxico abstracto y conectores en la interpretación crítica",
+          "prompt": "Compara estas cuatro valoraciones sobre «La jaula de cristal» (donde el padre encierra al pájaro para protegerlo). ¿Cuál alcanza el NIVEL 4 combinando léxico abstracto preciso, pistas del texto y conectores de causa y contraste?",
+          "contextCard": {
+            "badge": "Sesiones 3 y 4 · Síntesis lingüística",
+            "title": "Matizar un dilema con rigor",
+            "body": "En el nivel 4 de la rúbrica, el lector no juzga de forma simple («el padre es malo»): matiza las intenciones con sustantivos abstractos y conectores.",
+            "highlight": "Busca: valores abstractos + pista textual + conector de contraste + conector causal."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«El padre es muy malo porque encierra al pájaro y eso no mola.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Simplifica el dilema sin matices y usa vocabulario pobre («no mola»)."
+            },
+            {
+              "id": "b",
+              "text": "«Aunque el padre actúa movido por la protección y el afecto hacia el pájaro, su decisión vulnera la libertad del animal; por ello, el relato muestra que cuidar sin empatía puede apagar la alegría, ya que el pájaro deja de cantar en la jaula.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«La jaula era de cristal y estaba en el desván de una casa antigua.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es pura descripción literal sin interpretación ni valores."
+            },
+            {
+              "id": "d",
+              "text": "«Libertad, justicia, lealtad y paz son palabras muy importantes en la vida.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Enumera palabras sueltas sin analizar el dilema concreto de la obra."
+            }
+          ],
+          "positiveFeedback": "¡Interpretación de nivel 4 sobresaliente! Matizas protección y afecto frente a libertad y empatía, enlazas con «aunque», «por ello» y «ya que», y lo anclas en la pista del pájaro que deja de cantar.",
+          "missionConnection": "Con este nivel de rigor ya estás preparado para construir tu Portfolio Digital y redactar tu reseña crítica en la Estación 4.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-3-c3-s1",
+              "stepTitle": "Paso 1 · Comprobar si matiza los dos lados del dilema",
+              "question": "¿Por qué «El padre es muy malo y eso no mola» es una valoración superficial comparada con reconocer su intención de protección y a la vez señalar que vulnera la libertad?",
+              "clue": "Matizar significa ver la complejidad del personaje en lugar de ponerle una etiqueta simple.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque el dilema es interesante justo porque el padre quiere proteger, pero al encerrarlo daña la libertad y la alegría del pájaro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Así piensa un lector crítico de 5.º."
+                },
+                {
+                  "id": "b",
+                  "text": "En los libros todos los personajes son siempre buenos o malos del todo.",
+                  "isRightDirection": false,
+                  "feedback": "En la buena literatura los personajes suelen tener motivos complejos que merecen ser matizados."
+                }
+              ]
+            },
+            {
+              "id": "st7-3-c3-s2",
+              "stepTitle": "Paso 2 · Verificar conectores, léxico y pista textual",
+              "question": "¿Cuál de las opciones une «protección», «libertad», «empatía», los conectores «aunque / por ello / ya que» y la pista de que el pájaro deja de cantar?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que empieza con «Aunque el padre actúa movido por la protección y el afecto...».",
+                  "isRightDirection": true,
+                  "feedback": "¡De diez! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que solo enumera «Libertad, justicia, lealtad y paz son importantes».",
+                  "isRightDirection": false,
+                  "feedback": "Enumerar palabras abstractas sin conectarlas con la obra no analiza el dilema."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-3-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Opinión con matiz",
+            "prompt": "¿Cuál de estas frases matiza mejor el dilema de «La plaza de los muros altos»?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Aunque guardar silencio ofrecía comodidad a los vecinos, la protagonista eligió la justicia porque creía en la igualdad de toda la plaza.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«La protagonista fue buena y los demás fueron malos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No usa léxico abstracto preciso ni conectores que maticen el dilema."
+              },
+              {
+                "id": "c",
+                "text": "«La plaza tenía muros altos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Solo repite un dato literal del título."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Comodidad frente a justicia con «aunque» y «porque» demuestra gran madurez lectora.",
+            "socraticMiniHint": "Elige la frase que contrapone dos valores abstractos con «aunque» y «porque»."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 3",
+        "prompt": "¡Conectores y valores abstractos dominados! Ya matizas dilemas literarios con cohesión y precisión. ¡Pasamos a construir tu Portfolio Digital y tu Reseña Crítica en la Estación 4!"
+      }
+    },
+    {
+      "id": "st7-4",
+      "order": 4,
+      "title": "Arquitectos del Portfolio y Bisturí de Opiniones",
+      "subtitle": "Estructura tu portfolio digital de lectura sin caos y redacta una reseña crítica que interprete en vez de resumir.",
+      "phase": "Elaborar · Producción",
+      "sessionsRef": "Sesiones 5–6 · A5 y A6 · Ficha 5",
+      "icon": "BookOpen",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "7.2-por",
+        "9.1-con"
+      ],
+      "oaIds": [
+        "OA5",
+        "OA3"
+      ],
+      "saberBasicoSummary": "Estructuración ordenada del portfolio digital de lectura y redacción de la reseña crítica integrando inferencias, valores y conectores",
+      "introStory": "¡Manos a la obra en los Chromebooks y el cuaderno! En la Sesión 5 diseñamos la arquitectura de nuestro portfolio digital de lectura para el «Rincón lector» sin caer en un portfolio caótico. Y en la Sesión 6 pasamos el Bisturí de Opiniones para que nuestra reseña crítica interprete y valore, nunca sea un simple resumen.",
+      "helperPoster": {
+        "title": "Cartel de aula · Portfolio Digital y Reseña Crítica (Sesiones 5 y 6)",
+        "subtitle": "Claves para organizar tu recorrido lector y redactar con profundidad:",
+        "items": [
+          {
+            "label": "Estructura del Portfolio (Ficha 5)",
+            "detail": "1) Portada e identidad lectora · 2) Ficha de la obra y su iceberg (pistas → valores) · 3) Reseña crítica editada · 4) Podcast de la tertulia · 5) Diana y reflexión final."
+          },
+          {
+            "label": "Reseña ≠ Resumen",
+            "detail": "Riesgo de la S6: contar todo lo que pasa sin valorar. Sitúa la obra en 2 líneas y dedica el cuerpo a interpretar lo implícito y argumentar tu opinión."
+          },
+          {
+            "label": "Andamiaje DUA / SLD",
+            "detail": "Usa el planificador de reseña (y voz a texto si te ayuda): lo que importa es la profundidad de tus inferencias y razones."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st7-4-c1",
+          "conceptTag": "arquitectura-portfolio-digital",
+          "conceptLabel": "Estructurar el portfolio digital de lectura con secciones claras que muestren un recorrido lector",
+          "type": "decision",
+          "typeLabel": "Arquitectos del portfolio · Sesión 5",
+          "criterionId": "7.2-por",
+          "oaId": "OA5",
+          "saberBasico": "B · Creación y gestión estructurada del portfolio digital de lectura",
+          "prompt": "Riesgo de la Sesión 5: crear un «portfolio caótico» donde se amontonan enlaces y textos sin orden. ¿Qué estructura de portfolio digital alcanza el nivel avanzado mostrando un auténtico recorrido lector personal?",
+          "contextCard": {
+            "badge": "Sesión 5 · Ficha 5 (Plantilla de portfolio)",
+            "title": "Ordenar para comunicar",
+            "body": "Tu portfolio se publicará en el «Rincón lector» para que compañeros y familias descubran tus lecturas. Cada sección debe tener un propósito claro.",
+            "highlight": "Comprueba que incluya identidad lectora, pistas/valores, reseña crítica, podcast y metacognición."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Un único documento sin títulos donde pego todas las fichas mezcladas y cinco gifs animados que parpadean.",
+              "isCorrect": false,
+              "wrongHintBrief": "Resulta caótico y los adornos distraen en lugar de mostrar tu recorrido lector."
+            },
+            {
+              "id": "b",
+              "text": "Un portfolio ordenado en secciones claras con la plantilla: 1) Mi perfil de lector/a, 2) El iceberg de la obra (pistas y valores), 3) Reseña crítica argumentada, 4) Podcast de nuestra tertulia y 5) Mi diana reflexiva.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Solo la portada del libro copiada de internet y una puntuación de estrellas sin escribir ninguna reflexión.",
+              "isCorrect": false,
+              "wrongHintBrief": "Está incompleto: faltan las reseñas críticas, las pistas textuales y tus reflexiones."
+            },
+            {
+              "id": "d",
+              "text": "Una lista larga de títulos de libros que nunca he leído para que parezca más grande.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un portfolio muestra tu lectura real y personal, nunca una lista falsa."
+            }
+          ],
+          "positiveFeedback": "¡Arquitectura de nivel 4! Tus cinco secciones ordenadas con la plantilla convierten el portfolio en un verdadero mapa de tu crecimiento como lector crítico.",
+          "missionConnection": "Cuando termines la SA7, este portfolio lucirá en el «Rincón lector» listo para inspirar a otros lectores.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-4-c1-s1",
+              "stepTitle": "Paso 1 · ¿Por qué falla el documento sin títulos ni secciones?",
+              "question": "Si alguien del «Rincón lector» abre un portfolio donde todo está pegado sin títulos ni orden, ¿podrá seguir tu recorrido lector?",
+              "clue": "Piensa en el riesgo de la Sesión 5: «portfolio caótico».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No; sin secciones claras no se distinguen las pistas, la reseña ni el podcast.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La plantilla sirve precisamente para dar claridad y sentido a cada pieza."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, cuantos más gifs animados tenga, mejor es el portfolio.",
+                  "isRightDirection": false,
+                  "feedback": "Los adornos excesivos nunca sustituyen a una organización limpia y reflexiones profundas."
+                }
+              ]
+            },
+            {
+              "id": "st7-4-c1-s2",
+              "stepTitle": "Paso 2 · Comprobar las piezas esenciales de la plantilla",
+              "question": "¿Cuál de las opciones reúne perfil lector, iceberg de pistas/valores, reseña crítica, podcast y diana reflexiva?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "El portfolio organizado en cinco secciones claras siguiendo la plantilla de la Ficha 5.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "Solo la portada del libro y unas estrellas sin reflexiones.",
+                  "isRightDirection": false,
+                  "feedback": "Sin reseña ni reflexiones el portfolio queda vacío de contenido lector."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-4-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Orden del portfolio",
+            "prompt": "Al final de la Sesión 5 compartes una sección de tu portfolio con la clase. ¿Qué detalle demuestra que tu portfolio está bien cuidado?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Tiene títulos claros por sección, espacio reservado para el podcast y una ficha de pistas y valores bien legible.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Tiene texto amarillo muy pequeño sobre fondo blanco que cuesta leer.",
+                "isCorrect": false,
+                "wrongHintBrief": "Rompe la legibilidad y el diseño cuidado (DUA)."
+              },
+              {
+                "id": "c",
+                "text": "Está mezclado con deberes de otras asignaturas sin clasificar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Hace el portfolio desordenado y confuso."
+              }
+            ],
+            "positiveFeedback": "¡Excelente criterio! Claridad visual + estructura ordenada hacen que dé gusto explorar tu portfolio.",
+            "socraticMiniHint": "Elige la opción que prioriza títulos claros, buena legibilidad y orden de secciones."
+          }
+        },
+        {
+          "id": "st7-4-c2",
+          "conceptTag": "resena-critica-vs-resumen",
+          "conceptLabel": "Distinguir una reseña crítica argumentada de un simple resumen del argumento",
+          "type": "classification",
+          "typeLabel": "Bisturí de opiniones · Sesión 6",
+          "criterionId": "7.2-por",
+          "oaId": "OA5",
+          "saberBasico": "B · Diferencia entre resumen literal y reseña crítica interpretativa",
+          "prompt": "Riesgo de la Sesión 6: escribir una «reseña que resume sin valorar». Lee estos cuatro fragmentos sobre «El secreto del cuaderno perdido». ¿Cuál es una verdadera RESEÑA CRÍTICA y NO un simple resumen?",
+          "contextCard": {
+            "badge": "Sesión 6 · Del planificador a la reseña",
+            "title": "Contar poco para interpretar mucho",
+            "body": "En una reseña crítica NO contamos capítulo por capítulo (y menos aún destripamos el final). Presentamos brevemente el conflicto y argumentamos qué valores esconde y por qué hace pensar.",
+            "highlight": "Busca: interpretación entre líneas + valor abstracto + conectores de causa/contraste + recomendación razonada."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Primero Sofía encuentra un cuaderno, luego va a casa de su amigo, después hablan en el patio, al día siguiente llegan al concurso y al final ganan el premio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es un resumen paso a paso que además cuenta el final sin interpretar nada."
+            },
+            {
+              "id": "b",
+              "text": "«Esta novela engancha porque plantea un dilema muy real entre la lealtad y la honestidad. Aunque al principio cuesta entender el silencio de Sofía, sus gestos revelan el miedo a perder una amistad; sin embargo, la obra nos hace pensar que la verdadera lealtad nunca exige tapar una injusticia. La recomiendo a lectores que disfrutan leyendo entre líneas.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«El libro tiene 112 páginas, tapa blanda y dibujos en blanco y negro. Me ha gustado mucho.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Solo da datos físicos del libro y un «me ha gustado mucho» sin argumentar."
+            },
+            {
+              "id": "d",
+              "text": "«Es un libro súper chulo y guay que le doy un 10 de 10 porque sí.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Son palabras comodín y una nota sin ninguna pista textual ni argumento."
+            }
+          ],
+          "positiveFeedback": "¡Reseña crítica de periódico cultural! No destripa el argumento, nombra el dilema («lealtad y honestidad»), interpreta los silencios, matiza con «aunque / sin embargo» y justifica su recomendación.",
+          "missionConnection": "Este es el modelo exacto que usarás al redactar tu propia reseña en la Ficha de la Sesión 6.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-4-c2-s1",
+              "stepTitle": "Paso 1 · Descartar el resumen y las palabras comodín",
+              "question": "¿Por qué «Primero Sofía encuentra... luego... después... al final» NO es una reseña crítica?",
+              "clue": "Comprueba si analiza algún valor implícito o da alguna valoración razonada.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque solo enumera los hechos literales en orden (resumen) sin interpretar ni argumentar.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Resumir cuenta lo que pasa; reseñar explica qué significa y por qué vale la pena."
+                },
+                {
+                  "id": "b",
+                  "text": "Porque le falta decir cuántas páginas tiene el libro.",
+                  "isRightDirection": false,
+                  "feedback": "Lo que falta es interpretación de valores, inferencias y opinión argumentada."
+                }
+              ]
+            },
+            {
+              "id": "st7-4-c2-s2",
+              "stepTitle": "Paso 2 · Identificar la reseña con valores y conectores",
+              "question": "¿Qué texto nombra «lealtad», «honestidad» e «injusticia», usa «porque / aunque / sin embargo» y recomienda el libro con razones?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que analiza el silencio de Sofía, la lealtad frente a la honestidad y recomienda la obra para leer entre líneas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice «súper chulo y guay, 10 de 10 porque sí».",
+                  "isRightDirection": false,
+                  "feedback": "Eso carece totalmente de análisis literario y rigor."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-4-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · ¿Resumen o reseña crítica?",
+            "prompt": "¿Cuál de estos dos comienzos pertenece a una RESEÑA CRÍTICA y no a un resumen?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Lo más valioso de “La plaza de los muros altos” es cómo muestra la injusticia mediante pequeños silencios cotidianos, ya que invita al lector a preguntarse cuándo debemos alzar la voz.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«En el capítulo 1 salen unos muros, en el capítulo 2 llega una niña y en el capítulo 3 derrumban la pared.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Solo resume los capítulos uno tras otro y además destripa el final."
+              },
+              {
+                "id": "c",
+                "text": "«Este libro está bien.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No interpreta ni ofrece ningún argumento."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Comienzas analizando el valor implícito y el efecto en el lector sin destripar la trama.",
+            "socraticMiniHint": "Elige el texto que interpreta el sentido implícito con «ya que» y léxico abstracto."
+          }
+        },
+        {
+          "id": "st7-4-c3",
+          "conceptTag": "planificador-resena-apoyo-dua",
+          "conceptLabel": "Aplicar el planificador de reseña (y apoyos DUA) integrando pista textual, inferencia, valor y conectores",
+          "type": "editing-lab",
+          "typeLabel": "Planificador de reseña · Sesión 6",
+          "criterionId": "9.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Planificación y redacción cohesionada de la reseña crítica",
+          "prompt": "Usamos el planificador de reseña de la Sesión 6 (genial también con dictado voz a texto si lo necesitas): ① Pista textual («dejó la ventana entornada») · ② Inferencia (comprende que cuidar no es encerrar) · ③ Valores (libertad y empatía) · ④ Conectores («porque», «sin embargo»). ¿Qué párrafo integra las CUATRO piezas con máxima cohesión?",
+          "contextCard": {
+            "badge": "Sesión 6 · Planificador + DUA",
+            "title": "Ensamblar las cuatro piezas",
+            "body": "El planificador garantiza que ninguna pieza clave se pierda al redactar la reseña crítica. En 5.º, apoyarse en un esquema o en voz a texto ayuda a centrar toda la energía en pensar con profundidad.",
+            "highlight": "Comprueba que estén las 4 piezas: pista + inferencia + valores + conectores."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«El gesto final de dejar la ventana entornada resulta muy emocionante porque demuestra que el personaje por fin comprende que cuidar no es encerrar; sin embargo, le cuesta dar ese paso ya que vencer el miedo exige empatía y respeto por la libertad del otro.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Dejó la ventana abierta y ya está. Es un libro sobre libertad.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es demasiado pobre: faltan la inferencia profunda, la empatía y los conectores de contraste y causa."
+            },
+            {
+              "id": "c",
+              "text": "«Me gustó la ventana porque era de cristal y se veía el cielo azul.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Se queda en un detalle físico sin inferir ni nombrar los valores."
+            },
+            {
+              "id": "d",
+              "text": "«Libertad. Empatía. Ventana entornada. Porque. Sin embargo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Son palabras sueltas del planificador sin redactar en oraciones cohesionadas."
+            }
+          ],
+          "positiveFeedback": "¡Párrafo digno de publicación! Integra la pista («dejar la ventana entornada»), la inferencia («cuidar no es encerrar»), los valores («empatía y libertad») y los conectores («porque», «sin embargo», «ya que»).",
+          "missionConnection": "Ahora llevaremos este borrador a la Mesa de Edición en la Estación 5 para afinar todavía más el rigor de las inferencias.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-4-c3-s1",
+              "stepTitle": "Paso 1 · Comprobar que están las cuatro piezas redactadas",
+              "question": "¿Por qué no sirven ni «Libertad. Empatía. Ventana.» ni «Me gustó la ventana porque era de cristal»?",
+              "clue": "Una no construye oraciones y la otra se queda en lo literal físico.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque necesitamos oraciones cohesionadas que conecten la pista con la inferencia y los valores abstractos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El planificador es el puente hacia un párrafo redactado con fluidez."
+                },
+                {
+                  "id": "b",
+                  "text": "En realidad las palabras sueltas ya valen como reseña.",
+                  "isRightDirection": false,
+                  "feedback": "Las palabras sueltas son notas previas; la reseña necesita cohesión y conectores."
+                }
+              ]
+            },
+            {
+              "id": "st7-4-c3-s2",
+              "stepTitle": "Paso 2 · Verificar conectores de causa y contraste",
+              "question": "¿Cuál de las opciones une «porque», «sin embargo» y «ya que» con la pista de la ventana entornada, la empatía y la libertad?",
+              "clue": "Es la primera opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que comienza con «El gesto final de dejar la ventana entornada resulta muy emocionante porque...».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice «Dejó la ventana abierta y ya está».",
+                  "isRightDirection": false,
+                  "feedback": "Esa frase apenas desarrolla ninguna inferencia ni matiz."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-4-c3-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Reseña cohesionada",
+            "prompt": "¿Cuál de estas frases integra mejor una pista textual, una inferencia, un valor abstracto y un conector?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Cuando el protagonista devuelve la nota sin firmar, inferimos su modestia porque prefiere la justicia a recibir aplausos.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«El protagonista devolvió una nota sin firmar.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es solo el hecho literal sin inferencia ni valores."
+              },
+              {
+                "id": "c",
+                "text": "«Es un personaje súper simpático.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No cita ninguna pista textual ni usa conectores."
+              }
+            ],
+            "positiveFeedback": "¡Fenomenal! Pista + inferencia + «modestia / justicia» + «porque» en una sola frase redonda.",
+            "socraticMiniHint": "Elige la oración que conecta la pista («devuelve la nota sin firmar») con un valor abstracto y un «porque»."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 4",
+        "prompt": "¡Portfolio estructurado y borrador de reseña crítica listos! Ahora toca afinar el rigor de las inferencias en la Estación 5: Mesa de Edición."
+      }
+    },
+    {
+      "id": "st7-5",
+      "order": 5,
+      "title": "Mesa de Edición del Portfolio",
+      "subtitle": "Revisa reseñas entre pares con la lista de cotejo afinando el rigor de las inferencias y devolviendo dos mejoras concretas.",
+      "phase": "Elaborar · Revisión",
+      "sessionsRef": "Sesión 7 · A7 · Lista de cotejo del portfolio",
+      "icon": "ClipboardCheck",
+      "accentColor": "rose",
+      "criterionIds": [
+        "7.2-por",
+        "4.1-inf"
+      ],
+      "oaIds": [
+        "OA5",
+        "OA1"
+      ],
+      "saberBasicoSummary": "Coevaluación con la lista de cotejo del portfolio centrada en la precisión de inferencias, conectores y devolución de dos mejoras concretas",
+      "introStory": "¡Bienvenidos a la Mesa de Edición! Antes de publicar nuestras reseñas en el portfolio, las revisamos en pareja o trío con la lista de cotejo. Recuerda dos normas clave de la Sesión 7: el foco principal es el RIGOR DE LAS INFERENCIAS (no quedarse solo en las faltas de ortografía), y cada editor devuelve siempre DOS MEJORAS CONCRETAS con respeto.",
+      "helperPoster": {
+        "title": "Cartel de aula · Lista de Cotejo del Editor (Sesión 7)",
+        "subtitle": "Qué miramos al editar la reseña de un compañero:",
+        "items": [
+          {
+            "label": "1. Rigor de la inferencia (Prioridad n.º 1)",
+            "detail": "¿Va más allá del resumen? ¿Cada inferencia se apoya en una pista real del libro?"
+          },
+          {
+            "label": "2. Léxico abstracto y conectores",
+            "detail": "¿Nombra los valores con precisión (justicia, lealtad...) y enlaza con «pero / sin embargo / porque»?"
+          },
+          {
+            "label": "3. Mirada inclusiva (DUA / SLD)",
+            "detail": "Revisar solo ortografía empobrece la coevaluación: valoramos ante todo la profundidad de las ideas y cuidamos el apoyo."
+          },
+          {
+            "label": "4. Regla de las 2 mejoras concretas",
+            "detail": "Destaca 1 acierto real y devuelve 2 propuestas concretas y accionables para editar el portfolio."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st7-5-c1",
+          "conceptTag": "foco-rigor-inferencia-no-solo-ortografia",
+          "conceptLabel": "Centrar la revisión de la Mesa de Edición en la precisión de inferencias y conectores (no solo ortografía)",
+          "type": "case-analysis",
+          "typeLabel": "Mesa de edición · Sesión 7",
+          "criterionId": "7.2-por",
+          "oaId": "OA5",
+          "saberBasico": "B · Coevaluación enfocada al rigor interpretativo e inclusión (SLD)",
+          "prompt": "Riesgo de la Sesión 7: revisar solo la ortografía ignorando el fondo de la reseña. Un compañero con dificultades en la ortografía (SLD) ha escrito una reseña con una idea brillante sobre la lealtad, pero olvidó citar la pista del capítulo 3 y solo usó un «y» en vez de «sin embargo». ¿Cuál es la mejor actuación en la Mesa de Edición?",
+          "contextCard": {
+            "badge": "Sesión 7 · Lista de cotejo del portfolio",
+            "title": "El fondo vale oro",
+            "body": "Nota docente de la S7: el foco de la edición es afinar el rigor de la inferencia y la cohesión; en alumnado con dificultades lectoescritoras (SLD), la ortografía nunca debe eclipsar ni penalizar la profundidad de sus interpretaciones.",
+            "highlight": "Valora su idea profunda y devuélvele dos mejoras concretas de fondo (pista textual + conector)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Rodeo en rojo todas las tildes y le digo que su reseña está mal sin comentar nada sobre sus ideas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Se fija solo en la ortografía, desanima al autor e ignora la lista de cotejo de inferencias."
+            },
+            {
+              "id": "b",
+              "text": "Valoro la profundidad de su reflexión sobre la lealtad y le propongo dos mejoras concretas para el portfolio: 1) citar la pista exacta del capítulo 3 que apoya su inferencia; 2) sustituir «y» por «sin embargo» para matizar el dilema (y le ayudo con calma en el corrector si quiere).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Le pongo «todo genial» sin leer la lista de cotejo para acabar en dos minutos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una coevaluación vaga no ayuda a mejorar la reseña antes de publicarla."
+            },
+            {
+              "id": "d",
+              "text": "Borro su reseña y la reescribo yo con mis propias opiniones sobre el libro.",
+              "isCorrect": false,
+              "wrongHintBrief": "El editor acompaña y sugiere, nunca sustituye la voz ni la lectura del autor."
+            }
+          ],
+          "positiveFeedback": "¡Edición inclusiva y rigurosa! Reconoces la brillantez de su pensamiento, aplicas la lista de cotejo proponiendo dos mejoras clave (pista + conector) y cuidas el respeto emocional.",
+          "missionConnection": "Así es como una Mesa de Edición convierte la coevaluación en un verdadero motor de aprendizaje para todos.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-5-c1-s1",
+              "stepTitle": "Paso 1 · ¿Cuál es el foco prioritario de la Mesa de Edición?",
+              "question": "Si rodeamos solo tildes en rojo sin mirar si hay pistas textuales o conectores, ¿estamos cumpliendo la lista de cotejo del portfolio?",
+              "clue": "Recuerda la nota docente de la Sesión 7: el foco es el rigor de la inferencia.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No; primero debemos valorar la profundidad de la interpretación y revisar pistas, valores y conectores.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La forma se pule con apoyo, pero el corazón de la reseña es pensar entre líneas."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, editar consiste únicamente en corregir tildes con bolígrafo rojo.",
+                  "isRightDirection": false,
+                  "feedback": "Un verdadero editor literario trabaja sobre todo la fuerza de las ideas, las pruebas del texto y la cohesión."
+                }
+              ]
+            },
+            {
+              "id": "st7-5-c1-s2",
+              "stepTitle": "Paso 2 · Aplicar la regla de las dos mejoras concretas",
+              "question": "¿Cuál de las opciones celebra su idea sobre la lealtad y aporta dos mejoras precisas (citar pista del cap. 3 + usar «sin embargo»)?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que valora su reflexión y propone añadir la pista del capítulo 3 y el conector «sin embargo».",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que borra su texto y pone tus propias opiniones.",
+                  "isRightDirection": false,
+                  "feedback": "Cada lector conserva su propia interpretación en el portfolio."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-5-c1-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Lista de cotejo del editor",
+            "prompt": "¿Cuál de estas preguntas pertenece a la lista de cotejo de la Mesa de Edición de la SA7?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«¿Cada inferencia sobre los valores de la obra se apoya en una pista concreta del texto y utiliza conectores de causa o contraste?»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«¿Ha copiado un resumen completo contando el final de la novela?»",
+                "isCorrect": false,
+                "wrongHintBrief": "Al contrario: queremos evitar reseñas que solo resumen o destripan el final."
+              },
+              {
+                "id": "c",
+                "text": "«¿Ha usado solo palabras fáciles como “guay” y “cosa buena”?»",
+                "isCorrect": false,
+                "wrongHintBrief": "Buscamos léxico abstracto preciso, no palabras comodín."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Esa pregunta va directa al corazón de la calidad lectora.",
+            "socraticMiniHint": "Elige la pregunta que comprueba pistas textuales, inferencias y conectores."
+          }
+        },
+        {
+          "id": "st7-5-c2",
+          "conceptTag": "afinar-inferencia-superficial-a-profunda",
+          "conceptLabel": "Mejorar una inferencia superficial convirtiéndola en una interpretación profunda con pista textual",
+          "type": "editing-lab",
+          "typeLabel": "Afinar la inferencia · Sesión 7",
+          "criterionId": "4.1-inf",
+          "oaId": "OA1",
+          "saberBasico": "B · Edición de inferencias para pasar de nivel 2 (superficial) a nivel 4 (profundo con pistas)",
+          "prompt": "En tu borrador escribiste esta frase todavía superficial: «Creo que la protagonista se sintió mal cuando levantaron el muro en la plaza». ¿Qué edición en la Mesa de Edición la eleva a NIVEL 4 (interpretación profunda + pista textual + léxico abstracto)?",
+          "contextCard": {
+            "badge": "Sesión 7 · De nivel 2 a nivel 4",
+            "title": "Pasar de «se sintió mal» a la precisión",
+            "body": "«Se sintió mal» es una inferencia demasiado general. Para afinarla, pregúntate: ¿qué emoción o valor exacto se activa y en qué frase o gesto del libro se nota?",
+            "highlight": "Fórmula de edición: Pista textual concreta + Emoción/Valor exacto + Explicación causal."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Creo que la protagonista se sintió bastante mal y triste con el muro.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Apenas cambia nada: sigue sin citar pistas concretas ni precisar el valor en juego."
+            },
+            {
+              "id": "b",
+              "text": "«Cuando la protagonista clava la vista en la sombra del muro y aprieta la tiza en su mano, percibimos su indignación frente a la injusticia, ya que comprende que esa pared divide al barrio y silencia la convivencia.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«El muro era de hormigón gris y medía tres metros de alto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Retrocede de una inferencia superficial a pura lectura literal."
+            },
+            {
+              "id": "d",
+              "text": "«No me gustó el muro porque los muros siempre son aburridos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una opinión superficial sin análisis literario."
+            }
+          ],
+          "positiveFeedback": "¡Edición magistral! Has transformado un vago «se sintió mal» en una interpretación profunda apoyada en dos pistas físicas («clava la vista en la sombra», «aprieta la tiza») y nombrada con precisión («indignación frente a la injusticia»).",
+          "missionConnection": "Esta edición hará que tu reseña destaque en el «Rincón lector» y en la tertulia dialógica.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-5-c2-s1",
+              "stepTitle": "Paso 1 · Detectar qué le falta a «se sintió mal»",
+              "question": "Si solo escribimos «se sintió mal y triste», ¿sabe el lector en qué escena o gesto concreto del libro apoyamos esa idea?",
+              "clue": "Comprueba si aparece alguna pista física o gesto del personaje.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No; falta anclar la emoción en una pista del texto y nombrar el valor (la injusticia).",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien visto! Las pistas concretas convierten una impresión vaga en interpretación sólida."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, con añadir «bastante» ya pasa a nivel 4.",
+                  "isRightDirection": false,
+                  "feedback": "Añadir «bastante» no añade rigor, ni pistas textuales, ni léxico abstracto."
+                }
+              ]
+            },
+            {
+              "id": "st7-5-c2-s2",
+              "stepTitle": "Paso 2 · Elegir la versión afinada",
+              "question": "¿Cuál de las opciones cita las pistas («clava la vista en la sombra», «aprieta la tiza»), precisa «indignación frente a la injusticia» y explica el porqué con «ya que»?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que conecta las pistas de la sombra y la tiza con la indignación frente a la injusticia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice solo que el muro era de hormigón gris de tres metros.",
+                  "isRightDirection": false,
+                  "feedback": "Eso se queda en lo literal sin interpretar nada."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-5-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Elevar una inferencia",
+            "prompt": "Mejora «El abuelo quería mucho a su nieta» convirtiéndola en una inferencia apoyada en pistas del texto:",
+            "options": [
+              {
+                "id": "a",
+                "text": "«El hecho de que el abuelo conservara doblados todos los dibujos de su nieta durante diez años revela un afecto profundo y una memoria llena de ternura.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«El abuelo quería muchísimo a su nieta y era muy bueno.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue sin apoyar la afirmación en ninguna pista concreta del texto."
+              },
+              {
+                "id": "c",
+                "text": "«El abuelo tenía dibujos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es solo un dato literal sin inferencia."
+              }
+            ],
+            "positiveFeedback": "¡Preciosa edición! La pista de los dibujos guardados diez años prueba la inferencia con fuerza y belleza.",
+            "socraticMiniHint": "Elige la versión que une la pista concreta (dibujos guardados diez años) con lo que revela."
+          }
+        },
+        {
+          "id": "st7-5-c3",
+          "conceptTag": "dos-mejoras-concretas-coevaluacion",
+          "conceptLabel": "Formular dos mejoras concretas y constructivas por autor en la revisión entre pares",
+          "type": "case-analysis",
+          "typeLabel": "Coevaluación · 2 mejoras concretas",
+          "criterionId": "7.2-por",
+          "oaId": "OA5",
+          "saberBasico": "B · Coevaluación estructurada con dos mejoras concretas por autor",
+          "prompt": "En las preguntas frecuentes de la guía se recuerda cómo evitar que la coevaluación sea vaga: «la lista de cotejo del editor obliga a devolver DOS mejoras concretas por autor». ¿Cuál de estas devoluciones cumple de verdad esta regla?",
+          "contextCard": {
+            "badge": "Sesión 7 · Regla de las 2 mejoras",
+            "title": "Devolución útil = aprendizaje real",
+            "body": "Una devolución concreta le dice al autor exactamente qué funciona y qué dos cambios específicos elevarán su reseña antes de subirla al portfolio.",
+            "highlight": "Busca 1 logro reconocido + 2 mejoras precisas y realizables."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Me ha encantado tu reseña, muy bien todo, sigue así.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No propone ninguna mejora concreta para afinar el texto."
+            },
+            {
+              "id": "b",
+              "text": "«1) Escribe mejor; 2) Hazlo más largo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Son consejos vagos: no indican cómo escribir mejor ni qué añadir."
+            },
+            {
+              "id": "c",
+              "text": "«Tu apertura capta muy bien el dilema de la libertad. Dos mejoras concretas para tu versión final: 1) cambia “cosa injusta” por un término abstracto como “sobreprotección” o “falta de libertad”; 2) añade un conector de contraste (“sin embargo”) para matizar las buenas intenciones del padre.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«No me ha gustado el libro que has elegido, cambia de libro entero.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No evalúa la reseña del compañero ni respeta su libertad lectora."
+            }
+          ],
+          "positiveFeedback": "¡Coevaluación modélica! Reconoces un acierto real y entregas dos mejoras exactas (precisión léxica + conector de contraste) que el autor puede aplicar en cinco minutos.",
+          "missionConnection": "Con vuestras reseñas editadas y subidas al portfolio, ¡pasamos a la Estación 6: Tertulia Dialógica, Podcast y Diana del Lector Reflexivo!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-5-c3-s1",
+              "stepTitle": "Paso 1 · Distinguir una mejora concreta de una vaga",
+              "question": "Si alguien te escribe «1) Escribe mejor; 2) Hazlo más largo», ¿sabes exactamente qué frase cambiar de tu reseña?",
+              "clue": "Compara «escribe mejor» con «cambia “cosa injusta” por “falta de libertad”».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No; «escribe mejor» es demasiado vago y no me da ninguna pista accionable.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Una mejora concreta señala el punto exacto y cómo pulirlo."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, hacerla más larga siempre la hace mejor.",
+                  "isRightDirection": false,
+                  "feedback": "Añadir relleno sin profundidad puede incluso empeorar una reseña."
+                }
+              ]
+            },
+            {
+              "id": "st7-5-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la devolución con dos mejoras accionables",
+              "question": "¿Cuál de las opciones propone un cambio exacto de léxico abstracto y otro exacto de conector de contraste?",
+              "clue": "Es la tercera opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que sugiere sustituir «cosa injusta» y añadir «sin embargo» para matizar al padre.",
+                  "isRightDirection": true,
+                  "feedback": "¡Excelente! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que pide cambiar de libro entero.",
+                  "isRightDirection": false,
+                  "feedback": "Cada lector elige libremente su obra en el Club de Lectura."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-5-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Mejora concreta",
+            "prompt": "¿Cuál de estas sugerencias es una mejora CONCRETA para una reseña crítica?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Recorta el segundo párrafo donde cuentas el final del libro y sustitúyelo por la pista textual que demuestra la lealtad del protagonista.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Ponle más ganas.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No indica ningún cambio concreto en el texto."
+              },
+              {
+                "id": "c",
+                "text": "«Está todo bien.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No ofrece ninguna propuesta de mejora."
+              }
+            ],
+            "positiveFeedback": "¡De diez! Indica qué recortar (el destripe del final) y qué poner en su lugar (la pista textual de la lealtad).",
+            "socraticMiniHint": "Elige la sugerencia que dice exactamente qué modificar y por qué."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 5",
+        "prompt": "¡Reseña editada y lista en el portfolio! Ya dominas la Mesa de Edición con rigor e inclusión. ¡Nos sentamos en círculo en la Estación 6: Tertulia Dialógica, Podcast y Diana del Lector Reflexivo!"
+      }
+    },
+    {
+      "id": "st7-6",
+      "order": 6,
+      "title": "Tertulia Dialógica, Podcast y Diana del Lector Reflexivo",
+      "subtitle": "Debate el gran dilema aceptando lecturas distintas, graba un podcast natural y cierra con la diana y puente a la SA8.",
+      "phase": "Evaluar · Tertulia, Podcast y Cierre",
+      "sessionsRef": "Sesiones 8–10 · A8, A9 y A10",
+      "icon": "Mic",
+      "accentColor": "sky",
+      "criterionIds": [
+        "3.2-ter",
+        "7.2-por"
+      ],
+      "oaIds": [
+        "OA6",
+        "OA5"
+      ],
+      "saberBasicoSummary": "Tertulia dialógica con roles y asertividad, grabación natural de un podcast de conclusiones y reflexión lectora con pista textual",
+      "introStory": "¡Llegó la Tertulia Dialógica en círculo! En la Sesión 8 debatimos el gran dilema de la obra con tarjetas de rol y escucha activa, sabiendo que un buen libro crece cuando escuchamos lecturas distintas a la nuestra. En la Sesión 9 grabamos un podcast natural con las conclusiones dialogadas para el portfolio, y en la Sesión 10 cerramos con la Diana del Lector Reflexivo y el puente a la SA8.",
+      "helperPoster": {
+        "title": "Cartel de aula · Tertulia Dialógica y Podcast (Sesiones 8–10)",
+        "subtitle": "Normas del círculo lector y grabación del podcast:",
+        "items": [
+          {
+            "label": "1. Roles y turnos (S8)",
+            "detail": "Las tarjetas de rol (moderador, rastreador de pistas, conector de ideas, sintetizador) impiden que unos pocos monopolicen la palabra."
+          },
+          {
+            "label": "2. Asertividad y pluralidad lectora",
+            "detail": "Dos lectores pueden interpretar de modo distinto una misma escena: discrepamos citando el texto, nunca descalificando a la persona."
+          },
+          {
+            "label": "3. Podcast dialogado, NO leído (S9)",
+            "detail": "Riesgo de la S9: leer de corrido sin naturalidad. Usa un guion de puntos clave y conversa recogiendo las conclusiones de todos."
+          },
+          {
+            "label": "4. Diana reflexiva + puente SA8 (S10)",
+            "detail": "Cita una inferencia concreta que hiciste y su pista textual, y prepárate para investigar a fondo en la SA8."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st7-6-c1",
+          "conceptTag": "tertulia-dialogica-asertividad-roles",
+          "conceptLabel": "Participar en la tertulia dialógica integrando otras voces, respetando turnos y discrepando con asertividad",
+          "type": "case-analysis",
+          "typeLabel": "Tertulia dialógica (I) · Sesión 8",
+          "criterionId": "3.2-ter",
+          "oaId": "OA6",
+          "saberBasico": "B · Tertulia dialógica con escucha activa, turnos y asertividad",
+          "prompt": "En la tertulia dialógica de la Sesión 8, una compañera opina que Sofía hizo bien en callar primero para proteger la amistad; tú interpretas que debió hablar enseguida por justicia. Además, ves que un compañero todavía no ha participado. ¿Qué intervención alcanza el NIVEL 4 en la tertulia?",
+          "contextCard": {
+            "badge": "Sesión 8 · Pausa emocional y tarjetas de rol",
+            "title": "Discrepar sobre un libro sin descalificar",
+            "body": "En la rúbrica, el nivel 4 de tertulia dialógica consiste en dinamizar el diálogo, integrar otras voces y aportar con criterio apoyado en el texto y respeto.",
+            "highlight": "Combina: escucha empática + discrepancia asertiva con pista del texto + invitar a otra voz."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«No has entendido nada del libro; es obvio que mi lectura es la única correcta y punto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Descalifica a la compañera y niega que un libro admita lecturas distintas."
+            },
+            {
+              "id": "b",
+              "text": "«Me parece muy interesante lo que dice Marta sobre cuidar el vínculo con su amigo; sin embargo, si miramos la página 42, vemos que la otra compañera sufría en silencio por una injusticia, por eso yo creo que había que actuar pronto. Me encantaría oír también qué piensa Omar, que aún no ha intervenido.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Interrumpo a Marta y hablo cinco minutos seguidos para asegurarme de convencer a todos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Interrumpir y monopolizar el turno rompe las normas de la tertulia."
+            },
+            {
+              "id": "d",
+              "text": "Me callo y miro la mesa sin aportar mi lectura ni escuchar a los demás.",
+              "isCorrect": false,
+              "wrongHintBrief": "Tu voz y tu lectura también enriquecen el club de lectura."
+            }
+          ],
+          "positiveFeedback": "¡Nivel 4 de tertulia dialógica! Integras la aportación de Marta, matizas con «sin embargo» apoyándote en una pista concreta (página 42) y dinamizas el diálogo invitando a Omar.",
+          "missionConnection": "Esta escucha generosa hace que el podcast de conclusiones de la Sesión 9 recoja la riqueza de todo el club.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-6-c1-s1",
+              "stepTitle": "Paso 1 · Aceptar lecturas distintas apoyándose en el texto",
+              "question": "Si Marta interpreta el dilema desde la lealtad y tú desde la justicia, ¿significa que uno no ha entendido nada o que el libro permite ver dos caras del mismo dilema?",
+              "clue": "Recuerda la Pausa Emocional: un buen libro admite lecturas distintas que se enriquecen mutuamente.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "El libro muestra dos caras reales del dilema; podemos recoger la lectura de Marta y aportar la nuestra citando el texto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso es diálogo literario maduro."
+                },
+                {
+                  "id": "b",
+                  "text": "Solo existe una respuesta única y el resto está equivocado.",
+                  "isRightDirection": false,
+                  "feedback": "En un dilema ético literario hay matices y perspectivas valiosas que conviene contrastar con respeto."
+                }
+              ]
+            },
+            {
+              "id": "st7-6-c1-s2",
+              "stepTitle": "Paso 2 · Integrar a quien aún no ha hablado",
+              "question": "¿Cuál de las opciones cumple la rúbrica de nivel 4 al citar una página del libro, discrepar con cortesía e invitar a participar a Omar?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que recoge la idea de Marta, cita la página 42 con «sin embargo» y cede paso a Omar.",
+                  "isRightDirection": true,
+                  "feedback": "¡Ejemplar! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que interrumpe y habla cinco minutos seguidos.",
+                  "isRightDirection": false,
+                  "feedback": "Monopolizar el micrófono impide la tertulia dialógica."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-6-c1-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Roles de la tertulia",
+            "prompt": "¿Para qué sirven las tarjetas de rol (moderador, buscador de pistas, sintetizador) en la Sesión 8?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Para repartir la palabra con justicia, evitar que nadie monopolice el turno y garantizar que todas las voces aporten al diálogo.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Para que solo hable la persona que tiene la tarjeta de moderador durante toda la hora.",
+                "isCorrect": false,
+                "wrongHintBrief": "El moderador reparte turnos y facilita el diálogo, no monopoliza la tertulia."
+              },
+              {
+                "id": "c",
+                "text": "Para impedir que se mencionen pistas del libro.",
+                "isCorrect": false,
+                "wrongHintBrief": "Al contrario: las pistas textuales sostienen las interpretaciones."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Los roles cuidan la igualdad de turnos y la calidad del diálogo.",
+            "socraticMiniHint": "Elige la respuesta que explica cómo los roles reparten la participación de todo el equipo."
+          }
+        },
+        {
+          "id": "st7-6-c2",
+          "conceptTag": "podcast-conclusiones-dialogadas-naturalidad",
+          "conceptLabel": "Planificar y grabar el podcast de la tertulia con naturalidad dialogada y conclusiones compartidas",
+          "type": "decision",
+          "typeLabel": "Tertulia (II) · Podcast · Sesión 9",
+          "criterionId": "3.2-ter",
+          "oaId": "OA6",
+          "saberBasico": "B · Producción sonora multimodal: podcast dialogado para el portfolio",
+          "prompt": "Riesgo de la Sesión 9: «leer sin naturalidad». Vuestro equipo va a grabar el podcast de 3 minutos para publicarlo en el portfolio digital del «Rincón lector». ¿Qué guion y forma de grabación logra un podcast auténtico y atractivo?",
+          "contextCard": {
+            "badge": "Sesión 9 · Podcast de la tertulia",
+            "title": "Conversación viva, no lectura robótica",
+            "body": "Nota docente de la S9: el podcast recoge las conclusiones dialogadas de la tertulia, no un texto largo leído de carrerilla con voz monótona.",
+            "highlight": "Estructura ágil: presentación breve → el gran dilema → dos lecturas distintas con pistas → conclusión compartida."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Escribir tres folios enteros y leerlos rápido cada uno por separado mirando hacia abajo, sin darnos paso entre compañeros.",
+              "isCorrect": false,
+              "wrongHintBrief": "Suena artificial y robótico: rompe la magia dialogada del podcast."
+            },
+            {
+              "id": "b",
+              "text": "Usar una escaleta breve con puntos clave (saludo, dilema de la obra, pistas de dos posturas distintas y conclusión abierta), hablar con voz natural mirándonos y enlazando turnos («Como señalaba Álex...»).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Grabar sin preparar nada de nada, riéndonos todo el rato y olvidando mencionar el título del libro.",
+              "isCorrect": false,
+              "wrongHintBrief": "La improvisación total sin escaleta desordena el episodio y deja al oyente perdido."
+            },
+            {
+              "id": "d",
+              "text": "Grabar solo la voz de una persona resumiendo el argumento sin incluir las conclusiones de la tertulia.",
+              "isCorrect": false,
+              "wrongHintBrief": "El podcast debe reflejar la pluralidad dialogada de la tertulia del equipo."
+            }
+          ],
+          "positiveFeedback": "¡Episodio de radio escolar de diez! Una escaleta breve de puntos clave permite conversar con naturalidad, enlazar las voces del equipo y recoger las conclusiones reales de la tertulia.",
+          "missionConnection": "Al enlazar este audio en tu portfolio digital, cualquier familia o alumno podrá escuchar vuestro debate vivo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-6-c2-s1",
+              "stepTitle": "Paso 1 · Evitar los dos extremos del podcast",
+              "question": "¿Por qué no funcionan ni leer tres folios de corrido como un robot ni improvisar a ciegas sin escaleta?",
+              "clue": "Uno quita toda naturalidad dialogada y el otro hace perder el hilo y olvidar datos clave.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque necesitamos el equilibrio: una escaleta breve con puntos clave para conversar con naturalidad y rigor.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso da seguridad (también al alumnado con SLD) y suena auténtico."
+                },
+                {
+                  "id": "b",
+                  "text": "Es mejor leer tres folios rapidísimo sin respirar.",
+                  "isRightDirection": false,
+                  "feedback": "Leer de carrerilla hace que el oyente desconecte y borra el tono de tertulia."
+                }
+              ]
+            },
+            {
+              "id": "st7-6-c2-s2",
+              "stepTitle": "Paso 2 · Incluir las conclusiones dialogadas",
+              "question": "¿Qué opción recoge el saludo, el dilema, las pistas de distintas posturas y la conclusión compartida enlazando turnos entre compañeros?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de la escaleta breve con puntos clave, voz natural y enlaces como «Como señalaba Álex...».",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "La de grabar solo a una persona resumiendo el argumento.",
+                  "isRightDirection": false,
+                  "feedback": "Eso deja fuera las voces y conclusiones dialogadas de la tertulia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-6-c2-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Cierre del podcast",
+            "prompt": "¿Cuál es la mejor forma de cerrar vuestro podcast del Club de Lectura en el «Rincón lector»?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Resumiendo nuestra tertulia, comprobamos que un mismo libro abre preguntas distintas sobre la justicia; os dejamos una pregunta abierta para quienes lo leáis: ¿qué habríais hecho vosotros en la página 42?»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Bueno, ya se acabó el tiempo, adiós.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Corta de golpe sin recoger ninguna conclusión ni invitar a leer."
+              },
+              {
+                "id": "c",
+                "text": "«Y al final el protagonista se va a otra ciudad y muere el perro, fin.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Destripa el final a futuros lectores en lugar de abrir curiosidad."
+              }
+            ],
+            "positiveFeedback": "¡Cierre radiofónico brillante! Sintetiza la tertulia e invita al oyente a pensar y leer el libro.",
+            "socraticMiniHint": "Elige el cierre que resume lo dialogado y lanza una pregunta sugerente al oyente."
+          }
+        },
+        {
+          "id": "st7-6-c3",
+          "conceptTag": "diana-lector-reflexivo-puente-sa8",
+          "conceptLabel": "Reflexionar citando una inferencia concreta con su pista textual y tender el puente a la SA8",
+          "type": "case-analysis",
+          "typeLabel": "La diana del lector reflexivo · Sesión 10",
+          "criterionId": "7.2-por",
+          "oaId": "OA5",
+          "saberBasico": "B · Metacognición sobre el proceso de leer entre líneas y puente hacia la investigación (SA8)",
+          "prompt": "Riesgo de la Sesión 10: «reflexión vaga». La guía propone pedir una inferencia concreta que hicisteis y la pista en la que se apoyaba, tendiendo el puente hacia la SA8 (investigar a fondo en un reportaje). ¿Qué Ticket de Salida demuestra verdadera metacognición lectora?",
+          "contextCard": {
+            "badge": "Sesión 10 · Diana y Ticket de salida",
+            "title": "De leer entre líneas a investigar a fondo",
+            "body": "La mirada crítica que hemos entrenado buscando pistas en un libro (SA7) es exactamente el puente que nos llevará a contrastar fuentes e investigar a fondo un reportaje en la SA8.",
+            "highlight": "Evita «me gustó leer»: cita una inferencia real + su pista textual + puente a la SA8."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Me gustó el club de lectura y creo que leí bien.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una reflexión vaga: no cita ninguna inferencia ni pista textual."
+            },
+            {
+              "id": "b",
+              "text": "«En el capítulo 4 inferí que el personaje sentía miedo a defraudar a su amigo porque el texto decía que “evitó cruzar su mirada y dobló la carta dos veces”. Defender esa pista en la tertulia me entrenó a buscar siempre pruebas, algo que aplicaré ahora al investigar fuentes en el reportaje de la SA8.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«El libro era divertido y ya está.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No analiza el proceso lector ni el aprendizaje realizado."
+            },
+            {
+              "id": "d",
+              "text": "«Pongo 4 en toda la diana para terminar rápido y cerrar el Chromebook.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Autoevaluarse sin reflexionar sobre evidencias no ayuda a crecer."
+            }
+          ],
+          "positiveFeedback": "¡Metacognición sobresaliente! Citas una inferencia real, señalas exactamente su pista textual y conectas tu pensamiento crítico con el reto investigador de la SA8.",
+          "missionConnection": "¡Has completado las 6 estaciones del Club de Lectura y desbloqueado el Simulador final del Portfolio Digital y Podcast!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st7-6-c3-s1",
+              "stepTitle": "Paso 1 · Comprobar qué exige el ticket de la Sesión 10",
+              "question": "¿Por qué no nos basta con escribir «Me gustó el club de lectura y creo que leí bien»?",
+              "clue": "Recuerda la nota docente de la S10: pide una inferencia concreta y en qué pista se apoyaba.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque es vaga y no demuestra con un ejemplo real cómo leímos entre líneas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Nombrar una inferencia y su pista hace visible lo aprendido."
+                },
+                {
+                  "id": "b",
+                  "text": "Porque es demasiado honesta.",
+                  "isRightDirection": false,
+                  "feedback": "El problema no es la honestidad, sino que falta concretar el proceso lector."
+                }
+              ]
+            },
+            {
+              "id": "st7-6-c3-s2",
+              "stepTitle": "Paso 2 · Elegir el ticket con pista textual y puente a la SA8",
+              "question": "¿Cuál de las opciones cita una pista exacta («evitó cruzar su mirada y dobló la carta dos veces») y conecta buscar pruebas con investigar en la SA8?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La del capítulo 4 que cita la pista de la mirada y la carta y enlaza con la investigación de la SA8.",
+                  "isRightDirection": true,
+                  "feedback": "¡De diez! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que pone 4 en toda la diana sin pensar.",
+                  "isRightDirection": false,
+                  "feedback": "Eso evita la reflexión real sobre el propio aprendizaje."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st7-6-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Puente a la SA8",
+            "prompt": "¿Cómo nos prepara «leer entre líneas buscando pistas» (SA7) para «investigar a fondo en un reportaje» (SA8)?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Nos acostumbra a no quedarnos en la superficie, a exigir evidencias concretas y a argumentar con rigor y conectores.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Nos enseña a inventar datos sin comprobar nada.",
+                "isCorrect": false,
+                "wrongHintBrief": "Al contrario: tanto la inferencia literaria como el reportaje exigen pruebas reales."
+              },
+              {
+                "id": "c",
+                "text": "No tienen ninguna relación entre sí.",
+                "isCorrect": false,
+                "wrongHintBrief": "Forman parte del mismo hilo del 3.er trimestre: «leer entre líneas y decidir»."
+              }
+            ],
+            "positiveFeedback": "¡Conexión perfecta! Pensar con pistas en la literatura entrena el rigor para investigar el mundo real.",
+            "socraticMiniHint": "Piensa qué hábito tienen en común buscar pistas textuales y contrastar fuentes."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 6",
+        "prompt": "¡Enhorabuena! Has completado las 6 estaciones del «Club de lectura». Ya tienes desbloqueado el Simulador del Portfolio Digital y Podcast del «Rincón lector»."
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Simulador del Club de Lectura: Portfolio Digital y Podcast",
+    "subtitle": "Construye tu interpretación entre líneas, edita tu reseña crítica y graba las conclusiones de la tertulia",
+    "intro": "Elige el formato multimodal (DUA) en el que tu voz lectora brilla mejor y selecciona una obra con dilema ético del Club de Lectura. Toma las 5 decisiones clave alineadas con la rúbrica de la SA7 y comprueba tu publicación para el «Rincón lector» antes de completar la Diana del Lector Reflexivo (Sesión 10).",
+    "formats": [
+      {
+        "id": "portfolio-digital",
+        "title": "Portfolio Digital + Podcast (Rincón Lector)",
+        "subtitle": "Web o presentación estructurada con iceberg, reseña crítica editada y episodio de tertulia",
+        "icon": "BookOpen",
+        "strengths": "Ideal para compartir tu recorrido lector completo en el «Rincón lector» digital del aula."
+      },
+      {
+        "id": "portfolio-audio",
+        "title": "Reseña Sonora y Podcast Dialogado (Audio DUA)",
+        "subtitle": "Aportación oral con planificador visual y voz a texto (apoyo accesible SLD)",
+        "icon": "Mic",
+        "strengths": "Opción DUA perfecta si expresas mejor la profundidad de tus inferencias a través de la voz y el diálogo."
+      },
+      {
+        "id": "portfolio-ilustrado",
+        "title": "Cuaderno Visual del Iceberg + QR (Ilustrado)",
+        "subtitle": "Ficha visual del iceberg literario, mural de valores y enlace QR al podcast del equipo",
+        "icon": "Image",
+        "strengths": "Ideal para el panel físico «Rincón lector» de la biblioteca de aula uniendo imagen, análisis y audio."
+      }
+    ],
+    "topics": [
+      {
+        "id": "dilema-lealtad",
+        "title": "El secreto del cuaderno perdido (Lealtad vs. Honestidad)",
+        "globalHook": "Ética de la amistad y responsabilidad frente a la verdad",
+        "personalHook": "Cuando proteger a un amigo choca con hacer justicia",
+        "badge": "Club de lectura · Lealtad y honestidad",
+        "emoji": "🧭"
+      },
+      {
+        "id": "dilema-justicia",
+        "title": "La plaza de los muros altos (Justicia vs. Comodidad)",
+        "globalHook": "Derecho a la igualdad y valentía cívica frente al silencio",
+        "personalHook": "Alzar la voz cuando una norma divide al barrio",
+        "badge": "Club de lectura · Justicia y valentía",
+        "emoji": "⚖️"
+      },
+      {
+        "id": "dilema-libertad",
+        "title": "La jaula de cristal en el desván (Libertad vs. Protección)",
+        "globalHook": "Cuidado empático frente a sobreprotección",
+        "personalHook": "Aprender a cuidar respetando la libertad del otro",
+        "badge": "Club de lectura · Libertad y empatía",
+        "emoji": "🕊️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim7-1",
+        "order": 1,
+        "title": "1 · Inferencia y valores implícitos (El Iceberg Literario)",
+        "instruction": "Completa el organizador del iceberg y la Ficha 2 (Sesiones 1 y 2): supera la lectura literal y apoya cada inferencia y valor implícito en pistas concretas del texto.",
+        "rubricDimensionId": "rub-inf",
+        "criterionId": "4.1-inf",
+        "tip": "Recuerda la señal clave de la SA7: no te quedes en lo literal ni inventes valores sin pista textual.",
+        "options": [
+          {
+            "id": "s7-1-a",
+            "label": "Quedarse en la lectura literal copiando solo la acción visible de la punta del iceberg.",
+            "previewText": "El protagonista cerró el cuaderno, miró por la ventana y no habló con nadie durante la cena.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): te quedas en la lectura literal sin bajar bajo el agua del iceberg."
+          },
+          {
+            "id": "s7-1-b",
+            "label": "Hacer una inferencia superficial sobre que el personaje «está triste» sin citar ninguna pista concreta ni detectar los valores.",
+            "previewText": "Me parece que el personaje está un poco triste y preocupado por lo que pasó en ese capítulo.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): apuntas una inferencia superficial sin respaldo textual ni valores implícitos."
+          },
+          {
+            "id": "s7-1-c",
+            "label": "Interpretar con profundidad lo implícito y los valores del dilema apoyando cada inferencia en pistas textuales concretas (gestos, silencios y decisiones).",
+            "previewText": "Pista textual: «Evitó cruzar la mirada y apretó el objeto en silencio» → Inferencia profunda: el silencio delata un conflicto moral interior entre dos valores legítimos; la obra nos muestra sin enunciarlo que callar por miedo también es una decisión ética.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): interpretas con profundidad y apoyas cada inferencia y valor implícito en pistas concretas del texto."
+          },
+          {
+            "id": "s7-1-d",
+            "label": "Inferir lo que siente el personaje entre líneas y detectar los valores principales que plantea la obra.",
+            "previewText": "Entre líneas deducimos que el personaje siente tensión moral y que la obra plantea un choque real de valores importantes.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): infieres lo implícito y detectas los valores; citar las pistas textuales exactas te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim7-2",
+        "order": 2,
+        "title": "2 · Conectores y cohesión de la opinión («Pero» y «Porque»)",
+        "instruction": "Construye el argumento central de tu reseña crítica (Sesiones 3 y 6 · Ficha 3) enlazando razones y matices con conectores de causa y contraste.",
+        "rubricDimensionId": "rub-con",
+        "criterionId": "9.1-con",
+        "tip": "El «porque / ya que» sostiene tu interpretación; el «pero / aunque / sin embargo» matiza la complejidad del dilema.",
+        "options": [
+          {
+            "id": "s7-2-a",
+            "label": "Dar una opinión suelta sin argumentar ni usar conectores.",
+            "previewText": "El libro me gustó mucho. El protagonista actuó bien. Lo recomiendo.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): opinión sin argumentar ni conectar."
+          },
+          {
+            "id": "s7-2-b",
+            "label": "Usar un único conector de forma suelta sin desarrollar ni matizar el dilema.",
+            "previewText": "Me gustó la historia porque es interesante y pasa una cosa importante al final.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): usas un conector suelto pero falta rigor y matiz de contraste."
+          },
+          {
+            "id": "s7-2-c",
+            "label": "Argumentar con cohesión y matiz combinando conectores de contraste («aunque», «sin embargo») y causa («porque», «ya que») para construir una opinión rigurosa.",
+            "previewText": "«Aunque comprendo las dudas iniciales del personaje porque temía herir a alguien cercano, considero que el giro final resulta muy valioso; sin embargo, no ofrece una respuesta fácil, ya que obliga al lector a examinar sus propios principios.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): argumentas con cohesión y matiz; tu opinión crítica resulta rigurosa y convincente."
+          },
+          {
+            "id": "s7-2-d",
+            "label": "Justificar tu interpretación con un conector de causa y matizarla con un conector de contraste.",
+            "previewText": "«Recomiendo esta novela porque hace pensar sobre decisiones difíciles, pero exige leer despacio para captar las pistas.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): justificas con contraste y causa; encadenar más matices sobre el dilema te eleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim7-3",
+        "order": 3,
+        "title": "3 · Léxico abstracto de valores (Mural de Valores)",
+        "instruction": "Nombra con precisión el dilema ético de la obra (Sesión 4 · Ficha 4) sustituyendo palabras vagas por sustantivos abstractos exactos.",
+        "rubricDimensionId": "rub-lex",
+        "criterionId": "9.1-lex",
+        "tip": "Jubila «cosa buena / cosa fea»: precisa con justicia, lealtad, honestidad, libertad, empatía, valentía o integridad.",
+        "options": [
+          {
+            "id": "s7-3-a",
+            "label": "Usar vocabulario vago y comodín para hablar del conflicto de la obra.",
+            "previewText": "El libro va de cosas buenas y malas que le pasan a gente maja o un poco fea.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): vocabulario vago e impreciso para los valores."
+          },
+          {
+            "id": "s7-3-b",
+            "label": "Nombrar un solo valor de forma general o imprecisa sin explicar el choque del dilema.",
+            "previewText": "La historia trata sobre ser buen amigo y portarse bien en general.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): apuntas una idea de valor, pero todavía con términos imprecisos."
+          },
+          {
+            "id": "s7-3-c",
+            "label": "Manejar con soltura un léxico rico de sustantivos abstractos para nombrar y matizar las dos fuerzas del dilema ético.",
+            "previewText": "«El corazón de la obra no enfrenta el bien contra el mal, sino la tensión entre la lealtad y la honestidad, la protección frente a la libertad y la valentía necesaria para actuar con empatía y justicia incluso cuando cuesta.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): manejas con soltura un léxico rico de valores abstractos y matizas el dilema con gran profundidad."
+          },
+          {
+            "id": "s7-3-d",
+            "label": "Nombrar el dilema principal de la obra usando términos abstractos precisos del mural.",
+            "previewText": "«La obra plantea un dilema claro entre la justicia, la lealtad y la libertad de los personajes.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): nombras los dilemas con términos abstractos precisos; matizar cómo chocan entre sí te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim7-4",
+        "order": 4,
+        "title": "4 · Portfolio digital editado (Arquitectura y Mesa de Edición)",
+        "instruction": "Organiza y edita tu portfolio digital para el «Rincón lector» (Sesiones 5, 6 y 7 · Ficha 5) integrando tu reseña crítica revisada con la lista de cotejo.",
+        "rubricDimensionId": "rub-por",
+        "criterionId": "7.2-por",
+        "tip": "Evita portfolios caóticos o reseñas que solo resumen: aplica las 2 mejoras concretas de la Mesa de Edición.",
+        "options": [
+          {
+            "id": "s7-4-a",
+            "label": "Subir un resumen literal desordenado sin plantilla ni revisión de la Mesa de Edición.",
+            "previewText": "[Portfolio incompleto]: Resumen seguido contando el final, sin secciones ni iceberg de pistas.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): portfolio incompleto o desordenado basado solo en el resumen literal.",
+            "imageSvgId": "club-literal-only",
+            "attribution": "Alerta del Iceberg: sin estructura, pistas ni valoración crítica no hay portfolio de lectura"
+          },
+          {
+            "id": "s7-4-b",
+            "label": "Crear un portfolio básico correcto pero poco cuidado, revisando solo alguna falta superficial.",
+            "previewText": "[Portfolio básico]: Incluye ficha y reseña breve, pero faltan reflexiones personales y afinar las pistas del iceberg.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): portfolio correcto pero poco cuidado; afinar las inferencias lo elevará mucho.",
+            "imageSvgId": "club-iceberg-freedom",
+            "attribution": "Borrador de Portfolio · Conviene pasar la lista de cotejo del editor"
+          },
+          {
+            "id": "s7-4-c",
+            "label": "Publicar un portfolio rico y muy bien organizado (perfil lector, iceberg con pistas, reseña crítica afinada tras 2 mejoras de coevaluación, podcast y reflexión) que refleja tu voz lectora personal.",
+            "previewText": "[Portfolio Digital «Rincón lector» · Nivel 4]: Secciones claras y accesibles (DUA), organizador del iceberg completo, reseña crítica editada en la Mesa de Edición afinando pistas y conectores, podcast integrado y recorrido lector personal.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): portfolio rico, cuidado y bien organizado que muestra un auténtico recorrido lector personal.",
+            "imageSvgId": "club-iceberg-loyalty",
+            "attribution": "Rincón Lector · 5.º de Primaria · Portfolio Digital y Podcast (CC BY 4.0)"
+          },
+          {
+            "id": "s7-4-d",
+            "label": "Estructurar el portfolio con la plantilla de la Ficha 5 incluyendo tu reseña crítica editada y reflexiones ordenadas.",
+            "previewText": "[Portfolio estructurado]: Ordenado por secciones con la plantilla, reseña revisada y apartado para el podcast.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): portfolio estructurado con reseñas y reflexiones; añadir tu sello lector personal te lleva al nivel 4.",
+            "imageSvgId": "club-iceberg-justice",
+            "attribution": "Club de Lectura 5.º · Portfolio estructurado listo para publicar (CC BY 4.0)"
+          }
+        ]
+      },
+      {
+        "id": "sim7-5",
+        "order": 5,
+        "title": "5 · Tertulia dialógica y Podcast de conclusiones",
+        "instruction": "Participa en el debate del gran dilema y graba el podcast de conclusiones para el portfolio (Sesiones 8 y 9) cuidando escucha activa, roles, asertividad y naturalidad.",
+        "rubricDimensionId": "rub-ter",
+        "criterionId": "3.2-ter",
+        "tip": "Reparte turnos con las tarjetas de rol, acepta lecturas distintas y graba el podcast conversando sobre una escaleta (sin leer como un robot).",
+        "options": [
+          {
+            "id": "s7-5-a",
+            "label": "Interrumpir a los compañeros para imponer mi lectura y leer deprisa un folio en el podcast.",
+            "previewText": "[Sin diálogo]: Monopolizo el turno descalificando otras lecturas y leo de corrido sin mirar al equipo.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no respetas turnos ni escuchas, y la grabación carece de diálogo real."
+          },
+          {
+            "id": "s7-5-b",
+            "label": "Participar de forma irregular en la tertulia y leer mis frases del podcast con poca naturalidad.",
+            "previewText": "[Participación irregular]: Aporto una idea suelta y luego leo mi conclusión mirando al papel.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): participación irregular; usar una escaleta breve y escuchar activamente dará vida al podcast."
+          },
+          {
+            "id": "s7-5-c",
+            "label": "Dinamizar el diálogo respetando los roles, integrar lecturas distintas citando pistas del texto con asertividad y grabar un podcast natural que recoja las conclusiones compartidas y abra una pregunta al oyente.",
+            "previewText": "[Tertulia y Podcast de Nivel 4]: Integro las voces del grupo («Como decía Sofía...»), matizo con respeto apoyándome en el texto, cedo paso a compañeros que no habían hablado y grabamos un podcast ágil y dialogado para el «Rincón lector».",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): dinamizas el diálogo, integras otras voces y aportas con criterio, naturalidad y respeto ejemplar."
+          },
+          {
+            "id": "s7-5-d",
+            "label": "Participar con escucha activa, respeto de turnos y asertividad, y grabar las conclusiones de la tertulia con claridad.",
+            "previewText": "[Tertulia dialógica sólida]: Respeto mi rol y turnos, discrepo con cortesía y participo con claridad en el podcast del equipo.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): participas con escucha activa, turnos y asertividad; dinamizar e integrar activamente otras voces te eleva al nivel 4."
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · La diana del lector reflexivo y puente a la SA8",
+      "dianaPrompt": "Al cerrar tu portfolio del Club de Lectura, sitúate con sinceridad en la inferencia y el diálogo (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        {
+          "id": "inferencia-pistas",
+          "label": "Inferir lo implícito apoyándome en pistas textuales"
+        },
+        {
+          "id": "conectores-valores",
+          "label": "Usar léxico abstracto y conectores de causa/contraste"
+        },
+        {
+          "id": "portfolio-edicion",
+          "label": "Gestionar y editar mi reseña en el portfolio digital"
+        },
+        {
+          "id": "tertulia-podcast",
+          "label": "Dialogar con asertividad y grabar el podcast con naturalidad"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida (Sesión 10): ¿qué inferencia concreta (y su pista textual) te llevas de este Club de Lectura como puente para investigar a fondo en la SA8?",
+      "exitTicketChoices": [
+        "Aprendí a bajar bajo la punta del iceberg citando siempre la pista textual que sostiene mi inferencia, igual que buscaré pruebas en la SA8.",
+        "Descubrí que nombrar los dilemas con léxico abstracto (justicia, lealtad, libertad) y matizarlos con «sin embargo» da mucho rigor a mi opinión.",
+        "En la Mesa de Edición comprobé que revisar la profundidad de las inferencias vale más que quedarse solo en la ortografía o en resumir.",
+        "En la tertulia dialógica y el podcast descubrí que escuchar lecturas distintas enriquece mi mirada y me prepara para investigar a fondo en la SA8."
+      ]
+    }
+  }
+}

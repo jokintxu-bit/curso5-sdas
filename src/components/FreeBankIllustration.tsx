@@ -40,6 +40,196 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'club-literal-only') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          SOLO RESUMEN · SIN INFERENCIA
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta del Iceberg · Lectura superficial
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: quedarse en el resumen literal no es una reseña crítica. Baja bajo el agua buscando pistas, valores implícitos y conectores.
+        </p>
+      </div>
+    );
+  }
+
+  const isClubTopic =
+    topicId === 'dilema-lealtad' ||
+    topicId === 'dilema-justicia' ||
+    topicId === 'dilema-libertad' ||
+    imageId === 'club-iceberg-loyalty' ||
+    imageId === 'club-iceberg-justice' ||
+    imageId === 'club-iceberg-freedom';
+
+  if (isClubTopic) {
+    const clubTheme =
+      topicId === 'dilema-justicia'
+        ? 'justice'
+        : topicId === 'dilema-libertad'
+        ? 'freedom'
+        : topicId === 'dilema-lealtad'
+        ? 'loyalty'
+        : imageId === 'club-iceberg-justice'
+        ? 'justice'
+        : imageId === 'club-iceberg-freedom'
+        ? 'freedom'
+        : 'loyalty';
+
+    if (clubTheme === 'justice') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-300 bg-gradient-to-b from-sky-50 via-indigo-50 to-slate-200"
+          role="img"
+          aria-label="Iceberg literario y portfolio digital del Club de Lectura sobre justicia y valentía"
+        >
+          {/* Línea del agua */}
+          <rect x="16" y="42" width="166" height="44" rx="8" fill="#E0F2FE" />
+          <rect x="16" y="86" width="166" height="78" rx="8" fill="#1E3A8A" opacity="0.88" />
+          {/* Iceberg */}
+          <polygon points="99,48 124,86 74,86" fill="#FFFFFF" stroke="#0284C7" strokeWidth="1.5" />
+          <polygon points="74,86 124,86 144,148 54,148" fill="#93C5FD" opacity="0.85" stroke="#BFDBFE" strokeWidth="1.5" />
+          <text x="99" y="78" fontSize="7" fontWeight="700" textAnchor="middle" fill="#0369A1">
+            LITERAL
+          </text>
+          <text x="99" y="109" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0F172A">
+            INFERENCIAS
+          </text>
+          <text x="99" y="124" fontSize="7" fontWeight="700" textAnchor="middle" fill="#1E3A8A">
+            JUSTICIA · VALENTÍA
+          </text>
+          <text x="99" y="139" fontSize="6.5" textAnchor="middle" fill="#1E3A8A">
+            Pistas textuales
+          </text>
+          {/* Portfolio y Podcast */}
+          <rect x="196" y="42" width="188" height="122" rx="12" fill="#FFFFFF" stroke="#4338CA" strokeWidth="2" />
+          <text x="290" y="61" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#312E81">
+            PORTFOLIO · RINCÓN LECTOR 5.º
+          </text>
+          <text x="208" y="80" fontSize="7.5" fill="#334155">
+            • Pista: «Bajó la mirada ante el muro»
+          </text>
+          <text x="208" y="95" fontSize="7.5" fill="#334155">
+            • Valor: Justicia frente a comodidad
+          </text>
+          <text x="208" y="110" fontSize="7.5" fill="#334155">
+            • Cohesión: «porque» + «sin embargo»
+          </text>
+          <rect x="208" y="124" width="164" height="24" rx="6" fill="#E0E7FF" />
+          <text x="290" y="139" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            🎙️ PODCAST · TERTULIA DIALÓGICA
+          </text>
+          <text x="16" y="25" fontSize="10.5" fontWeight="700" fill="#1E3A8A">
+            SA7 · Club de Lectura: La plaza de los muros altos
+          </text>
+        </svg>
+      );
+    }
+
+    if (clubTheme === 'freedom') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-teal-300 bg-gradient-to-b from-cyan-50 via-teal-50 to-slate-200"
+          role="img"
+          aria-label="Iceberg literario y podcast del Club de Lectura sobre libertad y empatía"
+        >
+          {/* Línea del agua */}
+          <rect x="16" y="42" width="166" height="44" rx="8" fill="#CCFBF1" />
+          <rect x="16" y="86" width="166" height="78" rx="8" fill="#115E59" opacity="0.9" />
+          {/* Iceberg */}
+          <polygon points="99,48 124,86 74,86" fill="#FFFFFF" stroke="#0D9488" strokeWidth="1.5" />
+          <polygon points="74,86 124,86 144,148 54,148" fill="#5EEAD4" opacity="0.85" stroke="#99F6E4" strokeWidth="1.5" />
+          <text x="99" y="78" fontSize="7" fontWeight="700" textAnchor="middle" fill="#0F766E">
+            LITERAL
+          </text>
+          <text x="99" y="109" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0F172A">
+            LO IMPLÍCITO
+          </text>
+          <text x="99" y="124" fontSize="7" fontWeight="700" textAnchor="middle" fill="#134E4A">
+            LIBERTAD · EMPATÍA
+          </text>
+          <text x="99" y="139" fontSize="6.5" textAnchor="middle" fill="#134E4A">
+            Dilema ético profundo
+          </text>
+          {/* Tarjeta Portfolio + Ondas Podcast */}
+          <rect x="196" y="42" width="188" height="122" rx="12" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+          <text x="290" y="61" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#115E59">
+            PORTFOLIO · RINCÓN LECTOR 5.º
+          </text>
+          <text x="208" y="80" fontSize="7.5" fill="#334155">
+            • Pista: «Dejó la ventana entornada»
+          </text>
+          <text x="208" y="95" fontSize="7.5" fill="#334155">
+            • Valor: Libertad frente a sobreprotección
+          </text>
+          <text x="208" y="110" fontSize="7.5" fill="#334155">
+            • Reseña crítica con conectores
+          </text>
+          <rect x="208" y="124" width="164" height="24" rx="6" fill="#CCFBF1" />
+          <text x="290" y="139" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0F766E">
+            🎙️ CONCLUSIONES EN PODCAST · 5.º
+          </text>
+          <text x="16" y="25" fontSize="10.5" fontWeight="700" fill="#115E59">
+            SA7 · Club de Lectura: La jaula de cristal en el desván
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-amber-300 bg-gradient-to-b from-amber-50 via-sky-50 to-indigo-100"
+        role="img"
+        aria-label="Iceberg literario y portfolio digital del Club de Lectura sobre lealtad y honestidad"
+      >
+        {/* Línea del agua */}
+        <rect x="16" y="42" width="166" height="44" rx="8" fill="#FEF3C7" />
+        <rect x="16" y="86" width="166" height="78" rx="8" fill="#1E293B" opacity="0.9" />
+        {/* Iceberg */}
+        <polygon points="99,48 124,86 74,86" fill="#FFFFFF" stroke="#D97706" strokeWidth="1.5" />
+        <polygon points="74,86 124,86 144,148 54,148" fill="#BAE6FD" opacity="0.9" stroke="#E0F2FE" strokeWidth="1.5" />
+        <text x="99" y="78" fontSize="7" fontWeight="700" textAnchor="middle" fill="#92400E">
+          HECHO
+        </text>
+        <text x="99" y="109" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0F172A">
+          ENTRE LÍNEAS
+        </text>
+        <text x="99" y="124" fontSize="7" fontWeight="700" textAnchor="middle" fill="#1E3A8A">
+          LEALTAD · HONESTIDAD
+        </text>
+        <text x="99" y="139" fontSize="6.5" textAnchor="middle" fill="#1E3A8A">
+          Pista → Valor implícito
+        </text>
+        {/* Portfolio Digital */}
+        <rect x="196" y="42" width="188" height="122" rx="12" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+        <text x="290" y="61" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+          PORTFOLIO · RINCÓN LECTOR 5.º
+        </text>
+        <text x="208" y="80" fontSize="7.5" fill="#334155">
+          • Pista: «Guardó silencio por su amigo»
+        </text>
+        <text x="208" y="95" fontSize="7.5" fill="#334155">
+          • Dilema: Lealtad vs. Honestidad
+        </text>
+        <text x="208" y="110" fontSize="7.5" fill="#334155">
+          • Opinión cohesionada («pero / porque»)
+        </text>
+        <rect x="208" y="124" width="164" height="24" rx="6" fill="#FEF3C7" />
+        <text x="290" y="139" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+          🎙️ TERTULIA DIALÓGICA + PODCAST
+        </text>
+        <text x="16" y="25" fontSize="10.5" fontWeight="700" fill="#92400E">
+          SA7 · Club de Lectura: El secreto del cuaderno perdido
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'press-fake-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
