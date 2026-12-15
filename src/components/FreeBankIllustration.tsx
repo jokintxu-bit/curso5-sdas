@@ -40,6 +40,188 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'aid-noisy-design') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          DISEÑO QUE TAPA EL POEMA
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de Diseño Multimodal · Falta calma
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: en un poema-tirita la estética debe transmitir serenidad y acompañar tus versos, nunca distraer ni tapar la emoción.
+        </p>
+      </div>
+    );
+  }
+
+  const isAidTopic =
+    topicId === 'alivio-tristeza' ||
+    topicId === 'alivio-soledad' ||
+    topicId === 'alivio-enfado' ||
+    imageId === 'aid-card-rain' ||
+    imageId === 'aid-card-lantern' ||
+    imageId === 'aid-card-leaf';
+
+  if (isAidTopic) {
+    const aidTheme =
+      topicId === 'alivio-soledad'
+        ? 'lantern'
+        : topicId === 'alivio-enfado'
+        ? 'leaf'
+        : topicId === 'alivio-tristeza'
+        ? 'rain'
+        : imageId === 'aid-card-lantern'
+        ? 'lantern'
+        : imageId === 'aid-card-leaf'
+        ? 'leaf'
+        : 'rain';
+
+    if (aidTheme === 'lantern') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-amber-200 bg-gradient-to-b from-amber-50 via-rose-50 to-orange-50"
+          role="img"
+          aria-label="Tarjeta poética serena con audio-QR para aliviar la soledad en la Caja de Primeros Auxilios Poéticos"
+        >
+          {/* Luz cálida de vela/farol */}
+          <circle cx="96" cy="96" r="46" fill="#FEF3C7" opacity="0.7" />
+          <circle cx="96" cy="96" r="28" fill="#FDE68A" opacity="0.75" />
+          <rect x="86" y="96" width="20" height="38" rx="4" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.5" />
+          <path d="M96 74 Q103 86 96 94 Q89 86 96 74 Z" fill="#F59E0B" />
+          <text x="96" y="152" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            POEMA-TIRITA · COMPAÑÍA
+          </text>
+          {/* Tarjeta lírica + QR */}
+          <rect x="168" y="40" width="214" height="118" rx="14" fill="#FFFFFF" stroke="#F43F5E" strokeWidth="1.8" />
+          <text x="182" y="59" fontSize="8" fontWeight="700" fill="#9F1239">
+            BOTIQUÍN POÉTICO · 5.º PRIMARIA
+          </text>
+          <text x="182" y="78" fontSize="8" fontStyle="italic" fill="#334155">
+            «Si una soledad silenciosa pesa,
+          </text>
+          <text x="182" y="92" fontSize="8" fontStyle="italic" fill="#334155">
+            aquí tienes una voz serena,
+          </text>
+          <text x="182" y="106" fontSize="8" fontStyle="italic" fill="#334155">
+            porque nadie camina sin abrazo.»
+          </text>
+          {/* Mini QR */}
+          <rect x="330" y="108" width="38" height="38" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.4" />
+          <rect x="335" y="113" width="8" height="8" fill="#0F172A" />
+          <rect x="355" y="113" width="8" height="8" fill="#0F172A" />
+          <rect x="335" y="133" width="8" height="8" fill="#0F172A" />
+          <rect x="348" y="126" width="5" height="5" fill="#0F172A" />
+          <rect x="357" y="135" width="5" height="5" fill="#0F172A" />
+          <rect x="182" y="124" width="136" height="18" rx="5" fill="#FFE4E6" />
+          <text x="250" y="136" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#9F1239">
+            LENGUAJE INCLUSIVO · AUDIO-QR
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#9F1239">
+            SA6 · Versos con alma: Luz cálida frente a la soledad
+          </text>
+        </svg>
+      );
+    }
+
+    if (aidTheme === 'leaf') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-emerald-200 bg-gradient-to-b from-emerald-50 via-teal-50 to-sky-50"
+          role="img"
+          aria-label="Tarjeta poética serena con audio-QR para calmar el enfado y los nervios"
+        >
+          {/* Rama serena con hojas */}
+          <path d="M44 134 Q90 92 142 66" fill="none" stroke="#0F766E" strokeWidth="2.5" strokeLinecap="round" />
+          <ellipse cx="82" cy="96" rx="18" ry="8" fill="#6EE7B7" stroke="#059669" strokeWidth="1.2" transform="rotate(-38 82 96)" />
+          <ellipse cx="114" cy="84" rx="18" ry="8" fill="#34D399" stroke="#047857" strokeWidth="1.2" transform="rotate(14 114 84)" />
+          <ellipse cx="96" cy="120" rx="16" ry="7" fill="#A7F3D0" stroke="#059669" strokeWidth="1.2" transform="rotate(20 96 120)" />
+          <text x="94" y="152" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#065F46">
+            POEMA-TIRITA · CALMA
+          </text>
+          {/* Tarjeta lírica + QR */}
+          <rect x="168" y="40" width="214" height="118" rx="14" fill="#FFFFFF" stroke="#0D9488" strokeWidth="1.8" />
+          <text x="182" y="59" fontSize="8" fontWeight="700" fill="#115E59">
+            BOTIQUÍN POÉTICO · 5.º PRIMARIA
+          </text>
+          <text x="182" y="78" fontSize="8" fontStyle="italic" fill="#334155">
+            «Respira muy despacio la tormenta,
+          </text>
+          <text x="182" y="92" fontSize="8" fontStyle="italic" fill="#334155">
+            ese enfado fugaz pronto descansa,
+          </text>
+          <text x="182" y="106" fontSize="8" fontStyle="italic" fill="#334155">
+            así que vuelve el aire a tu pecho.»
+          </text>
+          {/* Mini QR */}
+          <rect x="330" y="108" width="38" height="38" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.4" />
+          <rect x="335" y="113" width="8" height="8" fill="#0F172A" />
+          <rect x="355" y="113" width="8" height="8" fill="#0F172A" />
+          <rect x="335" y="133" width="8" height="8" fill="#0F172A" />
+          <rect x="348" y="126" width="5" height="5" fill="#0F172A" />
+          <rect x="357" y="135" width="5" height="5" fill="#0F172A" />
+          <rect x="182" y="124" width="136" height="18" rx="5" fill="#CCFBF1" />
+          <text x="250" y="136" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#0F766E">
+            ESTÉTICA SERENA · AUDIO-QR
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#065F46">
+            SA6 · Versos con alma: Respiro de calma ante el enfado
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-sky-200 bg-gradient-to-b from-sky-50 via-indigo-50 to-rose-50"
+        role="img"
+        aria-label="Tarjeta poética serena con audio-QR para aliviar la tristeza silenciosa"
+      >
+        {/* Nube suave y arco de calma */}
+        <path d="M52 102 A20 20 0 0 1 84 82 A24 24 0 0 1 128 92 A16 16 0 0 1 132 118 H56 A16 16 0 0 1 52 102 Z" fill="#E0F2FE" stroke="#0284C7" strokeWidth="1.5" />
+        <circle cx="76" cy="130" r="3" fill="#38BDF8" />
+        <circle cx="96" cy="136" r="3" fill="#60A5FA" />
+        <circle cx="116" cy="130" r="3" fill="#38BDF8" />
+        <path d="M62 76 Q96 46 130 76" fill="none" stroke="#F59E0B" strokeWidth="2.5" strokeDasharray="4 3" />
+        <text x="94" y="154" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#075985">
+          POEMA-TIRITA · CONSUELO
+        </text>
+        {/* Tarjeta lírica + QR */}
+        <rect x="168" y="40" width="214" height="118" rx="14" fill="#FFFFFF" stroke="#6366F1" strokeWidth="1.8" />
+        <text x="182" y="59" fontSize="8" fontWeight="700" fill="#312E81">
+          BOTIQUÍN POÉTICO · 5.º PRIMARIA
+        </text>
+        <text x="182" y="78" fontSize="8" fontStyle="italic" fill="#334155">
+          «Una tristeza honda hoy te abraza,
+        </text>
+        <text x="182" y="92" fontSize="8" fontStyle="italic" fill="#334155">
+          porque la lluvia riega la semilla;
+        </text>
+        <text x="182" y="106" fontSize="8" fontStyle="italic" fill="#334155">
+          por eso brotará mañana el alba.»
+        </text>
+        {/* Mini QR */}
+        <rect x="330" y="108" width="38" height="38" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.4" />
+        <rect x="335" y="113" width="8" height="8" fill="#0F172A" />
+        <rect x="355" y="113" width="8" height="8" fill="#0F172A" />
+        <rect x="335" y="133" width="8" height="8" fill="#0F172A" />
+        <rect x="348" y="126" width="5" height="5" fill="#0F172A" />
+        <rect x="357" y="135" width="5" height="5" fill="#0F172A" />
+        <rect x="182" y="124" width="136" height="18" rx="5" fill="#E0E7FF" />
+        <text x="250" y="136" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#3730A3">
+          CAJA POÉTICA · AUDIO-QR
+        </text>
+        <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#312E81">
+          SA6 · Versos con alma: Consuelo tras la tristeza silenciosa
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'club-literal-only') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

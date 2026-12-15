@@ -186,7 +186,11 @@ export type IllustrationSvgId =
   | 'club-iceberg-loyalty'
   | 'club-iceberg-justice'
   | 'club-iceberg-freedom'
-  | 'club-literal-only';
+  | 'club-literal-only'
+  | 'aid-card-rain'
+  | 'aid-card-lantern'
+  | 'aid-card-leaf'
+  | 'aid-noisy-design';
 
 export interface SimulatorDecisionOption {
   id: string;

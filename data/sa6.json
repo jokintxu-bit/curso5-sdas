@@ -1,0 +1,2973 @@
+{
+  "id": "sa6",
+  "code": "SA6",
+  "title": "Versos con alma",
+  "subtitle": "Crea un poema-tirita con lenguaje inclusivo, grupos nominales precisos, adverbios de intensidad y conectores de consuelo para la Caja de Primeros Auxilios Poéticos.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "5.º de Primaria · Tercer Ciclo",
+  "trimester": "2.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · La palabra que explora, reclama y consuela",
+  "mission": {
+    "badge": "Misión SA6 · Botiquín de Primeros Auxilios Poéticos",
+    "headline": "¡Escribe un poema-tirita capaz de aliviar un dolor concreto de tu comunidad!",
+    "contextStory": "Nuestro aula se ha convertido en una enfermería de emociones. Un botiquín normal cura rodillas raspadas, pero hoy nos preguntamos: ¿existe algo que cure la tristeza silenciosa, el enfado o la soledad? Escuchando poemas que consuelan hemos descubierto la respuesta y vamos a fabricar nuestra «Caja de Primeros Auxilios Poéticos». Para cerrar el segundo trimestre del hilo «la palabra que explora, reclama y consuela», aprenderemos a interpretar mensajes implícitos, a cuidar un lenguaje inclusivo que no deje fuera a nadie, a nombrar sentimientos con grupos nominales precisos y adverbios de intensidad, y a dar lógica al consuelo con conectores antes de recitar y donar nuestras tarjetas poéticas a la comunidad.",
+    "challengeQuestion": "Escribe un poema-tirita capaz de aliviar un dolor concreto de alguien de tu comunidad.",
+    "finalProductTitle": "«Caja de Primeros Auxilios Poéticos»: Tarjetas Líricas Multimodales",
+    "finalProductDescription": "Una tarjeta poética multimodal (poema-tirita con lenguaje inclusivo, grupos nominales precisos, adverbios de intensidad y conectores de paz, maquetada con estética serena y opción de audio-QR o vídeo), recitada con entonación cuidada y donada a la comunidad.",
+    "emotionalPause": "Esta misión es, en sí misma, educación emocional: atreverse a nombrar el dolor, graduarlo con matices y ofrecer consuelo a otra persona convierte la poesía en un acto real de empatía y cuidado comunitario.",
+    "campBaseNote": "Supera las 6 estaciones de nuestra enfermería poética para desbloquear el Simulador de la «Caja de Primeros Auxilios Poéticos». Si dudas en algún reto, tu tutor socrático te acompañará paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Poema-tirita",
+      "definition": "Poema breve escrito con intención literaria y función social de cuidado, pensado para nombrar una emoción difícil y ofrecer alivio, calma o compañía a quien lo lee o escucha.",
+      "example": "Un poema dedicado a quien llega nuevo al centro o a quien atraviesa una tristeza silenciosa.",
+      "supportNote": "EN: Healing poem · VA: Poema-tireta · AR: قصيدة بلسمية (qasida balsamiya)"
+    },
+    {
+      "term": "Lenguaje inclusivo",
+      "definition": "Uso consciente y respetuoso de la lengua que evita excluir, invisibilizar o estereotipar a ninguna persona por su género, origen o situación, integrando a toda la comunidad.",
+      "example": "Decir «el alumnado» o «quien sienta tristeza» en lugar de fórmulas que dejan fuera a una parte del grupo.",
+      "supportNote": "EN: Inclusive language · VA: Llenguatge inclusiu · AR: لغة شاملة (lugha shamila)"
+    },
+    {
+      "term": "Grupo nominal emocional",
+      "definition": "Construcción formada por determinante + sustantivo + adjetivo preciso (Det + Sust + Adj) que nombra un sentimiento con matiz exacto, superando palabras comodín como «triste».",
+      "example": "«Una tristeza silenciosa», «aquel miedo pasajero», «esta calma luminosa».",
+      "supportNote": "EN: Emotional noun phrase · VA: Grup nominal emocional · AR: مركب اسمي عاطفي (murakkab ismi)"
+    },
+    {
+      "term": "Adverbio de intensidad",
+      "definition": "Palabra invariable que gradúa cuánta fuerza tiene un adjetivo, un verbo o un sentimiento en el termómetro emocional: «apenas», «algo», «muy», «profundamente», «intensamente».",
+      "example": "No es igual sentirse «algo cansado» que «profundamente agotado».",
+      "supportNote": "EN: Adverb of degree · VA: Adverbi d'intensitat · AR: ظرف شدة / درجة (zarf shidda)"
+    },
+    {
+      "term": "Conectores de consuelo",
+      "definition": "Conectores de causa («porque», «ya que», «puesto que») y consecuencia («por eso», «así que», «por ello») que enlazan con lógica el dolor nombrado y el alivio que se ofrece.",
+      "example": "«La lluvia parece larga, porque riega la semilla; por eso mañana volverá a brotar la luz.»",
+      "supportNote": "EN: Connectors of cause & effect · VA: Connectors de causa i conseqüència · AR: روابط السبب والنتيجة (rawabit)"
+    },
+    {
+      "term": "Entonación poética",
+      "definition": "Manera pausada, cálida y expresiva de recitar un poema respetando silencios, ritmo y matices de voz para que el consuelo llegue de verdad a quien escucha.",
+      "example": "Bajar el ritmo al nombrar la tristeza y abrir una pausa cálida antes del verso final de alivio.",
+      "supportNote": "EN: Poetic intonation · VA: Entonació poètica · AR: تنغيم شعري (tanghim shi'ri)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE2",
+      "title": "Comprensión e interpretación oral de poemas que consuelan",
+      "officialText": "Comprender e interpretar textos orales y multimodales identificando el sentido general y la información más relevante, valorando aspectos formales y de contenido básicos para construir conocimiento y responder a diferentes necesidades comunicativas."
+    },
+    {
+      "id": "CE5",
+      "title": "Producción, revisión multimodal y recitado expresivo",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE8",
+      "title": "Creación literaria con voz propia y recursos expresivos",
+      "officialText": "Leer, interpretar y analizar obras o fragmentos literarios adecuados a su desarrollo, estableciendo relaciones entre ellos e identificando el género literario y sus convenciones fundamentales, para iniciarse en el reconocimiento de la literatura como manifestación artística y fuente de placer, conocimiento e inspiración para crear textos de intención literaria."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión gramatical: grupos nominales, adverbios y conectores",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    },
+    {
+      "id": "CE10",
+      "title": "Uso ético y lenguaje inclusivo al servicio del cuidado",
+      "officialText": "Poner las propias prácticas comunicativas al servicio de la convivencia democrática utilizando un lenguaje no discriminatorio e inclusivo, detectando y rechazando los abusos de poder a través de la palabra para favorecer un uso no solo eficaz sino también ético del lenguaje."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "2.1-esc",
+      "competencyId": "CE2",
+      "oaId": "OA1",
+      "oaTitle": "Escuchar poemas e interpretar la emoción y los mensajes implícitos que transmiten",
+      "saberBasico": "B · Escucha e interpretación de poemas: emoción y mensajes implícitos",
+      "block": "Bloque B · Comunicación y Educación literaria",
+      "descriptors": [
+        "CCL2",
+        "CCEC2",
+        "CPSAA1"
+      ],
+      "classroomRisk": "Quedarse en un «me gusta» superficial o en la lectura literal sin captar la emoción ni el mensaje implícito del poema.",
+      "teacherInterventionTip": "Guiar la escucha con dos preguntas clave (Ficha 1): «¿Qué emoción sugiere el poema y qué dolor concreto podría aliviar?»; ofrecer audios accesibles para alumnado con SLD."
+    },
+    {
+      "id": "10.1-inc",
+      "competencyId": "CE10",
+      "oaId": "OA2",
+      "oaTitle": "Detectar y rechazar usos lingüísticos discriminatorios, empleando un lenguaje inclusivo",
+      "saberBasico": "B · Detección y rechazo de usos discriminatorios; lenguaje inclusivo",
+      "block": "Bloque B · Comunicación ética e inclusiva",
+      "descriptors": [
+        "CCL5",
+        "CC2",
+        "CC3"
+      ],
+      "classroomRisk": "No percibir el sesgo excluyente en expresiones habituales o corregir la inclusión de forma artificial que rompe la calidez del verso.",
+      "teacherInterventionTip": "Mostrar ejemplos concretos de a quién deja fuera el lenguaje (Ficha 2) y practicar alternativas naturales e inclusivas («quien», «la gente», «todas las personas», «el alumnado»)."
+    },
+    {
+      "id": "9.1-gn",
+      "competencyId": "CE9",
+      "oaId": "OA3",
+      "oaTitle": "Construir grupos nominales precisos para nombrar sentimientos con exactitud",
+      "saberBasico": "D · Grupos nominales precisos (Det+Sust+Adj) para nombrar sentimientos",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "CCEC3"
+      ],
+      "classroomRisk": "Usar «triste» o «mal» para todas las emociones en lugar de precisar con grupos nominales ricos («una tristeza silenciosa», «un miedo fugaz»).",
+      "teacherInterventionTip": "Mantener a la vista el banco de adjetivos emocionales (Ficha 3) y pedir siempre la fórmula Det + Sust + Adj con matiz exacto."
+    },
+    {
+      "id": "9.1-adv",
+      "competencyId": "CE9",
+      "oaId": "OA4",
+      "oaTitle": "Graduar la emoción con adverbios de intensidad y dar lógica al consuelo con conectores",
+      "saberBasico": "D · Adverbios de intensidad y conectores de causa para graduar y dar lógica",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Dejar una intensidad plana sin gradación o escribir versos de consuelo desconectados del dolor que pretenden aliviar.",
+      "teacherInterventionTip": "Usar el termómetro de adverbios (Ficha 4: algo → bastante → muy → profundamente) y el cartel de conectores de paz (Ficha 5: porque, ya que, por eso, así que)."
+    },
+    {
+      "id": "8.2-poe",
+      "competencyId": "CE8",
+      "oaId": "OA5",
+      "oaTitle": "Escribir un poema con intención literaria, reelaborando modelos y usando recursos expresivos",
+      "saberBasico": "C · Creación de un poema con intención literaria y recursos expresivos",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL4",
+        "CCEC3",
+        "CCEC4"
+      ],
+      "classroomRisk": "Bloquearse ante la hoja en blanco al escribir poesía o redactar prosa plana sin ritmo ni imágenes literarias.",
+      "teacherInterventionTip": "Partir del planificador del poema-tirita con banco de palabras y opción de voz a texto (apoyo clave para SLD), reelaborando modelos con voz propia."
+    },
+    {
+      "id": "5.1-mul",
+      "competencyId": "CE5",
+      "oaId": "OA6",
+      "oaTitle": "Revisar, maquetar y recitar el poema con entonación adecuada para el botiquín solidario",
+      "saberBasico": "C · Revisión, maquetación y recitado del poema con entonación",
+      "block": "Bloque B/C · Producción multimodal y Recitado",
+      "descriptors": [
+        "CCL1",
+        "CCL5",
+        "CD3",
+        "CCEC1"
+      ],
+      "classroomRisk": "Revisar solo ortografía en la Clínica de Edición, sobrecargar la tarjeta con un diseño que distrae del poema o recitar con prisa sin pausas.",
+      "teacherInterventionTip": "Priorizar inclusión, grupo nominal y ritmo (en SLD la ortografía no penaliza la emoción), cuidar una estética serena con audio-QR/vídeo y permitir recitar en pareja con pausas."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-esc",
+      "criterionId": "2.1-esc",
+      "dimension": "Escucha e interpretación de poemas",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "No capta la emoción ni el mensaje."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Capta la emoción de forma superficial."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Interpreta la emoción y los mensajes implícitos del poema."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Interpreta con matices y conecta el poema con emociones y experiencias."
+        }
+      ]
+    },
+    {
+      "id": "rub-inc",
+      "criterionId": "10.1-inc",
+      "dimension": "Lenguaje inclusivo",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Usa un lenguaje excluyente sin advertirlo."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Detecta algún uso excluyente, sin corregirlo."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Detecta usos excluyentes y emplea un lenguaje inclusivo."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Cuida la inclusión con naturalidad y justifica sus elecciones."
+        }
+      ]
+    },
+    {
+      "id": "rub-gra",
+      "criterionId": "9.1-gn",
+      "dimension": "Precisión gramatical (grupo nominal, adverbios)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Léxico pobre; sin graduación."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Algún grupo nominal o adverbio, suelto."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Nombra emociones con grupos nominales precisos y adverbios de intensidad."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Domina la precisión y la gradación; sus versos nombran la emoción con exactitud."
+        }
+      ]
+    },
+    {
+      "id": "rub-poe",
+      "criterionId": "8.2-poe",
+      "dimension": "Poema (creación literaria)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "No hay intención literaria ni recursos."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Intento poético con recursos escasos."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Poema con intención literaria y recursos expresivos."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Poema original y conmovedor que reelabora los modelos con voz propia."
+        }
+      ]
+    },
+    {
+      "id": "rub-mul",
+      "criterionId": "5.1-mul",
+      "dimension": "Recitado y producto multimodal",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Recitado sin preparar; tarjeta pobre."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Recitado o tarjeta irregulares."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Recita con entonación y presenta una tarjeta cuidada."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Recita con emoción y presenta una tarjeta que transmite calma y consuela."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st6-1",
+      "order": 1,
+      "title": "El Laboratorio de Emociones y Detectives de la Igualdad",
+      "subtitle": "Interpreta lo que sugiere un poema más allá de lo literal y cuida un lenguaje inclusivo que abrace a todos.",
+      "phase": "Enganchar y Explorar",
+      "sessionsRef": "Sesiones 1–2 · A1 y A2 · Fichas 1 y 2",
+      "icon": "BookOpen",
+      "accentColor": "rose",
+      "criterionIds": [
+        "2.1-esc",
+        "10.1-inc"
+      ],
+      "oaIds": [
+        "OA1",
+        "OA2"
+      ],
+      "saberBasicoSummary": "Interpretación emocional e implícita de poemas y detección de sesgos excluyentes para escribir con lenguaje inclusivo",
+      "introStory": "¡Bienvenidos a nuestra enfermería poética! Primero escuchamos poemas que consuelan para descubrir qué emoción transmiten y qué dolor pueden aliviar, evitando quedarnos en lo literal o en un simple «me gusta». Después nos ponemos las gafas de Detectives de la Igualdad: un poema-tirita que consuela no puede dejar fuera a nadie con su lenguaje.",
+      "helperPoster": {
+        "title": "Cartel de aula · Escucha Poética y Lenguaje Inclusivo",
+        "subtitle": "Claves de las Sesiones 1 y 2 (Fichas 1 y 2):",
+        "items": [
+          {
+            "label": "Superar lo literal",
+            "detail": "Pregúntate siempre: «¿Qué sugiere esta imagen poética? ¿Qué emoción despierta y qué dolor concreto alivia?»."
+          },
+          {
+            "label": "Detectar el sesgo",
+            "detail": "Observa si una frase excluye a las niñas, refuerza estereotipos («los chicos no lloran») o deja fuera a alguien de la comunidad."
+          },
+          {
+            "label": "Inclusión natural",
+            "detail": "Usa expresiones abiertas y cálidas: «quien sienta miedo», «toda persona», «el alumnado», «quienes esperan»."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st6-1-c1",
+          "conceptTag": "interpretar-poema-mas-alla-literal",
+          "conceptLabel": "Interpretar la emoción y el mensaje implícito de un poema superando lo literal y el «me gusta»",
+          "type": "source-reading",
+          "typeLabel": "Laboratorio de emociones · Ficha 1",
+          "criterionId": "2.1-esc",
+          "oaId": "OA1",
+          "saberBasico": "B · Escucha e interpretación de poemas: emoción y mensajes implícitos",
+          "prompt": "Escucha estos versos en el rincón de escucha: «Aunque hoy tu cielo pese como plomo / y cada paso parezca cuesta arriba, / guarda esta linterna en tu bolsillo: / ninguna noche dura para siempre». Riesgo de la Sesión 1: quedarse en lo literal o en «me gusta». ¿Qué interpretación alcanza el NIVEL 4?",
+          "contextCard": {
+            "badge": "Sesión 1 · Ficha 1",
+            "title": "Escucha interpretativa",
+            "body": "En poesía, palabras como «cielo de plomo», «linterna» o «noche» hablan de sentimientos humanos reales.",
+            "highlight": "Pregúntate: ¿qué emoción sugiere y a quién podría reconfortar este poema-tirita?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Habla del tiempo atmosférico y de llevar una linterna con pilas por si oscurece.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Se queda en el sentido literal: la noche y la linterna son metáforas emocionales."
+            },
+            {
+              "id": "b",
+              "text": "«Me gusta porque es bonito y corto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Se queda en un «me gusta» superficial sin interpretar la emoción ni el mensaje implícito."
+            },
+            {
+              "id": "c",
+              "text": "«Transmite consuelo y esperanza frente al desánimo o la tristeza pesada: la “linterna” simboliza el acompañamiento y recuerda implícitamente que los momentos difíciles también pasan, ideal para aliviar a alguien agotado o triste.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Recomienda subir montañas de noche con mucho cuidado.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Interpreta literalmente «cuesta arriba» y «noche», perdiendo el mensaje de cuidado emocional."
+            }
+          ],
+          "positiveFeedback": "¡Escucha poética con alma! Has traspasado lo literal para captar la metáfora de la linterna y la esperanza, conectando el poema con un dolor concreto que puede aliviar.",
+          "missionConnection": "Esta escucha profunda te ayudará a elegir qué dolor cotidiano quieres curar con tu poema-tirita.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-1-c1-s1",
+              "stepTitle": "Paso 1 · Atravesar lo literal",
+              "question": "Cuando el poema dice «tu cielo pese como plomo» y «ninguna noche dura para siempre», ¿habla de meteorología o de un momento emocional difícil?",
+              "clue": "Piensa qué sensación física se parece a «pesar como plomo» cuando estamos tristes o agotados.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Habla de un momento de tristeza o desánimo pesado que terminará pasando.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso es leer el mensaje implícito de la poesía."
+                },
+                {
+                  "id": "b",
+                  "text": "Habla únicamente de una previsión del tiempo nublado.",
+                  "isRightDirection": false,
+                  "feedback": "Eso sería quedarse en lo literal; en poesía el cielo pesado representa el estado de ánimo."
+                }
+              ]
+            },
+            {
+              "id": "st6-1-c1-s2",
+              "stepTitle": "Paso 2 · Conectar con el consuelo",
+              "question": "¿Cuál de las opciones interpreta el símbolo de la «linterna» y explica qué dolor concreto alivia el poema?",
+              "clue": "Es la tercera opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que explica que transmite consuelo y esperanza con la linterna como símbolo de compañía para aliviar la tristeza.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice solo «Me gusta porque es bonito y corto».",
+                  "isRightDirection": false,
+                  "feedback": "«Me gusta» no explica qué emoción transmite ni qué dolor cura."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-1-c1-ref",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo · Mensaje implícito del poema",
+            "prompt": "Escucha: «Cuando el nudo en la garganta apriete, / abre las manos, deja entrar el aire: / tu voz tiene un hueco en esta mesa». ¿Qué emoción y consuelo sugiere?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Alivia los nervios, el miedo a hablar o la sensación de no encajar, ofreciendo calma y acogida.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Explica cómo atar un nudo con una cuerda en una mesa.",
+                "isCorrect": false,
+                "wrongHintBrief": "«Nudo en la garganta» es una imagen de angustia o nervios, no una cuerda real."
+              },
+              {
+                "id": "c",
+                "text": "Está chulo.",
+                "isCorrect": false,
+                "wrongHintBrief": "Se queda en una valoración superficial sin interpretar el poema."
+              }
+            ],
+            "positiveFeedback": "¡Sensibilidad de diez! Has captado al instante el abrazo implícito de esos versos.",
+            "socraticMiniHint": "Piensa qué sentimos cuando tenemos «un nudo en la garganta» y qué calma nos da «tu voz tiene un hueco»."
+          }
+        },
+        {
+          "id": "st6-1-c2",
+          "conceptTag": "detectar-sesgo-excluyente-lenguaje",
+          "conceptLabel": "Detectar usos lingüísticos discriminatorios o excluyentes explicando a quién dejan fuera",
+          "type": "case-analysis",
+          "typeLabel": "Detectives de la igualdad · Ficha 2",
+          "criterionId": "10.1-inc",
+          "oaId": "OA2",
+          "saberBasico": "B · Detección y rechazo de usos discriminatorios; lenguaje inclusivo",
+          "prompt": "Riesgo de la Sesión 2: «no ver el sesgo» en frases cotidianas. Analiza esta tarjeta de ánimo de muestra: «¡Ánimo, campeón! Los chicos valientes nunca lloran, eso es cosa de niñas sensibles». ¿Por qué esta tarjeta resulta EXCLUYENTE y dañina para el botiquín poético?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 2",
+            "title": "Mirar a quién deja fuera la lengua",
+            "body": "Un poema-tirita que quiere cuidar no puede reforzar estereotipos de género ni prohibir expresar emociones a nadie.",
+            "highlight": "Pregúntate: ¿a quién invisibiliza, juzga o excluye esta frase?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "No tiene ningún problema porque pretende animar llamando «campeón».",
+              "isCorrect": false,
+              "wrongHintBrief": "Aunque pretenda animar, encierra estereotipos dañinos que excluyen y avergüenzan."
+            },
+            {
+              "id": "b",
+              "text": "Excluye doblemente: prohíbe a los chicos expresar su tristeza con el estereotipo de que «no lloran» y presenta la sensibilidad femenina como algo débil o inferior, además de dirigirse solo al género masculino.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Solo está mal porque es demasiado corta para una tarjeta.",
+              "isCorrect": false,
+              "wrongHintBrief": "El fallo no es su longitud, sino el sesgo sexista y excluyente de su mensaje."
+            },
+            {
+              "id": "d",
+              "text": "Está mal únicamente porque usa signos de exclamación.",
+              "isCorrect": false,
+              "wrongHintBrief": "El problema está en los estereotipos excluyentes, no en la puntuación."
+            }
+          ],
+          "positiveFeedback": "¡Lupa ética brillante! Has detectado el doble sesgo: reprime las emociones de los chicos, menosprecia la sensibilidad asociándola a un estereotipo de género y solo habla en masculino.",
+          "missionConnection": "Detectar estos sesgos garantiza que nuestra «Caja de Primeros Auxilios Poéticos» abrace de verdad a toda la comunidad.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-1-c2-s1",
+              "stepTitle": "Paso 1 · Ver a quién hace daño el estereotipo",
+              "question": "Si un niño está triste y lee «los chicos valientes nunca lloran», ¿se siente consolado o avergonzado por llorar? ¿Y cómo se siente una niña al leer «cosa de niñas» dicho como algo malo?",
+              "clue": "Comprueba el efecto emocional sobre ambos.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Hace daño a ambos: avergüenza a los chicos que lloran y menosprecia a las niñas como débiles.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso es un sesgo discriminatorio claro."
+                },
+                {
+                  "id": "b",
+                  "text": "Consuela a todo el mundo por igual.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: prohíbe sentir tristeza y etiqueta la sensibilidad de forma injusta."
+                }
+              ]
+            },
+            {
+              "id": "st6-1-c2-s2",
+              "stepTitle": "Paso 2 · Justificar el rechazo al sesgo",
+              "question": "¿Cuál de las opciones explica con precisión esa doble exclusión?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que señala que prohíbe a los chicos llorar, infravalora la sensibilidad femenina y excluye al dirigirse solo en masculino.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice que solo está mal por usar exclamaciones.",
+                  "isRightDirection": false,
+                  "feedback": "El problema es ético y lingüístico (estereotipos), no de signos."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-1-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Detectar usos excluyentes",
+            "prompt": "En un cartel del patio pone: «Los chicos de 5.º han preparado poemas para los profesores del colegio». ¿Qué uso conviene hacer más inclusivo?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Cambiar «los chicos» y «los profesores» por fórmulas que visibilicen a todas las personas: «El alumnado de 5.º ha preparado poemas para el profesorado y la comunidad educativa».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Dejarlo igual porque las chicas y las maestras ya se imaginarán si están incluidas.",
+                "isCorrect": false,
+                "wrongHintBrief": "Tenemos términos naturales y elegantes («alumnado», «profesorado») que nombran e incluyen a todos."
+              },
+              {
+                "id": "c",
+                "text": "Quitar el cartel entero para no escribir nada.",
+                "isCorrect": false,
+                "wrongHintBrief": "La solución es usar el lenguaje con riqueza inclusiva, no dejar de comunicar."
+              }
+            ],
+            "positiveFeedback": "¡Excelente alternativa inclusiva y natural! «Alumnado» y «profesorado» abrazan a toda la escuela con elegancia.",
+            "socraticMiniHint": "Elige la opción que usa sustantivos colectivos inclusivos sin perder naturalidad."
+          }
+        },
+        {
+          "id": "st6-1-c3",
+          "conceptTag": "reescritura-inclusiva-poetica-natural",
+          "conceptLabel": "Proponer alternativas inclusivas naturales que mantengan la belleza y el ritmo poético",
+          "type": "editing-lab",
+          "typeLabel": "Inclusión con naturalidad · Ficha 2",
+          "criterionId": "10.1-inc",
+          "oaId": "OA2",
+          "saberBasico": "B · Lenguaje inclusivo cuidado y natural en textos poéticos",
+          "prompt": "Queremos reescribir estos versos para nuestra Caja Poética eliminando exclusiones sin perder ritmo ni emoción:\n«Para el niño que llora solo en el patio, / sé un hombre fuerte y seca tus ojos».\n¿Qué versión alcanza el NIVEL 4 cuidando la inclusión con naturalidad y belleza?",
+          "contextCard": {
+            "badge": "Sesión 2 · Nivel 4 de Lenguaje Inclusivo",
+            "title": "Inclusión y música del verso",
+            "body": "El castellano ofrece recursos preciosos para incluir a cualquiera sin perder poesía: pronombres como «quien», sustantivos colectivos («corazón», «persona», «compañía») y segundas personas cálidas («tú»).",
+            "highlight": "Comprueba que cualquier persona que abra la caja pueda sentirse acogida."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Para quien llora en silencio en el patio: / sentir dolor también es de valientes; respira, aquí tienes compañía.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Para el niño o la niña o el alumno o la alumna que llore: no llores porque hay que ser duro.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Suena recargado y además mantiene la idea dañina de reprimir el llanto («hay que ser duro»)."
+            },
+            {
+              "id": "c",
+              "text": "«Para los chicos fuertes que nunca muestran debilidad en el recreo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue excluyendo a las chicas y negando el derecho a sentir tristeza."
+            },
+            {
+              "id": "d",
+              "text": "«No llores en el patio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una orden fría que no consuela ni tiene intención poética."
+            }
+          ],
+          "positiveFeedback": "¡Qué versos tan luminosos! «Para quien llora en silencio...» incluye a cualquier persona con total naturalidad, rompe el estereotipo de género y ofrece un consuelo real y cálido.",
+          "missionConnection": "Ya tienes el oído poético y la brújula inclusiva listos; ¡vamos a afilar el Bisturí de Adjetivos en la Estación 2!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-1-c3-s1",
+              "stepTitle": "Paso 1 · Usar «quien» para incluir con elegancia",
+              "question": "Si cambiamos «Para el niño que llora» por «Para quien llora», ¿quién puede sentirse destinatario del poema-tirita?",
+              "clue": "Piensa en un niño, una niña, un familiar o cualquier persona de la comunidad.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Cualquier persona de la comunidad, sin recargar la frase ni perder la musicalidad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! «Quien» es uno de los recursos más bellos y naturales del lenguaje inclusivo."
+                },
+                {
+                  "id": "b",
+                  "text": "Nadie, porque no nombra a ninguna persona.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: «quien» abre la puerta para que cualquier lector sienta que el poema le habla directamente."
+                }
+              ]
+            },
+            {
+              "id": "st6-1-c3-s2",
+              "stepTitle": "Paso 2 · Eliminar también el estereotipo de «sé un hombre fuerte»",
+              "question": "¿Cuál de las opciones sustituye «sé un hombre fuerte» por un mensaje que valida el dolor y ofrece compañía?",
+              "clue": "Es la primera opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«sentir dolor también es de valientes; respira, aquí tienes compañía».",
+                  "isRightDirection": true,
+                  "feedback": "¡Maravilloso! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "«no llores porque hay que ser duro».",
+                  "isRightDirection": false,
+                  "feedback": "Eso niega las emociones y no consuela a quien sufre."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-1-c3-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Inclusión natural",
+            "prompt": "¿Cuál de estas dedicatorias para la tapa de la «Caja de Primeros Auxilios Poéticos» es la más inclusiva y cálida?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Para cualquier persona que hoy necesite un respiro, una pausa o una palabra amiga.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Solo para los niños pequeños que tienen miedo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Excluye a las niñas, a mayores y a otras emociones."
+              },
+              {
+                "id": "c",
+                "text": "«Caja de papeles varios.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No transmite el sentido de cuidado ni invita a abrirla."
+              }
+            ],
+            "positiveFeedback": "¡Dedicatoria perfecta! Acogedora, inclusiva y llena de humanidad.",
+            "socraticMiniHint": "Elige la tapa que abraza a cualquier persona de la comunidad con calidez."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 1",
+        "prompt": "¡Primera estación completada! Ya interpretas mensajes implícitos y cuidas un lenguaje inclusivo natural. ¡Pasamos al Bisturí de Adjetivos en la Estación 2!"
+      }
+    },
+    {
+      "id": "st6-2",
+      "order": 2,
+      "title": "Bisturí de Adjetivos: El Grupo Nominal Emocional",
+      "subtitle": "Jubila el «triste para todo» y construye grupos nominales precisos (Det + Sust + Adj) que nombren cada matiz emocional.",
+      "phase": "Explorar",
+      "sessionsRef": "Sesión 3 · A3 · Ficha 3",
+      "icon": "Feather",
+      "accentColor": "amber",
+      "criterionIds": [
+        "9.1-gn"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Construcción y concordancia de grupos nominales (Det + Sust + Adj) con adjetivación precisa para sentimientos",
+      "introStory": "Si un médico llamara «dolor» a todo, nunca acertaría con el remedio. En nuestra enfermería poética pasa igual: ¡basta de usar «triste» o «mal» para todo! En la Sesión 3 sacamos el Bisturí de Adjetivos para construir grupos nominales exactos (Det + Sust + Adj) como «una tristeza silenciosa» o «una calma luminosa».",
+      "helperPoster": {
+        "title": "Cartel de aula · El Grupo Nominal Emocional (Ficha 3)",
+        "subtitle": "Estructura para nombrar sentimientos con exactitud poética:",
+        "items": [
+          {
+            "label": "Fórmula: Det + Sust + Adj",
+            "detail": "Determinante («una», «aquel», «esta») + Sustantivo emocional («tristeza», «enfado», «calma») + Adjetivo con matiz («silenciosa», «pasajero», «tibia»)."
+          },
+          {
+            "label": "Superar el «triste» plano",
+            "detail": "No es lo mismo «una tristeza silenciosa» que «una nostalgia dulce» o «un cansancio pesado»."
+          },
+          {
+            "label": "Concordancia impecable",
+            "detail": "Determinante, sustantivo y adjetivo siempre comparten género y número («unas palabras serenas», «aquel miedo fugaz»)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st6-2-c1",
+          "conceptTag": "grupo-nominal-det-sust-adj-matiz",
+          "conceptLabel": "Construir grupos nominales (Det + Sust + Adj) que nombren emociones con precisión y matiz",
+          "type": "classification",
+          "typeLabel": "Bisturí de adjetivos · Ficha 3",
+          "criterionId": "9.1-gn",
+          "oaId": "OA3",
+          "saberBasico": "D · Grupos nominales precisos (Det+Sust+Adj) para nombrar sentimientos",
+          "prompt": "Riesgo de la Sesión 3: usar «triste» o «bueno» para todo. ¿Qué lista contiene ÚNICAMENTE grupos nominales completos (`Det + Sust + Adj`) que nombran emociones o consuelos con precisión poética?",
+          "contextCard": {
+            "badge": "Sesión 3 · Banco de adjetivos (Ficha 3)",
+            "title": "Precisión del bisturí",
+            "body": "Un grupo nominal completo lleva un determinante delante, un sustantivo núcleo en el centro y un adjetivo que añade un matiz exacto.",
+            "highlight": "Ejemplo modelo de la guía: «una tristeza silenciosa»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Una tristeza silenciosa», «aquel enfado pasajero», «esta calma luminosa».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Triste», «enfadado», «bien».",
+              "isCorrect": false,
+              "wrongHintBrief": "Son palabras sueltas (adjetivos y un adverbio), no grupos nominales con Det + Sust + Adj."
+            },
+            {
+              "id": "c",
+              "text": "«Una cosa fea», «el rollo malo», «un tema guay».",
+              "isCorrect": false,
+              "wrongHintBrief": "Usa palabras comodín vagas («cosa», «rollo», «guay») sin precisión emocional."
+            },
+            {
+              "id": "d",
+              "text": "«Llorar mucho», «respirar hondo», «abrazar fuerte».",
+              "isCorrect": false,
+              "wrongHintBrief": "Esas construcciones tienen un verbo en infinitivo como núcleo, no son grupos nominales."
+            }
+          ],
+          "positiveFeedback": "¡Bisturí de precisión poética! Cada grupo nominal sigue la estructura Det + Sust + Adj y pinta un matiz emocional distinto («silenciosa», «pasajero», «luminosa»).",
+          "missionConnection": "Estos grupos nominales serán las joyas que darán verdad y belleza a tu poema-tirita.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-2-c1-s1",
+              "stepTitle": "Paso 1 · Comprobar la estructura Det + Sust + Adj",
+              "question": "Entre «llorar mucho» y «una tristeza silenciosa», ¿cuál está formado por Determinante + Sustantivo + Adjetivo?",
+              "clue": "«Una» (Det) + «tristeza» (Sust) + «silenciosa» (Adj).",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Una tristeza silenciosa» es un grupo nominal (Det + Sust + Adj); «llorar mucho» lleva un verbo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ya tenemos clara la estructura gramatical."
+                },
+                {
+                  "id": "b",
+                  "text": "«Llorar mucho» porque expresa una emoción.",
+                  "isRightDirection": false,
+                  "feedback": "«Llorar» es un verbo, no un sustantivo acompañado de determinante y adjetivo."
+                }
+              ]
+            },
+            {
+              "id": "st6-2-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la precisión frente a las palabras comodín",
+              "question": "Entre «una cosa fea» y «aquel enfado pasajero», ¿cuál nombra el sentimiento con exactitud poética?",
+              "clue": "Descarta «cosa», «rollo» y «guay».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Una tristeza silenciosa», «aquel enfado pasajero» y «esta calma luminosa».",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "«Una cosa fea», «el rollo malo», «un tema guay».",
+                  "isRightDirection": false,
+                  "feedback": "Esas son palabras comodín muy pobres para la poesía."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-2-c1-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Grupo nominal preciso",
+            "prompt": "¿Cuál de estas expresiones es un grupo nominal preciso (`Det + Sust + Adj`) para nombrar el consuelo?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Un abrazo sereno».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Consolar rápido».",
+                "isCorrect": false,
+                "wrongHintBrief": "«Consolar» es un verbo en infinitivo, no un grupo nominal."
+              },
+              {
+                "id": "c",
+                "text": "«Una cosa buena».",
+                "isCorrect": false,
+                "wrongHintBrief": "Es demasiado vago y genérico."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Un» (Det) + «abrazo» (Sust) + «sereno» (Adj) transmite calma al instante.",
+            "socraticMiniHint": "Busca Determinante + Sustantivo + Adjetivo con matiz concreto."
+          }
+        },
+        {
+          "id": "st6-2-c2",
+          "conceptTag": "concordancia-matiz-grupo-nominal",
+          "conceptLabel": "Asegurar la concordancia de género y número y el matiz exacto en grupos nominales emocionales",
+          "type": "editing-lab",
+          "typeLabel": "Concordancia y matiz · Ficha 3",
+          "criterionId": "9.1-gn",
+          "oaId": "OA3",
+          "saberBasico": "D · Concordancia interna y precisión léxica del grupo nominal",
+          "prompt": "Alguien escribió este verso en su borrador: «Cuando lleguen aquel sombras fría, guarda este palabras cálido en tu pecho». ¿Qué corrección arregla la concordancia de los DOS grupos nominales manteniendo su belleza?",
+          "contextCard": {
+            "badge": "Sesión 3 · Concordancia del grupo nominal",
+            "title": "Armonía dentro del grupo nominal",
+            "body": "En un grupo nominal, determinante, núcleo y adjetivo deben concordar en género (femenino/masculino) y número (singular/plural).",
+            "highlight": "Revisa los núcleos: «sombras» (femenino plural) y «palabras» (femenino plural)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Cuando lleguen aquellas sombras frías, guarda estas palabras cálidas en tu pecho.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Cuando lleguen aquel sombras frías, guarda estas palabras cálido en tu pecho.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Aún fallan «aquel» (singular masculino) y «cálido» (singular masculino)."
+            },
+            {
+              "id": "c",
+              "text": "«Cuando lleguen aquellas sombra fría, guarda esta palabras cálidas en tu pecho.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Mezcla plural con singular dentro de ambos grupos nominales."
+            },
+            {
+              "id": "d",
+              "text": "«Cuando lleguen sombras, guarda palabras en tu pecho.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Elimina determinantes y adjetivos, perdiendo toda la precisión poética."
+            }
+          ],
+          "positiveFeedback": "¡Música y gramática en paz! «Aquellas sombras frías» y «estas palabras cálidas» concuerdan al milímetro y crean un precioso contraste sensorial.",
+          "missionConnection": "Esta precisión evitará tropiezos cuando recites tu tarjeta en la Entrega del Botiquín.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-2-c2-s1",
+              "stepTitle": "Paso 1 · Revisar «sombras» (femenino plural)",
+              "question": "Como «sombras» está en femenino plural, ¿cómo deben acompañarlo su determinante y su adjetivo?",
+              "clue": "Escucha el ritmo: «aquellas sombras frías».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Aquellas sombras frías».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Todo concuerda en femenino plural."
+                },
+                {
+                  "id": "b",
+                  "text": "«Aquel sombras fría».",
+                  "isRightDirection": false,
+                  "feedback": "«Aquel» y «fría» están en singular y rompen la concordancia."
+                }
+              ]
+            },
+            {
+              "id": "st6-2-c2-s2",
+              "stepTitle": "Paso 2 · Revisar «palabras» (femenino plural)",
+              "question": "¿Cómo queda el segundo grupo nominal en femenino plural?",
+              "clue": "«Estas palabras cálidas».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Estas palabras cálidas».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y marca la versión corregida."
+                },
+                {
+                  "id": "b",
+                  "text": "«Este palabras cálido».",
+                  "isRightDirection": false,
+                  "feedback": "«Este» y «cálido» son masculino singular."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-2-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Concordancia poética",
+            "prompt": "Elige el verso donde ambos grupos nominales concuerdan correctamente:",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Tu voz tranquila deshace nuestras dudas oscuras.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Tu voz tranquilo deshace nuestro dudas oscuras.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Voz» es femenino («tranquila») y «dudas» es femenino plural («nuestras»)."
+              },
+              {
+                "id": "c",
+                "text": "«Tus voz tranquila deshace nuestras duda oscuras.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Mezcla singular y plural en ambos grupos."
+              }
+            ],
+            "positiveFeedback": "¡Impecable! «Tu voz tranquila» y «nuestras dudas oscuras» suenan suaves y exactas.",
+            "socraticMiniHint": "Verifica femenino singular en «voz» y femenino plural en «dudas»."
+          }
+        },
+        {
+          "id": "st6-2-c3",
+          "conceptTag": "elegir-adjetivo-exacto-al-dolor",
+          "conceptLabel": "Seleccionar el adjetivo exacto que afina la emoción que queremos consolar",
+          "type": "decision",
+          "typeLabel": "Elegir el matiz exacto · Ficha 3",
+          "criterionId": "9.1-gn",
+          "oaId": "OA3",
+          "saberBasico": "D · Precisión léxica en adjetivos emocionales",
+          "prompt": "Vas a escribir un poema-tirita para alguien que acaba de cambiar de colegio y siente soledad al principio, pero quieres transmitir que esa sensación es pasajera y que pronto hará amistades. ¿Qué par de grupos nominales acierta mejor con ese matiz?",
+          "contextCard": {
+            "badge": "Sesión 3 · Afinar la emoción",
+            "title": "El adjetivo cambia todo el poema",
+            "body": "Decir «una soledad eterna» asusta y hunde; decir «una soledad inicial» o «una incertidumbre pasajera» acompaña y abre esperanza.",
+            "highlight": "Elige adjetivos que nombren el dolor sin exagerarlo y abran puerta al alivio."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Una soledad eterna» y «un miedo imposible».",
+              "isCorrect": false,
+              "wrongHintBrief": "«Eterna» e «imposible» quitan la esperanza en vez de consolar."
+            },
+            {
+              "id": "b",
+              "text": "«Una incertidumbre pasajera» y «una bienvenida cálida».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Un cole nuevo» y «una silla marrón».",
+              "isCorrect": false,
+              "wrongHintBrief": "Son objetos físicos sin carga emocional ni matiz de consuelo."
+            },
+            {
+              "id": "d",
+              "text": "«Algo mal» y «algo bien».",
+              "isCorrect": false,
+              "wrongHintBrief": "Son expresiones vagas, no grupos nominales precisos."
+            }
+          ],
+          "positiveFeedback": "¡Qué acierto tan fino! «Una incertidumbre pasajera» valida el nerviosismo inicial sin volverlo definitivo, y «una bienvenida cálida» ofrece refugio inmediato.",
+          "missionConnection": "Ahora vamos a aprender a regular cuánto duele y cuánto alivia en la Estación 3: El Termómetro Emocional y Conectores de Paz.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-2-c3-s1",
+              "stepTitle": "Paso 1 · Comprobar el efecto de «eterna» frente a «pasajera»",
+              "question": "Si alguien nuevo en clase lee «una soledad eterna», ¿siente alivio o más angustia?",
+              "clue": "Piensa qué significa «eterna» (para siempre) frente a «pasajera» (que pronto pasará).",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Eterna» aumenta la angustia; en un poema-tirita «pasajera» reconoce el momento difícil y abre esperanza.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Cada adjetivo tiene un efecto directo en quien lee."
+                },
+                {
+                  "id": "b",
+                  "text": "Da igual poner «eterna» o «pasajera» en un poema.",
+                  "isRightDirection": false,
+                  "feedback": "En poesía cada palabra importa, y más aún cuando el poema busca consolar."
+                }
+              ]
+            },
+            {
+              "id": "st6-2-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la pareja de grupos nominales que acoge",
+              "question": "¿Cuál de las opciones une «una incertidumbre pasajera» con «una bienvenida cálida»?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Una incertidumbre pasajera» y «una bienvenida cálida».",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "«Un cole nuevo» y «una silla marrón».",
+                  "isRightDirection": false,
+                  "feedback": "Eso no nombra ninguna emoción ni sentimiento."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-2-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Elegir el adjetivo que consuela",
+            "prompt": "Para consolar a alguien que está enfadado tras un mal día, ¿qué grupo nominal suena más sereno y esperanzador?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Una tormenta breve» seguida de «una calma profunda».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Una rabia infinita» seguida de «un desastre total».",
+                "isCorrect": false,
+                "wrongHintBrief": "Aumenta el malestar en vez de calmarlo."
+              },
+              {
+                "id": "c",
+                "text": "«Un enfado normalillo».",
+                "isCorrect": false,
+                "wrongHintBrief": "Suena coloquial y poco poético."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Tormenta breve» y «calma profunda» pintan el tránsito del enfado al sosiego.",
+            "socraticMiniHint": "Elige los adjetivos que muestran que el enfado pasa y llega la serenidad."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 2",
+        "prompt": "¡Bisturí de Adjetivos dominado! Tus grupos nominales ya nombran cada matiz emocional con exactitud. ¡Pasamos al Termómetro Emocional y a los Conectores de Paz en la Estación 3!"
+      }
+    },
+    {
+      "id": "st6-3",
+      "order": 3,
+      "title": "El Termómetro Emocional y Conectores de Paz",
+      "subtitle": "Gradúa la fuerza de tus versos con adverbios de intensidad y da lógica al consuelo enlazando dolor → alivio.",
+      "phase": "Explicar y Práctica guiada",
+      "sessionsRef": "Sesiones 4–5 · A4 y A5 · Fichas 4 y 5",
+      "icon": "SlidersHorizontal",
+      "accentColor": "teal",
+      "criterionIds": [
+        "9.1-adv"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "Graduación emocional mediante adverbios de intensidad y cohesión lógica dolor → consuelo con conectores de causa y consecuencia",
+      "introStory": "En las Sesiones 4 y 5 afinamos la dosis exacta de nuestro poema-tirita. Con el Termómetro Emocional graduamos los versos usando adverbios de intensidad (de «apenas» a «profundamente») para evitar una intensidad plana. Y con los Conectores de Paz unimos el dolor con su consuelo mediante causa y consecuencia para que el alivio tenga lógica real.",
+      "helperPoster": {
+        "title": "Cartel de aula · Termómetro de Adverbios y Conectores de Paz",
+        "subtitle": "Herramientas de las Sesiones 4 y 5 (Fichas 4 y 5):",
+        "items": [
+          {
+            "label": "Termómetro de adverbios (Ficha 4)",
+            "detail": "Leve: «apenas», «algo», «poco» · Medio: «bastante», «más» · Alto: «muy», «tan», «demasiado», «profundamente», «intensamente»."
+          },
+          {
+            "label": "Conectores de causa (por qué consuela)",
+            "detail": "«porque», «ya que», «puesto que» → explican la razón del alivio."
+          },
+          {
+            "label": "Conectores de consecuencia (qué nace después)",
+            "detail": "«por eso», «así que», «por ello» → muestran el paso del dolor hacia la calma."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st6-3-c1",
+          "conceptTag": "graduar-adverbios-intensidad",
+          "conceptLabel": "Graduar la intensidad emocional en versos usando adverbios de intensidad (de leve a profundo)",
+          "type": "classification",
+          "typeLabel": "El termómetro emocional · Ficha 4",
+          "criterionId": "9.1-adv",
+          "oaId": "OA4",
+          "saberBasico": "D · Adverbios de intensidad para graduar la emoción",
+          "prompt": "Riesgo de la Sesión 4: dejar una «intensidad plana» sin graduar. Ordena estos tres versos en el Termómetro Emocional de MENOR a MAYOR intensidad fijándote en sus adverbios:\n1) «Hoy me siento profundamente triste» · 2) «Hoy me siento apenas triste» · 3) «Hoy me siento bastante triste».",
+          "contextCard": {
+            "badge": "Sesión 4 · Cartel-termómetro de adverbios",
+            "title": "Subir o bajar el volumen emocional",
+            "body": "El adverbio de intensidad modifica al adjetivo «triste» y cambia por completo cuánto pesa la emoción en el verso.",
+            "highlight": "Compara: «apenas» (muy leve) → «bastante» (medio-alto) → «profundamente» (muy hondo)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "2 («apenas triste») → 3 («bastante triste») → 1 («profundamente triste»).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "1 («profundamente triste») → 2 («apenas triste») → 3 («bastante triste»).",
+              "isCorrect": false,
+              "wrongHintBrief": "Empieza por el más intenso en lugar del más leve."
+            },
+            {
+              "id": "c",
+              "text": "3 («bastante triste») → 1 («profundamente triste») → 2 («apenas triste»).",
+              "isCorrect": false,
+              "wrongHintBrief": "«Apenas» indica una intensidad muy suave, no la más alta."
+            },
+            {
+              "id": "d",
+              "text": "Los tres significan exactamente la misma intensidad porque llevan la palabra «triste».",
+              "isCorrect": false,
+              "wrongHintBrief": "Justamente el adverbio cambia el grado de la emoción."
+            }
+          ],
+          "positiveFeedback": "¡Termómetro calibrado al grado exacto! «Apenas» → «bastante» → «profundamente» muestra cómo un solo adverbio gradúa toda la fuerza del verso.",
+          "missionConnection": "En tu poema-tirita podrás empezar reconociendo un dolor hondo («profundamente herido») y acompañarlo hacia un alivio sereno («algo más ligero»).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-3-c1-s1",
+              "stepTitle": "Paso 1 · Localizar el grado más suave",
+              "question": "Si alguien está «apenas triste», ¿su tristeza es casi un roce muy leve o una tristeza enorme?",
+              "clue": "«Apenas» equivale a «casi nada / muy poco».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Muy leve: por eso el verso 2 va al principio del termómetro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ya tenemos el primer escalón."
+                },
+                {
+                  "id": "b",
+                  "text": "Es la tristeza más profunda de todas.",
+                  "isRightDirection": false,
+                  "feedback": "Al revés: «apenas» suaviza al máximo la intensidad."
+                }
+              ]
+            },
+            {
+              "id": "st6-3-c1-s2",
+              "stepTitle": "Paso 2 · Comparar «bastante» y «profundamente»",
+              "question": "Entre «bastante triste» y «profundamente triste», ¿cuál marca la máxima hondura emocional?",
+              "clue": "Piensa en la imagen de bajar muy hondo («profundamente»).",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Profundamente triste» es el grado más alto, así que el orden es 2 → 3 → 1.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«Bastante triste» es más fuerte que «profundamente triste».",
+                  "isRightDirection": false,
+                  "feedback": "«Profundamente» expresa una intensidad mucho más honda que «bastante»."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-3-c1-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Elegir adverbio de intensidad",
+            "prompt": "¿En qué verso se usa un adverbio de intensidad para suavizar el miedo y transmitir calma?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Si hoy estás algo asustado, respira muy despacio junto a mí.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Hoy estás asustado, respira ayer junto a mí.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Ayer» es un adverbio de tiempo, no de intensidad, y no tiene sentido ahí."
+              },
+              {
+                "id": "c",
+                "text": "«Miedo, mesa, reloj.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No contiene adverbios de intensidad ni consuelo."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! «Algo asustado» y «muy despacio» gradúan con suavidad el verso.",
+            "socraticMiniHint": "Busca los adverbios que responden a «¿cuánto?» («algo», «muy»)."
+          }
+        },
+        {
+          "id": "st6-3-c2",
+          "conceptTag": "conectores-paz-dolor-consuelo",
+          "conceptLabel": "Enlazar pares dolor → consuelo con conectores de causa y consecuencia para dar lógica al alivio",
+          "type": "editing-lab",
+          "typeLabel": "Conectores de paz · Ficha 5",
+          "criterionId": "9.1-adv",
+          "oaId": "OA4",
+          "saberBasico": "D · Conectores de causa y consecuencia al servicio del consuelo poético",
+          "prompt": "Riesgo de la Sesión 5: escribir un «consuelo sin lógica» (frases bonitas pero sueltas). Completa estos versos con CONECTORES DE PAZ (causa y consecuencia):\n«Aunque hoy sientas una pena tan honda, no estás solo en la tormenta ___ aquí te tendemos nuestra mano; ___, respira despacio y deja que llegue la calma.»",
+          "contextCard": {
+            "badge": "Sesión 5 · Cartel de conectores (Ficha 5)",
+            "title": "Lógica del consuelo",
+            "body": "Un poema-tirita convence al corazón cuando enlaza el dolor con el alivio mediante un puente lógico: causa («porque / ya que») + consecuencia («por eso / así que»).",
+            "highlight": "Hueco 1 = causa (por qué no estás solo) · Hueco 2 = consecuencia (qué puedes hacer por ello)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "porque (o ya que) / por eso (o así que)",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "por eso / porque",
+              "isCorrect": false,
+              "wrongHintBrief": "Están invertidos: el primer hueco pide la causa y el segundo la consecuencia."
+            },
+            {
+              "id": "c",
+              "text": "sin embargo / aunque",
+              "isCorrect": false,
+              "wrongHintBrief": "Son conectores de oposición; aquí la segunda idea sostiene y deriva de la primera."
+            },
+            {
+              "id": "d",
+              "text": "ayer / encima",
+              "isCorrect": false,
+              "wrongHintBrief": "Son adverbios de tiempo y lugar, no conectores de causa y consecuencia."
+            }
+          ],
+          "positiveFeedback": "¡Consuelo con lógica y ternura! «Porque» fundamenta por qué no estás solo y «por eso / así que» abre naturalmente el paso a respirar y recuperar la calma.",
+          "missionConnection": "Esta estructura dolor → causa → consecuencia dará columna vertebral a tu borrador en el Recetario de Versos.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-3-c2-s1",
+              "stepTitle": "Paso 1 · Identificar la causa en el primer hueco",
+              "question": "«No estás solo en la tormenta ___ aquí te tendemos nuestra mano». ¿«Tendemos nuestra mano» explica la CAUSA de que no estés solo?",
+              "clue": "Prueba: «no estás solo porque aquí te tendemos nuestra mano».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Sí, es la causa: pide «porque» o «ya que».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ya tenemos el primer puente de paz."
+                },
+                {
+                  "id": "b",
+                  "text": "No, se contradicen entre sí.",
+                  "isRightDirection": false,
+                  "feedback": "No se contradicen: tender la mano es precisamente la razón de que no esté solo."
+                }
+              ]
+            },
+            {
+              "id": "st6-3-c2-s2",
+              "stepTitle": "Paso 2 · Identificar la consecuencia en el segundo hueco",
+              "question": "Como tienes nuestra mano, la consecuencia natural es «respira despacio y deja que llegue la calma». ¿Qué conector introduce esa consecuencia?",
+              "clue": "«Por eso» o «así que».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Por eso» (o «así que»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y marca la primera opción."
+                },
+                {
+                  "id": "b",
+                  "text": "«Ayer» o «encima».",
+                  "isRightDirection": false,
+                  "feedback": "Esos no son conectores de consecuencia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-3-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Conector dolor → consuelo",
+            "prompt": "Completa el par poético con sentido lógico: «El enfado es una nube muy rápida; ___ pronto deja pasar de nuevo el sol».",
+            "options": [
+              {
+                "id": "a",
+                "text": "por eso",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "porque",
+                "isCorrect": false,
+                "wrongHintBrief": "Dejar pasar el sol es la consecuencia de que la nube sea rápida, no su causa."
+              },
+              {
+                "id": "c",
+                "text": "detrás",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un adverbio de lugar, no un conector lógico."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Por eso» une la brevedad de la nube con la vuelta del sol con total armonía.",
+            "socraticMiniHint": "Como la segunda frase es el resultado de la primera, usa un conector de consecuencia."
+          }
+        },
+        {
+          "id": "st6-3-c3",
+          "conceptTag": "integrar-gn-adverbio-conector-verso",
+          "conceptLabel": "Combinar grupo nominal preciso, adverbio de intensidad y conector de paz en una estrofa breve",
+          "type": "decision",
+          "typeLabel": "Síntesis gramatical · Fichas 3–5",
+          "criterionId": "9.1-adv",
+          "oaId": "OA4",
+          "saberBasico": "D · Integración poética de grupo nominal, adverbio de intensidad y conector de paz",
+          "prompt": "Antes de entrar al Recetario de Versos (Sesión 6), comprueba cuál de estas estrofas combina las TRES herramientas lingüísticas de la SA6: ① grupo nominal emocional preciso, ② adverbio de intensidad y ③ conector de causa/consecuencia con lenguaje inclusivo.",
+          "contextCard": {
+            "badge": "Sesiones 3–5 · Nivel 4 gramatical",
+            "title": "Las tres piezas en armonía",
+            "body": "En un poema-tirita de nivel 4, la gramática no se nota forzada: se vuelve música al servicio del consuelo.",
+            "highlight": "Comprueba una por una: Det+Sust+Adj + adverbio de intensidad + conector de paz."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Si una tristeza muy honda te visita hoy, / guarda este abrazo silencioso en tu memoria, / porque toda nube pasa despacio / y así que vuelve a brillar tu sonrisa.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Casi, pero «y así que vuelve» queda cojo sintácticamente; mejor «por eso vuelve» sin «y» delante de «así que»."
+            },
+            {
+              "id": "b",
+              "text": "«Si hoy cargas una tristeza profundamente silenciosa, / descansa un instante en esta voz cercana, / ya que nadie tiene que caminar a oscuras; / por eso, muy pronto, volverá tu calma.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«No estés mal. Todo saldrá bien. Ánimo campeón.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No incluye grupos nominales precisos, ni adverbios, ni conectores, y además excluye con «campeón»."
+            },
+            {
+              "id": "d",
+              "text": "«Tristeza grande. Mucho ánimo. Fin del poema.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Son frases cortadas sin conectores ni intención literaria."
+            }
+          ],
+          "positiveFeedback": "¡Qué estrofa tan conmovedora y precisa! Une grupos nominales («una tristeza... silenciosa», «esta voz cercana»), adverbios de intensidad («profundamente», «muy»), conectores de paz («ya que», «por eso») y lenguaje 100 % inclusivo.",
+          "missionConnection": "Con estas herramientas ya dominadas, ¡pasamos a crear tu poema-tirita en el Recetario de Versos (Estación 4)!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-3-c3-s1",
+              "stepTitle": "Paso 1 · Revisar las piezas y la naturalidad",
+              "question": "Compara «y así que vuelve a brillar» con «ya que nadie tiene que caminar a oscuras; por eso, muy pronto, volverá tu calma». ¿Cuál fluye con corrección y musicalidad?",
+              "clue": "Lee ambas en voz alta prestando atención a «y así que».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La segunda fluye con corrección perfecta usando «ya que» y «por eso» más los adverbios «profundamente» y «muy».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El oído poético detecta enseguida qué enlace suena limpio."
+                },
+                {
+                  "id": "b",
+                  "text": "«No estés mal. Ánimo campeón.» es mejor porque es más corta.",
+                  "isRightDirection": false,
+                  "feedback": "Esa opción es plana, carece de gramática poética y además no es inclusiva."
+                }
+              ]
+            },
+            {
+              "id": "st6-3-c3-s2",
+              "stepTitle": "Paso 2 · Confirmar la inclusión",
+              "question": "En la estrofa elegida, ¿alguna palabra excluye por género o puede consolar a cualquier persona?",
+              "clue": "Fíjate en «nadie tiene que caminar a oscuras».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Es 100 % inclusiva y reúne grupo nominal, adverbios y conectores. Vuelve al reto y márcala.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Has superado el reto con nivel 4."
+                },
+                {
+                  "id": "b",
+                  "text": "Excluye a parte de la clase.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: «si hoy cargas...», «nadie» y «tu calma» acogen a cualquier lector."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-3-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Estrofa completa",
+            "prompt": "¿Cuál de estos dos pares reúne grupo nominal preciso, adverbio de intensidad y conector de causa?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Aunque sientas un miedo bastante intenso, guarda esta luz tibia porque tu valentía crece despacio.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Tienes miedo. Ten valor.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Faltan adjetivo preciso, adverbio de intensidad y conector."
+              },
+              {
+                "id": "c",
+                "text": "«El miedo es malo y ya está.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Usa vocabulario pobre sin gradación ni lógica de consuelo."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! «Un miedo bastante intenso», «esta luz tibia» y «porque» crean un alivio con forma y sentido.",
+            "socraticMiniHint": "Busca la opción con adjetivo preciso, adverbio «bastante» y conector «porque»."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 3",
+        "prompt": "¡Termómetro y Conectores de Paz superados! Ya sabes graduar la emoción y dar lógica al consuelo. ¡Entramos en la Estación 4: Recetario de Versos!"
+      }
+    },
+    {
+      "id": "st6-4",
+      "order": 4,
+      "title": "Recetario de Versos: Creación del Poema-Tirita",
+      "subtitle": "Supera el bloqueo ante la hoja en blanco reelaborando modelos con recursos expresivos y voz propia.",
+      "phase": "Elaborar · Creación literaria",
+      "sessionsRef": "Sesión 6 · A6 · Planificador del poema",
+      "icon": "Sparkles",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "8.2-poe"
+      ],
+      "oaIds": [
+        "OA5"
+      ],
+      "saberBasicoSummary": "Escritura del poema-tirita partiendo del planificador con banco de palabras, recursos expresivos y voz propia",
+      "introStory": "¡Entramos en el Recetario de Versos! A veces da un poco de vértigo empezar un poema frente a la hoja en blanco. En la Sesión 6 vencemos el bloqueo usando nuestro planificador (Fichas 3–5, banco de palabras y apoyo de voz a texto si lo necesitas), reelaborando modelos reales y añadiendo recursos expresivos que conviertan tus palabras en un verdadero poema-tirita.",
+      "helperPoster": {
+        "title": "Cartel de aula · El Recetario del Poema-Tirita (Sesión 6)",
+        "subtitle": "Receta paso a paso para crear versos con alma sin bloquearte:",
+        "items": [
+          {
+            "label": "1. Planificador anti-bloqueo (DUA / SLD)",
+            "detail": "Elige 1 dolor concreto → 2 grupos nominales → 1 adverbio de intensidad → 1 conector de paz → 1 imagen de alivio."
+          },
+          {
+            "label": "2. Recursos expresivos",
+            "detail": "Usa metáfora («la tristeza es una nube pasajera»), personificación («el viento acuna tu cansancio») o anáfora/ritmo (repetir un inicio musical)."
+          },
+          {
+            "label": "3. Reelaborar sin copiar",
+            "detail": "Inspírate en la estructura de los poemas del aula, pero escribe imágenes nuevas con tu propia voz."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st6-4-c1",
+          "conceptTag": "planificador-superar-bloqueo-poetico",
+          "conceptLabel": "Utilizar el planificador del poema y el banco de palabras para desbloquear la escritura poética",
+          "type": "decision",
+          "typeLabel": "Recetario de versos · Sesión 6",
+          "criterionId": "8.2-poe",
+          "oaId": "OA5",
+          "saberBasico": "C · Estrategias de planificación poética y reelaboración de modelos",
+          "prompt": "Riesgo de la Sesión 6: «bloqueo ante lo poético» («no se me ocurre ninguna rima y no sé cómo empezar»). ¿Qué estrategia ayuda mejor a arrancar el borrador 1 de tu poema-tirita?",
+          "contextCard": {
+            "badge": "Sesión 6 · Planificador y DUA",
+            "title": "La poesía no exige rimas forzadas",
+            "body": "Muchos poemas conmovedores usan verso libre con ritmo, pausas e imágenes bellas. Partir del planificador con tu banco de palabras (y dictado de voz si te ayuda) abre el camino al instante.",
+            "highlight": "Orden seguro: emoción elegida → imágenes del banco → estructura dolor → consuelo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Quedarme bloqueado mirando el papel en blanco esperando a que aparezcan cuatro rimas perfectas en -ión.",
+              "isCorrect": false,
+              "wrongHintBrief": "Forzar rimas en -ión suele bloquear la creatividad y resta naturalidad a la emoción."
+            },
+            {
+              "id": "b",
+              "text": "Partir del planificador y las Fichas 3–5: elegir el dolor concreto, colocar mis grupos nominales y adverbios en verso libre con ritmo, unir el alivio con un conector de paz y apoyarme en voz a texto si lo necesito.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Copiar entero un poema famoso de internet cambiando solo el título para terminar rápido.",
+              "isCorrect": false,
+              "wrongHintBrief": "Copiar sin reelaborar no es creación literaria propia ni respeta la autoría."
+            },
+            {
+              "id": "d",
+              "text": "Escribir un párrafo largo de instrucciones médicas sobre cómo poner una tirita de farmacia.",
+              "isCorrect": false,
+              "wrongHintBrief": "Pierde la intención literaria y el sentido metafórico del poema-tirita."
+            }
+          ],
+          "positiveFeedback": "¡Desbloqueo total! Apoyarte en el planificador y las Fichas 3–5 te permite volcar tus mejores imágenes con ritmo y libertad, sin la trampa de las rimas forzadas.",
+          "missionConnection": "Recuerda que el borrador de la Sesión 6 es tu hito mínimo asegurado; después lo puliremos juntos en la Clínica de Edición.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-4-c1-s1",
+              "stepTitle": "Paso 1 · Desmontar el mito de la rima obligatoria",
+              "question": "Para que un poema emocione y tenga intención literaria, ¿es obligatorio que rime forzadamente o puede usar verso libre con imágenes, ritmo y pausas?",
+              "clue": "Piensa en los poemas que escuchasteis en el rincón de escucha.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Puede usar verso libre con ritmo, imágenes expresivas y pausas cuidadas, sin forzar rimas artificiales.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso quita el miedo a la hoja en blanco y libera tu propia voz."
+                },
+                {
+                  "id": "b",
+                  "text": "Sin rima consonante perfecta no existe la poesía.",
+                  "isRightDirection": false,
+                  "feedback": "Gran parte de la mejor poesía actual usa verso libre basado en el ritmo y las imágenes."
+                }
+              ]
+            },
+            {
+              "id": "st6-4-c1-s2",
+              "stepTitle": "Paso 2 · Aprovechar el trabajo previo (Fichas 3–5)",
+              "question": "¿Cuál de las opciones conecta el planificador con tus grupos nominales, adverbios y conectores de paz para arrancar con voz propia?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que parte del planificador y las Fichas 3–5 usando verso libre, ritmo y apoyo DUA si hace falta.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que copia un poema de internet cambiando solo el título.",
+                  "isRightDirection": false,
+                  "feedback": "Reelaborar modelos es inspirarse en una estructura, nunca copiar una obra ajena."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-4-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Reelaborar un modelo con voz propia",
+            "prompt": "Un poema modelo empieza repitiendo «Cuando sientas... / recuerda que...». ¿Cuál es la forma correcta de reelaborarlo con voz propia?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Mantener ese ritmo de comienzo («Cuando sientas... / recuerda que...») y rellenarlo con mis propias emociones, imágenes y consuelo original.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Copiar exactamente todas las palabras del autor original y poner mi nombre debajo.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso es plagio, no reelaboración creativa."
+              },
+              {
+                "id": "c",
+                "text": "Escribir solo «Hola, espero que estés bien, un saludo».",
+                "isCorrect": false,
+                "wrongHintBrief": "No tiene intención literaria ni aprovecha el ritmo del modelo."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Usar el molde rítmico para crear imágenes tuyas es un truco fantástico de poetas.",
+            "socraticMiniHint": "Elige la opción que toma la estructura del modelo pero crea contenido propio."
+          }
+        },
+        {
+          "id": "st6-4-c2",
+          "conceptTag": "recursos-expresivos-intencion-consuelo",
+          "conceptLabel": "Identificar y emplear recursos expresivos (metáfora, personificación, anáfora) al servicio del consuelo",
+          "type": "classification",
+          "typeLabel": "Recursos expresivos · Sesión 6",
+          "criterionId": "8.2-poe",
+          "oaId": "OA5",
+          "saberBasico": "C · Uso de recursos literarios expresivos en el poema-tirita",
+          "prompt": "Lee esta estrofa del botiquín: «Guarda esta brisa que acuna tu cansancio, / guarda esta chispa que abraza tu silencio, / porque tu miedo es una ola pequeña / que pronto descansa en la orilla». ¿Qué combinación de recursos expresivos da tanta fuerza poética a estos versos?",
+          "contextCard": {
+            "badge": "Sesión 6 · Recursos poéticos",
+            "title": "Cómo funciona la magia del verso",
+            "body": "Tres recursos brillan aquí: la ANÁFORA (repetir «Guarda esta...» al inicio), la PERSONIFICACIÓN (la brisa acuna, la chispa abraza, la ola descansa) y la METÁFORA (el miedo = una ola pequeña).",
+            "highlight": "Los recursos no son adornos vacíos: hacen visible y cercano el consuelo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Anáfora («Guarda esta...»), personificación («acuna», «abraza», «descansa») y metáfora («tu miedo es una ola pequeña»).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No hay ningún recurso literario: es una descripción científica del mar.",
+              "isCorrect": false,
+              "wrongHintBrief": "La brisa no acuna ni el miedo es literalmente una ola: está llena de imágenes poéticas."
+            },
+            {
+              "id": "c",
+              "text": "Solo usa acotaciones teatrales entre paréntesis.",
+              "isCorrect": false,
+              "wrongHintBrief": "Las acotaciones pertenecen al teatro, no a esta estrofa lírica."
+            },
+            {
+              "id": "d",
+              "text": "Solo utiliza datos estadísticos y citas de prensa.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso corresponde a textos informativos, no a poesía."
+            }
+          ],
+          "positiveFeedback": "¡Oído literario de 5.º! Has identificado la anáfora que da ritmo («Guarda esta...»), la personificación llena de ternura y la metáfora serena del miedo como una ola pequeña.",
+          "missionConnection": "Incorporar al menos dos de estos recursos convertirá tu borrador en un poema realmente conmovedor.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-4-c2-s1",
+              "stepTitle": "Paso 1 · Reconocer la personificación y la metáfora",
+              "question": "Decir que la brisa «acuna» y la chispa «abraza» atribuye gestos humanos a elementos naturales (personificación). ¿Y llamar al miedo «una ola pequeña» sin usar «como» qué recurso es?",
+              "clue": "Identificar directamente A es B = metáfora.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Es una metáfora que hace ver el miedo como algo pasajero y manejable.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y además repite «Guarda esta...» al empezar dos versos (anáfora)."
+                },
+                {
+                  "id": "b",
+                  "text": "Es un dato científico sobre el oleaje.",
+                  "isRightDirection": false,
+                  "feedback": "Es lenguaje figurado poético para hablar de una emoción."
+                }
+              ]
+            },
+            {
+              "id": "st6-4-c2-s2",
+              "stepTitle": "Paso 2 · Elegir la combinación exacta",
+              "question": "¿Cuál de las opciones reúne anáfora, personificación y metáfora?",
+              "clue": "Es la primera opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Anáfora («Guarda esta...»), personificación («acuna / abraza / descansa») y metáfora («tu miedo es una ola pequeña»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "Acotaciones teatrales entre paréntesis.",
+                  "isRightDirection": false,
+                  "feedback": "No hay ninguna acotación teatral en la estrofa."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-4-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Reconocer metáfora de consuelo",
+            "prompt": "¿Cuál de estos versos contiene una METÁFORA con intención poética de consuelo?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Tu sonrisa es un faro tibio que atraviesa la niebla.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Hay que dormir ocho horas cada noche.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un consejo literal de salud, no una metáfora."
+              },
+              {
+                "id": "c",
+                "text": "«El recreo termina a las doce en punto.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un dato horario literal."
+              }
+            ],
+            "positiveFeedback": "¡Preciosa metáfora! Comparar la sonrisa con un faro tibio ilumina la tarjeta poética.",
+            "socraticMiniHint": "Busca el verso que identifica algo cotidiano con una imagen luminosa figurada."
+          }
+        },
+        {
+          "id": "st6-4-c3",
+          "conceptTag": "valorar-poema-tirita-voz-propia",
+          "conceptLabel": "Distinguir un poema-tirita original y conmovedor (nivel 4) de un texto plano o sin intención literaria",
+          "type": "decision",
+          "typeLabel": "Nivel 4 · Voz propia en el poema",
+          "criterionId": "8.2-poe",
+          "oaId": "OA5",
+          "saberBasico": "C · Creación de un poema original con voz propia y función de cuidado",
+          "prompt": "Compara estos cuatro borradores escritos para consolar a alguien que tuvo un día muy difícil. ¿Cuál alcanza el NIVEL 4 de creación literaria (original, conmovedor, con voz propia, lenguaje inclusivo, precisión emocional y recursos expresivos)?",
+          "contextCard": {
+            "badge": "Sesión 6 · Rúbrica de Creación Literaria",
+            "title": "¿Cuándo tiene alma un poema-tirita?",
+            "body": "Un poema de nivel 4 no suena a frase hecha de tarjeta comercial: tiene imágenes originales, ritmo sereno, gradación emocional y abraza con verdad.",
+            "highlight": "Escucha el ritmo y las imágenes de cada opción."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«No estés triste, sonríe que la vida es bonita y ya está.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Son frases hechas sin intención literaria ni validación real del dolor."
+            },
+            {
+              "id": "b",
+              "text": "«Hoy tu mochila pesa demasiado / con esta tristeza silenciosa y honda; / suelta las piedras sobre la hierba, / porque incluso la nube más oscura / se vuelve lluvia suave que despierta flores; / por eso, quien hoy respira despacio / mañana encuentra su propia luz.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Si estás mal bebe agua, siéntate un rato y luego haz los deberes de matemáticas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una lista de consejos prácticos sin ningún recurso poético."
+            },
+            {
+              "id": "d",
+              "text": "«Dolor, pena, llanto, fin.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Enumera palabras tristes sin ofrecer ningún consuelo ni construir versos."
+            }
+          ],
+          "positiveFeedback": "¡Poema con alma de nivel 4! La metáfora de soltar las piedras de la mochila, la lluvia suave que despierta flores, los grupos nominales, los conectores («porque», «por eso») y la inclusión («quien hoy respira») emocionan de verdad.",
+          "missionConnection": "Con tu primer borrador en marcha, ¡pasamos a la Estación 5: Clínica de Edición y Diseño Multimodal!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-4-c3-s1",
+              "stepTitle": "Paso 1 · Diferenciar frase hecha de creación literaria",
+              "question": "¿Por qué «No estés triste, sonríe que la vida es bonita» consuela menos que un poema que reconoce el peso de la mochila y ofrece imágenes de alivio?",
+              "clue": "Validar la emoción con imágenes poéticas hace que la otra persona se sienta realmente comprendida.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque el poema con imágenes originales valida el dolor y muestra con belleza por qué volverá la luz.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso distingue una frase hecha de la verdadera poesía."
+                },
+                {
+                  "id": "b",
+                  "text": "En realidad «sonríe y ya está» es un gran poema original.",
+                  "isRightDirection": false,
+                  "feedback": "Decir «no estés triste y ya está» suele cerrar la emoción y carece de recursos literarios."
+                }
+              ]
+            },
+            {
+              "id": "st6-4-c3-s2",
+              "stepTitle": "Paso 2 · Comprobar todas las piezas en el poema elegido",
+              "question": "¿Qué opción reúne la mochila pesada, la tristeza silenciosa y honda, «porque / por eso» y el cierre inclusivo «quien hoy respira despacio»?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de «Hoy tu mochila pesa demasiado / con esta tristeza silenciosa y honda...».",
+                  "isRightDirection": true,
+                  "feedback": "¡Precioso! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "La de «Dolor, pena, llanto, fin».",
+                  "isRightDirection": false,
+                  "feedback": "Eso ni desarrolla el poema ni ofrece consuelo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-4-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Versos que consuelan de verdad",
+            "prompt": "¿Cuál de estos dos cierres de poema-tirita tiene más intención literaria y calidez?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Guarda este verso tibio como abrigo, / porque cuando compartes tu sombra / se vuelve más ligero el camino.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Bueno, que se te pase pronto.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una fórmula coloquial sin imágenes ni ritmo poético."
+              },
+              {
+                "id": "c",
+                "text": "«Fin del texto de Lengua.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Rompe completamente la emoción del poema."
+              }
+            ],
+            "positiveFeedback": "¡Qué cierre tan hermoso! Metáfora del abrigo + conector causal + ritmo sereno.",
+            "socraticMiniHint": "Elige los versos que usan imágenes cálidas y ritmo poético."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 4",
+        "prompt": "¡Poema-tirita creado con voz propia! Ya manejas el planificador y los recursos expresivos. ¡Pasamos a la Estación 5: Clínica de Edición y Diseño Multimodal!"
+      }
+    },
+    {
+      "id": "st6-5",
+      "order": 5,
+      "title": "Clínica de Edición y Diseño Multimodal",
+      "subtitle": "Revisa inclusión, precisión y ritmo con mirada empática y maqueta una tarjeta poética serena con audio-QR o vídeo.",
+      "phase": "Revisión y Producción multimodal",
+      "sessionsRef": "Sesiones 7–8 · A7 y A8",
+      "icon": "ClipboardCheck",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "10.1-inc",
+        "5.1-mul"
+      ],
+      "oaIds": [
+        "OA2",
+        "OA6"
+      ],
+      "saberBasicoSummary": "Revisión entre iguales centrada en inclusión, grupo nominal y ritmo (Clínica de Edición) y diseño multimodal sereno con audio-QR o vídeo",
+      "introStory": "¡Bienvenidos a la Clínica de Edición y al Taller de Diseño Multimodal! Antes de meter nuestras tarjetas en la «Caja de Primeros Auxilios Poéticos», las revisamos en pareja o trío (Sesión 7) mirando primero inclusión, precisión emocional y ritmo —nunca solo ortografía— y después las maquetamos (Sesión 8) con una estética serena y opción de audio-QR o vídeo.",
+      "helperPoster": {
+        "title": "Cartel de aula · Clínica de Edición y Estética Serena",
+        "subtitle": "Checklist de las Sesiones 7 y 8 antes de la entrega del botiquín:",
+        "items": [
+          {
+            "label": "1. Clínica de edición (no solo ortografía)",
+            "detail": "Comprueba: ① ¿Lenguaje inclusivo? ② ¿Grupos nominales precisos y adverbios graduados? ③ ¿Ritmo y lógica de consuelo? (En SLD la ortografía no penaliza la emoción)."
+          },
+          {
+            "label": "2. Dos mejoras concretas",
+            "detail": "Devuelve siempre 1 logro sentido y 2 mejoras concretas que eleven el poema."
+          },
+          {
+            "label": "3. Estética que transmite calma (S8)",
+            "detail": "Riesgo de la S8: diseño sobrecargado que tapa el poema. Colores suaves, letra legible, imagen libre con crédito y opción de audio-QR o vídeo."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st6-5-c1",
+          "conceptTag": "clinica-edicion-inclusion-precision-ritmo",
+          "conceptLabel": "Aplicar la lista de cotejo de la Clínica de Edición priorizando inclusión, precisión emocional y ritmo",
+          "type": "case-analysis",
+          "typeLabel": "Clínica de edición · Sesión 7",
+          "criterionId": "10.1-inc",
+          "oaId": "OA2",
+          "saberBasico": "B · Coevaluación enfocada a inclusión, grupo nominal, ritmo e inclusión SLD",
+          "prompt": "Riesgo de la Sesión 7: revisar solo la ortografía. En la Clínica de Edición lees el poema de un compañero (con SLD) que tiene una metáfora preciosa sobre una luciérnaga, pero incluye «para los niños tristes» (poco inclusivo) y repite «triste» tres veces sin graduar. ¿Qué devolución de editor sigue la lista de cotejo con rigor y empatía?",
+          "contextCard": {
+            "badge": "Sesión 7 · Lista de cotejo del editor",
+            "title": "Cuidar el poema y a su autor",
+            "body": "Nota docente de la S7: mira inclusión, precisión y ritmo; en alumnado con SLD la ortografía no penaliza la emoción de sus versos. Y devuelve siempre dos mejoras concretas.",
+            "highlight": "Destaca la metáfora de la luciérnaga + sugiere 2 mejoras concretas (inclusión + grupo nominal/adverbio)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Me ha emocionado mucho tu metáfora de la luciérnaga. Dos mejoras concretas para la versión final: 1) cambia “para los niños tristes” por “para quien sienta una pena silenciosa” para incluir a todos; 2) sustituye un “triste” repetido por un grupo nominal graduado como “muy cansado” o “profundamente solo”.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Tienes cuatro faltas de ortografía; mientras no las arregles, tu poema no sirve para la caja.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Penaliza la ortografía en lugar de valorar la emoción y revisar inclusión, precisión y ritmo."
+            },
+            {
+              "id": "c",
+              "text": "«Muy bonito todo, no cambies nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una devolución vaga que no ayuda a mejorar ni la inclusión ni las repeticiones."
+            },
+            {
+              "id": "d",
+              "text": "«Quita la luciérnaga y copia mi poema del mar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Anula la voz propia del autor en vez de ayudarle a pulirla."
+            }
+          ],
+          "positiveFeedback": "¡Clínica de Edición ejemplar! Has celebrado su metáfora de la luciérnaga y ofrecido dos mejoras precisas y respetuosas (lenguaje inclusivo + grupo nominal graduado) sin penalizar ni desanimar.",
+          "missionConnection": "Esta coevaluación cuidadosa eleva cada poema antes de pasar al diseño de la tarjeta.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-5-c1-s1",
+              "stepTitle": "Paso 1 · Recordar las prioridades de la Clínica de Edición",
+              "question": "Según la guía de la Sesión 7, ¿qué tres aspectos debemos revisar primero antes que las tildes?",
+              "clue": "Inclusión, precisión del grupo nominal/adverbios y ritmo.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La inclusión del lenguaje, la precisión del grupo nominal/gradación y el ritmo del poema.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y además devolvemos siempre dos mejoras concretas."
+                },
+                {
+                  "id": "b",
+                  "text": "Únicamente contar cuántas faltas de ortografía hay.",
+                  "isRightDirection": false,
+                  "feedback": "La guía advierte justo contra ese error: en la Clínica miramos fondo, inclusión y ritmo."
+                }
+              ]
+            },
+            {
+              "id": "st6-5-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la devolución que suma dos mejoras reales",
+              "question": "¿Cuál de las opciones valora la metáfora de la luciérnaga y propone los dos cambios concretos (inclusión + evitar repetir «triste»)?",
+              "clue": "Es la primera opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que celebra la luciérnaga y sugiere «para quien sienta una pena silenciosa» y un grupo nominal graduado.",
+                  "isRightDirection": true,
+                  "feedback": "¡De diez! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice «muy bonito todo, no cambies nada».",
+                  "isRightDirection": false,
+                  "feedback": "No ayuda a corregir la exclusión ni la repetición de «triste»."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-5-c1-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Lista de cotejo poética",
+            "prompt": "Durante la revisión entre parejas, notas que el verso «Cuando estés solo, todo saldrá bien porque patata» pierde la lógica del consuelo. ¿Qué mejora concreta devuelves?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Tu inicio empatiza muy bien con la soledad; te propongo cambiar el final por una razón real tras “porque” (por ejemplo, “porque siempre habrá una mano amiga cerca”).»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Qué tontería has escrito.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No cuida al compañero ni ofrece una alternativa constructiva."
+              },
+              {
+                "id": "c",
+                "text": "«Está genial, déjalo así.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Deja un error evidente sin corregir antes de donar la caja."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Cuidas el tono empático y ayudas a recuperar la lógica del consuelo.",
+            "socraticMiniHint": "Elige la devolución respetuosa que propone sustituir el final por una causa real."
+          }
+        },
+        {
+          "id": "st6-5-c2",
+          "conceptTag": "estetica-serena-diseno-multimodal",
+          "conceptLabel": "Diseñar la tarjeta poética con una estética serena que acompañe la emoción sin distraer",
+          "type": "decision",
+          "typeLabel": "Diseño multimodal · Sesión 8",
+          "criterionId": "5.1-mul",
+          "oaId": "OA6",
+          "saberBasico": "C · Maquetación estética serena con banco de imágenes libres",
+          "prompt": "Riesgo de la Sesión 8: crear un «diseño que distrae del poema». Vas a maquetar tu tarjeta poética para aliviar la tristeza silenciosa en el Chromebook o en cartulina. ¿Qué decisión de diseño transmite calma y pone el poema en el centro?",
+          "contextCard": {
+            "badge": "Sesión 8 · Una estética que transmita calma",
+            "title": "El diseño acompaña, nunca tapa",
+            "body": "Una tarjeta del Botiquín Poético debe invitar a respirar despacio: colores suaves, tipografía clara, márgenes amplios y una imagen libre (con autoría) que refuerce la emoción.",
+            "highlight": "Menos ruido visual = más espacio para que el poema consuele."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Poner fondo rojo neón parpadeante, doce pegatinas de explosiones y letras diminutas en amarillo fluorescente.",
+              "isCorrect": false,
+              "wrongHintBrief": "Agobia la vista, dificulta la lectura y destruye la sensación de calma."
+            },
+            {
+              "id": "b",
+              "text": "Elegir tonos serenos (azul suave, crema o verde agua), tipografía legible con márgenes amplios, una ilustración libre sencilla con su crédito que evoque calma y un código audio-QR claro en una esquina.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Pegar una foto con marca de agua de internet que ocupa toda la tarjeta y escribir el poema encima donde casi no se lee.",
+              "isCorrect": false,
+              "wrongHintBrief": "Tapa el texto del poema y además usa una imagen sin licencia libre."
+            },
+            {
+              "id": "d",
+              "text": "Escribir el poema arrugado en un trozo de papel de cuaderno roto sin título ni cuidado.",
+              "isCorrect": false,
+              "wrongHintBrief": "Como se donará a alguien de la comunidad, merece una presentación cuidada y cariñosa."
+            }
+          ],
+          "positiveFeedback": "¡Diseño con alma! Colores suaves, legibilidad DUA, imagen libre sencilla y QR bien ubicado hacen que solo mirar la tarjeta ya empiece a calmar.",
+          "missionConnection": "Esta tarjeta multimodal será una auténtica joya dentro de la «Caja de Primeros Auxilios Poéticos».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-5-c2-s1",
+              "stepTitle": "Paso 1 · Comprobar qué siente el lector al abrir la tarjeta",
+              "question": "Si alguien triste abre la caja y saca una tarjeta con fondo rojo neón, explosiones y texto ilegible, ¿le transmite calma o estrés?",
+              "clue": "Piensa en el objetivo de la Sesión 8: «una estética que transmita calma».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Le transmite ruido y estrés; necesitamos tonos suaves, aire visual y letra muy legible.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La forma visual también cuida y consuela."
+                },
+                {
+                  "id": "b",
+                  "text": "Cuantas más explosiones y colores chillones, más consuela un poema.",
+                  "isRightDirection": false,
+                  "feedback": "Un diseño chillón tapa la emoción y distrae de los versos."
+                }
+              ]
+            },
+            {
+              "id": "st6-5-c2-s2",
+              "stepTitle": "Paso 2 · Unir calma, ética visual y accesibilidad",
+              "question": "¿Cuál de las opciones combina colores suaves, letra legible, imagen libre con crédito y audio-QR ordenado?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de tonos serenos, tipografía legible, ilustración libre con crédito y audio-QR en una esquina.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "La foto con marca de agua tapando todo el texto.",
+                  "isRightDirection": false,
+                  "feedback": "Eso impide leer los versos y no respeta las licencias libres."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-5-c2-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Cuidar el diseño multimodal",
+            "prompt": "¿Por qué conviene añadir un código audio-QR (o enlace a vídeo) en la esquina de la tarjeta poética?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Porque permite que cualquier persona (incluidas quienes prefieren escuchar o tienen dificultades lectoras) reciba el consuelo también a través de nuestra voz.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Para no tener que escribir el poema en la tarjeta.",
+                "isCorrect": false,
+                "wrongHintBrief": "La tarjeta multimodal combina texto cuidado Y audio para sumar accesibilidad (DUA)."
+              },
+              {
+                "id": "c",
+                "text": "Solo para gastar espacio en blanco.",
+                "isCorrect": false,
+                "wrongHintBrief": "El audio-QR aporta calidez humana y accesibilidad real."
+              }
+            ],
+            "positiveFeedback": "¡Mirada DUA sobresaliente! Texto + voz multiplican el alcance y el cuidado del botiquín.",
+            "socraticMiniHint": "Piensa en cómo ayuda el audio a quien prefiere escuchar el poema recitado con calma."
+          }
+        },
+        {
+          "id": "st6-5-c3",
+          "conceptTag": "etiqueta-receta-caja-botiquin",
+          "conceptLabel": "Incluir una indicación clara de uso emocional y autoría en la tarjeta del Botiquín Poético",
+          "type": "decision",
+          "typeLabel": "Ficha de la tarjeta · Sesión 8",
+          "criterionId": "5.1-mul",
+          "oaId": "OA6",
+          "saberBasico": "C · Organización clara de la tarjeta multimodal para el botiquín comunitario",
+          "prompt": "Cada tarjeta de la «Caja de Primeros Auxilios Poéticos» lleva en su parte superior una etiqueta de «Indicado para...» para que quien abra la caja elija el poema que necesita. ¿Qué etiqueta + pie de tarjeta resulta más clara, inclusiva y ética?",
+          "contextCard": {
+            "badge": "Sesión 8 · Etiqueta del botiquín",
+            "title": "Un botiquín fácil de usar",
+            "body": "Igual que una caja de primeros auxilios indica qué alivia cada sobre, nuestras tarjetas orientan con dulzura a quien las busca y firman la autoría y la licencia de la imagen.",
+            "highlight": "Combina: indicación emocional inclusiva + título del poema + autoría y crédito libre."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Indicado para: quien hoy cargue una tristeza silenciosa o necesite calma · Poema original de 5.º · Ilustración propia / banco libre (CC BY 4.0) · Escanea el QR para escuchar la voz.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Indicado para: nadie en concreto. Sin autor. Foto bajada de Google.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No orienta sobre qué emoción alivia y no respeta los derechos de autor de las imágenes."
+            },
+            {
+              "id": "c",
+              "text": "«PROHIBIDO ABRIR SI NO ESTÁS LLORANDO MUCHO.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Un tono imperativo y brusco rompe el cuidado y la calma del botiquín."
+            },
+            {
+              "id": "d",
+              "text": "No poner ninguna etiqueta ni título para que haya que sacar todas las tarjetas al azar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin etiqueta cuesta encontrar el poema-tirita adecuado para cada dolor."
+            }
+          ],
+          "positiveFeedback": "¡Tarjeta lista para la donación! Orienta con delicadeza, cuida la inclusión, cita la autoría libre e invita a escuchar el audio-QR.",
+          "missionConnection": "Con tu tarjeta terminada y preciosa, ¡llega la Estación 6: Entrega del Botiquín y La Diana del Sanador!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-5-c3-s1",
+              "stepTitle": "Paso 1 · Comprobar para qué sirve la etiqueta «Indicado para...»",
+              "question": "Si alguien abre la Caja de Primeros Auxilios Poéticos buscando consuelo para la soledad o el enfado, ¿qué le ayuda más?",
+              "clue": "Una etiqueta clara, serena e inclusiva que nombre la emoción que alivia esa tarjeta.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Una etiqueta cálida e inclusiva que indique el sentimiento que acompaña, con autoría y crédito libre.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así la caja se convierte en un verdadero recurso útil para la comunidad."
+                },
+                {
+                  "id": "b",
+                  "text": "Un aviso en mayúsculas que diga «PROHIBIDO ABRIR».",
+                  "isRightDirection": false,
+                  "feedback": "Un mensaje brusco aleja a quien busca consuelo."
+                }
+              ]
+            },
+            {
+              "id": "st6-5-c3-s2",
+              "stepTitle": "Paso 2 · Confirmar la ética de autoría",
+              "question": "¿Cuál de las opciones respeta además la ética de imágenes libres (CC BY 4.0) y orienta al audio-QR?",
+              "clue": "Es la primera opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que indica «para quien hoy cargue una tristeza silenciosa», firma autoría libre y señala el QR.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que pone «Foto bajada de Google» sin autor.",
+                  "isRightDirection": false,
+                  "feedback": "Ya aprendimos en la SA4 que siempre debemos usar imágenes propias o libres con cita."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-5-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Etiqueta del botiquín",
+            "prompt": "¿Cuál de estas etiquetas encaja mejor en un poema-tirita para calmar los nervios antes de hablar en público?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Indicado para: quien sienta nervios o un nudo en la garganta antes de un reto.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Solo para niños miedosos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Excluye y etiqueta de forma despectiva («miedosos»)."
+              },
+              {
+                "id": "c",
+                "text": "«Hoja número 7.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No comunica qué emoción consuela."
+              }
+            ],
+            "positiveFeedback": "¡Qué etiqueta tan cuidada! Inclusiva, respetuosa y clara.",
+            "socraticMiniHint": "Elige la etiqueta que nombra los nervios sin juzgar ni excluir a nadie."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 5",
+        "prompt": "¡Clínica de Edición y Diseño Multimodal superados! Tu tarjeta poética ya transmite calma y cuida cada palabra. ¡Vamos a la Estación 6: Entrega del Botiquín y La Diana del Sanador!"
+      }
+    },
+    {
+      "id": "st6-6",
+      "order": 6,
+      "title": "Entrega del Botiquín y La Diana del Sanador",
+      "subtitle": "Recita con pausas y emoción, dona la Caja de Primeros Auxilios Poéticos y cierra el 2.º trimestre conectando explorar, reclamar y consolar.",
+      "phase": "Evaluar · Recital, Donación y Cierre",
+      "sessionsRef": "Sesiones 9–10 · A9 y A10",
+      "icon": "Mic",
+      "accentColor": "sky",
+      "criterionIds": [
+        "2.1-esc",
+        "5.1-mul"
+      ],
+      "oaIds": [
+        "OA1",
+        "OA6"
+      ],
+      "saberBasicoSummary": "Recitado poético expresivo con pausas, donación solidaria a la comunidad y cierre reflexivo del 2.º trimestre (SA4–SA6)",
+      "introStory": "¡Llegó el recital de la Entrega del Botiquín! En la Sesión 9 compartimos nuestros poemas-tirita cuidando las pausas y la entonación (se puede recitar en pareja o acompañar con el audio-QR) y donamos la «Caja de Primeros Auxilios Poéticos» a la comunidad. En la Sesión 10 cerramos el 2.º trimestre con La Diana del Sanador uniendo nuestras tres grandes misiones: explorar (SA4), reclamar (SA5) y consolar (SA6).",
+      "helperPoster": {
+        "title": "Cartel de aula · Recital y Cierre del 2.º Trimestre",
+        "subtitle": "Claves de las Sesiones 9 y 10 para emocionar y reflexionar:",
+        "items": [
+          {
+            "label": "1. Pausas y entonación = consuelo (S9)",
+            "detail": "Riesgo de la S9: recitar con prisa. Respira entre versos, modula la voz con ternura y recuerda que puedes recitar en pareja."
+          },
+          {
+            "label": "2. Escucha que acoge",
+            "detail": "Al terminar el recital, cada oyente elige «un verso que le haya reconfortado» explicando por qué le llegó."
+          },
+          {
+            "label": "3. Cierre sin prisas del trimestre (S10)",
+            "detail": "Conecta todo el hilo de 5.º: Bitácora (SA4 · explorar) → Editorial/Instancia (SA5 · reclamar) → Botiquín Poético (SA6 · consolar)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st6-6-c1",
+          "conceptTag": "recitado-pausas-entonacion-consuelo",
+          "conceptLabel": "Recitar el poema-tirita con entonación cálida y pausas que transmitan consuelo (sin prisas)",
+          "type": "decision",
+          "typeLabel": "Entrega del botiquín · Sesión 9",
+          "criterionId": "5.1-mul",
+          "oaId": "OA6",
+          "saberBasico": "C · Recitado expresivo con entonación, ritmo y pausas",
+          "prompt": "Riesgo de la Sesión 9: «recitar con prisa». Llega tu turno en el recital antes de colocar tu tarjeta en la Caja de Primeros Auxilios Poéticos. ¿Qué forma de recitar alcanza el NIVEL 4 y hace que el poema consuele de verdad?",
+          "contextCard": {
+            "badge": "Sesión 9 · Preparación del recitado",
+            "title": "En poesía, la pausa también habla",
+            "body": "Nota docente de la S9: en poesía, la entonación y las pausas son el consuelo; además, si sientes nervios puedes recitar en pareja o apoyarte en el audio-QR.",
+            "highlight": "Ritmo sereno + pausas breves al final de cada verso + voz cálida mirando al público."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Leer todos los versos seguidos rapidísimo como una lista de la compra para sentarme cuanto antes.",
+              "isCorrect": false,
+              "wrongHintBrief": "La prisa destruye el ritmo poético e impide que la emoción llegue a quien escucha."
+            },
+            {
+              "id": "b",
+              "text": "Respirar antes de empezar, mirar con calma al círculo, marcar una pausa suave al final de cada verso y modular la voz (más serena en el dolor, más luminosa en el verso de consuelo), recitando solo o en pareja.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Gritar el poema a todo volumen golpeando la mesa para que se oiga en el pasillo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Gritar rompe el clima sereno de cuidado y calma."
+            },
+            {
+              "id": "d",
+              "text": "Esconder la cara detrás de la tarjeta y murmurar de modo que nadie entienda los versos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si no se entiende la voz, el mensaje de consuelo no llega al público."
+            }
+          ],
+          "positiveFeedback": "¡Recitado que emociona! Respirar, respetar la pausa de cada verso y modular la ternura de tu voz convierte tus palabras en un verdadero abrazo sonoro.",
+          "missionConnection": "Un recitado así hace que la donación de la caja sea un momento inolvidable para toda la clase.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-6-c1-s1",
+              "stepTitle": "Paso 1 · ¿Por qué la prisa estropea un poema-tirita?",
+              "question": "Si recitamos un poema de consuelo a toda velocidad y sin pausas, ¿tiene tiempo el oyente de imaginar y sentir cada verso?",
+              "clue": "Recuerda la nota de la Sesión 9: en poesía, la entonación y las pausas son el consuelo.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No; las pausas breves y la voz cálida dejan espacio para que la emoción llegue al corazón.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En poesía despacio significa profundo."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, recitar deprisa demuestra que te sabes el texto de memoria.",
+                  "isRightDirection": false,
+                  "feedback": "Un recital no es una carrera de velocidad; es un regalo de escucha."
+                }
+              ]
+            },
+            {
+              "id": "st6-6-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la entonación con matices",
+              "question": "¿Cuál de las opciones respira al iniciar, pausa entre versos y cambia el matiz de la voz del dolor hacia la luz del consuelo?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Respirar, mirar con calma, pausar en cada verso y modular la voz con ternura (solo o en pareja).",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Vuelve al reto y selecciónala."
+                },
+                {
+                  "id": "b",
+                  "text": "Gritar golpeando la mesa.",
+                  "isRightDirection": false,
+                  "feedback": "Eso asusta en vez de transmitir serenidad."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-6-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Recitar cuidando a quien escucha",
+            "prompt": "Un compañero está nervioso antes de recitar su poema-tirita en el recital de la Sesión 9. ¿Qué opción DUA de la guía le ofrece mayor seguridad sin quitarle protagonismo?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Recitar en pareja alternando versos o reproducir su audio-QR grabado con calma mientras enseña su tarjeta.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Retirar su tarjeta de la caja para que nadie la vea.",
+                "isCorrect": false,
+                "wrongHintBrief": "Su poema también merece formar parte del botiquín solidario."
+              },
+              {
+                "id": "c",
+                "text": "Obligarle a leer corriendo sin pausas.",
+                "isCorrect": false,
+                "wrongHintBrief": "Aumenta la ansiedad y rompe el clima de cuidado."
+              }
+            ],
+            "positiveFeedback": "¡Inclusión real! Recitar en pareja o usar el audio-QR cuida al recitador y emociona igual a la audiencia.",
+            "socraticMiniHint": "Elige el apoyo accesible que permite compartir su poema con tranquilidad."
+          }
+        },
+        {
+          "id": "st6-6-c2",
+          "conceptTag": "verso-que-reconforta-donacion-comunitaria",
+          "conceptLabel": "Escuchar con empatía el recital identificando un verso que reconforta y valorando la función social de la poesía",
+          "type": "case-analysis",
+          "typeLabel": "Un verso que reconforta · Sesión 9",
+          "criterionId": "2.1-esc",
+          "oaId": "OA1",
+          "saberBasico": "B · Escucha empática y sentido comunitario de la donación poética",
+          "prompt": "En los últimos 5 minutos del recital (Sesión 9), cada persona comparte «un verso que te haya reconfortado» antes de donar la «Caja de Primeros Auxilios Poéticos» a la biblioteca o enfermería del centro. ¿Qué intervención conecta mejor la escucha interpretativa con la experiencia emocional?",
+          "contextCard": {
+            "badge": "Sesión 9 · Función social de la literatura",
+            "title": "Poesía que sale del aula",
+            "body": "La donación de la caja demuestra que escribir bien sirve para cuidar a personas reales de nuestra escuela o barrio.",
+            "highlight": "Cita el verso concreto + explica qué emoción o experiencia tuya tocó."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Me gustó todo en general, ya podemos guardar la caja en un armario cerrado.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No nombra ningún verso concreto y guardar la caja en un armario impide que ayude a la comunidad."
+            },
+            {
+              "id": "b",
+              "text": "«Me reconfortó mucho el verso “suelta las piedras sobre la hierba” porque me recordó los días en que llego agobiado a clase y me hizo sentir alivio; donar esta caja a la biblioteca permitirá que quien tenga un mal día encuentre ese mismo respiro.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«No escuché a los demás porque solo miraba mi propia tarjeta.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Falta escucha empática hacia las creaciones del grupo."
+            },
+            {
+              "id": "d",
+              "text": "«Elegí el verso más corto porque cuesta menos copiarlo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No reflexiona sobre la emoción ni sobre el consuelo del verso."
+            }
+          ],
+          "positiveFeedback": "¡Nivel 4 de escucha interpretativa! Citas el verso exacto, lo conectas con tu propia vivencia emocional y valoras el sentido solidario de donar la caja a la comunidad.",
+          "missionConnection": "Has comprobado en primera persona que la literatura puede ser un acto de cuidado real.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-6-c2-s1",
+              "stepTitle": "Paso 1 · Conectar el poema con emociones reales",
+              "question": "¿Cuál es la diferencia entre decir «me gustó todo en general» y citar «suelta las piedras sobre la hierba» explicando cómo te hizo sentir?",
+              "clue": "En el nivel 4 de la rúbrica, el oyente interpreta con matices y conecta el poema con sus propias emociones y experiencias.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Citar el verso concreto y enlazarlo con una experiencia propia demuestra escucha profunda y empatía real.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así el poeta también siente que sus palabras cumplieron su misión."
+                },
+                {
+                  "id": "b",
+                  "text": "No hay diferencia; mejor guardar la caja en un armario cerrado.",
+                  "isRightDirection": false,
+                  "feedback": "La caja existe precisamente para ser donada y usada por quien la necesite."
+                }
+              ]
+            },
+            {
+              "id": "st6-6-c2-s2",
+              "stepTitle": "Paso 2 · Confirmar la opción completa",
+              "question": "¿Cuál de las opciones cita un verso concreto, explica su alivio personal y celebra la donación a la biblioteca?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que cita «suelta las piedras sobre la hierba» y destaca cómo ayudará a quien pase un mal día.",
+                  "isRightDirection": true,
+                  "feedback": "¡Precioso! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que elige el verso más corto para copiar menos.",
+                  "isRightDirection": false,
+                  "feedback": "Eso no muestra interpretación ni conexión emocional."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-6-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Sentido de la donación",
+            "prompt": "¿Por qué donar la «Caja de Primeros Auxilios Poéticos» a la comunidad (biblioteca, enfermería, residencia o pasillo) da más sentido a la SA6?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Porque nuestros poemas tienen lectores reales que pueden encontrar alivio en ellos, convirtiendo la escritura en un acto de cuidado ciudadano.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Para vaciar las mesas de clase antes de las vacaciones.",
+                "isCorrect": false,
+                "wrongHintBrief": "No se trata de despejar mesas, sino de compartir literatura con función social."
+              },
+              {
+                "id": "c",
+                "text": "No tiene ningún efecto porque nadie lee poesía.",
+                "isCorrect": false,
+                "wrongHintBrief": "Cuando un poema nace para consolar un dolor real, emociona a cualquier persona."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! La literatura cobra todo su sentido cuando cuida a lectores reales.",
+            "socraticMiniHint": "Elige la respuesta que destaca el valor humano y comunitario de compartir los poemas."
+          }
+        },
+        {
+          "id": "st6-6-c3",
+          "conceptTag": "diana-sanador-cierre-trimestre-sa4-sa6",
+          "conceptLabel": "Reflexionar en La Diana del Sanador integrando todo el hilo del 2.º trimestre (explorar, reclamar y consolar)",
+          "type": "case-analysis",
+          "typeLabel": "La diana del sanador · Sesión 10",
+          "criterionId": "5.1-mul",
+          "oaId": "OA6",
+          "saberBasico": "C · Metacognición de cierre del 2.º trimestre: la palabra que explora, reclama y consuela",
+          "prompt": "Riesgo de la Sesión 10: un «cierre apresurado» que no conecta el viaje del trimestre. En La Diana del Sanador miramos todo el 2.º trimestre de 5.º de Primaria: SA4 (*Bitácora de exploración*), SA5 (*Voces por el cambio*) y SA6 (*Versos con alma*). ¿Qué Ticket de Salida cierra el trimestre con mayor profundidad?",
+          "contextCard": {
+            "badge": "Sesión 10 · Cierre del 2.º Trimestre",
+            "title": "La palabra que explora, reclama y consuela",
+            "body": "Durante este trimestre has descubierto tres grandes poderes de la escritura en 5.º: pensar e investigar el mundo (SA4), reclamar mejoras justas con respeto (SA5) y cuidar las emociones de los demás con poesía inclusiva (SA6).",
+            "highlight": "Conecta tu bienestar emocional con todo el recorrido SA4 → SA5 → SA6."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Ya hemos acabado el trimestre, todo bien, adiós.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es un cierre apresurado sin reflexión sobre el bienestar ni el hilo del trimestre."
+            },
+            {
+              "id": "b",
+              "text": "«Al escribir mi poema-tirita comprobé que nombrar con exactitud una emoción («una tristeza silenciosa») y usar lenguaje inclusivo también me trajo calma a mí. Cierro el 2.º trimestre sabiendo usar la palabra para explorar el mundo (SA4), reclamar mejoras con cortesía (SA5) y consolar a mi comunidad (SA6).»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«La SA4, la SA5 y la SA6 no tienen nada que ver porque una era de naturaleza y otra de poesía.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Las tres forman un único hilo: el poder ético y transformador de la palabra."
+            },
+            {
+              "id": "d",
+              "text": "«No me acuerdo de qué hicimos en el botiquín poético.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Repasa tu tarjeta, tus grupos nominales y la entrega de la caja en la Sesión 9."
+            }
+          ],
+          "positiveFeedback": "¡Cierre de trimestre redondo! Has unido tu experiencia personal de bienestar con el sentido profundo de las tres SdA del 2.º trimestre: explorar, reclamar y consolar.",
+          "missionConnection": "¡Felicidades! Has superado las 6 estaciones de «Versos con alma» y desbloqueado el Simulador de la «Caja de Primeros Auxilios Poéticos».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st6-6-c3-s1",
+              "stepTitle": "Paso 1 · Recordar el hilo del 2.º trimestre de 5.º",
+              "question": "¿Qué tres acciones unen la Bitácora (SA4), el Editorial e Instancia (SA5) y el Botiquín Poético (SA6)?",
+              "clue": "Explorar, reclamar y consolar con la palabra.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Explorar y pensarse (SA4), reclamar mejoras con respeto (SA5) y consolar cuidando a los demás (SA6).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Tres formas complementarias de usar la lengua para mejorar el mundo."
+                },
+                {
+                  "id": "b",
+                  "text": "Son tareas aisladas sin ningún hilo en común.",
+                  "isRightDirection": false,
+                  "feedback": "Están diseñadas como un viaje progresivo del 2.º trimestre."
+                }
+              ]
+            },
+            {
+              "id": "st6-6-c3-s2",
+              "stepTitle": "Paso 2 · Elegir el ticket que integra bienestar y recorrido trimestral",
+              "question": "¿Cuál de las opciones reflexiona sobre cómo nombrar emociones trajo calma personal y conecta SA4, SA5 y SA6?",
+              "clue": "Es la segunda opción del reto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que destaca nombrar «una tristeza silenciosa» con lenguaje inclusivo y conecta explorar (SA4), reclamar (SA5) y consolar (SA6).",
+                  "isRightDirection": true,
+                  "feedback": "¡Sobresaliente! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice «Ya hemos acabado el trimestre, todo bien, adiós».",
+                  "isRightDirection": false,
+                  "feedback": "Ese cierre apresurado desaprovecha la metacognición final."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st6-6-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Bienestar y cuidado con la palabra",
+            "prompt": "¿Por qué escribir un poema para aliviar el dolor de otra persona también mejora nuestro propio bienestar?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Porque nos ayuda a poner nombre preciso a nuestras propias emociones, a entrenar la empatía y a sentir el orgullo de cuidar a la comunidad.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "No tiene ninguna relación con el bienestar propio.",
+                "isCorrect": false,
+                "wrongHintBrief": "La educación emocional demuestra que nombrar emociones y cuidar a otros fortalece también nuestro equilibrio."
+              },
+              {
+                "id": "c",
+                "text": "Solo sirve para rellenar la Diana del Sanador.",
+                "isCorrect": false,
+                "wrongHintBrief": "La Diana recoge un aprendizaje vital real que va más allá del aula."
+              }
+            ],
+            "positiveFeedback": "¡Qué gran cierre! Cuidar con la palabra transforma a quien lee y a quien escribe.",
+            "socraticMiniHint": "Elige la reflexión que une precisión emocional, empatía y cuidado comunitario."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 6",
+        "prompt": "¡Enhorabuena! Has completado las 6 estaciones de «Versos con alma» y cerrado el 2.º trimestre de 5.º. Ya tienes desbloqueado el Simulador de la «Caja de Primeros Auxilios Poéticos»."
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Simulador de la «Caja de Primeros Auxilios Poéticos»",
+    "subtitle": "Diseña tu poema-tirita multimodal con lenguaje inclusivo, precisión emocional y estética serena",
+    "intro": "Elige el formato multimodal (DUA) en el que tus versos reconfortan mejor y selecciona el «dolor» concreto de tu comunidad que vas a aliviar. Toma las 5 decisiones clave alineadas con la rúbrica de la SA6 y contempla tu tarjeta poética antes de completar La Diana del Sanador (Sesión 10).",
+    "formats": [
+      {
+        "id": "tarjeta-audio-qr",
+        "title": "Tarjeta Poética + Audio-QR (Botiquín)",
+        "subtitle": "Tarjeta lírica con estética serena y código QR enlazado a tu recitado pausado",
+        "icon": "BookOpen",
+        "strengths": "Ideal para la «Caja de Primeros Auxilios Poéticos» donada a la comunidad: se puede leer en calma y escuchar con tu voz."
+      },
+      {
+        "id": "recital-voz-video",
+        "title": "Videopoema / Recitado en Pareja (DUA / SLD)",
+        "subtitle": "Creación con planificador, voz a texto y recitado expresivo en vídeo o pareja",
+        "icon": "Video",
+        "strengths": "Opción DUA perfecta para lucir la entonación, las pausas y la emoción de tus versos sin que la ortografía frene tu voz."
+      },
+      {
+        "id": "tarjeta-ilustrada",
+        "title": "Tarjeta Lírica Ilustrada a Mano (Papel)",
+        "subtitle": "Diseño plástico con colores suaves, caligrafía cuidada e imagen original serena",
+        "icon": "Image",
+        "strengths": "Ideal para regalar una pieza artesanal y cálida en el rincón de lectura o la enfermería escolar."
+      }
+    ],
+    "topics": [
+      {
+        "id": "alivio-tristeza",
+        "title": "Poema-tirita para la tristeza silenciosa",
+        "globalHook": "Cuidado de la salud emocional y acompañamiento en días grises",
+        "personalHook": "Cuando alguien de clase o casa siente un peso silencioso",
+        "badge": "Botiquín Poético · Tristeza y consuelo",
+        "emoji": "🌧️"
+      },
+      {
+        "id": "alivio-soledad",
+        "title": "Poema-tirita para quien se siente solo o nuevo",
+        "globalHook": "Inclusión, bienvenida y construcción de comunidad",
+        "personalHook": "Acoger a quien llega nuevo o siente que no encaja",
+        "badge": "Botiquín Poético · Compañía e inclusión",
+        "emoji": "🕯️"
+      },
+      {
+        "id": "alivio-enfado",
+        "title": "Poema-tirita para calmar el enfado o los nervios",
+        "globalHook": "Autorregulación emocional y cultura de paz",
+        "personalHook": "Respirar despacio cuando estalla una tormenta interior",
+        "badge": "Botiquín Poético · Calma y respiro",
+        "emoji": "🌿"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim6-1",
+        "order": 1,
+        "title": "1 · Escucha e interpretación de poemas (Laboratorio de emociones)",
+        "instruction": "Parte de un poema modelo del rincón de escucha (Sesión 1 · Ficha 1): interpreta con matices su emoción y el mensaje implícito que inspira tu poema-tirita.",
+        "rubricDimensionId": "rub-esc",
+        "criterionId": "2.1-esc",
+        "tip": "Evita quedarte en «me gusta» o en lo literal: conecta las imágenes del poema con experiencias y dolores reales.",
+        "options": [
+          {
+            "id": "s6-1-a",
+            "label": "Quedarse en la lectura literal sin captar la emoción ni el mensaje implícito.",
+            "previewText": "El poema habla de nubes, linternas y lluvia y dice que hay que llevar paraguas.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no captas la emoción ni el mensaje implícito del poema."
+          },
+          {
+            "id": "s6-1-b",
+            "label": "Captar la emoción de forma superficial diciendo solo «es triste pero bonito».",
+            "previewText": "Me gusta el poema porque suena un poco triste al principio y luego acaba bonito.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): captas la emoción de forma superficial sin ahondar en lo implícito."
+          },
+          {
+            "id": "s6-1-c",
+            "label": "Interpretar con matices la emoción y los símbolos implícitos, conectando el poema con un dolor cotidiano real que merece consuelo.",
+            "previewText": "«Las imágenes de la nube pesada y la linterna tibia simbolizan el paso del desánimo a la compañía: nos recuerdan que validar el dolor sin prisa es el primer paso para aliviar a alguien de nuestra comunidad.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): interpretas con matices y conectas el poema con emociones y experiencias reales."
+          },
+          {
+            "id": "s6-1-d",
+            "label": "Interpretar correctamente la emoción principal y el mensaje de consuelo implícito del poema.",
+            "previewText": "«El poema transmite consuelo y esperanza, y su mensaje implícito es que los momentos difíciles terminan pasando.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): interpretas la emoción y los mensajes implícitos; conectarlos con experiencias concretas te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim6-2",
+        "order": 2,
+        "title": "2 · Lenguaje inclusivo (Detectives de la igualdad)",
+        "instruction": "Revisa a quién se dirige tu poema-tirita (Sesión 2 · Ficha 2) asegurando que no excluye ni refuerza estereotipos.",
+        "rubricDimensionId": "rub-inc",
+        "criterionId": "10.1-inc",
+        "tip": "Usa fórmulas naturales y cálidas («quien sienta», «toda persona», «tú») y justifica por qué la inclusión importa al consolar.",
+        "options": [
+          {
+            "id": "s6-2-a",
+            "label": "Usar fórmulas excluyentes y estereotipos de género sin advertirlo.",
+            "previewText": "Ánimo, campeón: los chicos valientes nunca lloran, eso es cosa de niñas.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): usas lenguaje excluyente y estereotipos dañinos sin advertirlo."
+          },
+          {
+            "id": "s6-2-b",
+            "label": "Notar que «para los niños» deja fuera a parte de la clase, pero dejarlo sin corregir.",
+            "previewText": "Para los niños que hoy están tristes: espero que se os pase pronto.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): detectas algún uso excluyente pero falta transformarlo en inclusivo."
+          },
+          {
+            "id": "s6-2-c",
+            "label": "Cuidar la inclusión con total naturalidad poética («para quien hoy respira despacio») y justificar que un poema-tirita debe abrazar a cualquier persona sin estereotipos.",
+            "previewText": "«Para quien hoy carga un silencio pesado: llorar o pedir pausa también es valentía; aquí siempre tienes un lugar seguro.» (Elegimos “quien” y validamos toda emoción para incluir con naturalidad a cualquier persona de la comunidad).",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): cuidas la inclusión con naturalidad poética y justificas éticamente tus elecciones."
+          },
+          {
+            "id": "s6-2-d",
+            "label": "Detectar usos excluyentes y sustituirlos por lenguaje inclusivo correcto.",
+            "previewText": "«Para todas las personas de la escuela que hoy necesiten calma y compañía.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): detectas usos excluyentes y empleas lenguaje inclusivo; integrarlo con naturalidad poética y justificarlo te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim6-3",
+        "order": 3,
+        "title": "3 · Precisión gramatical: grupo nominal, adverbios y conectores de paz",
+        "instruction": "Afina la materia prima de tus versos (Sesiones 3, 4 y 5 · Fichas 3–5): construye grupos nominales precisos, gradúa con adverbios de intensidad y da lógica al consuelo con conectores.",
+        "rubricDimensionId": "rub-gra",
+        "criterionId": "9.1-gn",
+        "tip": "Jubila el «triste para todo»: combina Det+Sust+Adj («una tristeza silenciosa»), adverbio («profundamente / muy») y conector («porque / por eso»).",
+        "options": [
+          {
+            "id": "s6-3-a",
+            "label": "Usar léxico pobre («mal», «triste») sin gradación ni conectores lógicos.",
+            "previewText": "Estás muy mal. No estés triste. Todo bien.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): léxico pobre, sin grupos nominales precisos ni gradación emocional."
+          },
+          {
+            "id": "s6-3-b",
+            "label": "Incluir algún adjetivo o adverbio suelto sin concordancia cuidada ni puente lógico al consuelo.",
+            "previewText": "Tienes una pena grande. Algo triste. Mañana sol.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): algún grupo nominal o adverbio suelto, pero falta cohesión y lógica de consuelo."
+          },
+          {
+            "id": "s6-3-c",
+            "label": "Dominar la precisión y la gradación combinando grupos nominales exactos, adverbios graduados y conectores de causa/consecuencia con musicalidad.",
+            "previewText": "«Si hoy te abraza una tristeza profundamente silenciosa / o un cansancio demasiado denso, / acoge esta voz serena, ya que nadie debe caminar a oscuras; / por eso, muy despacio, brotará tu calma tibia.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): dominas la precisión nominal, la gradación adverbial y los conectores de paz; tus versos nombran la emoción con exactitud."
+          },
+          {
+            "id": "s6-3-d",
+            "label": "Nombrar la emoción con grupos nominales precisos, adverbios de intensidad y un conector de causa.",
+            "previewText": "«Aunque sientas una tristeza silenciosa y bastante honda, guarda esta calma tibia porque siempre vuelve la luz.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): nombras emociones con grupos nominales precisos y adverbios; afinar el contraste de intensidad y consecuencia te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim6-4",
+        "order": 4,
+        "title": "4 · Creación del poema-tirita (Recetario de versos y Clínica de edición)",
+        "instruction": "Compón y edita tu poema-tirita definitivo (Sesiones 6 y 7) reelaborando modelos con recursos expresivos (metáfora, personificación, ritmo) y aplicando las 2 mejoras de la Clínica de Edición.",
+        "rubricDimensionId": "rub-poe",
+        "criterionId": "8.2-poe",
+        "tip": "Busca una voz propia que conmueva de verdad y evita rimas forzadas o frases hechas.",
+        "options": [
+          {
+            "id": "s6-4-a",
+            "label": "Escribir dos frases en prosa sin intención literaria ni recursos expresivos.",
+            "previewText": "Hola, espero que te encuentres mejor hoy y que no tengas ningún problema más.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no hay intención literaria ni recursos expresivos."
+          },
+          {
+            "id": "s6-4-b",
+            "label": "Hacer un intento poético breve con rimas forzadas y pocos recursos expresivos.",
+            "previewText": "No tengas preocupación / porque te doy mi canción / con mucha emoción.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): intento poético con rima mecánica en -ión y escasos recursos originales."
+          },
+          {
+            "id": "s6-4-c",
+            "label": "Crear un poema original y conmovedor con voz propia que reelabora modelos usando metáfora, personificación, ritmo sereno y las 2 mejoras de la Clínica de Edición.",
+            "previewText": "«Guarda esta brisa que acuna tu cansancio, / guarda esta chispa que abraza tu silencio; / tu nube pesada es solo lluvia pasajera / porque la tierra bebe despacio antes de florecer; / por eso, quien hoy descansa en estos versos / despierta mañana con la luz en las manos.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): poema original y conmovedor que reelabora los modelos con auténtica voz propia."
+          },
+          {
+            "id": "s6-4-d",
+            "label": "Redactar un poema con clara intención literaria, ritmo cuidado y una metáfora de consuelo revisada en la Clínica de Edición.",
+            "previewText": "«Cuando llegue una sombra silenciosa, / enciende la linterna de tu pecho, / porque ninguna tormenta dura siempre / y pronto regresa la calma.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): poema con intención literaria y recursos expresivos; profundizar en imágenes originales con voz propia te eleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim6-5",
+        "order": 5,
+        "title": "5 · Recitado y tarjeta multimodal (Entrega del Botiquín Poético)",
+        "instruction": "Maqueta tu tarjeta poética con estética serena (Sesión 8) y prepárala para el recital y la donación de la «Caja de Primeros Auxilios Poéticos» (Sesión 9).",
+        "rubricDimensionId": "rub-mul",
+        "criterionId": "5.1-mul",
+        "tip": "Recuerda: diseño limpio que no tape el poema, imagen libre con crédito, audio-QR opcional y recitado pausado (solo o en pareja).",
+        "options": [
+          {
+            "id": "s6-5-a",
+            "label": "Sobrecargar la tarjeta con colores chillones que tapan los versos y recitar a toda prisa sin pausas.",
+            "previewText": "[Sin calma]: Tarjeta llena de pegatinas y texto ilegible + recitado apresurado mirando al suelo.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): recitado sin preparar y tarjeta pobre que distrae del poema.",
+            "imageSvgId": "aid-noisy-design",
+            "attribution": "Alerta de Diseño Multimodal: sin estética serena ni pausas el poema pierde su poder de consuelo"
+          },
+          {
+            "id": "s6-5-b",
+            "label": "Entregar una tarjeta básica correcta pero con diseño o recitado irregulares.",
+            "previewText": "[Presentación irregular]: Tarjeta sencilla sin audio-QR y recitado algo rápido con pocas pausas.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): recitado o tarjeta irregulares; cuidar las pausas y el diseño elevará mucho el resultado.",
+            "imageSvgId": "aid-card-leaf",
+            "attribution": "Borrador de Tarjeta · Conviene afinar las pausas y la estética serena"
+          },
+          {
+            "id": "s6-5-c",
+            "label": "Presentar una tarjeta de estética serena (tipografía legible, imagen libre con crédito, etiqueta inclusiva y audio-QR) y recitar con pausas cálidas y emoción que consuelan al público antes de donar la caja.",
+            "previewText": "[Caja de Primeros Auxilios Poéticos · Nivel 4]: Tarjeta lírica serena con etiqueta «Indicado para...», ilustración libre, audio-QR accesible y recitado pausado lleno de ternura donado a nuestra comunidad.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): recitas con emoción auténtica y presentas una tarjeta multimodal que transmite calma y consuela.",
+            "imageSvgId": "aid-card-rain",
+            "attribution": "Caja de Primeros Auxilios Poéticos · 5.º de Primaria · Tarjeta con Audio-QR (CC BY 4.0)"
+          },
+          {
+            "id": "s6-5-d",
+            "label": "Recitar con entonación adecuada y presentar una tarjeta cuidada con imagen libre relacionada con el poema.",
+            "previewText": "[Tarjeta cuidada y recitado sereno]: Maquetación limpia y recitado claro con pausas entre versos para la caja solidaria.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): recitas con entonación y presentas una tarjeta cuidada; sumar el audio-QR y matices emotivos te lleva al nivel 4.",
+            "imageSvgId": "aid-card-lantern",
+            "attribution": "Botiquín Poético 5.º · Tarjeta lírica lista para la donación (CC BY 4.0)"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · La diana del sanador y cierre del 2.º trimestre",
+      "dianaPrompt": "Al donar la «Caja de Primeros Auxilios Poéticos» y cerrar el 2.º trimestre, sitúate con sinceridad en la creación y el cuidado (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        {
+          "id": "escucha-poetica",
+          "label": "Interpretar emociones y mensajes implícitos en poemas"
+        },
+        {
+          "id": "lenguaje-inclusivo",
+          "label": "Detectar sesgos y escribir con lenguaje inclusivo"
+        },
+        {
+          "id": "precision-poema",
+          "label": "Usar grupos nominales, adverbios, conectores y recursos"
+        },
+        {
+          "id": "recitado-cuidado",
+          "label": "Maquetar con calma, recitar con pausas y cuidar a otros"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida sobre bienestar (Sesión 10): ¿qué descubrimiento sobre el poder de cuidar con la palabra te llevas al cerrar el 2.º trimestre (explorar SA4, reclamar SA5 y consolar SA6)?",
+      "exitTicketChoices": [
+        "Descubrí que nombrar una emoción con precisión («una tristeza silenciosa») y graduarla con adverbios ayuda tanto a quien recibe el poema como a quien lo escribe.",
+        "Aprendí a detectar sesgos excluyentes y a usar un lenguaje inclusivo natural para que mi poema-tirita abrace a cualquier persona.",
+        "En el recital comprobé que las pausas, la entonación serena y una tarjeta limpia con audio-QR convierten la poesía en un abrazo real para la comunidad.",
+        "Cierro el 2.º trimestre orgulloso de dominar los tres poderes de la palabra: explorar (SA4), reclamar con respeto (SA5) y consolar con alma (SA6)."
+      ]
+    }
+  }
+}
