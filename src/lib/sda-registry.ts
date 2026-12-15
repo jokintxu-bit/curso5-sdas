@@ -2,6 +2,7 @@ import sa4Data from '@data/sa4.json';
 import sa5Data from '@data/sa5.json';
 import sa6Data from '@data/sa6.json';
 import sa7Data from '@data/sa7.json';
+import sa8Data from '@data/sa8.json';
 import sa4CuartoData from '@data/4-sa4.json';
 import sa5CuartoData from '@data/4-sa5.json';
 import sa6CuartoData from '@data/4-sa6.json';
@@ -29,6 +30,7 @@ export const SDA_REGISTRY: Record<string, SdaDefinition> = {
   sa5: sa5Data as SdaDefinition,
   sa6: sa6Data as SdaDefinition,
   sa7: sa7Data as SdaDefinition,
+  sa8: sa8Data as SdaDefinition,
 };
 
 export const DEFAULT_SDA_ID = 'sa4';

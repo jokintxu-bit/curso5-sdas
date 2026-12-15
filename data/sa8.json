@@ -1,0 +1,2984 @@
+{
+  "id": "sa8",
+  "code": "SA8",
+  "title": "Investigadores a fondo",
+  "subtitle": "Investiga un tema real del centro desde tres puntos de vista: contrasta fuentes fiables, separa hecho de opinión, construye oraciones coordinadas y cita con dos puntos y punto y coma en tu reportaje multimodal.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "5.º de Primaria · Tercer Ciclo",
+  "trimester": "3.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · Leer entre líneas y decidir",
+  "mission": {
+    "badge": "Misión SA8 · Redacción de Investigación",
+    "headline": "¡Investiga a fondo y cuenta la versión completa con rigor y ética!",
+    "contextStory": "El aula se ha transformado en una redacción de periodismo de investigación con hemeroteca, mesas de redacción y rincón de maquetación. Al leer reportajes reales hemos descubierto que un mismo hecho del colegio —el ruido y las sobras del comedor, la ecología del patio o el uso de pantallas— se cuenta de formas muy distintas según quién lo mira. Nuestra misión será investigar un tema real del centro contrastando al menos tres fuentes fiables en un Diario de Fuentes, separando hechos comprobables de opiniones mediante la «V de Gowin», precisando el vocabulario con diccionarios técnicos, redactando con oraciones coordinadas y citas puntuadas con dos puntos y punto y coma, y publicando un reportaje multimodal con QR en la Rueda de Investigadores.",
+    "challengeQuestion": "Investiga un tema del cole desde tres puntos de vista y cuéntalo con rigor y ética.",
+    "finalProductTitle": "Reportaje de Investigación Multimodal (Revista Digital Interactiva o Documental de Audio/Vídeo)",
+    "finalProductDescription": "Un reportaje de investigación riguroso y bien maquetado (revista digital interactiva con QR, documental de audio o minidocumental de vídeo) que contrasta y cita fielmente al menos tres fuentes fiables, separa hechos de opiniones, integra oraciones coordinadas y citas con dos puntos y punto y coma, y usa imágenes libres con atribución ética.",
+    "emotionalPause": "Informar con honestidad exige responsabilidad y respeto hacia todas las voces del tema, incluidas aquellas cuya opinión no compartimos. En nuestra redacción practicamos la ética informativa: no manipulamos datos, citamos con fidelidad cada testimonio y escuchamos distintos puntos de vista como la única manera honesta de acercarnos a la verdad.",
+    "campBaseNote": "Supera las 6 estaciones de la Redacción de Investigación para desbloquear el Simulador del Reportaje Multimodal. Si dudas en algún reto, tu tutor socrático contrastará pistas contigo paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Reportaje de investigación",
+      "definition": "Género periodístico extenso que profundiza en las causas, consecuencias y múltiples puntos de vista de un hecho real mediante el contraste de fuentes diversas, a diferencia de la noticia, que solo informa brevemente de un suceso reciente.",
+      "example": "Una noticia cuenta que hoy sobró comida en el comedor; un reportaje investiga durante una semana el peso de las sobras, entrevista a cocina, monitoras y alumnado y contrasta sus causas.",
+      "supportNote": "EN: Investigative report · VA: Reportatge d'investigació · AR: تقرير استقصائي (taqrir istiqsa'i)"
+    },
+    {
+      "term": "Fuente fiable y Diario de Fuentes",
+      "definition": "Persona, documento o institución verificable con autoría clara, fecha comprobable y datos contrastables. El Diario de Fuentes registra al menos tres fuentes distintas para evitar una visión incompleta o sesgada.",
+      "example": "Anotar autoría, fecha, cargo o institución y dato clave de tres fuentes: registro de cocina, entrevista a la representante del alumnado y guía municipal de sostenibilidad.",
+      "supportNote": "EN: Reliable source · VA: Font fiable · AR: مصدر موثوق (masdar mawthuq)"
+    },
+    {
+      "term": "Hecho frente a opinión (V de Gowin)",
+      "definition": "Un hecho es un dato comprobable y objetivo que cualquiera puede verificar; una opinión es una valoración personal o juicio subjetivo. La plantilla «V de Gowin» ayuda a clasificarlos por separado en cada fuente.",
+      "example": "Hecho: «El patio tiene 4 papeleras de reciclaje». Opinión: «El patio está fatal porque nadie cuida nada».",
+      "supportNote": "EN: Fact vs. opinion · VA: Fet enfront d'opinió · AR: حقيقة مقابل رأي (haqiqa muqabil ra'y)"
+    },
+    {
+      "term": "Diccionario técnico y precisión léxica",
+      "definition": "Obra de consulta especializada (ecología, nutrición, tecnología, educación) que define con exactitud los términos propios de un tema para evitar palabras comodín («cosa», «rollo», «algo»).",
+      "example": "Sustituir «echar cosas sucias al suelo del patio» por «acumulación de residuos plásticos no biodegradables».",
+      "supportNote": "EN: Technical dictionary · VA: Diccionari tècnic · AR: معجم تقني (mu'jam taqni)"
+    },
+    {
+      "term": "Oraciones compuestas coordinadas",
+      "definition": "Oraciones que unen dos o más proposiciones con el mismo nivel jerárquico mediante nexos: copulativas (y, e, ni), adversativas (pero, mas, sino, sin embargo) y distributivas (unos... otros, bien... bien, ya... ya).",
+      "example": "«El menú aporta nutrientes equilibrados, pero el ruido dificulta comer despacio; unos equipos proponen paneles acústicos, otros sugieren turnos escalonados.»",
+      "supportNote": "EN: Coordinate clauses · VA: Oracions coordinades · AR: جمل معطوفة (jumal ma'tufa)"
+    },
+    {
+      "term": "Dos puntos y punto y coma en citas",
+      "definition": "Los dos puntos (:) anuncian y abren una cita textual entre comillas tras el verbo de habla; el punto y coma (;) separa y jerarquiza varias voces o declaraciones extensas dentro de un mismo párrafo.",
+      "example": "La cocinera aclaró: «Reducimos el desperdicio sirviendo raciones ajustables»; por su parte, el delegado añadió: «Necesitamos cinco minutos más para almorzar sin prisas».",
+      "supportNote": "EN: Colon and semicolon in quotes · VA: Dos punts i punt i coma · AR: النقطتان والفاصلة المنقوطة (al-nuqtatan wal-fasila)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE5",
+      "title": "Producción escrita y multimodal de un reportaje riguroso",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE6",
+      "title": "Búsqueda, contraste de fuentes fiables y ética informativa",
+      "officialText": "Buscar, seleccionar y contrastar información procedente de dos o más fuentes, de forma planificada, evaluando su fiabilidad y reconociendo algunos riesgos de manipulación y desinformación, para transformarla en conocimiento y para comunicarla de manera creativa, adoptando un punto de vista personal y respetuoso con la propiedad intelectual."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión lingüística: léxico técnico, coordinación y puntuación de citas",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "5.1-rep",
+      "competencyId": "CE5",
+      "oaId": "OA1",
+      "oaTitle": "Distinguir el reportaje de investigación de la noticia y reconocer sus rasgos",
+      "saberBasico": "B · El reportaje de investigación frente a la noticia: rasgos y estructura",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL2",
+        "CCL3",
+        "CD1"
+      ],
+      "classroomRisk": "Confundir reportaje de investigación con una noticia breve de un solo hecho.",
+      "teacherInterventionTip": "Contrasta en paralelo una noticia de 10 líneas y un reportaje real: señala cómo el reportaje profundiza, busca causas y reúne varias voces."
+    },
+    {
+      "id": "6.1-fue",
+      "competencyId": "CE6",
+      "oaId": "OA2",
+      "oaTitle": "Buscar y contrastar al menos tres fuentes fiables, diferenciando hechos de opiniones",
+      "saberBasico": "B · Contraste de tres fuentes fiables; hecho frente a opinión («V de Gowin»)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL3",
+        "CD1",
+        "CD2",
+        "CC2"
+      ],
+      "classroomRisk": "Quedarse con una sola fuente o aceptar una opinión emocional como si fuera un hecho verificado.",
+      "teacherInterventionTip": "Exige el Diario de Fuentes con al menos 3 fuentes (autoría + fecha) y usa la plantilla «V de Gowin» para separar lo comprobable de lo valorativo."
+    },
+    {
+      "id": "9.1-lex",
+      "competencyId": "CE9",
+      "oaId": "OA3",
+      "oaTitle": "Emplear diccionarios técnicos para lograr precisión léxica en el tema investigado",
+      "saberBasico": "D · Diccionarios técnicos para la precisión léxica del tema",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "CD1"
+      ],
+      "classroomRisk": "Usar palabras genéricas («cosas», «eso», «malo») en vez de términos precisos del ámbito investigado.",
+      "teacherInterventionTip": "Crea un banco de 5 términos técnicos verificados en el Diario de Fuentes antes de redactar el borrador; ofrece lectura accesible para alumnado con DEA/SLD."
+    },
+    {
+      "id": "5.1-coo",
+      "competencyId": "CE5",
+      "oaId": "OA4",
+      "oaTitle": "Construir oraciones compuestas coordinadas para dar fluidez",
+      "saberBasico": "D · Oraciones compuestas coordinadas (copulativas, adversativas, distributivas)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Escribir frases muy cortadas o enlazar todo únicamente con «y».",
+      "teacherInterventionTip": "Mantén visible el Cartel de Coordinadas y pide sustituir al menos dos «y» repetidos por un nexo adversativo o una estructura distributiva."
+    },
+    {
+      "id": "9.1-cit",
+      "competencyId": "CE9",
+      "oaId": "OA5",
+      "oaTitle": "Usar los dos puntos y el punto y coma para integrar y jerarquizar citas",
+      "saberBasico": "D · Los dos puntos y el punto y coma para integrar y jerarquizar citas",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2"
+      ],
+      "classroomRisk": "Pegar declaraciones ajenas sin dos puntos, sin comillas o encadenando varias voces sin punto y coma.",
+      "teacherInterventionTip": "Modela en la pizarra la regla visual: los dos puntos (:) abren la cita textual; el punto y coma (;) separa voces distintas que dialogan en el mismo párrafo."
+    },
+    {
+      "id": "5.1-mul",
+      "competencyId": "CE5",
+      "oaId": "OA6",
+      "oaTitle": "Producir y difundir un reportaje multimodal con uso ético de fuentes e imágenes",
+      "saberBasico": "B · Reportaje multimodal con uso ético de fuentes e imágenes y presentación oral de conclusiones",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD2",
+        "CD3",
+        "CC2"
+      ],
+      "classroomRisk": "Usar imágenes con copyright sin citar autoría, revisar solo faltas ortográficas o leer el reportaje entero en voz alta.",
+      "teacherInterventionTip": "Aplica la lista de cotejo del editor (citas, coordinación y licencia libre de imágenes) y ensaya la Rueda de Investigadores presentando conclusiones con un guion breve."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-gen",
+      "criterionId": "5.1-rep",
+      "dimension": "Reportaje vs. noticia (género)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "No distingue reportaje de noticia."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Los distingue de forma superficial."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Reconoce los rasgos del reportaje de investigación."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Domina el género y lo aplica con rigor en su producción."
+        }
+      ]
+    },
+    {
+      "id": "rub-con",
+      "criterionId": "6.1-fue",
+      "dimension": "Contraste de fuentes (hecho/opinión)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Usa una fuente o no separa hecho de opinión."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Usa dos fuentes; contraste débil."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Contrasta tres fuentes y separa hecho de opinión."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Contrasta con rigor, detecta sesgos y justifica la fiabilidad de cada fuente."
+        }
+      ]
+    },
+    {
+      "id": "rub-sin",
+      "criterionId": "9.1-cit",
+      "dimension": "Coordinación y puntuación de citas",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Frases cortadas; citas sin puntuar."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Alguna coordinada o cita puntuada, con fallos."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Usa coordinadas variadas y puntúa las citas con dos puntos y punto y coma."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Sintaxis fluida y citas integradas con precisión; el texto se lee con soltura."
+        }
+      ]
+    },
+    {
+      "id": "rub-rep",
+      "criterionId": "5.1-mul",
+      "dimension": "Reportaje (producto)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Reportaje incompleto o sin fuentes."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Reportaje correcto pero poco riguroso."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Reportaje claro que contrasta y cita tres fuentes."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Reportaje riguroso, ético y bien maquetado, digno de publicar."
+        }
+      ]
+    },
+    {
+      "id": "rub-ora",
+      "criterionId": "5.1-mul",
+      "dimension": "Presentación oral",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Lee el reportaje sin preparar."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Presentación irregular."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Presenta las conclusiones con claridad."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Expone con soltura periodística y responde con criterio."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st8-1",
+      "order": 1,
+      "title": "El caso a fondo",
+      "subtitle": "Reportaje de investigación frente a noticia: rasgos del género y elección del tema del cole",
+      "phase": "Fase 1 · Enganchar",
+      "sessionsRef": "Sesión 1",
+      "icon": "Newspaper",
+      "accentColor": "amber",
+      "criterionIds": [
+        "5.1-rep"
+      ],
+      "oaIds": [
+        "OA1"
+      ],
+      "saberBasicoSummary": "Rasgos del reportaje de investigación frente a la noticia breve: profundidad, contexto, causas y pluralidad de voces.",
+      "introStory": "¡Bienvenidos a la redacción de 5.º! Sobre la mesa tenemos dos textos reales sobre el mismo asunto del colegio: una noticia rápida y un reportaje a fondo. Antes de elegir vuestro tema de investigación, debéis entrenar el ojo periodístico para no confundir nunca ambos géneros.",
+      "helperPoster": {
+        "title": "Cartel de Redacción · Noticia vs. Reportaje",
+        "subtitle": "Claves para reconocer un reportaje de investigación auténtico",
+        "items": [
+          {
+            "label": "Noticia",
+            "detail": "Informa rápido de un hecho reciente (qué, quién, cuándo, dónde) en pocos párrafos."
+          },
+          {
+            "label": "Reportaje de investigación",
+            "detail": "Profundiza en causas, datos y consecuencias contrastando al menos 3 fuentes distintas."
+          },
+          {
+            "label": "Estructura del reportaje",
+            "detail": "Titular atractivo, entradilla que atrapa, cuerpo organizado con ladillos y cierre reflexivo."
+          },
+          {
+            "label": "Tema investigable",
+            "detail": "Un asunto real del centro con varias miradas posibles (comedor, patio, convivencia), no un rumor sin pruebas."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa de redacción · Tu brújula periodística",
+        "prompt": "¿Qué tema real de nuestro colegio crees que tiene más puntos de vista distintos y merece investigarse con rigor?"
+      },
+      "challenges": [
+        {
+          "id": "ch8-1-1",
+          "conceptTag": "reportaje-vs-noticia",
+          "conceptLabel": "Diferencia entre reportaje de investigación y noticia",
+          "type": "case-analysis",
+          "typeLabel": "Análisis de género",
+          "criterionId": "5.1-rep",
+          "oaId": "OA1",
+          "saberBasico": "B · El reportaje de investigación frente a la noticia: rasgos",
+          "prompt": "Lee los dos fragmentos de la prensa de aula. ¿Cuál corresponde a un reportaje de investigación y por qué?",
+          "contextCard": {
+            "badge": "Hemeroteca de aula · Ficha 1",
+            "title": "Dos textos sobre el patio escolar",
+            "body": "TEXTO A: «Ayer a las 11:30 se instalaron tres nuevas papeleras amarillas junto a la pista deportiva del colegio. La dirección confirmó que costaron 180 euros.»\n\nTEXTO B: «¿Adónde van los 140 envoltorios que aparecen cada semana en el patio? Durante cinco días pesamos los residuos, entrevistamos a conserjería, preguntamos a 60 estudiantes y consultamos la guía municipal de reciclaje para entender por qué seguimos tirando envases fuera de su contenedor.»",
+            "highlight": "Compara la intención: informar del hecho puntual frente a profundizar y contrastar."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "El Texto A, porque incluye una hora exacta (11:30) y un precio concreto, que son los únicos datos válidos de un reportaje.",
+              "isCorrect": false,
+              "wrongHintBrief": "Dar fecha, hora y hecho puntual es típico de la noticia breve, no del reportaje de investigación."
+            },
+            {
+              "id": "o2",
+              "text": "El Texto B, porque no se limita al suceso del día: investiga causas con datos propios y contrasta varias fuentes.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Ninguno de los dos, porque los reportajes de investigación solo tratan sobre países lejanos y nunca sobre un colegio.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un reportaje puede investigar cualquier realidad cercana si aplica método y contraste de fuentes."
+            },
+            {
+              "id": "o4",
+              "text": "Los dos son exactamente lo mismo: reportaje y noticia son sinónimos y solo cambia el número de palabras.",
+              "isCorrect": false,
+              "wrongHintBrief": "No es solo cuestión de longitud: cambia el propósito (informar de última hora vs. profundizar y contrastar)."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! El Texto B es un reportaje de investigación: plantea una pregunta de fondo, aporta medición propia y reúne distintas voces para explicar las causas.",
+          "missionConnection": "Esta distinción evita el error n.º 1 de la Sesión 1: entregar una noticia corta en lugar de un reportaje profundo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-1-1-a",
+              "stepTitle": "Paso 1 · Mira el alcance temporal",
+              "question": "¿Cuál de los dos textos se limita a contar un hecho que ocurrió ayer en un momento concreto?",
+              "clue": "Fíjate en la primera palabra del Texto A («Ayer a las 11:30...»).",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "El Texto A, que informa rápido de un suceso de ayer como una noticia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! La noticia responde al suceso inmediato; el reportaje abre el foco."
+                },
+                {
+                  "id": "s2",
+                  "text": "El Texto B, porque solo dura cinco segundos.",
+                  "isRightDirection": false,
+                  "feedback": "Relee el Texto B: habla de cinco días de medición, entrevistas y consulta de una guía."
+                }
+              ]
+            },
+            {
+              "id": "soc8-1-1-b",
+              "stepTitle": "Paso 2 · Cuenta las voces y el propósito",
+              "question": "¿Qué hace el Texto B que convierte la información en un reportaje de investigación?",
+              "clue": "Observa si busca las causas y cuántas fuentes reúne.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Investiga el porqué, mide datos y contrasta varias fuentes distintas (conserjería, alumnado y guía municipal).",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Profundizar en causas y contrastar múltiples fuentes es el corazón del reportaje."
+                },
+                {
+                  "id": "s4",
+                  "text": "Evita preguntar a nadie para no tardar demasiado.",
+                  "isRightDirection": false,
+                  "feedback": "Justo al revés: el Texto B pregunta a tres fuentes distintas para dar la versión completa."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-1-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · Noticia o reportaje",
+            "prompt": "Un texto titulado «El mapa invisible del ruido en el comedor: medimos los decibelios durante una semana y hablamos con cocina, familias y alumnos» es…",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Un reportaje de investigación, porque investiga un problema en profundidad con mediciones y varias voces.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Una noticia de última hora sobre un accidente puntual.",
+                "isCorrect": false,
+                "wrongHintBrief": "No cuenta un suceso súbito de hoy, sino una investigación de una semana con varias fuentes."
+              },
+              {
+                "id": "r3",
+                "text": "Un anuncio publicitario para vender auriculares.",
+                "isCorrect": false,
+                "wrongHintBrief": "No intenta vender un producto, sino investigar y explicar una realidad escolar."
+              }
+            ],
+            "positiveFeedback": "¡Dominado! Ya reconoces al vuelo el enfoque profundo de un reportaje de investigación.",
+            "socraticMiniHint": "Pregúntate siempre: ¿solo cuenta qué pasó hoy o investiga el porqué con varias voces?"
+          }
+        },
+        {
+          "id": "ch8-1-2",
+          "conceptTag": "estructura-reportaje",
+          "conceptLabel": "Rasgos y partes del reportaje de investigación",
+          "type": "source-reading",
+          "typeLabel": "Anatomía del reportaje",
+          "criterionId": "5.1-rep",
+          "oaId": "OA1",
+          "saberBasico": "B · El reportaje de investigación frente a la noticia: estructura y ladillos",
+          "prompt": "El equipo de redacción revisa el esqueleto de su reportaje sobre el comedor escolar. ¿Qué combinación reúne los rasgos propios del género?",
+          "contextCard": {
+            "badge": "Mesa de planificación · Ficha 1",
+            "title": "Planos para un reportaje riguroso",
+            "body": "Un reportaje de largo aliento necesita guiar al lector sin aburrirlo y demostrar rigor en cada sección.",
+            "highlight": "Piensa en cómo se organiza visual y estructuralmente un reportaje en prensa."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Titular interpretativo, entradilla que despierta interés, cuerpo dividido en subtítulos (ladillos) con datos y citas contrastadas, y cierre con conclusión abierta o síntesis.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Un único bloque de texto seguido sin título ni apartados, basado en lo que recuerda de memoria el autor.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin estructura ni contraste de fuentes el texto se vuelve confuso y carece de rigor."
+            },
+            {
+              "id": "o3",
+              "text": "Solo una lista de adjetivos exagerados y un título misterioso que oculta el tema real hasta el final.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es sensacionalismo o clickbait, lo contrario al periodismo de investigación ético."
+            },
+            {
+              "id": "o4",
+              "text": "Fórmula fija «Érase una vez...», nudo con personajes inventados y desenlace «Colorín colorado».",
+              "isCorrect": false,
+              "wrongHintBrief": "Esa estructura pertenece al cuento literario de ficción, no al reportaje periodístico real."
+            }
+          ],
+          "positiveFeedback": "¡Perfecto! Titular claro y sugerente, entradilla enganchadora, cuerpo con ladillos + datos + citas contrastadas y cierre reflexivo son los pilares del reportaje.",
+          "missionConnection": "Esta arquitectura te servirá como planificador en la Sesión 6 para redactar sin perder el hilo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-1-2-a",
+              "stepTitle": "Paso 1 · ¿Ficción o realidad verificable?",
+              "question": "¿Un reportaje de investigación trabaja con personajes inventados o con hechos y voces reales del entorno?",
+              "clue": "Recuerda que el periodismo informa a la comunidad educativa sobre un tema real.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Con hechos comprobables, datos y voces reales organizadas en secciones claras.",
+                  "isRightDirection": true,
+                  "feedback": "¡Así es! El rigor se nota en los datos, las citas y el orden de los apartados."
+                },
+                {
+                  "id": "s2",
+                  "text": "Con personajes fantásticos inventados por el equipo.",
+                  "isRightDirection": false,
+                  "feedback": "Eso sería narrativa de ficción (como haremos en la SA9); en la SA8 investigamos hechos reales."
+                }
+              ]
+            },
+            {
+              "id": "soc8-1-2-b",
+              "stepTitle": "Paso 2 · ¿Cómo facilitamos la lectura de un texto largo?",
+              "question": "¿Para qué sirven los subtítulos internos (ladillos) y la entradilla en un reportaje?",
+              "clue": "Piensa en un lector que abre una revista digital con varios apartados.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "La entradilla sitúa el caso y engancha; los ladillos ordenan las distintas aristas y voces de la investigación.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ordenan la información compleja y hacen el reportaje mucho más claro."
+                },
+                {
+                  "id": "s4",
+                  "text": "Para rellenar espacio y evitar buscar fuentes.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: cada ladillo organiza los datos y testimonios que has investigado."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-1-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Función de la entradilla",
+            "prompt": "¿Cuál es la función principal de la entradilla al inicio de tu reportaje de investigación?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Despedirse del lector y listar la bibliografía al principio.",
+                "isCorrect": false,
+                "wrongHintBrief": "Las conclusiones y fuentes finales cierran el texto; la entradilla lo abre."
+              },
+              {
+                "id": "r2",
+                "text": "Presentar el tema y la pregunta de investigación de forma atractiva para invitar a seguir leyendo.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r3",
+                "text": "Copiar todos los párrafos del cuerpo en letra más grande.",
+                "isCorrect": false,
+                "wrongHintBrief": "La entradilla es breve y sugestiva, no una copia repetida del cuerpo."
+              }
+            ],
+            "positiveFeedback": "¡Genial! Una buena entradilla abre el apetito informativo sin agotar toda la investigación.",
+            "socraticMiniHint": "Piensa en la entradilla como la puerta de entrada que presenta el misterio o pregunta del reportaje."
+          }
+        },
+        {
+          "id": "ch8-1-3",
+          "conceptTag": "eleccion-tema-investigable",
+          "conceptLabel": "Elegir un tema investigable con múltiples miradas",
+          "type": "decision",
+          "typeLabel": "Decisión de redacción",
+          "criterionId": "5.1-rep",
+          "oaId": "OA1",
+          "saberBasico": "B · Elección de un tema del centro susceptible de investigación desde tres puntos de vista",
+          "prompt": "Al final de la Sesión 1 el equipo debe elegir el tema del reportaje del colegio. ¿Cuál de estas propuestas cumple mejor el reto de investigar desde tres puntos de vista con rigor y ética?",
+          "contextCard": {
+            "badge": "Lanzamiento del reto · Sesión 1",
+            "title": "Criterio de la junta de redacción",
+            "body": "Pregunta guía: «Investiga un tema del cole desde tres puntos de vista y cuéntalo con rigor y ética.»",
+            "highlight": "Un buen tema investigable tiene datos comprobables, afecta a la comunidad y admite varias voces reales."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Por qué el color azul es el mejor color del universo», basado en una votación entre dos amigos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una preferencia puramente subjetiva que no requiere investigación periodística ni fuentes variadas."
+            },
+            {
+              "id": "o2",
+              "text": "«Cotilleos sobre quién suspendió el último examen de Matemáticas», publicando nombres sin permiso.",
+              "isCorrect": false,
+              "wrongHintBrief": "Vulneraría la privacidad y la ética informativa; el periodismo riguroso nunca expone ni daña a compañeros."
+            },
+            {
+              "id": "o3",
+              "text": "«¿Cómo reducir el desperdicio y el ruido en el comedor escolar?», contrastando datos de sobras, voz de cocina/monitoras y encuesta al alumnado.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o4",
+              "text": "«El menú de mañana martes», copiando el cartel pegado en el corcho de la entrada.",
+              "isCorrect": false,
+              "wrongHintBrief": "Copiar un aviso del tablón es un dato aislado, no un tema de investigación con tres puntos de vista."
+            }
+          ],
+          "positiveFeedback": "¡Excelente elección editorial! Es un tema real del centro, útil para la comunidad, ético y perfecto para contrastar tres fuentes distintas.",
+          "missionConnection": "Elegir bien el foco desde el día 1 garantiza que puedas llenar tu Diario de Fuentes con perspectivas ricas y respetuosas.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-1-3-a",
+              "stepTitle": "Paso 1 · Filtro ético",
+              "question": "¿Puede un reportaje escolar publicar rumores o notas privadas de compañeros?",
+              "clue": "Recuerda la Pausa Emocional: ética informativa y respeto por todas las personas.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No, jamás: el periodismo ético investiga asuntos de interés común sin dañar ni exponer la intimidad de nadie.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La ética siempre va por delante del morbo."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, mientras atraiga muchos clics.",
+                  "isRightDirection": false,
+                  "feedback": "Buscar clics a costa de dañar a compañeros rompe la ética periodística."
+                }
+              ]
+            },
+            {
+              "id": "soc8-1-3-b",
+              "stepTitle": "Paso 2 · Filtro de profundidad y fuentes",
+              "question": "Entre copiar un cartel de menú o investigar ruido y desperdicio en el comedor con 3 fuentes, ¿cuál permite un reportaje real?",
+              "clue": "Comprueba cuál ofrece datos medibles y voces distintas que contrastar.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Investigar el ruido y el desperdicio del comedor combinando datos, cocina/monitoras y alumnado.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahí hay investigación auténtica y servicio a la comunidad."
+                },
+                {
+                  "id": "s4",
+                  "text": "Copiar el cartel del menú de mañana.",
+                  "isRightDirection": false,
+                  "feedback": "Eso se resuelve en una línea y no requiere contrastar tres puntos de vista."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-1-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Tema investigable",
+            "prompt": "¿Cuál de estos temas SÍ permite un buen reportaje de investigación escolar con 3 fuentes?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "La ecología del patio: medir residuos, entrevistar a conserjería y alumnado y consultar la guía verde municipal.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Adivinar qué asignatura le gusta más al director sin preguntarle.",
+                "isCorrect": false,
+                "wrongHintBrief": "Adivinar sin fuentes ni datos no es investigar."
+              },
+              {
+                "id": "r3",
+                "text": "Copiar la lista de festivos del calendario escolar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso es un dato único que no necesita contraste de perspectivas."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Un tema de comunidad con datos y tres voces reales es oro puro para un reportaje.",
+            "socraticMiniHint": "Comprueba tres cosas: ¿es de interés común?, ¿es ético?, ¿tiene al menos tres fuentes distintas?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st8-2",
+      "order": 2,
+      "title": "Rastreadores de fuentes y precisión léxica",
+      "subtitle": "Diario de Fuentes (mínimo 3 fuentes fiables) y uso de diccionarios técnicos",
+      "phase": "Fase 2 · Explorar",
+      "sessionsRef": "Sesión 2",
+      "icon": "Search",
+      "accentColor": "teal",
+      "criterionIds": [
+        "6.1-fue",
+        "9.1-lex"
+      ],
+      "oaIds": [
+        "OA2",
+        "OA3"
+      ],
+      "saberBasicoSummary": "Criterios de fiabilidad (autoría, fecha, variedad ≥ 3 fuentes) y precisión terminológica mediante diccionarios técnicos.",
+      "introStory": "Con el tema decidido, salimos a rastrear pruebas. Pero cuidado: internet y los pasillos están llenos de rumores sin autor ni fecha. En esta estación aprenderás a llenar un Diario de Fuentes con al menos tres fuentes fiables y a usar diccionarios técnicos para hablar del tema con exactitud.",
+      "helperPoster": {
+        "title": "Cartel de Fuentes Fiables y Precisión Léxica",
+        "subtitle": "Regla de oro del Diario de Fuentes (Sesión 2)",
+        "items": [
+          {
+            "label": "Mínimo 3 fuentes",
+            "detail": "Una sola fuente cuenta una versión incompleta; contrasta al menos tres miradas distintas."
+          },
+          {
+            "label": "Autoría y fecha",
+            "detail": "Anota siempre quién firma o habla, qué cargo o entidad respalda el dato y en qué fecha se publicó."
+          },
+          {
+            "label": "Evita bulos anónimos",
+            "detail": "Desconfía de capturas virales sin autor, sin fecha o con titulares alarmistas sin pruebas."
+          },
+          {
+            "label": "Diccionario técnico",
+            "detail": "Sustituye palabras comodín («cosa», «algo») por términos precisos (biodiversidad, decibelios, compostaje, desperdicio alimentario)."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa de redacción · Tu Diario de Fuentes",
+        "prompt": "¿Por qué anotar la autoría y la fecha de cada fuente protege tu credibilidad como periodista?"
+      },
+      "challenges": [
+        {
+          "id": "ch8-2-1",
+          "conceptTag": "fiabilidad-fuentes",
+          "conceptLabel": "Evaluar la fiabilidad de una fuente (autoría y fecha)",
+          "type": "case-analysis",
+          "typeLabel": "Filtro de fiabilidad",
+          "criterionId": "6.1-fue",
+          "oaId": "OA2",
+          "saberBasico": "B · Criterios de fiabilidad de fuentes: autoría, fecha y respaldo verificable",
+          "prompt": "Estás investigando sobre el ruido y el desperdicio en el comedor escolar. ¿Cuál de estas fuentes es la MÁS fiable para registrar en tu Diario de Fuentes?",
+          "contextCard": {
+            "badge": "Diario de Fuentes · Sesión 2",
+            "title": "Cuatro resultados encontrados por el equipo",
+            "body": "El equipo debe decidir qué fuente ofrece garantías reales de veracidad y trazabilidad.",
+            "highlight": "Comprueba siempre tres datos: ¿quién lo dice?, ¿cuándo?, ¿en qué pruebas se apoya?"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Un vídeo viral anónimo en redes sociales sin fecha que afirma: «En todos los colegios tiran el 90 % de la comida, ¡compártelo!».",
+              "isCorrect": false,
+              "wrongHintBrief": "No tiene autor identificable, ni fecha, ni método de medición; presenta señales claras de bulo."
+            },
+            {
+              "id": "o2",
+              "text": "El informe de pesaje semanal de sobras firmado por la responsable de cocina del centro (abril 2026), contrastado con la guía de nutrición escolar del Ministerio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Un comentario suelto en un foro antiguo de 2013 firmado por «Usuario123» hablando de otro país.",
+              "isCorrect": false,
+              "wrongHintBrief": "Es anónimo, antiguo y no corresponde a la realidad actual de tu centro."
+            },
+            {
+              "id": "o4",
+              "text": "Una cadena reenviada por mensajería que dice «me lo contó el primo de un amigo».",
+              "isCorrect": false,
+              "wrongHintBrief": "Un rumor sin fuente primaria no puede comprobarse ni citarse en un reportaje."
+            }
+          ],
+          "positiveFeedback": "¡Gran criterio! Autoría identificable, fecha actual, datos directos medidos y respaldo institucional oficial hacen que una fuente sea verdaderamente fiable.",
+          "missionConnection": "Anotar autoría y fecha en tu Diario de Fuentes garantiza que cualquiera pueda comprobar tus datos.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-2-1-a",
+              "stepTitle": "Paso 1 · Busca autor y fecha",
+              "question": "¿Cuál de las opciones identifica claramente quién respalda el dato y en qué fecha se recogió?",
+              "clue": "Descarta cuentas anónimas, «Usuario123» y cadenas de «el primo de un amigo».",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "El informe firmado por la responsable de cocina en abril de 2026 junto con la guía oficial.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Saber quién firma y cuándo se midió permite verificar el dato."
+                },
+                {
+                  "id": "s2",
+                  "text": "El vídeo viral anónimo sin fecha.",
+                  "isRightDirection": false,
+                  "feedback": "Sin autor ni fecha ni pruebas, cualquiera podría haber inventado esa cifra."
+                }
+              ]
+            },
+            {
+              "id": "soc8-2-1-b",
+              "stepTitle": "Paso 2 · Comprueba la pertinencia",
+              "question": "¿Por qué no nos sirve un foro anónimo de 2013 de otro país para un reportaje sobre nuestro colegio?",
+              "clue": "Piensa en la actualidad y en el lugar del estudio.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque está desactualizado, no es verificable y no refleja la realidad de nuestro centro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Correcto! Una fuente fiable es trazable, actual y pertinente para el tema."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque en 2013 no existían los comedores escolares.",
+                  "isRightDirection": false,
+                  "feedback": "El problema no es que no existieran, sino que es anónimo, antiguo y ajeno a tu centro."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-2-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Checklist de fiabilidad",
+            "prompt": "¿Qué tres datos básicos debes anotar siempre al registrar una fuente en tu Diario de Fuentes?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "El color de fondo de la web, el número de «me gusta» y cuántos emojis tenía.",
+                "isCorrect": false,
+                "wrongHintBrief": "La popularidad o el diseño no prueban que un dato sea verdadero."
+              },
+              {
+                "id": "r2",
+                "text": "Autoría o institución responsable, fecha de publicación/recogida e información o dato concreto aportado.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r3",
+                "text": "Solo la primera palabra del titular para ahorrar tiempo.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin autoría, fecha ni contenido claro luego no podrás citar ni verificar la fuente."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Autoría, fecha y dato clave son el DNI de cualquier fuente fiable.",
+            "socraticMiniHint": "Piensa: si un lector pregunta «¿de dónde sacaste eso?», ¿qué datos necesitas mostrarle?"
+          }
+        },
+        {
+          "id": "ch8-2-2",
+          "conceptTag": "regla-tres-fuentes",
+          "conceptLabel": "Evitar el sesgo de una sola fuente (mínimo 3 perspectivas)",
+          "type": "decision",
+          "typeLabel": "Diseño del Diario de Fuentes",
+          "criterionId": "6.1-fue",
+          "oaId": "OA2",
+          "saberBasico": "B · Contraste de al menos tres fuentes fiables y diversas",
+          "prompt": "Un equipo investiga la ecología del patio y ya tiene una entrevista muy buena con un compañero de 5.º. ¿Por qué la jefa de redacción les pide seguir buscando antes de redactar?",
+          "contextCard": {
+            "badge": "Alerta de Sesión 2 · Riesgo de una sola fuente",
+            "title": "El error más frecuente en investigación",
+            "body": "El equipo propone: «Como el testimonio de nuestro compañero es muy largo y claro, ya tenemos suficiente para escribir el reportaje completo».",
+            "highlight": "Recuerda la regla del reto: al menos tres fuentes fiables desde distintos puntos de vista."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Porque una sola fuente muestra únicamente un punto de vista; hacen falta al menos tres fuentes diversas (p. ej., datos de residuos, conserjería/profesorado y alumnado o guía ambiental) para ofrecer la versión completa.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Porque los compañeros de 5.º no tienen derecho a ser entrevistados en un reportaje escolar.",
+              "isCorrect": false,
+              "wrongHintBrief": "La voz del alumnado es valiosísima, pero no debe ser la única."
+            },
+            {
+              "id": "o3",
+              "text": "Porque basta con entrevistar tres veces al mismo amigo cambiando las preguntas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Entrevistar tres veces a la misma persona sigue siendo una sola fuente y una sola perspectiva."
+            },
+            {
+              "id": "o4",
+              "text": "Porque en un reportaje está prohibido incluir entrevistas personales.",
+              "isCorrect": false,
+              "wrongHintBrief": "Al contrario: las entrevistas contrastadas con datos y documentos enriquecen enormemente el reportaje."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! Contrastar al menos tres fuentes diferentes evita contar una historia coja y multiplica la credibilidad de tu investigación.",
+          "missionConnection": "Esta regla corrige el principal indicador de alerta de la guía docente: caer en el error de «una sola fuente».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-2-2-a",
+              "stepTitle": "Paso 1 · ¿Basta una sola mirada?",
+              "question": "Si solo escuchas a una persona sobre el patio, ¿ves lo que vive conserjería o lo que dicen los datos reales de residuos?",
+              "clue": "Piensa en cuántas caras tiene un mismo problema escolar.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No, solo conocerías una parte parcial del problema.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Para ver el cuadro entero hay que sumar varias miradas."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, una sola persona siempre conoce todos los datos y opiniones del colegio.",
+                  "isRightDirection": false,
+                  "feedback": "Cada colectivo observa una parte diferente de la realidad."
+                }
+              ]
+            },
+            {
+              "id": "soc8-2-2-b",
+              "stepTitle": "Paso 2 · Diversidad real de fuentes",
+              "question": "¿Cuál de estos tríos representa tres fuentes verdaderamente distintas y complementarias?",
+              "clue": "Combina voces diferentes con datos o documentos verificables.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "1) Recuento de residuos del patio, 2) entrevista a conserjería y alumnado, 3) guía municipal de patios sostenibles.",
+                  "isRightDirection": true,
+                  "feedback": "¡Sobresaliente! Aíslas datos medibles, voces protagonistas y referencia experta."
+                },
+                {
+                  "id": "s4",
+                  "text": "Tres entrevistas seguidas al mismo compañero de pupitre.",
+                  "isRightDirection": false,
+                  "feedback": "Aunque sean tres charlas, la fuente y la mirada siguen siendo una sola."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-2-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Completar las tres fuentes",
+            "prompt": "Para un reportaje sobre «Pantallas y descanso en 5.º» ya tienes 1) una encuesta anónima de hábitos en clase y 2) la guía de la Asociación Española de Pediatría. ¿Qué tercera fuente aportaría un punto de vista complementario?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Volver a copiar los mismos resultados de la encuesta con otro color.",
+                "isCorrect": false,
+                "wrongHintBrief": "Cambiar el color no añade una fuente nueva."
+              },
+              {
+                "id": "r2",
+                "text": "Entrevistar a familias y profesorado tutor sobre cómo perciben el descanso y la atención tras usar pantallas.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r3",
+                "text": "Inventar las declaraciones de un científico famoso.",
+                "isCorrect": false,
+                "wrongHintBrief": "Inventar declaraciones es falta grave contra la ética periodística."
+              }
+            ],
+            "positiveFeedback": "¡Genial! Datos propios + fuente experta + testimonios de la comunidad forman un triángulo informativo impecable.",
+            "socraticMiniHint": "Busca siempre una mirada que todavía no esté representada en tus otras dos fuentes."
+          }
+        },
+        {
+          "id": "ch8-2-3",
+          "conceptTag": "diccionario-tecnico-precision",
+          "conceptLabel": "Precisión léxica con diccionarios técnicos",
+          "type": "editing-lab",
+          "typeLabel": "Laboratorio léxico",
+          "criterionId": "9.1-lex",
+          "oaId": "OA3",
+          "saberBasico": "D · Diccionarios técnicos para la precisión léxica del tema",
+          "prompt": "En el borrador sobre el comedor y el patio aparecen demasiadas palabras comodín («cosas», «ruidazo», «bichos y plantas»). Tras consultar el diccionario técnico, ¿qué versión expresa el dato con mayor precisión léxica?",
+          "contextCard": {
+            "badge": "Diccionario técnico · OA3",
+            "title": "Frase original poco precisa",
+            "body": "«En el comedor hay mucho ruidazo que molesta y en el patio se tiran cosas de plástico que dañan las plantas y bichos del huerto.»",
+            "highlight": "Sustituye los términos vagos por vocabulario específico riguroso y comprensible."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«En el comedor se registran altos niveles de contaminación acústica (decibelios) y en el patio la acumulación de residuos plásticos amenaza la biodiversidad del huerto escolar.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«En el comedor pasan unas cosas muy fuertes y en el patio hay cacharros que ponen feas las hierbas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Cosas» y «cacharros» siguen siendo palabras comodín muy imprecisas."
+            },
+            {
+              "id": "o3",
+              "text": "«En el comedor hay mega-sonido loco y en el patio basura random que fastidia todo el rollo verde.»",
+              "isCorrect": false,
+              "wrongHintBrief": "El registro coloquial de redes resta rigor a un reportaje de investigación."
+            },
+            {
+              "id": "o4",
+              "text": "«En el comedor se oye algo y en el patio se ve algo más por el suelo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Algo» elimina por completo la información concreta del hallazgo."
+            }
+          ],
+          "positiveFeedback": "¡Brillante! «Contaminación acústica (decibelios)», «residuos plásticos» y «biodiversidad» elevan la precisión sin perder claridad para el lector.",
+          "missionConnection": "Anotar un mini-glosario técnico en tu Diario de Fuentes hará que tu reportaje suene a auténtica redacción periodística.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-2-3-a",
+              "stepTitle": "Paso 1 · Detecta las palabras comodín",
+              "question": "¿Qué problema tienen palabras como «cosas», «cacharros» o «algo» en un reportaje de investigación?",
+              "clue": "Piensa si el lector sabe exactamente qué tipo de objeto o fenómeno se ha medido.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Son demasiado vagas y no precisan el fenómeno que hemos investigado.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El diccionario técnico sirve para llamar a cada realidad por su nombre exacto."
+                },
+                {
+                  "id": "s2",
+                  "text": "Son demasiado científicas y nadie las entiende.",
+                  "isRightDirection": false,
+                  "feedback": "Al revés: son palabras tan genéricas que apenas aportan información concreta."
+                }
+              ]
+            },
+            {
+              "id": "soc8-2-3-b",
+              "stepTitle": "Paso 2 · Elige el término técnico exacto",
+              "question": "¿Cómo nombra un diccionario técnico al conjunto de plantas, insectos y seres vivos que conviven en el huerto del patio?",
+              "clue": "Es una palabra compuesta por «bio-» (vida) + «diversidad».",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Biodiversidad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Un solo término preciso sustituye expresiones vagas como «plantas y bichos»."
+                },
+                {
+                  "id": "s4",
+                  "text": "Rollo verde.",
+                  "isRightDirection": false,
+                  "feedback": "Eso es lenguaje coloquial, no un término de diccionario técnico."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-2-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Sustitución léxica",
+            "prompt": "¿Qué término técnico encontrado en el diccionario sustituye mejor a «la comida buena que acaba en la basura sin comerse»?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Desperdicio alimentario.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Cosas de sobra.",
+                "isCorrect": false,
+                "wrongHintBrief": "«Cosas» es una palabra comodín poco rigurosa."
+              },
+              {
+                "id": "r3",
+                "text": "Lío del plato.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una expresión coloquial, no léxico técnico periodístico."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Desperdicio alimentario» es el término exacto usado en informes escolares y medioambientales.",
+            "socraticMiniHint": "Busca el término que aparecería en una enciclopedia o informe oficial sobre nutrición."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st8-3",
+      "order": 3,
+      "title": "La mesa de contraste (V de Gowin)",
+      "subtitle": "Testimonios contradictorios: separar hechos comprobables de opiniones valorativas y detectar sesgos",
+      "phase": "Fase 2 · Explorar",
+      "sessionsRef": "Sesión 3",
+      "icon": "Scale",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "6.1-fue"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Clasificación rigurosa de hechos verificables y opiniones personales por fuente usando la plantilla «V de Gowin» y detección de sesgos.",
+      "introStory": "¡Choque de testimonios en la mesa de contraste! Dos personas del colegio acaban de declarar cosas opuestas sobre el mismo recreo. En la Sesión 3 despliegas la plantilla «V de Gowin» para no caer jamás en la trampa de presentar una opinión como si fuera un hecho comprobado.",
+      "helperPoster": {
+        "title": "Plantilla «V de Gowin» · Hecho vs. Opinión",
+        "subtitle": "Cómo separar lo comprobable de lo valorativo en cada fuente",
+        "items": [
+          {
+            "label": "Hecho (comprobable)",
+            "detail": "Se puede medir, contar o verificar objetivamente (cifras, fechas, normas escritas, registros)."
+          },
+          {
+            "label": "Opinión (valorativa)",
+            "detail": "Expresa un juicio, gusto o creencia personal («creo que», «es injusto», «siempre», «horrible»)."
+          },
+          {
+            "label": "Sesgo informativo",
+            "detail": "Cuando una fuente solo selecciona los datos que le convienen o generaliza sin pruebas («todos», «nunca»)."
+          },
+          {
+            "label": "Contraste ético",
+            "detail": "Presentar los hechos verificados junto a las distintas opiniones atribuidas claramente a quien las expresa."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa de redacción · Mirada crítica",
+        "prompt": "¿Alguna vez escuchaste una opinión dicha con tanta seguridad que parecía un hecho? ¿Cómo la detectarías hoy?"
+      },
+      "challenges": [
+        {
+          "id": "ch8-3-1",
+          "conceptTag": "hecho-vs-opinion",
+          "conceptLabel": "Clasificar hechos comprobables y opiniones valorativas",
+          "type": "classification",
+          "typeLabel": "V de Gowin · Clasificación",
+          "criterionId": "6.1-fue",
+          "oaId": "OA2",
+          "saberBasico": "B · Contraste de fuentes: separar lo comprobable (hecho) de lo valorativo (opinión)",
+          "prompt": "En tu Ficha 3 («V de Gowin») tienes cuatro enunciados recogidos en el comedor escolar. ¿Cuál es el ÚNICO hecho objetivamente comprobable?",
+          "contextCard": {
+            "badge": "Mesa de contraste · Ficha 3",
+            "title": "Testimonios sobre el turno de comida",
+            "body": "Prueba del verificador: un hecho puede comprobarse con reloj, báscula, acta o recuento; una opinión depende de la valoración personal.",
+            "highlight": "Cuidado con adjetivos valorativos («horrible», «aburrido», «injusto») o generalizaciones («nadie»)."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«El segundo turno de comedor dura 35 minutos y atiende a 84 estudiantes repartidos en 14 mesas.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«El comedor es insoportable porque a nadie le gusta comer ahí.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Insoportable» es un juicio de valor y «a nadie le gusta» es una generalización no comprobada."
+            },
+            {
+              "id": "o3",
+              "text": "«Las lentejas de los miércoles son el plato más aburrido del mundo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Que un plato parezca «aburrido» depende del gusto personal: es una opinión."
+            },
+            {
+              "id": "o4",
+              "text": "«Creo que las monitoras deberían dejarnos elegir música todos los días.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Creo que deberían...» expresa una propuesta u opinión personal, no un hecho verificado."
+            }
+          ],
+          "positiveFeedback": "¡Clavado! Duración (35 minutos), número de comensales (84) y mesas (14) son datos verificables por cualquier observador.",
+          "missionConnection": "Separar hechos de opiniones en la «V de Gowin» te permite redactar un reportaje equilibrado y honesto.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-3-1-a",
+              "stepTitle": "Paso 1 · Aplica la prueba del metro o reloj",
+              "question": "¿Cuál de las frases puedes comprobar hoy mismo mirando un reloj y contando mesas y alumnos?",
+              "clue": "Busca cifras concretas sin adjetivos de gusto personal.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "La de los 35 minutos, 84 estudiantes y 14 mesas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Dos personas distintas obtendrían exactamente la misma medición."
+                },
+                {
+                  "id": "s2",
+                  "text": "La de que las lentejas son el plato más aburrido del mundo.",
+                  "isRightDirection": false,
+                  "feedback": "A otra persona pueden encantarle las lentejas; no es verificable objetivamente."
+                }
+              ]
+            },
+            {
+              "id": "soc8-3-1-b",
+              "stepTitle": "Paso 2 · Detecta marcas de opinión",
+              "question": "¿Qué pista delata rápidamente una opinión en la frase «Creo que deberían dejarnos elegir música»?",
+              "clue": "Mira el verbo inicial («Creo») y la sugerencia («deberían»).",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "El verbo de opinión «creo» y la valoración sobre lo que «debería» hacerse.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Es una opinión legítima que puedes citar como testimonio, pero no presentarla como hecho."
+                },
+                {
+                  "id": "s4",
+                  "text": "La palabra «música».",
+                  "isRightDirection": false,
+                  "feedback": "El tema no hace que algo sea opinión, sino cómo se formula («creo que deberían»)."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-3-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · Hecho u opinión",
+            "prompt": "¿Cuál de estas dos frases sobre el patio escolar es un HECHO comprobable?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«El patio cuenta con 6 árboles adultos y 2 bancos en zona de sombra.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Nuestro patio es demasiado feo y aburrido para jugar bien.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Feo» y «aburrido» son valoraciones subjetivas."
+              },
+              {
+                "id": "r3",
+                "text": "«Estoy seguro de que nadie usa las papeleras nunca.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Estoy seguro» + «nadie nunca» es una percepción exagerada, no un recuento verificado."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Contar árboles y bancos es objetivo y comprobable.",
+            "socraticMiniHint": "Pregúntate: ¿dos periodistas distintos llegarían al mismo dato al comprobarlo?"
+          }
+        },
+        {
+          "id": "ch8-3-2",
+          "conceptTag": "testimonios-contradictorios",
+          "conceptLabel": "Contrastar testimonios que se contradicen",
+          "type": "case-analysis",
+          "typeLabel": "Cruce de versiones",
+          "criterionId": "6.1-fue",
+          "oaId": "OA2",
+          "saberBasico": "B · Contraste de testimonios contradictorios con datos verificados",
+          "prompt": "Al investigar la ecología del patio aparecen dos testimonios opuestos. ¿Qué debe hacer un periodista riguroso ante esta contradicción?",
+          "contextCard": {
+            "badge": "Caso de contraste · Ficha 3",
+            "title": "Dos versiones enfrentadas",
+            "body": "TESTIMONIO 1 (un alumno): «Aquí nunca vacían las papeleras amarillas, por eso el suelo está lleno de plásticos».\nTESTIMONIO 2 (conserjería): «Las papeleras se vacían todos los días a las 12:30, pero muchos alumnos tiran los envases desde lejos sin acercarse».",
+            "highlight": "No elijas un bando por simpatía: contrasta con una tercera fuente o comprobación directa."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Quedarse solo con la versión del alumno porque es compañero de clase y borrar la de conserjería.",
+              "isCorrect": false,
+              "wrongHintBrief": "Ocultar una fuente por afinidad personal introduce un sesgo grave y rompe la ética informativa."
+            },
+            {
+              "id": "o2",
+              "text": "Comprobar directamente el horario de vaciado y observar dos recreos (tercera fuente de datos), y recoger ambas voces atribuyéndolas con claridad en el reportaje.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Inventar un término medio falso sin comprobar nada para no enfadar a nadie.",
+              "isCorrect": false,
+              "wrongHintBrief": "El periodismo no inventa acuerdos artificiales: verifica hechos y explica las distintas perspectivas."
+            },
+            {
+              "id": "o4",
+              "text": "Abandonar el tema porque si dos personas opinan distinto ya no se puede hacer un reportaje.",
+              "isCorrect": false,
+              "wrongHintBrief": "Justamente las contradicciones son el motivo por el que existe el reportaje de investigación."
+            }
+          ],
+          "positiveFeedback": "¡Nivel 4 de contraste! Verificar con observación directa y dar voz fiel a las partes implicadas convierte una contradicción en periodismo de calidad.",
+          "missionConnection": "Esta actitud demuestra el nivel Avanzado de la rúbrica: contrastar con rigor y justificar cada fuente.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-3-2-a",
+              "stepTitle": "Paso 1 · ¿Cuál es la afirmación comprobable?",
+              "question": "En el choque entre «nunca vacían las papeleras» y «se vacían a las 12:30», ¿se puede verificar qué ocurre realmente?",
+              "clue": "Basta con observar y anotar durante dos días a las 12:30 y después del recreo.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Sí, comprobando directamente el vaciado y anotando el estado de las papeleras antes y después del recreo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El dato directo resuelve el hecho y nos ayuda a contextualizar las opiniones."
+                },
+                {
+                  "id": "s2",
+                  "text": "No, hay que decidir por votación quién nos cae mejor.",
+                  "isRightDirection": false,
+                  "feedback": "Los hechos no se deciden por simpatía, sino comprobándolos."
+                }
+              ]
+            },
+            {
+              "id": "soc8-3-2-b",
+              "stepTitle": "Paso 2 · Respeto a las voces",
+              "question": "Cuando redactes el reportaje, ¿debes ocultar una de las dos declaraciones o incluir ambas junto al dato observado?",
+              "clue": "Recuerda la Pausa Emocional: respeto a todas las voces y honestidad informativa.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Incluir ambas voces con fidelidad y acompañarlas de los hechos comprobados.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Así el lector entiende el panorama completo y confía en tu reportaje."
+                },
+                {
+                  "id": "s4",
+                  "text": "Borrar la voz que contradice lo que yo pensaba al principio.",
+                  "isRightDirection": false,
+                  "feedback": "Eso sería manipular la información para confirmar un prejuicio."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-3-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Ante dos versiones opuestas",
+            "prompt": "Si la Fuente A dice que en 5.º se leen pocos libros y la Fuente B dice que se leen muchos, ¿qué paso desbloquea la verdad?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Consultar una tercera fuente verificable: el registro real de préstamos de la biblioteca del centro.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Publicar solo la versión que suene más dramática.",
+                "isCorrect": false,
+                "wrongHintBrief": "El dramatismo sin datos es sensacionalismo."
+              },
+              {
+                "id": "r3",
+                "text": "Decir que ambas fuentes mienten sin comprobar los préstamos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Descalificar sin verificar tampoco es rigor periodístico."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Acudir al registro verificable aporta el hecho que ilumina las opiniones.",
+            "socraticMiniHint": "Cuando dos opiniones chocan, busca siempre un dato objetivo o una tercera fuente independiente."
+          }
+        },
+        {
+          "id": "ch8-3-3",
+          "conceptTag": "deteccion-sesgos",
+          "conceptLabel": "Detectar sesgos y titulares manipuladores",
+          "type": "editing-lab",
+          "typeLabel": "Detector de sesgos",
+          "criterionId": "6.1-fue",
+          "oaId": "OA2",
+          "saberBasico": "B · Detección de sesgos y redacción neutral y rigurosa",
+          "prompt": "Un borrador incluye este titular sesgado: «¡ESCÁNDALO TOTAL! Las pantallas destruyen por completo el cerebro de todos los niños de 5.º». ¿Qué reescritura elimina el sesgo y refleja un enfoque periodístico riguroso?",
+          "contextCard": {
+            "badge": "Ética informativa · Detector de sesgos",
+            "title": "Titular con sesgo alarmista",
+            "body": "Señales de alerta: mayúsculas gritadas, exageraciones («destruyen por completo»), generalización absoluta («todos») y ausencia de datos.",
+            "highlight": "Un buen reportaje informa con rigor, no asusta ni manipula."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Pantallas y descanso en 5.º: qué muestran nuestra encuesta escolar, las familias y las guías pediátricas».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«¡PROHIBID LAS TABLETS YA! Nadie duerme nunca por culpa de internet».",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue usando órdenes alarmistas y absolutos falsos («nadie», «nunca»)."
+            },
+            {
+              "id": "o3",
+              "text": "«Usar pantallas 10 horas seguidas es genial y no tiene ningún problema jamás».",
+              "isCorrect": false,
+              "wrongHintBrief": "Cae en el sesgo opuesto: exagera sin contraste con las recomendaciones de salud."
+            },
+            {
+              "id": "o4",
+              "text": "«No te vas a creer lo que descubrimos ayer en clase (haz clic aquí)».",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es un cebo de clics (clickbait) que oculta el tema real en lugar de informar."
+            }
+          ],
+          "positiveFeedback": "¡Titular de redacción profesional! Despierta interés, anuncia el tema con rigor y muestra desde el inicio el contraste de tres fuentes.",
+          "missionConnection": "Detectar y corregir sesgos te sitúa directamente en el nivel 4 (Avanzado) de la rúbrica de Contraste de fuentes.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-3-3-a",
+              "stepTitle": "Paso 1 · Identifica las palabras sesgadas",
+              "question": "¿Por qué «¡ESCÁNDALO TOTAL!» y «todos los niños» introducen un sesgo?",
+              "clue": "Comprueba si expresan hechos medidos o exageraciones emocionales.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Porque exageran para provocar miedo y generalizan a todos sin mostrar datos reales.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El periodismo ético sustituye el grito por la evidencia."
+                },
+                {
+                  "id": "s2",
+                  "text": "Porque llevan tildes y signos de exclamación.",
+                  "isRightDirection": false,
+                  "feedback": "El problema no son las tildes, sino exagerar y generalizar sin pruebas."
+                }
+              ]
+            },
+            {
+              "id": "soc8-3-3-b",
+              "stepTitle": "Paso 2 · Elige un titular informativo y equilibrado",
+              "question": "¿Cuál de los titulares invita a leer el contraste real de fuentes sin dictar una conclusión exagerada?",
+              "clue": "Busca el titular que nombra el tema y las tres miradas investigadas.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "«Pantallas y descanso en 5.º: qué muestran nuestra encuesta escolar, las familias y las guías pediátricas».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Riguroso, atractivo y 100 % honesto con el lector."
+                },
+                {
+                  "id": "s4",
+                  "text": "«No te vas a creer lo que descubrimos ayer (haz clic aquí)».",
+                  "isRightDirection": false,
+                  "feedback": "Eso oculta el tema para pescar clics, no informa con transparencia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-3-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · Señal de sesgo",
+            "prompt": "¿Cuál de estas frases muestra una señal clara de sesgo informativo?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Según el registro de marzo, 42 de los 60 alumnos encuestados prefieren patio con sombra.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Esa frase da la cifra exacta y cita la fuente sin exagerar."
+              },
+              {
+                "id": "r2",
+                "text": "«Todos los alumnos odian por completo el patio y es el peor del país entero.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r3",
+                "text": "«Mientras algunos grupos piden más pistas deportivas, otros solicitan zonas de lectura tranquila.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Esa frase recoge con equilibrio dos puntos de vista distintos."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Absolutos como «todos», «por completo» y «el peor del país» sin datos delatan un sesgo claro.",
+            "socraticMiniHint": "Desconfía siempre de palabras absolutas («todos», «nunca», «el peor») sin cifras ni fuentes detrás."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st8-4",
+      "order": 4,
+      "title": "Arquitectura de la coordinación",
+      "subtitle": "Unir ideas complejas con oraciones compuestas coordinadas: copulativas, adversativas y distributivas",
+      "phase": "Fase 3 · Explicar",
+      "sessionsRef": "Sesión 4",
+      "icon": "GitBranch",
+      "accentColor": "sky",
+      "criterionIds": [
+        "5.1-coo"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "Oraciones compuestas coordinadas copulativas (y/e/ni), adversativas (pero/sin embargo/sino) y distributivas (unos... otros / bien... bien / ya... ya).",
+      "introStory": "Un reportaje de investigación relaciona datos que se suman, versiones que se oponen y soluciones repartidas entre distintos grupos. Si escribimos frases cortadas o repetimos todo el rato «y... y... y...», el texto se atasca. En esta estación construyes la arquitectura sintáctica de tu reportaje con coordinadas variadas.",
+      "helperPoster": {
+        "title": "Cartel de Oraciones Coordinadas (Sesión 4)",
+        "subtitle": "Tres tipos de coordinación para dar fluidez a tu reportaje",
+        "items": [
+          {
+            "label": "Copulativas (suman)",
+            "detail": "Nexos: y, e (ante i-/hi-), ni. Ejemplo: «Medimos los residuos e entrevistamos a conserjería» → «Medimos residuos e indagamos causas»."
+          },
+          {
+            "label": "Adversativas (contrastan)",
+            "detail": "Nexos: pero, mas, sino, sin embargo. Ejemplo: «Las papeleras se vacían cada día, pero siguen apareciendo envases en el suelo»."
+          },
+          {
+            "label": "Distributivas (alternan)",
+            "detail": "Nexos: unos... otros, bien... bien, ya... ya. Ejemplo: «Unos alumnos prefieren pista deportiva, otros reclaman bancos con sombra»."
+          },
+          {
+            "label": "Evita el estilo telegráfico",
+            "detail": "No encadenes cinco frases cortadas ni abuses solo de «y»: elige el nexo que expresa la relación lógica exacta."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa de redacción · Tu estilo periodístico",
+        "prompt": "¿Por qué las coordinadas adversativas y distributivas son tan útiles justo cuando contrastas fuentes distintas?"
+      },
+      "challenges": [
+        {
+          "id": "ch8-4-1",
+          "conceptTag": "tipos-coordinadas",
+          "conceptLabel": "Identificar coordinadas copulativas, adversativas y distributivas",
+          "type": "classification",
+          "typeLabel": "Mapa de nexos",
+          "criterionId": "5.1-coo",
+          "oaId": "OA4",
+          "saberBasico": "D · Oraciones compuestas coordinadas (copulativas, adversativas, distributivas)",
+          "prompt": "Observa esta oración del reportaje sobre el patio: «Unos equipos proponen plantar moreras para crear sombra; otros sugieren instalar toldos textiles». ¿Qué tipo de oración coordinada es?",
+          "contextCard": {
+            "badge": "Cartel de coordinadas · Ficha 4",
+            "title": "Clasificación por relación lógica",
+            "body": "«Unos equipos proponen plantar moreras para crear sombra; otros sugieren instalar toldos textiles.»",
+            "highlight": "Fíjate en la pareja de enlaces que reparte acciones entre dos grupos: «Unos... otros...»."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Coordinada copulativa, porque solo suma dos acciones iguales con «y».",
+              "isCorrect": false,
+              "wrongHintBrief": "Las copulativas suman con y/e/ni; aquí se reparten dos propuestas distintas con «unos... otros»."
+            },
+            {
+              "id": "o2",
+              "text": "Coordinada distributiva, porque presenta alternativas o acciones repartidas mediante enlaces correlativos («unos... otros»).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Coordinada adversativa, porque niega por completo la primera propuesta con «pero».",
+              "isCorrect": false,
+              "wrongHintBrief": "No hay nexo adversativo (pero, sino, sin embargo), sino reparto de opciones («unos... otros»)."
+            },
+            {
+              "id": "o4",
+              "text": "Oración simple con un solo verbo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Tiene dos verbos en forma personal («proponen» y «sugieren»), así que es compuesta."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! «Unos... otros» forma una coordinada distributiva ideal para presentar con equilibrio distintas propuestas de la comunidad escolar.",
+          "missionConnection": "Usar coordinadas distributivas te permite reflejar varias opiniones sin sonar repetitivo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-4-1-a",
+              "stepTitle": "Paso 1 · Cuenta los verbos",
+              "question": "¿Cuántos verbos conjugados hay en «Unos equipos proponen...; otros sugieren...»?",
+              "clue": "Localiza las dos acciones: «proponen» y «sugieren».",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Dos verbos («proponen» y «sugieren»), por eso es una oración compuesta.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Dos proposiciones al mismo nivel unidas en una oración compuesta."
+                },
+                {
+                  "id": "s2",
+                  "text": "Solo un verbo.",
+                  "isRightDirection": false,
+                  "feedback": "Hay dos acciones: lo que proponen unos y lo que sugieren otros."
+                }
+              ]
+            },
+            {
+              "id": "soc8-4-1-b",
+              "stepTitle": "Paso 2 · Observa la función de «unos... otros»",
+              "question": "¿Qué relación crean los enlaces correlativos «unos... otros»?",
+              "clue": "Reparten o distribuyen dos acciones/propuestas en paralelo.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Distribución o alternancia (coordinada distributiva).",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! «Unos... otros», «bien... bien» y «ya... ya» marcan coordinadas distributivas."
+                },
+                {
+                  "id": "s4",
+                  "text": "Negación total (copulativa con «ni»).",
+                  "isRightDirection": false,
+                  "feedback": "Aquí no se niega nada: se distribuyen dos ideas distintas."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-4-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · Reconoce el tipo",
+            "prompt": "¿Qué tipo de oración coordinada es «El menú aporta verduras frescas, pero el ruido impide comer con calma»?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Coordinada adversativa, porque el nexo «pero» introduce un contraste u obstáculo.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Coordinada copulativa.",
+                "isCorrect": false,
+                "wrongHintBrief": "«Pero» no suma, sino que contrapone dos realidades."
+              },
+              {
+                "id": "r3",
+                "text": "Coordinada distributiva.",
+                "isCorrect": false,
+                "wrongHintBrief": "No reparte opciones con «unos... otros» o «bien... bien»; usa «pero» para contrastar."
+              }
+            ],
+            "positiveFeedback": "¡Genial! «Pero» y «sin embargo» son tus mejores aliados adversativos para contrastar hallazgos.",
+            "socraticMiniHint": "Pregúntate qué hace el nexo: ¿suma (copulativa), contrasta (adversativa) o reparte (distributiva)?"
+          }
+        },
+        {
+          "id": "ch8-4-2",
+          "conceptTag": "superar-estilo-cortado",
+          "conceptLabel": "Transformar frases cortadas o solo con «y» en coordinadas fluidas",
+          "type": "editing-lab",
+          "typeLabel": "Taller de fluidez sintáctica",
+          "criterionId": "5.1-coo",
+          "oaId": "OA4",
+          "saberBasico": "D · Sustituir frases telegráficas o repetición de «y» por coordinadas variadas",
+          "prompt": "Este borrador peca del riesgo de la Sesión 4 (frases cortadas y abuso de «y»). ¿Qué reescritura logra mayor fluidez usando coordinadas variadas y precisas?",
+          "contextCard": {
+            "badge": "Ficha 4 · Corrección de estilo",
+            "title": "Borrador telegráfico con repetición de «y»",
+            "body": "«La cocina sirve fruta cada día. Y muchos niños no la prueban. Y unos piden macedonia troceada. Y otros prefieren llevársela al recreo.»",
+            "highlight": "Detecta dónde hay contraste (adversativa) y dónde hay reparto de preferencias (distributiva)."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«La cocina sirve fruta cada día, pero muchos alumnos no la prueban; unos piden macedonia troceada, otros prefieren llevársela al recreo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«La cocina sirve fruta cada día y muchos alumnos no la prueban y unos piden macedonia y otros prefieren recreo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue repitiendo «y» tres veces seguidas sin marcar ni el contraste ni la distribución."
+            },
+            {
+              "id": "o3",
+              "text": "«Fruta diaria. Nadie prueba. Macedonia. Recreo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso recorta todavía más el texto y elimina los verbos y nexos."
+            },
+            {
+              "id": "o4",
+              "text": "«La cocina sirve fruta cada día, ni muchos alumnos no la prueban, sino recreo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Los nexos «ni» y «sino» están mal empleados y rompen el sentido de la oración."
+            }
+          ],
+          "positiveFeedback": "¡Qué cambio de calidad! En una sola oración fluida combinas una adversativa («pero») y una distributiva («unos..., otros...») sin repetir ni un «y».",
+          "missionConnection": "Esta destreza te asegura pasar del nivel 2 al nivel 4 en la dimensión «Coordinación y puntuación de citas».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-4-2-a",
+              "stepTitle": "Paso 1 · Relación entre las dos primeras ideas",
+              "question": "Entre «La cocina sirve fruta cada día» y «muchos alumnos no la prueban», ¿hay suma simple o contraste?",
+              "clue": "Ocurre algo inesperado respecto a lo primero.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Contraste: encaja un nexo adversativo como «pero» o «sin embargo».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! «Pero» marca ese contraste con naturalidad."
+                },
+                {
+                  "id": "s2",
+                  "text": "Una suma sin contraste.",
+                  "isRightDirection": false,
+                  "feedback": "Que sirvan fruta y no la prueben choca; por eso necesita un nexo adversativo."
+                }
+              ]
+            },
+            {
+              "id": "soc8-4-2-b",
+              "stepTitle": "Paso 2 · Relación entre las dos últimas ideas",
+              "question": "Entre «unos piden macedonia troceada» y «otros prefieren llevársela al recreo», ¿necesitamos «y» delante de cada frase?",
+              "clue": "«Unos... otros...» ya funciona como enlace distributivo.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "No: «unos..., otros...» enlaza las dos propuestas directamente como coordinada distributiva.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Quitas los «y» sobrantes y el texto respira mucho mejor."
+                },
+                {
+                  "id": "s4",
+                  "text": "Sí, siempre hay que poner «y» al principio de cada línea.",
+                  "isRightDirection": false,
+                  "feedback": "Repetir «y» sin parar vuelve el texto infantil y pesado."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-4-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Elegir el nexo exacto",
+            "prompt": "Completa con el nexo coordinado más preciso: «El patio no tiene fuentes en la zona sur ___ dispone de suficientes bancos con sombra».",
+            "options": [
+              {
+                "id": "r1",
+                "text": "ni (coordinada copulativa negativa)",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "pero (adversativa)",
+                "isCorrect": false,
+                "wrongHintBrief": "No se oponen: se suman dos carencias negativas («no tiene... ni dispone...»)."
+              },
+              {
+                "id": "r3",
+                "text": "bien (distributiva)",
+                "isCorrect": false,
+                "wrongHintBrief": "«Bien... bien» necesita pareja y expresa alternancia, no suma negativa."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Ni» suma elementos negativos con total precisión sintáctica.",
+            "socraticMiniHint": "Cuando la primera parte lleva «no» y la segunda suma otra falta, el nexo copulativo es «ni»."
+          }
+        },
+        {
+          "id": "ch8-4-3",
+          "conceptTag": "uso-e-sino-bien",
+          "conceptLabel": "Cuidar la forma correcta de nexos («e», «sino», «bien... bien»)",
+          "type": "editing-lab",
+          "typeLabel": "Precisión gramatical",
+          "criterionId": "5.1-coo",
+          "oaId": "OA4",
+          "saberBasico": "D · Uso correcto de «e» ante i-/hi- y «sino» para corregir una negación",
+          "prompt": "Al revisar el borrador en parejas detectáis dos pequeños fallos en los nexos coordinados. ¿Cuál de estas oraciones está escrita SIN ningún error gramatical?",
+          "contextCard": {
+            "badge": "Mesa de gramática · Sesión 4",
+            "title": "Dos detalles de editor experto",
+            "body": "1) La conjunción «y» cambia a «e» ante palabras que empiezan por sonido /i/ (i-, hi-).\n2) «Sino» (junto) corrige una negación anterior («no es A, sino B»).",
+            "highlight": "Revisa bien cada nexo antes de dar el visto bueno."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«El equipo entrevistó a familias y investigó los datos, pero el problema no es la falta de papeleras si no el hábito diario.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Hay dos fallos: «y investigó» debe ser «e investigó», y «si no» (condicional) debe ser «sino» (junto)."
+            },
+            {
+              "id": "o2",
+              "text": "«El equipo entrevistó a familias e investigó los datos; el problema no es la falta de papeleras, sino el hábito diario.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "«El equipo entrevistó a familias e estudió los datos, sino el problema no es la falta de papeleras.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Delante de «estudió» va «y» (no «e»), y «sino» solo va después de la negación."
+            },
+            {
+              "id": "o4",
+              "text": "«El equipo entrevistó a familias ni investigó los datos y no es la falta de papeleras pero el hábito diario.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Ni» necesita una negación previa y «no es A, sino B» requiere «sino», no «pero»."
+            }
+          ],
+          "positiveFeedback": "¡Ojo clínico de editor! «E investigó» evita la cacofonía y «no es..., sino...» construye la adversativa excluyente con total corrección.",
+          "missionConnection": "Estos detalles pulen la prosa de tu reportaje y brillan en la Mesa de redacción (Sesión 7).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-4-3-a",
+              "stepTitle": "Paso 1 · Regla de «y» → «e»",
+              "question": "¿Cómo enlazamos «entrevistó a familias» + «investigó los datos»?",
+              "clue": "«Investigó» empieza por el sonido /i/.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Con «e»: «entrevistó a familias e investigó los datos».",
+                  "isRightDirection": true,
+                  "feedback": "¡Correcto! Cambiamos «y» por «e» delante de i- o hi- (salvo diptongo hie-)."
+                },
+                {
+                  "id": "s2",
+                  "text": "Con «y»: «familias y investigó».",
+                  "isRightDirection": false,
+                  "feedback": "Pronúncialo en voz alta: las dos íes chocan; por eso el español usa «e»."
+                }
+              ]
+            },
+            {
+              "id": "soc8-4-3-b",
+              "stepTitle": "Paso 2 · «Sino» junto frente a «si no» separado",
+              "question": "En «no es la falta de papeleras, ___ el hábito diario», ¿se escribe «sino» junto o «si no» separado?",
+              "clue": "Aquí no hay ninguna condición («si no llueve»); se corrige una negación anterior.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "«Sino» junto, porque es una conjunción adversativa que contrapone B a una negación A.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! «No es A, sino B» siempre va junto."
+                },
+                {
+                  "id": "s4",
+                  "text": "«Si no» separado.",
+                  "isRightDirection": false,
+                  "feedback": "«Si no» separado solo se usa en condiciones (p. ej. «si no reciclas, se acumula basura»)."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-4-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · «y/e» y «sino»",
+            "prompt": "¿Qué frase aplica bien la coordinación?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Recogieron testimonios e hicieron gráficas; no buscaron culpables, sino soluciones.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Recogieron testimonios y hicieron gráficas; no buscaron culpables, si no soluciones.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Ante «hicieron» (sonido /i/) corresponde «e», y tras negación corresponde «sino» junto."
+              },
+              {
+                "id": "r3",
+                "text": "«Recogieron testimonios e buscaron gráficas; no buscaron culpables, pero soluciones.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Ante «buscaron» corresponde «y», y tras «no buscaron A» va «sino B»."
+              }
+            ],
+            "positiveFeedback": "¡Impecable! Dominas tanto el sonido «e» ante hi- como la adversativa con «sino».",
+            "socraticMiniHint": "Recuerda: «e» ante i-/hi- (e hicieron), y «sino» junto tras negación (no A, sino B)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st8-5",
+      "order": 5,
+      "title": "El arte de citar",
+      "subtitle": "Integrar y jerarquizar varias voces en el reportaje usando los dos puntos (:) y el punto y coma (;)",
+      "phase": "Fase 3 · Explicar",
+      "sessionsRef": "Sesión 5",
+      "icon": "Feather",
+      "accentColor": "rose",
+      "criterionIds": [
+        "9.1-cit"
+      ],
+      "oaIds": [
+        "OA5"
+      ],
+      "saberBasicoSummary": "Puntuación rigurosa de citas periodísticas: los dos puntos (:) abren la cita textual entre comillas; el punto y coma (;) separa y jerarquiza distintas voces.",
+      "introStory": "En un reportaje hablan al menos tres fuentes distintas. Si pegamos sus palabras sin signos de puntuación, el lector no sabe dónde acaba la voz del periodista y dónde empieza cada testigo. En esta estación dominas los dos puntos y el punto y coma para dar voz con elegancia y rigor.",
+      "helperPoster": {
+        "title": "Cartel de Puntuación de Citas (Sesión 5)",
+        "subtitle": "Dos signos imprescindibles para integrar varias voces",
+        "items": [
+          {
+            "label": "Dos puntos (:)",
+            "detail": "Anuncian y abren una cita textual tras el verbo de habla (explicó:, señaló:, afirmó:). La cita va entre comillas y empieza en mayúscula."
+          },
+          {
+            "label": "Punto y coma (;)",
+            "detail": "Separa voces distintas o declaraciones complejas dentro de un mismo párrafo, especialmente cuando ya hay comas o dos puntos."
+          },
+          {
+            "label": "Verbos de habla variados",
+            "detail": "Evita repetir «dijo» todo el rato: usa explicó, confirmó, advirtió, propuso, matizó, añadió."
+          },
+          {
+            "label": "Fidelidad ética",
+            "detail": "Lo que va entre comillas debe reproducir fielmente lo que dijo la fuente, sin distorsionar su sentido."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa de redacción · Dar voz con respeto",
+        "prompt": "¿Por qué poner bien los dos puntos, las comillas y el punto y coma también es una muestra de respeto hacia la persona entrevistada?"
+      },
+      "challenges": [
+        {
+          "id": "ch8-5-1",
+          "conceptTag": "dos-puntos-apertura-cita",
+          "conceptLabel": "Abrir una cita textual con dos puntos y comillas",
+          "type": "editing-lab",
+          "typeLabel": "Puntuación de citas",
+          "criterionId": "9.1-cit",
+          "oaId": "OA5",
+          "saberBasico": "D · Los dos puntos (:) para introducir citas textuales entre comillas",
+          "prompt": "Quieres incluir literalmente las palabras de la responsable de cocina en tu reportaje. ¿Qué opción puntúa correctamente la cita textual?",
+          "contextCard": {
+            "badge": "Ficha 5 · Dos puntos en citas",
+            "title": "Declaración recogida en entrevista",
+            "body": "Verbo de habla: La responsable de cocina explicó + palabras textuales: Cuando el alumnado prueba porciones pequeñas, el desperdicio baja a la mitad.",
+            "highlight": "Revisa tres marcas clave: dos puntos (:), comillas («...») y mayúscula al abrir la cita."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "La responsable de cocina explicó, cuando el alumnado prueba porciones pequeñas, el desperdicio baja a la mitad.",
+              "isCorrect": false,
+              "wrongHintBrief": "Faltan los dos puntos, las comillas y la mayúscula inicial de la cita; así parece un error de puntuación."
+            },
+            {
+              "id": "o2",
+              "text": "La responsable de cocina explicó: «Cuando el alumnado prueba porciones pequeñas, el desperdicio baja a la mitad».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "La responsable de cocina explicó que: «cuando el alumnado prueba porciones pequeñas el desperdicio baja a la mitad».",
+              "isCorrect": false,
+              "wrongHintBrief": "No se ponen dos puntos después de «que» antes de una cita textual directa."
+            },
+            {
+              "id": "o4",
+              "text": "La responsable de cocina explicó; «cuando el alumnado prueba porciones pequeñas, el desperdicio baja a la mitad».",
+              "isCorrect": false,
+              "wrongHintBrief": "El signo que abre la cita tras el verbo de habla son los dos puntos (:), no el punto y coma (;)."
+            }
+          ],
+          "positiveFeedback": "¡Puntuación impecable! Verbo de habla + dos puntos + comillas con mayúscula inicial: el lector reconoce al instante la voz literal de la fuente.",
+          "missionConnection": "Esta regla corrige el riesgo central de la Sesión 5: pegar citas sin dos puntos o mezcladas con «que:».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-5-1-a",
+              "stepTitle": "Paso 1 · ¿Qué signo abre la cita textual?",
+              "question": "Tras «La responsable de cocina explicó», ¿qué signo de puntuación anuncia sus palabras exactas?",
+              "clue": "Recuerda el lema del aula: «Los dos puntos abren la cita».",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Los dos puntos (:), seguidos de comillas y mayúscula.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Dos puntos + «Mayúscula...»."
+                },
+                {
+                  "id": "s2",
+                  "text": "Una coma o «que:».",
+                  "isRightDirection": false,
+                  "feedback": "La coma no basta para abrir una cita directa y «que:» es incorrecto delante de cita textual."
+                }
+              ]
+            },
+            {
+              "id": "soc8-5-1-b",
+              "stepTitle": "Paso 2 · ¿Mayúscula o minúscula tras dos puntos en cita?",
+              "question": "Cuando abres una cita literal tras dos puntos («explicó: «...»»), ¿cómo empieza la primera palabra de la cita?",
+              "clue": "Una cita textual completa inicia un enunciado independiente.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Con letra mayúscula («Cuando...»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Correcto! Siempre mayúscula al comenzar la cita textual tras dos puntos."
+                },
+                {
+                  "id": "s4",
+                  "text": "Siempre en minúscula.",
+                  "isRightDirection": false,
+                  "feedback": "Tras dos puntos que abren una cita textual, la norma ortográfica exige mayúscula inicial."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-5-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Abrir una cita",
+            "prompt": "¿Cuál de estas citas está correctamente puntuada?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "El conserje advirtió: «Si dejamos los envases junto a la valla, el viento los arrastra al huerto».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "El conserje advirtió que: «si dejamos los envases junto a la valla el viento los arrastra».",
+                "isCorrect": false,
+                "wrongHintBrief": "Sobra «que» antes de los dos puntos y falta la mayúscula inicial de la cita."
+              },
+              {
+                "id": "r3",
+                "text": "El conserje advirtió, «Si dejamos los envases junto a la valla, el viento los arrastra al huerto».",
+                "isCorrect": false,
+                "wrongHintBrief": "Antes de las comillas de cita directa van dos puntos (:), no coma."
+              }
+            ],
+            "positiveFeedback": "¡Clavado! Ya abres citas textuales como un redactor profesional.",
+            "socraticMiniHint": "Verifica la fórmula: Verbo de habla + : + «Mayúscula...»."
+          }
+        },
+        {
+          "id": "ch8-5-2",
+          "conceptTag": "punto-y-coma-jerarquizar-voces",
+          "conceptLabel": "Usar el punto y coma (;) para separar y jerarquizar voces",
+          "type": "editing-lab",
+          "typeLabel": "Jerarquía de voces",
+          "criterionId": "9.1-cit",
+          "oaId": "OA5",
+          "saberBasico": "D · El punto y coma (;) para separar varias voces y citas dentro del mismo párrafo",
+          "prompt": "Debes contrastar en un mismo párrafo tres voces sobre el uso de pantallas. ¿Dónde cumple mejor su función el punto y coma (;) para que no se confundan las fuentes?",
+          "contextCard": {
+            "badge": "Ficha 5 · Punto y coma entre voces",
+            "title": "Tres fuentes en un mismo párrafo",
+            "body": "Cuando cada voz ya lleva comas o dos puntos, separar las distintas fuentes solo con comas provoca confusión; el punto y coma (;) marca con claridad el cambio de voz.",
+            "highlight": "Regla visual: los dos puntos abren cada cita; el punto y coma separa una voz de la siguiente."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "La guía pediátrica recomienda: «Evita pantallas una hora antes de dormir»; por su parte, la delegada de familias explicó: «En casa acordamos dejar la tablet en el salón»; finalmente, el alumnado de 5.º propuso: «Queremos más juegos de mesa en el recreo».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "La guía pediátrica recomienda, evita pantallas una hora antes de dormir, la delegada de familias explicó, en casa dejamos la tablet en el salón, el alumnado propuso, queremos juegos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Al usar solo comas sin dos puntos, comillas ni punto y coma, todas las voces se mezclan en un bloque confuso."
+            },
+            {
+              "id": "o3",
+              "text": "La guía pediátrica; recomienda: «Evita pantallas»; la delegada; explicó: «En casa acordamos»; el alumnado; propuso: «Queremos juegos».",
+              "isCorrect": false,
+              "wrongHintBrief": "Nunca se pone punto y coma entre el sujeto y su verbo («La guía pediátrica; recomienda» es incorrecto)."
+            },
+            {
+              "id": "o4",
+              "text": "La guía pediátrica recomienda: «Evita pantallas una hora antes de dormir» por su parte la delegada explicó «En casa dejamos la tablet» finalmente el alumnado propuso «Queremos juegos».",
+              "isCorrect": false,
+              "wrongHintBrief": "Faltan signos de separación (punto y coma) y dos puntos en la segunda y tercera voz."
+            }
+          ],
+          "positiveFeedback": "¡Magistral! Los dos puntos abren cada testimonio literal y el punto y coma separa con elegancia las tres voces sin cortar el hilo del contraste.",
+          "missionConnection": "Esta estructura es perfecta para el bloque central de tu reportaje donde dialogan tus tres fuentes.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-5-2-a",
+              "stepTitle": "Paso 1 · ¿Dónde NO puede ir nunca el punto y coma?",
+              "question": "¿Se puede poner punto y coma entre el sujeto («La guía pediátrica») y su verbo («recomienda»)?",
+              "clue": "Piensa si el sujeto y el verbo van juntos o separados por una pausa fuerte.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Nunca: el punto y coma separa bloques o voces completas, jamás rompe sujeto y verbo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso descarta enseguida la opción con cortes artificiales."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, queda muy elegante después de cualquier sustantivo.",
+                  "isRightDirection": false,
+                  "feedback": "Separar sujeto y verbo con coma o punto y coma es un error grave de puntuación."
+                }
+              ]
+            },
+            {
+              "id": "soc8-5-2-b",
+              "stepTitle": "Paso 2 · ¿Qué hace el punto y coma entre dos citas?",
+              "question": "Cuando ya hemos usado dos puntos y comas dentro de cada testimonio, ¿por qué conviene cerrar cada voz con punto y coma antes de pasar a la siguiente?",
+              "clue": "Compara leer todo separado por comas frente a marcar una pausa intermedia clara.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque jerarquiza las pausas y señala claramente dónde termina una fuente y empieza la otra.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! El lector distingue las tres voces sin perderse."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque sustituye a las comillas.",
+                  "isRightDirection": false,
+                  "feedback": "Las comillas siguen siendo necesarias para delimitar las palabras literales."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-5-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Punto y coma entre voces",
+            "prompt": "¿Cuál de estas frases usa bien los dos puntos y el punto y coma para contrastar dos fuentes?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "La cocinera aseguró: «El menú se cocina a diario»; sin embargo, algunos alumnos señalaron: «Preferiríamos más tiempo para masticar despacio».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "La cocinera; aseguró «El menú se cocina a diario», sin embargo algunos alumnos; señalaron «Preferiríamos más tiempo».",
+                "isCorrect": false,
+                "wrongHintBrief": "El punto y coma está rompiendo sujeto y verbo y faltan los dos puntos antes de cada cita."
+              },
+              {
+                "id": "r3",
+                "text": "La cocinera aseguró «El menú se cocina a diario» sin embargo algunos alumnos señalaron «Preferiríamos más tiempo».",
+                "isCorrect": false,
+                "wrongHintBrief": "Faltan tanto los dos puntos de apertura como el punto y coma antes de «sin embargo»."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Antes de conectores como «sin embargo» o «por su parte» entre citas, el punto y coma funciona de maravilla.",
+            "socraticMiniHint": "Coloca «:» justo antes de «Cita» y «;» para separar una voz de la siguiente."
+          }
+        },
+        {
+          "id": "ch8-5-3",
+          "conceptTag": "fidelidad-etica-y-verbos-habla",
+          "conceptLabel": "Citar con fidelidad ética y verbos de habla precisos",
+          "type": "case-analysis",
+          "typeLabel": "Ética de la cita",
+          "criterionId": "9.1-cit",
+          "oaId": "OA5",
+          "saberBasico": "D · Integración fiel y respetuosa de citas con verbos de habla adecuados",
+          "prompt": "En la entrevista, la monitora del comedor dijo exactamente: «Los lunes hay más ruido al principio, pero cuando encendemos el semáforo acústico el grupo se regula muy bien». ¿Qué forma de citarla es fiel, ética y precisa?",
+          "contextCard": {
+            "badge": "Ética de las citas · Sesión 5",
+            "title": "No sacar una cita de contexto",
+            "body": "Cita completa original: «Los lunes hay más ruido al principio, pero cuando encendemos el semáforo acústico el grupo se regula muy bien».",
+            "highlight": "Recortar una frase para hacerla decir lo contrario es manipulación informativa."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "La monitora confesó furiosa: «Los lunes hay un ruido insoportable y nadie se regula».",
+              "isCorrect": false,
+              "wrongHintBrief": "Altera sus palabras literales, inventa que estaba «furiosa» y cambia el sentido real de lo que dijo."
+            },
+            {
+              "id": "o2",
+              "text": "La monitora matizó: «Los lunes hay más ruido al principio, pero cuando encendemos el semáforo acústico el grupo se regula muy bien».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "La monitora dijo: «Los lunes hay más ruido...» y ocultó el resto para demostrar que el comedor funciona mal.",
+              "isCorrect": false,
+              "wrongHintBrief": "Recortar justo el matiz positivo distorsiona el testimonio de la fuente."
+            },
+            {
+              "id": "o4",
+              "text": "Todo el mundo sabe que los lunes el comedor es un desastre, así que ni hace falta citar a la monitora.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sustituye un testimonio real por un rumor sin fuente."
+            }
+          ],
+          "positiveFeedback": "¡Riguroso y ético! El verbo «matizó» describe fielmente la intención de la monitora y las comillas respetan intacto su testimonio.",
+          "missionConnection": "Citar con fidelidad (sin recortar ni inventar tonos) es una seña de identidad del periodismo honesto que evalúa la SA8.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-5-3-a",
+              "stepTitle": "Paso 1 · Regla de las comillas",
+              "question": "¿Podemos cambiar palabras dentro de unas comillas («...») para que suene más dramático?",
+              "clue": "Las comillas prometen al lector que esas son exactamente las palabras de la persona entrevistada.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No: entre comillas solo van las palabras fieles de la fuente y respetando su contexto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Manipular lo que va entre comillas destruye la confianza en el reportaje."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, siempre que quede más llamativo.",
+                  "isRightDirection": false,
+                  "feedback": "Inventar o distorsionar citas es una falta grave contra la ética periodística."
+                }
+              ]
+            },
+            {
+              "id": "soc8-5-3-b",
+              "stepTitle": "Paso 2 · El verbo de habla también comunica",
+              "question": "Si la monitora explica un matiz equilibrado («hay más ruido, pero se regula bien»), ¿qué verbo de habla encaja mejor?",
+              "clue": "Compara «confesó furiosa» frente a «matizó».",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "«Matizó» (o «explicó»), porque es preciso y neutral.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Elegir verbos de habla precisos evita inventar emociones que no existieron."
+                },
+                {
+                  "id": "s4",
+                  "text": "«Confesó furiosa».",
+                  "isRightDirection": false,
+                  "feedback": "Ese verbo añade un juicio y un enfado que no aparecen en la entrevista."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-5-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Cita fiel",
+            "prompt": "Si vas a citar una frase larga pero solo necesitas una parte, ¿qué debes comprobar siempre antes de recortar con [...]?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Que el recorte mantenga intacto el sentido original de lo que quiso decir la fuente.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Que el recorte le dé la razón a tu opinión aunque la fuente dijera lo contrario.",
+                "isCorrect": false,
+                "wrongHintBrief": "Recortar para cambiar el sentido es manipular una cita."
+              },
+              {
+                "id": "r3",
+                "text": "Que desaparezcan los dos puntos y las comillas.",
+                "isCorrect": false,
+                "wrongHintBrief": "Las citas literales siempre mantienen dos puntos y comillas."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Citar con fidelidad protege la verdad y el respeto hacia quienes confían su voz a tu reportaje.",
+            "socraticMiniHint": "Pregúntate: si la persona entrevistada leyera mi cita, ¿reconocería fielmente lo que dijo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st8-6",
+      "order": 6,
+      "title": "Mesa de redacción, maquetación ética y Rueda de Investigadores",
+      "subtitle": "Edición entre pares con la lista de cotejo, banco libre de imágenes y presentación oral de conclusiones",
+      "phase": "Fases 4 y 5 · Elaborar y Evaluar",
+      "sessionsRef": "Sesiones 6-9",
+      "icon": "ClipboardCheck",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "5.1-mul",
+        "9.1-cit",
+        "5.1-coo"
+      ],
+      "oaIds": [
+        "OA6"
+      ],
+      "saberBasicoSummary": "Revisión con lista de cotejo del editor (citas y coordinación), maquetación multimodal ética con imágenes libres y exposición oral de conclusiones sin leer el texto entero.",
+      "introStory": "¡Última parada antes del Simulador del Reportaje Multimodal! En las sesiones 6 a 9 redactamos el borrador de largo aliento, pasamos por la Mesa de redacción con la lista de cotejo del editor, maquetamos con imágenes libres y presentamos nuestras conclusiones en la Rueda de Investigadores.",
+      "helperPoster": {
+        "title": "Lista de Cotejo del Editor y Rueda de Investigadores",
+        "subtitle": "Claves finales antes de publicar tu reportaje con QR",
+        "items": [
+          {
+            "label": "Edición con foco real",
+            "detail": "No revises solo tildes: prioriza contraste de 3 fuentes, coordinación variada y citas con «:» y «;» (devuelve 2 mejoras concretas)."
+          },
+          {
+            "label": "Banco de imágenes libres",
+            "detail": "Usa únicamente fotografías o gráficos con licencia libre (CC BY / CC0) o propios, citando siempre autoría y fuente."
+          },
+          {
+            "label": "Rueda de Investigadores",
+            "detail": "Presenta las conclusiones con un guion breve y mirando al público; no leas el reportaje entero palabra por palabra."
+          },
+          {
+            "label": "Cierre ético",
+            "detail": "Comparte el QR del reportaje en el panel de aula y responde preguntas con datos y criterio."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa de redacción · Listos para publicar",
+        "prompt": "¿Cuál fue el hallazgo de tu investigación que más podría sorprender o ayudar a la comunidad del colegio?"
+      },
+      "challenges": [
+        {
+          "id": "ch8-6-1",
+          "conceptTag": "lista-cotejo-editor",
+          "conceptLabel": "Coevaluación concreta en la Mesa de redacción",
+          "type": "case-analysis",
+          "typeLabel": "Mesa de redacción",
+          "criterionId": "5.1-mul",
+          "oaId": "OA6",
+          "saberBasico": "B · Edición cooperativa con lista de cotejo del editor (mejoras concretas en citas y coordinación)",
+          "prompt": "En la Sesión 7 (Mesa de redacción) revisas el borrador de un compañero con la lista de cotejo del editor. ¿Qué devolución ayuda realmente a mejorar el reportaje?",
+          "contextCard": {
+            "badge": "Sesión 7 · Lista de cotejo del editor",
+            "title": "Riesgo de la revisión entre pares",
+            "body": "La guía docente advierte dos riesgos: hacer comentarios vagos («está muy bien») o fijarse solo en faltas de ortografía olvidando las citas, las fuentes y la coordinación.",
+            "highlight": "Una buena devolución de editor ofrece al menos dos mejoras concretas, respetuosas y accionables."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Está genial, me encanta tu letra, no cambies nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una devolución vaga que no revisa ni fuentes, ni coordinación, ni puntuación de citas."
+            },
+            {
+              "id": "o2",
+              "text": "«Solo te he marcado tres tildes en rojo; lo demás no lo he leído porque ya era largo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Revisar solo ortografía sin comprobar citas, contraste ni coordinación incumple el foco de la Mesa de redacción."
+            },
+            {
+              "id": "o3",
+              "text": "«Tienes tres fuentes muy claras. Te propongo dos mejoras concretas: 1) abrir la cita de cocina con dos puntos y comillas en el párrafo 2; 2) cambiar el tercer “y” del párrafo 3 por “sin embargo” para marcar el contraste.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o4",
+              "text": "«Tu reportaje está fatal, bórralo entero y empieza de cero.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Una crítica destructiva sin orientaciones concretas bloquea el aprendizaje y falta al respeto."
+            }
+          ],
+          "positiveFeedback": "¡Excelente labor de editor/a! Reconoces un acierto y entregas dos mejoras precisas justo sobre puntuación de citas y coordinación.",
+          "missionConnection": "Una coevaluación concreta convierte el borrador de la Sesión 6 en un reportaje digno de publicar.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-6-1-a",
+              "stepTitle": "Paso 1 · ¿Cuál es el foco de la Sesión 7?",
+              "question": "Según la lista de cotejo del editor, ¿qué dos aspectos lingüísticos son prioritarios en esta revisión?",
+              "clue": "Recuerda las sesiones 4 y 5: arquitectura sintáctica y voces ajenas.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "La coordinación variada y la puntuación de las citas con dos puntos y punto y coma (además del contraste de fuentes).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahí está el corazón de la mejora del borrador."
+                },
+                {
+                  "id": "s2",
+                  "text": "Únicamente el color del bolígrafo y el tamaño de los márgenes.",
+                  "isRightDirection": false,
+                  "feedback": "Eso no mejora ni el rigor ni la sintaxis del reportaje."
+                }
+              ]
+            },
+            {
+              "id": "soc8-6-1-b",
+              "stepTitle": "Paso 2 · Devolución útil y respetuosa",
+              "question": "¿Por qué «cambia el tercer “y” del párrafo 3 por “sin embargo”» ayuda mucho más que «está regular»?",
+              "clue": "Piensa si el autor sabe exactamente qué tocar al recibir el consejo.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque indica el punto exacto y cómo mejorarlo con respeto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Dos mejoras concretas convierten la revisión en aprendizaje real."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque es más corto de decir.",
+                  "isRightDirection": false,
+                  "feedback": "De hecho es más específico y requiere leer con atención, por eso ayuda de verdad."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-6-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Revisión de editor",
+            "prompt": "Al revisar el borrador de tu pareja observas que incluyó solo 2 fuentes y pegó una cita sin dos puntos. ¿Qué le escribes en la lista de cotejo?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Buen inicio: te sugiero añadir una 3.ª fuente contrastada en tu Diario y abrir la cita del párrafo 2 con dos puntos y comillas.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Todo perfecto, 10 sobre 10.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No avisar de que falta la tercera fuente y los dos puntos perjudica su versión final."
+              },
+              {
+                "id": "r3",
+                "text": "«No me gusta tu tema, cámbialo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "El editor ayuda a mejorar el rigor del texto, no impone otro tema."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Feedback concreto, amable y alineado con la rúbrica.",
+            "socraticMiniHint": "Aplica la regla de oro: valora un logro + propone dos mejoras concretas sobre fuentes, citas o coordinación."
+          }
+        },
+        {
+          "id": "ch8-6-2",
+          "conceptTag": "uso-etico-imagenes-libres",
+          "conceptLabel": "Maquetación multimodal y uso ético de imágenes libres",
+          "type": "decision",
+          "typeLabel": "Ética multimodal",
+          "criterionId": "5.1-mul",
+          "oaId": "OA6",
+          "saberBasico": "B · Uso ético de imágenes de banco libre, atribución de autoría y cita de fuentes",
+          "prompt": "En la Sesión 8 maquetas tu reportaje digital con Chromebooks. Necesitas una ilustración o foto para abrir la portada. ¿Qué decisión respeta la propiedad intelectual y la ética profesional?",
+          "contextCard": {
+            "badge": "Sesión 8 · Maquetación multimodal",
+            "title": "Riesgo: imágenes con derechos de autor",
+            "body": "Publicaremos los reportajes con código QR en el panel del centro. Cualquier imagen que incluyamos debe cumplir la normativa de derechos de autor.",
+            "highlight": "Usa solo fotografías propias (sin mostrar rostros sin permiso) o imágenes de banco libre con su atribución."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Copiar la primera foto que sale en el buscador, recortar la marca de agua y no poner de dónde salió.",
+              "isCorrect": false,
+              "wrongHintBrief": "Borrar marcas de agua y copiar fotos con copyright sin permiso viola la propiedad intelectual."
+            },
+            {
+              "id": "o2",
+              "text": "Elegir una imagen de un banco libre (licencia CC BY / CC0) o crear una infografía propia con los datos del equipo, añadiendo pie de foto y atribución de autoría y licencia.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Subir una foto donde aparecen caras de alumnos de 1.º sin pedir autorización a sus familias.",
+              "isCorrect": false,
+              "wrongHintBrief": "Publicar rostros de menores sin autorización vulnera su derecho a la propia imagen."
+            },
+            {
+              "id": "o4",
+              "text": "Llenar la página de pegatinas y GIFs parpadeantes aunque no tengan relación con el tema ni dejen leer las citas.",
+              "isCorrect": false,
+              "wrongHintBrief": "La maquetación profesional refuerza la comprensión del texto, nunca lo tapa ni lo distrae."
+            }
+          ],
+          "positiveFeedback": "¡Ética digital de 10! Banco libre o infografía propia + pie de foto + atribución de licencia y autoría convierten tu maquetación en un trabajo publicable.",
+          "missionConnection": "Esta misma decisión aparece en el paso 4 del Simulador Final del Reportaje Multimodal.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-6-2-a",
+              "stepTitle": "Paso 1 · ¿«Está en internet» significa «es gratis para copiar»?",
+              "question": "¿Todas las fotos que aparecen en un buscador se pueden copiar libremente en un reportaje publicado?",
+              "clue": "Muchas fotografías tienen derechos de autor (©) aunque se vean en pantalla.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No: debemos usar bancos de imágenes libres (CC0 / CC BY) o material propio y citar siempre la autoría.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Respetar la propiedad intelectual forma parte de la CE6."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, si recortamos la marca de agua ya no pasa nada.",
+                  "isRightDirection": false,
+                  "feedback": "Recortar la marca de agua empeora la infracción: oculta deliberadamente al autor."
+                }
+              ]
+            },
+            {
+              "id": "soc8-6-2-b",
+              "stepTitle": "Paso 2 · Valor informativo de la imagen",
+              "question": "¿Qué añade además un buen pie de foto o infografía a tu reportaje?",
+              "clue": "Piensa cómo ayuda la imagen al lector a entender los datos contrastados.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Explica qué dato ilustra y acredita su autoría y licencia con transparencia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Sobresaliente! Forma profesional y ética al servicio del lector."
+                },
+                {
+                  "id": "s4",
+                  "text": "Solo sirve para distraer con dibujos que no tienen relación.",
+                  "isRightDirection": false,
+                  "feedback": "En un reportaje cada elemento visual debe aportar información o contexto."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-6-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Pie de imagen ético",
+            "prompt": "¿Cuál de estos pies de imagen está bien redactado para un reportaje escolar?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Gráfico de residuos recogidos en el patio (semana del 12 al 16 de mayo). Elaboración propia del equipo 5.º B · Licencia CC BY 4.0.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Foto sacada de Google.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Google es un buscador, no el autor ni la licencia de la imagen."
+              },
+              {
+                "id": "r3",
+                "text": "Sin pie de foto ni mención de procedencia.",
+                "isCorrect": false,
+                "wrongHintBrief": "Siempre hay que contextualizar la imagen y citar su autoría."
+              }
+            ],
+            "positiveFeedback": "¡Impecable! Así se acredita con rigor cualquier gráfico o imagen libre.",
+            "socraticMiniHint": "Un buen pie de foto indica qué muestra + quién lo creó + bajo qué licencia."
+          }
+        },
+        {
+          "id": "ch8-6-3",
+          "conceptTag": "rueda-investigadores-oral",
+          "conceptLabel": "Exponer conclusiones en la Rueda de Investigadores sin leer el texto entero",
+          "type": "decision",
+          "typeLabel": "Rueda de Investigadores",
+          "criterionId": "5.1-mul",
+          "oaId": "OA6",
+          "saberBasico": "B · Presentación oral de conclusiones con soltura periodística y respuestas con criterio",
+          "prompt": "Llega la Sesión 9 (Rueda de Investigadores). Tienes 3 minutos para presentar tu investigación ante la clase antes de invitarles a escanear el QR. ¿Qué estrategia oral corresponde al nivel Avanzado de la rúbrica?",
+          "contextCard": {
+            "badge": "Sesión 9 · Rueda de Investigadores",
+            "title": "Riesgo: leer el reportaje palabra por palabra",
+            "body": "Tu reportaje completo ya estará publicado en el panel con su código QR. En la rueda oral el público quiere escuchar tus hallazgos clave y poder hacerte preguntas.",
+            "highlight": "Prepara un guion breve de 3 puntos: pregunta investigada, contraste de fuentes y conclusión principal."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Bajar la cabeza y leer de corrido las dos páginas enteras del reportaje a toda velocidad para acabar pronto.",
+              "isCorrect": false,
+              "wrongHintBrief": "Leer el texto entero sin levantar la vista corresponde al nivel 1 («En inicio») de la rúbrica."
+            },
+            {
+              "id": "o2",
+              "text": "Improvisar sin haber mirado los datos y decir «si queréis saber algo, leed el QR».",
+              "isCorrect": false,
+              "wrongHintBrief": "No preparar la exposición impide transmitir las conclusiones con claridad."
+            },
+            {
+              "id": "o3",
+              "text": "Exponer con soltura apoyándote en un guion breve (pregunta guía, contraste de las 3 fuentes y hallazgo principal), mantener contacto visual, invitar al QR y responder preguntas del público citando tus fuentes.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o4",
+              "text": "Contar solo tu opinión personal sin mencionar ninguna de las tres fuentes que investigaste.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una exposición de investigación debe apoyarse en los hechos y fuentes contrastadas."
+            }
+          ],
+          "positiveFeedback": "¡Periodismo vivo en estado puro! Presentar conclusiones claras con apoyo de guion, mirar al público y responder con datos es el nivel 4 de la Rueda de Investigadores.",
+          "missionConnection": "Ya estás listo para ensamblar tu reportaje completo en el Simulador Final y preparar tu Círculo de Reflexión.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc8-6-3-a",
+              "stepTitle": "Paso 1 · ¿Leer todo o sintetizar conclusiones?",
+              "question": "Si el reportaje completo ya se puede leer mediante el QR, ¿qué espera escuchar la clase en tu presentación oral?",
+              "clue": "Piensa como oyente: ¿prefieres que te lean dos folios seguidos o que te cuenten los hallazgos clave?",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Una síntesis clara y viva de la pregunta, las tres fuentes contrastadas y las conclusiones principales.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso despierta curiosidad por leer el reportaje completo en el QR."
+                },
+                {
+                  "id": "s2",
+                  "text": "Que leas cada coma de las dos páginas sin levantar la cabeza.",
+                  "isRightDirection": false,
+                  "feedback": "Leer todo entero desconecta al público y no demuestra dominio oral."
+                }
+              ]
+            },
+            {
+              "id": "soc8-6-3-b",
+              "stepTitle": "Paso 2 · Turno de preguntas",
+              "question": "Si un compañero te pregunta «¿cómo sabéis que ese dato es cierto?» durante la rueda, ¿cómo respondes con criterio?",
+              "clue": "Recuerda tu Diario de Fuentes.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Citando la fuente exacta (autoría, fecha y contraste con las otras dos fuentes).",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Responder apoyándote en tus fuentes demuestra rigor real."
+                },
+                {
+                  "id": "s4",
+                  "text": "Diciendo «porque sí, yo creo que es verdad».",
+                  "isRightDirection": false,
+                  "feedback": "En la Rueda de Investigadores las respuestas se defienden con fuentes y datos."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf8-6-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Guion de 3 puntos",
+            "prompt": "¿Cuál es la mejor tarjeta-guion para salir a exponer en la Rueda de Investigadores?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Una tarjeta con 3 ideas clave: 1) pregunta investigada, 2) datos y voces de las 3 fuentes, 3) conclusión y propuesta para el cole.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "El reportaje entero en letra minúscula para leerlo sin parar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Leer el texto entero impide conectar con el público."
+              },
+              {
+                "id": "r3",
+                "text": "Una hoja en blanco sin haber repasado ningún dato.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin guion ni datos preparados es fácil quedarse en blanco o caer en generalidades."
+              }
+            ],
+            "positiveFeedback": "¡Listo para la Rueda de Investigadores! Con 3 ideas claras y tus fuentes a mano expondrás con total seguridad.",
+            "socraticMiniHint": "Lleva siempre un guion breve con datos clave para hablar mirando a tu audiencia."
+          }
+        }
+      ]
+    }
+  ],
+  "finalSimulator": {
+    "title": "Simulador del Reportaje de Investigación Multimodal",
+    "subtitle": "Elige formato DUA y tema escolar, toma 5 decisiones de redacción alineadas con la rúbrica y evalúa tu rigor periodístico",
+    "intro": "¡Enhorabuena! Has superado las 6 estaciones de la Redacción de Investigación. Ahora vas a construir paso a paso tu reportaje multimodal (revista digital interactiva con QR, documental de audio o minidocumental en vídeo) tomando decisiones reales sobre género, contraste de tres fuentes, coordinación y puntuación de citas, maquetación ética y presentación oral.",
+    "formats": [
+      {
+        "id": "revista-digital",
+        "title": "Revista digital interactiva con QR",
+        "subtitle": "Reportaje maquetado con titular, entradilla, ladillos, citas destacadas, infografía libre y código QR para el panel del aula.",
+        "icon": "Newspaper",
+        "strengths": "Ideal para combinar texto de largo aliento, citas jerarquizadas con «:» y «;», gráficos propios y enlaces QR."
+      },
+      {
+        "id": "documental-audio",
+        "title": "Documental de audio / Podcast investigativo",
+        "subtitle": "Crónica sonora grabada con locución clara, corte de las tres fuentes contrastadas y guía escrita de créditos.",
+        "icon": "Mic",
+        "strengths": "Excelente vía DUA de acción y expresión oral que permite narrar conclusiones con ritmo periodístico y rigor."
+      },
+      {
+        "id": "documental-video",
+        "title": "Minidocumental en vídeo con infografías",
+        "subtitle": "Pieza audiovisual breve con narración en off, rótulos de hechos vs. opiniones, bancos de imágenes libres y créditos.",
+        "icon": "Video",
+        "strengths": "Potencia el impacto visual y la claridad de los datos manteniendo la ética de licencias libres."
+      }
+    ],
+    "topics": [
+      {
+        "id": "comedor-escolar",
+        "title": "El comedor escolar bajo la lupa",
+        "globalHook": "Reducir el desperdicio alimentario y la contaminación acústica en espacios colectivos (ODS 12).",
+        "personalHook": "Contrastar el pesaje semanal de sobras, la voz de cocina y monitoras y la encuesta del alumnado de 5.º.",
+        "badge": "Comunidad · ODS 12",
+        "emoji": "🍽️"
+      },
+      {
+        "id": "ecologia-patio",
+        "title": "La ecología del patio escolar",
+        "globalHook": "Cuidar los residuos, la sombra y la biodiversidad en entornos urbanos sostenibles (ODS 13 y 15).",
+        "personalHook": "Cruzar el recuento semanal de residuos, testimonios de conserjería y alumnado y la guía municipal de patios verdes.",
+        "badge": "Sostenibilidad · ODS 15",
+        "emoji": "🌿"
+      },
+      {
+        "id": "pantallas-convivencia",
+        "title": "Pantallas, descanso y convivencia en 5.º",
+        "globalHook": "Bienestar digital y hábitos saludables en la preadolescencia (ODS 3).",
+        "personalHook": "Contrastar una encuesta anónima en 5.º, la guía pediátrica de sueño y los testimonios de familias y profesorado.",
+        "badge": "Bienestar · ODS 3",
+        "emoji": "📱"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim8-1",
+        "order": 1,
+        "title": "Enfoque y género: reportaje frente a noticia",
+        "instruction": "Define el titular, la entradilla y la estructura de tu pieza para que funcione como un auténtico reportaje de investigación y no como una noticia suelta.",
+        "rubricDimensionId": "rub-gen",
+        "criterionId": "5.1-rep",
+        "tip": "Recuerda la Sesión 1: la noticia informa de un hecho puntual; el reportaje investiga causas, consecuencias y varias miradas con titular, entradilla y ladillos.",
+        "options": [
+          {
+            "id": "s8-1-a",
+            "label": "Nota suelta de 3 líneas (noticia sin investigación)",
+            "previewText": "«Ayer en el colegio ocurrió un problema en el recreo y a varios alumnos no les gustó nada. Fin de la noticia.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): confunde el reportaje con una nota breve sin preguntas de fondo ni estructura."
+          },
+          {
+            "id": "s8-1-b",
+            "label": "Resumen descriptivo superficial sin ladillos",
+            "previewText": "«En este trabajo hablamos de un tema importante del colegio que nos preocupa un poco y contamos algunas cosas que vimos ayer.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): intenta ampliar la noticia, pero le falta enfoque investigativo, pregunta guía y organización en apartados."
+          },
+          {
+            "id": "s8-1-c",
+            "label": "Reportaje estructurado con pregunta guía y ladillos",
+            "previewText": "Titular temático + entradilla con pregunta de investigación + tres secciones con ladillos («Los datos», «Las voces del centro», «Propuestas de mejora») y cierre reflexivo.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): aplica con claridad los rasgos y la estructura propia del reportaje de investigación."
+          },
+          {
+            "id": "s8-1-d",
+            "label": "Reportaje de investigación con hilo analítico y servicio a la comunidad",
+            "previewText": "Titular riguroso y sugerente sin sensacionalismo + entradilla que contrapone las miradas del centro + cuerpo con ladillos analíticos, léxico técnico preciso y cierre que sintetiza hallazgos útiles para la comunidad educativa.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): domina el género del reportaje de investigación y lo aplica con máximo rigor editorial."
+          }
+        ]
+      },
+      {
+        "id": "sim8-2",
+        "order": 2,
+        "title": "Contraste de fuentes y «V de Gowin» (hecho/opinión)",
+        "instruction": "Decide cuántas fuentes incluyes en tu Diario de Fuentes y cómo separas los hechos comprobables de las opiniones valorativas.",
+        "rubricDimensionId": "rub-con",
+        "criterionId": "6.1-fue",
+        "tip": "Recuerda las Sesiones 2 y 3: exige al menos tres fuentes fiables (autoría y fecha), separa hecho de opinión con la «V de Gowin» y detecta cualquier sesgo.",
+        "options": [
+          {
+            "id": "s8-2-a",
+            "label": "Una sola fuente anónima mezclando opinión con hecho",
+            "previewText": "«Un amigo me contó que todo funciona fatal siempre y en un vídeo de redes sin autor dicen que ocurre en todos los coles.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): cae en el error de una sola fuente no fiable y confunde opiniones y bulos con hechos."
+          },
+          {
+            "id": "s8-2-b",
+            "label": "Dos fuentes parecidas con contraste débil",
+            "previewText": "«Entrevistamos a dos compañeros de la misma clase que opinan igual y anotamos sus impresiones sin contrastar con datos ni documentos.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): reúne dos testimonios, pero no alcanza las tres fuentes ni contrasta con hechos comprobables."
+          },
+          {
+            "id": "s8-2-c",
+            "label": "Tres fuentes fiables separando hechos de opiniones",
+            "previewText": "Diario de Fuentes con 3 fuentes diversas con autoría y fecha (medición propia, entrevistas a adultos/alumnado y guía oficial), clasificando claramente qué datos son hechos verificables y qué frases son opiniones.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): contrasta tres fuentes fiables y separa hecho de opinión con ayuda de la «V de Gowin»."
+          },
+          {
+            "id": "s8-2-d",
+            "label": "Triangulación rigurosa con detección de sesgos y justificación de fiabilidad",
+            "previewText": "Contraste documentado de 3 fuentes fiables (datos medidos en el centro + voces protagonistas opuestas + referencia técnica con autoría y fecha), explicando por qué cada fuente es fiable, separando hechos de opiniones y desmontando un rumor sesgado.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): contrasta con rigor ejemplar, detecta sesgos y justifica la fiabilidad de cada fuente."
+          }
+        ]
+      },
+      {
+        "id": "sim8-3",
+        "order": 3,
+        "title": "Coordinación sintáctica y puntuación de citas («:» y «;»)",
+        "instruction": "Elige el fragmento de redacción que mejor combina oraciones compuestas coordinadas variadas y citas fielmente puntuadas.",
+        "rubricDimensionId": "rub-sin",
+        "criterionId": "9.1-cit",
+        "tip": "Recuerda las Sesiones 4 y 5: evita frases cortadas o repetir solo «y»; abre las citas con dos puntos (:) y comillas, y separa distintas voces con punto y coma (;).",
+        "options": [
+          {
+            "id": "s8-3-a",
+            "label": "Frases cortadas y citas pegadas sin puntuar",
+            "previewText": "«Hicimos la encuesta. Y vimos datos. Y la encargada dijo hay mucho ruido y los niños dijeron queremos cambios.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): estilo telegráfico con abuso de «y» y citas textuales sin dos puntos, comillas ni punto y coma."
+          },
+          {
+            "id": "s8-3-b",
+            "label": "Alguna coordinada y cita con fallos de puntuación",
+            "previewText": "«Recogimos datos y preguntamos a tres personas, pero la encargada explicó que: “hay ruido a veces”, los alumnos dijeron, queremos soluciones.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): aparece «pero», pero «que:» es incorrecto y faltan signos precisos para separar las voces."
+          },
+          {
+            "id": "s8-3-c",
+            "label": "Coordinadas variadas y citas bien puntuadas con «:» y «;»",
+            "previewText": "«Analizamos los registros e indagamos las causas, pero las soluciones se reparten: unos grupos proponen ajustes de horario, otros piden más señalización. La responsable explicó: “El cambio empieza por pequeños hábitos”; por su parte, el delegado añadió: “Necesitamos acuerdos claros entre todos”.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): emplea coordinadas copulativa («e»), adversativa («pero») y distributiva («unos..., otros...») y puntúa las citas con dos puntos y punto y coma."
+          },
+          {
+            "id": "s8-3-d",
+            "label": "Prosa fluida con léxico técnico, coordinación precisa y jerarquía impecable de citas",
+            "previewText": "«Cruzamos las mediciones semanales e identificamos el núcleo del problema: no se trata de falta de recursos, sino de coordinación diaria. La portavoz adulta matizó: “Cuando visibilizamos los datos, el grupo se autorregula”; en paralelo, la representación de 5.º propuso: “Unos equipos pueden liderar el seguimiento semanal, otros difundir las mejoras en el panel”; finalmente, la guía técnica confirma: “La implicación compartida reduce el impacto a la mitad”.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): sintaxis fluida y variada, léxico técnico exacto y tres voces jerarquizadas con precisión absoluta."
+          }
+        ]
+      },
+      {
+        "id": "sim8-4",
+        "order": 4,
+        "title": "Maquetación multimodal y uso ético de imágenes libres",
+        "instruction": "Selecciona el acabado visual y ético de tu reportaje antes de generar su código QR para el panel de aula.",
+        "rubricDimensionId": "rub-rep",
+        "criterionId": "5.1-mul",
+        "tip": "Recuerda las Sesiones 7 y 8: aplica la lista de cotejo del editor, usa solo imágenes de banco libre o infografías propias y cita siempre autoría, licencia y fuentes.",
+        "options": [
+          {
+            "id": "s8-4-a",
+            "label": "Foto copiada con derechos sin citar y sin revisar",
+            "previewText": "Portada con imagen descargada con copyright (marca de agua recortada), sin pie de foto, sin lista de fuentes y texto sin editar.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): vulnera los derechos de autor y presenta un reportaje incompleto sin fuentes acreditadas.",
+            "imageSvgId": "report-copyright-alert",
+            "attribution": "Alerta pedagógica SA8 · Imagen con derechos sin licencia ni atribución"
+          },
+          {
+            "id": "s8-4-b",
+            "label": "Maquetación básica con imagen libre pero atribución incompleta",
+            "previewText": "Diseño ordenado con fotografía de banco libre sobre el tema, pero falta detallar el pie de foto informativo y la licencia exacta de cada fuente.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): evita imágenes con copyright, pero debe completar pies de foto, licencias y revisión de editor.",
+            "imageSvgId": "report-screens",
+            "attribution": "Banco libre escolar SA8 · Atribución parcial pendiente de completar"
+          },
+          {
+            "id": "s8-4-c",
+            "label": "Reportaje claro con banco libre, tres fuentes citadas y QR funcional",
+            "previewText": "Maquetación limpia en columnas con ladillos legibles, ilustración libre acreditada con licencia CC BY, cuadro resumen de las 3 fuentes y código QR para el panel del aula.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): reportaje claro, ético y bien presentado que contrasta y cita tres fuentes.",
+            "imageSvgId": "report-patio",
+            "attribution": "Ilustración libre SA8 · Elaboración educativa · Licencia CC BY 4.0"
+          },
+          {
+            "id": "s8-4-d",
+            "label": "Edición profesional multimodal, ética ejemplar y revisión de editor aplicada",
+            "previewText": "Reportaje revisado con lista de cotejo del editor (citas y coordinación afinadas), infografía propia con datos verificados, banco libre con pie de foto + autoría + licencia CC BY 4.0, bibliografía de las 3 fuentes y QR listo para publicar.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): reportaje riguroso, ético y excelentemente maquetado, digno de publicar en el centro.",
+            "imageSvgId": "report-canteen",
+            "attribution": "Infografía multimodal SA8 · Redacción 5.º Primaria · Licencia CC BY 4.0"
+          }
+        ]
+      },
+      {
+        "id": "sim8-5",
+        "order": 5,
+        "title": "Presentación oral en la Rueda de Investigadores",
+        "instruction": "Prepara cómo vas a compartir las conclusiones de tu investigación ante el gran grupo y responder sus preguntas.",
+        "rubricDimensionId": "rub-ora",
+        "criterionId": "5.1-mul",
+        "tip": "Recuerda la Sesión 9: presenta las conclusiones con soltura apoyándote en un guion breve —nunca leas el reportaje entero— y responde preguntas citando tus fuentes.",
+        "options": [
+          {
+            "id": "s8-5-a",
+            "label": "Leer el reportaje entero sin levantar la cabeza",
+            "previewText": "«Voy a leer mis dos folios de arriba a abajo rápido porque no preparé guion...»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): leer el texto entero sin preparación desconecta a la audiencia."
+          },
+          {
+            "id": "s8-5-b",
+            "label": "Exposición irregular mirando mucho las notas",
+            "previewText": "Cuenta algunas ideas sueltas de la investigación, pero duda al explicar qué fuente respalda cada dato y pierde el hilo al final.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): evita leer todo el texto, pero necesita un guion más claro para defender sus datos."
+          },
+          {
+            "id": "s8-5-c",
+            "label": "Presentación clara de conclusiones con apoyo de guion",
+            "previewText": "Expone con claridad la pregunta investigada, resume los hallazgos de las tres fuentes con apoyo de su tarjeta-guion e invita a leer el reportaje en el QR.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): presenta las conclusiones con claridad, orden y buena presencia oral."
+          },
+          {
+            "id": "s8-5-d",
+            "label": "Soltura periodística y respuestas fundamentadas con criterio",
+            "previewText": "Atrapa a la clase con un dato clave, expone con voz clara y contacto visual cómo el contraste de 3 fuentes transformó su mirada inicial, abre el turno de preguntas y responde citando hechos y fuentes con respeto.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): expone con auténtica soltura periodística y responde a la clase con rigor y criterio."
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · Círculo de reflexión y ética informativa",
+      "dianaPrompt": "Sitúa tu progreso del 1 al 4 en la Diana de autoevaluación de tu investigación (Sesión 10):",
+      "dianaAxes": [
+        {
+          "id": "contraste-fuentes",
+          "label": "Contraste de 3 fuentes fiables (autoría y fecha)"
+        },
+        {
+          "id": "hecho-opinion",
+          "label": "Separación de hecho y opinión («V de Gowin»)"
+        },
+        {
+          "id": "sintaxis-citas",
+          "label": "Oraciones coordinadas y citas con «:» y «;»"
+        },
+        {
+          "id": "etica-informativa",
+          "label": "Ética informativa, uso de imágenes libres y escucha"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida (Sesión 10): ¿Qué aprendizaje sobre el contraste de fuentes y la ética informativa te llevas de esta investigación (y te servirá en la SA9)?",
+      "exitTicketChoices": [
+        "Descubrí que una segunda o tercera fuente cambió mi primera idea del tema: una sola versión nunca cuenta toda la realidad.",
+        "Aprendí a separar datos comprobables de opiniones personales y a detectar titulares sesgados antes de creerlos o compartirlos.",
+        "Comprendí que puntuar bien las citas con «:» y «;» y usar imágenes libres con autoría es una forma de respeto hacia las personas y la verdad.",
+        "Me llevo el espíritu de investigación ética y la mirada crítica para construir dilemas complejos en los relatos interactivos de la próxima SA9."
+      ]
+    }
+  }
+}

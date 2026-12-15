@@ -56,6 +56,201 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'report-copyright-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          IMAGEN CON DERECHOS · SIN CITA
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de Ética Informativa · Derechos de autor
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: en un reportaje riguroso usa solo banco de imágenes libres y cita siempre autoría, licencia y fuentes contrastadas.
+        </p>
+      </div>
+    );
+  }
+
+  const isReportTopic =
+    topicId === 'comedor-escolar' ||
+    topicId === 'ecologia-patio' ||
+    topicId === 'pantallas-convivencia' ||
+    imageId === 'report-canteen' ||
+    imageId === 'report-patio' ||
+    imageId === 'report-screens';
+
+  if (isReportTopic) {
+    const reportTheme =
+      topicId === 'ecologia-patio'
+        ? 'patio'
+        : topicId === 'pantallas-convivencia'
+        ? 'screens'
+        : topicId === 'comedor-escolar'
+        ? 'canteen'
+        : imageId === 'report-patio'
+        ? 'patio'
+        : imageId === 'report-screens'
+        ? 'screens'
+        : 'canteen';
+
+    if (reportTheme === 'patio') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-emerald-300 bg-gradient-to-b from-emerald-50 via-teal-50 to-sky-50"
+          role="img"
+          aria-label="Maquetación ética del reportaje de investigación sobre la ecología del patio con tres fuentes contrastadas y QR"
+        >
+          {/* Ilustración del patio verde */}
+          <rect x="16" y="38" width="134" height="122" rx="12" fill="#ECFDF5" stroke="#10B981" strokeWidth="1.8" />
+          <circle cx="58" cy="84" r="24" fill="#34D399" opacity="0.75" />
+          <circle cx="84" cy="76" r="20" fill="#10B981" opacity="0.8" />
+          <rect x="66" y="96" width="10" height="34" rx="3" fill="#92400E" />
+          <rect x="96" y="106" width="20" height="24" rx="3" fill="#38BDF8" stroke="#0369A1" strokeWidth="1.2" />
+          <rect x="120" y="106" width="20" height="24" rx="3" fill="#FBBF24" stroke="#B45309" strokeWidth="1.2" />
+          <text x="83" y="148" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#065F46">
+            PATIO SOSTENIBLE · CC BY
+          </text>
+          {/* Tarjeta de reportaje multimodal */}
+          <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#0D9488" strokeWidth="1.8" />
+          <text x="176" y="55" fontSize="8" fontWeight="700" fill="#0F766E">
+            REPORTAJE SA8 · 3 FUENTES CONTRASTADAS
+          </text>
+          <text x="176" y="72" fontSize="7.5" fontWeight="700" fill="#0F172A">
+            Ecología del patio: hechos frente a opiniones
+          </text>
+          <text x="176" y="88" fontSize="7" fill="#334155">
+            • Fuente 1: Recuento semanal de residuos (dato)
+          </text>
+          <text x="176" y="101" fontSize="7" fill="#334155">
+            • Fuente 2: Entrevista a conserjería y alumnado
+          </text>
+          <text x="176" y="114" fontSize="7" fill="#334155">
+            • Fuente 3: Guía municipal de patios verdes
+          </text>
+          {/* Mini QR */}
+          <rect x="334" y="112" width="38" height="38" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.3" />
+          <rect x="339" y="117" width="8" height="8" fill="#0F172A" />
+          <rect x="359" y="117" width="8" height="8" fill="#0F172A" />
+          <rect x="339" y="137" width="8" height="8" fill="#0F172A" />
+          <rect x="352" y="129" width="5" height="5" fill="#0F172A" />
+          <rect x="176" y="128" width="146" height="18" rx="5" fill="#D1FAE5" />
+          <text x="249" y="140" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#065F46">
+            BANCO LIBRE + CITA DE FUENTES + QR
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#065F46">
+            SA8 · Reportaje: La ecología del patio escolar
+          </text>
+        </svg>
+      );
+    }
+
+    if (reportTheme === 'screens') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-300 bg-gradient-to-b from-indigo-50 via-sky-50 to-slate-50"
+          role="img"
+          aria-label="Maquetación ética del reportaje de investigación sobre pantallas y convivencia con tres fuentes contrastadas y QR"
+        >
+          {/* Ilustración equilibrio pantallas/lectura */}
+          <rect x="16" y="38" width="134" height="122" rx="12" fill="#EEF2FF" stroke="#6366F1" strokeWidth="1.8" />
+          <rect x="34" y="64" width="42" height="58" rx="6" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="1.6" />
+          <circle cx="55" cy="115" r="2.5" fill="#4F46E5" />
+          <rect x="40" y="72" width="30" height="32" rx="3" fill="#C7D2FE" />
+          <rect x="90" y="72" width="44" height="50" rx="5" fill="#FEF3C7" stroke="#D97706" strokeWidth="1.5" />
+          <line x1="97" y1="84" x2="127" y2="84" stroke="#B45309" strokeWidth="2" />
+          <line x1="97" y1="94" x2="124" y2="94" stroke="#B45309" strokeWidth="2" />
+          <line x1="97" y1="104" x2="120" y2="104" stroke="#B45309" strokeWidth="2" />
+          <text x="83" y="148" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            EQUILIBRIO DIGITAL · CC BY
+          </text>
+          {/* Tarjeta de reportaje multimodal */}
+          <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="1.8" />
+          <text x="176" y="55" fontSize="8" fontWeight="700" fill="#4338CA">
+            REPORTAJE SA8 · 3 FUENTES CONTRASTADAS
+          </text>
+          <text x="176" y="72" fontSize="7.5" fontWeight="700" fill="#0F172A">
+            Pantallas y descanso: datos y voces del aula
+          </text>
+          <text x="176" y="88" fontSize="7" fill="#334155">
+            • Fuente 1: Encuesta anónima de hábitos en 5.º
+          </text>
+          <text x="176" y="101" fontSize="7" fill="#334155">
+            • Fuente 2: Guía pediátrica de salud y sueño
+          </text>
+          <text x="176" y="114" fontSize="7" fill="#334155">
+            • Fuente 3: Testimonios de familias y alumnado
+          </text>
+          {/* Mini QR */}
+          <rect x="334" y="112" width="38" height="38" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.3" />
+          <rect x="339" y="117" width="8" height="8" fill="#0F172A" />
+          <rect x="359" y="117" width="8" height="8" fill="#0F172A" />
+          <rect x="339" y="137" width="8" height="8" fill="#0F172A" />
+          <rect x="352" y="129" width="5" height="5" fill="#0F172A" />
+          <rect x="176" y="128" width="146" height="18" rx="5" fill="#E0E7FF" />
+          <text x="249" y="140" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            BANCO LIBRE + CITA DE FUENTES + QR
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#3730A3">
+            SA8 · Reportaje: Pantallas y convivencia en 5.º
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-amber-300 bg-gradient-to-b from-amber-50 via-orange-50 to-teal-50"
+        role="img"
+        aria-label="Maquetación ética del reportaje de investigación sobre el comedor escolar con tres fuentes contrastadas y QR"
+      >
+        {/* Ilustración del comedor y medición de datos */}
+        <rect x="16" y="38" width="134" height="122" rx="12" fill="#FFFBEB" stroke="#F59E0B" strokeWidth="1.8" />
+        <circle cx="62" cy="92" r="24" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+        <circle cx="62" cy="92" r="15" fill="#FEF3C7" />
+        <rect x="98" y="100" width="10" height="26" rx="2" fill="#0D9488" />
+        <rect x="112" y="84" width="10" height="42" rx="2" fill="#F59E0B" />
+        <rect x="126" y="68" width="10" height="58" rx="2" fill="#10B981" />
+        <text x="83" y="148" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#92400E">
+          DATOS DEL COMEDOR · CC BY
+        </text>
+        {/* Tarjeta de reportaje multimodal */}
+        <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#D97706" strokeWidth="1.8" />
+        <text x="176" y="55" fontSize="8" fontWeight="700" fill="#B45309">
+          REPORTAJE SA8 · 3 FUENTES CONTRASTADAS
+        </text>
+        <text x="176" y="72" fontSize="7.5" fontWeight="700" fill="#0F172A">
+          El comedor bajo la lupa: ruido y desperdicio
+        </text>
+        <text x="176" y="88" fontSize="7" fill="#334155">
+          • Fuente 1: Registro diario de peso de sobras
+        </text>
+        <text x="176" y="101" fontSize="7" fill="#334155">
+          • Fuente 2: Entrevista a cocina y monitoras
+        </text>
+        <text x="176" y="114" fontSize="7" fill="#334155">
+          • Fuente 3: Encuesta de valoración del alumnado
+        </text>
+        {/* Mini QR */}
+        <rect x="334" y="112" width="38" height="38" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.3" />
+        <rect x="339" y="117" width="8" height="8" fill="#0F172A" />
+        <rect x="359" y="117" width="8" height="8" fill="#0F172A" />
+        <rect x="339" y="137" width="8" height="8" fill="#0F172A" />
+        <rect x="352" y="129" width="5" height="5" fill="#0F172A" />
+        <rect x="176" y="128" width="146" height="18" rx="5" fill="#FEF3C7" />
+        <text x="249" y="140" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#92400E">
+          BANCO LIBRE + CITA DE FUENTES + QR
+        </text>
+        <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#92400E">
+          SA8 · Reportaje: El comedor escolar bajo la lupa
+        </text>
+      </svg>
+    );
+  }
+
   const isAidTopic =
     topicId === 'alivio-tristeza' ||
     topicId === 'alivio-soledad' ||

@@ -190,7 +190,11 @@ export type IllustrationSvgId =
   | 'aid-card-rain'
   | 'aid-card-lantern'
   | 'aid-card-leaf'
-  | 'aid-noisy-design';
+  | 'aid-noisy-design'
+  | 'report-canteen'
+  | 'report-patio'
+  | 'report-screens'
+  | 'report-copyright-alert';
 
 export interface SimulatorDecisionOption {
   id: string;
