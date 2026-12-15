@@ -198,7 +198,11 @@ export type IllustrationSvgId =
   | 'maze-forest'
   | 'maze-clock'
   | 'maze-lighthouse'
-  | 'maze-broken-link';
+  | 'maze-broken-link'
+  | 'interview-janitor'
+  | 'interview-librarian'
+  | 'interview-elder'
+  | 'interview-closed-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

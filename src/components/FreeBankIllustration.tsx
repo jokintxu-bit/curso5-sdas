@@ -88,6 +88,205 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'interview-closed-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          REGISTRO INADECUADO · SIN ESCUCHA
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta del Plató · Pregunta cerrada o falta de escucha
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: ajusta el registro al destinatario, usa preguntas abiertas y corteses, escucha de verdad y repregunta sobre lo que te cuentan.
+        </p>
+      </div>
+    );
+  }
+
+  const isInterviewTopic =
+    topicId === 'conserje-cole' ||
+    topicId === 'bibliotecaria-barrio' ||
+    topicId === 'abuelo-oficio' ||
+    imageId === 'interview-janitor' ||
+    imageId === 'interview-librarian' ||
+    imageId === 'interview-elder';
+
+  if (isInterviewTopic) {
+    const interviewTheme =
+      topicId === 'bibliotecaria-barrio'
+        ? 'librarian'
+        : topicId === 'abuelo-oficio'
+        ? 'elder'
+        : topicId === 'conserje-cole'
+        ? 'janitor'
+        : imageId === 'interview-librarian'
+        ? 'librarian'
+        : imageId === 'interview-elder'
+        ? 'elder'
+        : 'janitor';
+
+    if (interviewTheme === 'librarian') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-300 bg-gradient-to-b from-indigo-50 via-sky-50 to-amber-50"
+          role="img"
+          aria-label="Plató de entrevista a la bibliotecaria del barrio con micrófono, guion 6W y Gala de voces"
+        >
+          {/* Micrófono y estantería */}
+          <rect x="16" y="38" width="134" height="122" rx="12" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="1.8" />
+          <rect x="30" y="60" width="16" height="58" rx="3" fill="#6366F1" />
+          <rect x="49" y="68" width="14" height="50" rx="3" fill="#F59E0B" />
+          <rect x="66" y="62" width="15" height="56" rx="3" fill="#10B981" />
+          {/* Micrófono de estudio */}
+          <rect x="100" y="68" width="22" height="34" rx="11" fill="#1E293B" stroke="#4F46E5" strokeWidth="1.5" />
+          <path d="M94 94 A17 17 0 0 0 128 94" fill="none" stroke="#334155" strokeWidth="2" />
+          <line x1="111" y1="111" x2="111" y2="124" stroke="#334155" strokeWidth="2.5" />
+          <line x1="100" y1="124" x2="122" y2="124" stroke="#334155" strokeWidth="2.5" strokeLinecap="round" />
+          <text x="83" y="148" fontSize="7" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            GALA DE VOCES · PODCAST
+          </text>
+          {/* Tarjeta de guion y onda sonora */}
+          <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="1.8" />
+          <text x="176" y="55" fontSize="8" fontWeight="700" fill="#4338CA">
+            ENTREVISTA 4.º · LA BIBLIOTECARIA
+          </text>
+          <text x="176" y="72" fontSize="7.2" fontWeight="700" fill="#0F172A">
+            Trato de «usted» + pregunta abierta:
+          </text>
+          <text x="176" y="86" fontSize="7" fontStyle="italic" fill="#334155">
+            «¿Qué libro recuerda haber recomendado
+          </text>
+          <text x="176" y="98" fontSize="7" fontStyle="italic" fill="#334155">
+            que cambió a un lector del barrio?»
+          </text>
+          {/* Ondas de audio */}
+          <rect x="176" y="108" width="5" height="12" rx="2" fill="#6366F1" />
+          <rect x="185" y="103" width="5" height="22" rx="2" fill="#4F46E5" />
+          <rect x="194" y="107" width="5" height="14" rx="2" fill="#818CF8" />
+          <rect x="203" y="101" width="5" height="26" rx="2" fill="#4F46E5" />
+          <rect x="212" y="106" width="5" height="16" rx="2" fill="#6366F1" />
+          <text x="228" y="118" fontSize="7" fontWeight="700" fill="#4338CA">
+            Fragmento clave · 01:15
+          </text>
+          <rect x="176" y="132" width="196" height="18" rx="5" fill="#E0E7FF" />
+          <text x="274" y="144" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            ESCUCHA ACTIVA + REPREGUNTA + CORTESÍA
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#3730A3">
+            4.º SA7 · El arte de preguntar: Entrevista a la bibliotecaria
+          </text>
+        </svg>
+      );
+    }
+
+    if (interviewTheme === 'elder') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-amber-300 bg-gradient-to-b from-amber-50 via-orange-50 to-rose-50"
+          role="img"
+          aria-label="Plató de entrevista a un familiar mayor con álbum de recuerdos, micrófono y escucha activa"
+        >
+          {/* Álbum de recuerdos y micrófono */}
+          <rect x="16" y="38" width="134" height="122" rx="12" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.8" />
+          <rect x="28" y="62" width="56" height="54" rx="6" fill="#FEF3C7" stroke="#B45309" strokeWidth="1.5" />
+          <circle cx="56" cy="82" r="10" fill="#F59E0B" opacity="0.7" />
+          <path d="M40 108 Q56 94 72 108" fill="none" stroke="#92400E" strokeWidth="2" />
+          <rect x="98" y="68" width="22" height="34" rx="11" fill="#1E293B" stroke="#D97706" strokeWidth="1.5" />
+          <path d="M92 94 A17 17 0 0 0 126 94" fill="none" stroke="#334155" strokeWidth="2" />
+          <line x1="109" y1="111" x2="109" y2="124" stroke="#334155" strokeWidth="2.5" />
+          <line x1="98" y1="124" x2="120" y2="124" stroke="#334155" strokeWidth="2.5" strokeLinecap="round" />
+          <text x="83" y="148" fontSize="7" fontWeight="700" textAnchor="middle" fill="#92400E">
+            MEMORIA VIVA · AUDIO
+          </text>
+          {/* Tarjeta de guion */}
+          <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#D97706" strokeWidth="1.8" />
+          <text x="176" y="55" fontSize="8" fontWeight="700" fill="#B45309">
+            ENTREVISTA 4.º · FAMILIAR MAYOR
+          </text>
+          <text x="176" y="72" fontSize="7.2" fontWeight="700" fill="#0F172A">
+            Registro cercano respetuoso + abierta:
+          </text>
+          <text x="176" y="86" fontSize="7" fontStyle="italic" fill="#334155">
+            «¿Cómo era un día en tu primer oficio y qué
+          </text>
+          <text x="176" y="98" fontSize="7" fontStyle="italic" fill="#334155">
+            aprendizaje guardas desde entonces?»
+          </text>
+          <rect x="176" y="108" width="5" height="12" rx="2" fill="#F59E0B" />
+          <rect x="185" y="102" width="5" height="24" rx="2" fill="#D97706" />
+          <rect x="194" y="106" width="5" height="16" rx="2" fill="#FBBF24" />
+          <rect x="203" y="103" width="5" height="22" rx="2" fill="#D97706" />
+          <rect x="212" y="108" width="5" height="12" rx="2" fill="#F59E0B" />
+          <text x="228" y="118" fontSize="7" fontWeight="700" fill="#B45309">
+            Fragmento clave · 01:20
+          </text>
+          <rect x="176" y="132" width="196" height="18" rx="5" fill="#FEF3C7" />
+          <text x="274" y="144" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#92400E">
+            ESCUCHA ACTIVA + REPREGUNTA + VÍNCULO
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#92400E">
+            4.º SA7 · El arte de preguntar: Historias de un familiar mayor
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-teal-300 bg-gradient-to-b from-teal-50 via-emerald-50 to-sky-50"
+        role="img"
+        aria-label="Plató de entrevista al conserje del colegio con llaves, micrófono, guion 6W y Gala de voces"
+      >
+        {/* Llaves del cole y micrófono */}
+        <rect x="16" y="38" width="134" height="122" rx="12" fill="#F0FDFA" stroke="#0D9488" strokeWidth="1.8" />
+        <circle cx="54" cy="84" r="14" fill="none" stroke="#0F766E" strokeWidth="3" />
+        <line x1="68" y1="84" x2="88" y2="84" stroke="#0F766E" strokeWidth="3" strokeLinecap="round" />
+        <line x1="78" y1="84" x2="78" y2="93" stroke="#0F766E" strokeWidth="2.5" />
+        <line x1="85" y1="84" x2="85" y2="93" stroke="#0F766E" strokeWidth="2.5" />
+        <rect x="100" y="68" width="22" height="34" rx="11" fill="#1E293B" stroke="#0D9488" strokeWidth="1.5" />
+        <path d="M94 94 A17 17 0 0 0 128 94" fill="none" stroke="#334155" strokeWidth="2" />
+        <line x1="111" y1="111" x2="111" y2="124" stroke="#334155" strokeWidth="2.5" />
+        <line x1="100" y1="124" x2="122" y2="124" stroke="#334155" strokeWidth="2.5" strokeLinecap="round" />
+        <text x="83" y="148" fontSize="7" fontWeight="700" textAnchor="middle" fill="#115E59">
+          GALA DE VOCES · 4.º
+        </text>
+        {/* Tarjeta de guion */}
+        <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#0D9488" strokeWidth="1.8" />
+        <text x="176" y="55" fontSize="8" fontWeight="700" fill="#0F766E">
+          ENTREVISTA 4.º · EL CONSERJE DEL COLE
+        </text>
+        <text x="176" y="72" fontSize="7.2" fontWeight="700" fill="#0F172A">
+          Trato de «usted» + pregunta abierta:
+        </text>
+        <text x="176" y="86" fontSize="7" fontStyle="italic" fill="#334155">
+          «¿Qué anécdota recuerda con más cariño
+        </text>
+        <text x="176" y="98" fontSize="7" fontStyle="italic" fill="#334155">
+          desde que abrió las puertas del colegio?»
+        </text>
+        <rect x="176" y="108" width="5" height="12" rx="2" fill="#14B8A6" />
+        <rect x="185" y="102" width="5" height="24" rx="2" fill="#0D9488" />
+        <rect x="194" y="107" width="5" height="14" rx="2" fill="#2DD4BF" />
+        <rect x="203" y="101" width="5" height="26" rx="2" fill="#0D9488" />
+        <rect x="212" y="106" width="5" height="16" rx="2" fill="#14B8A6" />
+        <text x="228" y="118" fontSize="7" fontWeight="700" fill="#0F766E">
+          Fragmento clave · 01:10
+        </text>
+        <rect x="176" y="132" width="196" height="18" rx="5" fill="#CCFBF1" />
+        <text x="274" y="144" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#115E59">
+          GUION 6W + ESCUCHA ACTIVA + REPREGUNTA
+        </text>
+        <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#115E59">
+          4.º SA7 · El arte de preguntar: Entrevista al conserje del cole
+        </text>
+      </svg>
+    );
+  }
+
   const isMazeTopic =
     topicId === 'llave-bosque' ||
     topicId === 'reloj-plaza' ||
