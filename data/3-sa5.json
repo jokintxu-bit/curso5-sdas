@@ -1,0 +1,2988 @@
+{
+  "id": "3-sa5",
+  "code": "SA5",
+  "title": "Perspectivas: el poder de tu voz",
+  "subtitle": "Distingue hechos de opiniones, entrena tu voz y la concordancia, y defiende tus razones en «El Gran Cónclave» para acordar un decálogo de convivencia.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "3.º de Primaria · Segundo Ciclo",
+  "trimester": "2.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · La palabra que da vida, convence e informa",
+  "mission": {
+    "badge": "Misión SA5 · El Gran Dilema",
+    "headline": "¡Usa el poder de tu voz para convencer con razones y llegar a un acuerdo justo!",
+    "contextStory": "Nuestro aula se ha convertido en un consejo de oradores. Ha estallado «El Gran Dilema»: un conflicto real del recreo —quién usa el balón, cómo se reparten los turnos y los espacios del patio— divide a la clase. Pero hemos abierto el «Botiquín de Palabras» porque sabemos que los conflictos no se resuelven peleando, sino hablando. Nuestra misión será separar hechos de opiniones, entrenar nuestra voz, escribir un Mapa de Orador con concordancia impecable y defender nuestras razones en «El Gran Cónclave» para crear entre todos un decálogo de convivencia del recreo.",
+    "challengeQuestion": "¿Cómo defiendo mi opinión con razones y escucho a los demás para llegar a un acuerdo?",
+    "finalProductTitle": "Debate «El Gran Cónclave» y Decálogo de Convivencia del Recreo",
+    "finalProductDescription": "Un guion argumentativo («Mapa de Orador» con al menos un hecho, una opinión, razones con conectores y concordancia sujeto-verbo revisada) defendido con prosodia y escucha activa en «El Gran Cónclave» (Audio 2), del que nace un decálogo consensuado para mejorar nuestro recreo.",
+    "emotionalPause": "Defender tu postura sin imponerte y aceptar que otra persona también puede tener razón es un superpoder de convivencia: escuchamos mirando, esperamos turno, parafraseamos al otro y discrepamos siempre de la idea, nunca de la persona.",
+    "campBaseNote": "Supera las 6 estaciones de nuestro Consejo de Oradores para desbloquear el Simulador de «El Gran Cónclave» y el Decálogo del Recreo. Si dudas en algún reto, tu tutor socrático investigará contigo paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Hecho",
+      "definition": "Dato, suceso o situación real que se puede comprobar, medir o verificar y sobre el que todas las personas pueden confirmar si es cierto o no.",
+      "example": "«El recreo dura treinta minutos y hoy solo hay una pista pintada en el patio.»",
+      "supportNote": "EN: Fact · VA: Fet · AR: حقيقة (haqiqa)"
+    },
+    {
+      "term": "Opinión",
+      "definition": "Idea, gusto o valoración personal sobre un tema que puede variar de una persona a otra y necesita razones para convencer.",
+      "example": "«Creo que repartir la pista por turnos sería más justo para toda la clase.»",
+      "supportNote": "EN: Opinion · VA: Opinió · AR: رأي (ra'y)"
+    },
+    {
+      "term": "Prosodia",
+      "definition": "Forma de usar la voz al hablar en público: volumen adecuado, dicción clara, ritmo equilibrado, pausas y entonación expresiva.",
+      "example": "Hacer una pausa breve antes de decir «porque» y vocalizar mirando al grupo.",
+      "supportNote": "EN: Prosody · VA: Prosòdia · AR: نبرة وإلقاء (nabra wa-ilqa')"
+    },
+    {
+      "term": "Concordancia sujeto-verbo",
+      "definition": "Acuerdo obligatorio en número (singular o plural) y persona entre quien realiza la acción (sujeto) y el verbo de la oración.",
+      "example": "«Los turnos ayudan al grupo» (plural + plural), nunca «Los turnos ayuda».",
+      "supportNote": "EN: Subject-verb agreement · VA: Concordança subjecte-verb · AR: مطابقة الفاعل والفعل (mutabaqat al-fa'il wal-fi'l)"
+    },
+    {
+      "term": "Discrepancia cortés",
+      "definition": "Manera respetuosa de expresar que no estás de acuerdo con una idea, parafraseando primero al compañero y rebatiendo el argumento sin atacar a la persona.",
+      "example": "«Entiendo que queráis jugar al balón todos los días; sin embargo, otros grupos también necesitan espacio seguro.»",
+      "supportNote": "EN: Polite disagreement · VA: Discrepància cortesa · AR: اختلاف مهذَّب (ikhtilaf muhadhdhab)"
+    },
+    {
+      "term": "Consenso",
+      "definition": "Acuerdo construido entre todas las personas del grupo acercando posturas e integrando distintas necesidades, sin imposiciones de unos pocos.",
+      "example": "Acordar entre toda la clase un decálogo de turnos y zonas compartidas para el recreo.",
+      "supportNote": "EN: Consensus · VA: Consens · AR: توافق وإجماع (tawafuq wa-ijma')"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE3",
+      "title": "Producción oral con prosodia y autorreflexión",
+      "officialText": "Producir textos orales y multimodales con coherencia, claridad y registro adecuados para expresar ideas, sentimientos y conceptos; construir conocimiento; establecer vínculos personales; y participar con autonomía y una actitud cooperativa y empática en interacciones orales variadas."
+    },
+    {
+      "id": "CE4",
+      "title": "Comprensión y análisis crítico de hechos frente a opiniones",
+      "officialText": "Comprender e interpretar textos escritos y multimodales, reconociendo el sentido global, las ideas principales y la información explícita, realizando reflexiones elementales sobre aspectos formales y de contenido, para adquirir y construir conocimiento y para responder a necesidades e intereses comunicativos diversos."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión lingüística: guion argumentativo y concordancia",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    },
+    {
+      "id": "CE10",
+      "title": "Convivencia democrática, escucha activa y consenso",
+      "officialText": "Poner las propias prácticas comunicativas al servicio de la convivencia democrática utilizando un lenguaje no discriminatorio e inclusivo, detectando y rechazando los abusos de poder a través de la palabra para favorecer un uso no solo eficaz sino también ético del lenguaje."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.1-hec",
+      "competencyId": "CE4",
+      "oaId": "OA1",
+      "oaTitle": "Distinguir hechos de opiniones en situaciones cotidianas del recreo",
+      "saberBasico": "B · Distinguir hechos de opiniones e información relevante",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL2",
+        "CC2",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Confundir una opinión dicha con mucha firmeza («opinión disfrazada de hecho») con un hecho comprobable.",
+      "teacherInterventionTip": "Mantener visible el cartel de hecho/opinión durante toda la SA. Aplicar siempre la prueba de oro: «¿Se puede comprobar con datos o midiendo?»."
+    },
+    {
+      "id": "9.1-gui",
+      "competencyId": "CE9",
+      "oaId": "OA2",
+      "oaTitle": "Redactar un guion de intervención con al menos un hecho y una opinión, con concordancia",
+      "saberBasico": "D · Guion argumentativo con concordancia sujeto-verbo",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Escribir opiniones sin razones o cometer fallos de concordancia entre el sujeto y el verbo en el borrador del Mapa de Orador.",
+      "teacherInterventionTip": "Usar el Mapa de Orador (Hecho + Opinión + Razones con conectores) y revisar siempre el propio guion junto al cartel de concordancia (Sesión 6); guion visible y troceado para TDAH."
+    },
+    {
+      "id": "3.1-pro",
+      "competencyId": "CE3",
+      "oaId": "OA3",
+      "oaTitle": "Expresar su intervención ajustando volumen, dicción y ritmo",
+      "saberBasico": "B · Prosodia: volumen, dicción y ritmo",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CCL5"
+      ],
+      "classroomRisk": "Leer el guion con voz plana, inaudible o acelerada sin aprovechar las pausas ni la entonación.",
+      "teacherInterventionTip": "Marcar sobre el guion con las tarjetas de entonación dónde subir la voz y dónde pausar (Sesión 4) antes de grabar el Audio 2 en El Gran Cónclave."
+    },
+    {
+      "id": "10.2-esc",
+      "competencyId": "CE10",
+      "oaId": "OA4",
+      "oaTitle": "Aplicar estrategias de escucha activa y de discrepancia cortés",
+      "saberBasico": "B · Escucha activa y discrepancia cortés",
+      "block": "Bloque B · Comunicación y Sentido socioafectivo",
+      "descriptors": [
+        "CCL5",
+        "CC3",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Preparar la respuesta propia sin escuchar al compañero, monopolizar turnos o atacar a la persona en lugar de la idea.",
+      "teacherInterventionTip": "Exigir parafrasear la idea del otro antes de discrepar (Sesión 7) y reforzar el papel del moderador en El Gran Cónclave: «se rebate la idea, no a la persona»."
+    },
+    {
+      "id": "10.2-con",
+      "competencyId": "CE10",
+      "oaId": "OA5",
+      "oaTitle": "Construir con el grupo un decálogo que resuelva un dilema del recreo mediante consenso",
+      "saberBasico": "B · Construcción de un decálogo por consenso",
+      "block": "Bloque B · Comunicación y Convivencia democrática",
+      "descriptors": [
+        "CCL5",
+        "CC3",
+        "CE1"
+      ],
+      "classroomRisk": "Quedarse atascados en el desacuerdo o redactar un decálogo impuesto solo por las voces que más hablan.",
+      "teacherInterventionTip": "Guiar la Sesión 9 hacia los puntos compartidos grabando la cápsula de acuerdos posibles y verificar en la Sesión 10 que el decálogo recoge el consenso de toda la clase."
+    },
+    {
+      "id": "3.1-ref",
+      "competencyId": "CE3",
+      "oaId": "OA6",
+      "oaTitle": "Reflexionar sobre su desempeño oral y gramatical escuchando su propia grabación",
+      "saberBasico": "B · Reflexión sobre el desempeño oral escuchando la propia grabación",
+      "block": "Bloque B · Comunicación y Metacognición",
+      "descriptors": [
+        "CCL5",
+        "CPSAA1",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Sentir vergüenza al oírse en el Audio 1 y juzgarse en negativo en lugar de fijar metas concretas y observar el progreso en el Audio 2.",
+      "teacherInterventionTip": "Enfocar el Espejo Sonoro (Sesión 3) en elegir dos metas concretas y comparar Audios 1 y 2 en la Sesión 10 para celebrar avances observables en el Ticket del Orador."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-hec",
+      "criterionId": "4.1-hec",
+      "dimension": "Hecho frente a opinión",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "No distingue hecho de opinión."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Los distingue a veces, sin justificar."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Distingue hecho de opinión y da ejemplos propios."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Detecta opiniones disfrazadas de hecho y lo razona."
+        }
+      ]
+    },
+    {
+      "id": "rub-gui",
+      "criterionId": "9.1-gui",
+      "dimension": "Guion argumentativo y concordancia",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Guion sin razones ni concordancia."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Guion incompleto o con fallos de concordancia."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Guion con hecho, opinión y razones, con concordancia correcta."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Guion sólido y bien construido que convence."
+        }
+      ]
+    },
+    {
+      "id": "rub-pro",
+      "criterionId": "3.1-pro",
+      "dimension": "Prosodia (volumen, dicción, ritmo)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Inaudible o monótono."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Prosodia irregular."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Volumen, dicción y ritmo adecuados."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Voz expresiva que capta y convence a la audiencia."
+        }
+      ]
+    },
+    {
+      "id": "rub-esc",
+      "criterionId": "10.2-esc",
+      "dimension": "Escucha activa y discrepancia cortés",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Interrumpe y no escucha."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Escucha de forma irregular."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Escucha, respeta turnos y discrepa con cortesía."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Escucha con empatía, parafrasea y rebate con respeto ejemplar."
+        }
+      ]
+    },
+    {
+      "id": "rub-con",
+      "criterionId": "10.2-con",
+      "dimension": "Consenso (decálogo)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "No participa en el acuerdo."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Participa de forma pasiva."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Aporta al decálogo y acepta el consenso."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Dinamiza el consenso e integra las distintas posturas."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st35-1",
+      "order": 1,
+      "title": "El Gran Dilema y Detectives de la Verdad",
+      "subtitle": "Abre el Botiquín de Palabras frente a un conflicto del recreo y aprende a cazar opiniones disfrazadas de hecho.",
+      "phase": "Enganchar y Explorar",
+      "sessionsRef": "Sesiones 1–2 · A1 y A2 · Ficha 1",
+      "icon": "Search",
+      "accentColor": "teal",
+      "criterionIds": [
+        "10.2-esc",
+        "4.1-hec"
+      ],
+      "oaIds": [
+        "OA4",
+        "OA1"
+      ],
+      "saberBasicoSummary": "Resolución dialogada de conflictos del recreo y distinción razonada entre hecho comprobable y opinión",
+      "introStory": "¡Suena el timbre del recreo y estalla «El Gran Dilema»! Dos grupos discuten por el uso del balón y la pista del patio. Antes de subir a «El Gran Cónclave», abriremos el «Botiquín de Palabras» y nos pondremos la lupa de Detectives de la Verdad para separar qué es un hecho comprobable y qué es una opinión.",
+      "helperPoster": {
+        "title": "Cartel de aula · Hecho frente a Opinión",
+        "subtitle": "Claves de las Sesiones 1 y 2 (Botiquín de Palabras y Ficha 1):",
+        "items": [
+          {
+            "label": "Botiquín de Palabras",
+            "detail": "Cuando surge un conflicto en el recreo, no se resuelve gritando ni quitando el balón: se resuelve escuchando y dando razones."
+          },
+          {
+            "label": "Hecho comprobable",
+            "detail": "Se puede medir, contar o comprobar en la realidad: «El recreo dura 30 minutos», «Hay una pista de balón»."
+          },
+          {
+            "label": "Opinión personal",
+            "detail": "Expresa gustos, deseos o valoraciones: «El fútbol es más divertido», «Me parece injusto»."
+          },
+          {
+            "label": "¡Alerta! Opinión disfrazada",
+            "detail": "Aunque alguien diga «Es un hecho que el balón es lo mejor», si no se puede comprobar sigue siendo una opinión."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st35-1-c1",
+          "conceptTag": "botiquin-palabras-conflicto",
+          "conceptLabel": "Elegir la vía dialogada con el Botiquín de Palabras ante un conflicto del recreo",
+          "type": "case-analysis",
+          "typeLabel": "El Gran Dilema · Sesión 1",
+          "criterionId": "10.2-esc",
+          "oaId": "OA4",
+          "saberBasico": "B · Escucha activa y resolución dialogada de conflictos",
+          "prompt": "Hoy en el recreo dos grupos se han enfadado porque ambos quieren usar la pista central al mismo tiempo. Riesgo de la Sesión 1: que se caliente el conflicto. ¿Qué respuesta aplica de verdad el «Botiquín de Palabras»?",
+          "contextCard": {
+            "badge": "Sesión 1 · El Gran Dilema",
+            "title": "¿Peleando o hablando?",
+            "body": "En nuestro Consejo de Oradores las diferencias del patio no se arreglan a empujones ni a gritos: la palabra respetuosa permite escuchar a todos y buscar una solución justa.",
+            "highlight": "Pregunta guía: ¿esta reacción calma el conflicto y abre el diálogo?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«¡Llegamos antes corriendo, así que la pista es nuestra y os aguantáis toda la semana!»",
+              "isCorrect": false,
+              "wrongHintBrief": "Imponer por la fuerza calienta el conflicto y deja fuera a la otra parte."
+            },
+            {
+              "id": "b",
+              "text": "«Paremos un minuto sin gritar: contemos primero qué necesita cada grupo en la pista y llevemos nuestras razones a El Gran Cónclave para acordar turnos justos.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Nos escondemos el balón para que nadie pueda jugar en todo el patio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Esconder el material castiga a todos y no resuelve el problema."
+            },
+            {
+              "id": "d",
+              "text": "«Decimos que el otro grupo siempre estropea el recreo y no les hablamos más.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Acusar a las personas y dejar de hablar rompe la convivencia."
+            }
+          ],
+          "positiveFeedback": "¡Primer uso brillante del Botiquín de Palabras! Frenar el enfado, escuchar qué necesita cada grupo y llevar las razones al debate convierte una pelea en oportunidad de acuerdo.",
+          "missionConnection": "Esta actitud serena es el punto de partida de toda la SA5 hacia nuestro Decálogo del Recreo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-1-c1-s1",
+              "stepTitle": "Paso 1 · Comprobar qué pasa si gritamos o imponemos",
+              "question": "Si un grupo grita «la pista es nuestra y os aguantáis», ¿se resuelve el conflicto del recreo para el resto del curso?",
+              "clue": "Piensa cómo se sentirá el otro grupo mañana al bajar al patio.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No, el enfado crecerá cada día y volverá la pelea mañana.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Imponer a la fuerza nunca arregla un problema de convivencia."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, porque quien corre más rápido siempre tiene la razón.",
+                  "isRightDirection": false,
+                  "feedback": "Llegar primero corriendo no reparte el patio de forma justa para toda la clase."
+                }
+              ]
+            },
+            {
+              "id": "st35-1-c1-s2",
+              "stepTitle": "Paso 2 · Abrir la puerta del diálogo",
+              "question": "¿Cuál de las opciones propone parar sin gritar, escuchar qué necesita cada grupo y buscar turnos justos en El Gran Cónclave?",
+              "clue": "Busca la frase que invita a hablar y acordar turnos.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que propone parar, escuchar las necesidades de cada grupo y acordar turnos en El Gran Cónclave.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y marca esa respuesta."
+                },
+                {
+                  "id": "b",
+                  "text": "La que propone esconder el balón para que no juegue nadie.",
+                  "isRightDirection": false,
+                  "feedback": "Esconder el balón no usa la palabra ni busca una solución justa."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-1-c1-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Resolver con la palabra",
+            "prompt": "Dos parejas discuten porque quieren sentarse en el único banco con sombra del patio. ¿Cuál es la solución del Botiquín de Palabras?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Hablemos con calma: podemos repartir el banco o hacer turnos de quince minutos para que las dos parejas disfruten de la sombra.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Quien empuje más fuerte se queda el banco todo el recreo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Empujar calienta el conflicto y hace daño."
+              },
+              {
+                "id": "c",
+                "text": "«Les gritamos que nunca comparten nada.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Gritar y acusar bloquea cualquier acuerdo."
+              }
+            ],
+            "positiveFeedback": "¡Estupendo! Proponer turnos con calma abre el camino hacia el consenso.",
+            "socraticMiniHint": "Elige la respuesta que calma la situación y ofrece un acuerdo justo hablando."
+          }
+        },
+        {
+          "id": "st35-1-c2",
+          "conceptTag": "clasificar-hecho-opinion",
+          "conceptLabel": "Distinguir un hecho comprobable de una opinión personal",
+          "type": "classification",
+          "typeLabel": "Detectives de la verdad · Ficha 1",
+          "criterionId": "4.1-hec",
+          "oaId": "OA1",
+          "saberBasico": "B · Distinguir hechos de opiniones e información relevante",
+          "prompt": "En tu trío de «Detectives de la verdad» estáis clasificando tarjetas sobre el recreo (Ficha 1). ¿Cuál de estas cuatro frases es un HECHO comprobable y NO una opinión?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 1",
+            "title": "La prueba del detective",
+            "body": "Para saber si una frase es un hecho, hazte siempre la pregunta mágica: «¿Podemos comprobarlo mirando, contando o midiendo en el colegio?».",
+            "highlight": "Si depende del gusto o parecer de cada uno, es una opinión."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Jugar al balón prisionero es mil veces más divertido que saltar a la comba.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Más divertido» depende del gusto de cada persona: es una opinión."
+            },
+            {
+              "id": "b",
+              "text": "«El recreo de 3.º dura treinta minutos y en el patio hay una única pista marcada con líneas blancas.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Nuestro patio debería ser el doble de grande porque así sería genial.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Debería ser» y «sería genial» expresan un deseo u opinión, no un dato comprobable."
+            },
+            {
+              "id": "d",
+              "text": "«Los juegos de mesa en el recreo son muy aburridos para los mayores.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Aburridos» es una valoración personal: a otros compañeros les encantan."
+            }
+          ],
+          "positiveFeedback": "¡Lupa de oro! Podemos mirar el reloj para comprobar los treinta minutos y bajar al patio para contar la única pista pintada: es un hecho 100 % verificable.",
+          "missionConnection": "Cuando redactes tu Mapa de Orador en la Sesión 5, necesitarás empezar con un hecho real como este para sostener tu opinión.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-1-c2-s1",
+              "stepTitle": "Paso 1 · Aplicar la prueba de comprobación",
+              "question": "¿Se puede medir con un reloj o comprobar con los ojos si el balón prisionero es «más divertido» que la comba?",
+              "clue": "Piensa si dos amigos pueden opinar distinto sobre qué juego les divierte más.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No, porque cada niño disfruta con juegos distintos; eso es una opinión.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Lo que depende del gusto personal es siempre opinión."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, si a mí me divierte mucho entonces es un hecho.",
+                  "isRightDirection": false,
+                  "feedback": "Que te guste mucho a ti lo convierte en tu opinión, no en un hecho comprobable para todos."
+                }
+              ]
+            },
+            {
+              "id": "st35-1-c2-s2",
+              "stepTitle": "Paso 2 · Localizar el dato verificable",
+              "question": "¿Qué tarjeta contiene números y elementos del patio que cualquiera puede comprobar en el colegio?",
+              "clue": "Fíjate en los treinta minutos y la única pista marcada.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La de los treinta minutos de recreo y la única pista marcada con líneas blancas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Eso es un hecho comprobable. Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice que el patio debería ser el doble de grande.",
+                  "isRightDirection": false,
+                  "feedback": "«Debería ser» es una propuesta u opinión, no un hecho actual."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-1-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Hecho o opinión",
+            "prompt": "¿Cuál de estas frases sobre el recreo es un HECHO comprobable?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Esta semana doce alumnos de 3.º han apuntado su nombre en la lista de juegos de mesa.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Los juegos de mesa son el mejor invento del colegio.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«El mejor invento» es una valoración personal (opinión)."
+              },
+              {
+                "id": "c",
+                "text": "«Creo que todos deberían jugar al ajedrez los viernes.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Creo que deberían...» es una opinión."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Basta mirar la lista y contar los doce nombres para comprobar ese hecho.",
+            "socraticMiniHint": "Elige la frase que se puede comprobar contando en una lista real."
+          }
+        },
+        {
+          "id": "st35-1-c3",
+          "conceptTag": "opinion-disfrazada-de-hecho",
+          "conceptLabel": "Detectar una opinión disfrazada de hecho y justificar por qué no es un hecho",
+          "type": "case-analysis",
+          "typeLabel": "Alerta · Opinión disfrazada de hecho",
+          "criterionId": "4.1-hec",
+          "oaId": "OA1",
+          "saberBasico": "B · Distinguir hechos de opiniones e información relevante",
+          "prompt": "¡Atención al error más frecuente de toda la SA5! Un compañero dice con voz muy segura: «Es un hecho demostrado y clarísimo que el fútbol es el único deporte que merece usar la pista grande». ¿Por qué es una OPINIÓN DISFRAZADA DE HECHO?",
+          "contextCard": {
+            "badge": "Sesión 2 · Nivel 4 de la Rúbrica",
+            "title": "Quitar el disfraz a las opiniones firmes",
+            "body": "Riesgo de la Sesión 2: confundir una opinión dicha con mucha firmeza («es evidente», «todo el mundo sabe», «es un hecho que es mejor») con un hecho real.",
+            "highlight": "Regla del Detective: las palabras seguras no convierten una opinión en un hecho."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Porque, aunque empiece diciendo «es un hecho demostrado», decidir qué deporte «merece» la pista es una valoración personal que no se puede medir ni comprobar objetivamente.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No está disfrazada: como dice «es un hecho demostrado», entonces ya es un hecho verdadero.",
+              "isCorrect": false,
+              "wrongHintBrief": "Decir «es un hecho» delante no hace comprobable una preferencia personal."
+            },
+            {
+              "id": "c",
+              "text": "Porque el fútbol no existe en los colegios.",
+              "isCorrect": false,
+              "wrongHintBrief": "El fútbol sí existe; lo que es opinión es decir que es el único que merece la pista."
+            },
+            {
+              "id": "d",
+              "text": "Porque es una frase demasiado larga para el debate.",
+              "isCorrect": false,
+              "wrongHintBrief": "La diferencia entre hecho y opinión no depende de si la frase es corta o larga."
+            }
+          ],
+          "positiveFeedback": "¡Nivel 4 de Detective de la Verdad! Desenmascaraste el disfraz: añadir «es un hecho demostrado» delante no convierte una preferencia («merece») en un dato verificable.",
+          "missionConnection": "Si en El Gran Cónclave alguien disfraza su opinión de hecho, ya sabrás detectarlo y razonarlo con respeto.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-1-c3-s1",
+              "stepTitle": "Paso 1 · Mirar debajo del disfraz",
+              "question": "Si yo digo «Es un hecho clarísimo que el helado de fresa es mejor que el de chocolate», ¿basta decir «es un hecho» para que deje de ser mi gusto personal?",
+              "clue": "Pregúntate si se puede comprobar con una regla o báscula qué sabor es «mejor».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No; aunque lleve esas palabras delante, sigue siendo una valoración personal.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso es precisamente una «opinión disfrazada de hecho»."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, si lo digo muy convencido se vuelve un hecho.",
+                  "isRightDirection": false,
+                  "feedback": "Estar muy convencido no convierte un gusto en un hecho comprobable."
+                }
+              ]
+            },
+            {
+              "id": "st35-1-c3-s2",
+              "stepTitle": "Paso 2 · Razonar el caso del patio",
+              "question": "En la frase del compañero sobre el fútbol, ¿qué palabra delata que es un juicio de valor y no un dato comprobable?",
+              "clue": "Fíjate en «el único deporte que merece usar la pista grande».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Que «merece» usar la pista en exclusiva es una valoración personal, no algo medible.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Vuelve al reto y selecciona esa explicación razonada."
+                },
+                {
+                  "id": "b",
+                  "text": "Que la frase es muy larga.",
+                  "isRightDirection": false,
+                  "feedback": "Un hecho puede ser largo y una opinión muy corta; lo clave es si se puede comprobar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-1-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Cazar el disfraz",
+            "prompt": "¿Cuál de estas frases es una OPINIÓN DISFRAZADA DE HECHO?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Todo el mundo sabe que jugar sin balón es una pérdida de tiempo total.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«El patio tiene dos fuentes de agua junto a la entrada.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso sí es un hecho comprobable: podemos contar las dos fuentes."
+              },
+              {
+                "id": "c",
+                "text": "«En mi opinión, sería bonito organizar un torneo de comba.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Esa es una opinión sincera y abierta («en mi opinión»), no va disfrazada de hecho."
+              }
+            ],
+            "positiveFeedback": "¡Excelente ojo crítico! «Todo el mundo sabe que...» intenta disfrazar de verdad absoluta una valoración personal.",
+            "socraticMiniHint": "Busca la frase que presenta un juicio personal como si fuera una verdad indiscutible."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 1",
+        "prompt": "¡Misión de detective completada! Ya sabes abrir el Botiquín de Palabras y desenmascarar opiniones disfrazadas de hechos. ¡Pasamos al Espejo Sonoro y al Gimnasio de la Voz!"
+      }
+    },
+    {
+      "id": "st35-2",
+      "order": 2,
+      "title": "El Espejo Sonoro y el Gimnasio de la Voz",
+      "subtitle": "Escucha tu grabación sin vergüenza para fijar metas concretas y entrena volumen, dicción y pausas.",
+      "phase": "Explorar y Explicar",
+      "sessionsRef": "Sesiones 3–4 · A3 y A4 · Audio 1",
+      "icon": "Mic",
+      "accentColor": "amber",
+      "criterionIds": [
+        "3.1-pro",
+        "3.1-ref"
+      ],
+      "oaIds": [
+        "OA3",
+        "OA6"
+      ],
+      "saberBasicoSummary": "Autodiagnóstico vocal (Audio 1 + dos metas) y entrenamiento de la prosodia (volumen, dicción, ritmo y pausas)",
+      "introStory": "¡Una buena idea mal dicha pierde fuerza! En El Espejo Sonoro grabamos nuestro primer audio (Audio 1) para escucharnos por primera vez con calma, y después entramos en el Gimnasio de la Voz con las tarjetas de entonación para entrenar el volumen, la dicción y las pausas.",
+      "helperPoster": {
+        "title": "Cartel de aula · El Gimnasio de la Voz (Prosodia)",
+        "subtitle": "Claves de las Sesiones 3 y 4 para hablar con seguridad:",
+        "items": [
+          {
+            "label": "Espejo Sonoro (Audio 1)",
+            "detail": "Escucharse al principio da un poco de corte, pero NO es para juzgarse: sirve para elegir 2 metas concretas de mejora."
+          },
+          {
+            "label": "Volumen",
+            "detail": "Ni tan bajito que no llegue a la última fila ni a gritos: firme, claro y dirigido a quien escucha."
+          },
+          {
+            "label": "Dicción y ritmo",
+            "detail": "Pronunciar bien las terminaciones de las palabras y hablar sin correr como un tren sin frenos."
+          },
+          {
+            "label": "Pausas y entonación",
+            "detail": "Marca en tu guion dónde hacer una pausa breve (/) y dónde subir la entonación para evitar leer plano."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st35-2-c1",
+          "conceptTag": "espejo-sonoro-dos-metas",
+          "conceptLabel": "Superar la vergüenza en el Audio 1 fijando dos metas concretas de mejora vocal",
+          "type": "case-analysis",
+          "typeLabel": "El Espejo Sonoro · Sesión 3",
+          "criterionId": "3.1-ref",
+          "oaId": "OA6",
+          "saberBasico": "B · Reflexión sobre el desempeño oral escuchando la propia grabación",
+          "prompt": "Riesgo de la Sesión 3: sentir vergüenza al oír tu propia voz en el Audio 1. Tras escuchar su grabación diagnóstica, cuatro estudiantes reaccionan así. ¿Quién usa de verdad El Espejo Sonoro para mejorar?",
+          "contextCard": {
+            "badge": "Sesión 3 · Audio 1 (diagnóstico)",
+            "title": "Escucharse para crecer, no para juzgarse",
+            "body": "Casi todo el mundo se sorprende la primera vez que escucha su voz grabada. El objetivo del Audio 1 es detectar dos metas concretas y medibles para comprobar luego tu avance en el Audio 2.",
+            "highlight": "Meta útil = concreta y entrenable (volumen, pausas, velocidad o vocalización)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«¡Qué voz tan rara tengo! Borro el audio y no quiero volver a grabarme nunca más.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Juzgarte en negativo y borrar el audio te impide ver cuánto mejorarás en el Audio 2."
+            },
+            {
+              "id": "b",
+              "text": "«Al oírme he visto que hablo muy rápido al final y bajo la voz en los puntos. Mis dos metas son: hacer una pausa breve en cada punto y mantener el volumen hasta la última palabra.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Mi meta es hablar perfecto y ser el mejor de toda la clase.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Hablar perfecto» es demasiado vago y no señala ningún hábito vocal concreto."
+            },
+            {
+              "id": "d",
+              "text": "«No me he escuchado porque ya sé que lo hago muy bien.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin escuchar el Audio 1 no hay autodiagnóstico real."
+            }
+          ],
+          "positiveFeedback": "¡Actitud de gran orador! Has transformado la sorpresa inicial en dos metas clarísimas y entrenables (pausa en los puntos + mantener el volumen al final).",
+          "missionConnection": "En la Sesión 10 volverás a oír este Audio 1 junto al Audio 2 de El Gran Cónclave y te sorprenderá ver cuánto has avanzado.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-2-c1-s1",
+              "stepTitle": "Paso 1 · ¿Juzgarse o marcar metas?",
+              "question": "Si al escuchar el Audio 1 digo «qué voz tan rara tengo, lo borro», ¿he aprendido qué entrenar mañana en el Gimnasio de la Voz?",
+              "clue": "Recuerda la nota de la S3: enfoca en dos metas concretas, no en juzgarte.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No; borrarlo por vergüenza no me dice qué mejorar ni cómo practicar.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! El audio es una foto de salida para mejorar, no un examen para criticarse."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, porque así nadie oye mi voz.",
+                  "isRightDirection": false,
+                  "feedback": "Esconder la grabación te quita la herramienta para ver tu progreso en la Sesión 10."
+                }
+              ]
+            },
+            {
+              "id": "st35-2-c1-s2",
+              "stepTitle": "Paso 2 · Elegir dos metas concretas y entrenables",
+              "question": "Compara «hablar perfecto» con «hacer una pausa breve en cada punto y mantener el volumen hasta el final». ¿Cuál puedes entrenar mañana?",
+              "clue": "Una meta buena te dice exactamente qué acción hacer con tu voz.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Hacer pausa en cada punto y mantener el volumen hasta la última palabra.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Son dos metas claras y medibles. Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«Hablar perfecto y ser el mejor.»",
+                  "isRightDirection": false,
+                  "feedback": "Eso no te indica qué aspecto concreto de la prosodia entrenar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-2-c1-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Fijar metas en el Espejo Sonoro",
+            "prompt": "Al escuchar tu Audio 1 notas que te comes la letra «s» final y miras solo al suelo. ¿Qué dos metas concretas anotas?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«1) Pronunciar con claridad las terminaciones en -s; 2) Levantar la mirada hacia mis compañeros al empezar cada razón.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«1) No hablar nunca en clase; 2) Que hable otro.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Evitar hablar no entrena tu voz ni te da voz en el recreo."
+              },
+              {
+                "id": "c",
+                "text": "«1) Hacerlo genial; 2) Sacar buena nota.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No describe qué acciones concretas vas a practicar con tu voz."
+              }
+            ],
+            "positiveFeedback": "¡Genial! Dos metas concretas que se notan enseguida cuando vuelvas a grabarte.",
+            "socraticMiniHint": "Elige las dos metas que indican exactamente qué hacer con tu pronunciación y tu mirada."
+          }
+        },
+        {
+          "id": "st35-2-c2",
+          "conceptTag": "gimnasio-voz-pausas-volumen",
+          "conceptLabel": "Controlar el volumen, la dicción y las pausas para evitar leer de forma plana",
+          "type": "decision",
+          "typeLabel": "Gimnasio de la voz · Sesión 4",
+          "criterionId": "3.1-pro",
+          "oaId": "OA3",
+          "saberBasico": "B · Prosodia: volumen, dicción y ritmo",
+          "prompt": "Riesgo de la Sesión 4: «leer plano», todo igual y sin aire. Vamos a practicar esta frase con las tarjetas de entonación: «En nuestro patio hay una sola pista. Por eso, propongo turnos rotativos para que todos podamos jugar». ¿Cómo conviene marcar el guion para leerla con prosodia expresiva?",
+          "contextCard": {
+            "badge": "Sesión 4 · Tarjetas de entonación",
+            "title": "Marcar pausas y énfasis en el guion",
+            "body": "Antes de leer en voz alta, los buenos oradores subrayan las palabras clave donde suben un poco la energía y dibujan una barra (/) donde hacen una pausa breve para respirar.",
+            "highlight": "Una pausa bien puesta hace que todo el aula te escuche con atención."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Leerla de un solo tirón sin respirar y con el mismo tono aburrido de principio a fin.",
+              "isCorrect": false,
+              "wrongHintBrief": "Leer plano sin pausas hace que la audiencia desconecte enseguida."
+            },
+            {
+              "id": "b",
+              "text": "Hacer una pausa clara tras el punto («una sola pista /»), remarcar con voz firme «Por eso» y «turnos rotativos», y vocalizar claro el cierre «para que todos podamos jugar».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Gritar muy fuerte las tres primeras palabras y susurrar tan bajo el resto que nadie oiga la propuesta.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un volumen irregular impide entender lo más importante: tu propuesta."
+            },
+            {
+              "id": "d",
+              "text": "Parar después de cada palabra individual («En / nuestro / patio / hay...») como un robot.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cortar cada palabra rompe el ritmo natural y dificulta comprender la idea."
+            }
+          ],
+          "positiveFeedback": "¡Entrenamiento de diez en el Gimnasio de la Voz! Pausar en el punto, destacar el conector «Por eso» y tu propuesta «turnos rotativos», y cerrar con dicción clara atrapa al público.",
+          "missionConnection": "Cuando ensayes tu guion propio, marca tus pausas y palabras clave con lápiz igual que has hecho aquí.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-2-c2-s1",
+              "stepTitle": "Paso 1 · ¿Dónde van las pausas naturales?",
+              "question": "¿Conviene cortar después de cada palabra como un robot, no respirar nunca o hacer una pausa breve en los signos de puntuación (punto y coma)?",
+              "clue": "Los puntos y las comas son las señales de tráfico de nuestra respiración.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Hacer una pausa breve en el punto y tras «Por eso,» para respirar y dar claridad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Las pausas respetan las ideas y dan ritmo."
+                },
+                {
+                  "id": "b",
+                  "text": "Leer todo de golpe sin pausar ni respirar.",
+                  "isRightDirection": false,
+                  "feedback": "Sin pausas te quedas sin aire y la frase suena plana y apresurada."
+                }
+              ]
+            },
+            {
+              "id": "st35-2-c2-s2",
+              "stepTitle": "Paso 2 · ¿Qué palabras merecen énfasis?",
+              "question": "Si queremos que la clase recuerde nuestra solución, ¿qué palabras conviene destacar con voz firme y clara?",
+              "clue": "Fíjate en el conector «Por eso» y en la solución «turnos rotativos».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Por eso» y «turnos rotativos», manteniendo una dicción clara hasta el final.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Vuelve al reto y selecciona esa marca prosódica."
+                },
+                {
+                  "id": "b",
+                  "text": "Gritar las tres primeras palabras y bajar a susurro inaudible en la propuesta.",
+                  "isRightDirection": false,
+                  "feedback": "Si susurras la propuesta, nadie sabrá qué estás defendiendo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-2-c2-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Entonación expresiva",
+            "prompt": "¿Cuál de estas actitudes demuestra un buen control de la PROSODIA al presentar una propuesta en clase?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Proyectar la voz para que llegue a toda la clase, vocalizar claro y hacer pausas breves antes de mis razones principales.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Hablar tan rápido que se junten todas las palabras para terminar en diez segundos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Correr estropea la dicción y hace que nadie entienda tus razones."
+              },
+              {
+                "id": "c",
+                "text": "Mirar la mesa y hablar con un hilillo de voz casi inaudible.",
+                "isCorrect": false,
+                "wrongHintBrief": "Si la voz es inaudible, tu buena idea no llega a la audiencia."
+              }
+            ],
+            "positiveFeedback": "¡Estupendo! Volumen, dicción y pausas equilibradas son la receta de una voz que convence.",
+            "socraticMiniHint": "Elige la opción que equilibra volumen claro, buena pronunciación y pausas."
+          }
+        },
+        {
+          "id": "st35-2-c3",
+          "conceptTag": "entonacion-segun-intencion",
+          "conceptLabel": "Ajustar la entonación (pregunta, propuesta, escucha) para captar a la audiencia",
+          "type": "decision",
+          "typeLabel": "Tarjetas de entonación · Sesión 4",
+          "criterionId": "3.1-pro",
+          "oaId": "OA3",
+          "saberBasico": "B · Prosodia: volumen, dicción y ritmo",
+          "prompt": "En El Gran Cónclave vas a empezar con una pregunta para hacer pensar a la clase: «¿De verdad queremos pasar otro recreo discutiendo por la pista?». ¿Qué uso de la voz hace que esa apertura capte de inmediato a toda la audiencia?",
+          "contextCard": {
+            "badge": "Sesión 4 · Nivel 4 de Prosodia",
+            "title": "La voz que capta y convence",
+            "body": "Una pregunta retórica al inicio del debate funciona solo si nuestra voz sube con tono de pregunta real y dejamos un segundo de silencio después para que todos piensen.",
+            "highlight": "El silencio de un segundo después de una pregunta tiene muchísimo poder."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Usar una entonación real de pregunta mirando al grupo, vocalizar con calma y dejar una pausa breve de un segundo antes de presentar mi propuesta.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leerla con tono enfadado y agresivo señalando con el dedo al otro bando.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un tono agresivo cierra la escucha y calienta el conflicto."
+            },
+            {
+              "id": "c",
+              "text": "Leerla como si fuera una afirmación plana, sin tono de pregunta y pegando la siguiente frase sin respirar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin entonación interrogativa ni pausa, la pregunta pierde su efecto."
+            },
+            {
+              "id": "d",
+              "text": "Reírme mientras la leo mirando al suelo para que no me escuchen.",
+              "isCorrect": false,
+              "wrongHintBrief": "Impide que la audiencia tome en serio tu intervención."
+            }
+          ],
+          "positiveFeedback": "¡Voz de nivel avanzado! Entonación interrogativa auténtica, mirada abierta al grupo y una pausa breve para pensar hacen que toda la clase te preste atención.",
+          "missionConnection": "Ahora que tu voz está entrenada, vamos al Laboratorio de Guiones a construir tus argumentos.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-2-c3-s1",
+              "stepTitle": "Paso 1 · Cuidar el tono emocional",
+              "question": "Si lanzamos esa pregunta con tono agresivo y señalando con el dedo, ¿conseguimos acercar posturas o poner a los demás a la defensiva?",
+              "clue": "Recuerda que en SA5 queremos convencer con razones y respeto.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Los ponemos a la defensiva; es mucho mejor un tono sereno, expresivo y respetuoso.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La firmeza respetuosa convence mucho más que el enfado."
+                },
+                {
+                  "id": "b",
+                  "text": "Con enfado nos harán caso más rápido.",
+                  "isRightDirection": false,
+                  "feedback": "El tono agresivo provoca respuestas agresivas y bloquea el acuerdo."
+                }
+              ]
+            },
+            {
+              "id": "st35-2-c3-s2",
+              "stepTitle": "Paso 2 · Dar espacio a la pregunta",
+              "question": "Después de formular una buena pregunta mirando al grupo, ¿qué recurso de ritmo ayuda a que la clase reflexione?",
+              "clue": "Piensa en el poder de detenerse un segundo antes de continuar.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Dejar una pausa breve de un segundo y luego presentar la propuesta con claridad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Vuelve al reto y elige esa estrategia vocal."
+                },
+                {
+                  "id": "b",
+                  "text": "Seguir hablando rapidísimo sin cambiar el tono.",
+                  "isRightDirection": false,
+                  "feedback": "Sin entonación de pregunta ni pausa, el público ni nota que has preguntado."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-2-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Pausas que convencen",
+            "prompt": "¿Por qué conviene hacer una pausa breve justo después de plantear una pregunta al público en un debate?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Porque da tiempo a la audiencia para pensar y capta su atención antes de escuchar nuestra razón.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Para hacer perder el tiempo al moderador.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una pausa breve de un segundo al servicio de la claridad, no una pérdida de tiempo."
+              },
+              {
+                "id": "c",
+                "text": "No conviene hacer pausas nunca en un debate.",
+                "isCorrect": false,
+                "wrongHintBrief": "Las pausas controladas son parte esencial de una buena prosodia."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Un segundo de silencio bien puesto multiplica la fuerza de tu voz.",
+            "socraticMiniHint": "Piensa en qué consigue ese breve silencio en quien te escucha."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 2",
+        "prompt": "¡Gimnasio de la Voz completado! Ya sabes escucharte con metas claras y usar volumen, dicción y pausas con seguridad. ¡Vamos al Laboratorio de Guiones en la Estación 3!"
+      }
+    },
+    {
+      "id": "st35-3",
+      "order": 3,
+      "title": "Laboratorio de Guiones: El Mapa de Orador",
+      "subtitle": "Construye tu intervención combinando un hecho comprobable, tu opinión clara y razones enlazadas con conectores.",
+      "phase": "Elaborar · Producción",
+      "sessionsRef": "Sesión 5 · A5 · Ficha 3",
+      "icon": "FileText",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "9.1-gui"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Estructura del guion argumentativo (Mapa de Orador: hecho + opinión + razones con banco de conectores)",
+      "introStory": "¡Bienvenidos al Laboratorio de Guiones! Para defender tu idea en «El Gran Cónclave» sin quedarte en blanco ni soltar opiniones sueltas, vamos a rellenar nuestro «Mapa de Orador» (Ficha 3). Tendrá tres piezas obligatorias: un HECHO real, tu OPINIÓN clara y RAZONES sólidas unidas con nuestro Banco de Conectores.",
+      "helperPoster": {
+        "title": "Cartel de aula · El Mapa de Orador (Ficha 3)",
+        "subtitle": "Las tres piezas que sostienen un buen guion argumentativo:",
+        "items": [
+          {
+            "label": "1. Hecho comprobable",
+            "detail": "Arranca con un dato real del recreo que todos puedan comprobar («En el patio solo hay una pista...»)."
+          },
+          {
+            "label": "2. Opinión / Propuesta",
+            "detail": "Expresa con respeto lo que propones («Por eso propongo organizar turnos semanales...»)."
+          },
+          {
+            "label": "3. Razones + Conectores",
+            "detail": "Explica el porqué usando el Banco de Conectores: «porque», «ya que», «además», «por eso», «sin embargo»."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st35-3-c1",
+          "conceptTag": "mapa-orador-tres-piezas",
+          "conceptLabel": "Comprobar que el guion incluye hecho, opinión y razones con porqué",
+          "type": "case-analysis",
+          "typeLabel": "El Mapa de Orador · Ficha 3",
+          "criterionId": "9.1-gui",
+          "oaId": "OA2",
+          "saberBasico": "D · Guion argumentativo con hecho, opinión y razones",
+          "prompt": "Riesgo de la Sesión 5: entregar una «opinión sin razones». Revisa estos cuatro borradores de la Ficha 3 sobre el balón en el recreo. ¿Cuál incluye las TRES piezas completas del Mapa de Orador (HECHO + OPINIÓN + RAZÓN)?",
+          "contextCard": {
+            "badge": "Sesión 5 · Ficha 3",
+            "title": "Checklist del Mapa de Orador",
+            "body": "Un buen guion de debate nunca se queda en «quiero esto porque sí». Apoya su propuesta en un hecho real del patio y da una razón clara para convencer.",
+            "highlight": "Busca: 1) Dato comprobable · 2) Propuesta clara · 3) Porqué real."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Quiero jugar al fútbol todos los días porque sí y porque mola muchísimo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No aporta ningún hecho comprobable y «porque sí / porque mola» no es una razón sólida."
+            },
+            {
+              "id": "b",
+              "text": "«En el patio hay una sola pista para los cinco días de recreo (hecho). Propongo reservar dos días para balón y tres para otros juegos (opinión), porque así todos los niños y niñas disfrutan de un espacio seguro sin pelotazos (razón).»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«El recreo empieza a las once y media y termina a las doce.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Solo da un hecho sobre el horario, pero falta la opinión/propuesta y la razón."
+            },
+            {
+              "id": "d",
+              "text": "«Creo que el patio es pequeño. Gracias por escuchar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Falta el hecho comprobable, la propuesta concreta y las razones."
+            }
+          ],
+          "positiveFeedback": "¡Mapa de Orador completo! Une un hecho real (una pista para cinco días), una propuesta concreta (reparto por días) y una razón solidaria que convence a todos.",
+          "missionConnection": "Con este esquema visible sobre la mesa (genial también como apoyo visual en el debate), nunca te quedarás sin palabras.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-3-c1-s1",
+              "stepTitle": "Paso 1 · Descartar «porque sí» y guiones incompletos",
+              "question": "Si alguien escribe solo la hora del recreo o dice «porque mola muchísimo», ¿ha completado el Mapa de Orador?",
+              "clue": "Comprueba si faltan la propuesta o una razón que beneficie al grupo.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No; falta una propuesta clara respaldada por un hecho y una razón de verdad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ya hemos descartado las opciones incompletas."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, con decir «porque mola» ya vale como razón.",
+                  "isRightDirection": false,
+                  "feedback": "«Porque mola» solo repite que te gusta, pero no explica por qué es bueno para toda la clase."
+                }
+              ]
+            },
+            {
+              "id": "st35-3-c1-s2",
+              "stepTitle": "Paso 2 · Comprobar las tres piezas juntas",
+              "question": "¿Cuál de las opciones presenta primero un hecho verificable (una pista para cinco días), luego la propuesta y después el «porque»?",
+              "clue": "Busca el texto sobre reservar dos días para balón y tres para otros juegos.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que parte de la única pista para cinco días, propone reparto por días y explica que así todos juegan seguros.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Ese Mapa de Orador es un modelo perfecto. Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que solo dice «Creo que el patio es pequeño».",
+                  "isRightDirection": false,
+                  "feedback": "Ahí no hay ni dato comprobable ni propuesta ni razones."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-3-c1-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Completar el Mapa de Orador",
+            "prompt": "Tienes el hecho («Esta semana catorce niños han pedido juegos de mesa») y la opinión («Propongo abrir una mesa de juegos bajo el porche»). ¿Qué pieza completa mejor el Mapa de Orador?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«...porque así quienes prefieren un recreo tranquilo tienen un espacio cubierto y ordenado para compartir partidas.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«...porque sí y punto.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Porque sí» no añade ninguna razón real."
+              },
+              {
+                "id": "c",
+                "text": "«...y ya está.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Deja el Mapa de Orador sin explicación del porqué."
+              }
+            ],
+            "positiveFeedback": "¡Genial! Esa razón convierte tu propuesta en un argumento muy sólido.",
+            "socraticMiniHint": "Elige la continuación que explica el beneficio real para los compañeros."
+          }
+        },
+        {
+          "id": "st35-3-c2",
+          "conceptTag": "banco-conectores-guion",
+          "conceptLabel": "Elegir conectores adecuados del Banco de Conectores para unir hecho, opinión y razones",
+          "type": "editing-lab",
+          "typeLabel": "Banco de Conectores · Sesión 5",
+          "criterionId": "9.1-gui",
+          "oaId": "OA2",
+          "saberBasico": "D · Uso de conectores en el guion argumentativo",
+          "prompt": "Usa el Banco de Conectores del aula para unir estas ideas de tu Mapa de Orador sin que queden sueltas:\n«Hay una sola fuente cerca de las pistas. ___ propongo hacer fila ordenada ___ así todos bebemos agua sin empujarnos y, ___, llegamos antes a clase.»",
+          "contextCard": {
+            "badge": "Sesión 5 · Banco de Conectores",
+            "title": "Puentes entre ideas",
+            "body": "Cada conector cumple una función diferente: «por eso» introduce una consecuencia o propuesta, «porque / ya que» introduce la causa o razón, y «además» suma una segunda razón.",
+            "highlight": "Lee la frase entera probando los conectores para ver si tiene sentido lógico."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Por eso / porque / además",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Aunque / pero / sin embargo",
+              "isCorrect": false,
+              "wrongHintBrief": "Esos tres conectores indican oposición y aquí estamos sumando consecuencia y razones a favor."
+            },
+            {
+              "id": "c",
+              "text": "Porque / por eso / pero",
+              "isCorrect": false,
+              "wrongHintBrief": "Están cambiados de sitio y «pero» contradice la ventaja final."
+            },
+            {
+              "id": "d",
+              "text": "Y / y / y",
+              "isCorrect": false,
+              "wrongHintBrief": "Repetir «y» todo el rato no marca qué es consecuencia, qué es causa y qué es suma de razones."
+            }
+          ],
+          "positiveFeedback": "¡Conexiones de primera! «Por eso» lanza la propuesta desde el hecho, «porque» introduce la causa y «además» suma una segunda ventaja.",
+          "missionConnection": "Un guion bien conectado suena fluido y ordenado cuando lo defiendes en El Gran Cónclave.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-3-c2-s1",
+              "stepTitle": "Paso 1 · Conector de consecuencia («Por eso»)",
+              "question": "Tenemos un hecho («Hay una sola fuente») y a continuación una propuesta que nace de ese hecho («propongo hacer fila ordenada»). ¿Qué conector une el hecho con su consecuencia?",
+              "clue": "Prueba en voz alta: «Hay una sola fuente. Por eso propongo...».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Por eso», porque la propuesta es consecuencia directa del hecho.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ya tenemos el primer hueco resuelto."
+                },
+                {
+                  "id": "b",
+                  "text": "«Aunque», porque se contradicen.",
+                  "isRightDirection": false,
+                  "feedback": "No se contradicen: precisamente como hay una sola fuente conviene hacer fila."
+                }
+              ]
+            },
+            {
+              "id": "st35-3-c2-s2",
+              "stepTitle": "Paso 2 · Conector de razón y conector para sumar",
+              "question": "Para explicar el motivo («así bebemos sin empujarnos») y añadir un segundo beneficio («llegamos antes a clase»), ¿qué pareja encaja?",
+              "clue": "Causa = «porque»; sumar ventaja = «además».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«porque» y «además».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y selecciona «Por eso / porque / además»."
+                },
+                {
+                  "id": "b",
+                  "text": "«pero» y «sin embargo».",
+                  "isRightDirection": false,
+                  "feedback": "Llegar antes a clase suma a favor de la propuesta, no la contradice."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-3-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Elegir el conector",
+            "prompt": "Completa con el conector adecuado del Banco: «Conviene crear un rincón tranquilo en el patio ___ varios compañeros buscan un sitio seguro para leer y charlar sin pelotazos».",
+            "options": [
+              {
+                "id": "a",
+                "text": "ya que",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "sin embargo",
+                "isCorrect": false,
+                "wrongHintBrief": "«Sin embargo» introduce oposición, y aquí estamos dando la causa que apoya la idea."
+              },
+              {
+                "id": "c",
+                "text": "aunque",
+                "isCorrect": false,
+                "wrongHintBrief": "«Aunque» pone una pega o contraste, no explica el motivo."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! «Ya que» funciona igual que «porque» para presentar la razón.",
+            "socraticMiniHint": "Como la segunda parte explica el motivo, elige un conector causal."
+          }
+        },
+        {
+          "id": "st35-3-c3",
+          "conceptTag": "evaluar-solidez-guion-argumentativo",
+          "conceptLabel": "Reconocer un guion sólido, respetuoso y orientado al bien común",
+          "type": "decision",
+          "typeLabel": "Guion sólido · Nivel 4",
+          "criterionId": "9.1-gui",
+          "oaId": "OA2",
+          "saberBasico": "D · Guion argumentativo sólido y respetuoso",
+          "prompt": "Cuatro compañeros terminan su primer borrador del Mapa de Orador sobre los turnos de balón. ¿Qué guion convence más a toda la clase porque combina dato real, razones claras, conectores y tono respetuoso?",
+          "contextCard": {
+            "badge": "Sesión 5 · Calidad del guion",
+            "title": "¿Qué hace sólido a un guion?",
+            "body": "En un debate escolar no gana el guion que piensa solo en uno mismo ni el que ataca al otro bando, sino el que aporta datos reales, conecta buenas razones y cuida a toda la clase.",
+            "highlight": "Pregúntate: si yo fuera del otro bando, ¿este guion me invitaría a escuchar?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Esta semana hubo tres discusiones por el balón en la pista. Por eso propongo crear un calendario rotativo de lunes a viernes, porque garantiza que todos los grupos jueguen su deporte favorito y, además, deja tiempo para juegos tranquilos. Me gustaría escuchar qué opináis para mejorarlo juntos.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Los del fútbol son unos egoístas y nunca dejan el patio. Hay que prohibir el balón para siempre.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Insulta a compañeros («egoístas») y propone una medida extrema sin buscar acuerdo."
+            },
+            {
+              "id": "c",
+              "text": "«A mí me gusta mucho jugar con mis amigos y quiero ganar el debate.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Solo habla de un deseo personal sin hecho ni razones para el grupo."
+            },
+            {
+              "id": "d",
+              "text": "«El balón es redondo y bota en el suelo. Eso es todo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No propone ninguna solución al dilema del recreo."
+            }
+          ],
+          "positiveFeedback": "¡Guion de nivel 4! Parte de un hecho real (tres discusiones esta semana), propone una solución justa con conectores («por eso», «porque», «además») y abre la puerta al consenso.",
+          "missionConnection": "Ya tienes el contenido del Mapa de Orador listo; ahora toca pasarlo por el Taller de Concordancia en la Estación 4.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-3-c3-s1",
+              "stepTitle": "Paso 1 · Descartar ataques personales",
+              "question": "Si un guion empieza llamando «egoístas» a otros compañeros, ¿ayuda a convencerlos en El Gran Cónclave?",
+              "clue": "Recuerda: se rebate la idea, nunca a la persona.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No; atacar a las personas cierra sus oídos y estropea el debate.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El respeto abre el camino para que escuchen tus argumentos."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, así se dan cuenta de su error.",
+                  "isRightDirection": false,
+                  "feedback": "Los insultos generan enfado, no convencen ni ayudan a llegar a acuerdos."
+                }
+              ]
+            },
+            {
+              "id": "st35-3-c3-s2",
+              "stepTitle": "Paso 2 · Elegir el guion completo y abierto al acuerdo",
+              "question": "¿Cuál de las opciones aporta un hecho real, encadena dos razones con conectores y termina invitando a mejorarlo juntos?",
+              "clue": "Busca el borrador del calendario rotativo de lunes a viernes.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "El del calendario rotativo que parte de las tres discusiones y termina invitando a escuchar a todos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "El que dice que el balón es redondo y bota.",
+                  "isRightDirection": false,
+                  "feedback": "Eso no presenta ninguna propuesta ni argumento sobre el recreo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-3-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Cierre que invita al diálogo",
+            "prompt": "¿Cuál es la mejor frase final para cerrar tu Mapa de Orador antes de ceder la palabra en el debate?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Por estas razones creemos que los turnos ayudan a todos, y nos encantará escuchar vuestras propuestas para mejorar la idea.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«He dicho la verdad absoluta y nadie puede llevarme la contraria.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Cierra el diálogo y desprecia la participación de los demás."
+              },
+              {
+                "id": "c",
+                "text": "«Bueno, ya me callo porque no sé qué más poner.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Resta seguridad y fuerza a tu cierre."
+              }
+            ],
+            "positiveFeedback": "¡Cierre elegante y democrático! Resume tu postura y demuestra ganas reales de escuchar.",
+            "socraticMiniHint": "Elige el cierre que resume tus razones e invita al diálogo respetuoso."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 3",
+        "prompt": "¡Mapa de Orador construido! Ya sabes unir hecho, opinión, razones y conectores. ¡Ahora afinamos el guion en la Estación 4: Taller de Concordancia!"
+      }
+    },
+    {
+      "id": "st35-4",
+      "order": 4,
+      "title": "Taller de Concordancia Sujeto-Verbo",
+      "subtitle": "Pule tu Mapa de Orador comprobando que cada sujeto y su verbo coinciden en singular, plural y persona.",
+      "phase": "Elaborar · Revisión",
+      "sessionsRef": "Sesión 6 · A6 · Cartel de concordancia",
+      "icon": "SlidersHorizontal",
+      "accentColor": "rose",
+      "criterionIds": [
+        "9.1-gui"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Revisión gramatical del guion argumentativo: concordancia sujeto-verbo (singular, plural, sujetos compuestos y colectivos)",
+      "introStory": "¡Taller de ajuste fino! Un buen argumento pierde seriedad si decimos «los turnos ayuda» o «la clase acuerdan». En esta estación trabajaremos con el Cartel de Concordancia de la Sesión 6 para revisar nuestro propio guion y asegurarnos de que cada sujeto y cada verbo encajan como piezas de precisión.",
+      "helperPoster": {
+        "title": "Cartel de aula · Concordancia Sujeto-Verbo (Sesión 6)",
+        "subtitle": "Truco rápido para no cometer fallos de concordancia en tu guion:",
+        "items": [
+          {
+            "label": "1. Encuentra al protagonista (Sujeto)",
+            "detail": "Pregunta al verbo «¿quién o quiénes hacen esta acción?»."
+          },
+          {
+            "label": "2. Singular con singular",
+            "detail": "Si el sujeto es uno solo («el turno», «el grupo», «la clase»), el verbo va en singular: «el grupo propone», «la pista queda libre»."
+          },
+          {
+            "label": "3. Plural con plural",
+            "detail": "Si son varios («los turnos», «las pelotas», «Nora y Leo»), el verbo va en plural: «los turnos ayudan», «Nora y Leo proponen»."
+          },
+          {
+            "label": "4. Lista «Mis Imprescindibles»",
+            "detail": "Lee tu guion en voz baja señalando con el dedo sujeto + verbo, mayúsculas y puntos antes de ensayar."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st35-4-c1",
+          "conceptTag": "concordancia-singular-plural",
+          "conceptLabel": "Corregir fallos de concordancia sujeto-verbo en singular y plural",
+          "type": "editing-lab",
+          "typeLabel": "Taller de concordancia · Sesión 6",
+          "criterionId": "9.1-gui",
+          "oaId": "OA2",
+          "saberBasico": "D · Guion argumentativo con concordancia sujeto-verbo",
+          "prompt": "Riesgo de la Sesión 6: fallos de concordancia en el borrador del guion. Un compañero escribió:\n«Los turnos del recreo evita peleas y nuestra propuesta ayudan a todos los grupos.»\n¿Qué corrección hace coincidir TODOS los sujetos con sus verbos?",
+          "contextCard": {
+            "badge": "Sesión 6 · Cartel de concordancia",
+            "title": "Prueba del dedo: sujeto + verbo",
+            "body": "Localiza quién realiza cada acción: «Los turnos» (plural) y «nuestra propuesta» (singular). Cada verbo debe vestirse del mismo número que su sujeto.",
+            "highlight": "Plural → verbo en plural · Singular → verbo en singular."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Los turnos del recreo evitan peleas y nuestra propuesta ayuda a todos los grupos.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Los turnos del recreo evita peleas y nuestra propuesta ayuda a todos los grupos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Los turnos» está en plural, pero «evita» sigue en singular."
+            },
+            {
+              "id": "c",
+              "text": "«Los turnos del recreo evitan peleas y nuestra propuesta ayudan a todos los grupos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Nuestra propuesta» está en singular, así que «ayudan» sobra la -n."
+            },
+            {
+              "id": "d",
+              "text": "«El turnos del recreo evitan peleas y nuestras propuesta ayuda a todos los grupos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Ha estropeado también los determinantes («el turnos», «nuestras propuesta»)."
+            }
+          ],
+          "positiveFeedback": "¡Ajuste impecable! «Los turnos... evitan» (plural + plural) y «nuestra propuesta ayuda» (singular + singular) suenan claros y profesionales.",
+          "missionConnection": "Pulir tu concordancia hoy hará que tu intervención en El Gran Cónclave se escuche segura y cuidada.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-4-c1-s1",
+              "stepTitle": "Paso 1 · Revisar la primera oración",
+              "question": "¿Quién evita peleas? «Los turnos del recreo». ¿Está en singular o en plural?",
+              "clue": "Fíjate en «los turnos» (varios).",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "En plural, así que necesita el verbo en plural: «evitan».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! «Los turnos del recreo evitan peleas»."
+                },
+                {
+                  "id": "b",
+                  "text": "En singular, porque «recreo» va en singular.",
+                  "isRightDirection": false,
+                  "feedback": "Cuidado con esa trampa: el núcleo del sujeto es «los turnos» (plural), no «recreo»."
+                }
+              ]
+            },
+            {
+              "id": "st35-4-c1-s2",
+              "stepTitle": "Paso 2 · Revisar la segunda oración",
+              "question": "Ahora pregunta: ¿quién ayuda a todos los grupos? «Nuestra propuesta» (una sola). ¿Cómo debe ir el verbo?",
+              "clue": "No te dejes despistar por «todos los grupos» al final: el sujeto es «nuestra propuesta».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "En singular: «nuestra propuesta ayuda».",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Vuelve al reto y marca la oración con ambos verbos bien concordados."
+                },
+                {
+                  "id": "b",
+                  "text": "En plural: «nuestra propuesta ayudan».",
+                  "isRightDirection": false,
+                  "feedback": "«Nuestra propuesta» es singular (ella ayuda), aunque ayude a muchos grupos."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-4-c1-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Sujeto y verbo",
+            "prompt": "Corrige esta frase del guion: «Las normas del patio protege a los más pequeños».",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Las normas del patio protegen a los más pequeños.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Las normas del patio proteges a los más pequeños.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Proteges» es para «tú», no para «las normas» (ellas)."
+              },
+              {
+                "id": "c",
+                "text": "«La normas del patio protege a los más pequeños.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«La normas» rompe la concordancia de número."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! «Las normas» (plural) concuerda con «protegen» (plural).",
+            "socraticMiniHint": "Como el sujeto es «las normas» (ellas), el verbo debe acabar en -n."
+          }
+        },
+        {
+          "id": "st35-4-c2",
+          "conceptTag": "concordancia-sujeto-compuesto-colectivo",
+          "conceptLabel": "Aplicar la concordancia con sujetos compuestos y nombres colectivos del aula",
+          "type": "classification",
+          "typeLabel": "Trampas de concordancia · Sesión 6",
+          "criterionId": "9.1-gui",
+          "oaId": "OA2",
+          "saberBasico": "D · Guion argumentativo con concordancia sujeto-verbo",
+          "prompt": "En el Cartel de Concordancia tenemos dos trampas famosas del aula: los sujetos compuestos («Sara y Marcos») y los nombres colectivos en singular («el equipo», «la clase»). ¿En qué opción TODAS las frases tienen concordancia correcta?",
+          "contextCard": {
+            "badge": "Sesión 6 · Reto de concordancia",
+            "title": "Dos pistas de oro",
+            "body": "1) Cuando dos personas se unen con «y» («Sara y Marcos»), son dos (plural → «proponen»). 2) Un nombre colectivo en singular («el equipo», «la clase») lleva el verbo en singular («el equipo escucha»).",
+            "highlight": "Prueba a sustituir: «Sara y Marcos» = ellos · «El equipo» = él."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«El equipo escucha con respeto, y Sara y Marcos proponen un calendario justo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«El equipo escuchan con respeto, y Sara y Marcos propone un calendario justo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Están cambiados: «el equipo» pide singular («escucha») y «Sara y Marcos» pide plural («proponen»)."
+            },
+            {
+              "id": "c",
+              "text": "«La clase deciden las normas, y el balón y la comba cabe en la cesta.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«La clase» es singular («decide») y «el balón y la comba» son dos objetos (plural: «caben»)."
+            },
+            {
+              "id": "d",
+              "text": "«El grupo acordamos los turnos y tú respetan la fila.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Tú respetan» rompe la concordancia de persona («tú respetas»)."
+            }
+          ],
+          "positiveFeedback": "¡Superaste las dos trampas más difíciles de 3.º! «El equipo escucha» (singular) y «Sara y Marcos proponen» (plural) son impecables.",
+          "missionConnection": "Cuando redactéis el Decálogo de Convivencia en la Sesión 10, este dominio hará que cada norma brille en la cartulina de clase.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-4-c2-s1",
+              "stepTitle": "Paso 1 · El truco del colectivo («El equipo»)",
+              "question": "Aunque dentro de un equipo haya varias personas, la palabra «el equipo» está en singular. ¿Decimos «el equipo escucha» o «el equipo escuchan»?",
+              "clue": "Sustituye «el equipo» por «él».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«El equipo escucha», porque el nombre está en singular.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Singular con singular."
+                },
+                {
+                  "id": "b",
+                  "text": "«El equipo escuchan», porque son varios niños.",
+                  "isRightDirection": false,
+                  "feedback": "Aunque haya varios miembros dentro, el sustantivo «el equipo» es singular y exige verbo en singular («escucha»)."
+                }
+              ]
+            },
+            {
+              "id": "st35-4-c2-s2",
+              "stepTitle": "Paso 2 · El truco del sujeto compuesto («Sara y Marcos»)",
+              "question": "Ahora mira «Sara y Marcos». Son dos personas unidas por «y» (ellos). ¿Cuál es el verbo correcto?",
+              "clue": "Prueba con «ellos»: «ellos proponen».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Sara y Marcos proponen» (plural).",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y elige esa pareja impecable."
+                },
+                {
+                  "id": "b",
+                  "text": "«Sara y Marcos propone» (singular).",
+                  "isRightDirection": false,
+                  "feedback": "Como son dos personas realizando la acción, el verbo debe ir en plural («proponen»)."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-4-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Colectivos y sujetos compuestos",
+            "prompt": "¿Cuál de estas frases cumple bien la concordancia sujeto-verbo?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«La clase vota el decálogo, y el porche y la pista quedan repartidos con justicia.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«La clase votan el decálogo, y el porche y la pista queda repartido.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«La clase» pide «vota» y «el porche y la pista» pide «quedan»."
+              },
+              {
+                "id": "c",
+                "text": "«El grupo escribimos sin mirar y yo escuchan.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Yo escuchan» rompe la concordancia de persona."
+              }
+            ],
+            "positiveFeedback": "¡De diez! Ya no cae ninguna trampa de concordancia en tu guion.",
+            "socraticMiniHint": "Recuerda: «la clase» = singular («vota»); «el porche y la pista» = plural («quedan»)."
+          }
+        },
+        {
+          "id": "st35-4-c3",
+          "conceptTag": "revision-mis-imprescindibles-guion",
+          "conceptLabel": "Pulir un borrador completo de guion usando concordancia, mayúsculas y puntuación",
+          "type": "editing-lab",
+          "typeLabel": "Mis Imprescindibles · Sesión 6",
+          "criterionId": "9.1-gui",
+          "oaId": "OA2",
+          "saberBasico": "D · Revisión integral del guion argumentativo",
+          "prompt": "Pasa la lista «Mis Imprescindibles» (mayúsculas, puntos y concordancia) por este borrador de guion:\n«en el patio solo hay dos bancos con sombra. por eso, mis compañeros y yo propone compartir el banco porque los recreos dura poco y todos necesita descansar»\n¿Qué versión queda lista para ensayar?",
+          "contextCard": {
+            "badge": "Sesión 6 · Lista «Mis Imprescindibles»",
+            "title": "Pulido final antes del ensayo",
+            "body": "La revisión en la Sesión 6 arregla los pequeños tropiezos que luego nos hacen dudar al hablar: mayúscula inicial y tras punto, punto final y concordancia sujeto-verbo.",
+            "highlight": "Revisa tres verbos: «mis compañeros y yo ___», «los recreos ___», «todos ___»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«En el patio solo hay dos bancos con sombra. Por eso, mis compañeros y yo proponemos compartir el banco porque los recreos duran poco y todos necesitamos descansar.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«En el patio solo hay dos bancos con sombra. Por eso, mis compañeros y yo propone compartir el banco porque los recreos duran poco y todos necesita descansar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Falta corregir «proponemos» y «necesitamos / necesitan»."
+            },
+            {
+              "id": "c",
+              "text": "«en el patio solo hay dos bancos con sombra. por eso, mis compañeros y yo proponemos compartir el banco porque los recreos duran poco y todos necesitamos descansar»",
+              "isCorrect": false,
+              "wrongHintBrief": "Los verbos están bien, pero faltan las mayúsculas iniciales y el punto final."
+            },
+            {
+              "id": "d",
+              "text": "«En el patio solo hay dos bancos con sombra porque sí y punto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Ha borrado la propuesta y todas las razones del guion."
+            }
+          ],
+          "positiveFeedback": "¡Guion reluciente! Has arreglado las mayúsculas, el punto final y los tres verbos («proponemos», «duran» y «necesitamos»).",
+          "missionConnection": "Con tu Mapa de Orador revisado al milímetro, ya puedes pasar al Ensayo por Parejas de la Estación 5.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-4-c3-s1",
+              "stepTitle": "Paso 1 · Ajustar los tres verbos con sus sujetos",
+              "question": "«Mis compañeros y yo» equivale a «nosotros»; «los recreos» equivale a «ellos». ¿Qué formas verbales corresponden?",
+              "clue": "Nosotros proponemos · ellos duran · todos necesitamos.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«proponemos», «duran» y «necesitamos».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Los tres verbos concuerdan en persona y número."
+                },
+                {
+                  "id": "b",
+                  "text": "«propone», «dura» y «necesita».",
+                  "isRightDirection": false,
+                  "feedback": "Los tres están en singular y no encajan con «nosotros», «los recreos» ni «todos»."
+                }
+              ]
+            },
+            {
+              "id": "st35-4-c3-s2",
+              "stepTitle": "Paso 2 · Comprobar mayúsculas y punto final",
+              "question": "Además de corregir los verbos, ¿qué exige la lista «Mis Imprescindibles» al inicio de cada oración y al final del párrafo?",
+              "clue": "Revisa «En...», «Por eso...» y el punto final tras «descansar.».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Mayúscula al empezar cada frase («En», «Por») y punto final al cerrar el texto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y marca la versión completa."
+                },
+                {
+                  "id": "b",
+                  "text": "Las mayúsculas no importan si los verbos están bien.",
+                  "isRightDirection": false,
+                  "feedback": "«Mis Imprescindibles» siempre revisa a la vez mayúsculas, puntos y concordancia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-4-c3-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Lista Mis Imprescindibles",
+            "prompt": "Elige la versión que pasa 100 % el filtro de «Mis Imprescindibles» (mayúsculas, punto y concordancia):",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Mi pareja y yo proponemos turnar la pista porque todos los grupos merecen disfrutar del patio.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«mi pareja y yo propone turnar la pista porque todos los grupos merece disfrutar del patio»",
+                "isCorrect": false,
+                "wrongHintBrief": "Faltan mayúscula, punto final y concordancia («proponemos», «merecen»)."
+              },
+              {
+                "id": "c",
+                "text": "«Mi pareja y yo proponemos turnar la pista porque todos los grupos merece disfrutar del patio.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Todos los grupos» está en plural: necesita «merecen»."
+              }
+            ],
+            "positiveFeedback": "¡Impecable! Has pasado «Mis Imprescindibles» sin un solo fallo.",
+            "socraticMiniHint": "Revisa mayúscula, punto final y que tanto «mi pareja y yo» como «todos los grupos» vayan en plural."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 4",
+        "prompt": "¡Taller de Concordancia superado! Tu guion argumentativo ya es sólido y gramaticalmente limpio. ¡Vamos a entrenar la escucha activa y la discrepancia cortés en la Estación 5!"
+      }
+    },
+    {
+      "id": "st35-5",
+      "order": 5,
+      "title": "Ensayo por Parejas: Escucha Activa y Discrepancia Cortés",
+      "subtitle": "Practica las tarjetas de roles para parafrasear antes de responder y rebatir ideas cuidando a las personas.",
+      "phase": "Elaborar · Pulido ético",
+      "sessionsRef": "Sesión 7 · A7 · Tarjetas de roles",
+      "icon": "Users",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "10.2-esc"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "Estrategias de escucha activa (mirar, esperar turno, parafrasear) y fórmulas de discrepancia cortés en ensayo por parejas",
+      "introStory": "¡Atención al mayor secreto de un gran debate! Debatir no es soltar tu discurso tapándote los oídos mientras habla el otro. En el Ensayo por Parejas de la Sesión 7 practicaremos con las tarjetas de roles dos superpoderes: la escucha activa (parafrasear antes de contestar) y la discrepancia cortés (rebatir la idea sin herir a la persona).",
+      "helperPoster": {
+        "title": "Cartel de aula · Escucha Activa y Discrepancia Cortés",
+        "subtitle": "Fórmulas mágicas de la Sesión 7 para el Botiquín de Palabras:",
+        "items": [
+          {
+            "label": "1. Escucha real (sin preparar tu réplica)",
+            "detail": "Mira a quien habla, asiente y espera a que termine sin interrumpir."
+          },
+          {
+            "label": "2. Parafrasear antes de responder",
+            "detail": "Resume brevemente lo que has oído: «Si te he entendido bien, te preocupa que...»."
+          },
+          {
+            "label": "3. Discrepancia cortés",
+            "detail": "«Entiendo tu punto de vista; sin embargo, creo que...» / «Respeto tu propuesta, aunque...»."
+          },
+          {
+            "label": "Regla de oro de 3.º",
+            "detail": "Se rebate la idea con razones, nunca se ataca a la persona."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st35-5-c1",
+          "conceptTag": "escucha-activa-parafrasear",
+          "conceptLabel": "Practicar la escucha activa parafraseando la idea del compañero antes de discrepar",
+          "type": "case-analysis",
+          "typeLabel": "Ensayo por parejas · Sesión 7",
+          "criterionId": "10.2-esc",
+          "oaId": "OA4",
+          "saberBasico": "B · Escucha activa y discrepancia cortés",
+          "prompt": "Riesgo de la Sesión 7: preparar tu respuesta en tu cabeza mientras tu compañero habla sin escucharlo de verdad. Tu pareja acaba de decir: «Queremos jugar al balón porque entrenamos para el torneo del cole». ¿Qué respuesta demuestra ESCUCHA ACTIVA REAL?",
+          "contextCard": {
+            "badge": "Sesión 7 · Tarjetas de escucha activa",
+            "title": "El paso mágico: parafrasear",
+            "body": "Parafrasear es devolver con tus propias palabras la idea principal de quien acaba de hablar antes de dar tu opinión. Así demuestras que has escuchado de verdad.",
+            "highlight": "Fórmula: «Si te he entendido bien, dices que...; sin embargo / además...»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Sí, sí, lo que tú digas; ahora voy a leer mi papel sobre los bancos con sombra.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Ignora por completo lo que acaba de explicar su compañero."
+            },
+            {
+              "id": "b",
+              "text": "«Si te he entendido bien, necesitáis entrenar con el balón para el torneo del colegio; sin embargo, si reservamos dos días para entrenar y dos para otros juegos, podréis practicar sin dejar fuera a nadie.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«¡Espera, cállate un momento que se me va a olvidar mi frase!»",
+              "isCorrect": false,
+              "wrongHintBrief": "Interrumpir y mandar callar incumple todas las normas de escucha activa."
+            },
+            {
+              "id": "d",
+              "text": "«Ese torneo es una tontería y no importa a nadie.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Desprecia la ilusión del compañero en lugar de escuchar con empatía."
+            }
+          ],
+          "positiveFeedback": "¡Escucha activa de nivel 4! Has resumido exactamente su necesidad (entrenar para el torneo) y has construido tu respuesta sobre lo que él dijo.",
+          "missionConnection": "Cuando en El Gran Cónclave el otro bando nota que lo escuchas de verdad, ¡se abre enseguida a escuchar tus razones!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-5-c1-s1",
+              "stepTitle": "Paso 1 · Comprobar si recoge lo que dijo el compañero",
+              "question": "Si respondo «sí, sí, ahora voy a leer mi papel», ¿mi compañero siente que le he escuchado?",
+              "clue": "Fíjate si se menciona en algún momento el torneo del colegio.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No; demuestra que estaba esperando a soltar su papel sin prestar atención.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Por eso parafrasear es tan importante."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, porque esperó a que terminara para leer lo suyo.",
+                  "isRightDirection": false,
+                  "feedback": "Callarse mientras piensas solo en tu papel no es escucha activa; hay que recoger lo que el otro dijo."
+                }
+              ]
+            },
+            {
+              "id": "st35-5-c1-s2",
+              "stepTitle": "Paso 2 · Localizar la paráfrasis respetuosa",
+              "question": "¿Cuál de las opciones repite con sus palabras la necesidad del torneo y propone una alternativa que cuida a los dos grupos?",
+              "clue": "Empieza con «Si te he entendido bien, necesitáis entrenar...».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que empieza con «Si te he entendido bien...» y propone reservar días para entrenar y días para otros juegos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice que el torneo es una tontería.",
+                  "isRightDirection": false,
+                  "feedback": "Despreciar la idea del otro es lo contrario a la empatía y la cortesía."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-5-c1-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Parafrasear antes de responder",
+            "prompt": "Una compañera dice: «Me da miedo leer en el patio porque a veces llegan pelotazos muy fuertes». ¿Cuál es la mejor paráfrasis de escucha activa?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Entiendo que te preocupa recibir un pelotazo mientras lees; por eso podemos delimitar una zona tranquila lejos de las porterías.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Pues quédate en clase y problema resuelto.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No escucha con empatía ni busca compartir el patio."
+              },
+              {
+                "id": "c",
+                "text": "«Bueno, yo iba a hablar de otra cosa distinta.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Ignora totalmente la preocupación que acaba de expresar."
+              }
+            ],
+            "positiveFeedback": "¡Empatía y escucha de diez! Recoger su miedo y ofrecer una zona segura une al grupo.",
+            "socraticMiniHint": "Elige la respuesta que demuestra haber comprendido su miedo a los pelotazos."
+          }
+        },
+        {
+          "id": "st35-5-c2",
+          "conceptTag": "discrepancia-cortes-idea-no-persona",
+          "conceptLabel": "Transformar una crítica brusca en una discrepancia cortés que rebate la idea y no a la persona",
+          "type": "editing-lab",
+          "typeLabel": "Discrepancia cortés · Sesión 7",
+          "criterionId": "10.2-esc",
+          "oaId": "OA4",
+          "saberBasico": "B · Escucha activa y discrepancia cortés",
+          "prompt": "Un compañero discrepa con brusquedad: «¡Tu idea de los turnos de diez minutos es absurda, tú nunca piensas en los demás!». ¿Cómo transformamos esa frase usando las tarjetas de DISCREPANCIA CORTÉS?",
+          "contextCard": {
+            "badge": "Sesión 7 · Pausa emocional",
+            "title": "Rebatir la idea, cuidar a la persona",
+            "body": "En un debate sano está permitido no estar de acuerdo: lo que nunca está permitido es insultar o juzgar a la persona. Cambiamos «tú nunca piensas» por «respeto tu intención, aunque veo una dificultad práctica».",
+            "highlight": "Fórmulas del cartel: «Respeto tu idea, pero...», «Veo un problema en ese plan porque...»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Valoro que busques un reparto justo; sin embargo, creo que turnos de diez minutos se quedarían muy cortos porque apenas da tiempo a organizar un partido. ¿Y si probamos turnos por días completos?»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Tu idea es un desastre total, aunque te lo digo con educación.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Decir «con educación» no borra la descalificación («desastre total») ni aporta razones."
+            },
+            {
+              "id": "c",
+              "text": "«Me callo y digo que sí a todo aunque no esté de acuerdo, para no molestar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Discrepar con cortesía no significa callarte tus razones, sino expresarlas con respeto."
+            },
+            {
+              "id": "d",
+              "text": "«¡Pues tú tampoco piensas en nosotros y siempre quieres mandar!»",
+              "isCorrect": false,
+              "wrongHintBrief": "Responder a un ataque con otro ataque convierte el debate en pelea."
+            }
+          ],
+          "positiveFeedback": "¡Discrepancia cortés de manual! Reconoces su buena intención, explicas con una razón práctica por qué diez minutos es poco y lanzas una alternativa constructiva.",
+          "missionConnection": "Esta habilidad te convierte en un orador que todo el aula respeta y escucha en El Gran Cónclave.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-5-c2-s1",
+              "stepTitle": "Paso 1 · ¿Callarse o discrepar con respeto?",
+              "question": "Si no estás de acuerdo con turnos de diez minutos porque es muy poco tiempo, ¿tienes que callarte o puedes decirlo dando una razón respetuosa?",
+              "clue": "Discrepar cortésmente significa dar tu razón cuidando las palabras.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Puedo decir que no estoy de acuerdo explicando la razón sin atacar a mi compañero.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Tu voz cuenta tanto como la de los demás."
+                },
+                {
+                  "id": "b",
+                  "text": "Mejor callarme y decir que sí a todo para evitar hablar.",
+                  "isRightDirection": false,
+                  "feedback": "Si callas tus razones, el acuerdo final no recogerá tu necesidad."
+                }
+              ]
+            },
+            {
+              "id": "st35-5-c2-s2",
+              "stepTitle": "Paso 2 · Elegir la frase que rebate el tiempo y no a la persona",
+              "question": "¿Cuál de las opciones evita descalificar, explica el problema práctico de los diez minutos y propone una alternativa mejor?",
+              "clue": "Busca la que empieza por «Valoro que busques un reparto justo; sin embargo...».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que valora su intención, explica por qué diez minutos se quedan cortos y propone turnos por días.",
+                  "isRightDirection": true,
+                  "feedback": "¡Fantástico! Vuelve al reto y selecciona esa respuesta."
+                },
+                {
+                  "id": "b",
+                  "text": "La que llama «desastre total» a su idea diciendo «con educación».",
+                  "isRightDirection": false,
+                  "feedback": "«Desastre total» sigue descalificando sin explicar ninguna razón útil."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-5-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Discrepar con cortesía",
+            "prompt": "¿Cuál de estas frases rebate la IDEA sin atacar a la PERSONA?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Entiendo que quieras abrir la biblioteca todos los días; sin embargo, los martes no hay persona encargada y podríamos probar lunes, miércoles y viernes.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Nunca piensas las cosas bien antes de hablar.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Ataca a la persona en vez de analizar la propuesta."
+              },
+              {
+                "id": "c",
+                "text": "«Qué propuesta tan tonta has traído hoy.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Descalifica sin dar ninguna razón respetuosa."
+              }
+            ],
+            "positiveFeedback": "¡Ejemplar! Das una razón real y propones una alternativa viable con total cortesía.",
+            "socraticMiniHint": "Busca la respuesta que explica un motivo concreto sin herir ni juzgar al compañero."
+          }
+        },
+        {
+          "id": "st35-5-c3",
+          "conceptTag": "ajuste-ensayo-tarjetas-roles",
+          "conceptLabel": "Aprovechar las tarjetas de roles en el ensayo por parejas para dar una mejora concreta",
+          "type": "decision",
+          "typeLabel": "Ajuste tras el ensayo · Sesión 7",
+          "criterionId": "10.2-esc",
+          "oaId": "OA4",
+          "saberBasico": "B · Ensayo dialógico con tarjetas de roles y ajuste mutuo",
+          "prompt": "En los últimos 5 minutos de la Sesión 7 (Ajuste tras el ensayo), tu pareja ha probado el rol de Orador y tú el de Oyente Activo. Has notado que su guion tiene un hecho y una razón buenísimos, pero olvidó parafrasear antes de responderte y leyó un poco rápido. ¿Qué devolución de pareja le ayuda más antes de El Gran Cónclave?",
+          "contextCard": {
+            "badge": "Sesión 7 · Últimos 5 minutos",
+            "title": "Un buen ensayo ahorra nervios en el debate",
+            "body": "El ensayo por parejas sirve para probar tu guion en un espacio seguro y llevarte un ajuste concreto para la Sesión 8.",
+            "highlight": "Combina: 1 logro real que viste + 1 ajuste concreto para mañana."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Tu hecho sobre los treinta minutos de recreo y tu razón me convencieron mucho. Para mañana te propongo solo dos ajustes: hacer una pausa en los puntos y empezar tu réplica con “Si te he entendido bien...”.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Ha estado bien, sin más.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Una respuesta vaga no le avisa de que fue rápido ni le ayuda a mejorar la escucha."
+            },
+            {
+              "id": "c",
+              "text": "«Lo has hecho mal porque corres mucho y no escuchas nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No reconoce sus aciertos ni le ofrece una fórmula concreta de mejora."
+            },
+            {
+              "id": "d",
+              "text": "«Cambia todo tu guion y copia el mío.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Cada orador defiende su propia voz y sus propias razones."
+            }
+          ],
+          "positiveFeedback": "¡Pareja de oro! Reconociste el punto fuerte de su guion y le diste dos ajustes concretos y fáciles de aplicar mañana en El Gran Cónclave.",
+          "missionConnection": "Con el guion pulido y el ensayo probado en pareja, ¡estamos listos para abrir las puertas de El Gran Cónclave en la Estación 6!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-5-c3-s1",
+              "stepTitle": "Paso 1 · ¿Por qué no sirve decir solo «ha estado bien»?",
+              "question": "Si tu pareja leyó rápido y olvidó parafrasear, pero tú solo le dices «ha estado bien», ¿podrá ajustar esos dos detalles antes del debate?",
+              "clue": "Piensa en el sentido del ensayo: detectar mejoras a tiempo.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No; necesita que le diga con cariño exactamente qué dos ajustes puede hacer.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso convierte la coevaluación en ayuda real."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, ya se dará cuenta solo mañana en el debate.",
+                  "isRightDirection": false,
+                  "feedback": "El ensayo sirve precisamente para ayudarnos entre compañeros antes del gran día."
+                }
+              ]
+            },
+            {
+              "id": "st35-5-c3-s2",
+              "stepTitle": "Paso 2 · Dar logro + mejora concreta",
+              "question": "¿Cuál de las opciones destaca lo que convenció de su guion y le ofrece dos pistas exactas (pausa + fórmula de paráfrasis)?",
+              "clue": "Busca el consejo que incluye «Si te he entendido bien...».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que felicita su hecho y razón y le propone pausar en los puntos y usar «Si te he entendido bien...».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que le manda copiar tu guion entero.",
+                  "isRightDirection": false,
+                  "feedback": "Copiar borra su propia voz y no mejora su ensayo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-5-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Cierre del ensayo por parejas",
+            "prompt": "Después de recibir la pista de tu pareja en el ensayo, ¿qué haces en los 5 minutos finales?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Apunto la mejora en el margen de mi guion (una barra de pausa y mi frase de paráfrasis) para verla mañana en el debate.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Guardo el papel sin apuntar nada y confío en acordarme.",
+                "isCorrect": false,
+                "wrongHintBrief": "Con los nervios del debate es muy fácil olvidar una mejora que no está marcada a la vista."
+              },
+              {
+                "id": "c",
+                "text": "Me enfado por recibir una sugerencia.",
+                "isCorrect": false,
+                "wrongHintBrief": "Una mejora dada con respeto es un regalo que te ayuda a brillar."
+              }
+            ],
+            "positiveFeedback": "¡Qué buena estrategia! Dejar la pista escrita a la vista en el guion es una ayuda enorme en el debate.",
+            "socraticMiniHint": "Elige la acción práctica que deja el ajuste visible sobre tu propio guion."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 5",
+        "prompt": "¡Ensayo por parejas superado! Ya dominas la paráfrasis y la discrepancia cortés. ¡Se abre el círculo de El Gran Cónclave en la Estación 6!"
+      }
+    },
+    {
+      "id": "st35-6",
+      "order": 6,
+      "title": "El Gran Cónclave, Mesa de Acuerdos y Ticket del Orador",
+      "subtitle": "Defiende tu postura respetando al moderador, construye un decálogo por consenso y compara tus Audios 1 y 2.",
+      "phase": "Evaluar · Debate, Consenso y Cierre",
+      "sessionsRef": "Sesiones 8–10 · A8, A9 y A10",
+      "icon": "Scale",
+      "accentColor": "sky",
+      "criterionIds": [
+        "3.1-pro",
+        "10.2-con",
+        "3.1-ref"
+      ],
+      "oaIds": [
+        "OA3",
+        "OA5",
+        "OA6"
+      ],
+      "saberBasicoSummary": "Debate reglado con moderación (Audio 2), construcción de un decálogo por consenso y metacognición comparando Audios 1 y 2",
+      "introStory": "¡Llegó el momento más esperado: «El Gran Cónclave»! Nos sentamos en círculo con nuestros Mapas de Orador, el moderador abre los turnos y grabamos el Audio 2. Después buscaremos lo que sí compartimos para firmar entre toda la clase el Decálogo de Convivencia del Recreo y cerrar escuchando nuestra evolución entre el Audio 1 y el Audio 2.",
+      "helperPoster": {
+        "title": "Cartel de aula · El Gran Cónclave y la Mesa de Acuerdos",
+        "subtitle": "Reglas de oro de las Sesiones 8, 9 y 10:",
+        "items": [
+          {
+            "label": "Moderación justa (S8)",
+            "detail": "El moderador reparte turnos para que nadie monopolice el micrófono y todos puedan expresarse."
+          },
+          {
+            "label": "Acercar posturas (S9)",
+            "detail": "No nos quedamos atascados en el desacuerdo: buscamos puntos en común y grabamos la cápsula de acuerdos."
+          },
+          {
+            "label": "Consenso real (S10)",
+            "detail": "El decálogo del recreo no lo imponen dos o tres personas: nace de escuchar e integrar las distintas necesidades."
+          },
+          {
+            "label": "Audios 1 vs. 2 + Ticket",
+            "detail": "Escuchar tu Audio 1 junto al Audio 2 te permite comprobar con pruebas reales cuánto ha crecido tu voz."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st35-6-c1",
+          "conceptTag": "moderacion-no-monopolizar-conclave",
+          "conceptLabel": "Respetar las reglas del moderador y evitar monopolizar el debate en El Gran Cónclave",
+          "type": "case-analysis",
+          "typeLabel": "El Gran Cónclave (Debate I) · Sesión 8",
+          "criterionId": "3.1-pro",
+          "oaId": "OA3",
+          "saberBasico": "B · Debate reglado con prosodia, turnos y moderación",
+          "prompt": "Riesgo de la Sesión 8: que dos personas monopolicen todo el debate. En mitad de El Gran Cónclave, un orador ya ha intervenido tres veces seguidas mientras varios compañeros siguen con la mano levantada esperando su primer turno. ¿Cuál es la actuación correcta del MODERADOR y del grupo?",
+          "contextCard": {
+            "badge": "Sesión 8 · El Gran Cónclave (Audio 2)",
+            "title": "El poder del moderador",
+            "body": "En un debate democrático el moderador cuida el tiempo, reparte la palabra con justicia y recuerda las normas cuando hace falta: «se rebate la idea, no a la persona».",
+            "highlight": "Un gran cónclave solo funciona si se escuchan todas las voces."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Dejar que siga hablando solo quien habla más rápido y más alto porque tiene muchas ganas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Dejar monopolizar la palabra silencia a quienes piensan distinto o necesitan más calma."
+            },
+            {
+              "id": "b",
+              "text": "El moderador agradece su aportación, cierra su turno con amabilidad y cede la palabra a quienes todavía no han intervenido para que todas las posturas queden recogidas en el Audio 2.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Quitarle la palabra enfadado diciendo «ya nos tienes cansados, cállate».",
+              "isCorrect": false,
+              "wrongHintBrief": "El moderador debe mantener siempre un tono firme pero cortés."
+            },
+            {
+              "id": "d",
+              "text": "Suspender el debate y votar sin escuchar a nadie más.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cortar el debate impide conocer las razones de los compañeros que esperan turno."
+            }
+          ],
+          "positiveFeedback": "¡Moderación justa y democrática! Agradecer con cortesía y dar paso a nuevas voces garantiza un cónclave equilibrado donde nadie queda silenciado.",
+          "missionConnection": "Cuando todo el grupo tiene turno real, el acuerdo final del recreo se respeta mucho más.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-6-c1-s1",
+              "stepTitle": "Paso 1 · ¿Por qué es un riesgo monopolizar?",
+              "question": "Si solo hablan dos personas durante treinta minutos, ¿podremos conocer lo que necesita el resto de la clase en el recreo?",
+              "clue": "Piensa en quienes prefieren juegos tranquilos o esperan con la mano levantada.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No; quedarían fuera muchas ideas importantes para lograr un acuerdo justo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Repartir los turnos protege la diversidad de ideas."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, porque con dos opiniones ya sobra.",
+                  "isRightDirection": false,
+                  "feedback": "Un debate de clase necesita escuchar a distintos puntos de vista, no solo a dos."
+                }
+              ]
+            },
+            {
+              "id": "st35-6-c1-s2",
+              "stepTitle": "Paso 2 · Firmeza con cortesía",
+              "question": "¿Cómo debe el moderador pasar el turno a quienes no han hablado aún?",
+              "clue": "Compara «ya nos tienes cansados, cállate» con agradecer y ceder la palabra amablemente.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Agradeciendo la intervención y cediendo la palabra con respeto a quienes aún no han participado.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "Mandando callar con brusquedad.",
+                  "isRightDirection": false,
+                  "feedback": "La cortesía también es obligatoria para quien modera el debate."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-6-c1-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Cuidar los turnos en el debate",
+            "prompt": "Ya has defendido tu postura dos veces y ves que una compañera que aún no ha hablado levanta la mano. ¿Qué actitud demuestra mayor madurez en El Gran Cónclave?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Bajo la mano y dejo pasar su turno para escuchar también su punto de vista.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Agito la mano más fuerte e interrumpo para hablar una tercera vez.",
+                "isCorrect": false,
+                "wrongHintBrief": "Monopolizar el turno impide participar al resto de la clase."
+              },
+              {
+                "id": "c",
+                "text": "Hablo por lo bajo con mi amigo mientras ella interviene.",
+                "isCorrect": false,
+                "wrongHintBrief": "Hablar mientras otra persona interviene rompe la escucha activa."
+              }
+            ],
+            "positiveFeedback": "¡Nivel 4 en convivencia democrática! Ceder espacio a otras voces enriquece el cónclave.",
+            "socraticMiniHint": "Elige la opción que da oportunidad a quien todavía no ha hablado."
+          }
+        },
+        {
+          "id": "st35-6-c2",
+          "conceptTag": "construir-consenso-decalogo",
+          "conceptLabel": "Acercar posturas buscando puntos comunes para redactar el decálogo por consenso",
+          "type": "decision",
+          "typeLabel": "Debate II y Mesa de Acuerdos · Sesiones 9–10",
+          "criterionId": "10.2-con",
+          "oaId": "OA5",
+          "saberBasico": "B · Construcción de un decálogo por consenso",
+          "prompt": "Riesgo de las Sesiones 9 y 10: quedarse atascados en el desacuerdo o imponer un decálogo por unos pocos. Un grupo quiere balón en la pista y otro quiere espacio libre para comba y lectura. ¿Qué propuesta logra un CONSENSO REAL que integre a todos en el Decálogo del Recreo?",
+          "contextCard": {
+            "badge": "Sesiones 9 y 10 · Panel de acuerdos y Decálogo",
+            "title": "¿Vencedores o consenso?",
+            "body": "En la Mesa de Acuerdos no buscamos que un grupo aplaste al otro, sino encontrar lo que sí compartimos (todos queremos disfrutar del recreo seguros y sin discusiones) e integrar soluciones justas.",
+            "highlight": "Nivel 4 de la rúbrica: dinamizar el consenso integrando las distintas posturas."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Como somos mayoría por un voto, prohibimos la comba para siempre y asunto arreglado.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Imponer una prohibición total deja fuera a casi media clase y no busca consenso."
+            },
+            {
+              "id": "b",
+              "text": "«Todos compartimos que queremos un recreo seguro y divertido: acordamos en el decálogo un calendario rotativo de pista (balón y multijuego por días), un rincón fijo sin pelotazos para lectura y revisar el acuerdo cada viernes.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«No nos ponemos de acuerdo en nada, así que dejamos la cartulina del decálogo en blanco.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Quedarse en el desacuerdo deja el conflicto del patio sin resolver."
+            },
+            {
+              "id": "d",
+              "text": "«Que escriban el decálogo solo dos alumnos en un rincón sin preguntar a los demás.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es el riesgo exacto de la Sesión 10: un decálogo impuesto por unos pocos no funciona."
+            }
+          ],
+          "positiveFeedback": "¡Consenso brillante! Partes del objetivo común (recreo seguro y divertido), integras las dos necesidades en reglas claras y añades una revisión los viernes para cuidarlo entre todos.",
+          "missionConnection": "Un decálogo construido así se cumple de verdad en el patio porque toda la clase lo siente suyo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-6-c2-s1",
+              "stepTitle": "Paso 1 · Descubrir lo que sí compartimos",
+              "question": "Aunque unos quieran balón y otros quieran comba o lectura, ¿qué deseo importante tienen en común TODOS los niños de 3.º?",
+              "clue": "Piensa en cómo quiere sentirse cualquier persona al bajar al recreo.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Que todos quieren disfrutar del recreo a gusto, seguros y sin peleas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Recordar ese punto en común desatasca cualquier desacuerdo."
+                },
+                {
+                  "id": "b",
+                  "text": "No tienen nada en común; son enemigos.",
+                  "isRightDirection": false,
+                  "feedback": "Nunca son enemigos: son compañeros con gustos distintos que comparten el mismo patio."
+                }
+              ]
+            },
+            {
+              "id": "st35-6-c2-s2",
+              "stepTitle": "Paso 2 · Integrar las distintas posturas",
+              "question": "¿Cuál de las opciones recoge necesidades de ambos grupos (balón + otros juegos + rincón tranquilo) sin dejar a nadie fuera?",
+              "clue": "Busca el acuerdo del calendario rotativo, rincón sin pelotazos y revisión los viernes.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La del calendario rotativo de pista, el rincón seguro de lectura y la revisión cada viernes.",
+                  "isRightDirection": true,
+                  "feedback": "¡De diez! Eso es dinamizar el consenso. Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La de prohibir la comba por un voto de diferencia.",
+                  "isRightDirection": false,
+                  "feedback": "Prohibir el juego de casi media clase genera nuevos conflictos, no consenso."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-6-c2-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Redactar una norma de consenso",
+            "prompt": "¿Cuál de estas normas pertenece de verdad a un DECÁLOGO DE CONVIVENCIA consensuado para el recreo?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Respetamos los turnos acordados de la pista y, si surge un problema, usamos el Botiquín de Palabras antes de enfadarnos.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Quien llegue primero corre y se queda todo el material sin compartir.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No fomenta la convivencia ni la justicia compartida."
+              },
+              {
+                "id": "c",
+                "text": "«Solo mandan los que hablen más fuerte.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso impone la ley del más fuerte y rompe el consenso."
+              }
+            ],
+            "positiveFeedback": "¡Norma clara, positiva y justa! Lista para lucir en la cartulina del aula.",
+            "socraticMiniHint": "Elige la norma que respeta los turnos y promueve resolver conflictos hablando."
+          }
+        },
+        {
+          "id": "st35-6-c3",
+          "conceptTag": "comparar-audios-ticket-orador",
+          "conceptLabel": "Reflexionar sobre la propia evolución comparando Audio 1 y Audio 2 en el Ticket del Orador",
+          "type": "case-analysis",
+          "typeLabel": "Audios 1 y 2 + Ticket del Orador · Sesión 10",
+          "criterionId": "3.1-ref",
+          "oaId": "OA6",
+          "saberBasico": "B · Reflexión sobre el desempeño oral y gramatical escuchando la propia grabación",
+          "prompt": "Sesión 10 · Escucha comparada (Audio 1 de la Sesión 3 frente a Audio 2 de El Gran Cónclave) y Ticket del Orador. ¿Qué reflexión demuestra una metacognición profunda y basada en evidencias reales de tus grabaciones?",
+          "contextCard": {
+            "badge": "Sesión 10 · Audios 1 y 2 + Ticket del Orador",
+            "title": "Comprobar tu progreso con pruebas",
+            "body": "Comparar tu grabación del inicio (Audio 1) con tu intervención real en el debate (Audio 2) te permite oír con tus propios oídos qué metas cumpliste y qué quieres cuidar en la SA6.",
+            "highlight": "Buen Ticket del Orador = cambio concreto oído entre Audio 1 y Audio 2 + próximo paso."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«En el Audio 1 corría mucho y bajaba la voz al final; al oír mi Audio 2 he comprobado que hice pausas claras en los puntos, usé bien la concordancia («los turnos ayudan») y parafraseé a mi compañero. En la SA6 quiero proyectar la voz aún con más seguridad.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Me ha gustado mucho el debate. Fin.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No compara los Audios 1 y 2 ni analiza qué ha mejorado en su voz o gramática."
+            },
+            {
+              "id": "c",
+              "text": "«No noto nada diferente porque mi voz siempre es igual.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Al escuchar con atención siempre se detecta al menos un cambio en ritmo, pausas o claridad."
+            },
+            {
+              "id": "d",
+              "text": "«Los demás hablaron mal y yo fui el único que lo hizo bien.»",
+              "isCorrect": false,
+              "wrongHintBrief": "El Ticket del Orador reflexiona sobre tu propio desempeño, no para criticar a los demás."
+            }
+          ],
+          "positiveFeedback": "¡Ticket del Orador sobresaliente! Comparas pruebas concretas del Audio 1 y el Audio 2, celebras tus mejoras en prosodia, concordancia y escucha, y miras ya hacia la SA6.",
+          "missionConnection": "Esta misma reflexión te espera ahora en el cierre del Simulador de «El Gran Cónclave» y Decálogo del Recreo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st35-6-c3-s1",
+              "stepTitle": "Paso 1 · Usar las pruebas de los dos audios",
+              "question": "¿Por qué escuchamos juntos el Audio 1 (Sesión 3) y el Audio 2 (Sesión 8) antes de rellenar el Ticket del Orador?",
+              "clue": "Piensa en la diferencia entre decir «me ha gustado» y comparar dos grabaciones reales.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Para comprobar con evidencias reales qué metas de voz y lenguaje logramos mejorar.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Oír el antes y el después hace visible todo tu esfuerzo."
+                },
+                {
+                  "id": "b",
+                  "text": "Solo para pasar el rato escuchando grabaciones.",
+                  "isRightDirection": false,
+                  "feedback": "La escucha comparada tiene un propósito claro: descubrir tus avances concretos."
+                }
+              ]
+            },
+            {
+              "id": "st35-6-c3-s2",
+              "stepTitle": "Paso 2 · Elegir el Ticket del Orador completo",
+              "question": "¿Cuál de las opciones cita un cambio concreto entre el Audio 1 y el Audio 2, menciona su concordancia y fija una meta para la SA6?",
+              "clue": "Busca el ticket que habla de pausas en los puntos y «los turnos ayudan».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "El que compara velocidad y volumen del Audio 1 con las pausas, concordancia y paráfrasis del Audio 2.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Vuelve al reto y selecciona ese Ticket del Orador."
+                },
+                {
+                  "id": "b",
+                  "text": "El que escribe solo «Me ha gustado mucho el debate. Fin».",
+                  "isRightDirection": false,
+                  "feedback": "Esa frase no analiza nada sobre tu voz ni sobre tu aprendizaje."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st35-6-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Evidencias de mejora oral",
+            "prompt": "¿Cuál de estos comentarios refleja una comparación útil entre tu Audio 1 y tu Audio 2?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«En el Audio 1 me comía los finales y no pausaba; en el Audio 2 se entienden todas mis palabras y mantuve un ritmo tranquilo.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Los dos audios duran segundos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No analiza ninguna mejora de volumen, dicción, ritmo o escucha."
+              },
+              {
+                "id": "c",
+                "text": "«Prefiero no escuchar ninguno.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin escucharte pierdes la ocasión de ver cuánto has avanzado."
+              }
+            ],
+            "positiveFeedback": "¡Excelente autoevaluación! Celebrar mejoras concretas te da confianza para hablar en público.",
+            "socraticMiniHint": "Elige la respuesta que describe un avance concreto entre la primera grabación y la segunda."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 6",
+        "prompt": "¡Enhorabuena! Has completado las 6 estaciones de «Perspectivas: el poder de tu voz». Ya tienes desbloqueado el Simulador de «El Gran Cónclave» y Decálogo del Recreo."
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Simulador de «El Gran Cónclave» y Decálogo del Recreo",
+    "subtitle": "Prepara tu Mapa de Orador, entrena tu intervención y construye un decálogo de convivencia por consenso",
+    "intro": "Elige el formato multimodal (DUA) en el que mejor expresas tus ideas y selecciona un dilema real del recreo. Toma las 5 decisiones clave alineadas con la rúbrica de la SA5 y observa cómo nace vuestro Decálogo de Convivencia antes de completar el Ticket del Orador (Sesión 10).",
+    "formats": [
+      {
+        "id": "conclave-directo",
+        "title": "Debate en Círculo + Cartulina (Directo)",
+        "subtitle": "Intervención oral con Mapa de Orador visible y redacción en cartulina del decálogo",
+        "icon": "Users",
+        "strengths": "Ideal para El Gran Cónclave en aula: favorece el contacto visual, la escucha activa y el consenso en directo."
+      },
+      {
+        "id": "conclave-capsula-audio",
+        "title": "Cápsula de Audio + Audio 2 (Podcast DUA)",
+        "subtitle": "Defensa grabada con prosodia cuidada y cápsula sonora con los acuerdos posibles",
+        "icon": "Mic",
+        "strengths": "Opción DUA excelente para centrarte en el volumen, la dicción, las pausas y comparar luego tus Audios 1 y 2."
+      },
+      {
+        "id": "conclave-panel-visual",
+        "title": "Panel de Acuerdos Ilustrado (Multimodal)",
+        "subtitle": "Mapa de Orador visual + decálogo ilustrado con normas claras para colgar en el patio",
+        "icon": "ClipboardCheck",
+        "strengths": "Ideal para compartir el decálogo con toda la etapa de Primaria con apoyos visuales y conectores destacados."
+      }
+    ],
+    "topics": [
+      {
+        "id": "balon-pista",
+        "title": "El reparto del balón y la pista en el recreo",
+        "globalHook": "Convivencia democrática y reparto justo de espacios comunes",
+        "personalHook": "Los turnos de la pista central durante nuestros recreos",
+        "badge": "El Gran Dilema · Pista y balón",
+        "emoji": "⚽"
+      },
+      {
+        "id": "turnos-juegos",
+        "title": "Los turnos de juegos de mesa y sombra en el patio",
+        "globalHook": "Igualdad de oportunidades y cuidado compartido del material",
+        "personalHook": "Los bancos con sombra y la caja de juegos del porche",
+        "badge": "El Gran Dilema · Turnos y sombra",
+        "emoji": "🎲"
+      },
+      {
+        "id": "patio-tranquilo",
+        "title": "La zona tranquila de lectura y charla sin pelotazos",
+        "globalHook": "Inclusión y respeto a todos los ritmos y gustos",
+        "personalHook": "Un rincón seguro del patio para leer, dibujar o conversar",
+        "badge": "El Gran Dilema · Convivencia",
+        "emoji": "📚"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim35-1",
+        "order": 1,
+        "title": "1 · Hecho frente a opinión (Detectives de la verdad)",
+        "instruction": "Abre tu intervención partiendo de un hecho comprobable real del recreo y desenmascara las opiniones disfrazadas de hecho (Sesión 2 · Ficha 1).",
+        "rubricDimensionId": "rub-hec",
+        "criterionId": "4.1-hec",
+        "tip": "Recuerda la alerta de la SA5: «Es un hecho que mi juego es el mejor» sigue siendo una opinión disfrazada. Usa algo comprobable.",
+        "options": [
+          {
+            "id": "s35-1-a",
+            "label": "Mezclar gustos personales presentándolos como si fueran hechos indiscutibles sin ningún dato real.",
+            "previewText": "Es un hecho total que nuestro juego es el más divertido del cole y los demás son aburridos.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no distingues hecho de opinión y caes en una opinión disfrazada de hecho."
+          },
+          {
+            "id": "s35-1-b",
+            "label": "Dar una frase general sobre el recreo sin comprobar datos ni justificar por qué es un hecho.",
+            "previewText": "A veces hay líos en el patio y creo que deberíamos hacer algo distinto.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): apuntas una idea, pero falta distinguir claramente hecho comprobable y opinión justificada."
+          },
+          {
+            "id": "s35-1-c",
+            "label": "Presentar un hecho verificable del patio, separarlo con claridad de tu opinión personal y desmontar con respeto una opinión disfrazada de hecho.",
+            "previewText": "«Empecemos por un hecho que todos podemos comprobar hoy: tenemos treinta minutos de recreo y un único espacio central para veinticinco personas. Decir que “solo un juego merece el patio” es una opinión disfrazada de hecho; mi propuesta personal es organizar turnos claros.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): distingues con precisión hecho y opinión, detectas opiniones disfrazadas de hecho y lo razonas con claridad."
+          },
+          {
+            "id": "s35-1-d",
+            "label": "Diferenciar un hecho real del patio y añadir después tu opinión con un ejemplo propio.",
+            "previewText": "«Un hecho comprobable es que el recreo dura treinta minutos y hay una sola pista. En mi opinión, repartir el uso por turnos ayudará a toda la clase.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): distingues bien hecho de opinión con ejemplo propio; detectar además opiniones disfrazadas te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim35-2",
+        "order": 2,
+        "title": "2 · Guion argumentativo y concordancia (Mapa de Orador)",
+        "instruction": "Redacta el cuerpo central de tu Mapa de Orador (Sesiones 5 y 6 · Ficha 3): une hecho, opinión y razones con conectores y revisa la concordancia sujeto-verbo.",
+        "rubricDimensionId": "rub-gui",
+        "criterionId": "9.1-gui",
+        "tip": "Comprueba con el Cartel de Concordancia que todos los sujetos (plurales, colectivos o compuestos) coinciden con sus verbos.",
+        "options": [
+          {
+            "id": "s35-2-a",
+            "label": "Escribir una opinión suelta sin razones y con errores de concordancia.",
+            "previewText": "Los turnos ayuda porque sí y mi grupo quieren mandar en el patio.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): guion sin razones reales ni concordancia sujeto-verbo."
+          },
+          {
+            "id": "s35-2-b",
+            "label": "Incluir una propuesta y una razón breve, pero dejar fallos de concordancia sin revisar.",
+            "previewText": "«Propongo turnos porque los juegos del patio gusta a todos y la clase necesitan organizarse.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): hay intento de argumento, pero el guion queda incompleto y con fallos de concordancia («gusta», «necesitan»)."
+          },
+          {
+            "id": "s35-2-c",
+            "label": "Construir un Mapa de Orador sólido con hecho, opinión, dos razones conectadas («por eso», «porque», «además») y concordancia impecable revisada.",
+            "previewText": "«Esta semana hemos contado tres conflictos en el patio por falta de turnos. Por eso, mi equipo y yo proponemos un calendario semanal equilibrado, porque los acuerdos claros evitan discusiones y, además, la clase disfruta con tranquilidad cada recreo.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): guion sólido, cohesionado, con concordancia impecable y muy convincente."
+          },
+          {
+            "id": "s35-2-d",
+            "label": "Redactar un guion con hecho, opinión y una razón clara cuidando bien la concordancia sujeto-verbo.",
+            "previewText": "«En el patio hay un solo espacio central. Por eso propongo turnos rotativos, porque las normas claras ayudan a todos los grupos.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): guion completo con hecho, opinión, razón y concordancia correcta; sumar una segunda razón conectada te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim35-3",
+        "order": 3,
+        "title": "3 · Prosodia: volumen, dicción y ritmo (Gimnasio de la Voz)",
+        "instruction": "Elige cómo defenderás tu guion en el Audio 2 de El Gran Cónclave aplicando las metas de tu Espejo Sonoro (Sesiones 3, 4 y 8).",
+        "rubricDimensionId": "rub-pro",
+        "criterionId": "3.1-pro",
+        "tip": "Recuerda las tarjetas de entonación: marca dónde pausar (/) y dónde subir la voz para no leer plano.",
+        "options": [
+          {
+            "id": "s35-3-a",
+            "label": "Leer todo deprisa mirando al papel con voz monótona y casi inaudible.",
+            "previewText": "[Voz plana]: Leo todo seguido sin pausas ni contacto visual y apenas se oye al fondo de la clase.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): voz inaudible o monótona que impide que tus razones lleguen al grupo."
+          },
+          {
+            "id": "s35-3-b",
+            "label": "Empezar a buen volumen pero acelerar al final y olvidar las pausas en los puntos.",
+            "previewText": "[Prosodia irregular]: Al inicio se me oye bien, pero luego corro y bajo la voz en las últimas frases.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): prosodia irregular; practicar tus dos metas del Espejo Sonoro dará estabilidad a tu voz."
+          },
+          {
+            "id": "s35-3-c",
+            "label": "Proyectar una voz cálida y segura, vocalizar con nitidez, hacer pausas expresivas antes de los conectores clave y modular la entonación mirando al círculo.",
+            "previewText": "[Voz expresiva de Nivel 4]: Vocalizo con calma mirando al círculo, hago una pausa breve tras el hecho comprobable, destaco «Por eso» y «porque» con entonación firme y mantengo el volumen hasta la última palabra.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): voz expresiva, clara y convincente que capta la atención de toda la audiencia."
+          },
+          {
+            "id": "s35-3-d",
+            "label": "Hablar con volumen suficiente, dicción comprensible y ritmo adecuado respetando los puntos.",
+            "previewText": "[Prosodia adecuada]: Se me escucha en todo el aula, pronuncio con claridad y respeto las pausas principales.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): volumen, dicción y ritmo adecuados; añadir énfasis expresivo en tus conectores te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim35-4",
+        "order": 4,
+        "title": "4 · Escucha activa y discrepancia cortés (El Gran Cónclave)",
+        "instruction": "Un compañero defiende una postura distinta a la tuya en la Sesión 8. Elige cómo respondes aplicando el Ensayo por Parejas (Sesión 7).",
+        "rubricDimensionId": "rub-esc",
+        "criterionId": "10.2-esc",
+        "tip": "No prepares tu respuesta tapándote los oídos: mira, espera turno, parafrasea primero y rebate la idea con cortesía.",
+        "options": [
+          {
+            "id": "s35-4-a",
+            "label": "Interrumpir al compañero a mitad de su turno y descalificar su opinión.",
+            "previewText": "¡Eso es mentira! Nunca tienes razón y no quiero escucharte más.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): interrumpes, no escuchas y atacas a la persona en vez de la idea."
+          },
+          {
+            "id": "s35-4-b",
+            "label": "Esperar a que termine, pero contestar leyendo tu guion sin tener en cuenta lo que acaba de decir.",
+            "previewText": "Vale, ya acabaste. Pues yo sigo pensando lo mismo que pone en mi hoja.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): escuchas de forma irregular; falta recoger y parafrasear la idea del otro."
+          },
+          {
+            "id": "s35-4-c",
+            "label": "Escuchar con empatía hasta el final, parafrasear con precisión su preocupación y discrepar de la idea con cortesía y propuesta constructiva.",
+            "previewText": "«Gracias por explicarlo tan claro. Si te he entendido bien, te preocupa que con turnos se reduzca el tiempo de tu juego favorito; sin embargo, si alternamos días completos y reservamos una zona fija para juegos tranquilos, todos ganamos tiempo real sin discutir.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): escuchas con empatía, parafraseas con precisión y rebates con respeto ejemplar."
+          },
+          {
+            "id": "s35-4-d",
+            "label": "Esperar turno, agradecer su opinión y discrepar con una fórmula cortés.",
+            "previewText": "«Respeto tu opinión, aunque creo que repartir el patio por turnos es mejor para toda la clase.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): escuchas, respetas turnos y discrepas con cortesía; parafrasear exactamente al compañero te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim35-5",
+        "order": 5,
+        "title": "5 · Consenso y Decálogo de Convivencia del Recreo",
+        "instruction": "Cierra El Gran Cónclave en la Mesa de Acuerdos (Sesiones 9 y 10): acerca posturas, graba la cápsula de acuerdos y construye el Decálogo consensuado.",
+        "rubricDimensionId": "rub-con",
+        "criterionId": "10.2-con",
+        "tip": "Recuerda el riesgo de la Sesión 10: el decálogo no lo imponen unos pocos; nace integrando las distintas posturas de toda la clase.",
+        "options": [
+          {
+            "id": "s35-5-a",
+            "label": "Imponer el decálogo de tu grupo sin escuchar al resto ni participar en buscar puntos comunes.",
+            "previewText": "[Sin consenso]: Escribimos solo las normas que benefician a nuestro grupo y dejamos fuera las demás propuestas.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no participas en el acuerdo compartido e impones una única postura.",
+            "imageSvgId": "conclave-no-consensus",
+            "attribution": "Alerta de El Gran Cónclave: un decálogo impuesto sin escucha no mejora el recreo"
+          },
+          {
+            "id": "s35-5-b",
+            "label": "Quedarte callado en la Mesa de Acuerdos dejando que decidan solo quienes más hablan.",
+            "previewText": "[Participación pasiva]: No aporto ninguna norma al panel de acuerdos ni ayudo a acercar posturas.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): participas de forma pasiva; tu voz también es necesaria para lograr un buen decálogo.",
+            "imageSvgId": "conclave-turns",
+            "attribution": "Acuerdo parcial · Conviene que toda la clase participe activamente en el decálogo"
+          },
+          {
+            "id": "s35-5-c",
+            "label": "Dinamizar el consenso subrayando lo que compartimos, integrar las necesidades de todos los bandos en normas claras, grabar la cápsula de acuerdos y firmar juntos el Decálogo del Recreo.",
+            "previewText": "[Decálogo consensuado · El Gran Cónclave]: Hemos integrado todas las posturas en normas claras y justas (turnos rotativos, espacios cuidados, uso del Botiquín de Palabras y revisión cada viernes), grabado nuestra cápsula de acuerdos y firmado entre toda la clase el Decálogo del Recreo.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): dinamizas el consenso e integras con brillantez las distintas posturas en un decálogo real para el patio.",
+            "imageSvgId": "conclave-ball",
+            "attribution": "Mesa de Acuerdos · 3.º de Primaria · Decálogo del Recreo consensuado (CC BY 4.0)"
+          },
+          {
+            "id": "s35-5-d",
+            "label": "Aportar una norma respetuosa al panel de acuerdos y aceptar con buena actitud el consenso de la clase.",
+            "previewText": "[Aporte al decálogo]: Propongo una norma justa sobre respeto de turnos y apoyo el acuerdo común del grupo.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): aportas al decálogo y aceptas el consenso; ayudar a integrar las posturas opuestas te lleva al nivel 4.",
+            "imageSvgId": "conclave-quiet",
+            "attribution": "Panel de Acuerdos · 3.º de Primaria · Consenso escolar (CC BY 4.0)"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · Escucha comparada (Audios 1 y 2) + Ticket del Orador",
+      "dianaPrompt": "Tras comparar tus Audios 1 y 2 y firmar el Decálogo del Recreo, sitúate con sinceridad en la diana (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        {
+          "id": "hecho-opinion",
+          "label": "Distinguir hechos y cazar opiniones disfrazadas"
+        },
+        {
+          "id": "guion-concordancia",
+          "label": "Escribir mi Mapa de Orador con concordancia"
+        },
+        {
+          "id": "prosodia-voz",
+          "label": "Controlar volumen, dicción y pausas (Audio 1 → 2)"
+        },
+        {
+          "id": "escucha-consenso",
+          "label": "Escuchar, discrepar con cortesía y acordar el decálogo"
+        }
+      ],
+      "exitTicketPrompt": "Ticket del Orador (Sesión 10): ¿qué descubrimiento de tu voz o de tu forma de debatir te llevas hoy para el recreo y para la SA6?",
+      "exitTicketChoices": [
+        "Al comparar mi Audio 1 y mi Audio 2 comprobé que hablar con pausas y buen volumen hace que toda la clase me escuche.",
+        "Aprendí a detectar opiniones disfrazadas de hechos comprobando siempre si algo se puede medir o verificar.",
+        "Descubrí que parafrasear al otro antes de discrepar con cortesía nos permitió llegar a un decálogo justo para todos.",
+        "Revisar la concordancia sujeto-verbo dio seguridad a mi guion y ya me prepara para investigar y redactar noticias veraces en la SA6."
+      ]
+    }
+  }
+}

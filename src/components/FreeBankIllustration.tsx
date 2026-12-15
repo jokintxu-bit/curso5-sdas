@@ -40,6 +40,181 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'conclave-no-consensus') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          SIN ESCUCHA · IMPUESTO
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de El Gran Cónclave · Sin consenso
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: un decálogo impuesto por unos pocos no funciona. Escucha activamente, parafrasea y construye acuerdos de todos.
+        </p>
+      </div>
+    );
+  }
+
+  const isConclaveTopic =
+    topicId === 'balon-pista' ||
+    topicId === 'turnos-juegos' ||
+    topicId === 'patio-tranquilo' ||
+    imageId === 'conclave-ball' ||
+    imageId === 'conclave-turns' ||
+    imageId === 'conclave-quiet';
+
+  if (isConclaveTopic) {
+    const conclaveTheme =
+      topicId === 'turnos-juegos'
+        ? 'turns'
+        : topicId === 'patio-tranquilo'
+        ? 'quiet'
+        : topicId === 'balon-pista'
+        ? 'ball'
+        : imageId === 'conclave-turns'
+        ? 'turns'
+        : imageId === 'conclave-quiet'
+        ? 'quiet'
+        : 'ball';
+
+    if (conclaveTheme === 'turns') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-amber-300 bg-gradient-to-b from-amber-50 via-orange-50 to-emerald-50"
+          role="img"
+          aria-label="Mesa de Acuerdos de 3.º de Primaria: Decálogo de turnos rotativos de juegos y sombra"
+        >
+          {/* Círculo de diálogo */}
+          <circle cx="118" cy="104" r="48" fill="#FEF3C7" stroke="#D97706" strokeWidth="2" strokeDasharray="5 3" />
+          <circle cx="118" cy="54" r="11" fill="#0D9488" />
+          <circle cx="70" cy="104" r="11" fill="#F59E0B" />
+          <circle cx="166" cy="104" r="11" fill="#6366F1" />
+          <circle cx="118" cy="152" r="11" fill="#10B981" />
+          {/* Reloj de turnos en el centro */}
+          <circle cx="118" cy="104" r="20" fill="#FFFFFF" stroke="#0F766E" strokeWidth="2" />
+          <line x1="118" y1="104" x2="118" y2="91" stroke="#0F766E" strokeWidth="2.5" strokeLinecap="round" />
+          <line x1="118" y1="104" x2="129" y2="108" stroke="#D97706" strokeWidth="2.5" strokeLinecap="round" />
+          {/* Cartulina del Decálogo */}
+          <rect x="218" y="42" width="160" height="114" rx="12" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+          <text x="298" y="61" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#115E59">
+            DECÁLOGO 3.º · CONSENSO
+          </text>
+          <text x="230" y="80" fontSize="7.5" fill="#334155">
+            1. Turnos rotativos de 10 min
+          </text>
+          <text x="230" y="95" fontSize="7.5" fill="#334155">
+            2. Juegos y sombra compartidos
+          </text>
+          <text x="230" y="110" fontSize="7.5" fill="#334155">
+            3. Escuchamos y parafraseamos
+          </text>
+          <rect x="232" y="124" width="132" height="18" rx="6" fill="#CCFBF1" />
+          <text x="298" y="136" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0F766E">
+            AUDIO 2 · CÁPSULA DE ACUERDOS
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#92400E">
+            SA5 · El Gran Cónclave: Turnos justos de juegos y sombra
+          </text>
+        </svg>
+      );
+    }
+
+    if (conclaveTheme === 'quiet') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-300 bg-gradient-to-b from-sky-50 via-indigo-50 to-emerald-50"
+          role="img"
+          aria-label="Mesa de Acuerdos de 3.º de Primaria: Zona tranquila de lectura y charla en el patio"
+        >
+          {/* Zona tranquila del patio con árbol y banco */}
+          <rect x="22" y="48" width="182" height="110" rx="14" fill="#ECFDF5" stroke="#10B981" strokeWidth="2" />
+          <circle cx="64" cy="84" r="22" fill="#86EFAC" stroke="#15803D" strokeWidth="1.5" />
+          <rect x="59" y="104" width="10" height="32" rx="2" fill="#92400E" />
+          {/* Banco de lectura */}
+          <rect x="94" y="112" width="90" height="10" rx="3" fill="#B45309" />
+          <rect x="102" y="122" width="8" height="16" fill="#78350F" />
+          <rect x="168" y="122" width="8" height="16" fill="#78350F" />
+          {/* Libro abierto */}
+          <path d="M122 98 Q138 90 154 98 V108 Q138 102 122 108 Z" fill="#FFFFFF" stroke="#4338CA" strokeWidth="1.5" />
+          <text x="113" y="66" fontSize="8" fontWeight="700" textAnchor="middle" fill="#065F46">
+            ZONA TRANQUILA · SIN PELOTAZOS
+          </text>
+          {/* Cartulina del Decálogo */}
+          <rect x="220" y="42" width="160" height="114" rx="12" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="2" />
+          <text x="300" y="61" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#312E81">
+            MESA DE ACUERDOS · 3.º
+          </text>
+          <text x="232" y="80" fontSize="7.5" fill="#334155">
+            1. Rincón seguro para leer/hablar
+          </text>
+          <text x="232" y="95" fontSize="7.5" fill="#334155">
+            2. Discrepancia con cortesía
+          </text>
+          <text x="232" y="110" fontSize="7.5" fill="#334155">
+            3. Acuerdo votado por todos
+          </text>
+          <rect x="234" y="124" width="132" height="18" rx="6" fill="#E0E7FF" />
+          <text x="300" y="136" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            BOTIQUÍN DE PALABRAS ACTIVO
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#312E81">
+            SA5 · El Gran Cónclave: Zona tranquila y convivencia en el patio
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-teal-300 bg-gradient-to-b from-teal-50 via-emerald-50 to-amber-50"
+        role="img"
+        aria-label="Mesa de Acuerdos de 3.º de Primaria: Reparto justo del balón y la pista en el recreo"
+      >
+        {/* Pista dividida equitativamente */}
+        <rect x="22" y="46" width="180" height="110" rx="12" fill="#D1FAE5" stroke="#0D9488" strokeWidth="2" />
+        <line x1="112" y1="46" x2="112" y2="156" stroke="#FFFFFF" strokeWidth="2.5" strokeDasharray="5 3" />
+        <circle cx="112" cy="101" r="18" fill="none" stroke="#FFFFFF" strokeWidth="2" />
+        {/* Balón y etiqueta de turno */}
+        <circle cx="68" cy="96" r="14" fill="#FFFFFF" stroke="#0F172A" strokeWidth="2" />
+        <polygon points="68,88 74,93 72,101 64,101 62,93" fill="#0F172A" />
+        <text x="68" y="128" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#065F46">
+          PISTA POR TURNOS
+        </text>
+        <text x="156" y="96" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0F766E">
+          OTROS JUEGOS
+        </text>
+        <text x="156" y="112" fontSize="7" textAnchor="middle" fill="#115E59">
+          COMPARTIDOS
+        </text>
+        {/* Cartulina del Decálogo */}
+        <rect x="218" y="42" width="162" height="114" rx="12" fill="#FFFFFF" stroke="#0F766E" strokeWidth="2" />
+        <text x="299" y="61" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#115E59">
+          DECÁLOGO DEL RECREO · 3.º
+        </text>
+        <text x="230" y="80" fontSize="7.5" fill="#334155">
+          1. Dos días balón, dos multijuego
+        </text>
+        <text x="230" y="95" fontSize="7.5" fill="#334155">
+          2. Todos tienen turno de palabra
+        </text>
+        <text x="230" y="110" fontSize="7.5" fill="#334155">
+          3. Se rebate la idea, no la persona
+        </text>
+        <rect x="232" y="124" width="134" height="18" rx="6" fill="#FEF3C7" />
+        <text x="299" y="136" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+          CONSENSO DE EL GRAN CÓNCLAVE
+        </text>
+        <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#115E59">
+          SA5 · El Gran Cónclave: Reparto justo del balón y la pista
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'theater-no-stage-dir') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

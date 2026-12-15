@@ -174,7 +174,11 @@ export type IllustrationSvgId =
   | 'theater-lantern'
   | 'theater-bridge'
   | 'theater-mill'
-  | 'theater-no-stage-dir';
+  | 'theater-no-stage-dir'
+  | 'conclave-ball'
+  | 'conclave-turns'
+  | 'conclave-quiet'
+  | 'conclave-no-consensus';
 
 export interface SimulatorDecisionOption {
   id: string;
