@@ -72,6 +72,208 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'maze-broken-link') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          ENLACE ROTO · UN SOLO CAMINO
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de Narrativa Digital · Camino incoherente
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: comprueba que cada hipervínculo lleve al nudo correcto, que cada decisión cambie el final y usa solo imágenes libres.
+        </p>
+      </div>
+    );
+  }
+
+  const isMazeTopic =
+    topicId === 'llave-bosque' ||
+    topicId === 'reloj-plaza' ||
+    topicId === 'faro-tormenta' ||
+    imageId === 'maze-forest' ||
+    imageId === 'maze-clock' ||
+    imageId === 'maze-lighthouse';
+
+  if (isMazeTopic) {
+    const mazeTheme =
+      topicId === 'reloj-plaza'
+        ? 'clock'
+        : topicId === 'faro-tormenta'
+        ? 'lighthouse'
+        : topicId === 'llave-bosque'
+        ? 'forest'
+        : imageId === 'maze-clock'
+        ? 'clock'
+        : imageId === 'maze-lighthouse'
+        ? 'lighthouse'
+        : 'forest';
+
+    if (mazeTheme === 'clock') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-amber-300 bg-gradient-to-b from-amber-50 via-orange-50 to-indigo-50"
+          role="img"
+          aria-label="Relato ético ramificado El reloj detenido de la plaza con diagrama de decisiones y QR para la Biblioteca de Decisiones"
+        >
+          {/* Reloj de torre y bifurcación */}
+          <rect x="16" y="38" width="134" height="122" rx="12" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.8" />
+          <circle cx="83" cy="86" r="28" fill="#FFFFFF" stroke="#B45309" strokeWidth="2.2" />
+          <line x1="83" y1="86" x2="83" y2="66" stroke="#0F172A" strokeWidth="2.5" strokeLinecap="round" />
+          <line x1="83" y1="86" x2="99" y2="92" stroke="#D97706" strokeWidth="2.2" strokeLinecap="round" />
+          <circle cx="83" cy="86" r="3" fill="#B45309" />
+          <text x="83" y="132" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#92400E">
+            DILEMA · HONESTIDAD
+          </text>
+          <text x="83" y="146" fontSize="6.8" textAnchor="middle" fill="#B45309">
+            Torreón · campana · adoquín
+          </text>
+          {/* Diagrama de flujo ramificado + QR */}
+          <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="1.8" />
+          <text x="176" y="55" fontSize="8" fontWeight="700" fill="#4338CA">
+            BIBLIOTECA DE DECISIONES · SA9
+          </text>
+          <rect x="176" y="64" width="142" height="18" rx="5" fill="#EEF2FF" stroke="#6366F1" strokeWidth="1" />
+          <text x="247" y="76" fontSize="7" fontWeight="700" textAnchor="middle" fill="#312E81">
+            NUDO 1: ¿Confiesas el error en la plaza?
+          </text>
+          <line x1="215" y1="82" x2="205" y2="96" stroke="#6366F1" strokeWidth="1.5" />
+          <line x1="278" y1="82" x2="288" y2="96" stroke="#6366F1" strokeWidth="1.5" />
+          <rect x="176" y="96" width="68" height="22" rx="5" fill="#DCFCE7" stroke="#16A34A" strokeWidth="1" />
+          <text x="210" y="110" fontSize="6.8" fontWeight="700" textAnchor="middle" fill="#166534">
+            Camino A → Final 1
+          </text>
+          <rect x="252" y="96" width="68" height="22" rx="5" fill="#FEF3C7" stroke="#D97706" strokeWidth="1" />
+          <text x="286" y="110" fontSize="6.8" fontWeight="700" textAnchor="middle" fill="#92400E">
+            Camino B → Final 2
+          </text>
+          {/* Mini QR */}
+          <rect x="334" y="110" width="38" height="38" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.3" />
+          <rect x="339" y="115" width="8" height="8" fill="#0F172A" />
+          <rect x="359" y="115" width="8" height="8" fill="#0F172A" />
+          <rect x="339" y="135" width="8" height="8" fill="#0F172A" />
+          <rect x="352" y="127" width="5" height="5" fill="#0F172A" />
+          <rect x="176" y="128" width="146" height="18" rx="5" fill="#E0E7FF" />
+          <text x="249" y="140" fontSize="7" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            ENLACES VERIFICADOS · CC BY + QR
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#92400E">
+            SA9 · Laberinto ético: El reloj detenido de la plaza
+          </text>
+        </svg>
+      );
+    }
+
+    if (mazeTheme === 'lighthouse') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-sky-300 bg-gradient-to-b from-slate-900 via-indigo-950 to-sky-900"
+          role="img"
+          aria-label="Relato ético ramificado El faro de la marea alta con diagrama de decisiones y QR para la Biblioteca de Decisiones"
+        >
+          {/* Faro y olas */}
+          <rect x="16" y="38" width="134" height="122" rx="12" fill="#0F172A" stroke="#38BDF8" strokeWidth="1.6" />
+          <polygon points="88,68 144,54 144,86" fill="#FDE047" opacity="0.28" />
+          <rect x="68" y="72" width="20" height="54" rx="3" fill="#F8FAFC" />
+          <rect x="68" y="86" width="20" height="9" fill="#EF4444" />
+          <rect x="68" y="106" width="20" height="9" fill="#EF4444" />
+          <circle cx="78" cy="66" r="7" fill="#FDE047" />
+          <path d="M22 132 Q48 122 74 132 T144 132" fill="none" stroke="#38BDF8" strokeWidth="2.5" />
+          <text x="83" y="149" fontSize="7" fontWeight="700" textAnchor="middle" fill="#BAE6FD">
+            SOLIDARIDAD · MAREA ALTA
+          </text>
+          {/* Diagrama de flujo ramificado + QR */}
+          <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#0284C7" strokeWidth="1.8" />
+          <text x="176" y="55" fontSize="8" fontWeight="700" fill="#0369A1">
+            BIBLIOTECA DE DECISIONES · SA9
+          </text>
+          <rect x="176" y="64" width="142" height="18" rx="5" fill="#E0F2FE" stroke="#0284C7" strokeWidth="1" />
+          <text x="247" y="76" fontSize="7" fontWeight="700" textAnchor="middle" fill="#0C4A6E">
+            NUDO 1: ¿Bajas al espigón o das la señal?
+          </text>
+          <line x1="215" y1="82" x2="205" y2="96" stroke="#0284C7" strokeWidth="1.5" />
+          <line x1="278" y1="82" x2="288" y2="96" stroke="#0284C7" strokeWidth="1.5" />
+          <rect x="176" y="96" width="68" height="22" rx="5" fill="#DCFCE7" stroke="#16A34A" strokeWidth="1" />
+          <text x="210" y="110" fontSize="6.8" fontWeight="700" textAnchor="middle" fill="#166534">
+            Camino A → Final 1
+          </text>
+          <rect x="252" y="96" width="68" height="22" rx="5" fill="#FEF3C7" stroke="#D97706" strokeWidth="1" />
+          <text x="286" y="110" fontSize="6.8" fontWeight="700" textAnchor="middle" fill="#92400E">
+            Camino B → Final 2
+          </text>
+          {/* Mini QR */}
+          <rect x="334" y="110" width="38" height="38" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.3" />
+          <rect x="339" y="115" width="8" height="8" fill="#0F172A" />
+          <rect x="359" y="115" width="8" height="8" fill="#0F172A" />
+          <rect x="339" y="135" width="8" height="8" fill="#0F172A" />
+          <rect x="352" y="127" width="5" height="5" fill="#0F172A" />
+          <rect x="176" y="128" width="146" height="18" rx="5" fill="#E0F2FE" />
+          <text x="249" y="140" fontSize="7" fontWeight="700" textAnchor="middle" fill="#0369A1">
+            ENLACES VERIFICADOS · CC BY + QR
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#E0F2FE">
+            SA9 · Laberinto ético: El faro de la marea alta
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-emerald-300 bg-gradient-to-b from-emerald-50 via-teal-50 to-amber-50"
+        role="img"
+        aria-label="Relato ético ramificado La llave del robledal prohibido con diagrama de decisiones y QR para la Biblioteca de Decisiones"
+      >
+        {/* Robledal, sendero bifurcado y llave */}
+        <rect x="16" y="38" width="134" height="122" rx="12" fill="#ECFDF5" stroke="#059669" strokeWidth="1.8" />
+        <circle cx="52" cy="76" r="20" fill="#10B981" opacity="0.8" />
+        <circle cx="114" cy="76" r="20" fill="#059669" opacity="0.8" />
+        <rect x="48" y="92" width="8" height="24" rx="2" fill="#92400E" />
+        <rect x="110" y="92" width="8" height="24" rx="2" fill="#92400E" />
+        <path d="M83 134 V104 M83 104 L58 88 M83 104 L108 88" fill="none" stroke="#D97706" strokeWidth="3.5" strokeLinecap="round" />
+        <text x="83" y="149" fontSize="7" fontWeight="700" textAnchor="middle" fill="#065F46">
+          ROBLE · SAUCE · SENDERO
+        </text>
+        {/* Diagrama de flujo ramificado + QR */}
+        <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#0D9488" strokeWidth="1.8" />
+        <text x="176" y="55" fontSize="8" fontWeight="700" fill="#0F766E">
+          BIBLIOTECA DE DECISIONES · SA9
+        </text>
+        <rect x="176" y="64" width="142" height="18" rx="5" fill="#CCFBF1" stroke="#0D9488" strokeWidth="1" />
+        <text x="247" y="76" fontSize="7" fontWeight="700" textAnchor="middle" fill="#115E59">
+          NUDO 1: ¿Entregas la llave o guardas el secreto?
+        </text>
+        <line x1="215" y1="82" x2="205" y2="96" stroke="#0D9488" strokeWidth="1.5" />
+        <line x1="278" y1="82" x2="288" y2="96" stroke="#0D9488" strokeWidth="1.5" />
+        <rect x="176" y="96" width="68" height="22" rx="5" fill="#DCFCE7" stroke="#16A34A" strokeWidth="1" />
+        <text x="210" y="110" fontSize="6.8" fontWeight="700" textAnchor="middle" fill="#166534">
+          Camino A → Final 1
+        </text>
+        <rect x="252" y="96" width="68" height="22" rx="5" fill="#FEF3C7" stroke="#D97706" strokeWidth="1" />
+        <text x="286" y="110" fontSize="6.8" fontWeight="700" textAnchor="middle" fill="#92400E">
+          Camino B → Final 2
+        </text>
+        {/* Mini QR */}
+        <rect x="334" y="110" width="38" height="38" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.3" />
+        <rect x="339" y="115" width="8" height="8" fill="#0F172A" />
+        <rect x="359" y="115" width="8" height="8" fill="#0F172A" />
+        <rect x="339" y="135" width="8" height="8" fill="#0F172A" />
+        <rect x="352" y="127" width="5" height="5" fill="#0F172A" />
+        <rect x="176" y="128" width="146" height="18" rx="5" fill="#D1FAE5" />
+        <text x="249" y="140" fontSize="7" fontWeight="700" textAnchor="middle" fill="#065F46">
+          ENLACES VERIFICADOS · CC BY + QR
+        </text>
+        <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#065F46">
+          SA9 · Laberinto ético: La llave del robledal prohibido
+        </text>
+      </svg>
+    );
+  }
+
   const isReportTopic =
     topicId === 'comedor-escolar' ||
     topicId === 'ecologia-patio' ||

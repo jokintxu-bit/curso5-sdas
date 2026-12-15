@@ -194,7 +194,11 @@ export type IllustrationSvgId =
   | 'report-canteen'
   | 'report-patio'
   | 'report-screens'
-  | 'report-copyright-alert';
+  | 'report-copyright-alert'
+  | 'maze-forest'
+  | 'maze-clock'
+  | 'maze-lighthouse'
+  | 'maze-broken-link';
 
 export interface SimulatorDecisionOption {
   id: string;

@@ -1,0 +1,2990 @@
+{
+  "id": "sa9",
+  "code": "SA9",
+  "title": "Laberintos éticos",
+  "subtitle": "Crea un relato ramificado donde el lector elija el final y reflexione sobre un valor: construye atmósfera con hiperónimos e hipónimos, diseña nudos de decisión, muestra valores por acciones y debátelo en la «Biblioteca de Decisiones».",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "5.º de Primaria · Tercer Ciclo",
+  "trimester": "3.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · Leer entre líneas y decidir",
+  "mission": {
+    "badge": "Misión SA9 · Biblioteca de Decisiones",
+    "headline": "¡Diseña tu laberinto ético y haz que cada decisión transforme la historia!",
+    "contextStory": "Llegamos al gran cierre del curso de Lengua de 5.º. Después de leer entre líneas en nuestro Club de Lectura (SA7) y de investigar con rigor en nuestra redacción (SA8), el aula se transforma en un taller de narrativa interactiva. Al leer moralejas clásicas y jugar un libro-juego descubrimos una idea apasionante: ¿y si cada bifurcación pusiera al lector ante un dilema ético real sin respuesta fácil? Nuestra misión será enriquecer la atmósfera con hiperónimos e hipónimos precisos, diseñar un diagrama de flujo con nudos de decisión y consecuencias distintas, mostrar los valores a través de las acciones (sin etiquetar), maquetar el relato digital con hipervínculos verificados e imágenes libres y compartirlo con QR en la «Biblioteca de Decisiones» para jugarlo y debatirlo en círculo.",
+    "challengeQuestion": "Crea un relato donde el lector elija el final y, al decidir, reflexione sobre un valor.",
+    "finalProductTitle": "Relato Ético Ramificado Digital con QR («Biblioteca de Decisiones»)",
+    "finalProductDescription": "Un relato interactivo digital (libro-juego con hipervínculos verificados, audiocuento ramificado o cómic-juego ilustrado) con al menos un nudo de decisión real y dos finales coherentes, atmósfera creada con hipónimos precisos, valores mostrados mediante acciones e imágenes de banco libre, publicado en la «Biblioteca de Decisiones» del aula.",
+    "emotionalPause": "Enfrentarse a un dilema donde no existe una salida fácil y escuchar decisiones distintas a la nuestra nos entrena en empatía. En el «Círculo de jugadores» valoramos las historias ajenas con criterio y amabilidad, y en el debate ético dialogamos sobre el dilema respetando siempre a cada persona.",
+    "campBaseNote": "Supera las 6 estaciones de Laberintos Éticos para desbloquear el Simulador de la Biblioteca de Decisiones. Si dudas en algún reto, tu tutor socrático recorrerá el laberinto contigo paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Moraleja y dilema ético",
+      "definition": "La moraleja es la enseñanza o reflexión ética que se desprende de una historia. Un dilema ético plantea una situación en la que chocan dos valores importantes y no hay una respuesta fácil ni obvia.",
+      "example": "En vez de terminar diciendo «Hay que ser bueno», plantear un dilema entre proteger el secreto de un amigo o decir la verdad para evitar una injusticia.",
+      "supportNote": "EN: Moral & ethical dilemma · VA: Moralitat i dilema ètic · AR: العبرة والمعضلة الأخلاقية (al-'ibra wal-mu'dila)"
+    },
+    {
+      "term": "Hiperónimo e hipónimo",
+      "definition": "Un hiperónimo es una palabra de significado amplio que engloba a otras más concretas llamadas hipónimos. Usar hipónimos precisos sustituye el léxico genérico y crea atmósfera narrativa.",
+      "example": "Hiperónimo: «árbol» → Hipónimos: «roble», «sauce», «ciprés», «abedul». Hiperónimo: «calzado» → Hipónimos: «botas», «sandalias», «zuecos».",
+      "supportNote": "EN: Hypernym & hyponym · VA: Hiperònim i hipònim · AR: لفظ عام ولفظ خاص (lafz 'am wa-khas)"
+    },
+    {
+      "term": "Atmósfera narrativa",
+      "definition": "Sensación emocional, misterio o ambiente que envuelve al lector dentro de una escena gracias a la elección precisa de sustantivos (hipónimos), sonidos, luces y detalles sensoriales.",
+      "example": "«Caminaba por un sitio con árboles» resulta plano; «Avanzaba por un sendero húmedo entre robles centenarios y sauces inclinados» crea atmósfera.",
+      "supportNote": "EN: Narrative atmosphere · VA: Atmosfera narrativa · AR: الأجواء السردية (al-ajwa' al-sardiya)"
+    },
+    {
+      "term": "Estructura no lineal (ramificada) y nudo de decisión",
+      "definition": "Organización narrativa en la que la historia se bifurca en un diagrama de flujo: en cada nudo de decisión el lector escoge un camino que produce consecuencias distintas y lleva a finales diferentes.",
+      "example": "Nudo 1: «Si devuelves la llave al guardabosques, salta al Nudo 2A; si la escondes en tu mochila, salta al Nudo 2B».",
+      "supportNote": "EN: Branching narrative & decision node · VA: Estructura ramificada · AR: سرد متفرع وعقدة قرار (sard mutafarri')"
+    },
+    {
+      "term": "Mostrar frente a etiquetar (acción-escena)",
+      "definition": "Técnica literaria que consiste en revelar un valor o rasgo de un personaje a través de sus actos, gestos y decisiones en una escena, en lugar de resumirlo con un adjetivo plano («era generoso»).",
+      "example": "En vez de escribir «Nora era solidaria», mostrar: «Nora partió en silencio su último bocadillo y se lo tendió al viajero tiritando bajo la lluvia».",
+      "supportNote": "EN: Show, don't tell · VA: Mostrar en lloc d'etiquetar · AR: الإظهار بالفعل لا بالوصف (al-izhar bil-fi'l)"
+    },
+    {
+      "term": "Hipervínculo y Círculo de Jugadores",
+      "definition": "El hipervínculo conecta de forma digital cada opción elegida con su nudo correcto en el relato interactivo. El Círculo de Jugadores es el espacio donde probamos relatos ajenos, identificamos su moraleja y damos devoluciones útiles al autor.",
+      "example": "Comprobar que el botón «Confesar la verdad» lleva exactamente a la escena del Final A sin enlaces rotos antes de publicarlo con QR.",
+      "supportNote": "EN: Hyperlink & Players' Circle · VA: Hipervincle i Cercle de Jugadors · AR: رابط تشعبي وحلقة اللاعبين (rabit tasha'ubi)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE5",
+      "title": "Planificación, redacción y maquetación digital de relatos ramificados coherentes",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE8",
+      "title": "Interpretación de moralejas y creación literaria ética mediante acciones",
+      "officialText": "Leer, interpretar y analizar obras o fragmentos literarios adecuados a su desarrollo, estableciendo relaciones entre ellos e identificando el género literario y sus convenciones fundamentales, para iniciarse en el reconocimiento de la literatura como manifestación artística y fuente de placer, conocimiento e inspiración para crear textos de intención literaria."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión semántica: hiperónimos e hipónimos para la precisión y la atmósfera",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    },
+    {
+      "id": "CE10",
+      "title": "Debate ético respetuoso y prácticas comunicativas al servicio de la convivencia",
+      "officialText": "Poner las propias prácticas comunicativas al servicio de la convivencia democrática utilizando un lenguaje no discriminatorio e inclusivo, detectando y rechazando los abusos de poder a través de la palabra para favorecer un uso no solo eficaz sino también ético del lenguaje."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "8.1-mor",
+      "competencyId": "CE8",
+      "oaId": "OA1",
+      "oaTitle": "Interpretar la moraleja y los valores éticos de relatos, relacionándolos con lo propio",
+      "saberBasico": "C · Interpretación de la moraleja y los valores de un relato",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL2",
+        "CCEC2",
+        "CC2"
+      ],
+      "classroomRisk": "Escribir moralejas explícitas y planas («la moraleja es que no hay que mentir») o elegir dilemas sin verdadera tensión ética.",
+      "teacherInterventionTip": "Pide al alumnado que compruebe si las dos opciones de su dilema tienen razones comprensibles; si una es obviamente «mala», el dilema no hace pensar."
+    },
+    {
+      "id": "9.1-hip",
+      "competencyId": "CE9",
+      "oaId": "OA2",
+      "oaTitle": "Clasificar y usar hiperónimos e hipónimos para lograr precisión léxica y atmósfera",
+      "saberBasico": "D · Hiperónimos e hipónimos para la precisión léxica y la atmósfera",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "CCEC3"
+      ],
+      "classroomRisk": "Abusar de hiperónimos genéricos («árbol», «sitio», «animal», «comida») que empobrecen la ambientación.",
+      "teacherInterventionTip": "Mantén visible el mapa semántico en la pared y organiza en la Sesión 6 una caza de palabras genéricas para cambiarlas por hipónimos precisos."
+    },
+    {
+      "id": "5.1-ram",
+      "competencyId": "CE5",
+      "oaId": "OA3",
+      "oaTitle": "Diseñar una estructura narrativa no lineal con nudos de decisión y consecuencias",
+      "saberBasico": "B · Estructura narrativa no lineal con nudos de decisión y consecuencias",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD2",
+        "STEM1"
+      ],
+      "classroomRisk": "Crear una historia lineal disfrazada donde las dos opciones llevan exactamente al mismo final.",
+      "teacherInterventionTip": "Exige el diagrama de flujo en la Ficha 3 antes de redactar: al menos un nudo real con dos consecuencias claramente distintas."
+    },
+    {
+      "id": "8.1-acc",
+      "competencyId": "CE8",
+      "oaId": "OA4",
+      "oaTitle": "Transmitir un valor ético mediante las acciones de los personajes, no mediante etiquetas",
+      "saberBasico": "C · Transmitir un valor por las acciones, no por etiquetas",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL4",
+        "CCEC3",
+        "CC2"
+      ],
+      "classroomRisk": "Etiquetar al personaje con adjetivos planos («era muy valiente», «era egoísta») en vez de mostrarlo actuando.",
+      "teacherInterventionTip": "Usa el banco de valores-acciones de la Ficha 4: prohíbe escribir el nombre del valor y reta a que un compañero lo adivine solo leyendo la escena."
+    },
+    {
+      "id": "5.1-coh",
+      "competencyId": "CE5",
+      "oaId": "OA5",
+      "oaTitle": "Redactar y revisar un relato ramificado coherente en todos sus caminos y maquetarlo digitalmente",
+      "saberBasico": "B · Redacción, revisión semántica y maquetación interactiva con hipervínculos verificados e imágenes libres",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Dejar caminos sin cerrar, revisar solo la trama olvidando los hipónimos o publicar con hipervínculos rotos.",
+      "teacherInterventionTip": "Aplica el test de prueba en parejas: recorrer todos los caminos posibles pulsando cada enlace antes de generar el QR de la Biblioteca de Decisiones."
+    },
+    {
+      "id": "10.2-deb",
+      "competencyId": "CE10",
+      "oaId": "OA6",
+      "oaTitle": "Debatir dilemas éticos con respeto y difundir el relato digital en el Círculo de Jugadores",
+      "saberBasico": "B · Círculo de jugadores, devolución constructiva y debate ético respetuoso",
+      "block": "Bloque B · Comunicación y Convivencia",
+      "descriptors": [
+        "CCL5",
+        "CC3",
+        "CD2",
+        "CD3"
+      ],
+      "classroomRisk": "Dar devoluciones vagas («me gustó») o convertir el debate ético en un ataque personal.",
+      "teacherInterventionTip": "Recuerda las normas visibles del debate: se argumenta sobre el dilema del relato, se escuchan posturas distintas y se devuelve la moraleja percibida + una decisión clave."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-mor",
+      "criterionId": "8.1-mor",
+      "dimension": "Interpretación de moralejas y valores",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "No identifica la moraleja ni el valor."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Identifica la moraleja de forma superficial."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Interpreta la moraleja y el valor, y los relaciona con lo propio."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Interpreta con profundidad y plantea dilemas éticos ricos."
+        }
+      ]
+    },
+    {
+      "id": "rub-hip",
+      "criterionId": "9.1-hip",
+      "dimension": "Precisión léxica (hiperónimos/hipónimos)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Léxico genérico, sin precisión."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Algún hipónimo, de forma aislada."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Usa hiperónimos e hipónimos con precisión y crea atmósfera."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Domina las relaciones léxicas; su vocabulario da riqueza y ambiente al relato."
+        }
+      ]
+    },
+    {
+      "id": "rub-ram",
+      "criterionId": "5.1-ram",
+      "dimension": "Estructura no lineal",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Historia lineal; sin nudos reales."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Un nudo, pero con consecuencias débiles."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Estructura ramificada con nudos de decisión y consecuencias."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Ramificación coherente y rica; las decisiones tienen peso ético."
+        }
+      ]
+    },
+    {
+      "id": "rub-acc",
+      "criterionId": "8.1-acc",
+      "dimension": "Valor mostrado por las acciones",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Etiqueta el valor («era bueno»)."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Mezcla mostrar y etiquetar."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Muestra el valor a través de las acciones."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Transmite el valor con sutileza; el lector lo deduce por lo que ocurre."
+        }
+      ]
+    },
+    {
+      "id": "rub-pro",
+      "criterionId": "5.1-coh",
+      "dimension": "Relato ramificado (producto)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Relato incoherente o incompleto en algún camino."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Relato correcto pero con caminos flojos."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Relato coherente en todos sus caminos, bien maquetado."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Relato interactivo pulido y coherente, digno de la Biblioteca de Decisiones."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st9-1",
+      "order": 1,
+      "title": "El dilema del héroe",
+      "subtitle": "Interpretar moralejas profundas y elegir un dilema ético sin respuesta fácil",
+      "phase": "Fase 1 · Enganchar",
+      "sessionsRef": "Sesión 1",
+      "icon": "Compass",
+      "accentColor": "amber",
+      "criterionIds": [
+        "8.1-mor"
+      ],
+      "oaIds": [
+        "OA1"
+      ],
+      "saberBasicoSummary": "Interpretación profunda de moralejas y valores éticos en cuentos y libro-juegos; diseño de dilemas con tensión real frente a moralejas planas.",
+      "introStory": "¡Bienvenidos al taller de Laberintos Éticos! Acabamos de leer cuentos clásicos con moraleja y de jugar un libro-juego en el que cada elección cambia el rumbo. Para que tu relato haga pensar de verdad, el primer paso es distinguir un auténtico dilema ético de una moraleja plana y predecible.",
+      "helperPoster": {
+        "title": "Brújula del Dilema Ético (Sesión 1)",
+        "subtitle": "Cómo construir historias que invitan a pensar, no sermones",
+        "items": [
+          {
+            "label": "Moraleja profunda",
+            "detail": "Nace de las consecuencias de las decisiones y deja al lector reflexionando sobre su propia vida."
+          },
+          {
+            "label": "Evita la moraleja plana",
+            "detail": "No cierres con un sermón automático («Y aprendió que portarse mal está mal»)."
+          },
+          {
+            "label": "Dilema auténtico",
+            "detail": "Chocan dos valores valiosos (p. ej. lealtad a un amigo vs. justicia con el grupo) y ambas opciones tienen un coste."
+          },
+          {
+            "label": "Conexión personal",
+            "detail": "Relaciona el conflicto del relato con decisiones reales que podría vivir alguien de tu edad."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa del narrador · Tu dilema",
+        "prompt": "¿En qué situación cotidiana has sentido que dos cosas importantes chocaban y no era fácil decidir?"
+      },
+      "challenges": [
+        {
+          "id": "ch9-1-1",
+          "conceptTag": "interpretar-moraleja-profunda",
+          "conceptLabel": "Interpretar la moraleja y los valores profundos de un relato",
+          "type": "case-analysis",
+          "typeLabel": "Lectura de moraleja",
+          "criterionId": "8.1-mor",
+          "oaId": "OA1",
+          "saberBasico": "C · Interpretación de la moraleja y los valores de un relato relacionándolos con lo propio",
+          "prompt": "Lee este breve relato del taller. ¿Qué interpretación capta con mayor profundidad su moraleja y su valor ético?",
+          "contextCard": {
+            "badge": "Ficha 1 · Cuentos con moraleja",
+            "title": "La linterna del puente",
+            "body": "Durante un apagón en la aldea, Iker encontró la única linterna con pilas del trastero. Si la guardaba solo para estudiar su examen, sacaría un diez seguro; si la colgaba en el puente resbaladizo del río, todos los vecinos cruzarían a salvo, aunque él tendría que repasar a la luz de una vela pequeña. Al colgarla en el puente, dos vecinas trajeron sus propios faroles para agradecerle el gesto y la noche entera quedó iluminada.",
+            "highlight": "No te quedes en el resumen literal: descubre el valor que une el conflicto del personaje con nuestra vida."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "La moraleja es que conviene comprar pilas de repuesto por si hay un apagón antes de un examen.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso se queda en un detalle práctico literal, sin interpretar el valor ético del relato."
+            },
+            {
+              "id": "o2",
+              "text": "Que anteponer el bien común al beneficio individual puede despertar la solidaridad de la comunidad y multiplicar la ayuda para todos.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Que nunca hay que estudiar para los exámenes cuando hace viento.",
+              "isCorrect": false,
+              "wrongHintBrief": "Distorsiona por completo el sentido del relato."
+            },
+            {
+              "id": "o4",
+              "text": "Que Iker era un chico bueno y ya está.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Era bueno» es una etiqueta superficial que no explica el dilema ni la enseñanza ética."
+            }
+          ],
+          "positiveFeedback": "¡Interpretación profunda! Has captado el choque entre interés propio y bien común y cómo la generosidad genera corresponsabilidad en la comunidad.",
+          "missionConnection": "Saber leer la moraleja profunda de otros relatos te entrena para diseñar dilemas igual de ricos en el tuyo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-1-1-a",
+              "stepTitle": "Paso 1 · Identifica el dilema de Iker",
+              "question": "¿Qué dos opciones enfrentadas tenía Iker al encontrar la linterna?",
+              "clue": "Observa qué ganaba si la guardaba para sí mismo y qué ocurría si la dejaba en el puente.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Usarla solo para su beneficio personal (el examen) o compartirla para proteger a toda la aldea (bien común).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahí está el corazón ético del relato."
+                },
+                {
+                  "id": "s2",
+                  "text": "Comprar una linterna azul o una linterna roja.",
+                  "isRightDirection": false,
+                  "feedback": "El color no importa; el conflicto real es entre beneficio individual y bien común."
+                }
+              ]
+            },
+            {
+              "id": "soc9-1-1-b",
+              "stepTitle": "Paso 2 · Mira la consecuencia final",
+              "question": "Cuando Iker comparte su luz en el puente, ¿qué respuesta provoca en las vecinas?",
+              "clue": "Relee la última frase sobre los faroles.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Las vecinas también aportan sus faroles: la solidaridad despierta más solidaridad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Esa es la moraleja ética profunda que trasciende el cuento."
+                },
+                {
+                  "id": "s4",
+                  "text": "Nadie le hace caso y se apaga la linterna.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: las vecinas responden trayendo sus faroles y multiplicando la luz."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-1-1",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo rápido · Valor implícito",
+            "prompt": "En un relato, una atleta frena a dos metros de la meta para ayudar a levantarse a su rival caída y cruzan juntas. ¿Qué reflexión ética profunda transmite?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Que la empatía y el juego limpio valen más que una victoria obtenida a costa del sufrimiento ajeno.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Que hay que atarse mejor los cordones antes de correr.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una observación literal, no la enseñanza ética del gesto."
+              },
+              {
+                "id": "r3",
+                "text": "Que correr despacio siempre te hace ganar medallas.",
+                "isCorrect": false,
+                "wrongHintBrief": "No se trata de velocidad, sino del valor de la empatía frente a la competición ciega."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Ya sabes mirar más allá de lo literal para descubrir la enseñanza ética.",
+            "socraticMiniHint": "Pregúntate: ¿qué dos valores han chocado aquí y qué aprendizaje sirve para nuestra vida?"
+          }
+        },
+        {
+          "id": "ch9-1-2",
+          "conceptTag": "elegir-dilema-sin-respuesta-facil",
+          "conceptLabel": "Elegir un dilema ético real (sin respuesta obvia ni plana)",
+          "type": "decision",
+          "typeLabel": "Elección del dilema",
+          "criterionId": "8.1-mor",
+          "oaId": "OA1",
+          "saberBasico": "C · Diseño de un dilema ético complejo frente a la moraleja explícita y plana",
+          "prompt": "En la Sesión 1 debes elegir el dilema que moverá tu relato interactivo. ¿Cuál de estas propuestas evita la «moraleja plana» y obliga realmente al lector a pensar antes de decidir?",
+          "contextCard": {
+            "badge": "Alerta de Sesión 1 · Riesgo de moraleja plana",
+            "title": "Prueba del verdadero dilema",
+            "body": "En un buen dilema ético, NINGUNA opción es «ser un villano de caricatura»: ambas opciones defienden algo valioso y tienen consecuencias reales.",
+            "highlight": "Pregúntate: ¿dos lectores distintos podrían debatir con respeto qué opción habrían elegido?"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«¿Robas la merienda a un niño pequeño o te portas bien y estudias?»",
+              "isCorrect": false,
+              "wrongHintBrief": "Tiene una respuesta obvia (malo vs. bueno); no genera un dilema ético ni debate real."
+            },
+            {
+              "id": "o2",
+              "text": "«Tu mejor amigo rompió sin querer el reloj histórico de la plaza y van a castigar a todo el grupo si nadie habla. ¿Guardas el secreto por lealtad a tu amigo o dices la verdad para evitar una injusticia colectiva?»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "«¿Prefieres comer helado de fresa o helado de chocolate esta tarde?»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una preferencia de sabor, no un dilema ético con valores en juego."
+            },
+            {
+              "id": "o4",
+              "text": "«¿Cruzas el semáforo en verde o cierras los ojos y corres en rojo?»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una norma de seguridad vial con una sola opción sensata, no un dilema ético literario."
+            }
+          ],
+          "positiveFeedback": "¡Dilema de nivel 4! Chocan dos valores reales —lealtad personal frente a justicia y honestidad— y cualquier decisión deja huella en el lector.",
+          "missionConnection": "Un dilema así evita el error más frecuente de la unidad («moraleja plana») y garantiza un debate ético apasionante en la Sesión 9.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-1-2-a",
+              "stepTitle": "Paso 1 · ¿Hay tensión real entre dos valores?",
+              "question": "Si una opción es «robar a un niño pequeño» y la otra «portarse bien», ¿el lector duda de verdad al elegir?",
+              "clue": "Piensa si alguien en clase defendería robar la merienda en el debate ético.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No: es demasiado obvio y plano, no hace reflexionar.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En un dilema ético auténtico, el lector siente el peso de ambas opciones."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, es un dilema dificilísimo.",
+                  "isRightDirection": false,
+                  "feedback": "En realidad todo el mundo sabe de inmediato que robar está mal; falta tensión entre dos valores."
+                }
+              ]
+            },
+            {
+              "id": "soc9-1-2-b",
+              "stepTitle": "Paso 2 · Identifica los dos valores que chocan",
+              "question": "En el caso del reloj de la plaza, ¿qué dos valores positivos entran en conflicto?",
+              "clue": "Uno mira hacia tu mejor amigo; el otro hacia todo el grupo.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "La lealtad hacia un amigo frente a la honestidad y la justicia hacia el grupo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Cuando chocan dos valores nobles nace una historia inolvidable."
+                },
+                {
+                  "id": "s4",
+                  "text": "El sabor de la fresa frente al del chocolate.",
+                  "isRightDirection": false,
+                  "feedback": "Fresa vs. chocolate es un gusto, no un choque de valores."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-1-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · ¿Dilema ético o elección plana?",
+            "prompt": "¿Cuál de estas situaciones plantea un verdadero dilema ético para un relato ramificado?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Tienes la única entrada extra para un concierto: ¿se la das a tu hermano que lleva meses soñándolo o a un compañero recién llegado que aún no tiene amigos?",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "¿Pones tus zapatos en el pie derecho o en la cabeza?",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una broma absurda, no un dilema de valores."
+              },
+              {
+                "id": "r3",
+                "text": "¿Ayudas a tu vecina o le rompes las macetas?",
+                "isCorrect": false,
+                "wrongHintBrief": "Oponer algo bueno a una maldad obvia da una moraleja plana."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Afecto familiar frente a acogida e inclusión: dos motivos nobles que invitan a pensar.",
+            "socraticMiniHint": "Un buen dilema siempre enfrenta dos razones comprensibles, nunca «santo vs. villano»."
+          }
+        },
+        {
+          "id": "ch9-1-3",
+          "conceptTag": "evitar-sermon-final",
+          "conceptLabel": "Evitar cierres sermoneros para que el lector saque su propia reflexión",
+          "type": "editing-lab",
+          "typeLabel": "Cirugía de cierres",
+          "criterionId": "8.1-mor",
+          "oaId": "OA1",
+          "saberBasico": "C · De la moraleja explícita y sermoneadora a la reflexión literaria abierta",
+          "prompt": "Un borrador termina así: «MORALEJA: Hiciste mal eligiendo callarte, porque mentir es malísimo y siempre debes obedecer». ¿Qué cierre literario deja al lector reflexionando con mucho más impacto?",
+          "contextCard": {
+            "badge": "Taller de moralejas · Sesión 1",
+            "title": "El riesgo de regañar al lector",
+            "body": "En un relato interactivo, si el narrador regaña al jugador con un sermón al final, el lector se desconecta; si le muestra las consecuencias reales, reflexiona por sí mismo.",
+            "highlight": "Que la moraleja surja de las consecuencias vividas, no de una frase regañona."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Al salir de la plaza nadie te reprochó nada, pero el reloj seguía inmóvil y la mirada silenciosa de tus compañeros pesaba más que cualquier castigo. A veces callar protege un instante y deja una grieta mucho más larga.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«FIN. Nota del autor: te has equivocado, vuelve atrás y elige la opción correcta porque yo lo digo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Regañar al lector destruye la libertad del relato interactivo y convierte la historia en un sermón."
+            },
+            {
+              "id": "o3",
+              "text": "«Y colorín colorado, nunca mientas porque es muy malo y punto final.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una moraleja explícita y plana que no nace de la escena."
+            },
+            {
+              "id": "o4",
+              "text": "«De repente cayó un meteorito y desapareció la plaza entera. Fin.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Un cierre absurdo desconectado de la decisión borra el peso ético del dilema."
+            }
+          ],
+          "positiveFeedback": "¡Qué potencia literaria! Sin regañar a nadie, la imagen del reloj inmóvil y el silencio de los compañeros hacen sentir el peso ético de la decisión.",
+          "missionConnection": "Esta sutileza marca la diferencia entre una fábula escolar simple y un relato digno de la «Biblioteca de Decisiones».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-1-3-a",
+              "stepTitle": "Paso 1 · ¿Cómo reacciona el lector ante un sermón?",
+              "question": "Cuando un relato dice «Te has equivocado porque yo lo digo», ¿invita a pensar o impone una orden?",
+              "clue": "Recuerda el reto de la SA9: «que al decidir, reflexione sobre un valor».",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Impone una orden en vez de dejar que el lector reflexione a partir de las consecuencias.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La literatura poderosa muestra consecuencias, no sermonea."
+                },
+                {
+                  "id": "s2",
+                  "text": "Es la mejor forma de crear misterio.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: cierra cualquier reflexión personal."
+                }
+              ]
+            },
+            {
+              "id": "soc9-1-3-b",
+              "stepTitle": "Paso 2 · El poder de la consecuencia",
+              "question": "¿Por qué funciona tan bien mostrar el reloj inmóvil y el silencio de los compañeros?",
+              "clue": "Fíjate en cómo la escena refleja directamente lo que ocurrió por callar.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque conecta de forma coherente la decisión con una emoción y una reflexión abierta.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! El lector entiende la moraleja por sí mismo."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque borra todo lo que había pasado antes.",
+                  "isRightDirection": false,
+                  "feedback": "Justo al revés: recoge exactamente las consecuencias de lo decidido."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-1-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Mejorar un final",
+            "prompt": "¿Cuál de estos cierres transmite mejor la enseñanza de haber compartido un abrigo sin sonar a sermón?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«El viento seguía helando la calle, pero al cruzar miradas con la viajera sentiste un calor que ninguna bufanda habría podido darte.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«MORALEJA OBLIGATORIA: Debes ser generoso siempre.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una etiqueta plana y sermoneadora."
+              },
+              {
+                "id": "r3",
+                "text": "«Al día siguiente ganó la lotería y fin.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No guarda relación coherente con el dilema ético."
+              }
+            ],
+            "positiveFeedback": "¡Precioso! Una imagen concreta dice mil veces más que un cartel de «moraleja».",
+            "socraticMiniHint": "Muestra cómo queda el mundo o qué siente el protagonista tras su decisión, en lugar de dar una orden al lector."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st9-2",
+      "order": 2,
+      "title": "Mapeando el laberinto",
+      "subtitle": "Hiperónimos e hipónimos: del término general al preciso para construir atmósfera",
+      "phase": "Fase 2 · Explorar",
+      "sessionsRef": "Sesión 2",
+      "icon": "Search",
+      "accentColor": "teal",
+      "criterionIds": [
+        "9.1-hip"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Clasificación y uso de hiperónimos e hipónimos en mapas semánticos para sustituir palabras genéricas y crear atmósfera literaria.",
+      "introStory": "Antes de levantar los muros de tu laberinto necesitas materiales de precisión. En la Sesión 2 desplegamos el mapa semántico: descubrirás por qué cambiar «árbol» por «roble» o «sauce» y «pájaro» por «lechuza» o «gorrión» enciende al instante la imaginación del lector.",
+      "helperPoster": {
+        "title": "Mapa Semántico · Hiperónimos e Hipónimos (Sesión 2)",
+        "subtitle": "Del término general al preciso para crear atmósfera",
+        "items": [
+          {
+            "label": "Hiperónimo (paraguas)",
+            "detail": "Palabra general cuyo significado incluye a otras: «árbol», «ave», «vivienda», «herramienta», «calzado»."
+          },
+          {
+            "label": "Hipónimo (precisión)",
+            "detail": "Palabra concreta incluida dentro del hiperónimo: «roble, sauce, ciprés»; «búho, mirlo, gaviota»."
+          },
+          {
+            "label": "Cohipónimos",
+            "detail": "Hipónimos que comparten un mismo hiperónimo (p. ej., «roble», «sauce» y «haya» son cohipónimos de «árbol»)."
+          },
+          {
+            "label": "Efecto atmósfera",
+            "detail": "«Un pájaro cantó en un árbol» es neutro; «Una lechuza ululó en un ciprés» crea misterio al instante."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa del narrador · Pintar con palabras",
+        "prompt": "¿Qué tres hipónimos concretos elegirías hoy para describir el escenario de tu relato y dar miedo, calma o aventura?"
+      },
+      "challenges": [
+        {
+          "id": "ch9-2-1",
+          "conceptTag": "clasificar-hiperonimo-hiponimo",
+          "conceptLabel": "Distinguir hiperónimo e hipónimos con exactitud",
+          "type": "classification",
+          "typeLabel": "Mapa semántico",
+          "criterionId": "9.1-hip",
+          "oaId": "OA2",
+          "saberBasico": "D · Clasificación de hiperónimos e hipónimos",
+          "prompt": "En tu mapa semántico de la Ficha 2 tienes el grupo: {roble, sauce, ciprés, abedul, árbol}. ¿Cuál es el HIPERÓNIMO que engloba a todos los demás?",
+          "contextCard": {
+            "badge": "Ficha 2 · Mapa semántico",
+            "title": "El paraguas semántico",
+            "body": "Palabras sobre la mesa: roble · sauce · ciprés · abedul · árbol.",
+            "highlight": "Recuerda: hiper- significa «por encima / grande» (término general); hipo- significa «por debajo» (término concreto)."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Roble», porque es el árbol más grande del bosque.",
+              "isCorrect": false,
+              "wrongHintBrief": "No se trata de tamaño físico: un sauce o un abedul no son tipos de roble; «roble» es un hipónimo."
+            },
+            {
+              "id": "o2",
+              "text": "«Árbol», porque su significado general engloba a roble, sauce, ciprés y abedul (que son sus hipónimos).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "«Sauce», porque empieza por la letra «s».",
+              "isCorrect": false,
+              "wrongHintBrief": "«Sauce» es un tipo concreto de árbol, es decir, un hipónimo."
+            },
+            {
+              "id": "o4",
+              "text": "Todos son hiperónimos entre sí.",
+              "isCorrect": false,
+              "wrongHintBrief": "Solo «árbol» engloba a los otros cuatro; los otros cuatro son hipónimos (cohipónimos entre sí)."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! «Árbol» es el hiperónimo (el paraguas) y «roble, sauce, ciprés, abedul» son los hipónimos concretos que afinan la escena.",
+          "missionConnection": "Esta distinción es la base del mapa semántico de la Sesión 2 y de la Mesa de revisión de la Sesión 6.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-2-1-a",
+              "stepTitle": "Paso 1 · Aplica la prueba «es un tipo de...»",
+              "question": "¿Cuál de estas frases es verdadera para las cuatro especies?",
+              "clue": "Prueba a meter cada especie dentro de la palabra general.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Un roble, un sauce, un ciprés y un abedul son tipos de «árbol».",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! La palabra que va al final de «es un tipo de...» es el hiperónimo."
+                },
+                {
+                  "id": "s2",
+                  "text": "Un ciprés y un abedul son tipos de «roble».",
+                  "isRightDirection": false,
+                  "feedback": "Un ciprés no es un roble; ambos están al mismo nivel bajo el paraguas «árbol»."
+                }
+              ]
+            },
+            {
+              "id": "soc9-2-1-b",
+              "stepTitle": "Paso 2 · Fija el nombre técnico",
+              "question": "Si «árbol» es el hiperónimo, ¿cómo llamamos a «roble», «sauce», «ciprés» y «abedul»?",
+              "clue": "Empieza por el prefijo hipo- (específico, incluido dentro).",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Hipónimos de «árbol».",
+                  "isRightDirection": true,
+                  "feedback": "¡Dominado! Hiperónimo = general; hipónimo = concreto."
+                },
+                {
+                  "id": "s4",
+                  "text": "Antónimos de «árbol».",
+                  "isRightDirection": false,
+                  "feedback": "Los antónimos significan lo contrario (alto/bajo); aquí son hipónimos (especies concretas)."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-2-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · Encuentra el hiperónimo",
+            "prompt": "¿Cuál es el hiperónimo de «gaviota, lechuza, golondrina, águila»?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Ave (o pájaro)",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Nube",
+                "isCorrect": false,
+                "wrongHintBrief": "Las aves vuelan cerca de nubes, pero no son tipos de nube."
+              },
+              {
+                "id": "r3",
+                "text": "Pluma",
+                "isCorrect": false,
+                "wrongHintBrief": "La pluma es una parte del ave, no la categoría general que las engloba."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Ave» es el hiperónimo y «gaviota, lechuza, golondrina, águila» son sus hipónimos.",
+            "socraticMiniHint": "Usa siempre la prueba: «una lechuza es un tipo de ___»."
+          }
+        },
+        {
+          "id": "ch9-2-2",
+          "conceptTag": "crear-atmosfera-con-hiponimos",
+          "conceptLabel": "Sustituir hiperónimos genéricos por hipónimos para crear atmósfera",
+          "type": "editing-lab",
+          "typeLabel": "Laboratorio de atmósfera",
+          "criterionId": "9.1-hip",
+          "oaId": "OA2",
+          "saberBasico": "D · Precisión léxica con hipónimos para crear atmósfera en el relato",
+          "prompt": "Lee esta frase plana llena de hiperónimos genéricos: «Bajo un árbol del lugar, un animal miraba la luz mientras sonaba un instrumento». ¿Qué versión crea una atmósfera misteriosa usando hipónimos precisos?",
+          "contextCard": {
+            "badge": "Riesgo Sesión 2 · Léxico genérico",
+            "title": "Frase original sin atmósfera",
+            "body": "Hiperónimos genéricos subrayados: árbol · lugar · animal · luz · instrumento.",
+            "highlight": "Cambia cada término general por un hipónimo concreto que construya el mismo clima de misterio."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Bajo un sauce llorón del callejón, una lechuza observaba el farol de aceite mientras resonaba un violín lejano.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«Bajo una cosa verde del sitio, un bicho miraba un foco mientras sonaba una cosa musical.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Cosa», «sitio» y «bicho» son todavía más genéricos y destruyen la atmósfera."
+            },
+            {
+              "id": "o3",
+              "text": "«Bajo un árbol muy árbol del lugar grande, un animal animaloso miraba la luz luminosa.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Repetir los hiperónimos con sufijos inventados no aporta precisión semántica."
+            },
+            {
+              "id": "o4",
+              "text": "«Bajo una planta del espacio, un ser vivo veía energía mientras vibraba un objeto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Usar hiperónimos todavía más amplios («ser vivo», «objeto») hace la escena aún más abstracta."
+            }
+          ],
+          "positiveFeedback": "¡Pura magia literaria! «Sauce llorón», «callejón», «lechuza», «farol de aceite» y «violín» te meten dentro del escenario en una sola frase.",
+          "missionConnection": "Esta transformación es justo lo que exige el nivel Avanzado de la rúbrica de precisión léxica.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-2-2-a",
+              "stepTitle": "Paso 1 · Del paraguas al detalle concreto",
+              "question": "¿Cuál de estos dos cambios sustituye un hiperónimo («animal») por un hipónimo que crea misterio nocturno?",
+              "clue": "Compara «ser vivo» (más general aún) frente a «lechuza» (especie concreta nocturna).",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Cambiar «animal» por «lechuza».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Un hipónimo preciso evoca imágenes y sonidos al instante."
+                },
+                {
+                  "id": "s2",
+                  "text": "Cambiar «animal» por «ser vivo».",
+                  "isRightDirection": false,
+                  "feedback": "«Ser vivo» es aún más amplio y borroso que «animal»."
+                }
+              ]
+            },
+            {
+              "id": "soc9-2-2-b",
+              "stepTitle": "Paso 2 · Coherencia de atmósfera",
+              "question": "¿Qué efecto produce reunir «sauce llorón», «callejón», «farol de aceite» y «violín lejano» en la misma oración?",
+              "clue": "Piensa en la película que se proyecta en tu mente al leerlo.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Todos los hipónimos colaboran para crear una atmósfera coherente de misterio y quietud.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! La precisión léxica es la brocha con la que pintas tu escenario."
+                },
+                {
+                  "id": "s4",
+                  "text": "Hace que nadie sepa qué ocurre en la escena.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: ahora el lector ve cada detalle con nitidez."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-2-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Afinar el escenario",
+            "prompt": "Sustituye los hiperónimos «embarcación» y «tormenta» en una escena marina de tensión: «La embarcación luchaba contra la tormenta».",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«El velero luchaba contra la galerna.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«El transporte luchaba contra el clima.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Transporte» y «clima» son hiperónimos todavía más vagos."
+              },
+              {
+                "id": "r3",
+                "text": "«El vehículo flotante luchaba contra el mal tiempo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue sin usar hipónimos precisos que creen atmósfera marina."
+              }
+            ],
+            "positiveFeedback": "¡Qué fuerza tiene «velero» y «galerna»! Así cobra vida una escena de mar.",
+            "socraticMiniHint": "Baja siempre un escalón del término general al nombre concreto y expresivo."
+          }
+        },
+        {
+          "id": "ch9-2-3",
+          "conceptTag": "cohesion-hiperonimo-evitar-repeticion",
+          "conceptLabel": "Combinar hipónimo e hiperónimo para evitar repeticiones (cohesión)",
+          "type": "editing-lab",
+          "typeLabel": "Cohesión léxica",
+          "criterionId": "9.1-hip",
+          "oaId": "OA2",
+          "saberBasico": "D · Uso combinado de hipónimo + hiperónimo como mecanismo de cohesión textual",
+          "prompt": "Los hiperónimos también sirven para no repetir la misma palabra tres veces en un párrafo. ¿Qué opción mejora esta repetición usando la relación hipónimo → hiperónimo?",
+          "contextCard": {
+            "badge": "Truco de escritor · Cohesión",
+            "title": "Párrafo con repetición pesada",
+            "body": "«Nadia encontró una brújula oxidada en el desván. La brújula apuntaba hacia el norte helado. Nadia guardó la brújula en su abrigo.»",
+            "highlight": "Conserva el hipónimo preciso al principio y retómalo después con un hiperónimo adecuado."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Nadia encontró una brújula oxidada en el desván. Aquel instrumento señalaba el norte helado, así que lo guardó en su abrigo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«Nadia encontró un objeto en el sitio. El objeto señalaba el lugar y guardó el objeto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Elimina el hipónimo «brújula» y repite «objeto» tres veces."
+            },
+            {
+              "id": "o3",
+              "text": "«Nadia encontró una brújula en el desván. La brújula de brújulas era una brújula.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Empeora todavía más la repetición."
+            },
+            {
+              "id": "o4",
+              "text": "«Nadia encontró una brújula oxidada. Aquel mueble apuntaba hacia el norte helado.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Mueble» no es hiperónimo de «brújula» (una brújula es un instrumento, no un mueble)."
+            }
+          ],
+          "positiveFeedback": "¡Excelente dominio léxico! Primero presentas el hipónimo exacto («brújula») y luego evitas repetirlo con su hiperónimo natural («instrumento»).",
+          "missionConnection": "Combinar hipónimos para pintar e hiperónimos para cohesionar eleva tu prosa al nivel 4.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-2-3-a",
+              "stepTitle": "Paso 1 · Comprueba el hiperónimo correcto de «brújula»",
+              "question": "¿Qué palabra engloba correctamente a «brújula»?",
+              "clue": "Una brújula sirve para orientarse: ¿es un «mueble» o un «instrumento»?",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "«Instrumento» (de orientación).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! «Instrumento» es su hiperónimo natural."
+                },
+                {
+                  "id": "s2",
+                  "text": "«Mueble».",
+                  "isRightDirection": false,
+                  "feedback": "Muebles son mesa, silla o armario, no una brújula."
+                }
+              ]
+            },
+            {
+              "id": "soc9-2-3-b",
+              "stepTitle": "Paso 2 · Orden inteligente en el texto",
+              "question": "¿Por qué conviene presentar primero «brújula oxidada» y solo después «aquel instrumento»?",
+              "clue": "Piensa qué necesita ver primero el lector en su cabeza.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque primero precisamos exactamente qué objeto es y luego evitamos repetir la misma palabra.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Precisión al presentar + elegancia al retomar."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque no hay que nombrar nunca la brújula.",
+                  "isRightDirection": false,
+                  "feedback": "Si nunca nombras la brújula, el lector no sabe qué encontró Nadia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-2-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Retomar con hiperónimo",
+            "prompt": "Completa sin repetir «halcón»: «Un halcón planeaba sobre el campanario; aquel ___ parecía vigilar la plaza entera».",
+            "options": [
+              {
+                "id": "r1",
+                "text": "ave rapaz (o ave)",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "reptil",
+                "isCorrect": false,
+                "wrongHintBrief": "Un halcón es un ave, no un reptil."
+              },
+              {
+                "id": "r3",
+                "text": "halcón",
+                "isCorrect": false,
+                "wrongHintBrief": "Repetiría la misma palabra justo después."
+              }
+            ],
+            "positiveFeedback": "¡Clavado! «Halcón → ave rapaz» da precisión y fluidez al párrafo.",
+            "socraticMiniHint": "Elige la categoría superior exacta a la que pertenece el halcón."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st9-3",
+      "order": 3,
+      "title": "Arquitectos no lineales",
+      "subtitle": "Estructura ramificada en diagrama de flujo: nudos de decisión reales y consecuencias distintas",
+      "phase": "Fase 3 · Explicar",
+      "sessionsRef": "Sesión 3",
+      "icon": "GitBranch",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "5.1-ram"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Planificación no lineal con diagramas de flujo, nudos de decisión con peso ético y caminos que desembocan en consecuencias y finales genuinamente distintos.",
+      "introStory": "¡Sacad las reglas y los planos de arquitectura narrativa! Un relato interactivo no se escribe en línea recta: se diseña como un diagrama de flujo con bifurcaciones. En la Sesión 3 aprenderás a evitar la trampa de la «historia lineal disfrazada».",
+      "helperPoster": {
+        "title": "Plantilla de Diagrama de Flujo (Sesión 3)",
+        "subtitle": "Reglas de arquitectura para una bifurcación auténtica",
+        "items": [
+          {
+            "label": "Escena inicial + Nudo 1",
+            "detail": "Presenta escenario, personajes y el dilema ético que exige elegir."
+          },
+          {
+            "label": "Rama A vs. Rama B",
+            "detail": "Cada botón/opción abre una consecuencia distinta y coherente con lo elegido."
+          },
+          {
+            "label": "Evita la falsa bifurcación",
+            "detail": "Si eliges A o B pero las dos te llevan al mismo párrafo exacto, ¡es una historia lineal disfrazada!"
+          },
+          {
+            "label": "Mínimo 2 finales coherentes",
+            "detail": "Cada final debe cerrar la trama con sentido y dejar una reflexión propia del camino recorrido."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa del narrador · El peso de elegir",
+        "prompt": "Cuando juegas a un libro-juego o videojuego narrativo, ¿qué te hace sentir que tu decisión ha importado de verdad?"
+      },
+      "challenges": [
+        {
+          "id": "ch9-3-1",
+          "conceptTag": "evitar-lineal-disfrazada",
+          "conceptLabel": "Detectar una historia lineal disfrazada frente a una bifurcación real",
+          "type": "case-analysis",
+          "typeLabel": "Auditoría de diagrama",
+          "criterionId": "5.1-ram",
+          "oaId": "OA3",
+          "saberBasico": "B · Estructura narrativa no lineal con consecuencias genuinamente distintas",
+          "prompt": "Dos parejas entregan su diagrama de flujo en la Ficha 3. ¿Cuál de los dos diseños sufre el riesgo de la Sesión 3 («historia lineal disfrazada»)?",
+          "contextCard": {
+            "badge": "Ficha 3 · Diagrama de flujo",
+            "title": "Comparativa de dos planos",
+            "body": "DISEÑO X: Nudo 1 («¿Devuelves la llave del robledal al guardabosques o la guardas?») → Opción A: la entregas y te pide ayuda para reforestar el claro (Final A) / Opción B: la guardas, entras de noche y descubres un nido protegido que debes decidir si proteger avisando (Final B).\n\nDISEÑO Y: Nudo 1 («¿Devuelves la llave o la guardas?») → Opción A: la entregas, pero se te cae y la recoge un cuervo (salta al Final Único) / Opción B: la guardas, pero se te cae y la recoge el mismo cuervo (salta al mismo Final Único).",
+            "highlight": "Comprueba si la decisión del lector transforma de verdad las consecuencias."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "El Diseño Y es una historia lineal disfrazada: aunque ofrece dos botones, ambos anulan tu decisión y llevan al mismo final único.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "El Diseño X, porque tiene dos finales diferentes y eso confunde al lector.",
+              "isCorrect": false,
+              "wrongHintBrief": "Al contrario: tener dos consecuencias y finales diferentes es exactamente lo que hace real a una bifurcación."
+            },
+            {
+              "id": "o3",
+              "text": "Ninguno de los dos, porque basta con poner dos botones aunque lleven al mismo párrafo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Dos botones que llevan a la misma consecuencia engañan al lector y vacían de sentido el dilema."
+            },
+            {
+              "id": "o4",
+              "text": "Los dos están mal porque un relato ramificado solo puede tener un único final.",
+              "isCorrect": false,
+              "wrongHintBrief": "La guía establece al menos un nudo con dos finales distintos y coherentes."
+            }
+          ],
+          "positiveFeedback": "¡Ojo de arquitecto! En el Diseño Y el truco del cuervo anula tu elección; en el Diseño X cada decisión transforma la historia y sus consecuencias éticas.",
+          "missionConnection": "Comprobar tus ramas en el diagrama de flujo evita descubrir en la Sesión 7 que tu relato era lineal.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-3-1-a",
+              "stepTitle": "Paso 1 · Sigue las flechas del Diseño Y",
+              "question": "En el Diseño Y, ¿cambia algo del final si el lector elige entregar la llave o guardarla?",
+              "clue": "Fíjate a qué caja apuntan las dos flechas.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No cambia nada: en los dos casos aparece el cuervo y ocurre el mismo final único.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso es una «historia lineal disfrazada»."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, cada flecha lleva a un final opuesto.",
+                  "isRightDirection": false,
+                  "feedback": "Vuelve a leer el Diseño Y: las dos opciones acaban exactamente en el mismo «Final Único»."
+                }
+              ]
+            },
+            {
+              "id": "soc9-3-1-b",
+              "stepTitle": "Paso 2 · Compara con el Diseño X",
+              "question": "¿Por qué el Diseño X sí cumple la rúbrica de estructura no lineal?",
+              "clue": "Observa las consecuencias de cada opción.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque cada elección desencadena una consecuencia coherente y un final distinto con peso ético.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así el lector siente el verdadero impacto de decidir."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque tiene más animales.",
+                  "isRightDirection": false,
+                  "feedback": "No es por los animales, sino porque las ramas generan consecuencias y finales distintos."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-3-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · Bifurcación real",
+            "prompt": "¿Cuál es la condición indispensable para que un nudo de decisión sea auténtico en un relato ramificado?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Que cada opción elegida genere consecuencias distintas y coherentes que cambien el rumbo o el final.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Que tenga botones de colores aunque todos abran la misma página.",
+                "isCorrect": false,
+                "wrongHintBrief": "Si abren la misma página, es una ilusión lineal."
+              },
+              {
+                "id": "r3",
+                "text": "Que el lector tire un dado y no decida nada.",
+                "isCorrect": false,
+                "wrongHintBrief": "En un laberinto ético las decisiones son conscientes y reflejan valores, no puro azar."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Decisión consciente → consecuencia diferente → final coherente.",
+            "socraticMiniHint": "Comprueba siempre si cambiar de botón cambia de verdad lo que ocurre después."
+          }
+        },
+        {
+          "id": "ch9-3-2",
+          "conceptTag": "consecuencias-coherentes-peso-etico",
+          "conceptLabel": "Diseñar consecuencias coherentes con peso ético en cada rama",
+          "type": "decision",
+          "typeLabel": "Diseño de ramas",
+          "criterionId": "5.1-ram",
+          "oaId": "OA3",
+          "saberBasico": "B · Coherencia causal y peso ético en las ramas de decisión",
+          "prompt": "En tu relato sobre «El faro de la marea alta», el protagonista ve una barca a la deriva mientras se acerca la tormenta. El lector elige la Rama B: «Subir primero a encender la señal luminosa del faro para pedir rescate profesional en lugar de bajar solo a las rocas». ¿Qué consecuencia mantiene coherencia lógica y peso ético?",
+          "contextCard": {
+            "badge": "Ficha 3 · Coherencia causa-efecto",
+            "title": "Nudo de decisión en el faro",
+            "body": "Decisión elegida: encender la señal del faro y avisar a salvamento (prudencia y responsabilidad colectiva) en lugar de lanzarse sin equipo al espigón.",
+            "highlight": "Una buena consecuencia muestra tanto lo que se gana como la tensión o coste de elegir."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "La luz del faro alerta a la lancha de salvamento en minutos, pero la espera desde lo alto se hace angustiosa viendo las olas; finalmente rescatan a la tripulación sin poner en riesgo una segunda vida.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Al pulsar el interruptor del faro aparecen extraterrestres que regalan caramelos y se acaba la lluvia.",
+              "isCorrect": false,
+              "wrongHintBrief": "Rompe el género y la coherencia causal con la decisión tomada."
+            },
+            {
+              "id": "o3",
+              "text": "El protagonista aparece mágicamente en las rocas igualmente, como si hubiera elegido la Rama A.",
+              "isCorrect": false,
+              "wrongHintBrief": "Contradice la elección del lector y mezcla las dos ramas."
+            },
+            {
+              "id": "o4",
+              "text": "Aquí se corta el texto sin explicar qué pasó con la barca ni con el aviso.",
+              "isCorrect": false,
+              "wrongHintBrief": "Deja la rama incompleta e incoherente."
+            }
+          ],
+          "positiveFeedback": "¡Excelente coherencia narrativa! Respeta la decisión elegida, mantiene la tensión emocional y permite reflexionar sobre valentía responsable frente a imprudencia.",
+          "missionConnection": "Esta coherencia en todos los caminos es clave para alcanzar el nivel 4 en la rúbrica del producto.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-3-2-a",
+              "stepTitle": "Paso 1 · Comprueba el enlace causa-efecto",
+              "question": "Si el lector eligió subir al faro a encender la señal de rescate, ¿dónde debe situarse la siguiente escena?",
+              "clue": "Debe continuar exactamente desde la torre del faro, no en las rocas.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "En la torre del faro, viviendo la espera y la llegada de salvamento tras encender la señal.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La acción siguiente es consecuencia directa de la elección."
+                },
+                {
+                  "id": "s2",
+                  "text": "En las rocas, como si nunca hubiera subido al faro.",
+                  "isRightDirection": false,
+                  "feedback": "Eso rompería la coherencia de la rama elegida."
+                }
+              ]
+            },
+            {
+              "id": "soc9-3-2-b",
+              "stepTitle": "Paso 2 · Peso ético de la consecuencia",
+              "question": "¿Por qué resulta más rico mostrar tanto el alivio del rescate como la angustia de esperar en lo alto?",
+              "clue": "Las decisiones éticas reales siempre tienen matices y emociones encontradas.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque refleja que decidir con prudencia también exige templanza y tiene peso humano real.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Eso hace que el jugador piense y sienta de verdad."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque todo debe resolverse mágicamente con extraterrestres.",
+                  "isRightDirection": false,
+                  "feedback": "Los giros mágicos desconectados anulan la reflexión ética."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-3-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Continuidad de rama",
+            "prompt": "En el Nudo 1 el lector decide confesar al director que rompió el reloj por accidente. ¿Qué inicio de Nudo 2A es coherente?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«El director escucha en silencio tu explicación y te propone ayudar al relojero del barrio a repararlo el sábado.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Como nadie confesó, castigan a toda la clase sin excursión.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Esa consecuencia corresponde a la rama de callarse, no a la de confesar."
+              },
+              {
+                "id": "r3",
+                "text": "«De pronto descubres que sabes volar y te vas a Marte.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Rompe totalmente la verosimilitud del dilema."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Cada rama sigue con lógica exacta la decisión tomada.",
+            "socraticMiniHint": "Relee la opción elegida y pregunta: «¿qué pasaría de verdad justo un minuto después?»."
+          }
+        },
+        {
+          "id": "ch9-3-3",
+          "conceptTag": "planificador-ramificado-nodos",
+          "conceptLabel": "Etiquetar y conectar nodos en el planificador ramificado",
+          "type": "case-analysis",
+          "typeLabel": "Mapa de nodos",
+          "criterionId": "5.1-ram",
+          "oaId": "OA3",
+          "saberBasico": "B · Organización de nodos y enlaces en un diagrama de flujo antes de escribir",
+          "prompt": "Para no perderte al redactar en la Sesión 5 ni romper hipervínculos en la Sesión 7, ¿qué código de nodos ordena mejor un relato con un primer nudo, dos caminos intermedios y tres posibles finales?",
+          "contextCard": {
+            "badge": "Planificador ramificado · Sesiones 3 y 5",
+            "title": "Cómo numerar tu laberinto",
+            "body": "Un buen mapa identifica cada escena con un código claro (Inicio, Nudo 1, Rama 2A, Rama 2B, Final 1, Final 2, Final 3) para que ningún camino quede suelto.",
+            "highlight": "Piensa como un diseñador de juegos: cada puerta debe indicar claramente a qué habitación lleva."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Inicio (Nudo 1) → [Opción A → Escena 2A → Final 1] / [Opción B → Escena 2B (Nudo 2) → Final 2 o Final 3], con flechas verificadas y ningún nodo sin salida.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Escribir todas las escenas mezcladas en la misma página sin títulos ni numeración para que sea sorpresa.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin códigos de nodo el lector se pierde y el autor no puede comprobar los hipervínculos."
+            },
+            {
+              "id": "o3",
+              "text": "Crear 12 escenas sueltas sin flechas entre ellas y decidir al azar cuál leer.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin conexiones causales no hay relato coherente."
+            },
+            {
+              "id": "o4",
+              "text": "Poner «Inicio → Final 1» y dejar la Escena 2B sin conectar a ningún sitio.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un nodo desconectado es un camino muerto inaccesible."
+            }
+          ],
+          "positiveFeedback": "¡Plano de diez! Numerar cada nodo y comprobar que todos llevan a un final coherente evita enlaces rotos y caminos huérfanos.",
+          "missionConnection": "Este esquema será tu mapa maestro al pasar de la Ficha 3 a los hipervínculos digitales de la Sesión 7.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-3-3-a",
+              "stepTitle": "Paso 1 · Detecta nodos huérfanos",
+              "question": "¿Qué problema ocurre si dejas la «Escena 2B» sin ninguna flecha que llegue hasta ella?",
+              "clue": "Piensa cómo entraría el jugador a leerla.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Ningún lector podría llegar nunca a esa escena: queda desconectada.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Todo nodo debe tener entrada y salida clara hasta llegar a un final."
+                },
+                {
+                  "id": "s2",
+                  "text": "No pasa nada, el lector adivinará dónde está.",
+                  "isRightDirection": false,
+                  "feedback": "En un relato digital con hipervínculos, si no hay enlace no se puede acceder."
+                }
+              ]
+            },
+            {
+              "id": "soc9-3-3-b",
+              "stepTitle": "Paso 2 · Claridad de códigos",
+              "question": "¿Por qué usar etiquetas como «Nudo 1», «Escena 2A», «Escena 2B», «Final 1/2/3» facilita el trabajo en equipo y la maquetación?",
+              "clue": "Piensa en cuando tengas que crear cada hipervínculo en el Chromebook.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque sabes al instante qué botón enlaza con qué pantalla y puedes verificar todos los caminos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Organización clara = cero enlaces rotos."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque hace que el relato sea más largo.",
+                  "isRightDirection": false,
+                  "feedback": "No sirve para alargar, sino para asegurar coherencia y enlaces sin errores."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-3-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Comprobar el diagrama",
+            "prompt": "Antes de empezar a redactar el borrador en la Sesión 5, ¿qué debes revisar en tu diagrama de flujo?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Que cada opción del nudo tenga un código de destino claro y desemboque en un final coherente.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Que todas las flechas den vueltas en círculo sin terminar nunca.",
+                "isCorrect": false,
+                "wrongHintBrief": "Un bucle sin salida impide llegar al final y reflexionar sobre las consecuencias."
+              },
+              {
+                "id": "r3",
+                "text": "Que solo haya una flecha en línea recta.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso sería una historia lineal, no ramificada."
+              }
+            ],
+            "positiveFeedback": "¡Listo! Tu diagrama está sólido y preparado para cobrar vida.",
+            "socraticMiniHint": "Verifica dos reglas: ninguna rama sin salida y al menos dos finales distintos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st9-4",
+      "order": 4,
+      "title": "Bisturí de moralejas",
+      "subtitle": "Transmitir un valor ético a través de las acciones de los personajes, sin etiquetar con adjetivos",
+      "phase": "Fase 3 · Explicar",
+      "sessionsRef": "Sesión 4",
+      "icon": "Feather",
+      "accentColor": "rose",
+      "criterionIds": [
+        "8.1-acc"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "Técnica literaria de mostrar frente a etiquetar: convertir valores éticos (generosidad, honestidad, valentía, empatía) en acciones-escena observables.",
+      "introStory": "Entramos en el quirófano literario con el «Bisturí de moralejas». En la Sesión 4 descubrimos el secreto de los grandes narradores: si escribes «Mateo era muy generoso», el lector se aburre; si muestras lo que Mateo hace en silencio cuando nadie mira, el lector lo siente y deduce el valor por sí mismo.",
+      "helperPoster": {
+        "title": "Banco de Valores y Acciones · Mostrar vs. Etiquetar (Sesión 4)",
+        "subtitle": "Que el valor se vea en lo que el personaje hace, no en un adjetivo",
+        "items": [
+          {
+            "label": "Etiquetar (evitar)",
+            "detail": "«Sofía era valiente y honesta.» → El narrador dicta la conclusión sin prueba escénica."
+          },
+          {
+            "label": "Mostrar (acción-escena)",
+            "detail": "«Aunque le temblaban las manos, Sofía dio un paso al frente y devolvió la llave ante toda la plaza.»"
+          },
+          {
+            "label": "Prueba del lector detective",
+            "detail": "Si quitas la palabra del valor («generoso», «leal») y un compañero adivina el valor leyendo tu escena, ¡has triunfado!"
+          },
+          {
+            "label": "Gestos + diálogos + renuncias",
+            "detail": "Un valor brilla de verdad cuando se observa qué está dispuesto a arriesgar o compartir el personaje."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa del narrador · Mostrar sin sermonear",
+        "prompt": "¿Cómo mostrarías la empatía de tu protagonista en dos frases sin usar las palabras «empático», «bueno» ni «amable»?"
+      },
+      "challenges": [
+        {
+          "id": "ch9-4-1",
+          "conceptTag": "mostrar-vs-etiquetar",
+          "conceptLabel": "Convertir una etiqueta («era generoso») en una acción-escena",
+          "type": "editing-lab",
+          "typeLabel": "Bisturí literario",
+          "criterionId": "8.1-acc",
+          "oaId": "OA4",
+          "saberBasico": "C · Mostrar un valor con acciones observables en lugar de etiquetarlo",
+          "prompt": "Aplica el «Bisturí de moralejas» a esta frase etiquetada: «Aitor era un niño muy honesto y responsable». ¿Qué reescritura MUESTRA ese mismo valor con sutileza mediante acciones?",
+          "contextCard": {
+            "badge": "Ficha 4 · Riesgo: etiquetar",
+            "title": "Frase original con etiquetas",
+            "body": "«Aitor era un niño muy honesto y responsable.»",
+            "highlight": "Elimina los adjetivos etiqueta («honesto», «responsable») y sustitúyelos por una escena concreta."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Aitor era superhonesto, buenísimo y siempre responsable con todas las cosas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Añadir «super-» y «buenísimo» solo acumula más etiquetas sin mostrar ninguna acción."
+            },
+            {
+              "id": "o2",
+              "text": "«Al ver que el relojero culpaba al viento, Aitor respiró hondo, recogió el engranaje caído junto a su zapatilla y dijo en voz alta: “Fui yo al lanzar el balón; dígame cómo ayudar a arreglarlo”.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "«Aitor tenía un valor muy grande llamado honestidad dentro de su corazón.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue nombrando el valor en abstracto sin que ocurra nada observable en la escena."
+            },
+            {
+              "id": "o4",
+              "text": "«Aitor miró el reloj roto y se fue corriendo a jugar a la otra esquina.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Esa acción muestra huida, exactamente lo contrario de la honestidad y responsabilidad."
+            }
+          ],
+          "positiveFeedback": "¡Cirugía literaria impecable! No aparece ni una vez la palabra «honesto», pero el lector lo percibe con fuerza en el gesto, la voz y la oferta de reparar el daño.",
+          "missionConnection": "Esta habilidad te sitúa directamente en el nivel 4 de la dimensión «Valor mostrado por las acciones».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-4-1-a",
+              "stepTitle": "Paso 1 · Aplica la prueba de la cámara",
+              "question": "Si grabaras una película de tu relato, ¿podría la cámara filmar «era superhonesto» o puede filmar «recogió el engranaje y reconoció que fue él»?",
+              "clue": "Una cámara solo graba gestos, acciones y palabras, nunca etiquetas invisibles.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "La cámara solo puede filmar gestos, acciones y palabras concretas: recoger el engranaje y asumir la responsabilidad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La «prueba de la cámara» nunca falla para distinguir mostrar de etiquetar."
+                },
+                {
+                  "id": "s2",
+                  "text": "Puede filmar la palabra «superhonesto» flotando en el aire.",
+                  "isRightDirection": false,
+                  "feedback": "Un relato literario muestra el valor a través de los actos, no pegando carteles sobre el personaje."
+                }
+              ]
+            },
+            {
+              "id": "soc9-4-1-b",
+              "stepTitle": "Paso 2 · Comprueba coherencia con el valor",
+              "question": "Entre huir a la otra esquina o asumir el accidente ofreciendo ayuda, ¿cuál refleja responsabilidad?",
+              "clue": "Responsabilidad implica hacerse cargo de las consecuencias de los propios actos.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Reconocer lo sucedido y preguntar cómo ayudar a repararlo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Acción clara, valiente y sin una sola etiqueta."
+                },
+                {
+                  "id": "s4",
+                  "text": "Irse corriendo sin decir nada.",
+                  "isRightDirection": false,
+                  "feedback": "Eso refleja evasión, no responsabilidad."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-4-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Acción en vez de adjetivo",
+            "prompt": "¿Cuál de estas frases MUESTRA el valor de la solidaridad sin nombrarlo?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Sin que nadie se lo pidiera, Layla prestó sus botas impermeables a la vecina y caminó descalza por el portal húmedo.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Layla era la chica más solidaria y generosa del pueblo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso etiqueta el valor con dos adjetivos planos."
+              },
+              {
+                "id": "r3",
+                "text": "«Layla pensó que la solidaridad es un valor muy bonito.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue siendo un pensamiento abstracto sin acción."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Un gesto concreto que implica una pequeña renuncia transmite solidaridad al instante.",
+            "socraticMiniHint": "Aplica la prueba de la cámara: ¿qué hace, dice o comparte el personaje?"
+          }
+        },
+        {
+          "id": "ch9-4-2",
+          "conceptTag": "deducir-valor-desde-escena",
+          "conceptLabel": "Deducir con sutileza el valor mostrado en una escena",
+          "type": "case-analysis",
+          "typeLabel": "Lectura de acciones",
+          "criterionId": "8.1-acc",
+          "oaId": "OA4",
+          "saberBasico": "C · Interpretación de valores implícitos a través de gestos y acciones",
+          "prompt": "Lee esta escena-acción sin ninguna etiqueta de valor. ¿Qué valor ético está mostrando la protagonista con su comportamiento?",
+          "contextCard": {
+            "badge": "Banco de valores-acciones · Ficha 4",
+            "title": "Escena del robledal",
+            "body": "«Cuando el grupo propuso arrancar las ramas jóvenes de sauce para construir una cabaña rápida, Vera dejó caer la cuerda, señaló el nido diminuto de petirrojo oculto en la horquilla y buscó durante media hora troncos secos ya caídos en el sendero.»",
+            "highlight": "Observa tres actos: detenerse, señalar el nido y buscar madera seca caída."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Pereza, porque dejó caer la cuerda para no trabajar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Al contrario: trabajó media hora buscando troncos caídos para no dañar el árbol ni el nido."
+            },
+            {
+              "id": "o2",
+              "text": "Respeto y cuidado por la naturaleza (sostenibilidad) unido a iniciativa constructiva: protege la vida sin renunciar a aportar una solución.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Egoísmo, porque quería la cabaña solo para ella.",
+              "isCorrect": false,
+              "wrongHintBrief": "En ningún momento excluye al grupo; busca una alternativa para construirla juntos sin dañar el nido."
+            },
+            {
+              "id": "o4",
+              "text": "Miedo a los pájaros pequeños.",
+              "isCorrect": false,
+              "wrongHintBrief": "No huye del petirrojo: lo señala con cuidado para proteger su nido."
+            }
+          ],
+          "positiveFeedback": "¡Excelente lectura entre líneas! Tres acciones precisas —y varios hipónimos como «sauce» y «petirrojo»— bastan para revelar el cuidado ambiental.",
+          "missionConnection": "Fíjate cómo aquí se unen la SA7 (leer entre líneas), los hipónimos de la SA9 y el «Bisturí de moralejas».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-4-2-a",
+              "stepTitle": "Paso 1 · Analiza el motivo de Vera",
+              "question": "¿Por qué Vera deja caer la cuerda cuando el grupo va a cortar ramas vivas?",
+              "clue": "Mira qué descubre oculto en la horquilla del sauce.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Para evitar destruir el nido del petirrojo y dañar el sauce vivo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Su pausa tiene un motivo ético de protección."
+                },
+                {
+                  "id": "s2",
+                  "text": "Porque estaba aburrida y no quería ayudar.",
+                  "isRightDirection": false,
+                  "feedback": "Justo después dedica media hora a buscar troncos caídos para ayudar."
+                }
+              ]
+            },
+            {
+              "id": "soc9-4-2-b",
+              "stepTitle": "Paso 2 · Fíjate en la alternativa que propone",
+              "question": "¿Qué demuestra buscar troncos secos ya caídos durante media hora?",
+              "clue": "Combina esfuerzo personal con respeto al entorno.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Cuidado respetuoso por la naturaleza y compromiso constructivo con el equipo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Así de sutil y potente funciona mostrar con acciones."
+                },
+                {
+                  "id": "s4",
+                  "text": "Que no le importa el grupo.",
+                  "isRightDirection": false,
+                  "feedback": "Precisamente trabaja para que el grupo tenga cabaña sin dañar la vida del bosque."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-4-2",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo rápido · Adivina el valor",
+            "prompt": "«Antes de votar el capitán del equipo, Hugo cedió su turno de palabra a la compañera nueva que apenas había podido hablar y pidió silencio para escuchar su idea.» ¿Qué valor muestran estas acciones?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Inclusión y justicia (equidad en la escucha).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Desinterés por el partido.",
+                "isCorrect": false,
+                "wrongHintBrief": "Pide silencio y facilita la participación; muestra cuidado activo por el equipo."
+              },
+              {
+                "id": "r3",
+                "text": "Orgullo.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ceder el propio turno para dar voz a otra persona es generosidad e inclusión, no orgullo."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Dar espacio a quien no ha sido escuchado muestra inclusión sin decir la palabra.",
+            "socraticMiniHint": "Observa a quién beneficia el gesto del personaje y qué hace para lograrlo."
+          }
+        },
+        {
+          "id": "ch9-4-3",
+          "conceptTag": "depurar-mezcla-mostrar-etiquetar",
+          "conceptLabel": "Eliminar etiquetas redundantes que sobran tras una buena acción",
+          "type": "editing-lab",
+          "typeLabel": "Nivel 4 · Sutileza",
+          "criterionId": "8.1-acc",
+          "oaId": "OA4",
+          "saberBasico": "C · Pasar de mezclar mostrar y etiquetar (nivel 2) a transmitir con sutileza (nivel 4)",
+          "prompt": "Este fragmento está en el nivel 2 de la rúbrica porque mezcla una buena acción con una etiqueta innecesaria al final. ¿Qué edición la eleva al nivel 4?",
+          "contextCard": {
+            "badge": "Rúbrica SA9 · De nivel 2 a nivel 4",
+            "title": "Borrador que explica de más",
+            "body": "«Aunque el frío le entumecía los dedos, Diego esperó junto al faro hasta comprobar que la barca llegaba sana al muelle, demostrando así que era muy leal y solidario.»",
+            "highlight": "Confía en la inteligencia del lector: cuando la acción ya habla por sí sola, la coletilla explicativa sobra."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Aunque el frío le entumecía los dedos, Diego no se movió del espigón hasta ver amarrada la barca y escuchar las voces a salvo en el muelle.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«Diego era muy leal y solidario y por eso hizo algo bueno en el puerto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Borra justo la acción concreta y deja únicamente la etiqueta."
+            },
+            {
+              "id": "o3",
+              "text": "«Diego esperó junto al faro, demostrando que era muy leal, muy solidario, muy valiente y muy buen compañero.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Añade todavía más etiquetas redundantes."
+            },
+            {
+              "id": "o4",
+              "text": "«Hacía frío en el muelle y había una barca.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Elimina la acción de compromiso de Diego y pierde el valor ético."
+            }
+          ],
+          "positiveFeedback": "¡Sutileza de nivel 4! Al quitar «demostrando así que era muy leal», la escena respira y el lector siente la lealtad sin que nadie se la subraye.",
+          "missionConnection": "Confía en tus escenas: una acción bien escrita no necesita llevar cartel explicativo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-4-3-a",
+              "stepTitle": "Paso 1 · Localiza la etiqueta sobrante",
+              "question": "¿Qué parte del borrador original le «mastica» la conclusión al lector con adjetivos?",
+              "clue": "Mira las últimas palabras después de la coma.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "«...demostrando así que era muy leal y solidario.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Esa coletilla repite en abstracto lo que la espera en el frío ya mostraba."
+                },
+                {
+                  "id": "s2",
+                  "text": "«Aunque el frío le entumecía los dedos...»",
+                  "isRightDirection": false,
+                  "feedback": "Ese detalle sensorial es valiosísimo porque muestra el esfuerzo físico real."
+                }
+              ]
+            },
+            {
+              "id": "soc9-4-3-b",
+              "stepTitle": "Paso 2 · Qué conservar y potenciar",
+              "question": "Si recortamos la coletilla etiquetadora, ¿qué debemos mantener intacto?",
+              "clue": "El detalle del frío y la espera hasta ver a todos a salvo.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "La acción observable: aguantar el frío en el espigón hasta ver amarrada la barca y oír las voces a salvo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! El lector deduce el valor y se emociona con la escena."
+                },
+                {
+                  "id": "s4",
+                  "text": "Quitar la acción y dejar solo «era muy leal».",
+                  "isRightDirection": false,
+                  "feedback": "Eso bajaría el texto al nivel 1."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-4-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Quitar la etiqueta",
+            "prompt": "¿Cuál de estas versiones confía en la acción sin añadir etiquetas redundantes?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Marta borró la burla de la pizarra antes de que entrara su compañero y le guardó sitio a su lado.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Marta borró la burla de la pizarra demostrando que era una persona muy empática y amable.»",
+                "isCorrect": false,
+                "wrongHintBrief": "La segunda mitad añade etiquetas innecesarias."
+              },
+              {
+                "id": "r3",
+                "text": "«Marta era muy empática y amable.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es pura etiqueta sin escena."
+              }
+            ],
+            "positiveFeedback": "¡Sutileza pura! Una acción silenciosa vale más que diez adjetivos.",
+            "socraticMiniHint": "Cuando tu escena ya muestra el gesto, corta siempre la frase «demostrando que era...»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st9-5",
+      "order": 5,
+      "title": "Guionistas, mesa semántica y narrativa digital",
+      "subtitle": "Coherencia en todos los caminos, revisión léxica en parejas, hipervínculos verificados e imágenes libres",
+      "phase": "Fase 4 · Elaborar",
+      "sessionsRef": "Sesiones 5-7",
+      "icon": "SlidersHorizontal",
+      "accentColor": "sky",
+      "criterionIds": [
+        "5.1-coh",
+        "9.1-hip"
+      ],
+      "oaIds": [
+        "OA5",
+        "OA2"
+      ],
+      "saberBasicoSummary": "Redacción coherente en todas las ramas, revisión semántica centrada en sustituir genéricos por hipónimos y maquetación interactiva sin enlaces rotos y con banco de imágenes libres.",
+      "introStory": "Ya tienes el dilema, el mapa semántico, el diagrama de flujo y el bisturí de moralejas. En las sesiones 5, 6 y 7 redactas los caminos, pasas por la Mesa de revisión semántica en parejas y montas los hipervínculos en el Taller de narrativa digital. ¡Un solo enlace roto arruinaría el laberinto!",
+      "helperPoster": {
+        "title": "Checklist de Narrativa Digital (Sesiones 5-7)",
+        "subtitle": "Tres filtros antes de generar el QR de la Biblioteca de Decisiones",
+        "items": [
+          {
+            "label": "1. Coherencia en todos los caminos",
+            "detail": "Ninguna rama puede contradecir lo ocurrido antes ni quedarse a medias sin final."
+          },
+          {
+            "label": "2. Mesa de revisión semántica",
+            "detail": "No revises solo la trama: sustituye al menos 3 palabras genéricas por hipónimos precisos (en DEA/SLD la ortografía no penaliza la creatividad)."
+          },
+          {
+            "label": "3. Test de hipervínculos",
+            "detail": "Pulsa TODOS los botones de principio a fin para asegurar que cada opción lleva al nudo correcto sin enlaces rotos."
+          },
+          {
+            "label": "4. Imágenes libres",
+            "detail": "Utiliza solo banco de imágenes libres (CC0 / CC BY) o ilustraciones propias con atribución."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa del narrador · Prueba de calidad",
+        "prompt": "¿Por qué probar tu propio relato interactivo como si fueras un jugador nuevo descubre fallos que no ves al escribir?"
+      },
+      "challenges": [
+        {
+          "id": "ch9-5-1",
+          "conceptTag": "coherencia-en-todos-los-caminos",
+          "conceptLabel": "Detectar y corregir incoherencias entre una rama y su final",
+          "type": "case-analysis",
+          "typeLabel": "Control de coherencia",
+          "criterionId": "5.1-coh",
+          "oaId": "OA5",
+          "saberBasico": "B · Revisión de coherencia narrativa en todos los caminos de un relato ramificado",
+          "prompt": "Durante la prueba del borrador (Sesión 5) recorres la Rama B de «La llave del robledal prohibido» y detectas un fallo grave de coherencia. ¿Cuál es?",
+          "contextCard": {
+            "badge": "Sesión 5 · Test de caminos",
+            "title": "Recorrido por la Rama B",
+            "body": "NUDO 1: «Tienes la llave de latón del robledal.»\nOPCIÓN B ELEGIDA: «Entregas la llave al guardabosques y te marchas a casa sin entrar al bosque.»\nFINAL B ESCRITO: «Al abrir la verja con la llave que llevabas en el bolsillo, descubriste el claro iluminado por luciérnagas.»",
+            "highlight": "Compara lo que hizo el personaje en la Opción B con lo que ocurre en el Final B."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "El Final B contradice la Opción B: si ya entregó la llave y se fue a casa, no puede abrir la verja con la llave en el bolsillo.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "El fallo es que «luciérnagas» es un hipónimo demasiado preciso.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Luciérnagas» enriquece la atmósfera; el fallo real es la contradicción de la trama."
+            },
+            {
+              "id": "o3",
+              "text": "No hay ningún fallo porque en los relatos digitales da igual si las ramas se contradicen.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un relato incoherente en algún camino cae al nivel 1 («En inicio») de la rúbrica."
+            },
+            {
+              "id": "o4",
+              "text": "El fallo es que la llave sea de latón en vez de plástico.",
+              "isCorrect": false,
+              "wrongHintBrief": "El material de la llave es un buen detalle; la incoherencia está en usar una llave que ya había entregado."
+            }
+          ],
+          "positiveFeedback": "¡Cazado al vuelo! Si entregó la llave al guardabosques, el Final B debe continuar desde esa decisión (por ejemplo, el guardabosques le invita al día siguiente a visitar el claro juntos).",
+          "missionConnection": "Revisar cada camino completo evita el error típico al copiar y pegar escenas entre ramas.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-5-1-a",
+              "stepTitle": "Paso 1 · Comprueba el inventario del personaje",
+              "question": "Después de elegir la Opción B («Entregas la llave al guardabosques»), ¿sigue teniendo el protagonista la llave en el bolsillo?",
+              "clue": "Si la entregas, ya no la tienes contigo.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No, ya la entregó; por tanto el Final B se contradice al decir que abre la verja con ella.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Mantener la continuidad de objetos, lugares y decisiones es esencial."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, mágicamente se duplicó.",
+                  "isRightDirection": false,
+                  "feedback": "Nada en la historia hablaba de magia: es un despiste de coherencia entre ramas."
+                }
+              ]
+            },
+            {
+              "id": "soc9-5-1-b",
+              "stepTitle": "Paso 2 · Solución coherente",
+              "question": "¿Cómo arreglarías el Final B respetando la entrega de la llave?",
+              "clue": "Conecta la entrega honesta con una consecuencia coherente.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Que el guardabosques agradezca la honestidad y te invite al amanecer a conocer el claro de luciérnagas con permiso.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Coherente, emotivo y fiel al valor mostrado."
+                },
+                {
+                  "id": "s4",
+                  "text": "Dejar el error tal cual y esperar que nadie elija la Rama B.",
+                  "isRightDirection": false,
+                  "feedback": "En el Círculo de Jugadores tus compañeros recorrerán todos los caminos."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-5-1",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo rápido · Detectar incoherencia",
+            "prompt": "En el Nudo 1 es medianoche y llueve torrencialmente. El lector elige la Rama A («Salir al balcón»). ¿Qué frase del Nudo 2A presenta un fallo de coherencia?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«El sol del mediodía te deslumbró nada más pisar el balcón seco.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Las gotas heladas golpearon la barandilla bajo el cielo cerrado.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Esa frase sí mantiene perfecta coherencia con la medianoche lluviosa."
+              },
+              {
+                "id": "r3",
+                "text": "«A lo lejos, un relámpago iluminó los tejados mojados.»",
+                "isCorrect": false,
+                "wrongHintBrief": "También es totalmente coherente con la tormenta nocturna."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Pasar de medianoche lluviosa a sol de mediodía seco rompe la continuidad del relato.",
+            "socraticMiniHint": "Comprueba siempre tres cosas al saltar de nudo: lugar, tiempo/clima y objetos/decisiones previas."
+          }
+        },
+        {
+          "id": "ch9-5-2",
+          "conceptTag": "mesa-revision-semantica",
+          "conceptLabel": "Aplicar la Mesa de revisión semántica centrada en hipónimos",
+          "type": "editing-lab",
+          "typeLabel": "Mesa de revisión semántica",
+          "criterionId": "9.1-hip",
+          "oaId": "OA2",
+          "saberBasico": "D · Revisión cooperativa con la lista de cotejo del editor sustituyendo términos genéricos por hipónimos",
+          "prompt": "En la Sesión 6 (Mesa de revisión semántica) revisas el borrador de tu pareja con la lista de cotejo del editor. ¿Qué devolución cumple exactamente el foco de esta sesión?",
+          "contextCard": {
+            "badge": "Sesión 6 · Lista de cotejo del editor",
+            "title": "Riesgo: revisar solo la trama",
+            "body": "Fragmento del compañero: «Entré en el edificio antiguo, cogí una herramienta del mueble y miré al pájaro que descansaba en la flor.»",
+            "highlight": "Recuerda la guía: devuelve mejoras concretas centradas en sustituir palabras genéricas por hipónimos precisos (y en DEA/SLD la ortografía no penaliza)."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Tu dilema atrapa mucho. Para ganar atmósfera en este párrafo, te propongo cambiar estos cuatro hiperónimos por hipónimos: “edificio” → “torreón”, “herramienta” → “llave inglesa” o “cincel”, “pájaro” → “vencejo” y “flor” → “hortensia”.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«La trama mola, no cambies ninguna palabra.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Revisa solo la trama de forma vaga y deja intactos los cuatro hiperónimos genéricos."
+            },
+            {
+              "id": "o3",
+              "text": "«Cambia el final porque a mí me gustan más los finales con dragones.»",
+              "isCorrect": false,
+              "wrongHintBrief": "El editor ayuda a afinar el léxico y la coherencia del autor, no le impone otra historia."
+            },
+            {
+              "id": "o4",
+              "text": "«Sustituye “edificio” por “cosa grande” y “pájaro” por “ser vivo con alas”.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso hace el vocabulario todavía más genérico en lugar de usar hipónimos precisos."
+            }
+          ],
+          "positiveFeedback": "¡Revisión semántica de lujo! Valoras la trama y ofreces cuatro hipónimos concretos que transforman la escena al instante.",
+          "missionConnection": "Esta coevaluación convierte un borrador correcto (nivel 2) en un relato rico en atmósfera (nivel 4).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-5-2-a",
+              "stepTitle": "Paso 1 · Identifica el foco de la Sesión 6",
+              "question": "En la Mesa de revisión semántica, ¿qué debemos buscar con lupa en el borrador del compañero?",
+              "clue": "El nombre de la sesión («semántica») habla del significado preciso de las palabras.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Palabras genéricas (hiperónimos) que puedan sustituirse por hipónimos más precisos y evocadores.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ese es el foco principal de la Sesión 6."
+                },
+                {
+                  "id": "s2",
+                  "text": "Cambiar el género del relato para meter dragones.",
+                  "isRightDirection": false,
+                  "feedback": "Respetamos la idea del autor y mejoramos su precisión léxica."
+                }
+              ]
+            },
+            {
+              "id": "soc9-5-2-b",
+              "stepTitle": "Paso 2 · Comprueba que son verdaderos hipónimos",
+              "question": "¿«Torreón», «vencejo» y «hortensia» son hipónimos respectivos de «edificio», «pájaro» y «flor»?",
+              "clue": "Aplica la prueba: un vencejo es un tipo de pájaro; una hortensia es un tipo de flor.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Sí, cada uno concreta y da atmósfera a su hiperónimo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Devolución concreta, respetuosa y pedagógica."
+                },
+                {
+                  "id": "s4",
+                  "text": "No, «cosa grande» es más preciso que «torreón».",
+                  "isRightDirection": false,
+                  "feedback": "«Cosa grande» es comodín vago; «torreón» crea imagen y atmósfera inmediata."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-5-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Sustitución semántica",
+            "prompt": "En la revisión semántica detectas: «Guardó la prenda en el calzado». ¿Qué par de hipónimos aporta precisión real?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Guardó el pañuelo en la bota.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Guardó la tela en la cosa del pie.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Cosa del pie» es todavía menos preciso."
+              },
+              {
+                "id": "r3",
+                "text": "«Guardó la ropa en el accesorio.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Ropa» y «accesorio» siguen siendo hiperónimos generales."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Pañuelo» y «bota» dan nitidez cinematográfica a la acción.",
+            "socraticMiniHint": "Sustituye siempre la categoría general por un objeto concreto que puedas dibujar."
+          }
+        },
+        {
+          "id": "ch9-5-3",
+          "conceptTag": "hipervinculos-e-imagenes-eticas",
+          "conceptLabel": "Verificar hipervínculos entre nudos y uso ético de imágenes libres",
+          "type": "decision",
+          "typeLabel": "Taller digital",
+          "criterionId": "5.1-coh",
+          "oaId": "OA5",
+          "saberBasico": "B · Maquetación interactiva con hipervínculos comprobados y banco de imágenes libres",
+          "prompt": "Estás en la Sesión 7 (Taller de narrativa digital) montando tu relato interactivo con Chromebooks para la «Biblioteca de Decisiones». Antes de imprimir el QR, ¿qué protocolo garantiza una publicación impecable?",
+          "contextCard": {
+            "badge": "Sesión 7 · Riesgo: enlaces rotos",
+            "title": "Última comprobación técnica y ética",
+            "body": "Un relato digital fracasa si un botón lleva al final equivocado, a una página en blanco o si incluye ilustraciones con derechos de autor sin permiso.",
+            "highlight": "Prueba cada botón en modo lector y revisa las licencias de cada imagen."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Publicar el QR sin hacer clic en ningún botón porque «seguro que funcionan todos».",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin probar todos los caminos en modo lector es muy fácil dejar enlaces rotos o cruzados."
+            },
+            {
+              "id": "o2",
+              "text": "Recorrer en modo presentación todos los caminos pulsando cada hipervínculo (verificando también el botón de volver a jugar), añadir imágenes solo de banco libre con autoría y licencia y comprobar que el QR abre la portada correcta.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Poner enlaces a páginas externas de videojuegos en vez de a tus propios nudos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Los hipervínculos deben conectar tus nudos narrativos dentro del relato."
+            },
+            {
+              "id": "o4",
+              "text": "Pegar imágenes protegidas con marca de agua de otros libros sin citar a sus ilustradores.",
+              "isCorrect": false,
+              "wrongHintBrief": "Incumple el uso ético de imágenes y la propiedad intelectual."
+            }
+          ],
+          "positiveFeedback": "¡Protocolo profesional de publicación! Cero enlaces rotos, todos los caminos verificados, licencias libres acreditadas y QR probado.",
+          "missionConnection": "Esta verificación técnica y ética es el paso final antes de abrir la «Biblioteca de Decisiones» en la Sesión 8.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-5-3-a",
+              "stepTitle": "Paso 1 · Cómo cazar un enlace roto",
+              "question": "¿Cuál es la única forma segura de saber que todos los hipervínculos de tu relato llevan al nudo correcto?",
+              "clue": "Piensa en el consejo de la Sesión 7.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Probar todos los caminos uno por uno haciendo clic en cada botón en modo lector.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Un minuto de prueba evita que tus compañeros se queden bloqueados."
+                },
+                {
+                  "id": "s2",
+                  "text": "Mirar la portada de lejos sin pulsar ningún enlace.",
+                  "isRightDirection": false,
+                  "feedback": "Sin hacer clic en los enlaces es imposible detectar destinos cruzados o rotos."
+                }
+              ]
+            },
+            {
+              "id": "soc9-5-3-b",
+              "stepTitle": "Paso 2 · Ética visual en el relato digital",
+              "question": "Si ilustras cada nudo con imágenes de internet, ¿qué debes comprobar siempre?",
+              "clue": "Lo mismo que aprendiste en la SA8 sobre propiedad intelectual.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Que procedan de bancos libres (CC0 / CC BY) o sean dibujos propios, citando siempre la autoría.",
+                  "isRightDirection": true,
+                  "feedback": "¡Sobresaliente! Ética en la historia y ética también al maquetarla."
+                },
+                {
+                  "id": "s4",
+                  "text": "Que tengan marca de agua para que parezcan profesionales.",
+                  "isRightDirection": false,
+                  "feedback": "La marca de agua indica justo que la imagen está protegida y no puede usarse libremente."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-5-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Enlace cruzado",
+            "prompt": "Al probar tu relato pulsas «Opción A: Confesar la verdad» y te lleva a la pantalla del Final B («Callaste y castigaron a la clase»). ¿Qué debes hacer?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Editar el hipervínculo del botón «Opción A» para que apunte al Nudo 2A / Final A y volver a probarlo.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Dejarlo así para confundir a los jugadores.",
+                "isCorrect": false,
+                "wrongHintBrief": "Un enlace cruzado rompe toda la lógica del dilema."
+              },
+              {
+                "id": "r3",
+                "text": "Borrar todo el relato y hacerlo en papel en línea recta.",
+                "isCorrect": false,
+                "wrongHintBrief": "No hace falta borrar nada: basta con corregir el destino del enlace."
+              }
+            ],
+            "positiveFeedback": "¡Arreglado! Corregir y volver a probar es la regla de oro del diseño interactivo.",
+            "socraticMiniHint": "Siempre que cambies un enlace, vuelve a hacer clic para verificar el destino."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st9-6",
+      "order": 6,
+      "title": "Círculo de jugadores y debate ético",
+      "subtitle": "Jugar relatos ajenos, dar devoluciones con criterio y debatir dilemas con respeto democrático",
+      "phase": "Fase 5 · Evaluar",
+      "sessionsRef": "Sesiones 8-9",
+      "icon": "Users",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "10.2-deb",
+        "8.1-mor"
+      ],
+      "oaIds": [
+        "OA6",
+        "OA1"
+      ],
+      "saberBasicoSummary": "Devolución fundamentada en el Círculo de Jugadores (moraleja + decisión clave) y participación empática y respetuosa en el debate ético de cierre.",
+      "introStory": "¡La «Biblioteca de Decisiones» abre sus puertas! En la Sesión 8 jugamos los relatos de nuestros compañeros en el Círculo de Jugadores y en la Sesión 9 nos sentamos en círculo para debatir el dilema más impactante. Aquí entrenas el uso ético de la palabra (CE10) antes del Simulador Final y el cierre del curso.",
+      "helperPoster": {
+        "title": "Normas del Círculo de Jugadores y Debate Ético (Sesiones 8-9)",
+        "subtitle": "Criterio, amabilidad y respeto ante decisiones distintas",
+        "items": [
+          {
+            "label": "Devolución al autor (S8)",
+            "detail": "Evita frases vagas («me ha molado»): indica qué moraleja identificaste y qué decisión del relato te hizo dudar o te marcó."
+          },
+          {
+            "label": "Se debate el dilema, no la persona (S9)",
+            "detail": "Nunca descalifiques a quien eligió la otra opción; pregunta por sus razones y expón las tuyas con respeto."
+          },
+          {
+            "label": "Escucha activa",
+            "detail": "Reconoce una postura distinta que te haya hecho pensar o dudar antes de responder."
+          },
+          {
+            "label": "Lenguaje inclusivo",
+            "detail": "Usa turnos ordenados y un lenguaje respetuoso que cuide la convivencia del grupo."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa del narrador · Cierre de 5.º",
+        "prompt": "¿Qué postura distinta a la tuya en un debate ético te ha enseñado a mirar un problema desde otro ángulo?"
+      },
+      "challenges": [
+        {
+          "id": "ch9-6-1",
+          "conceptTag": "devolucion-circulo-jugadores",
+          "conceptLabel": "Dar una devolución útil en el Círculo de Jugadores",
+          "type": "case-analysis",
+          "typeLabel": "Círculo de jugadores",
+          "criterionId": "8.1-mor",
+          "oaId": "OA1",
+          "saberBasico": "C · Identificar la moraleja y una decisión significativa al evaluar el relato de un compañero",
+          "prompt": "Acabas de jugar el relato interactivo de una compañera en la Sesión 8. Según la ficha de devolución, ¿qué comentario evita el riesgo de la «devolución vaga» y aporta verdadero valor a la autora?",
+          "contextCard": {
+            "badge": "Sesión 8 · Ficha de devolución",
+            "title": "Riesgo: devolución vaga",
+            "body": "La guía pide que todo jugador identifique la moraleja que descubrió al jugar y señale una decisión concreta que le marcó.",
+            "highlight": "Combina amabilidad con observación precisa sobre la moraleja y la bifurcación."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Está guay, un 10.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una devolución vaga que no dice qué moraleja identificaste ni qué decisión te marcó."
+            },
+            {
+              "id": "o2",
+              "text": "«Me marcó muchísimo el Nudo 1 cuando tuve que elegir entre callar por lealtad o hablar para evitar un castigo injusto; la moraleja que sentí es que la verdadera amistad también necesita valentía para ser honestos. Además, el hipónimo “torreón” me metió en la escena.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "«Solo jugué un camino y me aburrí porque no tenía disparos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una crítica poco constructiva que no analiza ni la moraleja ni el dilema ético."
+            },
+            {
+              "id": "o4",
+              "text": "«Tu historia está mal porque yo habría elegido otro final distinto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Que un dilema permita elegir otro final es precisamente una virtud del relato interactivo."
+            }
+          ],
+          "positiveFeedback": "¡Devolución modelo! Identificas la decisión clave, formulas la moraleja descubierta y reconoces el uso de hipónimos con respeto y criterio.",
+          "missionConnection": "Esta cultura de devolución constructiva cierra el círculo entre autor y lector en la Biblioteca de Decisiones.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-6-1-a",
+              "stepTitle": "Paso 1 · Comprueba los dos elementos obligatorios",
+              "question": "Según la Sesión 8, ¿qué dos cosas concretas debes incluir al devolver tu impresión a la autora?",
+              "clue": "Relee la tarjeta de riesgo: moraleja + decisión.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "La moraleja o valor que descubriste al jugar y una decisión concreta del relato que te marcó.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así la autora comprueba si su relato transmitió lo que buscaba."
+                },
+                {
+                  "id": "s2",
+                  "text": "Solo poner una nota numérica sin explicar nada.",
+                  "isRightDirection": false,
+                  "feedback": "Una nota suelta no ayuda a la autora a saber qué funcionó en su historia."
+                }
+              ]
+            },
+            {
+              "id": "soc9-6-1-b",
+              "stepTitle": "Paso 2 · Tono del Círculo de Jugadores",
+              "question": "¿Cómo se comunican las observaciones en el Círculo de Jugadores?",
+              "clue": "Recuerda la Pausa Emocional: criterio y amabilidad.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Con criterio literario, pruebas concretas del relato y trato amable.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Criterio + empatía construyen una verdadera comunidad de escritores."
+                },
+                {
+                  "id": "s4",
+                  "text": "Diciendo que está mal si a mí me gusta otro género.",
+                  "isRightDirection": false,
+                  "feedback": "Valoramos el relato por sus objetivos éticos y narrativos, no por capricho."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-6-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Ficha de devolución",
+            "prompt": "¿Cuál de estas frases completa mejor una ficha de devolución en el Círculo de Jugadores?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«La decisión que más me hizo dudar fue ceder o guardar el farol; me llevo la reflexión de que compartir multiplica la ayuda.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Bien, sin más.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Demasiado vaga: no nombra ni la decisión ni la moraleja."
+              },
+              {
+                "id": "r3",
+                "text": "«No me acuerdo de qué iba.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No muestra lectura atenta ni respeto por el trabajo del compañero."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Concreta, reflexiva y respetuosa.",
+            "socraticMiniHint": "Nombra siempre: 1) la decisión que te hizo dudar y 2) la moraleja que descubriste."
+          }
+        },
+        {
+          "id": "ch9-6-2",
+          "conceptTag": "debate-etico-sin-atacar",
+          "conceptLabel": "Debatir el dilema con respeto sin volverlo personal",
+          "type": "case-analysis",
+          "typeLabel": "Debate ético (CE10)",
+          "criterionId": "10.2-deb",
+          "oaId": "OA6",
+          "saberBasico": "B · Participación respetuosa en el debate ético: rebatir argumentos sin atacar personas",
+          "prompt": "En el Debate ético de la Sesión 9 un compañero defiende la opción contraria a la tuya en el dilema del reloj de la plaza. ¿Qué intervención respeta las normas del debate y la CE10?",
+          "contextCard": {
+            "badge": "Sesión 9 · Riesgo: que se vuelva personal",
+            "title": "Norma de oro del círculo ético",
+            "body": "Compañero: «Yo habría hablado primero a solas con mi amigo antes de ir al director para darle la oportunidad de confesar él mismo.»",
+            "highlight": "Se debate el dilema, nunca se ataca a la persona que sostiene otra postura."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Eso es una tontería, se nota que tú eres un cobarde que nunca diría la verdad.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Insultar y atacar personalmente rompe la norma básica del debate ético y la convivencia (CE10)."
+            },
+            {
+              "id": "o2",
+              "text": "«Entiendo tu razón: darle margen para confesar cuida la amistad; sin embargo, me pregunto qué pasaría si él decidiera callar mientras castigan a inocentes. ¿Cómo equilibrarías las dos cosas?»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Interrumpirle a gritos para que no termine de explicar su punto de vista.",
+              "isCorrect": false,
+              "wrongHintBrief": "Interrumpir y gritar impide el diálogo democrático."
+            },
+            {
+              "id": "o4",
+              "text": "Reírse en voz baja y decir «no tienes ni idea».",
+              "isCorrect": false,
+              "wrongHintBrief": "La burla silencia voces distintas y daña el respeto del círculo."
+            }
+          ],
+          "positiveFeedback": "¡Diálogo democrático ejemplar! Parafraseas su argumento con respeto, planteas una objeción sobre el dilema (no sobre él) y abres una pregunta inteligente.",
+          "missionConnection": "Esta actitud convierte el debate de la Sesión 9 en el verdadero laboratorio ético que culmina el curso.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-6-2-a",
+              "stepTitle": "Paso 1 · Separa la idea de la persona",
+              "question": "¿Cuál de las respuestas ataca a la persona («eres un cobarde») y cuál analiza el dilema («qué pasaría si...»)?",
+              "clue": "Fíjate en si juzga el carácter del compañero o las consecuencias de la decisión.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "La respuesta que reconoce su motivo y pregunta por la consecuencia si el amigo no confiesa analiza el dilema con respeto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Debatir ideas con firmeza y tratar a las personas con cuidado es el núcleo de la CE10."
+                },
+                {
+                  "id": "s2",
+                  "text": "Llamarle cobarde analiza el dilema.",
+                  "isRightDirection": false,
+                  "feedback": "Llamarle cobarde es un ataque personal que cierra el diálogo."
+                }
+              ]
+            },
+            {
+              "id": "soc9-6-2-b",
+              "stepTitle": "Paso 2 · Valor de escuchar otra postura",
+              "question": "¿Por qué conviene empezar reconociendo la parte valiosa del argumento ajeno («Entiendo tu razón...»)?",
+              "clue": "Piensa cómo te sientes tú cuando alguien te escucha de verdad antes de discrepar.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque demuestra escucha activa y crea un clima seguro para profundizar juntos en el dilema.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Así el debate nos hace crecer a todos."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque así le obligas a cambiar de opinión a la fuerza.",
+                  "isRightDirection": false,
+                  "feedback": "El objetivo del debate ético no es imponer ni humillar, sino comprender mejor el dilema."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-6-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Respuesta asertiva",
+            "prompt": "¿Qué fórmula abre mejor una discrepancia respetuosa en el debate ético?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Comprendo por qué eliges esa opción; desde mi punto de vista, también conviene pensar en...»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Cállate, eso no tiene sentido ninguno.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es agresivo y corta el turno de palabra."
+              },
+              {
+                "id": "r3",
+                "text": "«Si eliges eso es que eres mala persona.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Ataca personalmente en vez de debatir las consecuencias del dilema."
+              }
+            ],
+            "positiveFeedback": "¡Asertividad de 10! Así se construye convivencia democrática con la palabra.",
+            "socraticMiniHint": "Usa siempre la fórmula: reconocer la escucha + argumentar sobre las consecuencias del dilema."
+          }
+        },
+        {
+          "id": "ch9-6-3",
+          "conceptTag": "puente-trimestre-crecimiento",
+          "conceptLabel": "Conectar todo el trimestre: leer entre líneas (SA7), investigar (SA8) y decidir (SA9)",
+          "type": "case-analysis",
+          "typeLabel": "Cierre del curso 5.º",
+          "criterionId": "10.2-deb",
+          "oaId": "OA6",
+          "saberBasico": "B · Reflexión metacognitiva integradora del hilo «Leer entre líneas y decidir»",
+          "prompt": "En la Sesión 10 (La diana del narrador) cerramos el curso conectando las tres SA del tercer trimestre. ¿Qué afirmación explica con más acierto cómo se unen la SA7, la SA8 y la SA9?",
+          "contextCard": {
+            "badge": "Sesión 10 · Cierre del curso de Lengua 5.º",
+            "title": "Hilo conductor: «Leer entre líneas y decidir»",
+            "body": "SA7 (Club de lectura) → SA8 (Investigadores a fondo) → SA9 (Laberintos éticos).",
+            "highlight": "Piensa en el viaje completo desde interpretar lo implícito hasta crear dilemas propios con rigor y ética."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Primero aprendimos a leer entre líneas valores implícitos (SA7), después a contrastar fuentes y hechos con rigor ético (SA8) y finalmente a crear relatos ramificados que hacen pensar y debatir con respeto (SA9).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Las tres unidades no tienen nada en común y solo sirvieron para memorizar listas de palabras sueltas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Las tres comparten un mismo hilo: pensamiento crítico, precisión lingüística y uso ético de la palabra."
+            },
+            {
+              "id": "o3",
+              "text": "En 5.º solo aprendimos a usar ordenadores sin leer ni escribir.",
+              "isCorrect": false,
+              "wrongHintBrief": "Lo digital ha sido siempre un apoyo al servicio de leer, investigar, escribir y dialogar."
+            },
+            {
+              "id": "o4",
+              "text": "Lo único importante era terminar el primero sin revisar nada.",
+              "isCorrect": false,
+              "wrongHintBrief": "En todas las SA hemos comprobado que revisar con criterios y escuchar otras voces es donde ocurre el aprendizaje."
+            }
+          ],
+          "positiveFeedback": "¡Qué manera tan luminosa de cerrar 5.º de Primaria! Leer entre líneas, investigar a fondo y decidir con ética son herramientas para toda la vida.",
+          "missionConnection": "¡Has completado las 6 estaciones de la última SA del curso! Ya puedes entrar al Simulador de la Biblioteca de Decisiones.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc9-6-3-a",
+              "stepTitle": "Paso 1 · Recuerda los tres escalones del trimestre",
+              "question": "¿Qué gran destreza aportó cada una de las tres SA (SA7, SA8 y SA9)?",
+              "clue": "Club de lectura → Reportaje de investigación → Relato ético ramificado.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "SA7 leer entre líneas valores, SA8 contrastar fuentes con rigor y SA9 crear dilemas éticos ramificados.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Un viaje coherente de lector crítico a investigador y a creador ético."
+                },
+                {
+                  "id": "s2",
+                  "text": "Repetir exactamente el mismo ejercicio tres veces.",
+                  "isRightDirection": false,
+                  "feedback": "Cada SA dio un paso nuevo: lectura literaria → periodismo → creación interactiva."
+                }
+              ]
+            },
+            {
+              "id": "soc9-6-3-b",
+              "stepTitle": "Paso 2 · El hilo común de la ética",
+              "question": "¿Qué valor recorre por igual la tertulia de la SA7, las fuentes de la SA8 y el debate de la SA9?",
+              "clue": "Piensa en cómo usamos la palabra con los demás.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "El uso ético, honesto y respetuoso de la palabra al servicio del pensamiento crítico y la convivencia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Esa es la esencia de todo el curso de Lengua."
+                },
+                {
+                  "id": "s4",
+                  "text": "Escribir lo más rápido posible sin revisar.",
+                  "isRightDirection": false,
+                  "feedback": "El rigor y el cuidado siempre han importado más que las prisas."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf9-6-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · Puente del trimestre",
+            "prompt": "¿Cuál de estos aprendizajes de la SA9 te servirá también fuera del colegio?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Ponerse en la piel de otras personas ante un dilema difícil y expresar ideas con precisión y respeto.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Etiquetar a todo el mundo con una sola palabra sin conocer sus acciones.",
+                "isCorrect": false,
+                "wrongHintBrief": "Justo lo contrario de lo que entrenamos con el «Bisturí de moralejas»."
+              },
+              {
+                "id": "r3",
+                "text": "No comprobar nunca a dónde llevan los enlaces antes de compartirlos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Verificar siempre antes de publicar es una norma digital básica."
+              }
+            ],
+            "positiveFeedback": "¡Enhorabuena! Estás preparado para construir tu gran obra final en la Biblioteca de Decisiones.",
+            "socraticMiniHint": "Piensa qué capacidad humana y lingüística te acompaña más allá de las aulas."
+          }
+        }
+      ]
+    }
+  ],
+  "finalSimulator": {
+    "title": "Simulador de la Biblioteca de Decisiones (Relato Ético Ramificado)",
+    "subtitle": "Elige formato DUA y dilema ético, toma 5 decisiones de autoría alineadas con la rúbrica y evalúa tu obra final de curso",
+    "intro": "¡Felicidades por llegar al gran reto final de 5.º de Primaria! Ahora diseñarás paso a paso tu relato ético ramificado para la «Biblioteca de Decisiones» del aula: elegirás tu formato DUA y dilema, construirás la atmósfera con hipónimos, trazarás nudos no lineales coherentes, mostrarás valores por acciones y verificarás tus hipervínculos e imágenes libres.",
+    "formats": [
+      {
+        "id": "libro-juego-digital",
+        "title": "Libro-juego digital interactivo con QR",
+        "subtitle": "Pantallas enlazadas mediante hipervínculos verificados, mapa de nodos, banco de imágenes libres y código QR para la Biblioteca de Decisiones.",
+        "icon": "GitBranch",
+        "strengths": "Formato estrella para probar bifurcaciones en directo en el Círculo de Jugadores."
+      },
+      {
+        "id": "audiocuento-ramificado",
+        "title": "Audiocuento interactivo con pistas de decisión",
+        "subtitle": "Escenas narradas en voz alta con efectos sonoros suaves y pistas separadas para cada elección (Opción A / Opción B).",
+        "icon": "Mic",
+        "strengths": "Gran vía DUA de expresión oral que potencia la atmósfera con el tono de voz y las pausas."
+      },
+      {
+        "id": "comic-ramificado",
+        "title": "Cómic-juego ilustrado con tarjetas de caminos",
+        "subtitle": "Viñetas con bocadillos breves, acciones visuales que muestran el valor y flechas de salto («Si eliges A, pasa a la tarjeta 4»).",
+        "icon": "BookOpen",
+        "strengths": "Combina narrativa visual y estructura no lineal haciendo visible el diagrama de flujo."
+      }
+    ],
+    "topics": [
+      {
+        "id": "llave-bosque",
+        "title": "La llave del robledal prohibido",
+        "globalHook": "Lealtad a un amigo frente al cuidado de un espacio natural protegido (ODS 15).",
+        "personalHook": "Tu amigo encuentra la llave de un robledal cercado donde anidan aves protegidas: ¿guardas el secreto para entrar o la devuelves al guardabosques?",
+        "badge": "Naturaleza y lealtad",
+        "emoji": "🌳"
+      },
+      {
+        "id": "reloj-plaza",
+        "title": "El reloj detenido de la plaza",
+        "globalHook": "Honestidad y justicia colectiva frente al miedo a defraudar al grupo (ODS 16).",
+        "personalHook": "Un balonazo accidental detiene el reloj histórico de la plaza y culpan a toda la clase: ¿hablas con honestidad o callas para evitar el castigo?",
+        "badge": "Honestidad y justicia",
+        "emoji": "🕰️"
+      },
+      {
+        "id": "faro-tormenta",
+        "title": "El faro de la marea alta",
+        "globalHook": "Solidaridad valiente frente a prudencia y responsabilidad colectiva (ODS 11).",
+        "personalHook": "Una barca queda a la deriva al caer la galerna: ¿bajas corriendo al espigón resbaladizo o subes primero al faro a activar la señal de salvamento?",
+        "badge": "Solidaridad y prudencia",
+        "emoji": "🌊"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim9-1",
+        "order": 1,
+        "title": "Planteamiento del dilema ético y profundidad de la moraleja",
+        "instruction": "Define el conflicto central de tu relato para que el lector sienta el peso de elegir y extraiga una reflexión personal sin moralejas planas.",
+        "rubricDimensionId": "rub-mor",
+        "criterionId": "8.1-mor",
+        "tip": "Recuerda la Sesión 1: evita oponer un santo a un villano; haz que choquen dos valores nobles y deja que la reflexión nazca de las consecuencias.",
+        "options": [
+          {
+            "id": "s9-1-a",
+            "label": "Sin dilema ni reflexión ética",
+            "previewText": "«El protagonista camina un rato, encuentra un caramelo y se va a dormir. No hay ningún problema ni valor en juego.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no plantea un dilema ético ni permite identificar ningún valor o moraleja."
+          },
+          {
+            "id": "s9-1-b",
+            "label": "Moraleja explícita y plana con elección obvia",
+            "previewText": "«¿Decides ayudar o portarte muy mal? MORALEJA FINAL: Siempre debes portarte bien porque portarse mal está feo.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): aparece un valor de forma superficial, pero la elección es obvia y el cierre sermonea al lector."
+          },
+          {
+            "id": "s9-1-c",
+            "label": "Dilema real conectado con experiencias propias",
+            "previewText": "Plantea un conflicto cercano entre dos valores importantes (p. ej., proteger a un amigo o evitar una injusticia al grupo) que invita al lector a relacionarlo con su propia vida.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): plantea con claridad un dilema y un valor que conectan con la experiencia del lector."
+          },
+          {
+            "id": "s9-1-d",
+            "label": "Dilema ético rico, matizado y sin sermón final",
+            "previewText": "Enfrenta dos valores legítimos con costes reales en ambos caminos; las consecuencias de cada final dejan al lector reflexionando y abren un gran debate ético en la Sesión 9.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): interpreta y diseña dilemas éticos profundos y llenos de matices."
+          }
+        ]
+      },
+      {
+        "id": "sim9-2",
+        "order": 2,
+        "title": "Precisión léxica y atmósfera (hiperónimos e hipónimos)",
+        "instruction": "Elige cómo redactar la ambientación del escenario aplicando tu mapa semántico de la Sesión 2 y la revisión de la Sesión 6.",
+        "rubricDimensionId": "rub-hip",
+        "criterionId": "9.1-hip",
+        "tip": "Recuerda las Sesiones 2 y 6: cambia hiperónimos vagos («árbol, pájaro, sitio, instrumento») por hipónimos precisos («roble, lechuza, torreón, farol») para crear atmósfera.",
+        "options": [
+          {
+            "id": "s9-2-a",
+            "label": "Léxico totalmente genérico con palabras comodín",
+            "previewText": "«En aquel sitio había árboles y cosas, pasó un animal y sonó un ruido cerca del edificio.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): abusa de términos genéricos y comodines; no crea atmósfera."
+          },
+          {
+            "id": "s9-2-b",
+            "label": "Algún hipónimo aislado entre muchos términos generales",
+            "previewText": "«En el sitio antiguo había un roble y muchas otras plantas, mientras un pájaro miraba el objeto desde la construcción.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): incluye «roble», pero mantiene demasiados hiperónimos imprecisos («sitio», «plantas», «pájaro», «objeto»)."
+          },
+          {
+            "id": "s9-2-c",
+            "label": "Hipónimos precisos que construyen atmósfera clara",
+            "previewText": "«Bajo los robles y sauces del sendero empedrado, un petirrojo vigilaba el muro de granito mientras el farol iluminaba la verja de hierro.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): emplea hipónimos con precisión creando una ambientación viva y reconocible."
+          },
+          {
+            "id": "s9-2-d",
+            "label": "Dominio semántico: hipónimos evocadores + hiperónimos de cohesión",
+            "previewText": "«Entre robles centenarios y sauces doblados por la galerna, una lechuza se posó en el torreón de pizarra; aquel ave nocturna parecía custodiar la brújula de latón, único instrumento capaz de guiar el regreso.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): domina las relaciones léxicas combinando hipónimos atmosféricos con hiperónimos que evitan repeticiones."
+          }
+        ]
+      },
+      {
+        "id": "sim9-3",
+        "order": 3,
+        "title": "Estructura no lineal: diagrama de flujo y nudos de decisión",
+        "instruction": "Diseña cómo se bifurca tu relato a partir del diagrama de flujo de la Ficha 3.",
+        "rubricDimensionId": "rub-ram",
+        "criterionId": "5.1-ram",
+        "tip": "Recuerda la Sesión 3: huye de la historia lineal disfrazada; cada decisión debe desencadenar consecuencias reales y finales distintos.",
+        "options": [
+          {
+            "id": "s9-3-a",
+            "label": "Historia lineal sin bifurcaciones reales",
+            "previewText": "Inicio → Desarrollo → Final único. No hay ningún nudo donde el lector elija el rumbo de la historia.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): relato completamente lineal sin nudos de decisión."
+          },
+          {
+            "id": "s9-3-b",
+            "label": "Un nudo con consecuencias débiles (casi lineal)",
+            "previewText": "Ofrece dos opciones en el Nudo 1, pero tras dos líneas ambas convergen en el mismo desenlace casi idéntico.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): existe un nudo formal, pero las consecuencias son débiles y apenas alteran el final."
+          },
+          {
+            "id": "s9-3-c",
+            "label": "Estructura ramificada con 1 nudo claro y 2 finales distintos",
+            "previewText": "Diagrama verificado: Inicio → Nudo 1 (dilema) → Rama A (Escena 2A → Final A) y Rama B (Escena 2B → Final B), con consecuencias coherentes y diferenciadas.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): estructura ramificada sólida donde cada decisión transforma de verdad el desenlace."
+          },
+          {
+            "id": "s9-3-d",
+            "label": "Ramificación rica con doble nudo y 3 finales de gran peso ético",
+            "previewText": "Diagrama completo y numerado: Inicio → Nudo 1 → Rama A (Final 1) / Rama B → Nudo 2 (oportunidad de reparar o persistir) → Final 2 o Final 3; todas las ramas coherentes y con profunda carga ética.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): ramificación rica, coherente y con decisiones de auténtico peso ético."
+          }
+        ]
+      },
+      {
+        "id": "sim9-4",
+        "order": 4,
+        "title": "Bisturí de moralejas: mostrar el valor por las acciones",
+        "instruction": "Decide cómo revelar los valores de tu protagonista en la escena clave del nudo de decisión.",
+        "rubricDimensionId": "rub-acc",
+        "criterionId": "8.1-acc",
+        "tip": "Recuerda la Sesión 4: aplica la prueba de la cámara —muestra gestos, renuncias y acciones concretas sin etiquetar («era bueno/valiente»).",
+        "options": [
+          {
+            "id": "s9-4-a",
+            "label": "Etiquetar el valor directamente con adjetivos",
+            "previewText": "«La protagonista era una niña muy honesta, valiente, leal y generosa con todo el mundo.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): se limita a etiquetar al personaje sin ninguna acción-escena."
+          },
+          {
+            "id": "s9-4-b",
+            "label": "Mezclar acción con coletilla etiquetadora",
+            "previewText": "«Devolvió la llave antes del anochecer, demostrando así que era muy honesta y responsable.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): inicia una acción, pero añade una etiqueta redundante que le quita sutileza."
+          },
+          {
+            "id": "s9-4-c",
+            "label": "Mostrar el valor mediante acciones claras",
+            "previewText": "«Aun sabiendo que perdería la tarde libre, llamó a la puerta del guardabosques, entregó la llave de latón y explicó dónde había visto el nido protegido.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): el valor se ve claramente en las acciones concretas del personaje."
+          },
+          {
+            "id": "s9-4-d",
+            "label": "Transmitir el valor con sutileza sensorial y emocional",
+            "previewText": "«Apretó la llave tibia un segundo más en la palma, miró la verja entreabierta del robledal y luego la dejó con suavidad sobre el mostrador del guardabosques; al salir, el canto del petirrojo le pareció más nítido que nunca.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): transmite el valor con gran sutileza literaria; el lector lo siente y lo deduce por lo que ocurre."
+          }
+        ]
+      },
+      {
+        "id": "sim9-5",
+        "order": 5,
+        "title": "Maquetación interactiva, enlaces verificados y Biblioteca de Decisiones",
+        "instruction": "Selecciona el acabado digital y la revisión final antes de publicar tu QR en la «Biblioteca de Decisiones» y presentarlo en el Círculo de Jugadores.",
+        "rubricDimensionId": "rub-pro",
+        "criterionId": "5.1-coh",
+        "tip": "Recuerda las Sesiones 6, 7 y 8: verifica todos los hipervínculos sin enlaces rotos, revisa la coherencia en cada camino y usa imágenes libres con atribución.",
+        "options": [
+          {
+            "id": "s9-5-a",
+            "label": "Relato con enlace roto, rama incompleta e imagen sin licencia",
+            "previewText": "El botón de la Opción B da error, un final queda cortado a mitad de frase y la portada usa una foto con copyright sin citar.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): relato incompleto e incoherente con enlaces rotos y sin respeto a licencias libres.",
+            "imageSvgId": "maze-broken-link",
+            "attribution": "Alerta pedagógica SA9 · Hipervínculo roto o camino incoherente"
+          },
+          {
+            "id": "s9-5-b",
+            "label": "Relato funcional con algún camino flojo y sin botón de regreso",
+            "previewText": "Los enlaces principales funcionan con una imagen libre básica, pero el Final B resulta apresurado y el jugador no puede volver al nudo para explorar el otro camino.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): funciona a nivel técnico básico, pero necesita equilibrar todos los caminos y mejorar la navegación.",
+            "imageSvgId": "maze-lighthouse",
+            "attribution": "Ilustración libre SA9 · Borrador interactivo en revisión"
+          },
+          {
+            "id": "s9-5-c",
+            "label": "Relato coherente en todos sus caminos y bien maquetado con QR",
+            "previewText": "Todas las ramas revisadas en parejas, hipervínculos comprobados de principio a fin, botón «Explorar otro camino», banco libre citado con licencia CC BY y QR funcional para el panel.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): relato coherente en todos sus caminos y maquetado con claridad y ética digital.",
+            "imageSvgId": "maze-clock",
+            "attribution": "Ilustración libre SA9 · Biblioteca de Decisiones · Licencia CC BY 4.0"
+          },
+          {
+            "id": "s9-5-d",
+            "label": "Obra interactiva pulida, coherente y lista para el Círculo de Jugadores",
+            "previewText": "Relato revisado en la Mesa semántica (hipónimos afinados), todos los caminos probados sin un solo enlace roto, navegación intuitiva con mapa de decisiones, ilustraciones libres acreditadas (CC BY 4.0) y QR publicado en la «Biblioteca de Decisiones» con ficha para el debate ético.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): relato interactivo pulido, coherente y emocionante, digno de la Biblioteca de Decisiones.",
+            "imageSvgId": "maze-forest",
+            "attribution": "Infografía interactiva SA9 · Biblioteca de Decisiones 5.º Primaria · Licencia CC BY 4.0"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · La diana del narrador y cierre del curso de 5.º",
+      "dianaPrompt": "Sitúa tu crecimiento del 1 al 4 en La diana del narrador (Sesión 10 · Cierre del curso):",
+      "dianaAxes": [
+        {
+          "id": "dilema-moraleja",
+          "label": "Dilema ético profundo y valores por acciones"
+        },
+        {
+          "id": "precision-hiponimos",
+          "label": "Precisión léxica y atmósfera (hiperónimos/hipónimos)"
+        },
+        {
+          "id": "estructura-ramificada",
+          "label": "Estructura no lineal coherente e hipervínculos"
+        },
+        {
+          "id": "etica-y-crecimiento",
+          "label": "Círculo de jugadores, debate respetuoso y cierre de 5.º"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida final del curso (Sesión 10): ¿Qué crecimiento lingüístico y ético te llevas de este trimestre («leer entre líneas, investigar y decidir») y de todo 5.º de Primaria?",
+      "exitTicketChoices": [
+        "He descubierto que las historias que hacen pensar no dan sermones: muestran valores con acciones y dejan que el lector sienta las consecuencias de elegir.",
+        "He mejorado mi precisión léxica usando hipónimos en lugar de palabras genéricas y revisando cada camino para que mi relato sea coherente.",
+        "He aprendido a escuchar decisiones y posturas distintas a la mía en el Círculo de Jugadores y en el debate ético sin atacar jamás a las personas.",
+        "Cierro 5.º uniendo todo el viaje: leer entre líneas (SA7), investigar y contrastar fuentes con rigor (SA8) y crear historias éticas que nos ayudan a decidir mejor (SA9)."
+      ]
+    }
+  }
+}
