@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import {
   BookMarked,
   Compass,
@@ -58,16 +59,29 @@ export function Header({
           className="flex items-center gap-3 text-left group focus:outline-none"
           aria-label={isCatalog ? 'Catálogo de Situaciones de Aprendizaje' : 'Volver al mapa de la SdA'}
         >
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 text-white flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
-            {isCatalog ? <Layers className="w-5 h-5" /> : <Compass className="w-5 h-5" />}
-          </div>
+          {isCatalog ? (
+            <div className="bg-white border border-slate-200/90 rounded-xl px-2.5 py-1.5 shadow-sm group-hover:border-amber-300 transition-colors shrink-0">
+              <Image
+                src="/images/asb-logo-color.png"
+                alt="American School of Bilbao"
+                width={712}
+                height={229}
+                priority
+                className="h-7 sm:h-8 w-auto object-contain"
+              />
+            </div>
+          ) : (
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 text-white flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform shrink-0">
+              <Compass className="w-5 h-5" />
+            </div>
+          )}
           <div>
             <div className="flex items-center gap-2">
               <span className="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200">
                 {isCatalog
                   ? activeCourse
-                    ? `Plataforma EdTech · ${formatCourseLabel(activeCourse)}`
-                    : 'Plataforma EdTech · LOMLOE'
+                    ? `American School of Bilbao · ${formatCourseLabel(activeCourse)}`
+                    : 'American School of Bilbao · LOMLOE'
                   : `${sda.code} · ${formatShortGrade(sda.grade)}`}
               </span>
               <span className="hidden md:inline-flex items-center gap-1 text-[11px] font-medium text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">

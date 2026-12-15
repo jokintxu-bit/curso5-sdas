@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useMemo, useState } from 'react';
+import Image from 'next/image';
 import {
   ArrowRight,
   Check,
@@ -17,6 +18,7 @@ import {
   Search,
   ShieldCheck,
   Sparkles,
+  UserCheck,
 } from 'lucide-react';
 import { SdaCatalogEntry, StudentSdaProgress } from '@/types/sda';
 import {
@@ -209,23 +211,42 @@ export function SdaCatalogView({
             </p>
           </div>
 
-          <div className="rounded-2xl bg-white/95 border border-amber-200 p-4 sm:p-5 shadow-sm min-w-[230px] space-y-2">
-            <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
-              {selectedCourse !== 'all'
-                ? `Estado · ${formatCourseLabel(selectedCourse)}`
-                : 'Estado del catálogo'}
-            </p>
-            <div className="flex items-baseline gap-2">
-              <span className="font-display font-extrabold text-3xl text-amber-700">
-                {availableCount}
-              </span>
-              <span className="text-sm font-bold text-slate-700">
-                {availableCount === 1 ? 'SdA activa lista para el aula' : 'SdA activas listas'}
+          <div className="rounded-2xl bg-white/95 border border-amber-200 p-4 sm:p-5 shadow-sm min-w-[250px] space-y-3">
+            <div className="pb-3 border-b border-slate-100 flex items-center justify-center sm:justify-start">
+              <Image
+                src="/images/asb-logo-color.png"
+                alt="American School of Bilbao"
+                width={712}
+                height={229}
+                className="h-10 w-auto object-contain"
+              />
+            </div>
+
+            <div className="space-y-1.5">
+              <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
+                {selectedCourse !== 'all'
+                  ? `Estado · ${formatCourseLabel(selectedCourse)}`
+                  : 'Estado del catálogo'}
+              </p>
+              <div className="flex items-baseline gap-2">
+                <span className="font-display font-extrabold text-3xl text-amber-700">
+                  {availableCount}
+                </span>
+                <span className="text-sm font-bold text-slate-700">
+                  {availableCount === 1 ? 'SdA activa lista para el aula' : 'SdA activas listas'}
+                </span>
+              </div>
+              <p className="text-xs text-slate-500">
+                +{upcomingCount} planificadas en el hilo conductor del curso
+              </p>
+            </div>
+
+            <div className="pt-2.5 border-t border-slate-100 flex items-center gap-1.5 text-[11px] font-semibold text-slate-600">
+              <UserCheck className="w-3.5 h-3.5 text-amber-700 shrink-0" />
+              <span>
+                Diseño docente: <strong className="text-slate-800">Jokin Bitorika</strong>
               </span>
             </div>
-            <p className="text-xs text-slate-500">
-              +{upcomingCount} planificadas en el hilo conductor del curso
-            </p>
           </div>
         </div>
       </section>
@@ -606,6 +627,37 @@ export function SdaCatalogView({
           </div>
         )}
       </section>
+
+      {/* PIE INSTITUCIONAL: AUTORÍA Y TRANSPARENCIA EN EL USO DE IA */}
+      <footer
+        aria-label="Autoría institucional y nota de transparencia sobre IA"
+        className="rounded-2xl border border-slate-200/90 bg-white/90 px-5 py-5 sm:px-6 shadow-sm"
+      >
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-5">
+          <div className="flex items-center gap-4 shrink-0">
+            <Image
+              src="/images/asb-logo-azul.png"
+              alt="American School of Bilbao"
+              width={712}
+              height={229}
+              className="h-9 sm:h-10 w-auto object-contain opacity-95"
+            />
+          </div>
+
+          <div className="space-y-1.5 text-xs text-slate-600 md:text-right max-w-2xl">
+            <p className="text-slate-800 font-semibold">
+              Autoría y dirección pedagógica:{' '}
+              <span className="font-bold text-slate-950">Jokin Bitorika</span> · American School of Bilbao
+            </p>
+            <p className="leading-relaxed">
+              <strong className="text-slate-700">Nota de transparencia:</strong> plataforma y recursos
+              interactivos desarrollados con apoyo de inteligencia artificial generativa bajo dirección,
+              criterio pedagógico y revisión docente. En el aula funciona como entorno determinista, sin
+              conexión a IA externa.
+            </p>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
