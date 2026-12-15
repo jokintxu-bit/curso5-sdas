@@ -569,7 +569,7 @@ export function SdaCatalogView({
                 Arquitectura modular multi-curso preparada para crecer
               </p>
               <h3 className="font-display font-bold text-slate-900 text-sm sm:text-base">
-                ¿Cómo añadir nuevas SdA de 4.º, 5.º u otra materia sin reescribir la aplicación?
+                ¿Cómo añadir nuevas SdA de 3.º, 4.º, 5.º u otra materia sin reescribir la aplicación?
               </h3>
             </div>
           </div>
@@ -585,7 +585,7 @@ export function SdaCatalogView({
             <p>
               <strong>1. Crea el JSON de datos:</strong> guarda el nuevo archivo siguiendo el mismo
               esquema en <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">data/sa6.json</code>{' '}
-              (o <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">data/4-sa1.json</code> para 4.º).
+              (o <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">data/3-sa5.json</code> para 3.º).
             </p>
             <p>
               <strong>2. Regístralo en una línea:</strong> impórtalo en{' '}
@@ -596,10 +596,11 @@ export function SdaCatalogView({
             </p>
             <p>
               <strong>3. Enlaces para Google Classroom:</strong> comparte por curso (
+              <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">/?curso=3</code>,{' '}
               <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">/?curso=4</code> o{' '}
               <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">/?curso=5</code>) o por
               SdA en modo aula (
-              <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">/?sda=sa4&amp;modo=aula</code>
+              <code className="px-1.5 py-0.5 rounded bg-slate-100 font-mono">/?sda=3-sa4&amp;modo=aula</code>
               ) para abrir directamente la misión del día ocultando el botón «Otras SdA».
             </p>
           </div>

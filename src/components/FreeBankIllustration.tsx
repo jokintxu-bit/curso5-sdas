@@ -40,6 +40,195 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'theater-no-stage-dir') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          GUION SIN ACOTACIONES · PLANO
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta del Script Lab · Falta acción escénica
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: sin acotaciones entre paréntesis ni diálogos vivos, la compañía no sabe qué gestos ni movimientos dar a la leyenda.
+        </p>
+      </div>
+    );
+  }
+
+  const isTheaterTopic =
+    topicId === 'faro-niebla' ||
+    topicId === 'puente-bosque' ||
+    topicId === 'molino-viento' ||
+    imageId === 'theater-lantern' ||
+    imageId === 'theater-bridge' ||
+    imageId === 'theater-mill';
+
+  if (isTheaterTopic) {
+    const theaterTheme =
+      topicId === 'puente-bosque'
+        ? 'bridge'
+        : topicId === 'molino-viento'
+        ? 'mill'
+        : topicId === 'faro-niebla'
+        ? 'lantern'
+        : imageId === 'theater-bridge'
+        ? 'bridge'
+        : imageId === 'theater-mill'
+        ? 'mill'
+        : 'lantern';
+
+    if (theaterTheme === 'bridge') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-emerald-300 bg-gradient-to-b from-emerald-50 via-teal-50 to-sky-100"
+          role="img"
+          aria-label="Escenario teatral de la leyenda del Puente de las Tres Campanas con guion y acotaciones"
+        >
+          {/* Telón lateral */}
+          <path d="M0 0 H40 Q28 85 18 180 H0 Z" fill="#9F1239" opacity="0.88" />
+          <path d="M400 0 H364 Q374 85 384 180 H400 Z" fill="#9F1239" opacity="0.88" />
+          <path d="M0 0 Q200 28 400 0 V14 Q200 38 0 14 Z" fill="#BE123C" />
+          {/* Río y puente de piedra */}
+          <rect x="26" y="138" width="210" height="32" rx="6" fill="#38BDF8" opacity="0.45" />
+          <path d="M36 138 Q130 78 224 138" fill="none" stroke="#64748B" strokeWidth="14" strokeLinecap="round" />
+          <path d="M46 138 Q130 88 214 138" fill="none" stroke="#CBD5E1" strokeWidth="4" strokeDasharray="6 4" />
+          {/* Tres campanas doradas */}
+          <circle cx="96" cy="96" r="8" fill="#F59E0B" stroke="#92400E" strokeWidth="1.5" />
+          <circle cx="130" cy="84" r="9.5" fill="#FBBF24" stroke="#92400E" strokeWidth="1.5" />
+          <circle cx="164" cy="96" r="8" fill="#F59E0B" stroke="#92400E" strokeWidth="1.5" />
+          <circle cx="96" cy="105" r="2" fill="#78350F" />
+          <circle cx="130" cy="94" r="2.2" fill="#78350F" />
+          <circle cx="164" cy="105" r="2" fill="#78350F" />
+          {/* Tarjeta de guion teatral */}
+          <rect x="242" y="46" width="118" height="106" rx="10" fill="#FFFFFF" stroke="#0F766E" strokeWidth="2" />
+          <text x="301" y="64" fontSize="8" fontWeight="700" textAnchor="middle" fill="#115E59">
+            GALA 3.º · GUION
+          </text>
+          <text x="252" y="81" fontSize="7.5" fontWeight="700" fill="#0F172A">
+            GUARDIANA:
+          </text>
+          <text x="252" y="94" fontSize="7" fontStyle="italic" fill="#0F766E">
+            (Alza la llave despacio)
+          </text>
+          <text x="252" y="108" fontSize="7" fill="#334155">
+            «Aquel puente sonó
+          </text>
+          <text x="252" y="120" fontSize="7" fill="#334155">
+            mientras caía la niebla»
+          </text>
+          <rect x="254" y="131" width="94" height="14" rx="4" fill="#CCFBF1" />
+          <text x="301" y="141" fontSize="7" fontWeight="700" textAnchor="middle" fill="#115E59">
+            DIÁLOGO + ACOTACIÓN
+          </text>
+          <text x="48" y="34" fontSize="10.5" fontWeight="700" fill="#065F46">
+            SA4 · Escenario: El Puente de las Tres Campanas
+          </text>
+        </svg>
+      );
+    }
+
+    if (theaterTheme === 'mill') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-amber-300 bg-gradient-to-b from-amber-50 via-orange-50 to-yellow-100"
+          role="img"
+          aria-label="Escenario teatral de la leyenda del Molino que Giraba al Revés con guion y acotaciones"
+        >
+          {/* Telón lateral */}
+          <path d="M0 0 H40 Q28 85 18 180 H0 Z" fill="#9F1239" opacity="0.88" />
+          <path d="M400 0 H364 Q374 85 384 180 H400 Z" fill="#9F1239" opacity="0.88" />
+          <path d="M0 0 Q200 28 400 0 V14 Q200 38 0 14 Z" fill="#BE123C" />
+          {/* Colina y molino */}
+          <ellipse cx="130" cy="166" rx="108" ry="28" fill="#86EFAC" />
+          <rect x="108" y="88" width="44" height="68" rx="6" fill="#FFFBEB" stroke="#B45309" strokeWidth="2" />
+          <polygon points="104,90 130,66 156,90" fill="#D97706" />
+          <rect x="123" y="132" width="14" height="24" rx="4" fill="#92400E" />
+          {/* Aspas del molino */}
+          <line x1="88" y1="64" x2="172" y2="112" stroke="#78350F" strokeWidth="5" strokeLinecap="round" />
+          <line x1="172" y1="64" x2="88" y2="112" stroke="#78350F" strokeWidth="5" strokeLinecap="round" />
+          <circle cx="130" cy="88" r="7" fill="#F59E0B" stroke="#78350F" strokeWidth="2" />
+          {/* Flecha mágica de giro inverso */}
+          <path d="M72 78 A44 44 0 0 1 116 44" fill="none" stroke="#EA580C" strokeWidth="2" strokeDasharray="4 3" />
+          {/* Tarjeta de guion teatral */}
+          <rect x="242" y="46" width="118" height="106" rx="10" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+          <text x="301" y="64" fontSize="8" fontWeight="700" textAnchor="middle" fill="#92400E">
+            GALA 3.º · GUION
+          </text>
+          <text x="252" y="81" fontSize="7.5" fontWeight="700" fill="#0F172A">
+            MOLINERO:
+          </text>
+          <text x="252" y="94" fontSize="7" fontStyle="italic" fill="#B45309">
+            (Señala la brújula)
+          </text>
+          <text x="252" y="108" fontSize="7" fill="#334155">
+            «El viento soplaba fuerte
+          </text>
+          <text x="252" y="120" fontSize="7" fill="#334155">
+            cuando giró al revés»
+          </text>
+          <rect x="254" y="131" width="94" height="14" rx="4" fill="#FEF3C7" />
+          <text x="301" y="141" fontSize="7" fontWeight="700" textAnchor="middle" fill="#92400E">
+            DIÁLOGO + ACOTACIÓN
+          </text>
+          <text x="48" y="34" fontSize="10.5" fontWeight="700" fill="#92400E">
+            SA4 · Escenario: El Molino que Giraba al Revés
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-indigo-300 bg-gradient-to-b from-slate-900 via-indigo-950 to-slate-800"
+        role="img"
+        aria-label="Escenario teatral de la leyenda del Faro que Guardaba las Voces con farol, guion y acotaciones"
+      >
+        {/* Telón lateral */}
+        <path d="M0 0 H38 Q26 85 16 180 H0 Z" fill="#9F1239" opacity="0.92" />
+        <path d="M400 0 H362 Q374 85 384 180 H400 Z" fill="#9F1239" opacity="0.92" />
+        <path d="M0 0 Q200 28 400 0 V14 Q200 38 0 14 Z" fill="#BE123C" />
+        {/* Haz de luz del faro */}
+        <polygon points="122,74 238,52 238,108" fill="#FDE047" opacity="0.22" />
+        {/* Torre del faro y farol antiguo */}
+        <rect x="98" y="84" width="32" height="72" rx="4" fill="#F8FAFC" stroke="#475569" strokeWidth="1.5" />
+        <rect x="98" y="102" width="32" height="12" fill="#EF4444" />
+        <rect x="98" y="128" width="32" height="12" fill="#EF4444" />
+        <rect x="103" y="64" width="22" height="20" rx="3" fill="#FEF08A" stroke="#CA8A04" strokeWidth="2" />
+        <polygon points="99,64 114,50 129,64" fill="#DC2626" />
+        {/* Mar nocturno */}
+        <path d="M26 154 Q76 142 126 154 T226 154 V172 H26 Z" fill="#0284C7" opacity="0.65" />
+        {/* Tarjeta de guion teatral */}
+        <rect x="240" y="46" width="118" height="106" rx="10" fill="#FFFFFF" stroke="#F59E0B" strokeWidth="2" />
+        <text x="299" y="64" fontSize="8" fontWeight="700" textAnchor="middle" fill="#92400E">
+          GALA 3.º · GUION
+        </text>
+        <text x="250" y="81" fontSize="7.5" fontWeight="700" fill="#0F172A">
+          FARERA:
+        </text>
+        <text x="250" y="94" fontSize="7" fontStyle="italic" fill="#4338CA">
+          (Sostiene aquel farol)
+        </text>
+        <text x="250" y="108" fontSize="7" fill="#334155">
+          «La mar rugía en calma
+        </text>
+        <text x="250" y="120" fontSize="7" fill="#334155">
+          cuando oyó una voz»
+        </text>
+        <rect x="252" y="131" width="94" height="14" rx="4" fill="#FEF3C7" />
+        <text x="299" y="141" fontSize="7" fontWeight="700" textAnchor="middle" fill="#92400E">
+          DIÁLOGO + ACOTACIÓN
+        </text>
+        <text x="48" y="34" fontSize="10.5" fontWeight="700" fill="#FEF08A">
+          SA4 · Escenario: El Faro que Guardaba las Voces
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'poem-mismatch') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

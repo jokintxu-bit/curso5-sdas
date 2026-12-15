@@ -3,17 +3,19 @@ import sa5Data from '@data/sa5.json';
 import sa4CuartoData from '@data/4-sa4.json';
 import sa5CuartoData from '@data/4-sa5.json';
 import sa6CuartoData from '@data/4-sa6.json';
+import sa4TerceroData from '@data/3-sa4.json';
 import { SdaCatalogEntry, SdaDefinition } from '@/types/sda';
 
 /**
  * Registro Modular de Situaciones de Aprendizaje (SdA).
  *
  * Para añadir una nueva SdA en el futuro (sin reescribir ninguna pantalla):
- * 1. Crea el archivo JSON en `data/` (por ejemplo `data/sa6.json` o `data/4-sa7.json`).
- * 2. Impórtalo arriba y añádelo a `SDA_REGISTRY` (p. ej. `'sa6': sa6Data as SdaDefinition`).
+ * 1. Crea el archivo JSON en `data/` (por ejemplo `data/3-sa5.json` o `data/sa6.json`).
+ * 2. Impórtalo arriba y añádelo a `SDA_REGISTRY` (p. ej. `'3-sa5': sa5TerceroData as SdaDefinition`).
  * 3. El selector, los filtros, las estaciones, el simulador y el panel docente la activarán automáticamente.
  */
 export const SDA_REGISTRY: Record<string, SdaDefinition> = {
+  '3-sa4': sa4TerceroData as SdaDefinition,
   '4-sa4': sa4CuartoData as SdaDefinition,
   '4-sa5': sa5CuartoData as SdaDefinition,
   '4-sa6': sa6CuartoData as SdaDefinition,
@@ -24,11 +26,41 @@ export const SDA_REGISTRY: Record<string, SdaDefinition> = {
 export const DEFAULT_SDA_ID = 'sa4';
 
 /**
- * Hojas de ruta próximas de los hilos conductores de 4.º y 5.º de Primaria.
+ * Hojas de ruta próximas de los hilos conductores de 3.º, 4.º y 5.º de Primaria.
  * Cuando se registre un JSON real con el mismo `id` en `SDA_REGISTRY`,
  * la tarjeta pasa automáticamente a estado `available`.
  */
 const ROADMAP_PLACEHOLDERS: Omit<SdaCatalogEntry, 'status' | 'sda'>[] = [
+  {
+    id: '3-sa5',
+    code: 'SA5',
+    title: 'La palabra que convence',
+    subtitle:
+      'Argumentación oral en el aula: debate respetuoso y decálogo de convivencia con razones claras.',
+    subject: 'Lengua Castellana y Literatura',
+    grade: '3.º de Primaria · Segundo Ciclo',
+    trimester: '2.º Trimestre · 10 sesiones',
+    thread: 'La vuelta al mundo · La palabra que da vida, convence e informa',
+    sessionsCount: 10,
+    icon: 'Mic',
+    accentColor: 'teal',
+    expectedFile: 'data/3-sa5.json',
+  },
+  {
+    id: '3-sa6',
+    code: 'SA6',
+    title: 'La palabra que informa',
+    subtitle:
+      'Texto informativo veraz: investigación, estructura de la noticia y gala informativa del aula.',
+    subject: 'Lengua Castellana y Literatura',
+    grade: '3.º de Primaria · Segundo Ciclo',
+    trimester: '2.º Trimestre · 10 sesiones',
+    thread: 'La vuelta al mundo · La palabra que da vida, convence e informa',
+    sessionsCount: 10,
+    icon: 'Newspaper',
+    accentColor: 'sky',
+    expectedFile: 'data/3-sa6.json',
+  },
   {
     id: '4-sa5',
     code: 'SA5',

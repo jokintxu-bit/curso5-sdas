@@ -1,12 +1,14 @@
 import React from 'react';
 import {
   BookOpen,
+  Clapperboard,
   ClipboardCheck,
   Compass,
   Feather,
   FileText,
   GitBranch,
   Globe,
+  History,
   Image as ImageIcon,
   Landmark,
   Mail,
@@ -14,10 +16,12 @@ import {
   Mic,
   Newspaper,
   Scale,
+  ScrollText,
   Search,
   Send,
   SlidersHorizontal,
   Sparkles,
+  Theater,
   Users,
   Video,
 } from 'lucide-react';
@@ -68,6 +72,14 @@ export function DynamicIcon({
       return <ClipboardCheck className={className} />;
     case 'Users':
       return <Users className={className} />;
+    case 'Theater':
+      return <Theater className={className} />;
+    case 'History':
+      return <History className={className} />;
+    case 'ScrollText':
+      return <ScrollText className={className} />;
+    case 'Clapperboard':
+      return <Clapperboard className={className} />;
     default:
       return <Sparkles className={className} />;
   }

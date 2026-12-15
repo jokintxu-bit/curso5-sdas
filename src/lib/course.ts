@@ -1,14 +1,15 @@
 /**
  * Utilidades para trabajar con cursos de Educación Primaria (multi-curso)
- * y parámetros de enlace de Google Classroom (?curso=4, ?curso=5, etc.).
+ * y parámetros de enlace de Google Classroom (?curso=3, ?curso=4, ?curso=5, etc.).
  */
 
-export const DEFAULT_CLASSROOM_COURSES = ['4', '5'] as const;
+export const DEFAULT_CLASSROOM_COURSES = ['3', '4', '5'] as const;
 
 /**
  * Extrae el número de curso desde el texto `grade` de una SdA.
  * Ej.: "5.º de Primaria · Tercer Ciclo" -> "5"
  *      "4.º de Primaria · Segundo Ciclo" -> "4"
+ *      "3.º de Primaria · Segundo Ciclo" -> "3"
  */
 export function extractCourseCode(grade: string): string | null {
   const match = grade.match(/\d+/);

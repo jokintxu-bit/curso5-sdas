@@ -170,7 +170,11 @@ export type IllustrationSvgId =
   | 'poem-wave'
   | 'poem-tree'
   | 'poem-comet'
-  | 'poem-mismatch';
+  | 'poem-mismatch'
+  | 'theater-lantern'
+  | 'theater-bridge'
+  | 'theater-mill'
+  | 'theater-no-stage-dir';
 
 export interface SimulatorDecisionOption {
   id: string;
