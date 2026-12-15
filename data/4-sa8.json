@@ -1,0 +1,2988 @@
+{
+  "id": "4-sa8",
+  "code": "SA8",
+  "title": "Nuestro rincón lector",
+  "subtitle": "Devuelve la vida a un personaje «plano»: distingue rasgos físicos y psicológicos, infiere el carácter por sus acciones, afina la «temperatura emocional» con adjetivos precisos y presenta su evolución en la «Galería de Transformaciones».",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "4.º de Primaria · Segundo Ciclo",
+  "trimester": "3.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · Dar voz y dar forma",
+  "mission": {
+    "badge": "Misión SA8 · Hospital de Personajes 4.º",
+    "headline": "¡Devuelve la vida a tu personaje y descubre cómo cambia de principio a fin!",
+    "contextStory": "¡Alerta en el «Hospital de Personajes» de 4.º! Acaba de ingresar un protagonista totalmente «plano», descrito solo con palabras pobres como «es bueno» o «es malo». Nuestra misión en esta segunda aventura del tercer trimestre será devolverle la vida leyendo a fondo: aprenderemos a separar rasgos físicos y rasgos psicológicos, a elegir la acepción precisa en el diccionario según el contexto, a deducir la personalidad por lo que el personaje HACE (y no solo por lo que dicen de él), a construir la escalera de la evolución (antes → suceso → después), a medir la «temperatura emocional» con adjetivos exactos y a exponer nuestro mural multimodal con QR en la «Galería de Transformaciones».",
+    "challengeQuestion": "¿Cómo cambia mi personaje desde el principio hasta el final, y qué palabras precisas lo describen mejor?",
+    "finalProductTitle": "Mural Multimodal «Galería de Transformaciones» (Perfil Evolutivo + Imagen y QR)",
+    "finalProductDescription": "Un mural multimodal (digital en Canva con QR, cartulina desplegable o mural con audioguía) que integra perfil evolutivo redactado con conectores de cambio y adjetivos precisos junto a imágenes que ilustran cada fase de la transformación del personaje (antes → suceso → después).",
+    "emotionalPause": "Descubrir cómo cambia un personaje nos ayuda a mirarnos en un espejo amable: cambiar, aprender de un tropiezo y crecer forma parte de la vida. En la Tertulia de personajes vivos compartimos nuestras lecturas con respeto y aplicamos la coevaluación «Dos estrellas y un deseo» para valorar el trabajo de cada compañero con cariño y criterio.",
+    "campBaseNote": "Supera las 6 estaciones del Hospital de Personajes para desbloquear el Simulador de la Galería de Transformaciones. Si dudas en algún reto, tu tutor socrático buscará pistas en el texto contigo paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Rasgos físicos y rasgos psicológicos",
+      "definition": "Los rasgos físicos describen el aspecto exterior que se ve con los ojos (estatura, pelo, ropa, voz); los rasgos psicológicos describen el carácter, los sentimientos y la forma de ser y actuar por dentro.",
+      "example": "Físicos: «pelo rizado, gafas redondas, abrigo amarillo». Psicológicos: «curiosa, perseverante, desconfiada al principio».",
+      "supportNote": "EN: Physical & psychological traits · VA: Trets físics i psicològics · AR: الصفات الجسدية والنفسية (al-sifat al-jasadiya)"
+    },
+    {
+      "term": "Acepción en el diccionario",
+      "definition": "Cada uno de los distintos significados que puede tener una misma palabra en el diccionario según el contexto en que aparece. No siempre sirve la primera acepción.",
+      "example": "La palabra «banco» significa asiento en un parque, entidad de dinero o grupo de peces: elegimos la acepción mirando la frase completa.",
+      "supportNote": "EN: Dictionary meaning / sense · VA: Accepció del diccionari · AR: معنى الكلمة في المعجم (ma'na al-kalima)"
+    },
+    {
+      "term": "Acción como indicio de carácter",
+      "definition": "Pista narrativa que demuestra cómo es realmente un personaje a través de lo que hace o decide en una escena, más fiable que lo que él mismo presume o que una etiqueta suelta.",
+      "example": "Si un personaje presume de valiente pero huye al primer ruido, sus acciones demuestran que en realidad es temeroso o fanfarrón.",
+      "supportNote": "EN: Action as character clue · VA: Acció com a indici de caràcter · AR: الفعل كدليل على الشخصية (al-fi'l ka-dalil)"
+    },
+    {
+      "term": "Escalera de la evolución (antes → suceso → después)",
+      "definition": "Organizador narrativo en tres peldaños que muestra cómo cambia un personaje: cómo era al principio (antes), qué acontecimiento de la trama provocó el giro (suceso) y cómo es al final (después).",
+      "example": "Antes: temeroso de las alturas → Suceso: apagón en el faro durante la tormenta → Después: resuelto y confiado.",
+      "supportNote": "EN: Character evolution arc · VA: Escala de l'evolució · AR: سلم تطور الشخصية (sullam tatawwur)"
+    },
+    {
+      "term": "«Temperatura emocional» (adjetivos precisos)",
+      "definition": "Graduación de adjetivos sinónimos que expresan distintos niveles de intensidad de una misma emoción para sustituir palabras pobres («contento», «triste», «enfadado»).",
+      "example": "Enfadado → «molesto» (suave) · «irritado» (medio) · «furioso» o «indignado» (intenso).",
+      "supportNote": "EN: Emotional intensity adjectives · VA: Temperatura emocional · AR: تدرج الصفات العاطفية (tadarruj al-sifat)"
+    },
+    {
+      "term": "Conectores de cambio y «Dos estrellas y un deseo»",
+      "definition": "Los conectores de cambio («al principio», «a raíz de», «sin embargo», «poco a poco», «finalmente») ordenan la evolución temporal del perfil. «Dos estrellas y un deseo» es una coevaluación que destaca dos logros concretos y una propuesta amable de mejora.",
+      "example": "«Al principio Nora era retraída; sin embargo, tras la granizada se volvió acogedora.»",
+      "supportNote": "EN: Change connectors & Two Stars and a Wish · VA: Connectors de canvi · AR: روابط التحول (rawabit al-tahawwul)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE4",
+      "title": "Comprensión y creación de textos multimodales que integran imagen y texto",
+      "officialText": "Comprender e interpretar textos escritos y multimodales, reconociendo el sentido global, las ideas principales y la información explícita, realizando reflexiones elementales sobre aspectos formales y de contenido, para adquirir y construir conocimiento y para responder a necesidades e intereses comunicativos diversos."
+    },
+    {
+      "id": "CE6",
+      "title": "Consulta planificada de diccionarios físicos y digitales con selección de acepción",
+      "officialText": "Buscar, seleccionar y contrastar información procedente de dos o más fuentes, de forma planificada, evaluando su fiabilidad y reconociendo algunos riesgos de manipulación y desinformación, para transformarla en conocimiento y para comunicarla de manera creativa, adoptando un punto de vista personal y respetuoso con la propiedad intelectual."
+    },
+    {
+      "id": "CE8",
+      "title": "Análisis literario profundo: rasgos, acciones como indicios y evolución del personaje",
+      "officialText": "Leer, interpretar y analizar obras o fragmentos literarios adecuados a su desarrollo, estableciendo relaciones entre ellos e identificando el género literario y sus convenciones fundamentales, para iniciarse en el reconocimiento de la literatura como manifestación artística y fuente de placer, conocimiento e inspiración para crear textos de intención literaria."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión léxica y textual: adjetivación precisa y conectores de cambio",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "8.1-ras",
+      "competencyId": "CE8",
+      "oaId": "OA1",
+      "oaTitle": "Distinguir los rasgos físicos y psicológicos de un personaje",
+      "saberBasico": "C · Rasgos físicos y psicológicos del personaje (evitar mezclarlos)",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL2",
+        "CCEC2"
+      ],
+      "classroomRisk": "Mezclar rasgos físicos (aspecto exterior) y rasgos psicológicos (carácter interior) en la misma lista.",
+      "teacherInterventionTip": "Usa siempre dos columnas visuales (Por fuera / Por dentro) desde la Sesión 1 y deja el cartel visible toda la unidad."
+    },
+    {
+      "id": "6.1-dic",
+      "competencyId": "CE6",
+      "oaId": "OA2",
+      "oaTitle": "Usar diccionarios físicos y digitales para seleccionar la acepción precisa",
+      "saberBasico": "B · Uso de diccionarios físicos y digitales para elegir la acepción que encaja en el contexto",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL3",
+        "CD1",
+        "CD2"
+      ],
+      "classroomRisk": "Copiar automáticamente la primera acepción del diccionario sin comprobar si encaja en la oración del libro.",
+      "teacherInterventionTip": "Enseña la prueba de sustitución: cambia la palabra del texto por la acepción elegida y lee en voz alta para verificar que mantiene el sentido."
+    },
+    {
+      "id": "8.1-evo",
+      "competencyId": "CE8",
+      "oaId": "OA3",
+      "oaTitle": "Relacionar las acciones y los eventos de la trama con la evolución del personaje",
+      "saberBasico": "C · La acción como indicio de carácter y escalera de la evolución (antes → suceso → después)",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL2",
+        "CCEC2",
+        "CPSAA1"
+      ],
+      "classroomRisk": "Fiarse solo de lo que alguien dice del personaje o describir el «antes» y el «después» sin explicar qué suceso provocó el cambio.",
+      "teacherInterventionTip": "Exige siempre una acción textual como prueba de cada rasgo y marca en color el peldaño central del «suceso detonante»."
+    },
+    {
+      "id": "9.1-adj",
+      "competencyId": "CE9",
+      "oaId": "OA4",
+      "oaTitle": "Elegir adjetivos precisos que matizan la «temperatura emocional» del texto",
+      "saberBasico": "D · Adjetivación precisa y gradación de sinónimos («temperatura emocional»)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "CCEC3"
+      ],
+      "classroomRisk": "Elegir un sinónimo del diccionario que no matiza el grado exacto de emoción (p. ej. poner «furioso» cuando solo estaba «molesto»).",
+      "teacherInterventionTip": "Construye en la pared un termómetro de emociones con 3 grados (suave, medio, intenso) antes de pasar a la redacción."
+    },
+    {
+      "id": "9.1-con",
+      "competencyId": "CE9",
+      "oaId": "OA5",
+      "oaTitle": "Redactar un perfil evolutivo usando conectores de cambio",
+      "saberBasico": "D · Producción escrita: perfil evolutivo con conectores de cambio («al principio», «sin embargo», «finalmente»)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Escribir un perfil como lista de frases sueltas sin hilo temporal que muestre el paso del antes al después.",
+      "teacherInterventionTip": "Mantén a la vista el banco de conectores de cambio y trabaja la redacción en tres metas cortas (párrafo antes, párrafo suceso, párrafo después)."
+    },
+    {
+      "id": "4.2-mur",
+      "competencyId": "CE4",
+      "oaId": "OA6",
+      "oaTitle": "Crear el mural multimodal «Galería de Transformaciones» integrando imagen y texto",
+      "saberBasico": "C · Mural multimodal que integra imagen y texto coherentemente, coevaluación «Dos estrellas y un deseo» y espejo personal",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL2",
+        "CD2",
+        "CCEC4"
+      ],
+      "classroomRisk": "Poner imágenes decorativas que no reflejan la evolución, hacer coevaluaciones vagas o cerrar sin conectar el cambio con la experiencia propia.",
+      "teacherInterventionTip": "Pide que cada imagen del mural corresponda exactamente a un peldaño (antes, suceso o después) y usa la plantilla «Dos estrellas y un deseo»."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-ras",
+      "criterionId": "8.1-ras",
+      "dimension": "Rasgos y comprensión del personaje",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "No distingue rasgos ni entiende al personaje."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Distingue algún rasgo, de forma superficial."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Distingue rasgos físicos y psicológicos e infiere el carácter por las acciones."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Comprende al personaje en profundidad y justifica su carácter con evidencias del texto."
+        }
+      ]
+    },
+    {
+      "id": "rub-dic",
+      "criterionId": "6.1-dic",
+      "dimension": "Uso del diccionario y léxico",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "No usa el diccionario o coge cualquier acepción."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Lo usa, pero elige la acepción sin criterio."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Selecciona la acepción precisa según el contexto."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Maneja el diccionario con soltura y enriquece su léxico con precisión."
+        }
+      ]
+    },
+    {
+      "id": "rub-adj",
+      "criterionId": "9.1-adj",
+      "dimension": "Adjetivación y conectores de cambio",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Adjetivos pobres; sin conectores de cambio."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Algún adjetivo preciso o conector, suelto."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Usa adjetivos precisos y conectores de cambio."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Matiza con adjetivos exactos y encadena la evolución con cohesión temporal."
+        }
+      ]
+    },
+    {
+      "id": "rub-per",
+      "criterionId": "8.1-evo",
+      "dimension": "Perfil evolutivo (escrito)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "No muestra evolución del personaje."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Muestra un cambio poco claro."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Describe la evolución con un antes, un suceso y un después."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Relata la evolución con matices y evidencias, de forma convincente."
+        }
+      ]
+    },
+    {
+      "id": "rub-mur",
+      "criterionId": "4.2-mur",
+      "dimension": "Mural multimodal",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Mural pobre o incoherente con el texto."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Mural correcto pero poco integrado."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Mural que integra imagen y texto coherentemente."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Mural atractivo donde imagen y texto se refuerzan y cuentan la evolución."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st48-1",
+      "order": 1,
+      "title": "El hospital de personajes",
+      "subtitle": "Rescatar un personaje «plano» y separar con claridad rasgos físicos y rasgos psicológicos",
+      "phase": "Fase 1 · Enganchar",
+      "sessionsRef": "Sesión 1",
+      "icon": "BookOpen",
+      "accentColor": "amber",
+      "criterionIds": [
+        "8.1-ras"
+      ],
+      "oaIds": [
+        "OA1"
+      ],
+      "saberBasicoSummary": "Diferencia entre personaje «plano» y personaje vivo; separación en dos columnas de rasgos físicos (exterior) y psicológicos (carácter).",
+      "introStory": "¡Bienvenidos al Hospital de Personajes! En la camilla n.º 1 tenemos a Leo, un protagonista al que alguien describió así: «Leo es bueno y ya está». Está tan plano que casi no respira. Tu primera misión como médico literario es separar sus rasgos físicos y psicológicos para devolverle la vida.",
+      "helperPoster": {
+        "title": "Cartel del Hospital · Físico vs. Psicológico (Sesión 1)",
+        "subtitle": "Dos columnas claras para no mezclar nunca cuerpo y carácter",
+        "items": [
+          {
+            "label": "Rasgos físicos (por fuera)",
+            "detail": "Lo que verías en una foto: estatura, ojos, pelo, cicatrices, forma de vestir o de caminar."
+          },
+          {
+            "label": "Rasgos psicológicos (por dentro)",
+            "detail": "Su carácter, valores, miedos y emociones: curioso, paciente, impulsivo, inseguro, solidario."
+          },
+          {
+            "label": "Personaje «plano»",
+            "detail": "Descrito con palabras pobres («es bueno», «es malo») y sin matices ni evolución."
+          },
+          {
+            "label": "Personaje «vivo»",
+            "detail": "Tiene defectos, cualidades, miedos y cambia a lo largo de la historia gracias a lo que vive."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa del rincón lector · Personajes con vida",
+        "prompt": "¿Qué personaje de un libro o película recuerdas con más cariño porque empezó siendo de una manera y cambió al final?"
+      },
+      "challenges": [
+        {
+          "id": "ch48-1-1",
+          "conceptTag": "separar-fisico-y-psicologico",
+          "conceptLabel": "Separar rasgos físicos y rasgos psicológicos sin mezclarlos",
+          "type": "classification",
+          "typeLabel": "Diagnóstico en 2 columnas",
+          "criterionId": "8.1-ras",
+          "oaId": "OA1",
+          "saberBasico": "C · Clasificación precisa de rasgos físicos (aspecto) y psicológicos (carácter)",
+          "prompt": "Al examinar la ficha médica de Nora en el Hospital de Personajes debes colocar cada grupo en su columna correcta. ¿Qué clasificación separa SIN ERRORES rasgos físicos y rasgos psicológicos?",
+          "contextCard": {
+            "badge": "Sesión 1 · Ficha 1",
+            "title": "Riesgo clave de la unidad: mezclar físico y carácter",
+            "body": "Rasgos recogidos del libro: trenzas oscuras · desconfiada · pecas en la nariz · observadora · impermeable verde · tenaz.",
+            "highlight": "Pregúntate ante cada rasgo: ¿se ve en una fotografía (físico) o está en su forma de ser (psicológico)?"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Físicos: trenzas oscuras, pecas en la nariz, impermeable verde. · Psicológicos: desconfiada, observadora, tenaz.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Físicos: trenzas oscuras, desconfiada, tenaz. · Psicológicos: pecas en la nariz, impermeable verde, observadora.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Desconfiada» y «tenaz» son rasgos psicológicos, mientras que «pecas» e «impermeable verde» son físicos."
+            },
+            {
+              "id": "o3",
+              "text": "Todos son rasgos físicos porque aparecen escritos en el libro.",
+              "isCorrect": false,
+              "wrongHintBrief": "En un libro aparecen tanto rasgos del aspecto exterior como rasgos de personalidad."
+            },
+            {
+              "id": "o4",
+              "text": "Físicos: observadora y tenaz. · Psicológicos: impermeable verde y trenzas oscuras.",
+              "isCorrect": false,
+              "wrongHintBrief": "Están invertidas las columnas: «trenzas» e «impermeable» se ven por fuera (físicos)."
+            }
+          ],
+          "positiveFeedback": "¡Diagnóstico impecable! Ya aplicas la prueba de la fotografía: lo visible va en Físicos y la forma de ser y sentir va en Psicológicos.",
+          "missionConnection": "Dominar esta separación desde la Sesión 1 evita el error frecuente que señala la guía docente.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-1-1-a",
+              "stepTitle": "Paso 1 · Aplica la prueba de la fotografía",
+              "question": "Si le haces una foto a Nora sin hablar con ella, ¿puedes ver sus trenzas oscuras, sus pecas y su impermeable verde?",
+              "clue": "Son detalles del cuerpo y la ropa.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Sí: esos tres son rasgos físicos (aspecto exterior).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Todo lo visible en una foto va en la columna de rasgos físicos."
+                },
+                {
+                  "id": "s2",
+                  "text": "No, las trenzas y el impermeable son sentimientos.",
+                  "isRightDirection": false,
+                  "feedback": "Las trenzas y el impermeable se ven con los ojos: son físicos."
+                }
+              ]
+            },
+            {
+              "id": "soc48-1-1-b",
+              "stepTitle": "Paso 2 · Identifica el carácter interior",
+              "question": "¿Dónde colocamos «desconfiada», «observadora» y «tenaz»?",
+              "clue": "Hablan de su manera de pensar, sentir y comportarse.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "En rasgos psicológicos (carácter y personalidad).",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Dos columnas limpias y sin mezclas."
+                },
+                {
+                  "id": "s4",
+                  "text": "En rasgos físicos.",
+                  "isRightDirection": false,
+                  "feedback": "La tenacidad o la desconfianza están por dentro: son rasgos psicológicos."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-1-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · ¿Físico o psicológico?",
+            "prompt": "¿Cuál de estas listas contiene ÚNICAMENTE rasgos psicológicos?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Impaciente, generoso, temeroso, ingenioso.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Alto, pelirrojo, impaciente, con botas.",
+                "isCorrect": false,
+                "wrongHintBrief": "«Alto», «pelirrojo» y «con botas» son rasgos físicos."
+              },
+              {
+                "id": "r3",
+                "text": "Gafas redondas, abrigo azul, pecoso.",
+                "isCorrect": false,
+                "wrongHintBrief": "Esos tres son rasgos físicos del aspecto exterior."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Todos describen cómo es y actúa el personaje por dentro.",
+            "socraticMiniHint": "Pregunta siempre: ¿se ve por fuera (físico) o está en su carácter (psicológico)?"
+          }
+        },
+        {
+          "id": "ch48-1-2",
+          "conceptTag": "personaje-plano-vs-vivo",
+          "conceptLabel": "Curar a un personaje «plano» devolviéndole matices y vida",
+          "type": "editing-lab",
+          "typeLabel": "Curar al paciente",
+          "criterionId": "8.1-ras",
+          "oaId": "OA1",
+          "saberBasico": "C · Superar descripciones pobres («es bueno», «es malo») con caracterizaciones vivas",
+          "prompt": "Al Hospital de Personajes llega esta ficha pobrísima: «Leo era un niño muy bueno y muy majo». ¿Qué ficha de alta médica le devuelve la vida con rasgos precisos y humanos?",
+          "contextCard": {
+            "badge": "Sesión 1 · Reto del Hospital",
+            "title": "Paciente en estado «plano»",
+            "body": "«Leo era un niño muy bueno y muy majo.»",
+            "highlight": "Un personaje vivo combina rasgos físicos concretos + virtudes matizadas + algún miedo o reto real."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Leo era buenísimo, supermajo y muy genial todos los días.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue usando palabras comodín vacías («buenísimo», «supermajo», «genial»)."
+            },
+            {
+              "id": "o2",
+              "text": "«De estatura menuda y ojos atentos bajo una gorra marinera, Leo era servicial y curioso, aunque el miedo a las alturas lo paralizaba cada vez que miraba la escalera del faro.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "«Leo tenía dos brazos, dos piernas y una cabeza y era normal.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Esos datos valen para cualquier ser humano y no caracterizan ni su aspecto singular ni su carácter."
+            },
+            {
+              "id": "o4",
+              "text": "«Leo era malo y luego bueno.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue reducido a dos etiquetas pobres sin matices ni explicación."
+            }
+          ],
+          "positiveFeedback": "¡Paciente curado! Ahora vemos a Leo con nitidez —gorra marinera, curiosidad, servicialidad y miedo real a las alturas— y ya nos apetece leer su historia.",
+          "missionConnection": "Esta riqueza descriptiva es la semilla de tu perfil evolutivo de la Sesión 7.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-1-2-a",
+              "stepTitle": "Paso 1 · ¿Por qué aburren «bueno» y «majo»?",
+              "question": "Si te dicen solo «Leo era muy bueno», ¿te imaginas cómo es, qué le cuesta o qué siente?",
+              "clue": "«Bueno» sirve para millones de personajes distintos sin dibujar a ninguno.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No: son palabras pobres que dejan al personaje plano y borroso.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Para que viva necesita detalles físicos singulares y rasgos psicológicos concretos."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, con «bueno» ya sabemos toda su historia.",
+                  "isRightDirection": false,
+                  "feedback": "En realidad «bueno» no explica ni sus miedos, ni sus talentos, ni su aspecto."
+                }
+              ]
+            },
+            {
+              "id": "soc48-1-2-b",
+              "stepTitle": "Paso 2 · El ingrediente humano",
+              "question": "¿Por qué añadir el miedo de Leo a las alturas lo hace mucho más real e interesante?",
+              "clue": "Piensa en si los personajes que evolucionan tienen retos o miedos que superar.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque tener un miedo real le da humanidad y prepara su evolución a lo largo del libro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Un personaje vivo tiene luces, sombras y espacio para crecer."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque un protagonista no puede tener nunca ningún miedo.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: los mejores protagonistas sienten miedos o dudas y aprenden a superarlos."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-1-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Sustituir «es malo»",
+            "prompt": "¿Qué descripción cura mejor la frase plana «Bruno era malo en el club de teatro»?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Bruno era impaciente y arrogante: interrumpía los ensayos porque temía que otro brillara más que él.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Bruno era supermalo y malísimo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Repite la misma etiqueta pobre."
+              },
+              {
+                "id": "r3",
+                "text": "«Bruno tenía zapatos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No dice nada de su carácter."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Impaciente y arrogante» + su motivo real hacen que entendamos a Bruno a fondo.",
+            "socraticMiniHint": "Cambia «bueno/malo» por adjetivos psicológicos precisos y un motivo humano."
+          }
+        },
+        {
+          "id": "ch48-1-3",
+          "conceptTag": "rasgo-psicologico-con-matices",
+          "conceptLabel": "Reconocer que un mismo personaje puede combinar varios rasgos psicológicos",
+          "type": "case-analysis",
+          "typeLabel": "Retrato con matices",
+          "criterionId": "8.1-ras",
+          "oaId": "OA1",
+          "saberBasico": "C · Caracterización compleja del personaje combinando cualidades y tensiones",
+          "prompt": "Al leer el capítulo 1 descubres que Nora ayuda en secreto a un gato herido, pero cuando sus compañeros la invitan a jugar se aparta enfadada y no habla con nadie. ¿Qué diagnóstico psicológico es más completo?",
+          "contextCard": {
+            "badge": "Hospital de Personajes · Matices",
+            "title": "Dos caras de un mismo personaje",
+            "body": "Pista 1: cuida en silencio a un gato herido.\nPista 2: se aparta bruscamente cuando sus compañeros se acercan.",
+            "highlight": "Los personajes vivos (como las personas) no son de una sola pieza."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Es imposible: el autor se ha equivocado porque nadie puede ser cariñoso con un gato y distante con la gente.",
+              "isCorrect": false,
+              "wrongHintBrief": "En la vida real y en la buena literatura las personas combinan sensibilidad con desconfianza o timidez."
+            },
+            {
+              "id": "o2",
+              "text": "Nora combina sensibilidad y compasión (cuida al gato en silencio) con desconfianza o retraimiento hacia las personas nuevas.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Es simplemente «mala» por no jugar en el recreo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Ignora la primera pista y reduce el personaje a una etiqueta plana."
+            },
+            {
+              "id": "o4",
+              "text": "Su rasgo principal es que lleva trenzas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Las trenzas son un rasgo físico, no psicológico."
+            }
+          ],
+          "positiveFeedback": "¡Lectura profunda! Has integrado las dos pistas sin contradicción: sensibilidad interior junto a desconfianza inicial.",
+          "missionConnection": "Comprender estos matices te permite anticipar hacia dónde evolucionará tu personaje.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-1-3-a",
+              "stepTitle": "Paso 1 · Lee la pista del gato",
+              "question": "¿Qué nos dice sobre el interior de Nora el hecho de que cure a un gato herido sin presumir ante nadie?",
+              "clue": "Piensa en alguien que cuida en silencio a un ser vulnerable.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Que tiene un corazón sensible y compasivo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Por dentro es cuidadosa y tierna."
+                },
+                {
+                  "id": "s2",
+                  "text": "Que es cruel.",
+                  "isRightDirection": false,
+                  "feedback": "Al revés: ayudar a un animal herido demuestra compasión."
+                }
+              ]
+            },
+            {
+              "id": "soc48-1-3-b",
+              "stepTitle": "Paso 2 · Une las dos pistas",
+              "question": "Si es compasiva con el gato pero se cierra ante compañeros nuevos, ¿cómo la describimos con precisión?",
+              "clue": "Combina ambos rasgos en lugar de elegir solo uno.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Sensible y compasiva, pero todavía desconfiada y retraída con el grupo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Nivel 4! Así se analiza un personaje vivo y complejo."
+                },
+                {
+                  "id": "s4",
+                  "text": "Simplemente «mala».",
+                  "isRightDirection": false,
+                  "feedback": "«Mala» borra su sensibilidad y no explica por qué se aparta."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-1-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo rápido · Rasgos combinados",
+            "prompt": "Si un personaje sueña con explorar islas pero le cuesta muchísimo ordenar su mochila, ¿cómo lo describes mejor?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Aventurero y soñador, aunque algo despistado o desordenado.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Alto y rubio.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso son rasgos físicos que ni siquiera aparecen en el texto."
+              },
+              {
+                "id": "r3",
+                "text": "Es perfecto y sin defectos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Olvida el rasgo del desorden que le da realismo."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Combinar virtudes y retos hace que un personaje cobre vida.",
+            "socraticMiniHint": "Recoge siempre las dos caras que aparecen en el texto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st48-2",
+      "order": 2,
+      "title": "Exploradores de palabras",
+      "subtitle": "Consultar diccionarios físicos y digitales para elegir la acepción precisa según el contexto",
+      "phase": "Fase 2 · Explorar",
+      "sessionsRef": "Sesión 2",
+      "icon": "Search",
+      "accentColor": "teal",
+      "criterionIds": [
+        "6.1-dic"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Manejo de diccionarios físicos y digitales (lematización y orden alfabético) y selección rigurosa de la acepción adecuada al contexto literario.",
+      "introStory": "¡Abran diccionarios y Chromebooks! En la Sesión 2 somos exploradores de palabras. Cuando una palabra tiene cuatro o cinco acepciones distintas, copiar la primera sin pensar puede arruinar por completo la comprensión de un personaje. Vamos a entrenar el ojo del buen lector de diccionarios.",
+      "helperPoster": {
+        "title": "Brújula del Diccionario (Sesión 2)",
+        "subtitle": "Cómo elegir siempre la acepción exacta",
+        "items": [
+          {
+            "label": "1. Busca la forma base",
+            "detail": "Verbos en infinitivo («temblaba» → temblar); adjetivos en masculino singular («temerosas» → temeroso)."
+          },
+          {
+            "label": "2. Lee TODAS las acepciones",
+            "detail": "Riesgo frecuente: coger la acepción n.º 1 sin leer las demás."
+          },
+          {
+            "label": "3. Prueba de sustitución",
+            "detail": "Sustituye la palabra en la oración del libro por la definición elegida: ¿encaja y mantiene el sentido?"
+          },
+          {
+            "label": "4. Sentido figurado",
+            "detail": "En literatura muchas palabras («frío», «duro», «brillante», «cerrado») se usan en sentido psicológico o figurado."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa del rincón lector · El valor de una acepción",
+        "prompt": "¿Alguna vez buscaste una palabra en el diccionario y te sorprendió descubrir un significado distinto al que imaginabas?"
+      },
+      "challenges": [
+        {
+          "id": "ch48-2-1",
+          "conceptTag": "elegir-acepcion-por-contexto",
+          "conceptLabel": "Seleccionar la acepción correcta del diccionario según el contexto",
+          "type": "source-reading",
+          "typeLabel": "Consulta de diccionario",
+          "criterionId": "6.1-dic",
+          "oaId": "OA2",
+          "saberBasico": "B · Selección de la acepción exacta en el diccionario comprobando el contexto",
+          "prompt": "En tu novela lees: «Al principio del curso, Nora mostraba un trato frío con toda la clase». Al buscar «frío» en el diccionario aparecen estas 4 acepciones. ¿Cuál es la ÚNICA precisa para este contexto?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 2 (Riesgo: coger la 1.ª acepción)",
+            "title": "Entrada de diccionario: «frío, fría»",
+            "body": "1. adj. Que tiene una temperatura baja o inferior a la ordinaria.\n2. adj. Indiferente, distante, poco afectuoso en el trato.\n3. m. Sensación que produce la pérdida de calor.\n4. adj. Dicho de un color: de la gama del azul o el violeta.",
+            "highlight": "Haz la prueba de sustitución en la frase: «Nora mostraba un trato [___] con toda la clase»."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Acepción 1 («que tiene una temperatura baja»), porque siempre hay que copiar la primera del diccionario.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un «trato» no tiene temperatura en grados; coger la 1.ª acepción sin leer el contexto es el error principal de la Sesión 2."
+            },
+            {
+              "id": "o2",
+              "text": "Acepción 2 («indiferente, distante, poco afectuoso en el trato»), porque encaja exactamente con la actitud psicológica de Nora.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Acepción 4 («color de la gama del azul»), porque Nora vestía de azul.",
+              "isCorrect": false,
+              "wrongHintBrief": "La frase habla de su «trato» con la clase, no del color de una pintura."
+            },
+            {
+              "id": "o4",
+              "text": "Acepción 3 («sensación de pérdida de calor»), aunque sea un sustantivo y no un adjetivo.",
+              "isCorrect": false,
+              "wrongHintBrief": "En «trato frío» la palabra funciona como adjetivo que describe carácter, no como sustantivo de temperatura."
+            }
+          ],
+          "positiveFeedback": "¡Búsqueda con criterio de nivel 4! Has descartado la acepción n.º 1 de temperatura y has dado con la acepción exacta de carácter: distante y poco afectuoso.",
+          "missionConnection": "Esta habilidad te permite entender matices psicológicos que otros lectores pasan por alto.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-2-1-a",
+              "stepTitle": "Paso 1 · Mira a qué sustantivo acompaña «frío»",
+              "question": "En «un trato frío con toda la clase», ¿hablamos del clima o de la forma de relacionarse con los demás?",
+              "clue": "Fíjate en la palabra «trato».",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "De la forma de relacionarse con los demás (el trato personal).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Por eso la acepción de temperatura del clima no sirve aquí."
+                },
+                {
+                  "id": "s2",
+                  "text": "De que la calefacción del aula estaba apagada.",
+                  "isRightDirection": false,
+                  "feedback": "No habla del aula, sino del «trato» de Nora hacia sus compañeros."
+                }
+              ]
+            },
+            {
+              "id": "soc48-2-1-b",
+              "stepTitle": "Paso 2 · Aplica la prueba de sustitución",
+              "question": "¿Cuál de las acepciones encaja al sustituirla en «Nora mostraba un trato ___ con toda la clase»?",
+              "clue": "Lee la acepción 2 dentro de la oración.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "La acepción 2: «distante y poco afectuoso en el trato».",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Encaja como un guante en el contexto literario."
+                },
+                {
+                  "id": "s4",
+                  "text": "La acepción 4: «de la gama del azul».",
+                  "isRightDirection": false,
+                  "feedback": "«Un trato de la gama del azul» no tiene sentido en esta oración."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-2-1",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo rápido · Elige la acepción",
+            "prompt": "En «Bruno tuvo una intervención brillante en el estreno», ¿qué acepción de «brillante» encaja?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "2. adj. Admirable o sobresaliente en su línea.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "1. adj. Que despide rayos de luz física.",
+                "isCorrect": false,
+                "wrongHintBrief": "No significa que Bruno emitiera luz como una bombilla, sino que actuó de forma sobresaliente."
+              },
+              {
+                "id": "r3",
+                "text": "3. m. Diamante tallado en facetas.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un sustantivo referido a una joya, no un adjetivo sobre su actuación."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Siempre leemos las acepciones con la lupa del contexto.",
+            "socraticMiniHint": "Sustituye la palabra por la definición en la frase original y comprueba si suena con sentido."
+          }
+        },
+        {
+          "id": "ch48-2-2",
+          "conceptTag": "buscar-forma-base-diccionario",
+          "conceptLabel": "Buscar palabras en el diccionario usando su forma base (lema)",
+          "type": "classification",
+          "typeLabel": "Truco del diccionario",
+          "criterionId": "6.1-dic",
+          "oaId": "OA2",
+          "saberBasico": "B · Búsqueda eficaz en diccionarios físicos y digitales (infinitivo, masculino singular)",
+          "prompt": "En el libro encuentras estas tres palabras que quieres buscar en un diccionario físico de papel: «desconfiadas», «vacilaba» y «resueltas». ¿Cómo debes buscarlas exactamente en el diccionario?",
+          "contextCard": {
+            "badge": "Sesión 2 · Manejo del diccionario",
+            "title": "Cómo aparecen las entradas",
+            "body": "El diccionario físico no tiene una entrada separada para cada plural, femenino o tiempo verbal: agrupa cada palabra bajo su forma base (lema).",
+            "highlight": "Adjetivos → masculino singular · Verbos → infinitivo (-ar, -er, -ir)."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«desconfiado», «vacilar» y «resuelto».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«desconfiadas», «vacilaba» y «resueltas» tal cual aparecen en la frase.",
+              "isCorrect": false,
+              "wrongHintBrief": "En un diccionario físico no aparecen entradas independientes para los plurales femeninos ni verbos conjugados."
+            },
+            {
+              "id": "o3",
+              "text": "«confiar», «vacío» y «soltar».",
+              "isCorrect": false,
+              "wrongHintBrief": "Esas son otras palabras con significados distintos a «desconfiado», «vacilar» y «resuelto»."
+            },
+            {
+              "id": "o4",
+              "text": "«desconfianzas», «vacilación» y «resolución».",
+              "isCorrect": false,
+              "wrongHintBrief": "Son sustantivos derivados; los adjetivos y verbos se buscan en su propio lema (desconfiado, vacilar, resuelto)."
+            }
+          ],
+          "positiveFeedback": "¡Manejo ágil y preciso! «Desconfiado» (masc. sing.), «vacilar» (infinitivo) y «resuelto» (masc. sing.) te llevan directo a la entrada exacta.",
+          "missionConnection": "Ahorrar tiempo buscando la forma base te da soltura tanto en diccionarios de papel como digitales.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-2-2-a",
+              "stepTitle": "Paso 1 · Forma base de un verbo",
+              "question": "¿Cuál es el infinitivo (forma base) del verbo «vacilaba»?",
+              "clue": "Acaba en -ar.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "«Vacilar» (dudar o titubear).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Los verbos siempre se buscan en infinitivo."
+                },
+                {
+                  "id": "s2",
+                  "text": "«Vacío».",
+                  "isRightDirection": false,
+                  "feedback": "«Vacío» es otra palabra; el verbo de «vacilaba» es «vacilar»."
+                }
+              ]
+            },
+            {
+              "id": "soc48-2-2-b",
+              "stepTitle": "Paso 2 · Forma base de un adjetivo",
+              "question": "¿Cómo aparecen los adjetivos «desconfiadas» y «resueltas» en el diccionario?",
+              "clue": "Pásalos a masculino singular.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "«Desconfiado» y «resuelto».",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Masculino singular para adjetivos y sustantivos variables."
+                },
+                {
+                  "id": "s4",
+                  "text": "Solo en femenino plural.",
+                  "isRightDirection": false,
+                  "feedback": "Los diccionarios listan primero el masculino singular («desconfiado, da»)."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-2-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · Lema exacto",
+            "prompt": "¿Cómo debes buscar «entusiasmadas» y «titubeó» en el diccionario?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«entusiasmado» y «titubear»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«entusiasmaron» y «titubeando»",
+                "isCorrect": false,
+                "wrongHintBrief": "Son formas verbales conjugadas o gerundio, no los lemas del diccionario."
+              },
+              {
+                "id": "r3",
+                "text": "«entusiasmadas» y «titubeó»",
+                "isCorrect": false,
+                "wrongHintBrief": "Recuerda pasar a masculino singular e infinitivo."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Ya te mueves por el diccionario como un explorador experto.",
+            "socraticMiniHint": "Verbo → infinitivo (-ar/-er/-ir); adjetivo → masculino singular."
+          }
+        },
+        {
+          "id": "ch48-2-3",
+          "conceptTag": "enriquecer-perfil-con-diccionario",
+          "conceptLabel": "Usar el diccionario para comprender un rasgo nuevo del personaje",
+          "type": "source-reading",
+          "typeLabel": "Comprensión léxica",
+          "criterionId": "6.1-dic",
+          "oaId": "OA2",
+          "saberBasico": "B · Uso del diccionario para comprender vocabulario literario de caracterización",
+          "prompt": "En el último capítulo el narrador dice: «Tras la tormenta, Leo actuó con una actitud resuelta y serena». Has buscado «resuelto» en el diccionario digital («decidido, valeroso, audaz»). ¿Qué nos indica exactamente sobre el cambio de Leo?",
+          "contextCard": {
+            "badge": "Diccionario digital · Sesión 2",
+            "title": "Del diccionario a la comprensión del personaje",
+            "body": "Frase del libro: «Tras la tormenta, Leo actuó con una actitud resuelta y serena».\nDiccionario: «resuelto, ta: decidido, audaz, que obra con determinación».",
+            "highlight": "El diccionario no sirve solo para copiar definiciones: sirve para entender mejor al personaje."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Que Leo dejó atrás sus dudas y ahora actúa con decisión, firmeza y calma.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Que Leo hizo un problema de matemáticas muy rápido.",
+              "isCorrect": false,
+              "wrongHintBrief": "Confunde la acepción de «resolver un problema» con el rasgo de carácter («decidido, determinado»)."
+            },
+            {
+              "id": "o3",
+              "text": "Que Leo siguió teniendo el mismo miedo que al principio.",
+              "isCorrect": false,
+              "wrongHintBrief": "Al contrario: «resuelto» indica que superó la parálisis del miedo y actúa con determinación."
+            },
+            {
+              "id": "o4",
+              "text": "Que Leo se volvió nervioso y desordenado.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Serena» significa justo lo contrario: en calma y sin nervios."
+            }
+          ],
+          "positiveFeedback": "¡Excelente transferencia! Usar el diccionario te ha revelado el grado exacto de transformación de Leo: decisión serena.",
+          "missionConnection": "Esta precisión léxica brillará en tu Perfil Evolutivo y en tu Mural de la Galería.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-2-3-a",
+              "stepTitle": "Paso 1 · Lee la definición elegida",
+              "question": "Según el diccionario, si alguien tiene una actitud «resuelta», ¿duda paralizado o actúa con decisión?",
+              "clue": "Mira los sinónimos de la definición: «decidido», «con determinación».",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Actúa con decisión y firmeza.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y sumado a «serena», lo hace manteniendo la calma."
+                },
+                {
+                  "id": "s2",
+                  "text": "Se queda paralizado sin saber qué hacer.",
+                  "isRightDirection": false,
+                  "feedback": "Eso era al principio; «resuelto» significa justo lo contrario."
+                }
+              ]
+            },
+            {
+              "id": "soc48-2-3-b",
+              "stepTitle": "Paso 2 · Conéctalo con la evolución",
+              "question": "¿Por qué no sirve aquí la idea de «resolver una cuenta de matemáticas»?",
+              "clue": "Observa que «resuelta» califica al sustantivo «actitud».",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque describe una «actitud» personal (carácter decidido), no un ejercicio matemático.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Contexto + diccionario = comprensión profunda."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque los faros no tienen cuentas.",
+                  "isRightDirection": false,
+                  "feedback": "El motivo lingüístico es el contexto: «actitud resuelta» habla del carácter."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-2-3",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo rápido · Aplicar el diccionario",
+            "prompt": "Buscas «huraño» en el diccionario y lees: «Que huye y se esconde de las gentes; poco tratable». ¿Qué escena encaja con un personaje huraño?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Cierra la persiana y evita saludar cuando pasan los vecinos por su calle.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Organiza una fiesta invitando a todo el barrio con abrazos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso sería sociable y acogedor, lo opuesto a huraño."
+              },
+              {
+                "id": "r3",
+                "text": "Lleva una bufanda roja muy larga.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un rasgo físico que no refleja ser huraño."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Sabes conectar la definición del diccionario con las acciones del texto.",
+            "socraticMiniHint": "Traduce la definición a un gesto o acción concreta del personaje."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st48-3",
+      "order": 3,
+      "title": "El detective literario y la escalera de la evolución",
+      "subtitle": "Inferir el carácter por las acciones y trazar la escalera: antes → suceso detonante → después",
+      "phase": "Fases 2 y 3 · Explorar y Explicar",
+      "sessionsRef": "Sesiones 3-4",
+      "icon": "Compass",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "8.1-evo",
+        "8.1-ras"
+      ],
+      "oaIds": [
+        "OA3",
+        "OA1"
+      ],
+      "saberBasicoSummary": "La acción como evidencia real de la personalidad y el organizador «antes → suceso → después» marcando el acontecimiento que provoca el cambio.",
+      "introStory": "¡Saca la lupa de detective literario! En las sesiones 3 y 4 aprendemos dos secretos de lectura profunda: primero, nunca te fíes solo de lo que alguien presume de sí mismo, mira sus ACTOS; segundo, un personaje no cambia por magia —siempre hay un suceso en la trama que hace subir la escalera de la evolución.",
+      "helperPoster": {
+        "title": "Detective Literario y Escalera de la Evolución (Sesiones 3-4)",
+        "subtitle": "Acciones como pruebas y tres peldaños del cambio",
+        "items": [
+          {
+            "label": "Pista de detective (S3)",
+            "detail": "La personalidad se demuestra con lo que el personaje HACE y DECIDE, no solo con lo que dice de sí mismo."
+          },
+          {
+            "label": "Peldaño 1 · ANTES",
+            "detail": "Cómo era y actuaba el personaje al inicio de la historia (con evidencias del texto)."
+          },
+          {
+            "label": "Peldaño 2 · SUCESO",
+            "detail": "El acontecimiento clave de la trama que sacude al personaje y provoca su cambio (el PORQUÉ)."
+          },
+          {
+            "label": "Peldaño 3 · DESPUÉS",
+            "detail": "Cómo piensa, siente y actúa al final demostrando su transformación."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa del rincón lector · Qué nos hace cambiar",
+        "prompt": "¿Por qué en las historias (y en la vida) casi siempre hace falta un suceso o reto para que un personaje cambie de verdad?"
+      },
+      "challenges": [
+        {
+          "id": "ch48-3-1",
+          "conceptTag": "accion-como-indicio-caracter",
+          "conceptLabel": "Inferir el verdadero carácter a partir de las acciones (y no de lo que presume)",
+          "type": "case-analysis",
+          "typeLabel": "El detective literario",
+          "criterionId": "8.1-ras",
+          "oaId": "OA1",
+          "saberBasico": "C · Inferir rasgos psicológicos a partir de las acciones del personaje",
+          "prompt": "En el club de teatro, Bruno dice ante todos: «¡A mí me da igual ser el protagonista, lo importante es el equipo!». Pero en los ensayos corta a sus compañeros cuando hablan, borra sus frases y se coloca siempre en el centro del foco. ¿Qué demuestra la lupa del detective literario?",
+          "contextCard": {
+            "badge": "Sesión 3 · Ficha 3",
+            "title": "Riesgo: fiarse solo de lo que el personaje dice de sí mismo",
+            "body": "LO QUE DICE: «Lo importante es el equipo».\nLO QUE HACE: interrumpe a los demás, borra sus líneas y acapara el foco.",
+            "highlight": "Cuando palabras y hechos chocan, las ACCIONES revelan la verdadera personalidad."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Que Bruno es muy generoso y compañero porque él mismo dijo que lo importante es el equipo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Fijarse solo en lo que dice sin contrastarlo con sus actos es justo el error que evita el detective literario."
+            },
+            {
+              "id": "o2",
+              "text": "Que, pese a sus palabras, sus acciones demuestran que en ese momento es egocéntrico, impaciente y busca acaparar el protagonismo.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Que Bruno es muy alto y tiene voz grave.",
+              "isCorrect": false,
+              "wrongHintBrief": "Son rasgos físicos que no aparecen en el fragmento ni responden a su carácter."
+            },
+            {
+              "id": "o4",
+              "text": "Que no podemos saber nada sobre Bruno hasta que el narrador ponga un adjetivo.",
+              "isCorrect": false,
+              "wrongHintBrief": "El lector detective deduce los rasgos directamente de las acciones concretas."
+            }
+          ],
+          "positiveFeedback": "¡Pista cazada! Has mirado los actos concretos de Bruno —cortar frases y acaparar el foco— en lugar de quedarte en su discurso.",
+          "missionConnection": "Justificar cada rasgo con una acción del texto te lleva directo al nivel 4 de comprensión del personaje.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-3-1-a",
+              "stepTitle": "Paso 1 · Contrasta palabras y hechos",
+              "question": "¿Coincide lo que Bruno dice («importa el equipo») con lo que hace (borrar frases ajenas y acaparar el foco)?",
+              "clue": "Compara su discurso con sus tres acciones en el ensayo.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No coinciden: sus acciones contradicen por completo lo que presume.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En literatura, los hechos pesan mucho más que las palabras bonitas."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí coinciden totalmente.",
+                  "isRightDirection": false,
+                  "feedback": "Borrar frases de compañeros y acaparar el foco no cuida al equipo."
+                }
+              ]
+            },
+            {
+              "id": "soc48-3-1-b",
+              "stepTitle": "Paso 2 · Pon nombre preciso a ese rasgo",
+              "question": "¿Qué rasgos psicológicos deducimos de sus acciones en el ensayo?",
+              "clue": "Piensa en alguien que solo quiere brillar él y no deja hablar a los demás.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Egocéntrico, arrogante o impaciente por acaparar el protagonismo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Rasgo psicológico demostrado con evidencias textuales."
+                },
+                {
+                  "id": "s4",
+                  "text": "Generoso y humilde.",
+                  "isRightDirection": false,
+                  "feedback": "Esos rasgos serían los opuestos a sus acciones actuales."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-3-1",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo rápido · Acción → rasgo",
+            "prompt": "Cada vez que un compañero tropieza en el pasillo, Marina deja su mochila en el suelo, le ayuda a recoger los cuadernos y espera a que se recupere. ¿Qué rasgo deduces de sus acciones?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Atenta, empática y servicial.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Presumida.",
+                "isCorrect": false,
+                "wrongHintBrief": "No busca aplausos, sino ayudar de inmediato a quien tropieza."
+              },
+              {
+                "id": "r3",
+                "text": "Despistada.",
+                "isCorrect": false,
+                "wrongHintBrief": "Al contrario: está muy pendiente de lo que les ocurre a los demás."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Sus tres actos prueban su empatía y actitud servicial.",
+            "socraticMiniHint": "Pregunta: ¿cómo llamamos a una persona que hace exactamente esos gestos?"
+          }
+        },
+        {
+          "id": "ch48-3-2",
+          "conceptTag": "escalera-evolucion-suceso-detonante",
+          "conceptLabel": "Identificar el suceso detonante en la escalera de la evolución",
+          "type": "case-analysis",
+          "typeLabel": "Escalera de la evolución",
+          "criterionId": "8.1-evo",
+          "oaId": "OA3",
+          "saberBasico": "C · Relación causal en la escalera de la evolución (antes → suceso detonante → después)",
+          "prompt": "Un compañero rellena así su organizador de Leo: «ANTES: tenía miedo a las alturas. DESPUÉS: subía contento al faro». ¿Qué peldaño IMPRESCINDIBLE le falta según la Sesión 4?",
+          "contextCard": {
+            "badge": "Sesión 4 · Ficha 4 (Organizador «antes y después»)",
+            "title": "Riesgo: describir dos estados sin el porqué",
+            "body": "En una historia, los personajes no cambian de golpe sin motivo: la trama incluye un suceso clave que los empuja a transformarse.",
+            "highlight": "Comprueba los 3 peldaños: 1) Antes → 2) Suceso que provoca el cambio → 3) Después."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Le falta el peldaño central: el SUCESO DETONANTE (por ejemplo, que se apagara el faro en la tormenta y tuviera que subir para guiar al barco) que explica POR QUÉ cambió Leo.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Le falta escribir cuántas páginas tiene el libro.",
+              "isCorrect": false,
+              "wrongHintBrief": "El número de páginas no explica por qué evolucionó el personaje."
+            },
+            {
+              "id": "o3",
+              "text": "No le falta nada: con decir cómo era antes y después ya sobra.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin explicar el suceso que provoca el cambio, la evolución parece mágica e incompleta."
+            },
+            {
+              "id": "o4",
+              "text": "Le falta cambiar el nombre del protagonista.",
+              "isCorrect": false,
+              "wrongHintBrief": "El nombre no cambia: lo que falta es el acontecimiento de la trama que causa su transformación."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! El suceso detonante es el puente que une el «antes» y el «después» y demuestra que has comprendido la relación entre trama y personaje.",
+          "missionConnection": "Asegurar los tres peldaños en tu organizador garantiza al menos el nivel 3 en «Perfil evolutivo».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-3-2-a",
+              "stepTitle": "Paso 1 · Pregunta «¿por qué cambió?»",
+              "question": "Si solo lees «Antes tenía miedo. Después subía contento», ¿entiendes qué ocurrió en el libro para que superara ese miedo?",
+              "clue": "Falta el puente entre los dos momentos.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No: falta contar el acontecimiento clave (suceso detonante) que provocó ese cambio.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ese es el peldaño central de la Escalera de la Evolución."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, se sobreentiende que cambió porque sí.",
+                  "isRightDirection": false,
+                  "feedback": "En un análisis literario riguroso siempre explicamos el suceso de la trama que causa el cambio."
+                }
+              ]
+            },
+            {
+              "id": "soc48-3-2-b",
+              "stepTitle": "Paso 2 · Completa los tres peldaños",
+              "question": "¿Cuál es la fórmula completa de la Escalera de la Evolución?",
+              "clue": "Son tres pasos unidos por flechas.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "ANTES (estado inicial) → SUCESO (evento de la trama) → DESPUÉS (personaje transformado).",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Esa estructura sostendrá todo tu mural multimodal."
+                },
+                {
+                  "id": "s4",
+                  "text": "Solo título y portada.",
+                  "isRightDirection": false,
+                  "feedback": "Necesitamos Antes → Suceso → Después con evidencias del libro."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-3-2",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo rápido · Localiza el suceso",
+            "prompt": "Nora empieza desconfiada y cierra su verja; al final comparte semillas y risas con sus vecinas. ¿Cuál de estos hechos funciona como SUCESO DETONANTE?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Una granizada amenaza el huerto y dos vecinas acuden a ayudarla a cubrir los brotes, rompiendo su desconfianza.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Nora se compra unos calcetines nuevos.",
+                "isCorrect": false,
+                "wrongHintBrief": "No tiene relación causal con pasar de desconfiada a acogedora."
+              },
+              {
+                "id": "r3",
+                "text": "El libro tiene doce capítulos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso es un dato editorial, no un acontecimiento de la trama."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! La granizada y la ayuda mutua explican a la perfección por qué Nora cambia.",
+            "socraticMiniHint": "Busca el acontecimiento que sacude al personaje y le hace mirar las cosas de otro modo."
+          }
+        },
+        {
+          "id": "ch48-3-3",
+          "conceptTag": "evidencia-textual-evolucion",
+          "conceptLabel": "Elegir evidencias textuales que prueben el cambio real del personaje",
+          "type": "decision",
+          "typeLabel": "Pruebas del texto",
+          "criterionId": "8.1-evo",
+          "oaId": "OA3",
+          "saberBasico": "C · Justificación de la evolución con evidencias concretas del texto (nivel 4)",
+          "prompt": "Quieres demostrar en tu perfil que Bruno pasó de ser arrogante a ser humilde y empático tras quedarse afónico en el ensayo. ¿Qué par de evidencias del libro prueban mejor esa evolución?",
+          "contextCard": {
+            "badge": "Nivel 4 · Justificar con evidencias",
+            "title": "De afirmar a demostrar",
+            "body": "La rúbrica del nivel Avanzado pide «justificar el carácter y la evolución con evidencias del texto».",
+            "highlight": "Compara una escena concreta del principio con una escena concreta del final."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Evidencia inicial: en el cap. 2 interrumpe a Marta y acapara el foco. · Evidencia final: en el cap. 9 cede su aplauso final a todo el elenco y felicita a Marta por su papel.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Evidencia inicial: creo que me caía regular. · Evidencia final: ahora me cae bien.",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una opinión personal sin ninguna acción ni escena del libro como prueba."
+            },
+            {
+              "id": "o3",
+              "text": "Evidencia inicial: llevaba camisa blanca. · Evidencia final: llevaba camisa verde.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cambiar de camisa es un cambio físico de vestuario, no evolución psicológica."
+            },
+            {
+              "id": "o4",
+              "text": "No hace falta citar ninguna escena porque ya lo digo yo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin pruebas del texto el análisis queda superficial."
+            }
+          ],
+          "positiveFeedback": "¡Análisis de nivel 4! Contrastar dos escenas paralelas (interrumpir a Marta vs. cederle el aplauso) demuestra la evolución de forma irrefutable.",
+          "missionConnection": "Usar este espejo de dos escenas (antes y después) hará que tu mural de la Sesión 8 emocione en la Tertulia.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-3-3-a",
+              "stepTitle": "Paso 1 · ¿Opinión o evidencia?",
+              "question": "¿Demuestra mejor un cambio decir «me cae mejor» o señalar una acción concreta del capítulo 9?",
+              "clue": "Una evidencia textual puede comprobarla cualquiera abriendo el libro.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Señalar acciones concretas del libro (cap. 2 vs. cap. 9) como prueba comprobable.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Las escenas concretas convencen a cualquier lector."
+                },
+                {
+                  "id": "s2",
+                  "text": "Decir simplemente «ahora me cae bien».",
+                  "isRightDirection": false,
+                  "feedback": "Eso es una impresión personal, no una evidencia del texto."
+                }
+              ]
+            },
+            {
+              "id": "soc48-3-3-b",
+              "stepTitle": "Paso 2 · Cambio psicológico frente a cambio de ropa",
+              "question": "¿Cambiarse de camisa demuestra que Bruno es más humilde o lo demuestra ceder el aplauso al equipo?",
+              "clue": "Busca el gesto que refleja su nueva forma de tratar a los demás.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Ceder el aplauso final y felicitar a Marta demuestra su humildad y empatía.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Ya sabes justificar la evolución como un auténtico crítico literario."
+                },
+                {
+                  "id": "s4",
+                  "text": "Cambiar de camisa blanca a verde.",
+                  "isRightDirection": false,
+                  "feedback": "El color de la camisa es solo un detalle físico exterior."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-3-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Mejor evidencia",
+            "prompt": "¿Cuál de estas pruebas demuestra mejor que Leo superó su miedo a las alturas?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Al inicio se aferraba temblando al primer peldaño; al final sube solo hasta la cúpula del faro para encender la lente y luego acompaña a otros aprendices.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Leo creció dos centímetros durante el verano.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un rasgo físico, no una evidencia de superar el miedo."
+              },
+              {
+                "id": "r3",
+                "text": "Me gustó mucho el final del libro.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una valoración personal sin citar ninguna acción de Leo."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Dos escenas concretas frente a frente hacen visible la transformación.",
+            "socraticMiniHint": "Elige siempre una escena del inicio y una escena del final donde se vea el cambio en sus actos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st48-4",
+      "order": 4,
+      "title": "Laboratorio de adjetivos («Temperatura emocional»)",
+      "subtitle": "Sustituir palabras pobres por adjetivos precisos que captan el grado exacto de cada emoción",
+      "phase": "Fase 3 · Explicar",
+      "sessionsRef": "Sesión 5",
+      "icon": "SlidersHorizontal",
+      "accentColor": "rose",
+      "criterionIds": [
+        "9.1-adj"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "Gradación de sinónimos y adjetivos de caracterización según la «temperatura emocional» (suave, medio, intenso) frente a adjetivos pobres.",
+      "introStory": "¡Entramos al Laboratorio de Adjetivos! En la Sesión 5 sacamos el termómetro emocional: no es lo mismo estar un poco «molesto» que «furioso», ni sentirse «inquieto» que «aterrado». Un buen escritor no coge cualquier sinónimo al azar: elige el adjetivo que marca la temperatura exacta.",
+      "helperPoster": {
+        "title": "Termómetro de Adjetivos · «Temperatura Emocional» (Sesión 5)",
+        "subtitle": "Afina el grado exacto en lugar de repetir «triste», «enfadado» o «contento»",
+        "items": [
+          {
+            "label": "Miedo (de menos a más)",
+            "detail": "Inquieto / receloso → temeroso / asustado → aterrado / paralizado."
+          },
+          {
+            "label": "Enfado (de menos a más)",
+            "detail": "Molesto / contrariado → irritado / enojado → furioso / indignado."
+          },
+          {
+            "label": "Alegría (de menos a más)",
+            "detail": "Satisfecho / tranquilo → ilusionado / entusiasmado → eufórico / radiante."
+          },
+          {
+            "label": "Tristeza (de menos a más)",
+            "detail": "Melancólico / apagado → apenado / cabizbajo → desolado / abatido."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa del rincón lector · Matizar emociones",
+        "prompt": "¿Por qué no es igual decir que tu personaje estaba «molesto» que decir que estaba «furioso»?"
+      },
+      "challenges": [
+        {
+          "id": "ch48-4-1",
+          "conceptTag": "gradacion-temperatura-emocional",
+          "conceptLabel": "Elegir el adjetivo que capta la temperatura emocional exacta de la escena",
+          "type": "editing-lab",
+          "typeLabel": "Termómetro emocional",
+          "criterionId": "9.1-adj",
+          "oaId": "OA4",
+          "saberBasico": "D · Adjetivación precisa graduando la intensidad emocional según la escena",
+          "prompt": "Lee la escena: «Al ver que su hermana había cogido su lápiz sin permiso un segundo, Nora frunció un poco el ceño y le pidió que se lo devolviera». Un compañero cambia «enfadada» por «furiosa y rabiosa». ¿Por qué falla esa elección y qué adjetivo da la temperatura exacta?",
+          "contextCard": {
+            "badge": "Sesión 5 · Ficha 5 (Riesgo: sinónimo que no matiza)",
+            "title": "Ajustar el termómetro",
+            "body": "Gesto del personaje: frunce un poco el ceño y pide su lápiz de vuelta (enfado leve, sin gritos ni explosión).",
+            "highlight": "El mejor sinónimo no es el más exagerado, sino el que coincide con la intensidad real de la escena."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Furiosa y rabiosa» es exagerado para un gesto leve; el adjetivo preciso para esa temperatura suave es «molesta» o «contrariada».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«Furiosa» siempre es mejor porque suena más fuerte aunque no encaje con la escena.",
+              "isCorrect": false,
+              "wrongHintBrief": "Exagerar la emoción distorsiona al personaje; el diccionario de sinónimos sirve para matizar con precisión."
+            },
+            {
+              "id": "o3",
+              "text": "Lo mejor es poner «eufórica» para variar de palabra.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Eufórica» expresa alegría extrema, la emoción contraria."
+            },
+            {
+              "id": "o4",
+              "text": "Es mejor dejar «mal» porque todos los adjetivos significan lo mismo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cada adjetivo aporta un matiz distinto de intensidad."
+            }
+          ],
+          "positiveFeedback": "¡Termómetro calibrado al milímetro! «Molesta» o «contrariada» captan exactamente ese ceño fruncido leve sin exagerar la escena.",
+          "missionConnection": "Esta precisión te permite pasar de un sinónimo suelto al nivel 4 de «Adjetivación y conectores».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-4-1-a",
+              "stepTitle": "Paso 1 · Mide la intensidad en la escena",
+              "question": "Fruncir un poco el ceño y pedir el lápiz, ¿es un enfado suave (nivel 1) o una explosión tremenda (nivel 3)?",
+              "clue": "Observa que Nora no grita ni rompe nada.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Un enfado suave (nivel 1).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahora solo falta elegir el adjetivo de temperatura suave."
+                },
+                {
+                  "id": "s2",
+                  "text": "Una rabia explosiva de nivel máximo.",
+                  "isRightDirection": false,
+                  "feedback": "Relee la escena: solo frunce un poco el ceño."
+                }
+              ]
+            },
+            {
+              "id": "soc48-4-1-b",
+              "stepTitle": "Paso 2 · Elige el adjetivo exacto del termómetro",
+              "question": "En la escala del enfado (molesta → irritada → furiosa), ¿qué palabra encaja con un enfado suave?",
+              "clue": "El primer escalón del termómetro.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "«Molesta» (o «contrariada»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Ni se queda corta ni exagera."
+                },
+                {
+                  "id": "s4",
+                  "text": "«Furiosa».",
+                  "isRightDirection": false,
+                  "feedback": "«Furiosa» es el grado máximo; aquí sobra temperatura."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-4-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Escala del miedo",
+            "prompt": "Ordena estos tres adjetivos de miedo de menor a mayor «temperatura emocional»:",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Inquieto (suave) → temeroso (medio) → aterrado (intenso).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Aterrado → inquieto → temeroso.",
+                "isCorrect": false,
+                "wrongHintBrief": "«Aterrado» es el grado más intenso, no el más suave."
+              },
+              {
+                "id": "r3",
+                "text": "Temeroso → aterrado → inquieto.",
+                "isCorrect": false,
+                "wrongHintBrief": "«Inquieto» es una preocupación suave, así que va al principio."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Inquieto → temeroso → aterrado marca perfectamente los tres grados.",
+            "socraticMiniHint": "Imagina el termómetro subiendo: un cosquilleo de duda (inquieto) → miedo claro (temeroso) → pánico total (aterrado)."
+          }
+        },
+        {
+          "id": "ch48-4-2",
+          "conceptTag": "sustituir-adjetivos-pobres",
+          "conceptLabel": "Sustituir adjetivos pobres («triste», «contento») por adjetivos precisos",
+          "type": "editing-lab",
+          "typeLabel": "Cirugía de adjetivos",
+          "criterionId": "9.1-adj",
+          "oaId": "OA4",
+          "saberBasico": "D · Sustitución de adjetivos genéricos por adjetivos precisos con diccionario de sinónimos",
+          "prompt": "Lee este borrador del perfil de Leo: «Al principio Leo estaba muy triste y con miedo en el faro, pero al rescatar el barco se sintió muy contento». ¿Qué versión sustituye los adjetivos pobres captando con exactitud la evolución emocional?",
+          "contextCard": {
+            "badge": "Laboratorio de adjetivos · Sesión 5",
+            "title": "Borrador con palabras pobres",
+            "body": "Palabras pobres a mejorar: «muy triste y con miedo» → «muy contento».",
+            "highlight": "Evita repetir «muy + palabra pobre» y elige adjetivos expresivos que retraten el viaje interior."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Al principio Leo se sentía abatido y temeroso en el faro; sin embargo, tras guiar al barco a salvo, se mostró orgulloso y radiante.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«Al principio Leo estaba supertriste y superasustado, y al final estaba supercontento.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Añadir «super-» delante de palabras pobres no aporta precisión léxica."
+            },
+            {
+              "id": "o3",
+              "text": "«Al principio Leo estaba guay y luego estuvo regular.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Guay» y «regular» son coloquiales, vagos y contradicen la historia."
+            },
+            {
+              "id": "o4",
+              "text": "«Al principio Leo estaba alto y rubio, y luego estaba bajo y moreno.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Cambia rasgos emocionales por rasgos físicos inventados."
+            }
+          ],
+          "positiveFeedback": "¡Qué salto de calidad! «Abatido y temeroso» frente a «orgulloso y radiante» pintan al instante la temperatura emocional del cambio.",
+          "missionConnection": "Fíjate además en cómo «al principio» y «sin embargo» ya preparan la redacción cohesiva de la Sesión 7.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-4-2-a",
+              "stepTitle": "Paso 1 · Reemplaza «muy triste y con miedo»",
+              "question": "¿Qué pareja sustituye «muy triste y con miedo» con mayor precisión literaria?",
+              "clue": "Evita el prefijo coloquial «super-».",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "«Abatido y temeroso».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Dos adjetivos precisos valen mucho más que «supertriste»."
+                },
+                {
+                  "id": "s2",
+                  "text": "«Supertriste y superasustado».",
+                  "isRightDirection": false,
+                  "feedback": "Usar «super-» mantiene exactamente los mismos adjetivos pobres."
+                }
+              ]
+            },
+            {
+              "id": "soc48-4-2-b",
+              "stepTitle": "Paso 2 · Reemplaza «muy contento» tras el rescate",
+              "question": "Después de vencer su miedo y salvar un barco, ¿qué adjetivos reflejan mejor esa alegría honda?",
+              "clue": "Es una alegría intensa llena de satisfacción por el logro.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "«Orgulloso y radiante».",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Captan exactamente el brillo de haber crecido."
+                },
+                {
+                  "id": "s4",
+                  "text": "«Regular».",
+                  "isRightDirection": false,
+                  "feedback": "«Regular» apaga por completo el triunfo emocional de Leo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-4-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Cambiar «muy bueno»",
+            "prompt": "Sustituye «muy bueno» en «Nora descubrió que sus vecinas eran muy buenas porque salieron bajo la granizada a ayudarla»:",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«solidarias y generosas»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«superbuenas»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue usando el adjetivo pobre «bueno»."
+              },
+              {
+                "id": "r3",
+                "text": "«furiosas»",
+                "isCorrect": false,
+                "wrongHintBrief": "No corresponde con un gesto de ayuda."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Solidarias y generosas» describen con exactitud ese acto de ayuda.",
+            "socraticMiniHint": "Pregúntate: ¿qué clase concreta de «bueno» muestran con esa acción?"
+          }
+        },
+        {
+          "id": "ch48-4-3",
+          "conceptTag": "concordancia-adjetivos-caracter",
+          "conceptLabel": "Concordar género y número de los adjetivos precisos",
+          "type": "editing-lab",
+          "typeLabel": "Ajuste gramatical",
+          "criterionId": "9.1-adj",
+          "oaId": "OA4",
+          "saberBasico": "D · Concordancia correcta de género y número en adjetivos de caracterización",
+          "prompt": "Al enriquecer el perfil de Nora y sus dos vecinas con adjetivos del diccionario, ¿qué oración mantiene una concordancia PERFECTA de género y número?",
+          "contextCard": {
+            "badge": "Laboratorio de adjetivos · Precisión",
+            "title": "Del diccionario a la frase",
+            "body": "En el diccionario los adjetivos aparecen en masculino singular («acogedor», «tenaz», «colaborativo»), pero al pasarlos a tu texto debes concordarlos con el sustantivo.",
+            "highlight": "Recuerda: algunos adjetivos cambian en femenino («acogedora»), otros tienen una sola forma («tenaz / tenaces»)."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Nora se volvió más acogedor y sus vecinas resultaron muy colaborativo y tenaz.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Se copiaron los adjetivos en masculino singular tal cual salieron del diccionario sin concordarlos."
+            },
+            {
+              "id": "o2",
+              "text": "«Nora se volvió más acogedora y sus vecinas resultaron muy colaborativas y tenaces.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "«Nora se volvió más acogedoras y sus vecinas resultaron muy colaborativa y tenaza.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Nora es singular («acogedora»), vecinas es plural («colaborativas») y «tenaz» hace el plural «tenaces» (no «tenaza»)."
+            },
+            {
+              "id": "o4",
+              "text": "«Nora se volvió acogedores y sus vecinas tenaz.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No concuerdan ni el género ni el número."
+            }
+          ],
+          "positiveFeedback": "¡Concordancia impecable! «Acogedora» (fem. sing.), «colaborativas» (fem. pl.) y «tenaces» (plural en -ces de los acabados en -z).",
+          "missionConnection": "Adaptar bien los adjetivos sacados del diccionario hará que tu perfil escrito se lea con fluidez.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-4-3-a",
+              "stepTitle": "Paso 1 · Plural de «tenaz»",
+              "question": "¿Cuál es el plural correcto del adjetivo «tenaz» (como «feliz» o «capaz»)?",
+              "clue": "La -z final cambia a -ces en plural.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "«Tenaces» (tanto para masculino como para femenino plural).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Tenaz → tenaces, feliz → felices, capaz → capaces."
+                },
+                {
+                  "id": "s2",
+                  "text": "«Tenazas».",
+                  "isRightDirection": false,
+                  "feedback": "«Tenazas» es una herramienta, no el plural del adjetivo «tenaz»."
+                }
+              ]
+            },
+            {
+              "id": "soc48-4-3-b",
+              "stepTitle": "Paso 2 · Concordar con Nora (singular) y vecinas (plural)",
+              "question": "¿Cómo quedan «acogedor» para Nora y «colaborativo» para sus vecinas?",
+              "clue": "Nora = femenino singular; vecinas = femenino plural.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "«Acogedora» y «colaborativas».",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Ya sabes pasar cualquier adjetivo del diccionario a tu frase."
+                },
+                {
+                  "id": "s4",
+                  "text": "«Acogedor» y «colaborativo» sin cambiar.",
+                  "isRightDirection": false,
+                  "feedback": "Hay que adaptarlos siempre al género y número de quien describen."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-4-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Concordar el adjetivo",
+            "prompt": "Completa con concordancia correcta: «Las dos protagonistas se mostraron ___ y ___ ante el reto» (lemas: resuelto / perspicaz).",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«resueltas» y «perspicaces»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«resuelto» y «perspicaz»",
+                "isCorrect": false,
+                "wrongHintBrief": "Falta concordar en femenino plural («las dos protagonistas»)."
+              },
+              {
+                "id": "r3",
+                "text": "«resueltos» y «perspicazas»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Protagonistas» va en femenino («las») y el plural de «perspicaz» es «perspicaces»."
+              }
+            ],
+            "positiveFeedback": "¡Impecable! «Resueltas» y «perspicaces» suenan de maravilla.",
+            "socraticMiniHint": "Comprueba género + número y recuerda la regla -z → -ces."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st48-5",
+      "order": 5,
+      "title": "Mi personaje en el rincón y perfil evolutivo",
+      "subtitle": "Elegir un personaje que evolucione y redactar el perfil con conectores de cambio",
+      "phase": "Fase 4 · Elaborar",
+      "sessionsRef": "Sesiones 6-7",
+      "icon": "Feather",
+      "accentColor": "sky",
+      "criterionIds": [
+        "9.1-con",
+        "8.1-evo"
+      ],
+      "oaIds": [
+        "OA5",
+        "OA3"
+      ],
+      "saberBasicoSummary": "Elección de un personaje con evolución real (evitando personajes estáticos) y redacción cohesionada del perfil con conectores de cambio («al principio», «a raíz de», «sin embargo», «finalmente»).",
+      "introStory": "En el Rincón Lector (Sesión 6) eliges un libro y un personaje que cambie de verdad, y en la Sesión 7 redactas su Perfil Evolutivo. El secreto para que tu texto fluya como un río y no como piezas sueltas está en el Banco de Conectores de Cambio.",
+      "helperPoster": {
+        "title": "Banco de Conectores de Cambio (Sesiones 6-7)",
+        "subtitle": "Enlaza el antes, el suceso y el después con cohesión temporal",
+        "items": [
+          {
+            "label": "Para abrir el ANTES",
+            "detail": "«Al principio…», «En los primeros capítulos…», «Inicialmente…»."
+          },
+          {
+            "label": "Para marcar el SUCESO (giro)",
+            "detail": "«Sin embargo…», «Pero todo cambió cuando…», «A raíz de…», «A partir de aquel suceso…»."
+          },
+          {
+            "label": "Para mostrar el PROCESO",
+            "detail": "«Poco a poco…», «Desde entonces…», «Más adelante…»."
+          },
+          {
+            "label": "Para cerrar el DESPUÉS",
+            "detail": "«Finalmente…», «Al terminar la historia…», «En conclusión…»."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa del rincón lector · El hilo temporal",
+        "prompt": "¿Por qué los conectores «al principio», «sin embargo» y «finalmente» ayudan tanto a quien lee tu perfil?"
+      },
+      "challenges": [
+        {
+          "id": "ch48-5-1",
+          "conceptTag": "elegir-personaje-con-evolucion",
+          "conceptLabel": "Elegir un personaje con transformación real (evitar personajes estáticos)",
+          "type": "decision",
+          "typeLabel": "Elección en el rincón",
+          "criterionId": "8.1-evo",
+          "oaId": "OA3",
+          "saberBasico": "C · Selección de un personaje literario con arco evolutivo analizable",
+          "prompt": "En la Sesión 6 vas a la biblioteca de aula a elegir personaje para tu «Galería de Transformaciones». ¿Qué personaje evita el riesgo de la sesión («personaje sin evolución») y permite un gran análisis?",
+          "contextCard": {
+            "badge": "Sesión 6 · Ficha 6 (Riesgo: personaje sin evolución)",
+            "title": "Cuatro candidatos de la biblioteca",
+            "body": "Para construir el mural «Galería de Transformaciones» necesitas un personaje que cambie entre el principio y el final del libro.",
+            "highlight": "Pregúntate: ¿puedo llenar los tres peldaños (antes → suceso → después) con evidencias reales?"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Un figurante que solo aparece dos líneas en el capítulo 1 para dar la hora y nunca vuelve a salir.",
+              "isCorrect": false,
+              "wrongHintBrief": "No tiene desarrollo ni evolución a lo largo del libro."
+            },
+            {
+              "id": "o2",
+              "text": "Un personaje secundario que se comporta exactamente igual desde la página 1 hasta la última sin que nada le haga cambiar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Es un personaje estático (sin evolución): no podrías rellenar la escalera del cambio."
+            },
+            {
+              "id": "o3",
+              "text": "Un protagonista que empieza desconfiado y solitario, atraviesa un conflicto en equipo que lo pone a prueba y termina siendo colaborador y cercano.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o4",
+              "text": "Elegir un diccionario de recetas que no tiene personajes ni trama.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un libro de recetas no es una narración literaria con evolución de personajes."
+            }
+          ],
+          "positiveFeedback": "¡Elección ganadora! Un personaje con conflicto y transformación te ofrece evidencias riquísimas para tu perfil y tu mural.",
+          "missionConnection": "Acertar con el personaje en la Sesión 6 asegura que el resto del trabajo fluya con entusiasmo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-5-1-a",
+              "stepTitle": "Paso 1 · Comprueba si hay transformación",
+              "question": "Si un personaje actúa igual en la página 1 que en la última, ¿qué pasaría al intentar llenar tu organizador «antes y después»?",
+              "clue": "Las dos columnas dirían exactamente lo mismo.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No habría cambio ni transformación que analizar en la «Galería de Transformaciones».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Necesitamos un personaje que evolucione."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sería el mejor personaje para estudiar el cambio.",
+                  "isRightDirection": false,
+                  "feedback": "Sin cambio no hay evolución que documentar."
+                }
+              ]
+            },
+            {
+              "id": "soc48-5-1-b",
+              "stepTitle": "Paso 2 · Detecta los tres peldaños en el candidato ideal",
+              "question": "¿Cuál de las opciones muestra claramente un estado inicial, un reto y un cambio final?",
+              "clue": "Busca al protagonista que pasa de desconfiado a colaborador tras un reto en equipo.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "El protagonista que pasa de desconfiado y solitario a colaborador tras un conflicto en equipo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Ahí tienes Antes, Suceso y Después listos para analizar."
+                },
+                {
+                  "id": "s4",
+                  "text": "El figurante que solo da la hora en dos líneas.",
+                  "isRightDirection": false,
+                  "feedback": "Dos líneas no dan información suficiente sobre carácter ni evolución."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-5-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · ¿Evoluciona o no?",
+            "prompt": "¿Cuál de estos personajes SÍ presenta una evolución clara para tu mural?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Una niña impaciente que aprende a escuchar y esperar tras cuidar un jardín comunitario durante todo un curso.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Un repartidor que toca el timbre en la página 5 y desaparece.",
+                "isCorrect": false,
+                "wrongHintBrief": "Aparece solo un instante y no evoluciona."
+              },
+              {
+                "id": "r3",
+                "text": "Una estatua de piedra en la plaza que nunca cambia ni siente nada.",
+                "isCorrect": false,
+                "wrongHintBrief": "No tiene rasgos psicológicos ni transformación."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Pasar de impaciente a paciente gracias al cuidado del jardín es una evolución preciosa.",
+            "socraticMiniHint": "Verifica siempre: ¿empieza de una manera, vive algo clave y termina distinto?"
+          }
+        },
+        {
+          "id": "ch48-5-2",
+          "conceptTag": "conectores-de-cambio-cohesion",
+          "conceptLabel": "Encadenar el perfil evolutivo con conectores de cambio",
+          "type": "editing-lab",
+          "typeLabel": "Banco de conectores",
+          "criterionId": "9.1-con",
+          "oaId": "OA5",
+          "saberBasico": "D · Uso de conectores de cambio («al principio», «sin embargo», «a raíz de», «finalmente») para cohesionar el perfil",
+          "prompt": "Este borrador peca del riesgo de la Sesión 7 («perfil sin hilo temporal»): «Nora era desconfiada. Cayó granizo. Ayudó con sus vecinas. Nora era acogedora». ¿Qué versión encadena el cambio con conectores precisos?",
+          "contextCard": {
+            "badge": "Sesión 7 · Banco de conectores de cambio",
+            "title": "Borrador sin hilo temporal",
+            "body": "«Nora era desconfiada. Cayó granizo. Ayudó con sus vecinas. Nora era acogedora.»",
+            "highlight": "Coloca un conector en cada peldaño: inicio → giro/causa → proceso → cierre."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Al principio, Nora se mostraba desconfiada y cerraba la verja al pasar sus vecinos. Sin embargo, a raíz de la granizada que amenazó el huerto, colaboró codo con codo con dos vecinas. Poco a poco dejó atrás su recelo y, finalmente, se convirtió en una vecina acogedora que comparte semillas y conversación.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«Nora era desconfiada y cayó granizo y ayudó y Nora era acogedora y fin.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Repetir solo «y» no marca el contraste ni la secuencia temporal del cambio."
+            },
+            {
+              "id": "o3",
+              "text": "«Finalmente, Nora era desconfiada. Al principio, se volvió acogedora. Por eso nunca cayó granizo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Los conectores están colocados al revés y contradicen el orden real de la historia."
+            },
+            {
+              "id": "o4",
+              "text": "«Desconfiada. Granizo. Vecinas. Acogedora.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una lista telegráfica sin oraciones ni conectores."
+            }
+          ],
+          "positiveFeedback": "¡Cohesión temporal de nivel 4! «Al principio» → «Sin embargo, a raíz de» → «Poco a poco» → «finalmente» guían al lector paso a paso por la transformación.",
+          "missionConnection": "Esta fluidez temporal da vida a tu texto y cumple al 100 % el criterio 9.1.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-5-2-a",
+              "stepTitle": "Paso 1 · Coloca el conector del giro",
+              "question": "Al pasar de «era desconfiada» al momento de la granizada que lo cambia todo, ¿qué conector marca mejor el giro y la causa?",
+              "clue": "Un conector de contraste + uno que señale el suceso detonante.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "«Sin embargo, a raíz de la granizada…»",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! «Sin embargo» anuncia el cambio y «a raíz de» señala su causa."
+                },
+                {
+                  "id": "s2",
+                  "text": "«Y… y…»",
+                  "isRightDirection": false,
+                  "feedback": "«Y» solo suma ideas iguales; no destaca el punto de giro."
+                }
+              ]
+            },
+            {
+              "id": "soc48-5-2-b",
+              "stepTitle": "Paso 2 · Respeta el orden cronológico",
+              "question": "¿Cuál es el orden lógico de estos tres conectores en tu perfil?",
+              "clue": "Inicio → giro → cierre.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "«Al principio» → «Sin embargo» → «Finalmente».",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Ese es el esqueleto perfecto del perfil evolutivo."
+                },
+                {
+                  "id": "s4",
+                  "text": "«Finalmente» → «Al principio» → «Sin embargo».",
+                  "isRightDirection": false,
+                  "feedback": "Invertir los conectores desordena la evolución del personaje."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-5-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Elige el conector",
+            "prompt": "Completa el hueco del giro: «En los primeros capítulos Bruno interrumpía a todo el club; ___, al quedarse afónico descubrió el valor de escuchar».",
+            "options": [
+              {
+                "id": "r1",
+                "text": "sin embargo",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "además",
+                "isCorrect": false,
+                "wrongHintBrief": "«Además» suma algo similar, no introduce un cambio o giro."
+              },
+              {
+                "id": "r3",
+                "text": "al principio",
+                "isCorrect": false,
+                "wrongHintBrief": "Ya estamos en el momento del giro, no al principio."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Sin embargo» marca con precisión el giro hacia el cambio.",
+            "socraticMiniHint": "Para señalar un giro respecto al principio usa conectores de contraste («sin embargo», «pero»)."
+          }
+        },
+        {
+          "id": "ch48-5-3",
+          "conceptTag": "planificar-en-metas-cortas",
+          "conceptLabel": "Organizar el perfil evolutivo completo en tres párrafos claros",
+          "type": "case-analysis",
+          "typeLabel": "Plan de redacción",
+          "criterionId": "9.1-con",
+          "oaId": "OA5",
+          "saberBasico": "D · Organización del perfil escrito en bloques claros (físico + antes, suceso de giro, después + evidencias)",
+          "prompt": "Para redactar tu perfil evolutivo sin agobiarte ni olvidar nada, decides dividirlo en 3 párrafos cortos. ¿Qué plan reúne TODOS los elementos que exige la rúbrica?",
+          "contextCard": {
+            "badge": "Sesión 7 · Metas cortas visibles",
+            "title": "Arquitectura en 3 párrafos",
+            "body": "La guía recomienda trabajar en pasos cortos y claros para mantener el foco y asegurar que no falta ningún criterio de la rúbrica.",
+            "highlight": "Comprueba que aparezcan: rasgos físicos y psicológicos, evidencias del texto, suceso detonante, adjetivos precisos y conectores de cambio."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Párrafo 1 (Al principio): presentación con rasgos físicos + carácter inicial con adjetivos precisos y una acción prueba. · Párrafo 2 (Sin embargo / A raíz de): el suceso detonante que provoca el giro. · Párrafo 3 (Finalmente): carácter transformado con adjetivos matizados y escena final de prueba.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Copiar el resumen de la contraportada del libro sin hablar de cómo cambia el personaje.",
+              "isCorrect": false,
+              "wrongHintBrief": "Copiar la contraportada no analiza la evolución ni aporta evidencias propias."
+            },
+            {
+              "id": "o3",
+              "text": "Tres párrafos contando únicamente qué ropa lleva el personaje en cada capítulo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Se queda solo en lo físico y olvida la evolución psicológica."
+            },
+            {
+              "id": "o4",
+              "text": "Un párrafo con diez adjetivos sueltos sin comas ni conectores.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin estructura ni conectores ni evidencias no hay perfil evolutivo."
+            }
+          ],
+          "positiveFeedback": "¡Plan redondo! En tres párrafos claros cubres todos los criterios de la rúbrica sin perder el hilo.",
+          "missionConnection": "Este esquema de 3 párrafos encaja directamente en los 3 bloques visuales del mural «Galería de Transformaciones».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-5-3-a",
+              "stepTitle": "Paso 1 · Revisa el párrafo 1",
+              "question": "¿Qué conviene presentar en el primer párrafo («Al principio…»)?",
+              "clue": "Une aspecto físico breve + carácter inicial + una prueba del libro.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Quién es el personaje (rasgos físicos y psicológicos iniciales) con una acción del inicio como evidencia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Sitúa al lector y muestra el punto de partida."
+                },
+                {
+                  "id": "s2",
+                  "text": "Solo copiar la contraportada.",
+                  "isRightDirection": false,
+                  "feedback": "Queremos tu análisis propio, no una copia de la contraportada."
+                }
+              ]
+            },
+            {
+              "id": "soc48-5-3-b",
+              "stepTitle": "Paso 2 · Revisa los párrafos 2 y 3",
+              "question": "¿Qué completan el párrafo 2 («Sin embargo…») y el párrafo 3 («Finalmente…»)?",
+              "clue": "El motor del cambio y el resultado final demostrado con hechos.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "El suceso que provocó el giro (párrafo 2) y el nuevo carácter demostrado en el final (párrafo 3).",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Tres pasos claros y completos."
+                },
+                {
+                  "id": "s4",
+                  "text": "Solo la lista de ropa del personaje.",
+                  "isRightDirection": false,
+                  "feedback": "Lo esencial es la transformación interior y sus pruebas."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-5-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Revisión del perfil",
+            "prompt": "Antes de pasar tu perfil al mural de la Sesión 8, ¿qué tres cosas debes comprobar en tu texto?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Que están claros el antes, el suceso y el después; que usé adjetivos precisos y conectores de cambio; y que incluí acciones del libro como pruebas.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Que repetí «muy bueno» cinco veces.",
+                "isCorrect": false,
+                "wrongHintBrief": "Evitamos siempre las palabras pobres repetidas."
+              },
+              {
+                "id": "r3",
+                "text": "Que no puse ningún conector temporal.",
+                "isCorrect": false,
+                "wrongHintBrief": "Los conectores de cambio son indispensables para ordenar la evolución."
+              }
+            ],
+            "positiveFeedback": "¡Checklist superado! Tu perfil evolutivo está listo para cobrar forma visual.",
+            "socraticMiniHint": "Verifica las tres C: Cambio claro (antes-suceso-después), Conectores y Calificación precisa (adjetivos)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st48-6",
+      "order": 6,
+      "title": "Galería de Transformaciones, Tertulia y Espejo",
+      "subtitle": "Integrar imagen y texto en el mural, coevaluar con «Dos estrellas y un deseo» y mirarse en el espejo del cambio",
+      "phase": "Fases 4 y 5 · Elaborar y Evaluar",
+      "sessionsRef": "Sesiones 8-10",
+      "icon": "Image",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "4.2-mur"
+      ],
+      "oaIds": [
+        "OA6"
+      ],
+      "saberBasicoSummary": "Diseño multimodal coherente donde cada imagen ilustra una fase de la evolución, coevaluación concreta con «Dos estrellas y un deseo» y reflexión personal conectada con la SA9.",
+      "introStory": "¡Abrimos la «Galería de Transformaciones»! En las sesiones 8, 9 y 10 convertimos nuestro perfil en un mural donde imagen y texto se abrazan, celebramos la Tertulia de personajes vivos con «Dos estrellas y un deseo» y nos miramos en «El espejo del personaje» para reconocer nuestros propios cambios.",
+      "helperPoster": {
+        "title": "Galería de Transformaciones y «Dos Estrellas y un Deseo» (Sesiones 8-10)",
+        "subtitle": "Multimodalidad con sentido, respeto y espejo personal",
+        "items": [
+          {
+            "label": "Imágenes que cuentan (S8)",
+            "detail": "Cada dibujo, icono o foto libre debe ilustrar un momento concreto de la evolución (antes, suceso o después), no decorar sin relación."
+          },
+          {
+            "label": "Integración limpia",
+            "detail": "Titular legible, 3 bloques visuales ordenados con flechas, adjetivos destacados y código QR o ficha del libro."
+          },
+          {
+            "label": "Dos estrellas y un deseo (S9)",
+            "detail": "Coevaluación concreta y amable: 2 aciertos específicos que brillan + 1 deseo constructivo para mejorar."
+          },
+          {
+            "label": "El espejo del personaje (S10)",
+            "detail": "Conecta la transformación del personaje con un cambio real que hayas vivido tú y prepárate para la precisión breve de la SA9."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa del rincón lector · Tu propio espejo",
+        "prompt": "¿En qué te pareces a tu personaje? Recuerda algo que antes te costaba o te daba miedo y que, poco a poco, lograste superar."
+      },
+      "challenges": [
+        {
+          "id": "ch48-6-1",
+          "conceptTag": "integracion-imagen-texto-mural",
+          "conceptLabel": "Integrar imágenes que refuercen cada fase de la evolución en el mural",
+          "type": "decision",
+          "typeLabel": "Diseño multimodal",
+          "criterionId": "4.2-mur",
+          "oaId": "OA6",
+          "saberBasico": "C · Diseño de mural multimodal donde imagen y texto se refuerzan para contar la evolución",
+          "prompt": "En la Sesión 8 diseñas tu mural de Leo en Canva o cartulina. ¿Qué propuesta visual evita el riesgo de «imágenes que no aportan» y alcanza el nivel 4 de Mural multimodal?",
+          "contextCard": {
+            "badge": "Sesión 8 · Riesgo: imágenes que no aportan",
+            "title": "Coherencia imagen + texto",
+            "body": "Tu mural documenta el viaje de Leo: antes (temeroso al pie del faro) → suceso (apagón en la tormenta) → después (resuelto guiando desde la luz).",
+            "highlight": "En un mural multimodal, la imagen no rellena huecos: cuenta junto al texto cada peldaño del cambio."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Tres paneles conectados con flechas (Al principio / Sin embargo / Finalmente): cada uno con una ilustración libre o propia que refleja ese momento (sombra al pie del faro → rayo en la tormenta → faro iluminado) junto al texto breve, adjetivos destacados y QR.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Pegar ocho pegatinas de dinosaurios y cohetes espaciales que no salen en el libro porque quedan llamativas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Son imágenes incoherentes con el texto que distraen y no ilustran la evolución."
+            },
+            {
+              "id": "o3",
+              "text": "Poner el texto entero en letra diminuta sobre un fondo lleno de colores brillantes sin ninguna imagen ni separación.",
+              "isCorrect": false,
+              "wrongHintBrief": "Dificulta la lectura y no aprovecha la integración multimodal de imagen y texto."
+            },
+            {
+              "id": "o4",
+              "text": "Poner solo una foto de un faro sin escribir ni una palabra sobre cómo cambió Leo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una imagen sin perfil evolutivo deja el mural incompleto."
+            }
+          ],
+          "positiveFeedback": "¡Diseño multimodal de galería! Imagen, color, flechas y palabras precisas trabajan juntos para que la transformación se entienda de un vistazo.",
+          "missionConnection": "Esta integración visual-textual es exactamente la que elegirás en el paso 5 del Simulador Final.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-6-1-a",
+              "stepTitle": "Paso 1 · ¿Adornar o comunicar?",
+              "question": "¿Ayudan unos dinosaurios a entender la transformación de Leo en el faro?",
+              "clue": "Comprueba si tienen relación con la historia del libro.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No: confunden al lector porque no pertenecen a la historia ni muestran su evolución.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En un mural multimodal cada imagen tiene un propósito comunicativo."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, mientras haya muchos dibujos da igual qué muestren.",
+                  "isRightDirection": false,
+                  "feedback": "Un buen mural elige imágenes coherentes con cada fase del cambio."
+                }
+              ]
+            },
+            {
+              "id": "soc48-6-1-b",
+              "stepTitle": "Paso 2 · El poder de los tres paneles con flechas",
+              "question": "¿Por qué organizar el mural en tres paneles unidos por flechas refuerza el texto?",
+              "clue": "Piensa en cómo recorre el ojo la transformación de izquierda a derecha.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque hace visible de un vistazo el recorrido Antes → Suceso → Después y destaca los adjetivos clave.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Imagen y texto se potencian mutuamente."
+                },
+                {
+                  "id": "s4",
+                  "text": "Para esconder los conectores de cambio.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: los títulos de cada panel resaltan los conectores («Al principio», «Sin embargo», «Finalmente»)."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-6-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Imagen coherente",
+            "prompt": "Para el panel «DESPUÉS» de Nora (acogedora y colaborativa compartiendo semillas en el huerto), ¿qué imagen refuerza mejor el texto?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Un dibujo propio o imagen libre de manos plantando semillas juntas en el huerto soleado.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Un coche de carreras en una autopista.",
+                "isCorrect": false,
+                "wrongHintBrief": "No guarda relación con el huerto ni con la evolución de Nora."
+              },
+              {
+                "id": "r3",
+                "text": "Una verja cerrada con candado bajo lluvia gris.",
+                "isCorrect": false,
+                "wrongHintBrief": "Esa imagen ilustraría el «ANTES» (desconfiada), no el «DESPUÉS»."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Incluso la luz y los colores acompañan el cambio del antes al después.",
+            "socraticMiniHint": "Pregunta siempre: ¿esta imagen corresponde al Antes, al Suceso o al Después?"
+          }
+        },
+        {
+          "id": "ch48-6-2",
+          "conceptTag": "coevaluacion-dos-estrellas-un-deseo",
+          "conceptLabel": "Aplicar con concreción la coevaluación «Dos estrellas y un deseo»",
+          "type": "case-analysis",
+          "typeLabel": "Tertulia de personajes vivos",
+          "criterionId": "4.2-mur",
+          "oaId": "OA6",
+          "saberBasico": "C · Coevaluación constructiva y concreta mediante «Dos estrellas y un deseo» en la Tertulia",
+          "prompt": "En la Sesión 9 (Tertulia de personajes vivos) evalúas el mural de un compañero usando «Dos estrellas y un deseo». ¿Qué devolución evita el riesgo de «coevaluación vaga»?",
+          "contextCard": {
+            "badge": "Sesión 9 · «Dos estrellas y un deseo»",
+            "title": "Riesgo: coevaluación vaga",
+            "body": "Dos estrellas = dos aspectos concretos que han brillado en el mural/perfil.\nUn deseo = una sugerencia amable y accionable para hacerlo todavía mejor.",
+            "highlight": "Concreta siempre qué adjetivo, evidencia, conector o imagen valoras."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Estrella 1: bonito. Estrella 2: bien. Deseo: nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es completamente vaga y no señala ningún elemento concreto del trabajo."
+            },
+            {
+              "id": "o2",
+              "text": "«⭐ Estrella 1: me encantó cómo distinguiste el antes (“arrogante”) y el después (“empático”) con dos escenas del ensayo. ⭐ Estrella 2: los tres dibujos con flechas hacen clarísimo el giro. 🌠 Deseo: me gustaría que añadieras un conector como “a raíz de” en el segundo panel para destacar aún más el suceso.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "«No me gusta tu libro y dibujas mal.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Falta al respeto y no cumple el formato amable de «Dos estrellas y un deseo»."
+            },
+            {
+              "id": "o4",
+              "text": "No escribir nada en la tarjeta porque te da vergüenza opinar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Tu mirada respetuosa ayuda muchísimo a tu compañero a mejorar."
+            }
+          ],
+          "positiveFeedback": "¡Devolución luminosa! Dos estrellas súper concretas (adjetivos + evidencias + diseño visual) y un deseo amable sobre conectores de cambio.",
+          "missionConnection": "Esta forma de coevaluar cuida la autoestima del grupo y refuerza todos los aprendizajes de la SA8.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-6-2-a",
+              "stepTitle": "Paso 1 · ¿Qué hace brillar a una «estrella»?",
+              "question": "¿Ayuda más decir «Estrella 1: bonito» o «Estrella 1: usaste adjetivos precisos y dos escenas del ensayo como prueba»?",
+              "clue": "Piensa si tu compañero sabe qué repetir la próxima vez.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Nombrar logros concretos (adjetivos, evidencias, paneles) le enseña exactamente qué hizo muy bien.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Lo concreto vale oro."
+                },
+                {
+                  "id": "s2",
+                  "text": "Decir solo «bonito».",
+                  "isRightDirection": false,
+                  "feedback": "«Bonito» es tan general que no aporta pistas sobre el análisis literario."
+                }
+              ]
+            },
+            {
+              "id": "soc48-6-2-b",
+              "stepTitle": "Paso 2 · El tono del «deseo»",
+              "question": "¿Cómo se formula un buen «deseo» de mejora?",
+              "clue": "Fíjate en «me gustaría que añadieras…» frente a una crítica dura.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Con tono amable y una propuesta concreta y fácil de aplicar.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Amabilidad + concreción = «Dos estrellas y un deseo» perfecto."
+                },
+                {
+                  "id": "s4",
+                  "text": "Descalificando el libro o el dibujo.",
+                  "isRightDirection": false,
+                  "feedback": "Eso hiere y no enseña cómo mejorar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-6-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Redactar un «deseo»",
+            "prompt": "En el mural de tu compañera ves dos escenas geniales, pero usó la palabra pobre «muy triste» en vez de un adjetivo preciso. ¿Cuál es el mejor «deseo»?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«🌠 Deseo: te propongo buscar en el termómetro emocional un adjetivo más preciso que “muy triste” (como “abatido” o “apenado”) para que brille todavía más.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Deseo que borres todo el mural.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es destructivo e innecesario."
+              },
+              {
+                "id": "r3",
+                "text": "«Deseo: ninguno.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Pierdes la ocasión de ayudarla a pulir su adjetivación."
+              }
+            ],
+            "positiveFeedback": "¡Qué deseo tan amable y útil! Así da gusto aprender en equipo.",
+            "socraticMiniHint": "Formula el deseo empezando por «Te propongo…» o «Me gustaría que…» sobre un detalle concreto."
+          }
+        },
+        {
+          "id": "ch48-6-3",
+          "conceptTag": "espejo-personaje-cambio-propio",
+          "conceptLabel": "Conectar la evolución del personaje con un cambio propio (y puente a la SA9)",
+          "type": "case-analysis",
+          "typeLabel": "El espejo del personaje",
+          "criterionId": "4.2-mur",
+          "oaId": "OA6",
+          "saberBasico": "C · Reflexión metacognitiva personal conectando el cambio del personaje con el propio crecimiento",
+          "prompt": "En la Sesión 10 (El espejo del personaje) escribes tu ticket de salida conectando la evolución de tu personaje con un cambio tuyo. ¿Qué reflexión evita ser superficial y refleja un aprendizaje profundo?",
+          "contextCard": {
+            "badge": "Sesión 10 · El espejo del personaje",
+            "title": "Riesgo: reflexión superficial",
+            "body": "Pausa emocional: reconocer que cambiar —como los personajes— es parte de crecer, y llevar esa precisión léxica a la próxima SA9 (escribir con el mínimo de palabras).",
+            "highlight": "Nombra tu antes, qué experiencia te ayudó y cómo cambiaste usando adjetivos precisos."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«El mural estuvo bien y ya terminamos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es superficial y no conecta el cambio del personaje con ninguna experiencia propia."
+            },
+            {
+              "id": "o2",
+              "text": "«Como Leo en el faro, al principio de curso me sentía inseguro al hablar delante de la clase; sin embargo, después de ensayar mi entrevista en la SA7 y presentar mi mural hoy, me siento mucho más sereno y confiado. Además, aprender a elegir la palabra exacta me ayudará en la SA9 a decir mucho con pocas palabras.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "«Yo nunca cambio nada desde los tres años.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Todos aprendemos y crecemos con las experiencias nuevas."
+            },
+            {
+              "id": "o4",
+              "text": "«Los libros solo sirven para copiar definiciones.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Al contrario: la lectura profunda nos hace empatizar y mirarnos por dentro."
+            }
+          ],
+          "positiveFeedback": "¡Qué espejo tan sincero y brillante! Aplicas conectores de cambio y adjetivos precisos a tu propia vida y tiendes el puente exacto hacia la SA9.",
+          "missionConnection": "¡Has superado las 6 estaciones! Ya puedes abrir el Simulador de la «Galería de Transformaciones».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc48-6-3-a",
+              "stepTitle": "Paso 1 · Aplica la escalera a tu propia vida",
+              "question": "¿Por qué funciona tan bien contar un cambio propio con «al principio me sentía inseguro; sin embargo… ahora me siento sereno y confiado»?",
+              "clue": "Mira qué herramientas de la SA8 está usando sobre sí mismo.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Porque transfiere los conectores de cambio y los adjetivos precisos para reflexionar sobre su propio crecimiento.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso es aprendizaje verdadero que se queda para la vida."
+                },
+                {
+                  "id": "s2",
+                  "text": "Porque es la frase más corta.",
+                  "isRightDirection": false,
+                  "feedback": "No es por ser corta, sino por ser profunda, honesta y precisa."
+                }
+              ]
+            },
+            {
+              "id": "soc48-6-3-b",
+              "stepTitle": "Paso 2 · Puente a la SA9 (microrrelato infográfico)",
+              "question": "¿Por qué saber elegir el adjetivo exacto en la SA8 será clave para escribir con el mínimo de palabras en la SA9?",
+              "clue": "Una sola palabra precisa («abatido», «resuelto») sustituye a frases largas y vagas.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque cuando eliges la palabra exacta puedes contar una historia intensa en muy pocas palabras.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Puente perfecto entre SA8 y el gran cierre de 4.º en la SA9."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque en la SA9 no se usan adjetivos.",
+                  "isRightDirection": false,
+                  "feedback": "Al revés: en el microrrelato cada palabra cuenta el doble."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf48-6-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Espejo personal",
+            "prompt": "¿Cuál de estos tickets de salida conecta de verdad un personaje con un cambio propio?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Como Nora, al principio era tímida al llegar al cole nuevo; sin embargo, al hacer un proyecto en equipo me sentí acogida y más participativa.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Me gustó el color azul del mural.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No reflexiona sobre ningún cambio personal ni literario."
+              },
+              {
+                "id": "r3",
+                "text": "«Fin de la unidad 8.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No muestra metacognición."
+              }
+            ],
+            "positiveFeedback": "¡Precioso espejo personal! Ya estás listo para montar tu mural en el Simulador Final.",
+            "socraticMiniHint": "Usa el esquema: «Como [personaje], al principio yo…; sin embargo… y ahora me siento…»."
+          }
+        }
+      ]
+    }
+  ],
+  "finalSimulator": {
+    "title": "Simulador de la «Galería de Transformaciones»",
+    "subtitle": "Elige formato DUA y personaje literario, toma 5 decisiones alineadas con la rúbrica y monta tu mural evolutivo",
+    "intro": "¡Enhorabuena! Has superado las 6 estaciones del Hospital de Personajes y del Rincón Lector. Ahora construirás paso a paso tu mural multimodal para la «Galería de Transformaciones», demostrando cómo cambia tu personaje desde el principio hasta el final con rasgos precisos, diccionario, temperatura emocional, conectores de cambio e imágenes coherentes.",
+    "formats": [
+      {
+        "id": "mural-digital-qr",
+        "title": "Mural digital interactivo en Canva con QR",
+        "subtitle": "Infografía de 3 paneles (Antes → Suceso → Después) con ilustraciones libres, adjetivos resaltados y código QR para el rincón lector.",
+        "icon": "Image",
+        "strengths": "Destaca visualmente la evolución con colores, iconos y flechas de transformación."
+      },
+      {
+        "id": "cartulina-desplegable",
+        "title": "Mural físico desplegable en cartulina",
+        "subtitle": "Tríptico ilustrado a mano con solapas para las evidencias del texto, termómetro emocional y tarjeta de «Dos estrellas y un deseo».",
+        "icon": "BookOpen",
+        "strengths": "Ideal para exponer en la pared del aula y manipular en la Tertulia de personajes vivos."
+      },
+      {
+        "id": "audioguia-mural",
+        "title": "Mural ilustrado + audioguía de la transformación",
+        "subtitle": "Panel visual con las tres escenas acompañado de un audio narrado con voz expresiva contando el perfil evolutivo.",
+        "icon": "Mic",
+        "strengths": "Gran vía DUA de expresión oral para presentar el personaje con emoción en la Tertulia."
+      }
+    ],
+    "topics": [
+      {
+        "id": "leo-tormenta",
+        "title": "Leo, el aprendiz del faro",
+        "globalHook": "Superar los miedos personales para asumir una responsabilidad hacia los demás.",
+        "personalHook": "De temeroso e inseguro ante la escalera → apagón en la tormenta → resuelto y confiado guiando a otros.",
+        "badge": "Superación y valentía",
+        "emoji": "🗼"
+      },
+      {
+        "id": "nora-vecindario",
+        "title": "Nora y el huerto del patio",
+        "globalHook": "Pasar de la desconfianza a la comunidad y el cuidado compartido del entorno.",
+        "personalHook": "De desconfiada y retraída → granizada en el huerto salvada en equipo → acogedora y colaborativa.",
+        "badge": "Confianza y comunidad",
+        "emoji": "🌱"
+      },
+      {
+        "id": "bruno-escenario",
+        "title": "Bruno en el club de teatro",
+        "globalHook": "Aprender humildad, escucha y valor del trabajo en equipo.",
+        "personalHook": "De arrogante e impaciente → se queda afónico en el ensayo y aprende desde bambalinas → humilde y empático.",
+        "badge": "Humildad y equipo",
+        "emoji": "🎭"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim48-1",
+        "order": 1,
+        "title": "Rasgos físicos vs. psicológicos e inferencia por acciones",
+        "instruction": "Prepara el diagnóstico inicial del personaje en el Hospital de Personajes separando cuerpo y carácter y apoyándote en sus actos.",
+        "rubricDimensionId": "rub-ras",
+        "criterionId": "8.1-ras",
+        "tip": "Recuerda las Sesiones 1 y 3: separa físicos y psicológicos en dos columnas y justifica cada rasgo interior con una acción concreta del libro.",
+        "options": [
+          {
+            "id": "s48-1-a",
+            "label": "Personaje plano mezclando físico y carácter",
+            "previewText": "«Mi personaje es bueno, lleva zapatos y es majo. No sé qué hace en el libro.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no separa rasgos físicos de psicológicos ni demuestra comprensión del personaje."
+          },
+          {
+            "id": "s48-1-b",
+            "label": "Algún rasgo suelto fiándose solo de lo que dice el personaje",
+            "previewText": "«Es alto y dice que es muy valiente, así que pongo que es valiente sin revisar sus acciones.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): nombra algún rasgo, pero se queda en lo superficial sin contrastar acciones."
+          },
+          {
+            "id": "s48-1-c",
+            "label": "Dos columnas claras e inferencia del carácter por sus actos",
+            "previewText": "Columna física (aspecto exterior concreto) separada de la columna psicológica (rasgos deducidos de lo que el personaje hace en las escenas iniciales).",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): distingue bien rasgos físicos y psicológicos e infiere el carácter por sus acciones."
+          },
+          {
+            "id": "s48-1-d",
+            "label": "Comprensión profunda con matices y evidencias textuales",
+            "previewText": "Distingue con precisión rasgos físicos y psicológicos, capta tensiones interiores (cualidades y miedos/retos) y justifica cada rasgo citando acciones concretas de capítulos del libro.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): comprende al personaje en profundidad y respalda cada rasgo con evidencias del texto."
+          }
+        ]
+      },
+      {
+        "id": "sim48-2",
+        "order": 2,
+        "title": "Uso del diccionario y selección de la acepción precisa",
+        "instruction": "Al leer encuentras una palabra clave con varios significados (como «frío», «resuelto» o «brillante»). Elige cómo usar el diccionario.",
+        "rubricDimensionId": "rub-dic",
+        "criterionId": "6.1-dic",
+        "tip": "Recuerda la Sesión 2: busca el lema (forma base), lee TODAS las acepciones y aplica la prueba de sustitución en la frase del libro.",
+        "options": [
+          {
+            "id": "s48-2-a",
+            "label": "No consultar el diccionario o adivinar al azar",
+            "previewText": "«Me invento qué significa “resuelto” sin mirarlo y sigo leyendo aunque no lo entienda.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no usa el diccionario o toma cualquier significado sin comprobar."
+          },
+          {
+            "id": "s48-2-b",
+            "label": "Copiar automáticamente la acepción n.º 1 sin mirar el contexto",
+            "previewText": "«Como la acepción 1 de “frío” dice “temperatura baja”, escribo que el trato del personaje estaba a pocos grados.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): consulta el diccionario, pero elige la primera acepción sin criterio contextual."
+          },
+          {
+            "id": "s48-2-c",
+            "label": "Buscar el lema y elegir la acepción que encaja en el contexto",
+            "previewText": "Busca la forma base en el diccionario físico o digital, lee las acepciones y selecciona con la prueba de sustitución la que corresponde al sentido del personaje.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): selecciona con criterio la acepción precisa según el contexto."
+          },
+          {
+            "id": "s48-2-d",
+            "label": "Soltura con el diccionario para enriquecer su propio vocabulario",
+            "previewText": "Maneja con soltura diccionarios de definiciones y sinónimos (lemas y sentido figurado), elige la acepción exacta y la incorpora concordada en su perfil evolutivo.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): domina el diccionario y lo aprovecha para enriquecer su léxico con gran precisión."
+          }
+        ]
+      },
+      {
+        "id": "sim48-3",
+        "order": 3,
+        "title": "Adjetivación («temperatura emocional») y conectores de cambio",
+        "instruction": "Revisa el léxico y los enlaces temporales de tu borrador antes de pasarlo al mural definitivo.",
+        "rubricDimensionId": "rub-adj",
+        "criterionId": "9.1-adj",
+        "tip": "Recuerda las Sesiones 5 y 7: cambia palabras pobres («triste», «bueno», «enfadado») por adjetivos graduados en el termómetro emocional y enlaza con «al principio», «sin embargo», «a raíz de», «finalmente».",
+        "options": [
+          {
+            "id": "s48-3-a",
+            "label": "Adjetivos pobres repetidos y frases sueltas sin conectores",
+            "previewText": "«Era muy malo y triste. Pasó algo. Luego era muy bueno y muy contento.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): adjetivación pobre y ausencia total de conectores de cambio."
+          },
+          {
+            "id": "s48-3-b",
+            "label": "Algún sinónimo exagerado y un conector suelto",
+            "previewText": "«Estaba furioso por un pequeño enfado y luego era simpático.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): intenta cambiar un adjetivo, pero no calibra la intensidad ni encadena bien el cambio."
+          },
+          {
+            "id": "s48-3-c",
+            "label": "Adjetivos precisos y conectores de cambio ordenados",
+            "previewText": "«Al principio se mostraba temeroso e inseguro; sin embargo, tras el reto de la tormenta ganó confianza y, finalmente, actuó decidido y sereno.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): combina adjetivos precisos con conectores de cambio claros."
+          },
+          {
+            "id": "s48-3-d",
+            "label": "Temperatura emocional exacta y cohesión temporal fluida",
+            "previewText": "Calibra cada emoción con adjetivos exactos y bien concordados («recelosa» → «contrariada» → «acogedora y tenaz») y encadena toda la evolución con conectores variados («al principio», «a raíz de», «poco a poco», «finalmente»).",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): matiza con adjetivos exactos y encadena la transformación con gran fluidez temporal."
+          }
+        ]
+      },
+      {
+        "id": "sim48-4",
+        "order": 4,
+        "title": "Perfil evolutivo escrito: antes → suceso → después",
+        "instruction": "Comprueba que tu texto relata la transformación completa del personaje en la escalera de la evolución.",
+        "rubricDimensionId": "rub-per",
+        "criterionId": "8.1-evo",
+        "tip": "Recuerda las Sesiones 4, 6 y 7: no describas solo dos fotos desconectadas; marca con claridad el suceso detonante que explica POR QUÉ cambió.",
+        "options": [
+          {
+            "id": "s48-4-a",
+            "label": "Resumen del libro sin mostrar evolución del personaje",
+            "previewText": "Cuenta solo de qué trata el capítulo 1 y elige un personaje que no cambia nada.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no muestra ni analiza la evolución del personaje."
+          },
+          {
+            "id": "s48-4-b",
+            "label": "Antes y después desconectados sin explicar el porqué",
+            "previewText": "«Antes era desconfiada y después era muy maja.» (Falta el suceso detonante y faltan pruebas del texto).",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): apunta un cambio, pero no explica qué suceso de la trama lo provocó."
+          },
+          {
+            "id": "s48-4-c",
+            "label": "Perfil claro en tres peldaños (antes, suceso y después)",
+            "previewText": "Redacta tres párrafos claros que muestran el estado inicial, el acontecimiento clave de la trama y el cambio logrado al final.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): describe con claridad la evolución completa en sus tres peldaños."
+          },
+          {
+            "id": "s48-4-d",
+            "label": "Perfil evolutivo convincente con matices y escenas en espejo",
+            "previewText": "Relata la transformación paso a paso (antes → suceso detonante → proceso gradual → después), contrastando una escena inicial con una escena final que prueban de forma convincente cómo creció el personaje.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): relata la evolución con matices, evidencias textuales y enorme poder de convicción."
+          }
+        ]
+      },
+      {
+        "id": "sim48-5",
+        "order": 5,
+        "title": "Mural multimodal «Galería de Transformaciones» y Tertulia",
+        "instruction": "Elige el acabado visual de tu mural antes de presentarlo en la Tertulia de personajes vivos y recibir «Dos estrellas y un deseo».",
+        "rubricDimensionId": "rub-mur",
+        "criterionId": "4.2-mur",
+        "tip": "Recuerda las Sesiones 8 y 9: cada imagen debe ilustrar una fase real de la evolución (antes, suceso o después) con texto legible, QR y respeto en la coevaluación.",
+        "options": [
+          {
+            "id": "s48-5-a",
+            "label": "Mural desordenado con imágenes desconectadas del libro",
+            "previewText": "Pega pegatinas al azar sin relación con la historia, texto amontonado sin apartados y sin mostrar cambio alguno.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): mural incoherente con el texto donde las imágenes no aportan significado.",
+            "imageSvgId": "gallery-flat-alert",
+            "attribution": "Alerta pedagógica 4.º SA8 · Personaje plano o imágenes sin conexión evolutiva"
+          },
+          {
+            "id": "s48-5-b",
+            "label": "Mural correcto pero con imagen y texto poco integrados",
+            "previewText": "Incluye el texto del perfil a un lado y una sola ilustración genérica al otro, sin conectar visualmente los tres peldaños del cambio.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): mural correcto, pero las imágenes aún no acompañan cada momento de la evolución.",
+            "imageSvgId": "gallery-stage",
+            "attribution": "Galería de Transformaciones 4.º SA8 · Borrador visual en progreso"
+          },
+          {
+            "id": "s48-5-c",
+            "label": "Mural coherente con 3 bloques visuales y texto claro",
+            "previewText": "Organiza tres paneles legibles (Antes → Suceso → Después) con ilustraciones coherentes, adjetivos clave y QR para compartir en el rincón lector.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): mural limpio y coherente donde imagen y texto cuentan juntos el cambio.",
+            "imageSvgId": "gallery-garden",
+            "attribution": "Galería de Transformaciones 4.º SA8 · Material educativo libre CC BY 4.0"
+          },
+          {
+            "id": "s48-5-d",
+            "label": "Mural atractivo donde imagen y texto se refuerzan y emocionan en la Tertulia",
+            "previewText": "Tres paneles visuales con flechas evolutivas y cambio de paleta de color, ilustraciones libres o propias que muestran cada fase, adjetivos precisos destacados, evidencias del libro, QR y presentación lista para «Dos estrellas y un deseo».",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): mural atractivo y emocionante donde imagen y texto se refuerzan para contar la transformación.",
+            "imageSvgId": "gallery-lighthouse",
+            "attribution": "Galería de Transformaciones 4.º Primaria · Licencia CC BY 4.0"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · El espejo del personaje (Cambio propio y puente a SA9)",
+      "dianaPrompt": "Sitúa tu progreso del 1 al 4 en la Diana de El espejo del personaje (Sesión 10):",
+      "dianaAxes": [
+        {
+          "id": "rasgos-acciones",
+          "label": "Rasgos físicos/psicológicos e inferencia por acciones"
+        },
+        {
+          "id": "diccionario-acepcion",
+          "label": "Uso del diccionario y elección de acepción por contexto"
+        },
+        {
+          "id": "temperatura-conectores",
+          "label": "Adjetivos precisos («temperatura») y conectores de cambio"
+        },
+        {
+          "id": "mural-espejo-propio",
+          "label": "Mural multimodal, Tertulia y espejo del cambio propio"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida (Sesión 10): ¿Qué cambio personal te ha recordado tu personaje y qué herramienta léxica te llevas hacia la SA9?",
+      "exitTicketChoices": [
+        "Como mi personaje, recordé una situación en la que pasé de sentirme inseguro a confiado gracias a afrontar un reto paso a paso.",
+        "Aprendí a separar siempre rasgos físicos y psicológicos y a fijarme en las acciones del personaje para entender cómo es de verdad.",
+        "Ahora sé elegir en el diccionario la acepción que encaja en el contexto y graduar adjetivos según la «temperatura emocional».",
+        "Me llevo el poder de la palabra exacta y de los conectores de cambio para escribir historias intensas con el mínimo de palabras en la próxima SA9."
+      ]
+    }
+  }
+}

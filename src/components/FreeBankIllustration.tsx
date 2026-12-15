@@ -104,6 +104,246 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'gallery-flat-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          PERSONAJE PLANO · SIN EVOLUCIÓN
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de la Galería · Imágenes desconectadas
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: en la «Galería de Transformaciones» cada imagen debe ilustrar un paso real (antes → suceso → después) con adjetivos precisos.
+        </p>
+      </div>
+    );
+  }
+
+  const isGalleryTopic =
+    topicId === 'leo-tormenta' ||
+    topicId === 'nora-vecindario' ||
+    topicId === 'bruno-escenario' ||
+    imageId === 'gallery-lighthouse' ||
+    imageId === 'gallery-garden' ||
+    imageId === 'gallery-stage';
+
+  if (isGalleryTopic) {
+    const galleryTheme =
+      topicId === 'nora-vecindario'
+        ? 'garden'
+        : topicId === 'bruno-escenario'
+        ? 'stage'
+        : topicId === 'leo-tormenta'
+        ? 'lighthouse'
+        : imageId === 'gallery-garden'
+        ? 'garden'
+        : imageId === 'gallery-stage'
+        ? 'stage'
+        : 'lighthouse';
+
+    if (galleryTheme === 'garden') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-emerald-300 bg-gradient-to-b from-emerald-50 via-teal-50 to-amber-50"
+          role="img"
+          aria-label="Mural Galería de Transformaciones de Nora: antes desconfiada, suceso de la granizada en el huerto y después acogedora"
+        >
+          <text x="16" y="23" fontSize="10.2" fontWeight="700" fill="#065F46">
+            4.º SA8 · Galería de Transformaciones: Evolución de Nora
+          </text>
+          {/* Panel 1: ANTES */}
+          <rect x="14" y="36" width="114" height="126" rx="10" fill="#FFFFFF" stroke="#94A3B8" strokeWidth="1.6" />
+          <rect x="22" y="43" width="98" height="16" rx="4" fill="#E2E8F0" />
+          <text x="71" y="54" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#334155">
+            AL PRINCIPIO (ANTES)
+          </text>
+          <circle cx="71" cy="86" r="18" fill="#CBD5E1" />
+          <path d="M64 90 Q71 84 78 90" fill="none" stroke="#475569" strokeWidth="2" />
+          <text x="71" y="120" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#334155">
+            Desconfiada · retraída
+          </text>
+          <text x="71" y="133" fontSize="6.6" textAnchor="middle" fill="#64748B">
+            Evita mirar a sus vecinos
+          </text>
+          <text x="71" y="148" fontSize="6.5" fontWeight="700" textAnchor="middle" fill="#64748B">
+            Acción: cierra la verja
+          </text>
+          {/* Flecha 1 */}
+          <path d="M131 98 H141 M137 94 L142 98 L137 102" fill="none" stroke="#0D9488" strokeWidth="2" strokeLinecap="round" />
+          {/* Panel 2: SUCESO */}
+          <rect x="145" y="36" width="110" height="126" rx="10" fill="#FFFBEB" stroke="#F59E0B" strokeWidth="1.8" />
+          <rect x="153" y="43" width="94" height="16" rx="4" fill="#FEF3C7" />
+          <text x="200" y="54" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#92400E">
+            SIN EMBARGO (SUCESO)
+          </text>
+          <circle cx="200" cy="84" r="17" fill="#FDE68A" />
+          <path d="M192 84 L200 74 L208 84 M200 74 V95" fill="none" stroke="#B45309" strokeWidth="2" />
+          <text x="200" y="118" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#92400E">
+            Granizada en el huerto
+          </text>
+          <text x="200" y="131" fontSize="6.6" textAnchor="middle" fill="#78350F">
+            Protege los brotes junto
+          </text>
+          <text x="200" y="143" fontSize="6.6" textAnchor="middle" fill="#78350F">
+            a dos vecinas del patio
+          </text>
+          {/* Flecha 2 */}
+          <path d="M258 98 H268 M264 94 L269 98 L264 102" fill="none" stroke="#0D9488" strokeWidth="2" strokeLinecap="round" />
+          {/* Panel 3: DESPUÉS */}
+          <rect x="272" y="36" width="114" height="126" rx="10" fill="#ECFDF5" stroke="#10B981" strokeWidth="1.8" />
+          <rect x="280" y="43" width="98" height="16" rx="4" fill="#D1FAE5" />
+          <text x="329" y="54" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#065F46">
+            FINALMENTE (DESPUÉS)
+          </text>
+          <circle cx="329" cy="86" r="18" fill="#6EE7B7" />
+          <path d="M321 86 Q329 94 337 86" fill="none" stroke="#065F46" strokeWidth="2" />
+          <text x="329" y="120" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#065F46">
+            Acogedora · colaborativa
+          </text>
+          <text x="329" y="133" fontSize="6.6" textAnchor="middle" fill="#047857">
+            Comparte semillas y risa
+          </text>
+          <text x="329" y="148" fontSize="6.5" fontWeight="700" textAnchor="middle" fill="#065F46">
+            MURAL + QR · CC BY
+          </text>
+        </svg>
+      );
+    }
+
+    if (galleryTheme === 'stage') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-rose-300 bg-gradient-to-b from-rose-50 via-amber-50 to-indigo-50"
+          role="img"
+          aria-label="Mural Galería de Transformaciones de Bruno: antes arrogante, suceso de perder la voz en el ensayo y después empático"
+        >
+          <text x="16" y="23" fontSize="10.2" fontWeight="700" fill="#9F1239">
+            4.º SA8 · Galería de Transformaciones: Evolución de Bruno
+          </text>
+          {/* Panel 1 */}
+          <rect x="14" y="36" width="114" height="126" rx="10" fill="#FFFFFF" stroke="#94A3B8" strokeWidth="1.6" />
+          <rect x="22" y="43" width="98" height="16" rx="4" fill="#FFE4E6" />
+          <text x="71" y="54" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#9F1239">
+            AL PRINCIPIO (ANTES)
+          </text>
+          <polygon points="71,67 77,80 91,82 81,91 83,104 71,97 59,104 61,91 51,82 65,80" fill="#FDA4AF" stroke="#BE123C" strokeWidth="1.3" />
+          <text x="71" y="120" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#881337">
+            Arrogante · impaciente
+          </text>
+          <text x="71" y="133" fontSize="6.6" textAnchor="middle" fill="#64748B">
+            Interrumpe a su elenco
+          </text>
+          <text x="71" y="148" fontSize="6.5" fontWeight="700" textAnchor="middle" fill="#64748B">
+            Solo busca el foco
+          </text>
+          <path d="M131 98 H141 M137 94 L142 98 L137 102" fill="none" stroke="#E11D48" strokeWidth="2" strokeLinecap="round" />
+          {/* Panel 2 */}
+          <rect x="145" y="36" width="110" height="126" rx="10" fill="#FFFBEB" stroke="#F59E0B" strokeWidth="1.8" />
+          <rect x="153" y="43" width="94" height="16" rx="4" fill="#FEF3C7" />
+          <text x="200" y="54" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#92400E">
+            SIN EMBARGO (SUCESO)
+          </text>
+          <circle cx="200" cy="84" r="17" fill="#FDE68A" />
+          <line x1="191" y1="84" x2="209" y2="84" stroke="#B45309" strokeWidth="2.5" strokeLinecap="round" />
+          <text x="200" y="118" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#92400E">
+            Se queda afónico
+          </text>
+          <text x="200" y="131" fontSize="6.6" textAnchor="middle" fill="#78350F">
+            Aprende a escuchar al
+          </text>
+          <text x="200" y="143" fontSize="6.6" textAnchor="middle" fill="#78350F">
+            equipo desde bambalinas
+          </text>
+          <path d="M258 98 H268 M264 94 L269 98 L264 102" fill="none" stroke="#E11D48" strokeWidth="2" strokeLinecap="round" />
+          {/* Panel 3 */}
+          <rect x="272" y="36" width="114" height="126" rx="10" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="1.8" />
+          <rect x="280" y="43" width="98" height="16" rx="4" fill="#E0E7FF" />
+          <text x="329" y="54" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            FINALMENTE (DESPUÉS)
+          </text>
+          <circle cx="318" cy="86" r="11" fill="#818CF8" />
+          <circle cx="340" cy="86" r="11" fill="#6366F1" />
+          <text x="329" y="120" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#312E81">
+            Humilde · empático
+          </text>
+          <text x="329" y="133" fontSize="6.6" textAnchor="middle" fill="#4338CA">
+            Cede el aplauso al grupo
+          </text>
+          <text x="329" y="148" fontSize="6.5" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            MURAL + QR · CC BY
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-indigo-300 bg-gradient-to-b from-sky-50 via-indigo-50 to-amber-50"
+        role="img"
+        aria-label="Mural Galería de Transformaciones de Leo: antes temeroso, suceso de la tormenta en el faro y después resuelto"
+      >
+        <text x="16" y="23" fontSize="10.2" fontWeight="700" fill="#1E3A8A">
+          4.º SA8 · Galería de Transformaciones: Evolución de Leo
+        </text>
+        {/* Panel 1 */}
+        <rect x="14" y="36" width="114" height="126" rx="10" fill="#FFFFFF" stroke="#94A3B8" strokeWidth="1.6" />
+        <rect x="22" y="43" width="98" height="16" rx="4" fill="#E0F2FE" />
+        <text x="71" y="54" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#0369A1">
+          AL PRINCIPIO (ANTES)
+        </text>
+        <circle cx="71" cy="85" r="17" fill="#BAE6FD" />
+        <path d="M62 91 Q71 85 80 91" fill="none" stroke="#0369A1" strokeWidth="2" />
+        <text x="71" y="120" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#0C4A6E">
+          Temeroso · inseguro
+        </text>
+        <text x="71" y="133" fontSize="6.6" textAnchor="middle" fill="#64748B">
+          No se atreve a subir
+        </text>
+        <text x="71" y="148" fontSize="6.5" fontWeight="700" textAnchor="middle" fill="#64748B">
+          la escalera del faro
+        </text>
+        <path d="M131 98 H141 M137 94 L142 98 L137 102" fill="none" stroke="#4F46E5" strokeWidth="2" strokeLinecap="round" />
+        {/* Panel 2 */}
+        <rect x="145" y="36" width="110" height="126" rx="10" fill="#FFFBEB" stroke="#F59E0B" strokeWidth="1.8" />
+        <rect x="153" y="43" width="94" height="16" rx="4" fill="#FEF3C7" />
+        <text x="200" y="54" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#92400E">
+          SIN EMBARGO (SUCESO)
+        </text>
+        <polygon points="202,68 192,86 201,86 196,102 210,82 200,82" fill="#F59E0B" />
+        <text x="200" y="118" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#92400E">
+          Apagón en la tormenta
+        </text>
+        <text x="200" y="131" fontSize="6.6" textAnchor="middle" fill="#78350F">
+          Sube a activar la lente
+        </text>
+        <text x="200" y="143" fontSize="6.6" textAnchor="middle" fill="#78350F">
+          para guiar al barco
+        </text>
+        <path d="M258 98 H268 M264 94 L269 98 L264 102" fill="none" stroke="#4F46E5" strokeWidth="2" strokeLinecap="round" />
+        {/* Panel 3 */}
+        <rect x="272" y="36" width="114" height="126" rx="10" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="1.8" />
+        <rect x="280" y="43" width="98" height="16" rx="4" fill="#FEF3C7" />
+        <text x="329" y="54" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#92400E">
+          FINALMENTE (DESPUÉS)
+        </text>
+        <circle cx="329" cy="84" r="16" fill="#FDE047" stroke="#D97706" strokeWidth="1.8" />
+        <text x="329" y="120" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#312E81">
+          Resuelto · confiado
+        </text>
+        <text x="329" y="133" fontSize="6.6" textAnchor="middle" fill="#4338CA">
+          Guía a los nuevos aprendices
+        </text>
+        <text x="329" y="148" fontSize="6.5" fontWeight="700" textAnchor="middle" fill="#3730A3">
+          MURAL + QR · CC BY
+        </text>
+      </svg>
+    );
+  }
+
   const isInterviewTopic =
     topicId === 'conserje-cole' ||
     topicId === 'bibliotecaria-barrio' ||

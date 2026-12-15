@@ -202,7 +202,11 @@ export type IllustrationSvgId =
   | 'interview-janitor'
   | 'interview-librarian'
   | 'interview-elder'
-  | 'interview-closed-alert';
+  | 'interview-closed-alert'
+  | 'gallery-lighthouse'
+  | 'gallery-garden'
+  | 'gallery-stage'
+  | 'gallery-flat-alert';
 
 export interface SimulatorDecisionOption {
   id: string;
