@@ -136,6 +136,167 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'rhythm-forced-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          SIN ILUSTRACIÓN · RIMA FORZADA
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta del Taller de Orfebres · Cuida la emoción
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: la rima debe encajar con lo que quieres sentir y decir, y tu ilustración debe dialogar con la emoción de tus dos estrofas.
+        </p>
+      </div>
+    );
+  }
+
+  const isRhythmTopic =
+    topicId === 'lluvia-ventana' ||
+    topicId === 'recreo-risa' ||
+    topicId === 'estrella-noche' ||
+    imageId === 'rhythm-rain' ||
+    imageId === 'rhythm-playground' ||
+    imageId === 'rhythm-star';
+
+  if (isRhythmTopic) {
+    const rhythmTheme =
+      topicId === 'recreo-risa'
+        ? 'playground'
+        : topicId === 'estrella-noche'
+        ? 'star'
+        : topicId === 'lluvia-ventana'
+        ? 'rain'
+        : imageId === 'rhythm-playground'
+        ? 'playground'
+        : imageId === 'rhythm-star'
+        ? 'star'
+        : 'rain';
+
+    if (rhythmTheme === 'playground') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-amber-300 bg-gradient-to-b from-amber-50 via-yellow-50 to-emerald-50"
+          role="img"
+          aria-label="Lámina poética ilustrada de 3.º de Primaria sobre El patio lleno de risas para El Recital de las Voces"
+        >
+          <rect x="16" y="38" width="134" height="122" rx="12" fill="#FFFBEB" stroke="#F59E0B" strokeWidth="1.8" />
+          <circle cx="54" cy="70" r="14" fill="#FDE047" />
+          <circle cx="98" cy="100" r="18" fill="#10B981" opacity="0.25" />
+          <circle cx="98" cy="100" r="11" fill="#FFFFFF" stroke="#0F766E" strokeWidth="2" />
+          <path d="M36 122 Q64 108 92 122 T138 118" fill="none" stroke="#F59E0B" strokeWidth="2.4" strokeLinecap="round" />
+          <text x="83" y="148" fontSize="6.9" fontWeight="700" textAnchor="middle" fill="#92400E">
+            RITMO + ALEGRÍA · 3.º
+          </text>
+          <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#D97706" strokeWidth="1.8" />
+          <text x="176" y="55" fontSize="8" fontWeight="700" fill="#B45309">
+            EL RECITAL DE LAS VOCES · 3.º SA7
+          </text>
+          <text x="176" y="74" fontSize="7.4" fontStyle="italic" fill="#334155">
+            ¡Aquí saltamos alegremente al sol,
+          </text>
+          <text x="176" y="88" fontSize="7.4" fontStyle="italic" fill="#334155">
+            cerca del patio suena nuestra canción!
+          </text>
+          <text x="176" y="102" fontSize="7.4" fontStyle="italic" fill="#334155">
+            ¿Escuchas cómo ríe nuestro balón?
+          </text>
+          <rect x="176" y="124" width="196" height="22" rx="6" fill="#FEF3C7" />
+          <text x="274" y="138" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#92400E">
+            2 ESTROFAS · RIMA · ADVERBIOS · ¡! ¿?
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#92400E">
+            3.º SA7 · Antología poética: El patio lleno de risas
+          </text>
+        </svg>
+      );
+    }
+
+    if (rhythmTheme === 'star') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-300 bg-gradient-to-b from-slate-900 via-indigo-950 to-sky-900"
+          role="img"
+          aria-label="Lámina poética ilustrada de 3.º de Primaria sobre La estrella que me escucha para El Recital de las Voces"
+        >
+          <rect x="16" y="38" width="134" height="122" rx="12" fill="#0F172A" stroke="#818CF8" strokeWidth="1.6" />
+          <polygon points="83,56 89,73 107,74 93,85 98,103 83,93 68,103 73,85 59,74 77,73" fill="#FDE047" />
+          <circle cx="42" cy="64" r="2.5" fill="#E0E7FF" />
+          <circle cx="122" cy="112" r="2.5" fill="#E0E7FF" />
+          <circle cx="48" cy="118" r="2" fill="#BAE6FD" />
+          <text x="83" y="148" fontSize="6.9" fontWeight="700" textAnchor="middle" fill="#E0E7FF">
+            CALMA + ASOMBRO · 3.º
+          </text>
+          <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="1.8" />
+          <text x="176" y="55" fontSize="8" fontWeight="700" fill="#4338CA">
+            EL RECITAL DE LAS VOCES · 3.º SA7
+          </text>
+          <text x="176" y="74" fontSize="7.4" fontStyle="italic" fill="#334155">
+            Allá arriba brillas suavemente tú,
+          </text>
+          <text x="176" y="88" fontSize="7.4" fontStyle="italic" fill="#334155">
+            ¿guardas mis secretos en tu cielo azul?
+          </text>
+          <text x="176" y="102" fontSize="7.4" fontStyle="italic" fill="#334155">
+            ¡Yo te canto despacio bajo tu luz!
+          </text>
+          <rect x="176" y="124" width="196" height="22" rx="6" fill="#E0E7FF" />
+          <text x="274" y="138" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            VOZ POÉTICA · RIMA ASONANTE · RECITADO
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#E0E7FF">
+            3.º SA7 · Antología poética: La estrella que me escucha
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-sky-300 bg-gradient-to-b from-sky-50 via-teal-50 to-indigo-50"
+        role="img"
+        aria-label="Lámina poética ilustrada de 3.º de Primaria sobre La lluvia en mi ventana para El Recital de las Voces"
+      >
+        <rect x="16" y="38" width="134" height="122" rx="12" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.8" />
+        {/* Ventana con gotas */}
+        <rect x="44" y="54" width="78" height="72" rx="6" fill="#E0F2FE" stroke="#0369A1" strokeWidth="2" />
+        <line x1="83" y1="54" x2="83" y2="126" stroke="#0369A1" strokeWidth="1.8" />
+        <line x1="44" y1="90" x2="122" y2="90" stroke="#0369A1" strokeWidth="1.8" />
+        <circle cx="62" cy="70" r="3.5" fill="#0284C7" />
+        <circle cx="102" cy="76" r="3.5" fill="#0284C7" />
+        <circle cx="66" cy="108" r="3.5" fill="#0284C7" />
+        <circle cx="100" cy="106" r="3.5" fill="#0284C7" />
+        <text x="83" y="148" fontSize="6.9" fontWeight="700" textAnchor="middle" fill="#0369A1">
+          MÚSICA DE GOTAS · 3.º
+        </text>
+        <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#0284C7" strokeWidth="1.8" />
+        <text x="176" y="55" fontSize="8" fontWeight="700" fill="#0369A1">
+          EL RECITAL DE LAS VOCES · 3.º SA7
+        </text>
+        <text x="176" y="74" fontSize="7.4" fontStyle="italic" fill="#334155">
+          Fuera cae la lluvia muy suavemente,
+        </text>
+        <text x="176" y="88" fontSize="7.4" fontStyle="italic" fill="#334155">
+          ¡qué tambor tan dulce sobre el cristal!
+        </text>
+        <text x="176" y="102" fontSize="7.4" fontStyle="italic" fill="#334155">
+          ¿Oyes cómo canta cerca el vendaval?
+        </text>
+        <rect x="176" y="124" width="196" height="22" rx="6" fill="#E0F2FE" />
+        <text x="274" y="138" fontSize="7.2" fontWeight="700" textAnchor="middle" fill="#0C4A6E">
+          RIMA CONSONANTE · ADVERBIOS · ANTOLOGÍA
+        </text>
+        <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#0C4A6E">
+          3.º SA7 · Antología poética: La lluvia en mi ventana
+        </text>
+      </svg>
+    );
+  }
+
   const isClickTopic =
     topicId === 'reloj-recreo' ||
     topicId === 'bicicleta-viajera' ||

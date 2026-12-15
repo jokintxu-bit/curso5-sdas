@@ -210,7 +210,11 @@ export type IllustrationSvgId =
   | 'click-recess'
   | 'click-bicycle'
   | 'click-library'
-  | 'click-bias-alert';
+  | 'click-bias-alert'
+  | 'rhythm-rain'
+  | 'rhythm-playground'
+  | 'rhythm-star'
+  | 'rhythm-forced-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

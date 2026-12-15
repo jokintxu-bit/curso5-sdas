@@ -13,20 +13,22 @@ import sa9CuartoData from '@data/4-sa9.json';
 import sa4TerceroData from '@data/3-sa4.json';
 import sa5TerceroData from '@data/3-sa5.json';
 import sa6TerceroData from '@data/3-sa6.json';
+import sa7TerceroData from '@data/3-sa7.json';
 import { SdaCatalogEntry, SdaDefinition } from '@/types/sda';
 
 /**
  * Registro Modular de Situaciones de Aprendizaje (SdA).
  *
  * Para añadir una nueva SdA en el futuro (sin reescribir ninguna pantalla):
- * 1. Crea el archivo JSON en `data/` (por ejemplo `data/3-sa7.json`).
- * 2. Impórtalo arriba y añádelo a `SDA_REGISTRY` (p. ej. `'3-sa7': sa7TerceroData as SdaDefinition`).
+ * 1. Crea el archivo JSON en `data/` (por ejemplo `data/3-sa8.json` o `data/3-sa9.json`).
+ * 2. Impórtalo arriba y añádelo a `SDA_REGISTRY` (p. ej. `'3-sa8': sa8TerceroData as SdaDefinition`).
  * 3. El selector, los filtros, las estaciones, el simulador y el panel docente la activarán automáticamente.
  */
 export const SDA_REGISTRY: Record<string, SdaDefinition> = {
   '3-sa4': sa4TerceroData as SdaDefinition,
   '3-sa5': sa5TerceroData as SdaDefinition,
   '3-sa6': sa6TerceroData as SdaDefinition,
+  '3-sa7': sa7TerceroData as SdaDefinition,
   '4-sa4': sa4CuartoData as SdaDefinition,
   '4-sa5': sa5CuartoData as SdaDefinition,
   '4-sa6': sa6CuartoData as SdaDefinition,
@@ -78,6 +80,36 @@ const ROADMAP_PLACEHOLDERS: Omit<SdaCatalogEntry, 'status' | 'sda'>[] = [
     icon: 'Newspaper',
     accentColor: 'sky',
     expectedFile: 'data/3-sa6.json',
+  },
+  {
+    id: '3-sa8',
+    code: 'SA8',
+    title: 'Recomendación literaria',
+    subtitle:
+      'Compartir lecturas con criterio: ficha de recomendación y gala lectora para contagiar el gusto por leer.',
+    subject: 'Lengua Castellana y Literatura',
+    grade: '3.º de Primaria · Segundo Ciclo',
+    trimester: '3.º Trimestre · 10 sesiones',
+    thread: 'La vuelta al mundo · La palabra que emociona, comparte y recuerda',
+    sessionsCount: 10,
+    icon: 'BookOpen',
+    accentColor: 'teal',
+    expectedFile: 'data/3-sa8.json',
+  },
+  {
+    id: '3-sa9',
+    code: 'SA9',
+    title: 'Mi biografía escolar',
+    subtitle:
+      'Escritura autobiográfica y memoria personal para celebrar todo lo vivido y aprendido en 3.º de Primaria.',
+    subject: 'Lengua Castellana y Literatura',
+    grade: '3.º de Primaria · Segundo Ciclo',
+    trimester: '3.º Trimestre · 10 sesiones',
+    thread: 'La vuelta al mundo · La palabra que emociona, comparte y recuerda',
+    sessionsCount: 10,
+    icon: 'Feather',
+    accentColor: 'rose',
+    expectedFile: 'data/3-sa9.json',
   },
   {
     id: '4-sa5',
