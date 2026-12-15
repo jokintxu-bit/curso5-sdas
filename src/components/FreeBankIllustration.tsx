@@ -120,6 +120,186 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'click-bias-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          SESGO ICÓNICO · IMAGEN EXCLUYENTE
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de la Lupa del Icono · Revisa la inclusión
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: un icono con estereotipos discrimina y una imagen solo decorativa no dialoga con el microrrelato. Elige iconos inclusivos que completen la historia.
+        </p>
+      </div>
+    );
+  }
+
+  const isClickTopic =
+    topicId === 'reloj-recreo' ||
+    topicId === 'bicicleta-viajera' ||
+    topicId === 'llave-biblioteca' ||
+    imageId === 'click-recess' ||
+    imageId === 'click-bicycle' ||
+    imageId === 'click-library';
+
+  if (isClickTopic) {
+    const clickTheme =
+      topicId === 'bicicleta-viajera'
+        ? 'bicycle'
+        : topicId === 'llave-biblioteca'
+        ? 'library'
+        : topicId === 'reloj-recreo'
+        ? 'recess'
+        : imageId === 'click-bicycle'
+        ? 'bicycle'
+        : imageId === 'click-library'
+        ? 'library'
+        : 'recess';
+
+    if (clickTheme === 'bicycle') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-teal-300 bg-gradient-to-b from-sky-50 via-teal-50 to-amber-50"
+          role="img"
+          aria-label="Infografía inclusiva Relatos en un Click sobre La bicicleta sin mapa con elipsis e icono complementario"
+        >
+          {/* Ilustración bicicleta + horizonte */}
+          <rect x="16" y="38" width="134" height="122" rx="12" fill="#F0FDFA" stroke="#0D9488" strokeWidth="1.8" />
+          <circle cx="52" cy="112" r="16" fill="none" stroke="#0F766E" strokeWidth="2.5" />
+          <circle cx="112" cy="112" r="16" fill="none" stroke="#0F766E" strokeWidth="2.5" />
+          <path d="M52 112 L78 88 L112 112 M78 88 L98 88 L112 112 M78 88 L74 78" fill="none" stroke="#14B8A6" strokeWidth="2.5" strokeLinecap="round" />
+          <circle cx="118" cy="60" r="10" fill="#FDE047" />
+          <text x="83" y="148" fontSize="6.9" fontWeight="700" textAnchor="middle" fill="#115E59">
+            IMAGEN QUE COMPLETA
+          </text>
+          {/* Infografía microrrelato + QR */}
+          <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#0D9488" strokeWidth="1.8" />
+          <text x="176" y="55" fontSize="8" fontWeight="700" fill="#0F766E">
+            RELATOS EN UN CLICK · 4.º SA9
+          </text>
+          <text x="176" y="72" fontSize="7.5" fontWeight="700" fill="#0F172A">
+            «La bicicleta sin mapa»
+          </text>
+          <text x="176" y="87" fontSize="7" fontStyle="italic" fill="#334155">
+            Soltó el manillar y eligió el sendero nuevo.
+          </text>
+          <text x="176" y="99" fontSize="7" fontStyle="italic" fill="#334155">
+            El mapa sobraba: la brújula era la curiosidad.
+          </text>
+          <rect x="334" y="110" width="38" height="38" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.3" />
+          <rect x="339" y="115" width="8" height="8" fill="#0F172A" />
+          <rect x="359" y="115" width="8" height="8" fill="#0F172A" />
+          <rect x="339" y="135" width="8" height="8" fill="#0F172A" />
+          <rect x="352" y="127" width="5" height="5" fill="#0F172A" />
+          <rect x="176" y="128" width="146" height="18" rx="5" fill="#CCFBF1" />
+          <text x="249" y="140" fontSize="7" fontWeight="700" textAnchor="middle" fill="#115E59">
+            ELIPSIS + ICONO INCLUSIVO + QR
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#115E59">
+            4.º SA9 · Infografía «Relatos en un Click»: La bicicleta sin mapa
+          </text>
+        </svg>
+      );
+    }
+
+    if (clickTheme === 'library') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-300 bg-gradient-to-b from-indigo-50 via-purple-50 to-amber-50"
+          role="img"
+          aria-label="Infografía inclusiva Relatos en un Click sobre La llave olvidada en la biblioteca con pista visual y QR"
+        >
+          {/* Libro abierto y llave misteriosa */}
+          <rect x="16" y="38" width="134" height="122" rx="12" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="1.8" />
+          <path d="M32 108 Q58 96 83 108 Q108 96 134 108 V72 Q108 60 83 72 Q58 60 32 72 Z" fill="#FFFFFF" stroke="#4338CA" strokeWidth="1.8" />
+          <line x1="83" y1="72" x2="83" y2="108" stroke="#6366F1" strokeWidth="1.5" />
+          <circle cx="83" cy="124" r="7" fill="none" stroke="#D97706" strokeWidth="2.5" />
+          <line x1="90" y1="124" x2="108" y2="124" stroke="#D97706" strokeWidth="2.5" strokeLinecap="round" />
+          <text x="83" y="148" fontSize="6.9" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            PISTA VISUAL + ELIPSIS
+          </text>
+          {/* Tarjeta microrrelato + QR */}
+          <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="1.8" />
+          <text x="176" y="55" fontSize="8" fontWeight="700" fill="#4338CA">
+            RELATOS EN UN CLICK · 4.º SA9
+          </text>
+          <text x="176" y="72" fontSize="7.5" fontWeight="700" fill="#0F172A">
+            «La llave olvidada en la biblioteca»
+          </text>
+          <text x="176" y="87" fontSize="7" fontStyle="italic" fill="#334155">
+            Abrió el volumen polvoriento y cayó una llave.
+          </text>
+          <text x="176" y="99" fontSize="7" fontStyle="italic" fill="#334155">
+            No abría puertas: abría otro lector en ella.
+          </text>
+          <rect x="334" y="110" width="38" height="38" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.3" />
+          <rect x="339" y="115" width="8" height="8" fill="#0F172A" />
+          <rect x="359" y="115" width="8" height="8" fill="#0F172A" />
+          <rect x="339" y="135" width="8" height="8" fill="#0F172A" />
+          <rect x="352" y="127" width="5" height="5" fill="#0F172A" />
+          <rect x="176" y="128" width="146" height="18" rx="5" fill="#E0E7FF" />
+          <text x="249" y="140" fontSize="7" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            TEXTO-IMAGEN + INCLUSIÓN + QR
+          </text>
+          <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#3730A3">
+            4.º SA9 · Infografía «Relatos en un Click»: La llave de la biblioteca
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-amber-300 bg-gradient-to-b from-amber-50 via-orange-50 to-emerald-50"
+        role="img"
+        aria-label="Infografía inclusiva Relatos en un Click sobre El último minuto del recreo con figuras diversas y QR"
+      >
+        {/* Icono inclusivo diverso de juego compartido */}
+        <rect x="16" y="38" width="134" height="122" rx="12" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.8" />
+        <circle cx="52" cy="76" r="10" fill="#0D9488" />
+        <path d="M40 108 Q52 92 64 108" fill="#0D9488" />
+        <circle cx="84" cy="74" r="10" fill="#F59E0B" />
+        <path d="M72 108 Q84 90 96 108" fill="#F59E0B" />
+        <circle cx="114" cy="78" r="9.5" fill="#6366F1" />
+        <circle cx="114" cy="108" r="11" fill="none" stroke="#4F46E5" strokeWidth="2.5" />
+        <text x="83" y="148" fontSize="6.9" fontWeight="700" textAnchor="middle" fill="#92400E">
+          ICONO INCLUSIVO · SIN SESGO
+        </text>
+        {/* Tarjeta microrrelato + QR */}
+        <rect x="164" y="38" width="220" height="122" rx="12" fill="#FFFFFF" stroke="#D97706" strokeWidth="1.8" />
+        <text x="176" y="55" fontSize="8" fontWeight="700" fill="#B45309">
+          RELATOS EN UN CLICK · 4.º SA9
+        </text>
+        <text x="176" y="72" fontSize="7.5" fontWeight="700" fill="#0F172A">
+          «El último minuto del recreo»
+        </text>
+        <text x="176" y="87" fontSize="7" fontStyle="italic" fill="#334155">
+          Faltaba un minuto y el balón rodó a la esquina.
+        </text>
+        <text x="176" y="99" fontSize="7" fontStyle="italic" fill="#334155">
+          Al pasárselo a todos, el partido empezó de verdad.
+        </text>
+        <rect x="334" y="110" width="38" height="38" rx="4" fill="#F8FAFC" stroke="#334155" strokeWidth="1.3" />
+        <rect x="339" y="115" width="8" height="8" fill="#0F172A" />
+        <rect x="359" y="115" width="8" height="8" fill="#0F172A" />
+        <rect x="339" y="135" width="8" height="8" fill="#0F172A" />
+        <rect x="352" y="127" width="5" height="5" fill="#0F172A" />
+        <rect x="176" y="128" width="146" height="18" rx="5" fill="#FEF3C7" />
+        <text x="249" y="140" fontSize="7" fontWeight="700" textAnchor="middle" fill="#92400E">
+          SÍNTESIS + ICONO INCLUSIVO + QR
+        </text>
+        <text x="16" y="24" fontSize="10.5" fontWeight="700" fill="#92400E">
+          4.º SA9 · Infografía «Relatos en un Click»: El último minuto
+        </text>
+      </svg>
+    );
+  }
+
   const isGalleryTopic =
     topicId === 'leo-tormenta' ||
     topicId === 'nora-vecindario' ||

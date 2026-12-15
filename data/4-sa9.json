@@ -1,0 +1,2994 @@
+{
+  "id": "4-sa9",
+  "code": "SA9",
+  "title": "Pinceladas de ficción",
+  "subtitle": "Cuenta una historia completa con el mínimo de palabras y una imagen inclusiva: domina la elipsis, sustituye comodines por palabras exactas, detecta sesgos icónicos y publica tu infografía en la antología «Relatos en un Click».",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "4.º de Primaria · Segundo Ciclo",
+  "trimester": "3.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · Dar voz y dar forma",
+  "mission": {
+    "badge": "Misión SA9 · Antología «Relatos en un Click»",
+    "headline": "¡Di mucho con muy poco y crea una imagen que no discrimine a nadie!",
+    "contextStory": "¡Llegamos al gran broche final de 4.º de Primaria! Tras dar voz entrevistando en la SA7 y comprender a fondo a los personajes en la SA8, convertimos nuestra clase en un taller de historias relámpago. Descubriremos el arte del microrrelato: cómo encerrar una historia completa —con inicio, giro y final sorprendente— en muy pocas palabras aplicando la elipsis («menos es más») y eligiendo palabras exactas sin redundancias. Además, afilaremos nuestra «Lupa del icono» para detectar estereotipos en las imágenes, lograr un verdadero matrimonio texto-imagen inclusivo y publicar nuestra antología con QR «Relatos en un Click» celebrándola en una Gala de lectura expresiva.",
+    "challengeQuestion": "¿Cómo podemos contar una historia completa con el mínimo de palabras y una imagen que no discrimine a nadie?",
+    "finalProductTitle": "Antología de Microrrelatos Infográficos «Relatos en un Click» (con QR y Gala de lectura expresiva)",
+    "finalProductDescription": "Una infografía multimodal (digital con QR, postal literaria o infografía con audiocápsula) que une un microrrelato completo con elipsis y palabras precisas con una imagen inclusiva que dialoga con el texto, compartida con lectura expresiva en la Gala de antología.",
+    "emotionalPause": "Crear algo breve, redondo y memorable produce una enorme satisfacción, y mirar críticamente las imágenes nos recuerda que también los iconos comunican y pueden incluir o dejar fuera a alguien. En la Mesa de «Críticos Amigos» pulimos juntos cada palabra con amabilidad y respeto.",
+    "campBaseNote": "Supera las 6 estaciones de Pinceladas de Ficción para desbloquear el Simulador de la Antología «Relatos en un Click». Si dudas en algún reto, tu tutor socrático pulirá cada frase e icono contigo paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Microrrelato (historia completa y giro)",
+      "definition": "Relato literario brevísimo que, pese a ocupar unas pocas líneas, encierra una historia entera (situación, conflicto o giro y desenlace sorprendente), a diferencia de una frase suelta o un resumen incompleto.",
+      "example": "«Faltaba un minuto de recreo y el balón rodó hacia la esquina donde nadie jugaba. Al pasárselo a todos, el partido empezó de verdad.»",
+      "supportNote": "EN: Microstory / Flash fiction · VA: Microrelat · AR: قصة قصيرة جداً (qissa qasira jiddan)"
+    },
+    {
+      "term": "Elipsis narrativa («menos es más»)",
+      "definition": "Recurso literario que consiste en callar o sugerir aquello que el lector puede imaginar por sí mismo para dar fuerza e intriga al relato, sin eliminar nunca los datos esenciales para entender la historia.",
+      "example": "En vez de explicar «estuvo triste horas y luego decidió salir en bici», escribir: «Dejó el paraguas roto en la entrada y salió a pedalear bajo el arcoíris».",
+      "supportNote": "EN: Narrative ellipsis · VA: El·lipsi narrativa · AR: الحذف الإيحائي (al-hadhf al-iha'i)"
+    },
+    {
+      "term": "Precisión léxica y redundancia",
+      "definition": "Elegir el sustantivo, verbo o adjetivo exacto para que una sola palabra sustituya a tres palabras vagas o repetitivas (redundancia como «subir arriba» o «persona que apaga fuegos»).",
+      "example": "En vez de «un hombre muy rápido que corría mucho sin hacer ruido», precisar: «un corredor sigiloso».",
+      "supportNote": "EN: Lexical precision & redundancy · VA: Precisió lèxica i redundància · AR: الدقة اللغوية وتجنب الحشو (al-diqqa al-lughawiya)"
+    },
+    {
+      "term": "Sesgo icónico y estereotipo visual",
+      "definition": "Idea fija o exclusión escondida en un icono o dibujo cuando representa siempre al mismo tipo de persona (p. ej., solo chicos en deportes o solo chicas cuidando) y deja fuera la diversidad real.",
+      "example": "Cambiar un icono de «científicos» donde solo salen hombres mayores por un icono inclusivo con diversidad de género, edades o capacidades.",
+      "supportNote": "EN: Visual bias & stereotype · VA: Biaix icònic i estereotip · AR: التحيز البصري والصور النمطية (al-tahayyuz al-basari)"
+    },
+    {
+      "term": "Matrimonio texto-imagen",
+      "definition": "Relación de colaboración en una infografía donde el texto y la imagen se complementan y aportan significados nuevos en conjunto, en lugar de usar la imagen como mero adorno o repetición.",
+      "example": "El texto dice «Abrió el libro y encontró una salida»; la imagen muestra una llave brotando de las páginas iluminadas.",
+      "supportNote": "EN: Text-image synergy · VA: Relació text-imatge · AR: تكامل النص والصورة (takamul al-nass wal-sura)"
+    },
+    {
+      "term": "Lectura expresiva",
+      "definition": "Lectura en voz alta preparada con cuidado donde el volumen, la entonación y, sobre todo, las pausas antes del giro final hacen que un texto tan breve cobre vida e impacte al público.",
+      "example": "Hacer una pausa silenciosa de un segundo justo antes de leer la última frase sorprendente del microrrelato.",
+      "supportNote": "EN: Expressive reading · VA: Lectura expressiva · AR: القراءة المعبرة (al-qira'a al-mu'abbira)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE5",
+      "title": "Producción multimodal de infografías y lectura expresiva en la Gala",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE8",
+      "title": "Creación literaria breve: estructura del microrrelato, síntesis y elipsis",
+      "officialText": "Leer, interpretar y analizar obras o fragmentos literarios adecuados a su desarrollo, estableciendo relaciones entre ellos e identificando el género literario y sus convenciones fundamentales, para iniciarse en el reconocimiento de la literatura como manifestación artística y fuente de placer, conocimiento e inspiración para crear textos de intención literaria."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión sobre el léxico: palabras precisas que evitan la redundancia",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    },
+    {
+      "id": "CE10",
+      "title": "Mirada crítica e inclusiva sobre el lenguaje icónico y las imágenes",
+      "officialText": "Poner las propias prácticas comunicativas al servicio de la convivencia democrática utilizando un lenguaje no discriminatorio e inclusivo, detectando y rechazando los abusos de poder a través de la palabra para favorecer un uso no solo eficaz sino también ético del lenguaje."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "8.2-mic",
+      "competencyId": "CE8",
+      "oaId": "OA1",
+      "oaTitle": "Comprender la estructura del microrrelato y la síntesis narrativa",
+      "saberBasico": "C · Estructura del microrrelato (inicio, giro y final breve) y síntesis narrativa",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL1",
+        "CCEC1",
+        "CCEC3"
+      ],
+      "classroomRisk": "Confundir «breve» con «incompleto» o escribir un resumen plano sin giro final.",
+      "teacherInterventionTip": "Usa la prueba de los tres latidos en el organizador: situación inicial + giro o chispa + desenlace sorprendente."
+    },
+    {
+      "id": "8.2-eli",
+      "competencyId": "CE8",
+      "oaId": "OA2",
+      "oaTitle": "Aplicar la técnica de la elipsis para «contar mucho con poco»",
+      "saberBasico": "C · La elipsis: sugerir sin decirlo todo, conservando lo esencial",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL1",
+        "CCEC3",
+        "CCEC4"
+      ],
+      "classroomRisk": "Explicarlo todo con exceso de detalle o, al contrario, recortar tanto que se pierda el sentido clave de la historia.",
+      "teacherInterventionTip": "Mantén visible el cartel de la elipsis: calla lo que el lector puede completar en su mente, pero conserva la pista indispensable."
+    },
+    {
+      "id": "9.1-pre",
+      "competencyId": "CE9",
+      "oaId": "OA3",
+      "oaTitle": "Elegir sustantivos y adjetivos precisos que evitan la redundancia",
+      "saberBasico": "D · Léxico preciso: una palabra exacta ahorra tres palabras vagas o redundantes",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Mantener palabras comodín («cosa», «hacer», «muy grande») o redundancias («salir afuera», «volver a repetir»).",
+      "teacherInterventionTip": "Aplica el termómetro de palabras precisas con el diccionario: reta a sustituir cada rodeos de 3-4 palabras por 1 término exacto."
+    },
+    {
+      "id": "10.1-ses",
+      "competencyId": "CE10",
+      "oaId": "OA4",
+      "oaTitle": "Analizar la relación texto-imagen y detectar sesgos en el lenguaje icónico",
+      "saberBasico": "B · Detección de sesgos y estereotipos en iconos y uso de imágenes inclusivas",
+      "block": "Bloque B · Comunicación y Convivencia",
+      "descriptors": [
+        "CCL5",
+        "CD1",
+        "CC3"
+      ],
+      "classroomRisk": "No detectar estereotipos visuales (quién aparece siempre y quién falta) o elegir iconos excluyentes en la infografía.",
+      "teacherInterventionTip": "Aplica la pregunta de «La lupa del icono»: ¿quién está representado aquí, quién falta y cómo podemos hacerlo inclusivo para todos?"
+    },
+    {
+      "id": "5.1-inf",
+      "competencyId": "CE5",
+      "oaId": "OA5",
+      "oaTitle": "Diseñar una infografía multimodal que integre texto e imagen inclusiva",
+      "saberBasico": "B · Producción multimodal: infografía «Relatos en un Click» donde imagen y texto se complementan",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD2",
+        "CD3",
+        "CC3"
+      ],
+      "classroomRisk": "Usar una imagen meramente decorativa que repite lo ya dicho o descuidar el equilibrio visual de la infografía.",
+      "teacherInterventionTip": "Comprueba el «matrimonio texto-imagen»: ¿la imagen añade una pista o emoción nueva que hace crecer al microrrelato?"
+    },
+    {
+      "id": "5.1-lec",
+      "competencyId": "CE5",
+      "oaId": "OA6",
+      "oaTitle": "Presentar su microrrelato con lectura expresiva en la gala",
+      "saberBasico": "B · Lectura expresiva cuidando pausas, ritmo y entonación en la Gala de antología",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CCL5",
+        "CCEC1"
+      ],
+      "classroomRisk": "Leer rápido y sin pausas un texto tan breve, desperdiciando el impacto del giro final.",
+      "teacherInterventionTip": "Ensaya en parejas marcando en lápiz una pausa clara (//) justo antes de la última frase del microrrelato."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-mic",
+      "criterionId": "8.2-mic",
+      "dimension": "Estructura y síntesis del microrrelato",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "No cuenta una historia completa."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Cuenta algo, pero incompleto o disperso."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "El microrrelato cuenta una historia entera de forma breve."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Historia redonda con giro o final sorprendente en muy pocas palabras."
+        }
+      ]
+    },
+    {
+      "id": "rub-eli",
+      "criterionId": "8.2-eli",
+      "dimension": "Elipsis",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Lo cuenta todo, sin sugerir."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Intenta la elipsis, pero calla lo esencial o nada."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Usa la elipsis: sugiere sin decirlo todo."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Domina la elipsis; lo no dicho da fuerza y hace pensar al lector."
+        }
+      ]
+    },
+    {
+      "id": "rub-pre",
+      "criterionId": "9.1-pre",
+      "dimension": "Precisión léxica",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Palabras vagas y redundancia."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Alguna palabra precisa; aún hay relleno."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Usa palabras precisas que evitan la redundancia."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Cada palabra está elegida; no sobra ni falta nada."
+        }
+      ]
+    },
+    {
+      "id": "rub-inc",
+      "criterionId": "10.1-ses",
+      "dimension": "Texto-imagen inclusiva",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Imagen que no encaja o que discrimina."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Imagen correcta pero poco inclusiva o poco ligada al texto."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Imagen inclusiva que complementa el texto."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Imagen inclusiva y original que dialoga con el texto y lo potencia."
+        }
+      ]
+    },
+    {
+      "id": "rub-inf",
+      "criterionId": "5.1-inf",
+      "dimension": "Infografía y lectura",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Infografía pobre o lectura sin preparar."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Producto o lectura irregulares."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Infografía clara y lectura expresiva del microrrelato."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Infografía cuidada e integrada y lectura que da vida al relato."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st49-1",
+      "order": 1,
+      "title": "La historia relámpago",
+      "subtitle": "Estructura del microrrelato y síntesis narrativa: historia completa, giro y final sorprendente",
+      "phase": "Fase 1 · Enganchar",
+      "sessionsRef": "Sesión 1",
+      "icon": "Sparkles",
+      "accentColor": "amber",
+      "criterionIds": [
+        "8.2-mic"
+      ],
+      "oaIds": [
+        "OA1"
+      ],
+      "saberBasicoSummary": "Rasgos del microrrelato: brevedad extrema con historia completa (inicio, giro y final) frente a frases sueltas o incompletas.",
+      "introStory": "¡Bienvenidos al taller de historias relámpago! En la Sesión 1 aceptamos un reto eléctrico: contar algo emocionante en apenas dos o tres líneas. Pero cuidado con la trampa más frecuente de la unidad: «breve» NO significa «incompleto». ¡Vamos a descubrir cómo cabe una historia entera en un relámpago!",
+      "helperPoster": {
+        "title": "Mural de Microrrelatos Modelo (Sesión 1)",
+        "subtitle": "Tres ingredientes para que una historia mínima sea redonda",
+        "items": [
+          {
+            "label": "1. Historia completa",
+            "detail": "Aunque dure dos líneas, tiene situación inicial, chispa o conflicto y cierre."
+          },
+          {
+            "label": "2. Giro o sorpresa",
+            "detail": "La última frase cambia la mirada del lector o revela algo inesperado."
+          },
+          {
+            "label": "3. Título que cuenta",
+            "detail": "En un microrrelato el título no adorna: ahorra palabras y forma parte de la historia."
+          },
+          {
+            "label": "Error frecuente",
+            "detail": "«Microrrelato incompleto»: escribir una frase descriptiva suelta sin que ocurra nada."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa creativa · El rayo literario",
+        "prompt": "¿Por qué a veces una historia de tres líneas con un giro sorprendente se recuerda durante días enteros?"
+      },
+      "challenges": [
+        {
+          "id": "ch49-1-1",
+          "conceptTag": "corto-no-es-incompleto",
+          "conceptLabel": "Distinguir un microrrelato completo de una frase incompleta",
+          "type": "case-analysis",
+          "typeLabel": "Historia relámpago",
+          "criterionId": "8.2-mic",
+          "oaId": "OA1",
+          "saberBasico": "C · Diferencia entre microrrelato completo (inicio, giro y cierre) y texto incompleto",
+          "prompt": "En el taller de la Sesión 1 leéis cuatro textos muy breves. ¿Cuál es un auténtico MICRORRELATO con historia entera y giro final?",
+          "contextCard": {
+            "badge": "Sesión 1 · Ficha 1 (Riesgo: confundir corto con incompleto)",
+            "title": "Cuatro textos breves sobre la mesa",
+            "body": "Comprueba en cada texto si hay un personaje o situación, un giro y un cierre que hace pensar al lector.",
+            "highlight": "Ser breve es fácil; contar una historia completa en pocas palabras es el verdadero arte."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«El parque tenía muchos árboles verdes y tres bancos de madera.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es solo una descripción breve sin acción, sin conflicto y sin giro: no cuenta una historia."
+            },
+            {
+              "id": "o2",
+              "text": "«Ayer fui al colegio, comí macarrones, jugué un rato y luego me fui a dormir.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una lista rutinaria de acciones sin chispa, sin tensión ni giro final."
+            },
+            {
+              "id": "o3",
+              "text": "«EL GUARDIÁN DEL FARO: Cada noche encendía la torre para guiar a los barcos, hasta que una tormenta apagó la luz y descubrió cientos de barquitos iluminándole la costa a él.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o4",
+              "text": "«Cuando abrió la puerta del desván oyó un ruido extraño y…»",
+              "isCorrect": false,
+              "wrongHintBrief": "Se corta en mitad de la acción sin cierre: está incompleto."
+            }
+          ],
+          "positiveFeedback": "¡Microrrelato redondo! En una sola oración tiene situación habitual, conflicto (la tormenta apaga la torre) y un giro emotivo inolvidable (los barcos iluminan al faro).",
+          "missionConnection": "Esta distinción evita el error más frecuente de toda la SA9 («microrrelato incompleto»).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-1-1-a",
+              "stepTitle": "Paso 1 · Descarta lo que NO es una historia",
+              "question": "¿Por qué «El parque tenía muchos árboles verdes» y «Cuando abrió la puerta oyó un ruido y…» no son microrrelatos completos?",
+              "clue": "En uno no ocurre ninguna acción y el otro se queda cortado sin final.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Porque uno solo describe un lugar sin suceso y el otro deja la historia a medias.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Un microrrelato necesita historia completa de principio a fin."
+                },
+                {
+                  "id": "s2",
+                  "text": "Porque son demasiado largos.",
+                  "isRightDirection": false,
+                  "feedback": "El problema no es la longitud, sino que les falta acción o desenlace."
+                }
+              ]
+            },
+            {
+              "id": "soc49-1-1-b",
+              "stepTitle": "Paso 2 · Descubre el giro en el guardián del faro",
+              "question": "¿Qué giro inesperado cierra la historia del guardián del faro?",
+              "clue": "Observa quién ayudaba siempre a quién… y qué ocurre al final.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Quien siempre iluminaba a los barcos termina siendo iluminado por ellos cuando más lo necesita.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Ese giro convierte dos líneas en un microrrelato memorable."
+                },
+                {
+                  "id": "s4",
+                  "text": "No pasa nada sorprendente.",
+                  "isRightDirection": false,
+                  "feedback": "El intercambio de papeles (los barcos iluminando al faro) es un giro precioso."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-1-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · ¿Microrrelato completo?",
+            "prompt": "¿Cuál de estos textos es un microrrelato completo con giro?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Construyó un muro altísimo para que nadie le molestara; al terminarlo descubrió que había dejado la puerta por fuera.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«El muro era alto, gris y de ladrillos grandes.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es solo una descripción sin historia."
+              },
+              {
+                "id": "r3",
+                "text": "«Empezó a poner ladrillos el lunes y…»",
+                "isCorrect": false,
+                "wrongHintBrief": "Está inacabado."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Inicio, acción y giro irónico en dos líneas redondas.",
+            "socraticMiniHint": "Verifica siempre los 3 latidos: situación + giro + final."
+          }
+        },
+        {
+          "id": "ch49-1-2",
+          "conceptTag": "poder-del-titulo-microrrelato",
+          "conceptLabel": "Aprovechar el título como parte activa del microrrelato",
+          "type": "editing-lab",
+          "typeLabel": "Títulos que cuentan",
+          "criterionId": "8.2-mic",
+          "oaId": "OA1",
+          "saberBasico": "C · Función narrativa del título en la síntesis del microrrelato",
+          "prompt": "Lee este microrrelato sin título: «Alineó a sus tropas de madera sobre el tablero, respiró hondo y movió el primer peón. Su abuelo sonrió desde el otro lado de la mesa». ¿Qué título añade sentido y completa la historia con elegancia?",
+          "contextCard": {
+            "badge": "Truco del microrrelato · Sesión 1",
+            "title": "El título también cuenta",
+            "body": "En un texto tan breve, el título ayuda a situar el escenario o a multiplicar el giro sin gastar palabras en el cuerpo.",
+            "highlight": "Elige un título evocador que dialogue con el giro («tropas de madera» → partida de ajedrez con el abuelo)."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Batalla de domingo»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«Microrrelato número tres de lengua castellana»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una etiqueta escolar que desperdicia la oportunidad literaria del título."
+            },
+            {
+              "id": "o3",
+              "text": "«Un niño y su abuelo juegan al ajedrez el domingo porque no hay guerra de verdad»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es larguísimo y destripa la sorpresa antes de empezar a leer."
+            },
+            {
+              "id": "o4",
+              "text": "«Sin título»",
+              "isCorrect": false,
+              "wrongHintBrief": "Renunciar al título quita fuerza al microrrelato."
+            }
+          ],
+          "positiveFeedback": "¡Título de antología! «Batalla de domingo» mantiene el juego de la batalla épica y, al leer «su abuelo sonrió», el lector sonríe al descubrir el ajedrez familiar.",
+          "missionConnection": "Un título inteligente ahorra líneas y engancha desde el primer segundo en «Relatos en un Click».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-1-2-a",
+              "stepTitle": "Paso 1 · ¿Debe destripar la sorpresa?",
+              "question": "Si el título dice «Un niño y su abuelo juegan al ajedrez porque no hay guerra», ¿queda alguna sorpresa al leer las dos líneas?",
+              "clue": "Piensa en el efecto de leer primero «tropas» y descubrir al final que es una partida con el abuelo.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No: destripa el juego y gasta demasiadas palabras.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Un buen título sugiere sin estropear el giro."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, cuanto más largo y explicado mejor.",
+                  "isRightDirection": false,
+                  "feedback": "En el microrrelato, explicar todo de golpe apaga el encanto."
+                }
+              ]
+            },
+            {
+              "id": "soc49-1-2-b",
+              "stepTitle": "Paso 2 · El juego de «Batalla de domingo»",
+              "question": "¿Por qué «Batalla de domingo» funciona tan bien con el texto?",
+              "clue": "Une dos mundos: «batalla» (las piezas de madera) + «domingo» (tarde en familia).",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque es breve, despierta curiosidad y cobra todo su sentido cálido al llegar al final.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Título breve + doble sentido = oro literario."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque no tiene nada que ver con la historia.",
+                  "isRightDirection": false,
+                  "feedback": "Justo al revés: conecta directamente con las tropas de ajedrez y la tarde con el abuelo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-1-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Mejor título",
+            "prompt": "Microrrelato: «Se apagó el último botón de la pantalla y, por primera vez en toda la tarde, escuchó la risa de sus amigos en el patio». ¿Qué título funciona mejor?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Batería al 0 %»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Redacción corta sobre dejar la tablet»",
+                "isCorrect": false,
+                "wrongHintBrief": "Suena a deber escolar, no a título literario."
+              },
+              {
+                "id": "r3",
+                "text": "«Se le acabó la pila a la consola y escuchó a sus amigos jugar en el recreo»",
+                "isCorrect": false,
+                "wrongHintBrief": "Repite toda la historia entera en el título."
+              }
+            ],
+            "positiveFeedback": "¡Genial! «Batería al 0 %» añade información clave en tres palabras y potencia el final.",
+            "socraticMiniHint": "El título perfecto es breve, sugerente y suma sentido sin repetir el texto."
+          }
+        },
+        {
+          "id": "ch49-1-3",
+          "conceptTag": "girar-resumen-en-microrrelato",
+          "conceptLabel": "Diferenciar un microrrelato literario de un simple resumen",
+          "type": "case-analysis",
+          "typeLabel": "No es un resumen",
+          "criterionId": "8.2-mic",
+          "oaId": "OA1",
+          "saberBasico": "C · Diferencia entre síntesis literaria con giro y mero resumen esquemático",
+          "prompt": "Dos alumnos intentan escribir un microrrelato sobre una bicicleta nueva. ¿Cuál logra una verdadera síntesis literaria con impacto en vez de un resumen plano?",
+          "contextCard": {
+            "badge": "Sesiones 1 y 6 · Riesgo: microrrelato que es un resumen",
+            "title": "Resumen vs. Microrrelato",
+            "body": "Un resumen cuenta rápido muchos hechos sin emoción («A hizo X, luego Y y acabó Z»); un microrrelato enfoca un instante decisivo con giro.",
+            "highlight": "Busca el texto que enfoca un momento vivo y deja una chispa en el lector."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Esta historia va de una niña que recibió una bici por su cumple, practicó tres días, se cayó una vez y al final aprendió a montar muy bien.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Empieza como resumen («Esta historia va de…») y cuenta varios días de forma plana sin emoción ni giro."
+            },
+            {
+              "id": "o2",
+              "text": "«SIN RUEDINES: Miró atrás para pedirle a su padre que no soltara el sillín. Él ya aplaudía a veinte metros, sonriendo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "«Resumen: aprendió a montar en bici.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es literalmente una frase-resumen sin escena."
+            },
+            {
+              "id": "o4",
+              "text": "«La bici era roja con timbre plateado y pedales negros.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es solo una descripción física del objeto, sin historia."
+            }
+          ],
+          "positiveFeedback": "¡Pura emoción en 22 palabras! «SIN RUEDINES» enfoca el segundo exacto del descubrimiento y el giro te arranca una sonrisa instantánea.",
+          "missionConnection": "Aprender a enfocar un solo instante decisivo hará brillar tu borrador en la Sesión 6.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-1-3-a",
+              "stepTitle": "Paso 1 · Mira el enfoque de la cámara",
+              "question": "¿Cuál de los textos cuenta varios días de golpe («practicó tres días, se cayó…») y cuál hace un primer plano de un único segundo mágico?",
+              "clue": "Fíjate en la escena en que mira hacia atrás y ve a su padre aplaudiendo a veinte metros.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "«SIN RUEDINES» enfoca un único segundo mágico donde descubre que ya pedalea sola.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En un microrrelato, un segundo bien enfocado vale más que un resumen de una semana."
+                },
+                {
+                  "id": "s2",
+                  "text": "«Esta historia va de…» hace un primer plano emocionante.",
+                  "isRightDirection": false,
+                  "feedback": "«Esta historia va de…» es la fórmula típica de un resumen, no de un relato vivo."
+                }
+              ]
+            },
+            {
+              "id": "soc49-1-3-b",
+              "stepTitle": "Paso 2 · Siente el giro",
+              "question": "¿Qué descubre el lector sin que el narrador tenga que decir «ya sabía montar en bici»?",
+              "clue": "Su padre está a veinte metros aplaudiendo y ella sigue pedaleando.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Que ya ha aprendido a montar sola sin darse cuenta, gracias al giro visual y la elipsis.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Eso es síntesis literaria de nivel 4."
+                },
+                {
+                  "id": "s4",
+                  "text": "Que la bicicleta estaba rota.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: pedaleaba tan bien que avanzó veinte metros sola."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-1-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · Instante o resumen",
+            "prompt": "¿Cuál de estas frases es una escena de microrrelato y NO un resumen?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Sopló las velas deseando ser valiente; al abrir los ojos vio que había dejado de temblar.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Este cuento trata de una fiesta de cumpleaños donde alguien venció el miedo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Este cuento trata de…» es un resumen."
+              },
+              {
+                "id": "r3",
+                "text": "«Había una tarta de chocolate con nueve velas.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es solo una descripción sin acción ni giro."
+              }
+            ],
+            "positiveFeedback": "¡Precioso! Enfocas un instante concreto y el lector siente la magia al instante.",
+            "socraticMiniHint": "Huye siempre de «Esta historia va de…» y mete al lector directamente dentro del momento clave."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st49-2",
+      "order": 2,
+      "title": "La lupa del icono y el matrimonio texto-imagen",
+      "subtitle": "Detectar sesgos y estereotipos en los iconos y lograr que imagen y texto se complementen",
+      "phase": "Fase 2 · Explorar",
+      "sessionsRef": "Sesiones 2-3",
+      "icon": "Search",
+      "accentColor": "teal",
+      "criterionIds": [
+        "10.1-ses",
+        "5.1-inf"
+      ],
+      "oaIds": [
+        "OA4",
+        "OA5"
+      ],
+      "saberBasicoSummary": "Detección crítica de sesgos y estereotipos en el lenguaje icónico (quién aparece y quién falta) y diseño de infografías donde texto e imagen se complementan.",
+      "introStory": "¡Saca «La lupa del icono»! En las sesiones 2 y 3 descubrimos que las imágenes también hablan… y a veces esconden estereotipos que dejan fuera a muchas personas. Además, aprenderemos el secreto del «matrimonio texto-imagen»: en una buena infografía la imagen no repite lo que ya dice el texto ni es un simple adorno, ¡le añade un significado nuevo!",
+      "helperPoster": {
+        "title": "La Lupa del Icono y Matrimonio Texto-Imagen (Sesiones 2-3)",
+        "subtitle": "Mirada crítica e inclusiva para nuestra antología «Relatos en un Click»",
+        "items": [
+          {
+            "label": "Detecta el sesgo",
+            "detail": "Mira cualquier icono y pregunta: ¿aparece siempre el mismo perfil?, ¿quién falta aquí?, ¿refuerza algún estereotipo?"
+          },
+          {
+            "label": "Icono inclusivo",
+            "detail": "Representa diversidad real (chicas y chicos en ciencia o deporte, distintas edades, culturas o movilidad) o usa símbolos universales que no excluyan."
+          },
+          {
+            "label": "Imagen decorativa (evitar)",
+            "detail": "Poner una foto que no aporta nada o solo repite literalmente lo ya escrito."
+          },
+          {
+            "label": "Matrimonio texto-imagen",
+            "detail": "El texto cuenta una parte y la imagen aporta una pista, emoción o giro que completa la historia."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa creativa · Mirada inclusiva",
+        "prompt": "¿Alguna vez te has fijado en un cartel o icono de la calle o de internet donde solo aparecía un tipo de persona? ¿Cómo lo harías más inclusivo?"
+      },
+      "challenges": [
+        {
+          "id": "ch49-2-1",
+          "conceptTag": "detectar-sesgo-iconico",
+          "conceptLabel": "Detectar sesgos y estereotipos escondidos en iconos cotidianos",
+          "type": "case-analysis",
+          "typeLabel": "La lupa del icono",
+          "criterionId": "10.1-ses",
+          "oaId": "OA4",
+          "saberBasico": "B · Detección de sesgos y estereotipos en el lenguaje icónico (CE10)",
+          "prompt": "Analizáis una colección de iconos para la revista del colegio: el icono de «Fútbol y ciencia» muestra solo a chicos, y el icono de «Cuidar y limpiar el aula» muestra solo a chicas con falda. ¿Qué detecta «La lupa del icono»?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 2 (Riesgo: no ver el sesgo)",
+            "title": "¿Quién aparece y quién falta?",
+            "body": "Icono 1 («Ciencia y deporte»): solo siluetas masculinas.\nIcono 2 («Cuidados y limpieza»): solo siluetas femeninas.",
+            "highlight": "Un icono comunica valores incluso sin palabras: revisa siempre si encasilla o excluye."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Un claro sesgo de género (estereotipo visual): asocia ciencia y deporte solo a chicos y cuidados solo a chicas, excluyendo la diversidad real de nuestra clase.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "No hay ningún sesgo porque son solo dibujitos pequeños y las imágenes nunca comunican ideas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Las imágenes sí comunican mensajes muy potentes y pueden reforzar estereotipos."
+            },
+            {
+              "id": "o3",
+              "text": "El único problema es que los iconos deberían estar pintados de color naranja.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cambiar el color no resuelve el estereotipo de quién aparece y quién falta."
+            },
+            {
+              "id": "o4",
+              "text": "Que sobran personas: deberíamos quitar para siempre las tareas de cuidado del aula.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cuidar el aula es cosa de todos; lo que falla es asignarlo visualmente solo a un género."
+            }
+          ],
+          "positiveFeedback": "¡Lupa afinadísima! Has detectado exactamente el estereotipo visual y has visto quién faltaba en cada icono.",
+          "missionConnection": "Esta mirada crítica (CE10) garantiza que nuestra antología «Relatos en un Click» respete e incluya a todo el mundo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-2-1-a",
+              "stepTitle": "Paso 1 · Pregunta quién falta",
+              "question": "En el icono de «Ciencia y deporte» donde solo salen chicos, ¿quién falta aunque en nuestra clase participe igual?",
+              "clue": "Piensa en todas las científicas y deportistas que conoces y en tus compañeras de 4.º.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Faltan las chicas (y diversidad de personas): el icono encasilla esas actividades como «solo de chicos».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Preguntar «¿quién falta?» destapa el sesgo al instante."
+                },
+                {
+                  "id": "s2",
+                  "text": "No falta nadie.",
+                  "isRightDirection": false,
+                  "feedback": "Las chicas también hacen ciencia y deporte, y los chicos también cuidan y limpian."
+                }
+              ]
+            },
+            {
+              "id": "soc49-2-1-b",
+              "stepTitle": "Paso 2 · Solución inclusiva",
+              "question": "¿Cómo rediseñarías esos dos iconos para que no discriminen a nadie?",
+              "clue": "Incluye figuras diversas en ambos ámbitos o símbolos universales del objeto (microscopio, balón, escoba/manos diversas).",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Mostrando diversidad (chicas y chicos) tanto en ciencia y deporte como en cuidados del aula.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Así se diseña un lenguaje icónico inclusivo."
+                },
+                {
+                  "id": "s4",
+                  "text": "Dejando el estereotipo tal cual.",
+                  "isRightDirection": false,
+                  "feedback": "Mantener estereotipos perpetúa exclusiones."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-2-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Icono inclusivo",
+            "prompt": "Vas a elegir un icono de «Juego en el recreo» para tu infografía. ¿Cuál es el más inclusivo?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Un icono donde aparecen niños y niñas diversos —incluyendo una persona en silla de ruedas— compartiendo un juego en círculo.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Un icono donde un solo grupo excluye a un compañero en un rincón.",
+                "isCorrect": false,
+                "wrongHintBrief": "Refuerza la exclusión en lugar de la inclusión."
+              },
+              {
+                "id": "r3",
+                "text": "Un cartel que pone «Solo para los más rápidos».",
+                "isCorrect": false,
+                "wrongHintBrief": "Discrimina y deja fuera a parte del grupo."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Representar la diversidad real hace que cualquiera se sienta parte de la antología.",
+            "socraticMiniHint": "Comprueba siempre si alguien podría sentirse excluido al mirar tu icono."
+          }
+        },
+        {
+          "id": "ch49-2-2",
+          "conceptTag": "matrimonio-texto-imagen-complementario",
+          "conceptLabel": "Distinguir una imagen que complementa el texto de una imagen decorativa",
+          "type": "case-analysis",
+          "typeLabel": "Matrimonio texto-imagen",
+          "criterionId": "5.1-inf",
+          "oaId": "OA5",
+          "saberBasico": "B · Relación complementaria entre texto e imagen en una infografía (evitar imagen decorativa)",
+          "prompt": "Tu microrrelato dice: «Durante años buscó un tesoro por medio mundo; al volver a casa, abrió el último cajón y comprendió que ya era millonario». ¿Qué imagen crea un verdadero «MATRIMONIO TEXTO-IMAGEN» que añade significado nuevo en lugar de repetir?",
+          "contextCard": {
+            "badge": "Sesión 3 · Ficha 3 (Riesgo: imagen decorativa)",
+            "title": "Texto + Imagen = Historia completa",
+            "body": "Si la imagen solo muestra un cofre de monedas, contradice o empobrece el giro; si muestra algo inesperado dentro del cajón, ¡la imagen completa el secreto del microrrelato!",
+            "highlight": "Pregúntate: ¿qué pista nueva aporta la imagen que el texto calló con elipsis?"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Una ilustración limpia de un cajón abierto lleno de dibujos infantiles, cartas de su familia y fotos de amigos sonriendo (revelando visualmente cuál era el verdadero «tesoro»).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Un fondo lleno de estrellas y corazones sueltos que no tienen relación con el cajón ni con el viaje.",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una imagen puramente decorativa que no dialoga con el texto."
+            },
+            {
+              "id": "o3",
+              "text": "Un dibujo de un mapa del mundo exactamente igual que la palabra «mundo» sin revelar nada nuevo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Solo repite literalmente una palabra del principio y desaprovecha el poder visual del giro."
+            },
+            {
+              "id": "o4",
+              "text": "No poner ninguna imagen y dejar media hoja en blanco.",
+              "isCorrect": false,
+              "wrongHintBrief": "En una infografía multimodal texto e imagen trabajan en equipo."
+            }
+          ],
+          "positiveFeedback": "¡Matrimonio texto-imagen de nivel 4! El texto guarda el secreto («comprendió que ya era millonario») y la imagen del cajón con cartas y dibujos revela la emoción sin añadir ni una sola palabra.",
+          "missionConnection": "Esta magia entre elipsis escrita y pista visual es el alma de «Relatos en un Click».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-2-2-a",
+              "stepTitle": "Paso 1 · Mira lo que calla el texto",
+              "question": "El texto dice «abrió el último cajón y comprendió que ya era millonario», pero ¿dice qué había dentro del cajón?",
+              "clue": "No lo dice: ahí dejó un espacio abierto para la imaginación… ¡o para la imagen!",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No lo dice: deja espacio para que la imagen del cajón con cartas y fotos revele que su tesoro era el afecto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Cuando la imagen aporta lo que el texto calla, los dos se multiplican."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, explica cada objeto del cajón durante tres párrafos.",
+                  "isRightDirection": false,
+                  "feedback": "Relee el microrrelato: el texto no menciona qué contiene el cajón."
+                }
+              ]
+            },
+            {
+              "id": "soc49-2-2-b",
+              "stepTitle": "Paso 2 · Compara decorativo vs. complementario",
+              "question": "¿Por qué unas estrellas sueltas de adorno son peores que el cajón con cartas y fotos?",
+              "clue": "Comprueba qué imagen hace pensar y emociona más al leer las dos líneas.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque el cajón con recuerdos dialoga con el texto y potencia el giro, mientras las estrellas solo rellenan hueco.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Imagen que dialoga y potencia = nivel Avanzado."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque las estrellas ocupan menos tinta.",
+                  "isRightDirection": false,
+                  "feedback": "No es cuestión de tinta, sino de aportar significado nuevo a la historia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-2-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Imagen que suma",
+            "prompt": "Microrrelato: «Soltó por fin el miedo y dio el primer paso en el aire». ¿Qué imagen aporta un giro visual divertido y complementario?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Un polluelo pequeño saltando desde su nido abriendo las alas por primera vez.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Un marco de florecitas genéricas sin relación con el salto.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es solo adorno decorativo."
+              },
+              {
+                "id": "r3",
+                "text": "Una foto de un cuaderno cerrado.",
+                "isCorrect": false,
+                "wrongHintBrief": "No conecta con el microrrelato."
+              }
+            ],
+            "positiveFeedback": "¡Qué giro tan bonito! Sin escribir «era un pájaro», la imagen completa el microrrelato.",
+            "socraticMiniHint": "Busca la imagen que revela una pista o emoción que el texto no tuvo que explicar."
+          }
+        },
+        {
+          "id": "ch49-2-3",
+          "conceptTag": "equilibrio-infografia-inclusiva",
+          "conceptLabel": "Combinar jerarquía visual, imagen inclusiva y licencia libre en la infografía",
+          "type": "decision",
+          "typeLabel": "Criterio de infografía",
+          "criterionId": "5.1-inf",
+          "oaId": "OA5",
+          "saberBasico": "B · Diseño claro de infografía multimodal con tipografía legible e icono libre inclusivo",
+          "prompt": "Observas dos infografías modelo en la Sesión 3. ¿Qué combinación hace que una infografía de microrrelato se entienda «en un click»?",
+          "contextCard": {
+            "badge": "Sesión 3 · Infografías modelo",
+            "title": "Claridad visual + inclusión",
+            "body": "Nuestra antología se llama «Relatos en un Click» porque debe leerse con limpieza, emoción y respeto en segundos.",
+            "highlight": "Menos ruido visual + título claro + texto breve legible + imagen inclusiva libre."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Título destacado, microrrelato breve con buen contraste de color y espacio libre alrededor, un icono inclusivo libre que dialoga con el texto y firma + QR de la antología.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Seis tipos de letra distintos en amarillo sobre fondo blanco, diez iconos amontonados tapando las palabras y sin título.",
+              "isCorrect": false,
+              "wrongHintBrief": "El exceso de fuentes, el bajo contraste y los iconos sobre el texto impiden leer la historia."
+            },
+            {
+              "id": "o3",
+              "text": "Escribir el microrrelato en tamaño diminuto en una esquina y llenar el resto con publicidad.",
+              "isCorrect": false,
+              "wrongHintBrief": "El microrrelato y su imagen complementaria deben ser los protagonistas."
+            },
+            {
+              "id": "o4",
+              "text": "Usar un icono estereotipado copiado sin permiso porque «quedaba gracioso».",
+              "isCorrect": false,
+              "wrongHintBrief": "Incumple tanto la inclusión (CE10) como el uso ético de bancos libres."
+            }
+          ],
+          "positiveFeedback": "¡Criterio gráfico de 10! Aire visual, contraste legible, icono inclusivo complementario y QR convierten tu relato en una pieza de antología.",
+          "missionConnection": "Aplicarás exactamente estas reglas en el Taller digital de la Sesión 8.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-2-3-a",
+              "stepTitle": "Paso 1 · Legibilidad en un click",
+              "question": "¿Se lee mejor letra oscura con buen contraste y espacio alrededor, o letra amarilla sobre fondo blanco tapada por diez iconos?",
+              "clue": "Piensa en alguien que abre tu QR en una tablet o en el pasillo del cole.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Con buen contraste, tipografía clara y espacio libre para que cada palabra respire.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En una infografía también «menos es más»."
+                },
+                {
+                  "id": "s2",
+                  "text": "Con seis fuentes distintas y diez iconos encima del texto.",
+                  "isRightDirection": false,
+                  "feedback": "Eso genera ruido visual y hace ilegible el microrrelato."
+                }
+              ]
+            },
+            {
+              "id": "soc49-2-3-b",
+              "stepTitle": "Paso 2 · Ética e inclusión",
+              "question": "¿Qué dos comprobaciones éticas hacemos sobre el icono antes de publicarlo?",
+              "clue": "Recuerda la Sesión 2 (sesgos) y las licencias libres.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Que sea inclusivo (sin estereotipos) y proceda de un banco libre o creación propia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Sobresaliente! Estética + ética en perfecto equilibrio."
+                },
+                {
+                  "id": "s4",
+                  "text": "Ninguna, basta con que ocupe mucho espacio.",
+                  "isRightDirection": false,
+                  "feedback": "Siempre verificamos inclusión y banco libre antes de publicar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-2-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Regla del diseño limpio",
+            "prompt": "¿Por qué conviene dejar espacios vacíos («aire») alrededor del microrrelato y del icono en tu infografía?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Porque guía la mirada del lector, hace legible cada palabra y da fuerza al diálogo entre texto e imagen.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Porque se nos olvidó terminar el diseño.",
+                "isCorrect": false,
+                "wrongHintBrief": "El espacio libre es una decisión profesional de diseño, no un olvido."
+              },
+              {
+                "id": "r3",
+                "text": "Para esconder el título.",
+                "isCorrect": false,
+                "wrongHintBrief": "Al contrario: el espacio libre hace destacar el título y el relato."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! El aire visual hace brillar tu texto y tu icono.",
+            "socraticMiniHint": "Recuerda: «menos es más» vale tanto para las palabras como para el diseño visual."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st49-3",
+      "order": 3,
+      "title": "Menos es más (El taller de la elipsis)",
+      "subtitle": "Aplicar la elipsis: sugerir sin decirlo todo y conservar siempre las pistas esenciales",
+      "phase": "Fase 3 · Explicar",
+      "sessionsRef": "Sesión 4",
+      "icon": "Feather",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "8.2-eli"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Uso consciente de la elipsis narrativa: suprimir explicaciones obvias que el lector puede imaginar sin eliminar los datos clave.",
+      "introStory": "¡Sacad las tijeras literarias! En la Sesión 4 practicamos la técnica secreta de los maestros del microrrelato: la ELIPSIS. Consiste en callar lo que el lector puede imaginar por sí mismo para que su cabeza complete la escena. Eso sí: ¡cuidado con cortar la pieza esencial que hace que todo se entienda!",
+      "helperPoster": {
+        "title": "Cartel de la Elipsis · «Menos es más» (Sesión 4)",
+        "subtitle": "Cómo cortar lo que sobra sin romper la historia",
+        "items": [
+          {
+            "label": "Qué SÍ puedes callar",
+            "detail": "Pasos obvios («se levantó, se puso los zapatos, abrió la puerta…») y explicaciones repetidas que el lector deduce solo."
+          },
+          {
+            "label": "Qué NO puedes borrar",
+            "detail": "La pista clave que sostiene el giro o permite entender quién actúa y qué ocurre."
+          },
+          {
+            "label": "Prueba de lectura",
+            "detail": "Dale tu texto recortado a un compañero: ¿lo entiende y le hace pensar? ¡Entonces la elipsis funciona!"
+          },
+          {
+            "label": "Fuerza de lo no dicho",
+            "detail": "Cuando sugieres en vez de explicar, el lector se convierte en coautor de la historia."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa creativa · El lector detective",
+        "prompt": "¿Por qué resulta más emocionante imaginar lo que ocurrió entre dos frases que leer una explicación larga de cada paso?"
+      },
+      "challenges": [
+        {
+          "id": "ch49-3-1",
+          "conceptTag": "aplicar-elipsis-quitando-obvio",
+          "conceptLabel": "Aplicar la elipsis quitando pasos obvios que el lector imagina",
+          "type": "editing-lab",
+          "typeLabel": "Tijeras de elipsis",
+          "criterionId": "8.2-eli",
+          "oaId": "OA2",
+          "saberBasico": "C · Aplicación de la elipsis suprimiendo detalles obvios para dar fuerza al microrrelato",
+          "prompt": "Aplica la elipsis a este texto largo y explicado de más: «Inés tenía mucho miedo de subir al escenario a leer su poema. Se levantó de la silla, caminó paso a paso por el pasillo, subió tres escalones, cogió el papel, respiró hondo, leyó muy bien y al final todo el público le aplaudió mucho porque lo hizo genial y perdió el miedo». ¿Qué versión domina la elipsis sin perder la emoción?",
+          "contextCard": {
+            "badge": "Sesión 4 · Ficha 4",
+            "title": "Texto original sin elipsis (56 palabras)",
+            "body": "Demasiados pasos mecánicos («se levantó, caminó, subió tres escalones») y explicación final innecesaria («perdió el miedo»).",
+            "highlight": "Quita el relleno obvio y deja que el lector imagine el salto entre el temblor y el aplauso."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«El papel le temblaba entre los dedos al pronunciar el primer verso; cuando levantó la vista, el auditorio entero aplaudía de pie.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«Inés caminó, subió escalones y ya.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Ha borrado lo esencial (el miedo, el poema y el aplauso): cae en el riesgo de quitar lo clave."
+            },
+            {
+              "id": "o3",
+              "text": "Dejar las 56 palabras y añadir dos párrafos más explicando el color de la silla y de las zapatillas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Añadir detalles irrelevantes es lo contrario de la elipsis."
+            },
+            {
+              "id": "o4",
+              "text": "«Aplaudieron mucho.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Recorta tanto que ya no sabemos quién actuó ni qué miedo superó."
+            }
+          ],
+          "positiveFeedback": "¡Elipsis magistral! De 56 palabras pasas a 23: el lector siente el miedo («el papel le temblaba»), imagina toda la lectura y vibra con el aplauso final.",
+          "missionConnection": "Esta tijera literaria te coloca directamente en el nivel 4 de la dimensión «Elipsis».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-3-1-a",
+              "stepTitle": "Paso 1 · ¿Qué pasos puede imaginar el lector solo?",
+              "question": "Si lees «El papel le temblaba al pronunciar el primer verso», ¿hace falta contar que antes se levantó de la silla y subió tres escalones?",
+              "clue": "El lector deduce automáticamente que ya está en el escenario con miedo.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No hace falta: el lector completa esos pasos solo y la escena gana muchísima fuerza.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Callar los pasos obvios da ritmo y emoción."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, hay que contar cada paso del pasillo.",
+                  "isRightDirection": false,
+                  "feedback": "Contar cada paso mecánico le quita brillo al momento clave."
+                }
+              ]
+            },
+            {
+              "id": "soc49-3-1-b",
+              "stepTitle": "Paso 2 · Evita borrar lo esencial",
+              "question": "¿Por qué «Aplaudieron mucho» se pasa de tijera y falla?",
+              "clue": "Comprueba si un lector nuevo entendería qué historia ocurrió.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque elimina la pista esencial del temblor y del verso: sin eso no hay historia ni superación.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! La elipsis calla lo obvio, nunca lo esencial."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque es demasiado larga.",
+                  "isRightDirection": false,
+                  "feedback": "Al revés: borró lo imprescindible."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-3-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Aplicar elipsis",
+            "prompt": "¿Cuál de estas versiones aplica bien la elipsis para sugerir que la niña por fin se hizo amiga del perro asustado?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«El primer día el cachorro gruñó tras la verja; el séptimo, apoyó el hocico tibio en su mano.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«El día 1 gruñó, el día 2 le dio agua, el día 3 se acercó un poco, el día 4 lo acarició, el día 5 movió la cola, el día 6 jugó y el día 7 fueron amigos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Cuenta día por día sin elipsis."
+              },
+              {
+                "id": "r3",
+                "text": "«El perro.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Borra toda la historia."
+              }
+            ],
+            "positiveFeedback": "¡Precioso salto elíptico del día 1 al día 7! El lector imagina toda la paciencia de esa semana.",
+            "socraticMiniHint": "Salta del principio al momento decisivo dejando que el lector imagine lo que pasó en medio."
+          }
+        },
+        {
+          "id": "ch49-3-2",
+          "conceptTag": "no-quitar-lo-esencial",
+          "conceptLabel": "Detectar cuándo una elipsis se pasa y borra información esencial",
+          "type": "case-analysis",
+          "typeLabel": "Límite de la elipsis",
+          "criterionId": "8.2-eli",
+          "oaId": "OA2",
+          "saberBasico": "C · Equilibrio de la elipsis: conservar las pistas necesarias para la comprensión",
+          "prompt": "Un alumno quiso acortar tanto su microrrelato de la llave de la biblioteca que lo dejó así: «La encontró. Abrió. Sonrió». ¿Qué diagnóstico acertado le darías en el taller?",
+          "contextCard": {
+            "badge": "Sesión 4 · Riesgo: quitar lo esencial",
+            "title": "Demasiada tijera",
+            "body": "Borrador recortado: «La encontró. Abrió. Sonrió.»",
+            "highlight": "Pregúntate como lector: ¿qué encontró?, ¿qué abrió?, ¿por qué sonrió?"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Se ha pasado con la elipsis: ha borrado lo esencial (qué encontró y qué abrió) y el lector no puede imaginar la historia ni el giro.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Es perfecto porque cuantas menos palabras haya, mejor, aunque nadie entienda nada.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si nadie puede reconstruir la historia, la elipsis no funciona."
+            },
+            {
+              "id": "o3",
+              "text": "Le faltan diez páginas de introducción.",
+              "isCorrect": false,
+              "wrongHintBrief": "No necesita diez páginas, solo devolver 2 o 3 pistas concretas (p. ej., la llave, el libro polvoriento y qué descubrió)."
+            },
+            {
+              "id": "o4",
+              "text": "El problema es que sonrió en pasado.",
+              "isCorrect": false,
+              "wrongHintBrief": "El tiempo verbal está bien; lo que faltan son las pistas clave del relato."
+            }
+          ],
+          "positiveFeedback": "¡Diagnóstico exacto! Has pillado el límite de la elipsis: si borras las pistas clave, el lector se queda a oscuras.",
+          "missionConnection": "Este criterio te ayuda a distinguir el nivel 2 («calla lo esencial») del nivel 4 («lo no dicho da fuerza y hace pensar»).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-3-2-a",
+              "stepTitle": "Paso 1 · Ponte en los ojos de un lector nuevo",
+              "question": "Si lees solo «La encontró. Abrió. Sonrió» sin saber nada antes, ¿sabes si encontró una moneda, una llave o una carta?",
+              "clue": "El pronombre «la» no tiene referente.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No se sabe nada: faltan las pistas básicas para imaginar la escena.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Quitar lo esencial rompe la magia de la elipsis."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, se adivina al instante que es una llave en una biblioteca.",
+                  "isRightDirection": false,
+                  "feedback": "Solo lo sabemos porque lo leímos en el enunciado; el texto solo no da ninguna pista."
+                }
+              ]
+            },
+            {
+              "id": "soc49-3-2-b",
+              "stepTitle": "Paso 2 · Devuelve lo mínimo imprescindible",
+              "question": "¿Cómo quedaría en equilibrio perfecto devolviendo solo las pistas clave?",
+              "clue": "Libro polvoriento + llave + giro sobre abrir nuevos mundos.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "«Al abrir el libro polvoriento cayó una llave antigua; no abría ninguna puerta, pero abrió un lector nuevo en ella.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Breve, sugerente y completamente comprensible."
+                },
+                {
+                  "id": "s4",
+                  "text": "Dejar solo «Sonrió.»",
+                  "isRightDirection": false,
+                  "feedback": "Una palabra suelta no cuenta ninguna historia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-3-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · ¿Buena elipsis o falta lo esencial?",
+            "prompt": "¿Cuál de estas tres versiones mantiene el equilibrio perfecto de la elipsis?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Dejó la mochila junto a la puerta y corrió al abrazo de su abuela; los dos meses de distancia desaparecieron en un segundo.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«La dejó. Corrió. Desapareció.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Borra lo esencial y resulta incomprensible."
+              },
+              {
+                "id": "r3",
+                "text": "«Primero bajó del tren azul de las 17:15, luego cruzó la calle, tocó el timbre, saludó, soltó la mochila azul…»",
+                "isCorrect": false,
+                "wrongHintBrief": "Lo cuenta todo sin usar la elipsis."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Ni exceso de detalle ni tijera ciega: equilibrio perfecto.",
+            "socraticMiniHint": "Comprueba dos preguntas: ¿sobra algo obvio? ¿Falta algo indispensable para entenderlo?"
+          }
+        },
+        {
+          "id": "ch49-3-3",
+          "conceptTag": "elipsis-gramatical-y-narrativa",
+          "conceptLabel": "Eliminar repeticiones innecesarias del sujeto o verbo para aligerar el microrrelato",
+          "type": "editing-lab",
+          "typeLabel": "Aligerar la frase",
+          "criterionId": "8.2-eli",
+          "oaId": "OA2",
+          "saberBasico": "C · Elipsis gramatical y narrativa para evitar repeticiones pesadas en el microrrelato",
+          "prompt": "Observa esta frase cargada de repeticiones: «La luna brillaba sobre el tejado y el gato observaba sobre el tejado; el gato saltó al tejado vecino y la luna siguió al gato». ¿Qué versión aplica mejor la elipsis para ganar ritmo poético y brevedad?",
+          "contextCard": {
+            "badge": "Taller «Menos es más» · Ritmo",
+            "title": "Limpiar repeticiones con elipsis",
+            "body": "En español, omitir palabras ya sobrentendidas (sujeto o lugar repetido) hace que las frases suenen limpias y musicales.",
+            "highlight": "Conserva la imagen mágica del gato y la luna eliminando las palabras repetidas."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Bajo la luna llena, el gato saltó al tejado vecino; ella, fiel, lo siguió en silencio.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«El tejado tenía un gato y el tejado tenía luna y el gato estaba en el tejado con la luna.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Repite todavía más veces «tejado», «gato» y «luna»."
+            },
+            {
+              "id": "o3",
+              "text": "«Saltó y siguió.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Borra a los dos protagonistas (gato y luna) y se pierde la escena."
+            },
+            {
+              "id": "o4",
+              "text": "«La luna brillaba mucho arriba en el cielo oscuro de la noche nocturna.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Añade redundancias («noche nocturna», «arriba en el cielo») y elimina al gato."
+            }
+          ],
+          "positiveFeedback": "¡Qué musicalidad! Con apenas 16 palabras desaparecen todas las repeticiones y la escena brilla como una pincelada.",
+          "missionConnection": "Limpiar repeticiones libera espacio en tu infografía para que cada palabra brille.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-3-3-a",
+              "stepTitle": "Paso 1 · Cuenta cuántas veces se repetía «tejado» y «gato»",
+              "question": "En la frase original aparecen 3 veces «tejado» y 3 veces «gato». ¿Necesita el lector oír esas palabras tantas veces?",
+              "clue": "Basta con nombrarlas una vez y usar pronombres o elipsis después.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No: nombrar «luna», «gato» y «tejado» una sola vez y usar «ella» / «lo» hace la frase mucho más ágil.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así ahorras palabras y ganas belleza."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, hay que repetirlos cuatro veces por si acaso.",
+                  "isRightDirection": false,
+                  "feedback": "Las repeticiones pesadas estropean el ritmo de un microrrelato."
+                }
+              ]
+            },
+            {
+              "id": "soc49-3-3-b",
+              "stepTitle": "Paso 2 · Mantén las dos figuras clave",
+              "question": "¿Por qué «Saltó y siguió» no sirve como solución?",
+              "clue": "Sin nombrar a la luna ni al gato, el lector no ve la escena.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque borra a los personajes esenciales de la imagen.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Brevedad con sentido siempre."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque tiene demasiadas palabras.",
+                  "isRightDirection": false,
+                  "feedback": "Justo al revés: quitó lo indispensable."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-3-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Quitar repetición",
+            "prompt": "Condensa «El reloj sonó, el reloj avisó del final y los niños recogieron las cosas del patio»:",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Sonó el timbre y el patio entero volvió al silencio.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«El reloj sonó el reloj y el reloj avisó.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Repite tres veces «reloj»."
+              },
+              {
+                "id": "r3",
+                "text": "«Sonó.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Demasiado incompleto."
+              }
+            ],
+            "positiveFeedback": "¡Qué pincelada tan limpia! Breve, visual y con gran fuerza.",
+            "socraticMiniHint": "Deja solo las palabras con carga de imagen y borra los sustantivos repetidos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st49-4",
+      "order": 4,
+      "title": "El termómetro de las palabras precisas",
+      "subtitle": "Sustituir palabras comodín y evitar redundancias para ahorrar espacio y ganar fuerza",
+      "phase": "Fase 3 · Explicar",
+      "sessionsRef": "Sesión 5",
+      "icon": "SlidersHorizontal",
+      "accentColor": "rose",
+      "criterionIds": [
+        "9.1-pre"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Sustitución de palabras vagas/comodín y eliminación de redundancias mediante sustantivos, verbos y adjetivos precisos.",
+      "introStory": "¡En un microrrelato cada palabra paga alquiler! En la Sesión 5 comprobamos una ley asombrosa: una sola palabra precisa ahorra tres palabras vagas y elimina las redundancias («subir arriba», «volver a repetir»). ¡A afinar el vocabulario con el diccionario!",
+      "helperPoster": {
+        "title": "Termómetro de Palabras Precisas (Sesión 5)",
+        "subtitle": "Una palabra exacta vale por tres palabras comodín",
+        "items": [
+          {
+            "label": "Adiós a los comodines",
+            "detail": "Sustituye «cosa», «hacer», «decir», «muy grande», «muy rápido» por palabras exactas (brújula, construir, susurrar, gigantesco, veloz)."
+          },
+          {
+            "label": "Caza redundancias",
+            "detail": "Elimina repeticiones innecesarias: «subir arriba» → subir; «bajar abajo» → bajar; «salir afuera» → salir; «volver a repetir» → repetir."
+          },
+          {
+            "label": "Verbos que pintan",
+            "detail": "«Caminar muy despacio y sin ruido» (6 palabras) → «deslizarse» o «caminar sigilosamente» (1-2 palabras)."
+          },
+          {
+            "label": "Cada palabra cuenta",
+            "detail": "En el nivel 4 de la rúbrica, «cada palabra está elegida; no sobra ni falta nada»."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa creativa · Palabras con peso",
+        "prompt": "¿Qué verbo o sustantivo preciso te gusta más porque en una sola palabra encierra una escena entera (como «susurrar», «relámpago» o «zarpar»)?"
+      },
+      "challenges": [
+        {
+          "id": "ch49-4-1",
+          "conceptTag": "una-palabra-precisa-por-tres-vagas",
+          "conceptLabel": "Sustituir rodeos vagos por una sola palabra precisa",
+          "type": "editing-lab",
+          "typeLabel": "Condensación léxica",
+          "criterionId": "9.1-pre",
+          "oaId": "OA3",
+          "saberBasico": "D · Sustitución de palabras vagas y perífrasis por sustantivos, verbos y adjetivos precisos",
+          "prompt": "Ahorra espacio y multiplica la fuerza de esta oración llena de rodeos: «La niña habló en voz muy bajita para que nadie oyera mientras miraba el libro viejo lleno de polvo». ¿Qué versión sustituye mejor las palabras vagas por términos precisos?",
+          "contextCard": {
+            "badge": "Sesión 5 · Ficha 5 (Riesgo: seguir usando comodines)",
+            "title": "Regla: 1 palabra precisa ahorra 3 vagas",
+            "body": "Rodeos a condensar: «habló en voz muy bajita» · «libro viejo lleno de polvo».",
+            "highlight": "Busca un verbo exacto para hablar muy bajo y un adjetivo exacto para «lleno de polvo»."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«La niña susurró mientras contemplaba el volumen polvoriento.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«La niña hizo una cosa con la voz bajita mirando una cosa vieja con cosas grises encima.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Abusa de la palabra comodín «cosa» tres veces y alarga la oración sin precisar."
+            },
+            {
+              "id": "o3",
+              "text": "«La niña gritó muchísimo mirando un cuaderno nuevo y limpio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Cambia el significado original («gritó» y «limpio» son justo lo opuesto)."
+            },
+            {
+              "id": "o4",
+              "text": "«La niña habló en voz muy, muy, muy bajita mirando el libro muy viejo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Repetir «muy» no aporta precisión ni ahorra palabras."
+            }
+          ],
+          "positiveFeedback": "¡De 18 palabras a solo 8! «Susurró», «contemplaba» y «volumen polvoriento» ahorran espacio y crean una atmósfera cinematográfica.",
+          "missionConnection": "Esta precisión léxica te permite contar muchísimo dentro de la infografía de «Relatos en un Click».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-4-1-a",
+              "stepTitle": "Paso 1 · Condensa «habló en voz muy bajita»",
+              "question": "¿Qué único verbo significa «hablar en voz muy baja para no ser oído»?",
+              "clue": "Empieza por «su-» y suena casi como el viento suave.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "«Susurró» (una sola palabra en lugar de cinco).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! «Susurró» ahorra cuatro palabras y suena precioso."
+                },
+                {
+                  "id": "s2",
+                  "text": "«Hizo una cosa con la voz».",
+                  "isRightDirection": false,
+                  "feedback": "«Cosa» es comodín vago y gasta más palabras."
+                }
+              ]
+            },
+            {
+              "id": "soc49-4-1-b",
+              "stepTitle": "Paso 2 · Condensa «lleno de polvo»",
+              "question": "¿Qué adjetivo preciso sustituye a «lleno de polvo»?",
+              "clue": "Deriva de «polvo» + «-iento».",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "«Polvoriento».",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! «Volumen polvoriento» dice todo en dos palabras exactas."
+                },
+                {
+                  "id": "s4",
+                  "text": "«Con cosas grises encima».",
+                  "isRightDirection": false,
+                  "feedback": "Eso da un rodeo vago y poco preciso."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-4-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Sustituir 4 palabras por 1",
+            "prompt": "¿Qué verbo preciso sustituye a «salió en barco del puerto iniciando un viaje»?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Zarpó»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Hizo un viaje flotando»",
+                "isCorrect": false,
+                "wrongHintBrief": "Usa el verbo comodín «hizo» y gasta cuatro palabras."
+              },
+              {
+                "id": "r3",
+                "text": "«Se fue por el agua»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue siendo un rodeo vago."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Zarpó» encierra toda la partida del barco en cinco letras.",
+            "socraticMiniHint": "Busca en tu vocabulario el verbo exacto que ya contiene toda la escena."
+          }
+        },
+        {
+          "id": "ch49-4-2",
+          "conceptTag": "eliminar-redundancias",
+          "conceptLabel": "Detectar y eliminar redundancias innecesarias",
+          "type": "editing-lab",
+          "typeLabel": "Cazador de redundancias",
+          "criterionId": "9.1-pre",
+          "oaId": "OA3",
+          "saberBasico": "D · Detección y supresión de redundancias léxicas (pleonasmos innecesarios)",
+          "prompt": "En un borrador de microrrelato se han colado varias redundancias: «Salió afuera del portal, subió arriba a la bicicleta y volvió a repetir la misma ruta anterior». ¿Qué edición limpia TODAS las redundancias?",
+          "contextCard": {
+            "badge": "Sesión 5 · Sin relleno ni redundancias",
+            "title": "Palabras que dicen dos veces lo mismo",
+            "body": "Redundancias ocultas: salir + afuera · subir + arriba · volver a + repetir · misma + anterior.",
+            "highlight": "Si una palabra ya contiene la dirección o la repetición, la segunda sobra."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Salió del portal, subió a la bicicleta y repitió la ruta.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«Salió afuera del portal, subió hacia arriba a la bici y volvió a repetir otra vez la ruta.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Añade todavía más redundancias («hacia arriba», «otra vez»)."
+            },
+            {
+              "id": "o3",
+              "text": "«Entró adentro del portal y bajó abajo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Cambia la historia y crea dos redundancias nuevas («entrar adentro», «bajar abajo»)."
+            },
+            {
+              "id": "o4",
+              "text": "«Salió afuera, subió arriba.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Mantiene intactas las dos redundancias."
+            }
+          ],
+          "positiveFeedback": "¡Limpieza total! En 10 palabras nítidas desaparecen cuatro redundancias y el microrrelato gana velocidad y elegancia.",
+          "missionConnection": "Limpiar redundancias te ayuda a lograr el nivel 4: «no sobra ni falta nada».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-4-2-a",
+              "stepTitle": "Paso 1 · Analiza «salir afuera» y «subir arriba»",
+              "question": "¿Se puede salir «hacia adentro» o subir «hacia abajo»?",
+              "clue": "El propio verbo ya incluye la dirección.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No: «salir» ya implica hacia fuera y «subir» ya implica hacia arriba; «afuera» y «arriba» sobran.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Borrar lo redundante hace tu texto mucho más profesional."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, sin «arriba» nadie entiende qué significa subir.",
+                  "isRightDirection": false,
+                  "feedback": "Todo el mundo sabe que subir es ir hacia arriba."
+                }
+              ]
+            },
+            {
+              "id": "soc49-4-2-b",
+              "stepTitle": "Paso 2 · Analiza «volvió a repetir»",
+              "question": "Si el verbo «repetir» ya significa «volver a hacer algo», ¿qué sobra en «volvió a repetir»?",
+              "clue": "Basta con uno de los dos.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Sobra «volvió a»: basta con decir «repitió» (o «volvió a hacer»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Cero redundancias, máxima precisión."
+                },
+                {
+                  "id": "s4",
+                  "text": "No sobra nada.",
+                  "isRightDirection": false,
+                  "feedback": "«Volver a repetir» dice dos veces «de nuevo»."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-4-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · Sin redundancias",
+            "prompt": "¿Cuál de estas frases está LIBRE de redundancias?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«Bajó al patio y recogió el balón.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«Bajó abajo al patio con sus propios pies.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Bajó abajo» es una redundancia."
+              },
+              {
+                "id": "r3",
+                "text": "«Entró adentro y volvió a repetir la jugada otra vez.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Tiene dos redundancias seguidas («entró adentro» y «volvió a repetir otra vez»)."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Limpia, directa y sin relleno.",
+            "socraticMiniHint": "Revisa siempre si alguna palabra solo repite una idea que el verbo ya dice."
+          }
+        },
+        {
+          "id": "ch49-4-3",
+          "conceptTag": "desterrar-verbo-comodin-hacer",
+          "conceptLabel": "Sustituir verbos comodín («hacer», «poner», «tener») por verbos exactos",
+          "type": "editing-lab",
+          "typeLabel": "Verbos con precisión",
+          "criterionId": "9.1-pre",
+          "oaId": "OA3",
+          "saberBasico": "D · Sustitución de verbos comodín («hacer», «tener», «poner») por verbos precisos",
+          "prompt": "En este microrrelato se ha colado tres veces el verbo comodín «hacer»: «Hizo un puente de papel, hizo un dibujo de dos manos unidas e hizo una sonrisa al verlo». ¿Qué versión sustituye los tres «hizo» por verbos precisos?",
+          "contextCard": {
+            "badge": "Termómetro léxico · Sesión 5",
+            "title": "El comodín «hacer»",
+            "body": "El verbo «hacer» sirve para casi todo, pero justamente por eso pinta muy poco en una historia literaria.",
+            "highlight": "Cambia cada «hizo» por el verbo exacto de la acción: construir/plegar, trazar/dibujar, esbozar/sonreír."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«Plegó un puente de papel, trazó dos manos unidas y sonrió al contemplarlo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«Hizo una cosa de papel, puso una cosa de manos y tuvo una cara feliz.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Cambia «hacer» por otros comodines igual de vagos («cosa», «puso», «tuvo»)."
+            },
+            {
+              "id": "o3",
+              "text": "«Hizo, hizo e hizo un puente.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Mantiene la repetición y pierde la escena."
+            },
+            {
+              "id": "o4",
+              "text": "«Rompió el puente de papel y lloró.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Cambia totalmente la historia original por la contraria."
+            }
+          ],
+          "positiveFeedback": "¡Qué precisión! «Plegó», «trazó» y «sonrió al contemplarlo» eliminan el comodín «hacer» y dejan ver cada movimiento con nitidez.",
+          "missionConnection": "Cuando cambias «hacer» por verbos exactos, tu microrrelato cobra vida propia.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-4-3-a",
+              "stepTitle": "Paso 1 · Mira cómo se forma un puente de papel",
+              "question": "¿Qué verbo pinta con exactitud doblar papel para crear una figura?",
+              "clue": "Igual que en papiroflexia: «plegar» (o «doblar»).",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "«Plegó».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En una palabra ves sus manos doblando el papel."
+                },
+                {
+                  "id": "s2",
+                  "text": "«Hizo una cosa».",
+                  "isRightDirection": false,
+                  "feedback": "«Hizo una cosa» no deja ver ninguna acción concreta."
+                }
+              ]
+            },
+            {
+              "id": "soc49-4-3-b",
+              "stepTitle": "Paso 2 · Cambia «hizo una sonrisa»",
+              "question": "¿Cómo se dice «hizo una sonrisa» en una sola palabra más natural y precisa?",
+              "clue": "Convierte «sonrisa» en su verbo.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "«Sonrió».",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Ahorras dos palabras y suena cien veces más literario."
+                },
+                {
+                  "id": "s4",
+                  "text": "«Tuvo una cara feliz».",
+                  "isRightDirection": false,
+                  "feedback": "Eso gasta cuatro palabras y usa el comodín «tuvo»."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-4-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Cambiar «hacer»",
+            "prompt": "Sustituye «hizo una carrera» en «Al sonar el silbato, hizo una carrera hasta la línea»:",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«esprintó» (o «corrió»)",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«hizo una cosa rápida»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue usando «hizo» y «cosa»."
+              },
+              {
+                "id": "r3",
+                "text": "«puso velocidad»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Puso» también es un verbo comodín poco literario aquí."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! «Esprintó» ahorra dos palabras y transmite energía pura.",
+            "socraticMiniHint": "Siempre que veas «hacer + sustantivo», busca el verbo propio de esa acción."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st49-5",
+      "order": 5,
+      "title": "Primer plano y Mesa de «Críticos Amigos»",
+      "subtitle": "Redactar el microrrelato con giro sorprendente y pulirlo podando lo que sobra",
+      "phase": "Fase 4 · Elaborar",
+      "sessionsRef": "Sesiones 6-7",
+      "icon": "ClipboardCheck",
+      "accentColor": "sky",
+      "criterionIds": [
+        "8.2-mic",
+        "8.2-eli"
+      ],
+      "oaIds": [
+        "OA1",
+        "OA2"
+      ],
+      "saberBasicoSummary": "Escritura del primer plano con giro final y coevaluación «Críticos Amigos» centrada en quitar lo que sobra y verificar que se entiende la historia.",
+      "introStory": "¡Acción en el taller de escritura! En la Sesión 6 redactamos el borrador de nuestro microrrelato buscando un giro que atrape al lector, y en la Sesión 7 pasamos por la Mesa de «Críticos Amigos». Recuerda la regla de oro de esta mesa: ¡el objetivo es PODAR lo que sobra, nunca alargar el texto!",
+      "helperPoster": {
+        "title": "Lista de Cotejo «Críticos Amigos» (Sesiones 6-7)",
+        "subtitle": "Tres preguntas mágicas para pulir un microrrelato",
+        "items": [
+          {
+            "label": "1. ¿Tiene historia y giro?",
+            "detail": "Comprueba que no sea un resumen plano y que el final sorprenda o emocione."
+          },
+          {
+            "label": "2. ¿Sobra alguna palabra?",
+            "detail": "Riesgo Sesión 7: alargar en vez de pulir. Propón qué palabras o frases se pueden podar con elipsis o precisión."
+          },
+          {
+            "label": "3. ¿Se entiende sin que el autor lo explique?",
+            "detail": "Si el compañero necesita explicarte aparte qué pasó, falta una pista esencial."
+          },
+          {
+            "label": "Amabilidad concreta",
+            "detail": "Valora primero lo que impacta y sugiere dos podas o ajustes claros."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa creativa · El arte de podar",
+        "prompt": "¿Por qué a veces quitar cinco palabras sobrantes hace que un microrrelato brille el doble?"
+      },
+      "challenges": [
+        {
+          "id": "ch49-5-1",
+          "conceptTag": "crear-giro-sorprendente",
+          "conceptLabel": "Rematar un borrador con un giro final que sorprenda y emocione",
+          "type": "editing-lab",
+          "typeLabel": "Giro final",
+          "criterionId": "8.2-mic",
+          "oaId": "OA1",
+          "saberBasico": "C · Construcción de un cierre con giro sorprendente en el borrador del microrrelato",
+          "prompt": "Tienes este arranque para «El último minuto del recreo»: «Faltaba un minuto para el timbre y el partido iba empatado. El balón rodó hacia la esquina donde nadie jugaba…». ¿Qué frase final crea un verdadero GIRO sorprendente y emotivo?",
+          "contextCard": {
+            "badge": "Sesión 6 · Ficha 6 (Riesgo: final plano)",
+            "title": "Preparar el remate del microrrelato",
+            "body": "Inicio: «Faltaba un minuto para el timbre y el partido iba empatado. El balón rodó hacia la esquina donde nadie jugaba…»",
+            "highlight": "El lector espera un gol individual: sorpréndelo cambiando el sentido de «ganar»."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«…y entonces sonó el timbre y volvimos a clase.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es un cierre plano y previsible sin giro ni emoción."
+            },
+            {
+              "id": "o2",
+              "text": "«…Al pasar el balón a quien miraba desde la esquina, descubrieron que el partido de verdad acababa de empezar.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "«…y el balón era redondo, blanco y negro y de goma.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Desvía el final a una descripción del objeto y corta la historia sin cierre."
+            },
+            {
+              "id": "o4",
+              "text": "«…y al final todo salió bien y fin.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es un resumen vago que no muestra ninguna escena ni giro."
+            }
+          ],
+          "positiveFeedback": "¡Giro de nivel 4! Cuando el lector creía que el partido terminaba, el gesto inclusivo hace que «el partido de verdad» acabe de empezar.",
+          "missionConnection": "Un giro así se graba en la memoria de quien lee tu infografía «en un click».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-5-1-a",
+              "stepTitle": "Paso 1 · ¿Qué espera el lector al leer «faltaba un minuto y el partido iba empatado»?",
+              "question": "Normalmente, ¿qué espera quien lee esa primera frase?",
+              "clue": "Piensa en un final típico de deporte.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Que alguien marque un gol o que suene el timbre y se acabe el partido.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y el giro consiste justo en darle la vuelta a esa expectativa."
+                },
+                {
+                  "id": "s2",
+                  "text": "Que describan de qué material está hecho el balón.",
+                  "isRightDirection": false,
+                  "feedback": "Eso rompería la tensión narrativa."
+                }
+              ]
+            },
+            {
+              "id": "soc49-5-1-b",
+              "stepTitle": "Paso 2 · El juego de palabras del giro",
+              "question": "¿Por qué emociona cerrar diciendo que «el partido de verdad acababa de empezar» justo en el último minuto?",
+              "clue": "Contrasta «faltaba un minuto para acabar» con «acababa de empezar».",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque da la vuelta al reloj y muestra que incluir a todos vale más que el marcador.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Un giro redondo que une literatura e inclusión."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque nadie entiende qué pasó.",
+                  "isRightDirection": false,
+                  "feedback": "Se entiende perfectamente y además hace pensar al lector."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-5-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo rápido · Cierre con chispa",
+            "prompt": "Completa con giro: «Llevaba toda la mañana buscando sus gafas por toda la casa hasta que se miró en el espejo…»",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«…y las descubrió posadas tranquilamente sobre su frente.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«…y siguió buscando por el pasillo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No cierra la historia ni aporta giro."
+              },
+              {
+                "id": "r3",
+                "text": "«…y el espejo era rectangular.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Describe un objeto sin cerrar el conflicto."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Un cierre breve, visual y con sonrisa inmediata.",
+            "socraticMiniHint": "Sorprende al lector resolviendo la escena desde un ángulo inesperado."
+          }
+        },
+        {
+          "id": "ch49-5-2",
+          "conceptTag": "criticos-amigos-podar-no-alargar",
+          "conceptLabel": "Aplicar la Mesa de «Críticos Amigos» para podar lo que sobra (y no alargar)",
+          "type": "case-analysis",
+          "typeLabel": "Mesa de Críticos Amigos",
+          "criterionId": "8.2-eli",
+          "oaId": "OA2",
+          "saberBasico": "C · Coevaluación de microrrelatos enfocada en podar redundancias y verificar comprensión",
+          "prompt": "En la Sesión 7 (Mesa de «Críticos Amigos») lees el borrador de un compañero: «LA BICICLETA SIN MAPA: Un día por la mañana temprano, Leo subió arriba a su bicicleta vieja de color azul y soltó el mapa de papel porque prefirió elegir el sendero nuevo. Comprendió que el mapa sobraba: su mejor brújula era la curiosidad». ¿Qué devolución cumple exactamente la regla de la Sesión 7?",
+          "contextCard": {
+            "badge": "Sesión 7 · Riesgo: alargar en vez de pulir",
+            "title": "Preguntas del checklist: ¿sobra algo?, ¿se entiende?",
+            "body": "El objetivo de «Críticos Amigos» en la SA9 es quitar relleno y redundancias, NO convertir el microrrelato en un cuento largo.",
+            "highlight": "Valora el giro y propone podas concretas para que el texto brille aún más."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "«¡Me encanta tu frase final sobre la brújula y la curiosidad! Para pulirlo te propongo podar lo que sobra: quita “un día por la mañana temprano”, quita la redundancia “arriba” y “de papel” (un mapa ya suele serlo). Quedaría rapidísimo y clarísimo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "«Es demasiado corto: añade dos párrafos explicando qué desayunó Leo y quién le compró la bicicleta.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Cae justo en el riesgo de la Sesión 7: alargar el microrrelato con relleno en vez de pulirlo."
+            },
+            {
+              "id": "o3",
+              "text": "«Está muy bien, no sobra nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una devolución vaga que deja pasar la redundancia «subió arriba» y el relleno inicial."
+            },
+            {
+              "id": "o4",
+              "text": "«Borra el final de la curiosidad y deja solo que tenía una bici azul.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Borraría justo la joya y el giro del microrrelato."
+            }
+          ],
+          "positiveFeedback": "¡Crítico Amigo experto en síntesis! Proteges el giro brillante y propones podas concretas que dejan un microrrelato cristalino.",
+          "missionConnection": "Esta mirada de editor te permite ayudar a otros y afinar tu propio texto antes de diseñar la infografía.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-5-2-a",
+              "stepTitle": "Paso 1 · ¿Añadir párrafos o quitar relleno?",
+              "question": "En un taller de microrrelatos, ¿mejora el texto añadir qué desayunó Leo o podar «arriba» y «un día por la mañana temprano»?",
+              "clue": "Recuerda el lema de la SA9: «menos es más».",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Podar el relleno y las redundancias para que brille la idea central.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En un microrrelato pulir casi siempre significa quitar lo que sobra."
+                },
+                {
+                  "id": "s2",
+                  "text": "Añadir dos párrafos sobre el desayuno.",
+                  "isRightDirection": false,
+                  "feedback": "Eso diluye el impacto y alarga innecesariamente el relato."
+                }
+              ]
+            },
+            {
+              "id": "soc49-5-2-b",
+              "stepTitle": "Paso 2 · Proteger el corazón del relato",
+              "question": "¿Qué frase del borrador debemos celebrar y conservar intacta?",
+              "clue": "Mira la metáfora de cierre.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "«El mapa sobraba: su mejor brújula era la curiosidad».",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Proteges lo mejor y podas lo sobrante."
+                },
+                {
+                  "id": "s4",
+                  "text": "«Subió arriba».",
+                  "isRightDirection": false,
+                  "feedback": "«Subió arriba» es una redundancia que conviene eliminar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-5-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · ¿Qué podarías?",
+            "prompt": "En «Al abrir la caja de cartón con sus dos manos encontró una carta olvidada de su bisabuela», ¿qué parte puedes podar sin perder nada esencial?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«con sus dos manos» (el lector ya imagina que la abre con las manos).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«una carta olvidada de su bisabuela».",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso es el corazón de la escena; ¡nunca lo borres!"
+              },
+              {
+                "id": "r3",
+                "text": "«encontró».",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin verbo la oración queda rota."
+              }
+            ],
+            "positiveFeedback": "¡Poda quirúrgica! Al quitar «con sus dos manos» la frase respira y va directa al grano.",
+            "socraticMiniHint": "Tacha siempre lo que el lector ya da por hecho automáticamente."
+          }
+        },
+        {
+          "id": "ch49-5-3",
+          "conceptTag": "comprobar-comprension-autonoma",
+          "conceptLabel": "Verificar que el microrrelato se entiende sin explicaciones aparte",
+          "type": "decision",
+          "typeLabel": "Prueba de comprensión",
+          "criterionId": "8.2-mic",
+          "oaId": "OA1",
+          "saberBasico": "C · Revisión de claridad comunicativa en textos muy breves",
+          "prompt": "Al leer tu microrrelato en la Mesa de «Críticos Amigos», tu pareja te dice: «Me intriga mucho, pero no he entendido quién hablaba al final hasta que me lo has explicado tú de palabra». ¿Qué debes hacer antes de pasarlo a la infografía?",
+          "contextCard": {
+            "badge": "Sesión 7 · Segunda pregunta del checklist: ¿se entiende?",
+            "title": "El texto viaja solo en la antología",
+            "body": "Cuando las familias y otras clases escaneen el QR de «Relatos en un Click», tú no estarás al lado para explicar lo que querías decir.",
+            "highlight": "Añade la mínima pista exacta (una palabra o un detalle en la imagen) para que se entienda solo."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Ajustar una palabra clave (o el título / la pista de la imagen) para que cualquier lector comprenda el giro por sí mismo sin necesitar explicación oral aparte.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Dejarlo confuso y añadir al pie una nota de diez líneas explicando el chiste.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una nota larga explicando el final estropea el microrrelato."
+            },
+            {
+              "id": "o3",
+              "text": "Enfadarte con tu pareja y decir que no sabe leer.",
+              "isCorrect": false,
+              "wrongHintBrief": "El aviso de un «Crítico Amigo» es un regalo que te permite mejorar antes de publicar."
+            },
+            {
+              "id": "o4",
+              "text": "Quitar todavía más palabras para que se entienda menos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso empeoraría el problema de comprensión."
+            }
+          ],
+          "positiveFeedback": "¡Actitud de verdadero escritor! Una sola pista exacta devuelve la claridad sin perder ni una gota de brevedad.",
+          "missionConnection": "Con el texto pulido y comprensible al 100 %, estás listo para el Taller digital y la Gala.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-5-3-a",
+              "stepTitle": "Paso 1 · Agradece la prueba real",
+              "question": "Cuando el QR se publique en el pasillo para otras clases y familias, ¿estarás tú al lado para explicar cada frase?",
+              "clue": "Tu infografía tiene que sostenerse sola.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "No: el microrrelato y su imagen deben comunicarse por sí solos con claridad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Por eso la prueba de un lector amigo es tan valiosa."
+                },
+                {
+                  "id": "s2",
+                  "text": "Sí, me quedaré de pie junto al cartel todo el mes.",
+                  "isRightDirection": false,
+                  "feedback": "Un texto publicado siempre viaja sin su autor al lado."
+                }
+              ]
+            },
+            {
+              "id": "soc49-5-3-b",
+              "stepTitle": "Paso 2 · Arreglo mínimo y elegante",
+              "question": "¿Es mejor añadir una nota larga de diez líneas explicando el final o ajustar una pista precisa en el relato o título?",
+              "clue": "Recuerda: «menos es más».",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Ajustar una pista precisa en el título, texto o imagen manteniendo intacta la brevedad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Claridad + brevedad = maestría."
+                },
+                {
+                  "id": "s4",
+                  "text": "Poner una explicación larga debajo.",
+                  "isRightDirection": false,
+                  "feedback": "Explicar un giro en una nota rompe la magia literaria."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-5-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Checklist completo",
+            "prompt": "¿Cuáles son las DOS preguntas esenciales de la Mesa de «Críticos Amigos» en la SA9?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "«¿Sobra alguna palabra o redundancia?» y «¿Se entiende la historia entera y su giro?».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "«¿Podemos añadir tres páginas más?» y «¿Tiene palabras difíciles?».",
+                "isCorrect": false,
+                "wrongHintBrief": "No queremos alargarlo ni complicarlo, sino pulirlo."
+              },
+              {
+                "id": "r3",
+                "text": "«¿Qué color te gusta más?» únicamente.",
+                "isCorrect": false,
+                "wrongHintBrief": "En la Sesión 7 revisamos la calidad del microrrelato."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Quitar lo sobrante + asegurar que se entiende = microrrelato listo para diseñar.",
+            "socraticMiniHint": "Dos filtros: 1) nada sobra, 2) todo se entiende."
+          }
+        }
+      ]
+    },
+    {
+      "id": "st49-6",
+      "order": 6,
+      "title": "Infografía «Relatos en un Click», Gala y Cierre de 4.º",
+      "subtitle": "Integrar imagen inclusiva sin sesgos, lectura expresiva con pausas y balance del curso",
+      "phase": "Fases 4 y 5 · Elaborar y Evaluar",
+      "sessionsRef": "Sesiones 8-10",
+      "icon": "Mic",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "5.1-inf",
+        "5.1-lec",
+        "10.1-ses"
+      ],
+      "oaIds": [
+        "OA5",
+        "OA6",
+        "OA4"
+      ],
+      "saberBasicoSummary": "Maquetación de la infografía inclusiva con QR, lectura expresiva donde cada pausa cuenta en la Gala de antología y reflexión integradora de cierre de 4.º.",
+      "introStory": "¡Última estación de todo 4.º de Primaria! En las sesiones 8, 9 y 10 diseñamos nuestra infografía inclusiva para «Relatos en un Click», damos vida a cada palabra con la lectura expresiva en la Gala de antología y miramos atrás en la Diana de aprendizaje celebrando todo lo crecido durante el curso.",
+      "helperPoster": {
+        "title": "Gala de Antología y Cierre de Curso (Sesiones 8-10)",
+        "subtitle": "Inclusión visual, voz expresiva y mirada atrás de 4.º",
+        "items": [
+          {
+            "label": "Filtro inclusivo final (S8)",
+            "detail": "Antes de generar el QR comprueba que tu icono NO discrimina, NO repite estereotipos y dialoga con tu texto."
+          },
+          {
+            "label": "Lectura expresiva (S9)",
+            "detail": "En un texto tan breve, cada palabra y cada pausa cuentan: lee despacio, modula la voz y haz una pausa breve antes del giro final."
+          },
+          {
+            "label": "Escucha en la Gala",
+            "detail": "Escucha con silencio atento los microrrelatos de tu clase y comenta uno que te haya impactado y por qué."
+          },
+          {
+            "label": "Cierre del curso 4.º (S10)",
+            "detail": "Conecta todo el recorrido: dar voz (SA7), comprender a fondo (SA8) y crear con precisión e inclusión (SA9)."
+          }
+        ]
+      },
+      "starReflection": {
+        "title": "Pausa final de 4.º · Todo lo que has crecido",
+        "prompt": "Mirando atrás todo este curso de Lengua en 4.º, ¿de qué logro comunicativo te sientes más orgulloso u orgullosa?"
+      },
+      "challenges": [
+        {
+          "id": "ch49-6-1",
+          "conceptTag": "verificacion-etica-infografia-final",
+          "conceptLabel": "Aplicar el filtro inclusivo en el Taller digital de la Sesión 8",
+          "type": "decision",
+          "typeLabel": "Taller digital inclusivo",
+          "criterionId": "10.1-ses",
+          "oaId": "OA4",
+          "saberBasico": "B · Aplicación práctica de la mirada crítica contra sesgos icónicos al diseñar la infografía final",
+          "prompt": "En la Sesión 8 buscas en el banco de iconos una imagen para tu microrrelato sobre el equipo de inventores del colegio. Encuentras tres iconos libres. ¿Cuál debes elegir aplicando lo aprendido en la Sesión 2?",
+          "contextCard": {
+            "badge": "Sesión 8 · Riesgo: icono poco inclusivo",
+            "title": "Tres iconos del banco digital",
+            "body": "ICONO A: un solo señor mayor con bata blanca (estereotipo único).\nICONO B: bombilla encendida rodeada de manos y figuras diversas (niñas, niños, diferentes tonos de piel y capacidades) colaborando.\nICONO C: una taza de café sin relación con inventar.",
+            "highlight": "Elige la imagen que incluye a todos y dialoga con la chispa creativa de tu microrrelato."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "El Icono A, porque siempre salen señores mayores en los dibujos de científicos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Justamente ese es el estereotipo visual que detectamos con «La lupa del icono»."
+            },
+            {
+              "id": "o2",
+              "text": "El Icono B, porque es inclusivo (rompe estereotipos) y la bombilla compartida dialoga con el espíritu de equipo del microrrelato.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "El Icono C, porque una taza de café decora el rincón aunque no tenga relación.",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una imagen puramente decorativa sin vínculo con la historia."
+            },
+            {
+              "id": "o4",
+              "text": "Pegar los tres juntos tapando el título del microrrelato.",
+              "isCorrect": false,
+              "wrongHintBrief": "Amontonar iconos incompatibles rompe la claridad y la inclusión."
+            }
+          ],
+          "positiveFeedback": "¡Elección ética y estética impecable! El Icono B incluye a toda la comunidad y potencia el mensaje de tu microrrelato.",
+          "missionConnection": "Así se gana el nivel 4 de la dimensión «Texto-imagen inclusiva» en la antología.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-6-1-a",
+              "stepTitle": "Paso 1 · Aplica «La lupa del icono» al Icono A",
+              "question": "¿Por qué el Icono A (solo un señor mayor) no representa bien a un equipo escolar de inventores?",
+              "clue": "Comprueba quién falta en ese dibujo.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Porque reproduce un estereotipo único y deja fuera a niñas, niños y diversidad de personas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ver ese sesgo a tiempo te permite elegir mejor."
+                },
+                {
+                  "id": "s2",
+                  "text": "Porque las batas blancas no existen.",
+                  "isRightDirection": false,
+                  "feedback": "El problema no es la bata, sino representar a los inventores con un único perfil excluyente."
+                }
+              ]
+            },
+            {
+              "id": "soc49-6-1-b",
+              "stepTitle": "Paso 2 · Comprueba el diálogo texto-imagen del Icono B",
+              "question": "¿Qué suma el Icono B (bombilla compartida + manos diversas) a tu infografía?",
+              "clue": "Une inclusión real con el símbolo de la idea brillante en equipo.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Representa inclusión auténtica y refuerza visualmente la creatividad compartida del relato.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Inclusión + diálogo visual = infografía de nivel 4."
+                },
+                {
+                  "id": "s4",
+                  "text": "No tiene nada que ver con inventar.",
+                  "isRightDirection": false,
+                  "feedback": "La bombilla compartida por personas diversas conecta de lleno con inventar en equipo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-6-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Revisión antes del QR",
+            "prompt": "Antes de imprimir el QR de tu infografía en la Sesión 8, ¿qué doble filtro debes pasarle a tu imagen?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "1) ¿Es inclusiva y libre de estereotipos? y 2) ¿Complementa y potencia mi microrrelato (en vez de adornar sin sentido)?",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Solo comprobar si tiene muchos colores fosforitos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Lo esencial es la inclusión y la conexión con el texto."
+              },
+              {
+                "id": "r3",
+                "text": "No hace falta mirar la imagen si el texto es bonito.",
+                "isCorrect": false,
+                "wrongHintBrief": "En «Relatos en un Click» imagen y texto son un matrimonio inseparable."
+              }
+            ],
+            "positiveFeedback": "¡Filtro maestro superado! Tu infografía está lista para publicarse con orgullo.",
+            "socraticMiniHint": "Dos preguntas de oro: ¿incluye a todos? ¿Dialoga con el texto?"
+          }
+        },
+        {
+          "id": "ch49-6-2",
+          "conceptTag": "lectura-expresiva-pausas",
+          "conceptLabel": "Preparar la lectura expresiva cuidando pausas, ritmo y entonación",
+          "type": "decision",
+          "typeLabel": "Gala de antología",
+          "criterionId": "5.1-lec",
+          "oaId": "OA6",
+          "saberBasico": "B · Lectura expresiva del microrrelato en la Gala: velocidad controlada, volumen y pausa antes del giro",
+          "prompt": "Llega la Sesión 9 (Gala de antología). Tu microrrelato dura solo 15 segundos en voz alta. ¿Qué forma de leerlo evita el riesgo de «leer sin cuidado» y hace que el público se quede maravillado?",
+          "contextCard": {
+            "badge": "Sesión 9 · Riesgo: leer sin cuidado",
+            "title": "En 25 palabras, cada pausa es oro",
+            "body": "Microrrelato: «SIN RUEDINES: Miró atrás para pedirle a su padre que no soltara el sillín. // Él ya aplaudía a veinte metros, sonriendo.»",
+            "highlight": "Marca con // la pausa breve de suspense justo antes del giro final."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Leerlo deprisa de un tirón, mirando el suelo y bajando la voz en la última frase para terminar cuanto antes.",
+              "isCorrect": false,
+              "wrongHintBrief": "Leer rápido y sin pausas apaga por completo la sorpresa del giro final."
+            },
+            {
+              "id": "o2",
+              "text": "Anunciar el título con claridad, leer a ritmo tranquilo mirando al público, hacer una pausa breve justo antes del giro final y pronunciar la última frase con calidez y sonrisa.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o3",
+              "text": "Gritar todas las palabras igual de fuerte sin respetar puntos ni comas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Gritar sin matices ni signos de puntuación destruye la emoción del relato."
+            },
+            {
+              "id": "o4",
+              "text": "Saltarse el título porque «no hace falta leerlo».",
+              "isCorrect": false,
+              "wrongHintBrief": "En un microrrelato el título forma parte de la historia y prepara el sentido."
+            }
+          ],
+          "positiveFeedback": "¡Lectura de Gala! Anunciar el título, cuidar el ritmo y regalar ese segundo de silencio antes del giro hace que tu relato cobre vida en la sala.",
+          "missionConnection": "Esta preparación oral te asegura el nivel 4 en «Infografía y lectura».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-6-2-a",
+              "stepTitle": "Paso 1 · El poder del silencio de un segundo",
+              "question": "¿Por qué una pausa breve antes de leer «Él ya aplaudía a veinte metros, sonriendo» multiplica la emoción?",
+              "clue": "Piensa qué pasa en la mente del público durante ese segundo de suspense.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Porque crea expectación y hace que el giro final llegue con muchísima más fuerza.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En un texto tan corto, las pausas son la música de la lectura."
+                },
+                {
+                  "id": "s2",
+                  "text": "Porque alarga la lectura diez minutos.",
+                  "isRightDirection": false,
+                  "feedback": "Es solo un segundo de silencio cargado de intención."
+                }
+              ]
+            },
+            {
+              "id": "soc49-6-2-b",
+              "stepTitle": "Paso 2 · No olvides leer el título",
+              "question": "¿Por qué es imprescindible leer en voz alta el título «SIN RUEDINES» antes de la primera oración?",
+              "clue": "Sin el título, ¿sabría el público al principio de qué trata el sillín?",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque el título sitúa la escena en dos palabras y forma parte esencial del microrrelato.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Título claro + pausa antes del giro + entonación cálida = aplauso asegurado."
+                },
+                {
+                  "id": "s4",
+                  "text": "No sirve para nada leer el título.",
+                  "isRightDirection": false,
+                  "feedback": "El título es la primera pincelada del microrrelato."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-6-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido · Truco de ensayo",
+            "prompt": "¿Cuál es el mejor truco para preparar en 5 minutos tu lectura expresiva antes de salir a la Gala?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Ensayar dos veces en voz baja con tu pareja marcando con «//» la pausa antes del giro y las palabras que quieres destacar.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "No leerlo ni una vez antes de salir.",
+                "isCorrect": false,
+                "wrongHintBrief": "Improvisar sin ensayo lleva a tropezar o correr demasiado."
+              },
+              {
+                "id": "r3",
+                "text": "Intentar batir el récord de leerlo en 3 segundos sin respirar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Correr impide que el público saboree el microrrelato."
+              }
+            ],
+            "positiveFeedback": "¡Listo para emocionar en la Gala de antología!",
+            "socraticMiniHint": "Ensaya en voz alta: título → ritmo tranquilo → pausa // → giro con intención."
+          }
+        },
+        {
+          "id": "ch49-6-3",
+          "conceptTag": "cierre-curso-dar-voz-comprender-crear",
+          "conceptLabel": "Integrar el viaje completo de 4.º: dar voz (SA7), comprender a fondo (SA8) y crear con precisión (SA9)",
+          "type": "case-analysis",
+          "typeLabel": "Cierre del curso 4.º",
+          "criterionId": "5.1-inf",
+          "oaId": "OA5",
+          "saberBasico": "B · Balance metacognitivo del tercer trimestre y de todo 4.º de Primaria",
+          "prompt": "En la Sesión 10 (Diana de aprendizaje) cerramos todo el curso de Lengua de 4.º mirando atrás el hilo «Dar voz y dar forma». ¿Qué balance resume mejor todo el viaje del tercer trimestre?",
+          "contextCard": {
+            "badge": "Sesión 10 · Cierre del curso de Lengua 4.º",
+            "title": "Hilo conductor: «Dar voz y dar forma»",
+            "body": "SA7 (El arte de preguntar · Entrevista) → SA8 (Nuestro rincón lector · Personajes que cambian) → SA9 (Pinceladas de ficción · Microrrelato infográfico inclusivo).",
+            "highlight": "Conecta cómo la escucha, la comprensión profunda y la creación precisa e inclusiva forman un único camino."
+          },
+          "options": [
+            {
+              "id": "o1",
+              "text": "Primero aprendimos a dar voz escuchando y preguntando con respeto (SA7), después a comprender a fondo cómo cambian los personajes con palabras exactas (SA8) y cerramos creando microrrelatos infográficos con elipsis e imágenes inclusivas (SA9).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "o2",
+              "text": "Solo aprendimos a copiar textos muy largos sin mirar las imágenes.",
+              "isCorrect": false,
+              "wrongHintBrief": "Justo al contrario: aprendimos síntesis, escucha activa y mirada crítica sobre las imágenes."
+            },
+            {
+              "id": "o3",
+              "text": "Cada unidad fue completamente distinta y no aprendimos nada que sirva para 5.º de Primaria.",
+              "isCorrect": false,
+              "wrongHintBrief": "Todo lo entrenado en 4.º (registro, diccionario, adjetivos, síntesis e inclusión) es la base directa de 5.º."
+            },
+            {
+              "id": "o4",
+              "text": "Lo mejor es terminar la Sesión 10 corriendo en dos minutos sin reflexionar.",
+              "isCorrect": false,
+              "wrongHintBrief": "La guía advierte precisamente contra el cierre apresurado: mirar atrás consolida todo lo aprendido."
+            }
+          ],
+          "positiveFeedback": "¡Qué cierre tan luminoso para 4.º de Primaria! Dar voz, comprender a fondo y crear con precisión e inclusión te preparan de maravilla para el salto a 5.º.",
+          "missionConnection": "¡Has superado las 6 estaciones de la última SA de 4.º! Ya puedes abrir el Simulador de la Antología «Relatos en un Click».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "soc49-6-3-a",
+              "stepTitle": "Paso 1 · Recuerda los tres peldaños del trimestre",
+              "question": "¿Qué tres grandes superpoderes reunimos entre la SA7, la SA8 y la SA9?",
+              "clue": "Entrevista → Personaje evolutivo → Microrrelato infográfico inclusivo.",
+              "options": [
+                {
+                  "id": "s1",
+                  "text": "Preguntar y escuchar con respeto (SA7), leer a fondo la evolución con palabras exactas (SA8) y sintetizar con elipsis e imágenes inclusivas (SA9).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Un viaje completo de comunicación, lectura y creación."
+                },
+                {
+                  "id": "s2",
+                  "text": "Ninguno: solo fueron ejercicios sueltos.",
+                  "isRightDirection": false,
+                  "feedback": "Todas las SA construyeron paso a paso tu voz como lector y escritor."
+                }
+              ]
+            },
+            {
+              "id": "soc49-6-3-b",
+              "stepTitle": "Paso 2 · Mochila lista para 5.º",
+              "question": "¿Por qué conviene reservar tiempo en la Sesión 10 para celebrar y reflexionar sobre todo el curso?",
+              "clue": "Mirar de dónde venías en septiembre y lo que sabes crear hoy.",
+              "options": [
+                {
+                  "id": "s3",
+                  "text": "Porque hace visible nuestro crecimiento lingüístico y ético y nos da confianza para el próximo curso.",
+                  "isRightDirection": true,
+                  "feedback": "¡Enhorabuena! Cierre de curso sobresaliente."
+                },
+                {
+                  "id": "s4",
+                  "text": "Porque no importa pensar en lo aprendido.",
+                  "isRightDirection": false,
+                  "feedback": "Reflexionar fija los aprendizajes para que te acompañen siempre."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "reinf49-6-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo rápido · Qué te llevas",
+            "prompt": "¿Qué dos grandes aprendizajes de la SA9 te servirán en cualquier trabajo digital del futuro?",
+            "options": [
+              {
+                "id": "r1",
+                "text": "Elegir palabras precisas sin relleno y comprobar siempre que las imágenes sean inclusivas y dialoguen con el texto.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "r2",
+                "text": "Repetir muchas palabras comodín para ocupar más página.",
+                "isCorrect": false,
+                "wrongHintBrief": "Aprendimos justo lo contrario: «menos es más»."
+              },
+              {
+                "id": "r3",
+                "text": "Usar cualquier icono sin mirar si discrimina a alguien.",
+                "isCorrect": false,
+                "wrongHintBrief": "Con «La lupa del icono» siempre cuidamos la inclusión."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Síntesis precisa + mirada visual inclusiva para toda la vida.",
+            "socraticMiniHint": "Une los dos pilares de la pregunta guía: mínimo de palabras + imagen que no discrimine."
+          }
+        }
+      ]
+    }
+  ],
+  "finalSimulator": {
+    "title": "Simulador de la Antología «Relatos en un Click»",
+    "subtitle": "Elige formato DUA y chispa de microrrelato, toma 5 decisiones alineadas con la rúbrica y celebra la Gala final de 4.º",
+    "intro": "¡Felicidades por llegar al gran final de Lengua de 4.º de Primaria! Ahora crearás paso a paso tu pieza para la antología «Relatos en un Click»: elegirás formato y tema, darás forma a una historia completa con giro, aplicarás la elipsis y la precisión léxica sin redundancias, unirás texto e imagen inclusiva y ensayarás tu lectura expresiva para la Gala.",
+    "formats": [
+      {
+        "id": "infografia-click-qr",
+        "title": "Infografía digital «Relatos en un Click» con QR",
+        "subtitle": "Diseño limpio con título sugerente, microrrelato elíptico, icono inclusivo que dialoga con el texto y QR para el panel-antología.",
+        "icon": "Image",
+        "strengths": "Formato estrella para publicar en el pasillo y compartir con otras clases y familias en un clic."
+      },
+      {
+        "id": "postal-antologia",
+        "title": "Postal literaria ilustrada para la antología",
+        "subtitle": "Tarjeta física o digital en formato postal con ilustración inclusiva propia en portada y microrrelato breve en el reverso.",
+        "icon": "BookOpen",
+        "strengths": "Permite regalar el relato como una pequeña obra de arte breve y cuidada."
+      },
+      {
+        "id": "audiocapsula-infografica",
+        "title": "Infografía + audiocápsula con lectura expresiva",
+        "subtitle": "Lámina infográfica acompañada de un audio de 20 segundos grabado cuidando cada pausa antes del giro final.",
+        "icon": "Mic",
+        "strengths": "Excelente opción DUA que combina diseño visual inclusivo y el poder de tu voz expresiva."
+      }
+    ],
+    "topics": [
+      {
+        "id": "reloj-recreo",
+        "title": "El último minuto del recreo",
+        "globalHook": "Inclusión y convivencia: cuando un gesto convierte un partido competitivo en juego para todos.",
+        "personalHook": "Contar en tres líneas cómo un pase hacia la esquina hace que el partido empiece de verdad.",
+        "badge": "Inclusión y convivencia",
+        "emoji": "⚽"
+      },
+      {
+        "id": "bicicleta-viajera",
+        "title": "La bicicleta sin mapa",
+        "globalHook": "Curiosidad, autonomía y valentía para descubrir nuevos caminos.",
+        "personalHook": "Condensar con elipsis el instante en que la curiosidad sustituye al mapa y al miedo.",
+        "badge": "Aventura y crecimiento",
+        "emoji": "🚲"
+      },
+      {
+        "id": "llave-biblioteca",
+        "title": "La llave olvidada en la biblioteca",
+        "globalHook": "El poder de la lectura para abrir mundos e identidades nuevas.",
+        "personalHook": "Combinar misterio breve y pista visual de una llave que brota de un volumen polvoriento.",
+        "badge": "Misterio y lectura",
+        "emoji": "🗝️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim49-1",
+        "order": 1,
+        "title": "Estructura y síntesis: historia completa y giro final",
+        "instruction": "Define el borrador base de tu microrrelato asegurando que sea una historia entera y redonda (y no un texto incompleto o resumen).",
+        "rubricDimensionId": "rub-mic",
+        "criterionId": "8.2-mic",
+        "tip": "Recuerda las Sesiones 1 y 6: corto no es incompleto; incluye título que cuente, situación inicial, chispa y un giro final que sorprenda.",
+        "options": [
+          {
+            "id": "s49-1-a",
+            "label": "Frase descriptiva suelta sin historia completa",
+            "previewText": "«El patio era grande, tenía una pista azul y había un balón nuevo.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no cuenta una historia completa ni tiene conflicto o cierre."
+          },
+          {
+            "id": "s49-1-b",
+            "label": "Resumen breve pero incompleto o sin giro",
+            "previewText": "«Esta historia va de unos niños que jugaron al fútbol en el recreo, luego sonó el timbre y volvieron a clase.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): resume una rutina, pero carece de tensión y de un final sorprendente."
+          },
+          {
+            "id": "s49-1-c",
+            "label": "Microrrelato breve con historia completa de inicio a fin",
+            "previewText": "Título claro + situación inicial + acción decisiva + cierre completo en apenas tres líneas legibles.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): cuenta una historia entera de forma breve y ordenada."
+          },
+          {
+            "id": "s49-1-d",
+            "label": "Historia redonda con título evocador y giro sorprendente",
+            "previewText": "Título que aporta sentido + enfoque en un instante decisivo + giro final inesperado que da la vuelta a la expectativa y deja pensando al lector en menos de 35 palabras.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): historia redonda con un giro sorprendente en muy pocas palabras."
+          }
+        ]
+      },
+      {
+        "id": "sim49-2",
+        "order": 2,
+        "title": "Técnica de la elipsis («menos es más»)",
+        "instruction": "Pasa las tijeras literarias de la Sesión 4 y de la Mesa de «Críticos Amigos» para sugerir sin decirlo todo.",
+        "rubricDimensionId": "rub-eli",
+        "criterionId": "8.2-eli",
+        "tip": "Recuerda las Sesiones 4 y 7: poda los pasos obvios que el lector imagina solo, pero conserva las pistas esenciales para que todo se entienda.",
+        "options": [
+          {
+            "id": "s49-2-a",
+            "label": "Lo cuenta absolutamente todo paso a paso sin sugerir",
+            "previewText": "Relata cada detalle obvio («se levantó, caminó cinco pasos, abrió los ojos, pensó esto y sintió lo otro») sin dejar espacio a la imaginación.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): lo explica todo de forma pesada sin usar la elipsis."
+          },
+          {
+            "id": "s49-2-b",
+            "label": "Intenta la elipsis pero corta una pista esencial",
+            "previewText": "«Lo cogió. Miró. Sonrió.» (El lector no entiende qué ocurrió si el autor no se lo explica aparte).",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): se pasa de tijera y elimina la pista clave que sostiene el sentido."
+          },
+          {
+            "id": "s49-2-c",
+            "label": "Usa la elipsis sugiriendo sin perder la comprensión",
+            "previewText": "Elimina pasos rutinarios y repeticiones tras la revisión de «Críticos Amigos», dejando al lector completar la escena con claridad.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): aplica bien la elipsis y sugiere sin perder la claridad."
+          },
+          {
+            "id": "s49-2-d",
+            "label": "Dominio de la elipsis: lo no dicho multiplica la emoción",
+            "previewText": "Salta directamente del gesto inicial al giro final con pistas exactas; lo que el texto calla enciende la imaginación y hace pensar al lector.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): domina la elipsis; lo sugerido da enorme fuerza al microrrelato."
+          }
+        ]
+      },
+      {
+        "id": "sim49-3",
+        "order": 3,
+        "title": "Precisión léxica: palabras exactas sin redundancias",
+        "instruction": "Aplica «El termómetro de las palabras precisas» (Sesión 5) para desterrar comodines y redundancias.",
+        "rubricDimensionId": "rub-pre",
+        "criterionId": "9.1-pre",
+        "tip": "Recuerda la Sesión 5: una sola palabra precisa («susurró», «polvoriento», «zarpó») ahorra tres palabras vagas y elimina redundancias como «subir arriba».",
+        "options": [
+          {
+            "id": "s49-3-a",
+            "label": "Palabras comodín y redundancias sin limpiar",
+            "previewText": "«Salió afuera, subió arriba a la cosa azul, hizo una carrera rápida y volvió a repetir la ruta.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): abusa de comodines («cosa», «hizo») y mantiene redundancias evidentes."
+          },
+          {
+            "id": "s49-3-b",
+            "label": "Alguna palabra precisa pero todavía con relleno",
+            "previewText": "Cambia un adjetivo con el diccionario, pero deja algún rodeo («habló en voz muy bajita») y palabras de relleno.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): empieza a precisar el léxico, pero aún sobran palabras vagas."
+          },
+          {
+            "id": "s49-3-c",
+            "label": "Sustantivos, verbos y adjetivos precisos sin redundancias",
+            "previewText": "Limpia todas las redundancias y cambia comodines por verbos y adjetivos exactos («susurró», «polvoriento», «plegó»).",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): emplea palabras precisas que evitan la redundancia y ahorran espacio."
+          },
+          {
+            "id": "s49-3-d",
+            "label": "Selección léxica quirúrgica: no sobra ni falta ni una palabra",
+            "previewText": "Cada sustantivo, verbo y adjetivo está elegido con precisión poética y sin una sola palabra de relleno, logrando máxima intensidad en mínima extensión.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): cada palabra se ha ganado su sitio; no sobra ni falta nada."
+          }
+        ]
+      },
+      {
+        "id": "sim49-4",
+        "order": 4,
+        "title": "Matrimonio texto-imagen con icono inclusivo libre de sesgos",
+        "instruction": "Pasa «La lupa del icono» a la imagen de tu infografía para asegurar inclusión y diálogo real con el microrrelato.",
+        "rubricDimensionId": "rub-inc",
+        "criterionId": "10.1-ses",
+        "tip": "Recuerda las Sesiones 2, 3 y 8: descarta iconos con estereotipos o solo decorativos; elige una imagen inclusiva libre que complete o potencie el giro del texto.",
+        "options": [
+          {
+            "id": "s49-4-a",
+            "label": "Icono con estereotipo excluyente o desconectado del relato",
+            "previewText": "Usa un icono que discrimina (solo un perfil estereotipado) o pegatinas decorativas sin relación con la historia.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): la imagen discrimina o no encaja con el microrrelato.",
+            "imageSvgId": "click-bias-alert",
+            "attribution": "Alerta pedagógica 4.º SA9 · Sesgo icónico o imagen decorativa"
+          },
+          {
+            "id": "s49-4-b",
+            "label": "Imagen correcta pero repetitiva y poco inclusiva",
+            "previewText": "Ilustración libre que repite literalmente una palabra del título sin revisar diversidad ni aportar ninguna pista nueva.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): no ofende abiertamente, pero le falta mirada inclusiva y diálogo real con el texto.",
+            "imageSvgId": "click-bicycle",
+            "attribution": "Banco libre 4.º SA9 · Borrador visual en revisión"
+          },
+          {
+            "id": "s49-4-c",
+            "label": "Imagen inclusiva libre que complementa el microrrelato",
+            "previewText": "Icono de banco libre revisado con «La lupa del icono» (sin sesgos) que acompaña con coherencia la escena del relato.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): imagen inclusiva y coherente que complementa bien el texto.",
+            "imageSvgId": "click-library",
+            "attribution": "Infografía 4.º SA9 · Relatos en un Click · Licencia CC BY 4.0"
+          },
+          {
+            "id": "s49-4-d",
+            "label": "Imagen inclusiva y original que dialoga con la elipsis y potencia el giro",
+            "previewText": "Ilustración inclusiva libre (diversidad visible y cero estereotipos) que revela una pista emocional clave que el texto calló con elipsis, multiplicando el impacto en un click.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): imagen inclusiva y original que dialoga con el texto y lo eleva.",
+            "imageSvgId": "click-recess",
+            "attribution": "Antología «Relatos en un Click» · 4.º Primaria · Licencia CC BY 4.0"
+          }
+        ]
+      },
+      {
+        "id": "sim49-5",
+        "order": 5,
+        "title": "Infografía cuidada y lectura expresiva en la Gala de antología",
+        "instruction": "Culmina la maquetación con QR y prepara tu lectura en voz alta para la Gala final de 4.º.",
+        "rubricDimensionId": "rub-inf",
+        "criterionId": "5.1-inf",
+        "tip": "Recuerda las Sesiones 8 y 9: cuida el contraste y el aire visual de la infografía y ensaya la lectura expresiva marcando una pausa clara antes del giro final.",
+        "options": [
+          {
+            "id": "s49-5-a",
+            "label": "Infografía saturada y lectura rápida sin preparar",
+            "previewText": "Texto ilegible sobre fondo recargado, sin QR y lectura atropellada mirando al suelo sin respetar pausas.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): infografía pobre y lectura sin preparación que apaga el microrrelato."
+          },
+          {
+            "id": "s49-5-b",
+            "label": "Infografía básica y lectura irregular",
+            "previewText": "Se entiende el diseño general, pero el QR no se comprobó y lee de corrido sin destacar el giro final.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): producto o lectura irregulares que aún necesitan ensayo y ajuste visual."
+          },
+          {
+            "id": "s49-5-c",
+            "label": "Infografía clara con QR y lectura expresiva ensayada",
+            "previewText": "Maquetación limpia con buen contraste, QR probado y lectura clara a buen ritmo respetando signos y entonación.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): infografía clara y lectura expresiva bien preparada."
+          },
+          {
+            "id": "s49-5-d",
+            "label": "Infografía de antología y lectura viva que emociona al público",
+            "previewText": "Diseño equilibrado con aire visual, QR funcionando en el panel-antología y lectura expresiva que anuncia el título, respira antes del giro y da vida a cada palabra escuchando luego con cariño a la clase.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): infografía impecable y lectura expresiva que hace vibrar la Gala de antología."
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · Diana de aprendizaje y cierre del curso de Lengua 4.º",
+      "dianaPrompt": "Sitúa tu progreso del 1 al 4 en la Diana de aprendizaje final de 4.º (Sesión 10):",
+      "dianaAxes": [
+        {
+          "id": "sintesis-giro",
+          "label": "Microrrelato completo con síntesis y giro final"
+        },
+        {
+          "id": "elipsis-precision",
+          "label": "Elipsis («menos es más») y palabras precisas sin relleno"
+        },
+        {
+          "id": "imagen-inclusiva",
+          "label": "Detección de sesgos icónicos y matrimonio texto-imagen"
+        },
+        {
+          "id": "cierre-curso-4",
+          "label": "Lectura expresiva y balance del curso de 4.º"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida final del curso (Sesión 10): ¿Qué gran aprendizaje sobre la síntesis, la ética de la imagen y todo 4.º («dar voz, comprender y crear») te llevas en tu mochila hacia 5.º?",
+      "exitTicketChoices": [
+        "He descubierto que «menos es más»: con elipsis y palabras exactas una historia de tres líneas puede emocionar tanto como un libro entero.",
+        "Ahora miro carteles e iconos con «La lupa del icono» para detectar estereotipos y elegir siempre imágenes inclusivas que respeten a todas las personas.",
+        "He comprobado en la Gala de antología que cuidar las pausas y la entonación da vida a cada palabra ante el público.",
+        "Cierro 4.º feliz con todo el recorrido: dar voz escuchando (SA7), comprender a fondo cómo cambian los personajes (SA8) y crear microrrelatos inclusivos con precisión (SA9)."
+      ]
+    }
+  }
+}

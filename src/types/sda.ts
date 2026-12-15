@@ -206,7 +206,11 @@ export type IllustrationSvgId =
   | 'gallery-lighthouse'
   | 'gallery-garden'
   | 'gallery-stage'
-  | 'gallery-flat-alert';
+  | 'gallery-flat-alert'
+  | 'click-recess'
+  | 'click-bicycle'
+  | 'click-library'
+  | 'click-bias-alert';
 
 export interface SimulatorDecisionOption {
   id: string;
