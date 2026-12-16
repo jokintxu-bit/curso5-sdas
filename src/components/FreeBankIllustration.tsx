@@ -40,6 +40,185 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'radio-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          SIN 5W · TODOS A LA VEZ
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de Emisión en Cabina
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: la radio necesita las 5W claras, frases cortas para el oído, guion cronometrado y respeto de turnos.
+        </p>
+      </div>
+    );
+  }
+
+  const isRadioTopic =
+    topicId === 'noticia-huerto' ||
+    topicId === 'noticia-biblioteca' ||
+    topicId === 'noticia-patio' ||
+    imageId === 'radio-garden' ||
+    imageId === 'radio-library' ||
+    imageId === 'radio-sports';
+
+  if (isRadioTopic) {
+    const radioTheme =
+      topicId === 'noticia-biblioteca'
+        ? 'library'
+        : topicId === 'noticia-patio'
+        ? 'sports'
+        : topicId === 'noticia-huerto'
+        ? 'garden'
+        : imageId === 'radio-library'
+        ? 'library'
+        : imageId === 'radio-sports'
+        ? 'sports'
+        : 'garden';
+
+    if (radioTheme === 'library') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-200 bg-gradient-to-b from-indigo-50 via-parchment-100 to-sky-50"
+          role="img"
+          aria-label="Estudio de radio escolar emitiendo el podcast sobre la biblioteca y un poema con ritmo"
+        >
+          {/* Cabina y micrófono */}
+          <rect x="26" y="42" width="150" height="114" rx="10" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="2" />
+          <rect x="88" y="56" width="26" height="44" rx="13" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="2" />
+          <line x1="94" y1="68" x2="108" y2="68" stroke="#6366F1" strokeWidth="1.5" />
+          <line x1="94" y1="76" x2="108" y2="76" stroke="#6366F1" strokeWidth="1.5" />
+          <line x1="94" y1="84" x2="108" y2="84" stroke="#6366F1" strokeWidth="1.5" />
+          <path d="M80 86 C80 108 122 108 122 86" fill="none" stroke="#4F46E5" strokeWidth="2" />
+          <line x1="101" y1="106" x2="101" y2="122" stroke="#4F46E5" strokeWidth="2" />
+          <line x1="84" y1="122" x2="118" y2="122" stroke="#4F46E5" strokeWidth="2.5" strokeLinecap="round" />
+          {/* Ondas sonoras */}
+          <path d="M64 66 Q56 78 64 90" fill="none" stroke="#0EA5E9" strokeWidth="2" strokeLinecap="round" />
+          <path d="M138 66 Q146 78 138 90" fill="none" stroke="#0EA5E9" strokeWidth="2" strokeLinecap="round" />
+          <rect x="44" y="131" width="114" height="16" rx="8" fill="#E0E7FF" />
+          <text x="101" y="142" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            EN EL AIRE · 5W + POEMA
+          </text>
+          {/* Guion con código de color */}
+          <rect x="196" y="42" width="178" height="114" rx="10" fill="#FFFFFF" stroke="#0284C7" strokeWidth="2" />
+          <rect x="210" y="54" width="150" height="16" rx="4" fill="#E0F2FE" />
+          <text x="285" y="65" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0369A1">
+            SECCIÓN 1 · NOTICIA BIBLIOTECA
+          </text>
+          <rect x="210" y="78" width="150" height="16" rx="4" fill="#FEF3C7" />
+          <text x="285" y="89" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            SECCIÓN 2 · POEMA CON RITMO
+          </text>
+          <text x="285" y="114" fontSize="8" fontWeight="700" textAnchor="middle" fill="#1E3A8A">
+            LOCUTOR · TÉCNICO · EDITOR
+          </text>
+          <rect x="218" y="124" width="134" height="20" rx="8" fill="#DBEAFE" />
+          <text x="285" y="137" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#1D4ED8">
+            RECREO DE LAS ONDAS ✓
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#3730A3">
+            SA2 · La radio de nuestra clase: Biblioteca y libros en ondas
+          </text>
+        </svg>
+      );
+    }
+
+    if (radioTheme === 'sports') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-amber-200 bg-gradient-to-b from-amber-50 via-parchment-100 to-teal-50"
+          role="img"
+          aria-label="Estudio de radio escolar emitiendo el podcast sobre el torneo cooperativo del patio"
+        >
+          {/* Cabina y micrófono */}
+          <rect x="26" y="42" width="150" height="114" rx="10" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+          <rect x="88" y="56" width="26" height="44" rx="13" fill="#FEF3C7" stroke="#D97706" strokeWidth="2" />
+          <line x1="94" y1="68" x2="108" y2="68" stroke="#F59E0B" strokeWidth="1.5" />
+          <line x1="94" y1="76" x2="108" y2="76" stroke="#F59E0B" strokeWidth="1.5" />
+          <line x1="94" y1="84" x2="108" y2="84" stroke="#F59E0B" strokeWidth="1.5" />
+          <path d="M80 86 C80 108 122 108 122 86" fill="none" stroke="#D97706" strokeWidth="2" />
+          <line x1="101" y1="106" x2="101" y2="122" stroke="#D97706" strokeWidth="2" />
+          <line x1="84" y1="122" x2="118" y2="122" stroke="#D97706" strokeWidth="2.5" strokeLinecap="round" />
+          <path d="M64 66 Q56 78 64 90" fill="none" stroke="#0D9488" strokeWidth="2" strokeLinecap="round" />
+          <path d="M138 66 Q146 78 138 90" fill="none" stroke="#0D9488" strokeWidth="2" strokeLinecap="round" />
+          <rect x="44" y="131" width="114" height="16" rx="8" fill="#FEF3C7" />
+          <text x="101" y="142" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            PAUSAS Y TURNOS ✓
+          </text>
+          {/* Guion con código de color */}
+          <rect x="196" y="42" width="178" height="114" rx="10" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+          <rect x="210" y="54" width="150" height="16" rx="4" fill="#CCFBF1" />
+          <text x="285" y="65" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0F766E">
+            NOTICIA · TORNEO DEL PATIO
+          </text>
+          <rect x="210" y="78" width="150" height="16" rx="4" fill="#FEF3C7" />
+          <text x="285" y="89" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            POEMA · JUEGO EN EQUIPO
+          </text>
+          <text x="285" y="114" fontSize="8" fontWeight="700" textAnchor="middle" fill="#0F766E">
+            «Y» SUMA · «PERO» CONTRASTA
+          </text>
+          <rect x="218" y="124" width="134" height="20" rx="8" fill="#CCFBF1" />
+          <text x="285" y="137" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#115E59">
+            RECREO DE LAS ONDAS ✓
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#92400E">
+            SA2 · La radio de nuestra clase: Deporte y convivencia
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-emerald-200 bg-gradient-to-b from-emerald-50 via-parchment-100 to-amber-50"
+        role="img"
+        aria-label="Estudio de radio escolar emitiendo el podcast sobre el huerto del colegio"
+      >
+        {/* Cabina y micrófono */}
+        <rect x="26" y="42" width="150" height="114" rx="10" fill="#FFFFFF" stroke="#059669" strokeWidth="2" />
+        <rect x="88" y="56" width="26" height="44" rx="13" fill="#DCFCE7" stroke="#059669" strokeWidth="2" />
+        <line x1="94" y1="68" x2="108" y2="68" stroke="#10B981" strokeWidth="1.5" />
+        <line x1="94" y1="76" x2="108" y2="76" stroke="#10B981" strokeWidth="1.5" />
+        <line x1="94" y1="84" x2="108" y2="84" stroke="#10B981" strokeWidth="1.5" />
+        <path d="M80 86 C80 108 122 108 122 86" fill="none" stroke="#059669" strokeWidth="2" />
+        <line x1="101" y1="106" x2="101" y2="122" stroke="#059669" strokeWidth="2" />
+        <line x1="84" y1="122" x2="118" y2="122" stroke="#059669" strokeWidth="2.5" strokeLinecap="round" />
+        <path d="M64 66 Q56 78 64 90" fill="none" stroke="#F59E0B" strokeWidth="2" strokeLinecap="round" />
+        <path d="M138 66 Q146 78 138 90" fill="none" stroke="#F59E0B" strokeWidth="2" strokeLinecap="round" />
+        <rect x="44" y="131" width="114" height="16" rx="8" fill="#DCFCE7" />
+        <text x="101" y="142" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#166534">
+          GRABACIÓN EN EQUIPO ✓
+        </text>
+        {/* Guion con código de color */}
+        <rect x="196" y="42" width="178" height="114" rx="10" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+        <rect x="210" y="54" width="150" height="16" rx="4" fill="#DCFCE7" />
+        <text x="285" y="65" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#166534">
+          NOTICIA · HUERTO ESCOLAR (5W)
+        </text>
+        <rect x="210" y="78" width="150" height="16" rx="4" fill="#FEF3C7" />
+        <text x="285" y="89" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+          POEMA · SEMILLAS Y LLUVIA
+        </text>
+        <text x="285" y="114" fontSize="8" fontWeight="700" textAnchor="middle" fill="#065F46">
+          GUION CRONOMETRADO · 2 MIN
+        </text>
+        <rect x="218" y="124" width="134" height="20" rx="8" fill="#FEF3C7" />
+        <text x="285" y="137" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+          RECREO DE LAS ONDAS ✓
+        </text>
+        <text x="16" y="24" fontSize="11" fontWeight="700" fill="#065F46">
+          SA2 · La radio de nuestra clase: Noticia del huerto escolar
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'diary-checklist') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

@@ -1,0 +1,2863 @@
+{
+  "id": "3-sa2",
+  "code": "SA2",
+  "title": "La radio de nuestra clase",
+  "subtitle": "Caza las 5W de una noticia, da música a tu voz con ritmo y entonación, une ideas con «y» y «pero», escribe frases claras para el oído y graba un podcast cooperativo para el Recreo de las Ondas.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "3.º de Primaria · Segundo Ciclo",
+  "trimester": "1.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · Escribir para que me entiendan",
+  "mission": {
+    "badge": "Misión SA2 · Recreo de las Ondas",
+    "headline": "¡Enciende el micrófono misterioso y crea el podcast de nuestra clase!",
+    "contextStory": "Hoy ha aparecido un micrófono real en el aula y han sonado fragmentos de radio: una noticia, una cuña y un poema. Sin imagen, todo depende de cómo suenan las palabras y de que cada frase se entienda a la primera, porque quien escucha no puede releer. En equipos de tres (locutor, técnico y editor), prepararemos un podcast con sección informativa (las 5W) y sección poética para emitirlo en el Recreo de las Ondas y compartirlo con las familias.",
+    "challengeQuestion": "¿Cómo escribimos y decimos las palabras para informar y emocionar a quien solo puede escucharnos?",
+    "finalProductTitle": "Podcast radiofónico por equipos (Recreo de las Ondas)",
+    "finalProductDescription": "Un podcast radiofónico grabado en equipo (locutor, técnico y editor) con guion revisado y cronometrado que combina una sección informativa con las 5W y una sección poética recitada con ritmo, pausas y entonación, emitido en el Recreo de las Ondas.",
+    "emotionalPause": "Atreverse a poner la voz delante de un micrófono da un poco de cosquillas, pero no estás solo: confías en tu equipo. El ensayo por parejas sirve para ayudarnos con respeto dando una mejora concreta, y durante la grabación cada rol tiene su momento y respetamos los turnos sin pisarnos.",
+    "campBaseNote": "Supera las 6 estaciones de la Emisora Escolar para desbloquear el Taller de Podcast del Recreo de las Ondas. Si dudas en algún reto, tu tutor socrático te acompañará paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Las 5W de la noticia",
+      "definition": "Las cinco preguntas clave que resumen lo más importante de una noticia: qué ocurrió, quién participó, cuándo pasó, dónde sucedió y por qué.",
+      "example": "Qué: plantación en el huerto · Quién: 3.º de Primaria · Cuándo: el martes · Dónde: patio trasero · Por qué: celebrar la Semana Verde.",
+      "supportNote": "EN: The 5Ws (What, Who, When, Where, Why) · VA: Les 5W de la notícia · AR: الأسئلة الخمسة للخبر"
+    },
+    {
+      "term": "Ritmo y entonación",
+      "definition": "La música de la voz al hablar o recitar: marcar las sílabas fuertes, subir y bajar el tono y hacer pausas para no leer plano.",
+      "example": "Subir la voz en una pregunta (¿Lo sabías?) y hacer una pausa breve tras cada punto.",
+      "supportNote": "EN: Rhythm & intonation · VA: Ritme i entonació · AR: الإيقاع والتنغيم"
+    },
+    {
+      "term": "Conectores «y» / «pero»",
+      "definition": "Puentes entre ideas: «y» es un puente recto que suma información; «pero» es un puente que gira para expresar un contraste o dificultad.",
+      "example": "«Preparamos el guion y ensayamos la voz, pero tuvimos que acortar una frase larga».",
+      "supportNote": "EN: Connectors 'and' / 'but' · VA: Connectors «i» / «però» · AR: الروابط «و» / «لكن»"
+    },
+    {
+      "term": "Escribir para el oído",
+      "definition": "Redactar oraciones simples, breves y con buena concordancia para que quien escucha la radio las entienda a la primera sin poder releer.",
+      "example": "En lugar de una frase interminable, dividirla en dos oraciones cortas separadas por punto.",
+      "supportNote": "EN: Writing for the ear · VA: Escriure per a l'oïda · AR: الكتابة للأذن (جمل قصيرة وواضحة)"
+    },
+    {
+      "term": "Guion radiofónico",
+      "definition": "Documento planificado y cronometrado con código de color que indica qué dice cada persona, cuándo entran las secciones (noticia y poema) y dónde están las pausas.",
+      "example": "[AZUL · LOCUTOR]: ¡Buenos días, colegio! (pausa) Hoy os contamos una gran noticia del huerto...",
+      "supportNote": "EN: Radio script · VA: Guió radiofònic · AR: نص إذاعي (سيناريو)"
+    },
+    {
+      "term": "Roles de equipo (locutor, técnico, editor)",
+      "definition": "Reparto cooperativo de funciones en la cabina de radio: el locutor pone la voz, el técnico controla el dispositivo y marca las entradas, y el editor cuida el guion, los tiempos y la revisión.",
+      "example": "El técnico levanta la mano para dar paso, el locutor habla claro y el editor marca el minuto.",
+      "supportNote": "EN: Team roles (host, technician, editor) · VA: Rols d'equip · AR: أدوار الفريق (مذيع، تقني، محرر)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE3",
+      "title": "Producción e interacción oral expresiva y cooperativa",
+      "officialText": "Producir textos orales y multimodales con coherencia, claridad y registro adecuados para expresar ideas, sentimientos y conceptos; construir conocimiento; establecer vínculos personales; y participar con autonomía y una actitud cooperativa y empática en interacciones orales variadas."
+    },
+    {
+      "id": "CE4",
+      "title": "Comprensión e interpretación de información relevante",
+      "officialText": "Comprender e interpretar textos escritos y multimodales, reconociendo el sentido global, las ideas principales y la información explícita, realizando reflexiones elementales sobre aspectos formales y de contenido, para adquirir y construir conocimiento y para responder a necesidades e intereses comunicativos diversos."
+    },
+    {
+      "id": "CE5",
+      "title": "Producción escrita planificada y revisada",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión lingüística sobre conectores, claridad y puntuación",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.1-5w",
+      "competencyId": "CE4",
+      "oaId": "OA1",
+      "oaTitle": "Identificar la información relevante de una noticia usando las 5W",
+      "saberBasico": "B · Comprensión: la información relevante de una noticia (las 5W)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL2",
+        "CD1"
+      ],
+      "classroomRisk": "Caer en el error frecuente «Noticia sin las 5W» o copiar frases enteras en lugar de responder a cada pregunta W con pocas palabras precisas.",
+      "teacherInterventionTip": "Dejar el cartel de las 5W visible durante toda la unidad. Si en A5 sigue faltando alguna W, parar y repasar las cinco preguntas con la ficha de refuerzo antes de cerrar la noticia."
+    },
+    {
+      "id": "3.1-voz",
+      "competencyId": "CE3",
+      "oaId": "OA2",
+      "oaTitle": "Reconocer y aplicar el papel de la voz, el ritmo y la entonación al hablar y recitar",
+      "saberBasico": "B · Producción oral: voz, ritmo y entonación en el recitado y la locución",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CCL5",
+        "CCEC1"
+      ],
+      "classroomRisk": "Quedarse en «me gusta la radio» sin analizar cómo se entiende sin ver, leer plano sin entonación o hacer un ensayo por parejas poco serio.",
+      "teacherInterventionTip": "Usar percusión para marcar las sílabas fuertes, probar subidas y bajadas de voz y pedir que en el ensayo por parejas (Ficha 7) acuerden una mejora concreta por escrito."
+    },
+    {
+      "id": "9.1-con",
+      "competencyId": "CE9",
+      "oaId": "OA3",
+      "oaTitle": "Usar los conectores «y» y «pero» para unir y contrastar ideas",
+      "saberBasico": "D · Reflexión sobre la lengua: los conectores «y» (suma) y «pero» (contraste)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "STEM2"
+      ],
+      "classroomRisk": "Usar siempre «y» incluso cuando la segunda idea contradice o matiza a la primera.",
+      "teacherInterventionTip": "Mantener a la vista las tarjetas visuales de conectores («y» puente recto que suma; «pero» puente que gira y contrasta) y proponer pares de frases que exijan contraste."
+    },
+    {
+      "id": "9.1-oido",
+      "competencyId": "CE9",
+      "oaId": "OA4",
+      "oaTitle": "Construir oraciones simples, claras y con concordancia pensadas para el oído y revisar puntuación como pausas",
+      "saberBasico": "D · Oraciones simples y claras con concordancia, pensadas para el oído; puntuación como pausa",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2"
+      ],
+      "classroomRisk": "Pensar que escribir largo es mejor o revisar mayúsculas y puntos sin pensar en la pausa necesaria al locutar.",
+      "teacherInterventionTip": "Leer en voz alta una frase interminable para comprobar que se pierde, trocearla en frases cortas con concordancia y marcar los puntos del guion como señales de pausa (lista «Mis Imprescindibles»)."
+    },
+    {
+      "id": "5.1-gui",
+      "competencyId": "CE5",
+      "oaId": "OA5",
+      "oaTitle": "Redactar un guion radiofónico con sección informativa y sección poética, con roles y cronometrado",
+      "saberBasico": "B · Producción escrita: el guion radiofónico (sección informativa y poética)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD3",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Entregar un guion desordenado, mezclar la noticia y el poema sin transiciones o no cronometrar cuánto dura.",
+      "teacherInterventionTip": "Usar la plantilla de guion con código de color (Ficha 6), ofrecer apoyo de voz a texto si procede y cronometrar cada lectura porque la radio va ajustada al reloj."
+    },
+    {
+      "id": "3.2-eq",
+      "competencyId": "CE3",
+      "oaId": "OA6",
+      "oaTitle": "Locutar y grabar el podcast cooperando en equipo con roles y respetando los turnos",
+      "saberBasico": "B · Interacción y cooperación: locución en equipo con roles y respeto de turnos",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL5",
+        "CC3",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Hablar todos a la vez en la grabación, desatender el rol asignado o hacer un cierre apresurado sin escuchar a los demás equipos.",
+      "teacherInterventionTip": "Recordar los tres roles (locutor, técnico, editor), dejar que el técnico marque las entradas con señal visual silenciosa y reservar tiempo real en la sesión 10 para la audición compartida y la diana."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-5w",
+      "criterionId": "4.1-5w",
+      "dimension": "Información relevante (5W)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "No identifica la información importante de la noticia."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Localiza algunas de las 5W de la noticia."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Identifica las 5W de la noticia con claridad."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Selecciona lo relevante y lo cuenta de forma breve y ordenada para el oyente."
+        }
+      ]
+    },
+    {
+      "id": "rub-voz",
+      "criterionId": "3.1-voz",
+      "dimension": "Voz, ritmo y entonación",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Lee monótono o inaudible."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Locución irregular en volumen o ritmo."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Locuta con volumen, ritmo y entonación adecuados."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Locución expresiva que capta la atención y da vida al texto."
+        }
+      ]
+    },
+    {
+      "id": "rub-con",
+      "criterionId": "9.1-con",
+      "dimension": "Conectores y oraciones claras",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Frases confusas y sin conectores."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Usa «y» pero apenas contrasta; alguna frase se pierde."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Usa «y» / «pero» y construye oraciones simples y claras."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Encadena ideas con precisión; todas las frases se entienden a la primera."
+        }
+      ]
+    },
+    {
+      "id": "rub-gui",
+      "criterionId": "5.1-gui",
+      "dimension": "Guion radiofónico",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Guion incompleto o desordenado."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Tiene las dos secciones pero con saltos."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Guion con sección informativa y poética bien diferenciadas."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Guion ágil y cronometrado, pensado para sonar bien y mantener el interés."
+        }
+      ]
+    },
+    {
+      "id": "rub-eq",
+      "criterionId": "3.2-eq",
+      "dimension": "Cooperación en el equipo",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "No respeta turnos ni su rol."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Cumple su rol de forma irregular."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Asume su rol y respeta los turnos del equipo."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Coopera activamente, ayuda a los demás y hace que el equipo funcione."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-ondas-5w",
+      "order": 1,
+      "title": "El micrófono misterioso y las 5W",
+      "subtitle": "Descubre cómo imaginamos sin ver nada y caza las 5W en una noticia escolar",
+      "phase": "Activación y Exploración (5E: Enganchar / Explorar)",
+      "sessionsRef": "Sesiones 1–2 · Actividades A1 y A2",
+      "icon": "Mic",
+      "accentColor": "sky",
+      "criterionIds": [
+        "3.1-voz",
+        "4.1-5w"
+      ],
+      "oaIds": [
+        "OA1",
+        "OA2"
+      ],
+      "saberBasicoSummary": "Función de la radio (noticia, cuña, poema) y caza de la información relevante con las 5W.",
+      "introStory": "Ha aparecido un micrófono real en el centro de clase y hemos escuchado fragmentos de radio: una noticia, una cuña y un poema. Sin dibujos ni pantalla, todo depende de la voz y de responder con brevedad a las cinco preguntas clave de una noticia.",
+      "helperPoster": {
+        "title": "Cartel de Cabina · Las 5W de la Noticia",
+        "subtitle": "Responde cada W con pocas palabras, sin copiar frases enteras",
+        "items": [
+          {
+            "label": "QUÉ",
+            "detail": "El hecho principal que ocurrió."
+          },
+          {
+            "label": "QUIÉN",
+            "detail": "Las personas o grupos protagonistas."
+          },
+          {
+            "label": "CUÁNDO",
+            "detail": "El día o momento en que pasó."
+          },
+          {
+            "label": "DÓNDE",
+            "detail": "El lugar exacto del colegio o entorno."
+          },
+          {
+            "label": "POR QUÉ",
+            "detail": "El motivo o finalidad de la noticia."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c32-1-1",
+          "conceptTag": "radio-sin-imagen",
+          "conceptLabel": "Comunicar en la radio sin pantalla",
+          "type": "case-analysis",
+          "typeLabel": "Audición de cabina",
+          "criterionId": "3.1-voz",
+          "oaId": "OA2",
+          "saberBasico": "B · Producción oral: cómo funciona la radio sin imagen",
+          "prompt": "Al escuchar la radio sin pantalla ni fotos, ¿cómo consigue un programa que el oyente entienda e imagine la escena a la primera?",
+          "contextCard": {
+            "badge": "Sesión 1 · Ficha 1 (El micrófono misterioso)",
+            "title": "Fragmento real oído en clase",
+            "body": "«¡Buenos días! (sintonía suave) Hoy martes a las diez, las clases de tercero estrenan un rincón de lectura bajo el gran árbol del patio...»",
+            "highlight": "Riesgo de aula: quedarse en «me gusta la radio» sin descubrir cómo logran que lo entendamos sin ver nada."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Usando una voz clara y expresiva, sonidos de ambiente y frases breves y ordenadas que pintan la escena en el oído.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Hablando lo más rápido posible para que quepan muchas palabras en diez segundos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si hablamos demasiado rápido sin pausas, el oyente se pierde porque no puede volver atrás a releer."
+            },
+            {
+              "id": "c",
+              "text": "Leyendo todas las frases con el mismo tono bajito y sin hacer pausas ni cambios de voz.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una voz monótona o inaudible hace que quien escucha desconecte y no imagine lo que ocurre."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! En la radio no hay pantalla ni botón de releer: la voz expresiva, las pausas y la claridad de las palabras crean la imagen en la mente de quien escucha.",
+          "missionConnection": "Esta regla será la brújula de todo vuestro podcast para el Recreo de las Ondas.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-1-1-1",
+              "stepTitle": "Paso 1 · Cerrar los ojos",
+              "question": "Cuando escuchas la radio con los ojos cerrados, ¿puedes ver dibujos o retroceder como en un libro?",
+              "clue": "Piensa en qué sentido usas cuando escuchas un programa de radio.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, solo tengo el sonido de la voz y necesito entender cada frase a la primera.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien visto! Como todo llega por el oído, la voz y la claridad son nuestras herramientas."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, la radio siempre muestra vídeos en la pantalla.",
+                  "isRightDirection": false,
+                  "feedback": "Recuerda: la radio y el podcast de audio no tienen vídeo, solo sonido."
+                }
+              ]
+            },
+            {
+              "id": "s32-1-1-2",
+              "stepTitle": "Paso 2 · La receta del oído",
+              "question": "Entonces, ¿qué ayuda al oyente a imaginar lo que cuentas sin ver nada?",
+              "clue": "Combina cómo suena tu voz con cómo están construidas las frases.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Una voz clara y expresiva, pausas y frases bien ordenadas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Ya tienes la clave de la Ficha 1. Ahora marca la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Correr mucho y leer con voz plana.",
+                  "isRightDirection": false,
+                  "feedback": "Correr y leer plano confunde al oyente. Busca la opción que cuida la voz y las frases ordenadas."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-1-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo rápido",
+            "prompt": "Al encender el micrófono misterioso oímos una noticia, una cuña y un poema. ¿Qué tienen en común los tres en la radio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Los tres dependen de la voz, el ritmo y la claridad de las palabras para llegar al oyente.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Los tres se leen en silencio para uno mismo.",
+                "isCorrect": false,
+                "wrongHintBrief": "La radio siempre se dice en voz alta para un público que escucha."
+              },
+              {
+                "id": "rc",
+                "text": "Los tres necesitan fotos gigantes para entenderse.",
+                "isCorrect": false,
+                "wrongHintBrief": "En la radio no hay fotos: el sonido hace todo el trabajo."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Tanto para informar (noticia) como para emocionar (poema), la voz clara y viva es el motor de la radio.",
+            "socraticMiniHint": "Recuerda: sin imágenes, todo pasa por cómo dices y ordenas las palabras."
+          }
+        },
+        {
+          "id": "c32-1-2",
+          "conceptTag": "caza-5w",
+          "conceptLabel": "Identificar las 5W con brevedad",
+          "type": "source-reading",
+          "typeLabel": "Detectives de noticias",
+          "criterionId": "4.1-5w",
+          "oaId": "OA1",
+          "saberBasico": "B · Comprensión: las 5W de la noticia",
+          "prompt": "¿Qué Ficha 2 extrae las cinco preguntas (5W) de forma completa y breve, sin copiar la noticia entera?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 2 (Detectives de noticias)",
+            "title": "Noticia real del colegio · Radio Patio",
+            "body": "«El jueves por la mañana, el alumnado de 3.º plantó cuarenta lechugas y fresas en el huerto del patio trasero para celebrar el Día de la Tierra.»",
+            "highlight": "Riesgo de aula: copiar frases enteras en cada casilla. Responde cada W con pocas palabras."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Qué: plantación de lechugas y fresas · Quién: alumnado de 3.º · Cuándo: el jueves por la mañana · Dónde: huerto del patio trasero · Por qué: celebrar el Día de la Tierra.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Qué: el jueves por la mañana · Quién: las lechugas · Dónde: Día de la Tierra (faltan Cuándo y Por qué).",
+              "isCorrect": false,
+              "wrongHintBrief": "Las preguntas están mezcladas: «el jueves» es Cuándo, «alumnado de 3.º» es Quién y «Día de la Tierra» es Por qué."
+            },
+            {
+              "id": "c",
+              "text": "Copiar toda la noticia entera cinco veces seguidas en cada casilla de la Ficha 2.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cada W se responde con pocas palabras precisas, sin copiar el párrafo completo."
+            }
+          ],
+          "positiveFeedback": "¡Excelente trabajo de detective! Respondiste a las cinco W con pocas palabras precisas y sin copiar la frase entera.",
+          "missionConnection": "Con esta ficha tendrás el esqueleto exacto para redactar vuestra noticia en el guion.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-1-2-1",
+              "stepTitle": "Paso 1 · Tiempo y lugar",
+              "question": "Si la noticia dice «el jueves por la mañana» y «en el huerto del patio trasero», ¿a qué dos preguntas W responden?",
+              "clue": "Una pregunta busca el momento y la otra busca el sitio.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«El jueves por la mañana» es CUÁNDO y «en el huerto del patio trasero» es DÓNDE.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Tiempo = Cuándo; lugar = Dónde."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Ambas responden a QUIÉN.",
+                  "isRightDirection": false,
+                  "feedback": "«Quién» busca a las personas protagonistas (el alumnado de 3.º), no el día ni el lugar."
+                }
+              ]
+            },
+            {
+              "id": "s32-1-2-2",
+              "stepTitle": "Paso 2 · Brevedad en la Ficha 2",
+              "question": "¿Cómo debemos escribir cada respuesta en la Ficha 2 de las 5W?",
+              "clue": "Recuerda el consejo del cartel de cabina.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Con pocas palabras claras que respondan exactamente a cada pregunta.",
+                  "isRightDirection": true,
+                  "feedback": "¡Eso es! Así filtramos la información relevante sin copiar frases enteras."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Copiando todo el párrafo igual en las cinco casillas.",
+                  "isRightDirection": false,
+                  "feedback": "Si copiamos todo el párrafo, no distinguimos qué dato responde a cada W."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-1-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo de 5W",
+            "prompt": "En «La clase organizó un mercadillo en el gimnasio el viernes para recaudar libros nuevos», ¿a qué W responde «para recaudar libros nuevos»?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Al POR QUÉ (motivo o finalidad de la noticia).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Al DÓNDE (lugar del suceso).",
+                "isCorrect": false,
+                "wrongHintBrief": "El lugar (Dónde) es «en el gimnasio». «Para recaudar...» indica el motivo."
+              },
+              {
+                "id": "rc",
+                "text": "Al CUÁNDO (momento en que ocurre).",
+                "isCorrect": false,
+                "wrongHintBrief": "El momento (Cuándo) es «el viernes»."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! «Para recaudar libros nuevos» explica el motivo, es decir, el Por qué.",
+            "socraticMiniHint": "Pregúntate: ¿con qué finalidad organizaron el mercadillo?"
+          }
+        },
+        {
+          "id": "c32-1-3",
+          "conceptTag": "error-sin-5w",
+          "conceptLabel": "Detectar una noticia sin las 5W",
+          "type": "editing-lab",
+          "typeLabel": "Alerta de redacción",
+          "criterionId": "4.1-5w",
+          "oaId": "OA1",
+          "saberBasico": "B · Comprensión y revisión: evitar «Noticia sin las 5W»",
+          "prompt": "¿Por qué falla este borrador de noticia para la radio y cómo debemos arreglarlo?",
+          "contextCard": {
+            "badge": "Error frecuente de la unidad · Noticia sin las 5W",
+            "title": "Borrador recibido en cabina",
+            "body": "«Hubo una cosa superchula con unos niños y nos lo pasamos genial.»",
+            "highlight": "Señal de dominio en clase: detectar cuándo falta información clave antes de dar la noticia por hecha."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Porque no responde a las 5W: faltan qué ocurrió exactamente, quiénes participaron, cuándo, dónde y por qué.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Porque le falta decir diez veces «superchula» para emocionar más.",
+              "isCorrect": false,
+              "wrongHintBrief": "Repetir adjetivos sin datos concretos deja al oyente sin saber qué ha pasado de verdad."
+            },
+            {
+              "id": "c",
+              "text": "No falla nada: en la radio es mejor mantener el misterio y no contar dónde ni cuándo pasó.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una noticia informativa tiene que informar con datos claros, no dejar al oyente a oscuras."
+            }
+          ],
+          "positiveFeedback": "¡Bingo! Has detectado el error frecuente «Noticia sin las 5W». Antes de grabar, siempre comprobamos las cinco preguntas.",
+          "missionConnection": "Cuando revises el borrador de tu equipo, serás capaz de detectar al instante si falta alguna W.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-1-3-1",
+              "stepTitle": "Paso 1 · Ponerse en el lugar del oyente",
+              "question": "Si escuchas «Hubo una cosa superchula con unos niños», ¿sabes qué hicieron, dónde estaban o cuándo pasó?",
+              "clue": "Intenta responder a las cinco preguntas del cartel con ese borrador.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, no se sabe casi ningún dato importante.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Sin datos concretos no hay noticia."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, se entiende todo con detalle.",
+                  "isRightDirection": false,
+                  "feedback": "Prueba a contestar: ¿qué día ocurrió? ¿En qué lugar? El texto no lo dice."
+                }
+              ]
+            },
+            {
+              "id": "s32-1-3-2",
+              "stepTitle": "Paso 2 · Herramienta de comprobación",
+              "question": "¿Qué cartel de la pared nos ayuda a comprobar qué datos faltan antes de dar la noticia por hecha?",
+              "clue": "Tiene cinco preguntas que empiezan por W en inglés.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "El cartel de las 5W (qué, quién, cuándo, dónde, por qué).",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Aplica ese diagnóstico y marca la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Poner más exclamaciones sin añadir datos.",
+                  "isRightDirection": false,
+                  "feedback": "Las exclamaciones no responden qué ocurrió ni dónde. Necesitamos revisar las 5W."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-1-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · La W perdida",
+            "prompt": "Lee: «Ayer por la tarde, los niños de 3.º inauguraron una exposición de cómics para animar a leer a todo el colegio». ¿Qué W falta?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Falta el DÓNDE (no dice en qué lugar del colegio está la exposición).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Falta el CUÁNDO.",
+                "isCorrect": false,
+                "wrongHintBrief": "El Cuándo sí aparece: «Ayer por la tarde»."
+              },
+              {
+                "id": "rc",
+                "text": "Falta el QUIÉN.",
+                "isCorrect": false,
+                "wrongHintBrief": "El Quién sí aparece: «los niños de 3.º»."
+              }
+            ],
+            "positiveFeedback": "¡Gran oído de detective! Tenemos Cuándo, Quién, Qué y Por qué, pero faltaba el Dónde.",
+            "socraticMiniHint": "Repasa una a una: Qué (exposición), Quién (3.º), Cuándo (ayer), Por qué (animar a leer)... ¿cuál falta?"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 1 · Oído de detective",
+        "prompt": "¿Cuál de las 5W te parece más fácil de olvidar si escribes con prisas y cómo te asegurarás de incluirla?"
+      }
+    },
+    {
+      "id": "e2-ritmo-voz",
+      "order": 2,
+      "title": "Ritmo en las ondas: la música de la voz",
+      "subtitle": "Recita poemas con percusión, marca sílabas fuertes y escapa de la lectura plana",
+      "phase": "Exploración oral (5E: Explorar)",
+      "sessionsRef": "Sesión 3 · Actividad A3",
+      "icon": "Sparkles",
+      "accentColor": "rose",
+      "criterionIds": [
+        "3.1-voz"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Producción oral: ritmo, sílabas fuertes, volumen y entonación en el recitado poético.",
+      "introStory": "Nuestra radio no solo informa: ¡también emociona! Hoy sacamos los instrumentos de percusión y los poemas de la biblioteca de aula para descubrir que nuestra voz tiene música, subidas, bajadas y pausas.",
+      "helperPoster": {
+        "title": "Cartel de la Voz · Tu Partitura Radiofónica",
+        "subtitle": "Evita leer plano marcando tu Ficha 3 antes de hablar",
+        "items": [
+          {
+            "label": "VOLUMEN",
+            "detail": "Claro y audible para el micrófono, sin susurrar ni gritar."
+          },
+          {
+            "label": "RITMO Y PULSO",
+            "detail": "Marca las sílabas fuertes con palmas o percusión suave."
+          },
+          {
+            "label": "ENTONACIÓN ↑ ↓",
+            "detail": "Sube la voz en preguntas y dale alegría o calma según el verso."
+          },
+          {
+            "label": "PAUSA /",
+            "detail": "Respira en los puntos y al final de los versos."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c32-2-1",
+          "conceptTag": "ritmo-entonacion",
+          "conceptLabel": "Evitar la lectura plana en el poema",
+          "type": "case-analysis",
+          "typeLabel": "Estudio de voz",
+          "criterionId": "3.1-voz",
+          "oaId": "OA2",
+          "saberBasico": "B · Producción oral: ritmo y entonación en el recitado",
+          "prompt": "Un compañero lee el poema del equipo con voz de robot, todo al mismo volumen y sin parar entre versos. ¿Qué debe hacer según la Ficha 3?",
+          "contextCard": {
+            "badge": "Sesión 3 · Ficha 3 (Ritmo en las ondas)",
+            "title": "Versos de muestra para cabina",
+            "body": "«¡Sube el viento por la torre!\n¿Quién escucha su canción?\nBaila el agua, gira el puente,\nlate fuerte el corazón.»",
+            "highlight": "Riesgo de aula: leer plano. Marca las sílabas fuertes y prueba subir y bajar la voz."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Marcar las sílabas fuertes con ritmo, subir la entonación en la pregunta y la exclamación, y hacer pausas breves al final de cada verso.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Gritar todo el poema al máximo volumen desde el principio hasta el final.",
+              "isCorrect": false,
+              "wrongHintBrief": "Gritar todo el rato satura el micrófono y elimina los matices de la voz."
+            },
+            {
+              "id": "c",
+              "text": "Susurrar tan bajito que apenas se oiga y leer los cuatro versos sin respirar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si es inaudible y sin pausas, el público del Recreo de las Ondas no podrá disfrutar del poema."
+            }
+          ],
+          "positiveFeedback": "¡Bravo! Marcar el pulso rítmico y variar la altura de la voz transforma una lectura plana en un recitado que emociona al oyente.",
+          "missionConnection": "Así conseguirás que la sección poética de vuestro podcast haga sonreír al colegio entero.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-2-1-1",
+              "stepTitle": "Paso 1 · Señales de los signos",
+              "question": "Fíjate en los signos del poema: «¡Sube el viento...!» y «¿Quién escucha su canción?». ¿Suenan igual que una frase normal?",
+              "clue": "Observa los signos de exclamación (¡!) y de interrogación (¿?).",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, piden alegría en la exclamación y subida de tono en la pregunta.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Los signos son pistas directas para la entonación."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, se leen con tono de robot sin cambiar nada.",
+                  "isRightDirection": false,
+                  "feedback": "Prueba a decir en voz alta «¿Quién escucha su canción?» como robot y luego preguntando de verdad. ¡Notas la diferencia!"
+                }
+              ]
+            },
+            {
+              "id": "s32-2-1-2",
+              "stepTitle": "Paso 2 · El papel de la percusión",
+              "question": "¿Para qué usamos instrumentos de percusión o palmas en la Sesión 3?",
+              "clue": "Recuerda el cartel de la voz.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Para sentir el ritmo y marcar las sílabas fuertes de cada verso.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahora elige la opción completa que combina ritmo, entonación y pausas."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Para tapar la voz del compañero haciendo mucho ruido.",
+                  "isRightDirection": false,
+                  "feedback": "La percusión acompaña suavemente el pulso del poema, nunca tapa la voz."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-2-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo de entonación",
+            "prompt": "Si dices «¡Llegó la primavera al patio!» en la radio, ¿qué entonación transmite mejor el mensaje?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Tono vivo y alegre, marcando la fuerza de la exclamación sin gritar.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Voz monótona y aburrida como si leyeras una lista de números.",
+                "isCorrect": false,
+                "wrongHintBrief": "Una voz plana contradice la alegría de la exclamación."
+              },
+              {
+                "id": "rc",
+                "text": "Voz rapidísima comiéndote las últimas sílabas.",
+                "isCorrect": false,
+                "wrongHintBrief": "Si te comes sílabas, se pierde la dicción y no se entiende."
+              }
+            ],
+            "positiveFeedback": "¡Genial! Una voz expresiva y clara contagia entusiasmo a quien escucha.",
+            "socraticMiniHint": "Ajusta tu voz a la emoción que expresa la frase."
+          }
+        },
+        {
+          "id": "c32-2-2",
+          "conceptTag": "marcas-ficha-3",
+          "conceptLabel": "Anotar marcas visuales de voz en la Ficha 3",
+          "type": "classification",
+          "typeLabel": "Partitura de voz",
+          "criterionId": "3.1-voz",
+          "oaId": "OA2",
+          "saberBasico": "B · Producción oral: marcas de ritmo y entonación",
+          "prompt": "¿Para qué sirve llenar la Ficha 3 con marcas de ritmo, flechas de entonación (↑↓) y barras de pausa (/) antes de locutar?",
+          "contextCard": {
+            "badge": "Sesión 3 · Evidencia Ficha 3",
+            "title": "Ejemplo de poema marcado",
+            "body": "«Suena la LLU-via en el cristal / (pausa breve)\n↑ ¿Oyes su baile musical? ↓ (voz suave al final)»",
+            "highlight": "Los símbolos visuales en el guion ayudan especialmente a mantener la atención y no perder el ritmo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Para recordar exactamente dónde respirar, qué palabras destacar y cuándo subir o bajar la voz al recitar en el micrófono.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Solo para decorar la hoja con muchos colores aunque luego leamos todo igual.",
+              "isCorrect": false,
+              "wrongHintBrief": "Las marcas no son un adorno: cada símbolo es una instrucción real para tu voz."
+            },
+            {
+              "id": "c",
+              "text": "Para borrar las palabras difíciles y saltárselas en la grabación.",
+              "isCorrect": false,
+              "wrongHintBrief": "No borramos versos; los marcamos para pronunciarlos con seguridad y buena dicción."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! Las marcas convierten el papel en una partitura de voz para que el recitado salga expresivo y seguro.",
+          "missionConnection": "En la Sesión 8 usarás estas mismas marcas sobre vuestro guion definitivo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-2-2-1",
+              "stepTitle": "Paso 1 · Como una partitura",
+              "question": "Cuando un músico toca una canción, lee notas y silencios en una partitura. ¿A qué se parecen las marcas de la Ficha 3?",
+              "clue": "Fíjate en las flechas ↑↓, las sílabas en mayúscula y las barras /.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A una partitura para nuestra voz: indica pausas, fuerza y tono.",
+                  "isRightDirection": true,
+                  "feedback": "¡Qué buena comparación! Nuestra voz también necesita su partitura."
+                },
+                {
+                  "id": "s1b",
+                  "text": "A un dibujo que no tiene relación con la lectura.",
+                  "isRightDirection": false,
+                  "feedback": "Todas esas señales indican cómo tiene que sonar la voz en cada verso."
+                }
+              ]
+            },
+            {
+              "id": "s32-2-2-2",
+              "stepTitle": "Paso 2 · Leer la barra /",
+              "question": "Si marcas una barra «/» al final de un verso, ¿qué harás al llegar ahí frente al micrófono?",
+              "clue": "Las marcas son instrucciones silenciosas, no palabras.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Una breve pausa para respirar y dejar que el oyente disfrute el verso.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Ya puedes marcar la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Decir en voz alta la palabra «barra».",
+                  "isRightDirection": false,
+                  "feedback": "Las marcas guían cómo hablar; nunca se leen en voz alta."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-2-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Cartel de la voz",
+            "prompt": "¿Cuáles son los tres pilares del cartel de la voz que cuidamos al hablar en la radio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Volumen, ritmo (con pausas) y entonación.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Color del lápiz, tamaño de la mesa y número de folios.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso no influye en cómo suena tu voz a través del micrófono."
+              },
+              {
+                "id": "rc",
+                "text": "Velocidad máxima, voz bajita y cero pausas.",
+                "isCorrect": false,
+                "wrongHintBrief": "Justo al revés: necesitamos ritmo tranquilo, volumen claro y pausas visibles."
+              }
+            ],
+            "positiveFeedback": "¡Clavado! Volumen audible, ritmo con pausas y entonación expresiva hacen que el podcast brille.",
+            "socraticMiniHint": "Mira el cartel de la voz de esta estación: volumen, ritmo y..."
+          }
+        },
+        {
+          "id": "c32-2-3",
+          "conceptTag": "eleccion-poema",
+          "conceptLabel": "Elegir el poema del equipo con criterio",
+          "type": "decision",
+          "typeLabel": "Decisión de equipo",
+          "criterionId": "3.1-voz",
+          "oaId": "OA2",
+          "saberBasico": "B · Producción oral: selección cooperativa del poema para recitar",
+          "prompt": "En los últimos 5 minutos de la Sesión 3, vuestro equipo de tres debe elegir el poema para la sección poética del podcast. ¿Cuál es el mejor criterio?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Elegir un poema con ritmo musical que guste al equipo, tenga una duración adecuada para el podcast y permita repartir versos y jugar con la entonación.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Elegir el poema más largo de toda la biblioteca (diez páginas) aunque dure media hora y nadie lo entienda.",
+              "isCorrect": false,
+              "wrongHintBrief": "En la radio el tiempo va ajustado y el oyente necesita disfrutar cada verso sin cansarse."
+            },
+            {
+              "id": "c",
+              "text": "Que decida una sola persona sin escuchar a sus compañeros y sin probar cómo suena en voz alta.",
+              "isCorrect": false,
+              "wrongHintBrief": "El podcast es cooperativo y el poema debe probarse en voz alta para comprobar su ritmo."
+            }
+          ],
+          "positiveFeedback": "¡Excelente decisión! Un buen poema radiofónico tiene musicalidad, encaja en el tiempo del programa y permite lucir la voz del equipo.",
+          "missionConnection": "Ya tenéis el poema listo para incorporarlo a la plantilla del guion en la Sesión 6.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-2-3-1",
+              "stepTitle": "Paso 1 · Probar con el oído",
+              "question": "Antes de decidir qué poema va al podcast, ¿qué conviene hacer con él?",
+              "clue": "Recuerda que el público lo va a escuchar, no a leer.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Leerlo en voz alta en equipo para comprobar su ritmo, si emociona y cuánto dura.",
+                  "isRightDirection": true,
+                  "feedback": "¡Sí! Un poema de radio se elige con el oído, no solo con la vista."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Elegirlo a ojos cerrados por el tamaño del título.",
+                  "isRightDirection": false,
+                  "feedback": "Sin probar cómo suena en voz alta no sabremos si tiene buen ritmo."
+                }
+              ]
+            },
+            {
+              "id": "s32-2-3-2",
+              "stepTitle": "Paso 2 · Acuerdo cooperativo",
+              "question": "¿Debe participar todo el equipo en la elección y el recitado?",
+              "clue": "Somos un equipo de tres roles complementarios.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Sí, consensuarlo en equipo hace que todos se sientan protagonistas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Elige ahora la opción que cuida el ritmo, la duración y el acuerdo."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No, basta con que le guste solo a uno.",
+                  "isRightDirection": false,
+                  "feedback": "En los equipos cooperativos de radio todos cuentan."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-2-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Pulso del verso",
+            "prompt": "Al recitar con palmas «CA-mi-na la LU-na / por EL cal-le-JÓN», ¿qué estamos entrenando?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "El ritmo del verso y las sílabas fuertes para evitar una lectura monótona.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Las cinco preguntas de una noticia informativa.",
+                "isCorrect": false,
+                "wrongHintBrief": "Las 5W son para la sección informativa; aquí entrenamos el ritmo poético."
+              },
+              {
+                "id": "rc",
+                "text": "Cómo apagar el micrófono antes de empezar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Las palmas sirven para sentir el compás y las sílabas fuertes del poema."
+              }
+            ],
+            "positiveFeedback": "¡Estupendo! Sentir el pulso con las palmas ayuda a que tu voz suene musical.",
+            "socraticMiniHint": "Las mayúsculas destacan las sílabas con golpe de voz fuerte."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 2 · Música en tu voz",
+        "prompt": "¿Qué cambio notaste en tu voz cuando probaste a marcar las sílabas fuertes y subir el tono en preguntas?"
+      }
+    },
+    {
+      "id": "e3-puente-conectores",
+      "order": 3,
+      "title": "El puente de las palabras: «y» y «pero»",
+      "subtitle": "Usa «y» como puente recto para sumar y «pero» como puente que gira para contrastar",
+      "phase": "Práctica guiada (5E: Explicar)",
+      "sessionsRef": "Sesión 4 · Actividad A4",
+      "icon": "GitBranch",
+      "accentColor": "teal",
+      "criterionIds": [
+        "9.1-con"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Reflexión sobre la lengua: cohesión básica mediante los conectores «y» (suma) y «pero» (contraste).",
+      "introStory": "Hoy trabajamos por parejas con las tarjetas visuales de conectores. En la radio, un conector bien elegido avisa al oyente de si la frase sigue recto sumando ideas («y») o si da un giro inesperado («pero»).",
+      "helperPoster": {
+        "title": "Tarjetas Visuales · El Puente de las Palabras",
+        "subtitle": "Evita usar siempre «y» cuando hay un contraste",
+        "items": [
+          {
+            "label": "«Y» · PUENTE RECTO",
+            "detail": "Suma dos ideas que van en la misma dirección."
+          },
+          {
+            "label": "«PERO» · PUENTE QUE GIRA",
+            "detail": "Contrasta, opone o señala un problema o sorpresa."
+          },
+          {
+            "label": "TRUCO DE RADIO",
+            "detail": "Si pones muchos «y» seguidos, pon un punto y respira."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c32-3-1",
+          "conceptTag": "conector-pero",
+          "conceptLabel": "Contrastar ideas con «pero»",
+          "type": "classification",
+          "typeLabel": "Taller de tarjetas",
+          "criterionId": "9.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Conectores: «pero» como puente que gira (contraste)",
+          "prompt": "¿Qué tarjeta de conector hace que el oyente entienda al instante el giro de esta noticia escolar?",
+          "contextCard": {
+            "badge": "Sesión 4 · Ficha 4 (El puente de las palabras)",
+            "title": "Frase del colegio para conectar",
+            "body": "«Preparamos el patio para el torneo de baloncesto ______ empezó a llover fuerte justo antes del recreo.»",
+            "highlight": "Riesgo de aula: usar siempre «y». Cuando aparece un obstáculo o giro, entra «pero»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«pero» (puente que gira), porque la lluvia contraría o dificulta el plan de jugar en el patio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«y» (puente recto), porque siempre hay que poner «y» para unir cualquier frase.",
+              "isCorrect": false,
+              "wrongHintBrief": "Usar siempre «y» borra el contraste: aquí la lluvia estropea el plan del patio."
+            },
+            {
+              "id": "c",
+              "text": "Ningún conector, dejar las dos ideas pegadas sin nada en medio.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin conector ni puntuación, las ideas chocan y el oyente se confunde."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! Cuando la segunda idea da un giro o pone un obstáculo a la primera, necesitamos el puente que gira: «pero».",
+          "missionConnection": "Usar «pero» cuando hay contraste hará tus noticias mucho más precisas y claras al oído.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-3-1-1",
+              "stepTitle": "Paso 1 · ¿Ayuda o complica?",
+              "question": "Si preparas el patio para jugar y empieza a llover fuerte, ¿la lluvia ayuda al plan o lo cambia/contrasta?",
+              "clue": "Piensa qué pasa en tu cole cuando llueve en el recreo.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Lo cambia y crea un contraste o problema.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Hay un giro claro entre la primera idea y la segunda."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Suma algo igual que ayuda a jugar en el patio.",
+                  "isRightDirection": false,
+                  "feedback": "La lluvia impide jugar al baloncesto en el patio descubierto: es un obstáculo."
+                }
+              ]
+            },
+            {
+              "id": "s32-3-1-2",
+              "stepTitle": "Paso 2 · Elegir la tarjeta",
+              "question": "Según nuestras tarjetas visuales de la Ficha 4, ¿qué conector es el «puente que gira» para contrastar?",
+              "clue": "Mira el cartel del puente de las palabras.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "El conector «pero».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Ahora elige la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "El conector «y».",
+                  "isRightDirection": false,
+                  "feedback": "«y» es el puente recto que suma; el puente que gira para contrastar es «pero»."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-3-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · ¿Suma o contraste?",
+            "prompt": "Completa: «El equipo ensayó tres veces el poema ______ al encender el micrófono le tembló un poco la voz».",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«pero», porque contrasta el mucho ensayo con los nervios del momento.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«y», porque es una suma sin ningún contraste.",
+                "isCorrect": false,
+                "wrongHintBrief": "Aunque ensayaron mucho, les tembló la voz: eso es un contraste que pide «pero»."
+              },
+              {
+                "id": "rc",
+                "text": "«donde», porque indica un lugar.",
+                "isCorrect": false,
+                "wrongHintBrief": "No estamos señalando un lugar, sino contrastando dos ideas."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! «pero» avisa al oyente de que llega un contraste.",
+            "socraticMiniHint": "Si pasa lo contrario de lo esperado, usa el puente que gira: «pero»."
+          }
+        },
+        {
+          "id": "c32-3-2",
+          "conceptTag": "conector-y",
+          "conceptLabel": "Sumar ideas con «y»",
+          "type": "classification",
+          "typeLabel": "Taller de tarjetas",
+          "criterionId": "9.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Conectores: «y» como puente recto (suma)",
+          "prompt": "¿Qué conector encaja mejor en esta noticia de la biblioteca y por qué?",
+          "contextCard": {
+            "badge": "Sesión 4 · Ficha 4",
+            "title": "Noticia de la biblioteca escolar",
+            "body": "«Llegaron veinte cómics nuevos a la biblioteca ______ la bibliotecaria colocó cojines de colores para leer más cómodos.»"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«y» (puente recto), porque las dos ideas van en la misma dirección y se suman como buenas noticias.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«pero» (puente que gira), porque poner cojines contradice que lleguen cómics.",
+              "isCorrect": false,
+              "wrongHintBrief": "Los cojines no estorban a los cómics; al contrario, suman otra mejora para leer mejor."
+            },
+            {
+              "id": "c",
+              "text": "«pero y», poniendo los dos juntos por si acaso.",
+              "isCorrect": false,
+              "wrongHintBrief": "Nunca juntamos «pero y»; elegimos uno según si sumamos («y») o contrastamos («pero»)."
+            }
+          ],
+          "positiveFeedback": "¡Genial! Dos ideas que suman y avanzan en el mismo sentido se unen con el puente recto: «y».",
+          "missionConnection": "Ya dominas las dos tarjetas visuales para unir los datos de tu guion.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-3-2-1",
+              "stepTitle": "Paso 1 · Dirección de las ideas",
+              "question": "Que lleguen cómics nuevos y que pongan cojines cómodos, ¿son dos cosas que se oponen o dos cosas que se suman?",
+              "clue": "Piensa si ambas noticias son positivas para la biblioteca.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Se suman: las dos hacen mejor la biblioteca.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Van en la misma dirección."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Se contradicen entre sí.",
+                  "isRightDirection": false,
+                  "feedback": "Leer cómics en cojines cómodos combina genial, ¡no hay contradicción!"
+                }
+              ]
+            },
+            {
+              "id": "s32-3-2-2",
+              "stepTitle": "Paso 2 · El puente recto",
+              "question": "¿Cuál es el conector que suma ideas como un puente recto?",
+              "clue": "Es una sola letra muy cortita.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "El conector «y».",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Ya puedes marcar la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "El conector «pero».",
+                  "isRightDirection": false,
+                  "feedback": "«pero» contrasta; para sumar usamos «y»."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-3-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Puente recto",
+            "prompt": "Elige la opción donde «y» está bien usado como puente recto de suma:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Escribimos las 5W en la plantilla y cronometramos la lectura».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Quería grabar rápido y se estropeó el micrófono».",
+                "isCorrect": false,
+                "wrongHintBrief": "Aquí hay un contratiempo, así que suena mucho más preciso usar «pero»."
+              },
+              {
+                "id": "rc",
+                "text": "«El poema era corto y no tuvimos tiempo de leerlo».",
+                "isCorrect": false,
+                "wrongHintBrief": "Si era corto y aun así no dio tiempo, hay un contraste que pide «pero»."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Son dos pasos del trabajo que se suman en orden.",
+            "socraticMiniHint": "Busca la frase donde la segunda acción suma a la primera sin ningún obstáculo."
+          }
+        },
+        {
+          "id": "c32-3-3",
+          "conceptTag": "combinar-conectores",
+          "conceptLabel": "Evitar la cadena interminable de «y… y… y…»",
+          "type": "editing-lab",
+          "typeLabel": "Laboratorio de conectores",
+          "criterionId": "9.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Combinar «y», «pero» y pausas con precisión",
+          "prompt": "¿Qué versión corrige el abuso de «y» usando «y» para sumar, «pero» para contrastar y un punto para respirar?",
+          "contextCard": {
+            "badge": "Sesión 4 · Revisión de la Ficha 4",
+            "title": "Borrador con cadena de «y»",
+            "body": "«El viernes limpiamos el patio y recogimos los papeles y faltaban bolsas grandes y pedimos ayuda a la conserje.»",
+            "highlight": "En la radio, demasiados «y» seguidos cansan al oído y ocultan el contraste."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«El viernes limpiamos el patio y recogimos los papeles, pero faltaban bolsas grandes. Entonces pedimos ayuda a la conserje.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«El viernes limpiamos el patio pero recogimos los papeles pero faltaban bolsas grandes pero pedimos ayuda.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sustituir todo por «pero» tampoco funciona: limpiar y recoger se suman (van con «y»)."
+            },
+            {
+              "id": "c",
+              "text": "Dejar los tres «y» seguidos para leer toda la noticia sin parar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Encadenar muchos «y» seguidos cansa al oyente y esconde dónde estaba el problema."
+            }
+          ],
+          "positiveFeedback": "¡Nivel 4! Sumaste las dos tareas con «y», marcaste el problema con «pero» y pusiste un punto para que el locutor respire.",
+          "missionConnection": "Esta combinación es exactamente lo que pide el nivel 4 de la rúbrica: «Encadena ideas con precisión».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-3-3-1",
+              "stepTitle": "Paso 1 · Localizar el problema",
+              "question": "En esta noticia, ¿dónde aparece el obstáculo o contraste que pide el puente que gira («pero»)?",
+              "clue": "Busca qué faltaba para terminar de recoger.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "En «faltaban bolsas grandes», porque dificultaba recoger los papeles.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahí es donde encaja «pero»."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Entre «limpiamos el patio» y «recogimos los papeles».",
+                  "isRightDirection": false,
+                  "feedback": "Limpiar el patio y recoger papeles van juntos en el mismo sentido: ahí funciona bien «y»."
+                }
+              ]
+            },
+            {
+              "id": "s32-3-3-2",
+              "stepTitle": "Paso 2 · Dar aire al locutor",
+              "question": "Además de poner «pero» en el contraste, ¿qué ayuda a que el locutor no se quede sin aire?",
+              "clue": "Piensa en qué signo te deja respirar.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Dividir el cierre con un punto y seguido para hacer una pausa clara.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Ya tienes la versión perfecta para el oído."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Quitar todos los puntos del texto.",
+                  "isRightDirection": false,
+                  "feedback": "Sin puntos no hay pausas y la frase se vuelve interminable."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-3-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Pareja «y» + «pero»",
+            "prompt": "¿Cuál de estas frases combina correctamente «y» (suma) y «pero» (contraste)?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Trajimos la guitarra y cantamos el estribillo, pero se nos rompió una cuerda».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Trajimos la guitarra pero cantamos el estribillo y se nos rompió una cuerda».",
+                "isCorrect": false,
+                "wrongHintBrief": "Los conectores están al revés: cantar no contradice traer la guitarra; romperse una cuerda sí es un problema."
+              },
+              {
+                "id": "rc",
+                "text": "«Trajimos la guitarra pero cantamos pero se rompió».",
+                "isCorrect": false,
+                "wrongHintBrief": "Usar «pero» donde hay suma confunde al oyente."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Suma dos acciones musicales con «y» y presenta el imprevisto con «pero».",
+            "socraticMiniHint": "Primero suma con «y», y pon «pero» justo antes del imprevisto."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 3 · Puentes claros",
+        "prompt": "Inventa mentalmente una frase sobre tu recreo que tenga un «y» (suma) y un «pero» (contraste)."
+      }
+    },
+    {
+      "id": "e4-escribir-oido",
+      "order": 4,
+      "title": "Escribir para el oído",
+      "subtitle": "Parte frases larguísimas en oraciones simples y cuida la concordancia",
+      "phase": "Práctica guiada (5E: Explicar)",
+      "sessionsRef": "Sesión 5 · Actividad A5",
+      "icon": "Feather",
+      "accentColor": "amber",
+      "criterionIds": [
+        "9.1-oido"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "Oraciones simples, claras y con concordancia pensadas para ser escuchadas sin releer.",
+      "introStory": "Hemos hecho una prueba en clase: al leer en voz alta una frase larguísima sin puntos, ¡el oyente se pierde antes de llegar al final! Hoy entrenamos la regla de oro de la radio: corto, concordado y claro gana.",
+      "helperPoster": {
+        "title": "Regla de Oro · Escribir para el Oído",
+        "subtitle": "Quien escucha la radio no puede volver atrás",
+        "items": [
+          {
+            "label": "CORTO GANA",
+            "detail": "Una idea clara en cada oración; si te falta aire, pon un punto."
+          },
+          {
+            "label": "CONCORDANCIA",
+            "detail": "Revisa singular/plural y masculino/femenino (sujeto y verbo, artículo y nombre)."
+          },
+          {
+            "label": "PRUEBA DEL OÍDO",
+            "detail": "Léeselo en voz alta a tu pareja: debe entenderlo a la primera."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c32-4-1",
+          "conceptTag": "partir-frase-larga",
+          "conceptLabel": "Partir frases largas en oraciones simples",
+          "type": "editing-lab",
+          "typeLabel": "Tijera de frases",
+          "criterionId": "9.1-oido",
+          "oaId": "OA4",
+          "saberBasico": "D · Oraciones simples y claras pensadas para el oído",
+          "prompt": "¿Qué transformación aplica mejor la regla de la radio («corto y claro gana») sin perder ningún dato importante?",
+          "contextCard": {
+            "badge": "Sesión 5 · Ficha 5 (Escribir para el oído)",
+            "title": "Frase larguísima que se pierde al leerla",
+            "body": "«Ayer en el recreo los niños de tercero que estaban jugando cerca de la fuente encontraron un erizo pequeño que tenía miedo del balón y llamaron corriendo a la profe para llevarlo a un seto tranquilo del jardín.»",
+            "highlight": "Riesgo de aula: pensar que largo es mejor. Para la radio, corto y claro gana."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Ayer en el recreo, el alumnado de 3.º encontró un erizo pequeño junto a la fuente. El animal tenía miedo del balón. Entonces llamaron a la profe y lo llevaron a un seto tranquilo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Añadir aún más palabras y quitar las comas para que la frase ocupe seis líneas sin ningún punto.",
+              "isCorrect": false,
+              "wrongHintBrief": "En la radio, una frase interminable se pierde en cuanto suena."
+            },
+            {
+              "id": "c",
+              "text": "Dejar solo «Ayer hubo un erizo» y borrar dónde estaba y qué hicieron con él.",
+              "isCorrect": false,
+              "wrongHintBrief": "Acortar no significa borrar los datos importantes, sino dividir en oraciones simples y claras."
+            }
+          ],
+          "positiveFeedback": "¡Fantástico! Tres oraciones claras, con pausas naturales y sin perder ni un detalle. Quien escucha lo entiende a la primera.",
+          "missionConnection": "Esta técnica evitará que el locutor se quede sin aire al grabar la noticia.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-4-1-1",
+              "stepTitle": "Paso 1 · Leer de un tirón",
+              "question": "Si lees la frase original entera de un tirón en voz alta, ¿qué ocurre?",
+              "clue": "Haz la prueba mental de leerla sin parar.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Me quedo sin aire y el oyente olvida cómo había empezado la frase.",
+                  "isRightDirection": true,
+                  "feedback": "¡Justo eso! El oyente no tiene texto delante para volver atrás."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Se entiende mucho mejor cuanto más larga sea sin puntos.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: cuando faltan puntos, las ideas se amontonan y el oído se pierde."
+                }
+              ]
+            },
+            {
+              "id": "s32-4-1-2",
+              "stepTitle": "Paso 2 · Dividir sin borrar datos",
+              "question": "¿Cuál es la mejor solución para arreglar una frase larguísima en la Ficha 5?",
+              "clue": "Queremos claridad Y conservar los hechos.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Partirla en dos o tres oraciones simples y claras manteniendo todos los datos importantes.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Busca ahora la opción que hace exactamente eso."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Borrar casi toda la noticia.",
+                  "isRightDirection": false,
+                  "feedback": "No borramos los hechos importantes; solo los repartimos en oraciones más cortas."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-4-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Un punto que da aire",
+            "prompt": "¿Cuál de estas versiones suena mejor en un podcast de 3.º de Primaria?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«El coro cantó dos canciones en el salón de actos. Al terminar, todo el público aplaudió de pie.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«El coro que ensaya los martes y los jueves cantó dos canciones en el salón de actos que estaba lleno de familias que aplaudieron mucho de pie al terminar.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Encadena demasiados «que... que... que...» en una sola frase y cansa al oído."
+              },
+              {
+                "id": "rc",
+                "text": "«Coro canciones salón aplausos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Faltan los verbos y la estructura completa de la oración."
+              }
+            ],
+            "positiveFeedback": "¡Claro y directo! Dos oraciones breves con un punto en medio para respirar.",
+            "socraticMiniHint": "Elige dos oraciones completas y breves separadas por punto."
+          }
+        },
+        {
+          "id": "c32-4-2",
+          "conceptTag": "concordancia-oido",
+          "conceptLabel": "Revisar la concordancia para el oído",
+          "type": "editing-lab",
+          "typeLabel": "Radar de concordancia",
+          "criterionId": "9.1-oido",
+          "oaId": "OA4",
+          "saberBasico": "D · Concordancia gramatical en oraciones claras",
+          "prompt": "¿Qué versión corrige todos los fallos de concordancia para que suene impecable en el micrófono?",
+          "contextCard": {
+            "badge": "Sesión 5 · Ficha 5 (Concordancia)",
+            "title": "Frase con fallos que chirrían al oído",
+            "body": "«Los alumnos de tercero preparó unas carteles muy colorido para el estudio de radio.»"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Los alumnos de tercero prepararon unos carteles muy coloridos para el estudio de radio.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Los alumnos de tercero preparó unos carteles muy coloridos para el estudio de radio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Queda un fallo: «Los alumnos» es plural y no concuerda con «preparó» (singular)."
+            },
+            {
+              "id": "c",
+              "text": "«Los alumnos de tercero prepararon unas carteles muy colorido para el estudio de radio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Carteles» es masculino plural, así que debe ser «unos carteles muy coloridos»."
+            }
+          ],
+          "positiveFeedback": "¡Oído afinadísimo! «Los alumnos» concuerda con «prepararon» (plural), y «carteles» (masculino plural) con «unos» y «coloridos».",
+          "missionConnection": "Cuando revises con «Mis Imprescindibles», tu radar de concordancia detectará estos fallos al segundo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-4-2-1",
+              "stepTitle": "Paso 1 · Sujeto y verbo",
+              "question": "Mira el sujeto «Los alumnos de tercero» (varias personas). ¿Debe ir con «preparó» o con «prepararon»?",
+              "clue": "Comprueba si es uno solo (singular) o varios (plural).",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Con «prepararon», porque son varios (plural).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Sujeto en plural pide verbo en plural."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Con «preparó», porque suena igual.",
+                  "isRightDirection": false,
+                  "feedback": "«Preparó» es para una sola persona. Para «los alumnos» necesitamos «prepararon»."
+                }
+              ]
+            },
+            {
+              "id": "s32-4-2-2",
+              "stepTitle": "Paso 2 · Artículo, nombre y adjetivo",
+              "question": "Ahora revisa «unas carteles muy colorido». ¿Qué género y número tiene «carteles»?",
+              "clue": "Decimos «el cartel / los carteles».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Es masculino plural, así que debe decir «unos carteles muy coloridos».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Ahora selecciona la frase completamente corregida."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Es femenino singular.",
+                  "isRightDirection": false,
+                  "feedback": "«Carteles» lleva «los» y termina en -es: es masculino plural."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-4-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo de concordancia",
+            "prompt": "¿Qué oración tiene concordancia correcta entre todas sus palabras?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Las niñas de la emisora leyeron un poema divertido».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Las niñas de la emisora leyó una poema divertido».",
+                "isCorrect": false,
+                "wrongHintBrief": "Hay dos fallos: «leyeron» (plural) y «un poema» (masculino)."
+              },
+              {
+                "id": "rc",
+                "text": "«La niñas de la emisora leyeron unos poema divertidos».",
+                "isCorrect": false,
+                "wrongHintBrief": "Debe concordar en número: «Las niñas» y «unos poemas divertidos»."
+              }
+            ],
+            "positiveFeedback": "¡Estupendo! «Las niñas» + «leyeron» (plural) y «un poema divertido» (masculino singular).",
+            "socraticMiniHint": "Léela despacio comprobando plurales y géneros."
+          }
+        },
+        {
+          "id": "c32-4-3",
+          "conceptTag": "autochequeo-oido",
+          "conceptLabel": "Autochequeo en voz alta",
+          "type": "case-analysis",
+          "typeLabel": "Prueba del oído",
+          "criterionId": "9.1-oido",
+          "oaId": "OA4",
+          "saberBasico": "D · Estrategia de autochequeo oral de oraciones",
+          "prompt": "En los últimos 5 minutos de la Sesión 5 haces el autochequeo de una frase propia para tu podcast. ¿Cuál es la prueba más fiable?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Leerla en voz alta a tu pareja: si puedes decirla sin ahogarte, suena concordada y tu pareja la entiende a la primera, está lista.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Contar cuántas palabras tiene y quedarse con la más larga de toda la clase.",
+              "isCorrect": false,
+              "wrongHintBrief": "Más larga no significa mejor en la radio: corto y claro gana."
+            },
+            {
+              "id": "c",
+              "text": "Mirarla en silencio durante dos segundos sin pronunciarla nunca.",
+              "isCorrect": false,
+              "wrongHintBrief": "En silencio pasamos por alto trabas o faltas de aire que solo se notan en voz alta."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! La prueba del oído (leer en voz alta a alguien que no mira el papel) detecta al instante frases largas o confusas.",
+          "missionConnection": "Antes de pasar a limpio el guion, haz siempre la prueba del oído con tu equipo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-4-3-1",
+              "stepTitle": "Paso 1 · Voz alta vs. silencio",
+              "question": "¿Por qué no basta con mirar la frase en silencio cuando escribimos para un podcast?",
+              "clue": "Piensa cómo va a recibir tu mensaje el público del Recreo de las Ondas.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Porque el podcast va a ser escuchado: al leer en voz alta notamos si falta aire o algo chirría.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien razonado! El oído es el mejor juez de un guion radiofónico."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Porque en la radio las palabras no se pronuncian.",
+                  "isRightDirection": false,
+                  "feedback": "En la radio todas las palabras del guion van a sonar en voz alta."
+                }
+              ]
+            },
+            {
+              "id": "s32-4-3-2",
+              "stepTitle": "Paso 2 · Entender a la primera",
+              "question": "Si tu pareja escucha tu frase sin mirar el papel y la entiende a la primera, ¿qué demuestra?",
+              "clue": "Recuerda la meta principal de esta sesión.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Que la oración es simple, clara y apta para la emisión.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Que hay que alargarla el doble.",
+                  "isRightDirection": false,
+                  "feedback": "Si ya se entiende a la primera, ¡no la compliques!"
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-4-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Falta de aire",
+            "prompt": "Estás leyendo en voz alta tu borrador y te quedas sin aire a mitad de una frase. ¿Qué debes hacer?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Partirla en dos oraciones más cortas poniendo un punto y seguido donde conviene respirar.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Hablar el doble de rápido para llegar al final sin respirar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Acelerar atropella las palabras y hace que no se entienda nada."
+              },
+              {
+                "id": "rc",
+                "text": "Quitar las mayúsculas del principio.",
+                "isCorrect": false,
+                "wrongHintBrief": "Las mayúsculas ayudan a ver dónde empieza cada oración nueva; lo que necesitas es un punto."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! El punto le da aire al locutor y claridad al oyente.",
+            "socraticMiniHint": "Divide la frase donde necesites tomar aire."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 4 · Corto y claro gana",
+        "prompt": "¿Por qué una frase corta y concordada funciona mejor en la radio que una frase de cinco líneas?"
+      }
+    },
+    {
+      "id": "e5-guion-bisturi",
+      "order": 5,
+      "title": "Laboratorio de guiones y bisturí de puntuación",
+      "subtitle": "Redacta el guion con código de color, cronometra y marca los puntos como pausas",
+      "phase": "Producción y Revisión (5E: Elaborar)",
+      "sessionsRef": "Sesiones 6–7 · Actividades A6 y A7",
+      "icon": "ClipboardCheck",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "5.1-gui",
+        "9.1-oido",
+        "4.1-5w"
+      ],
+      "oaIds": [
+        "OA5",
+        "OA4"
+      ],
+      "saberBasicoSummary": "Guion radiofónico (informativa + poética) con código de color, cronometraje y revisión entre iguales («Mis Imprescindibles»).",
+      "introStory": "¡Llegó la hora de construir el guion maestro! En la Sesión 6 usamos la plantilla con código de color y el cronómetro; en la Sesión 7 sacamos el bisturí de puntuación con «Mis Imprescindibles» y convertimos cada punto en una señal de pausa.",
+      "helperPoster": {
+        "title": "Lista «Mis Imprescindibles» del Guion",
+        "subtitle": "Revisa antes de pasar a cabina (Sesiones 6 y 7)",
+        "items": [
+          {
+            "label": "DOS SECCIONES + RELOJ",
+            "detail": "Noticia con 5W + poema diferenciados y duración cronometrada."
+          },
+          {
+            "label": "MAYÚSCULAS",
+            "detail": "Al inicio de oración, tras punto y en nombres propios."
+          },
+          {
+            "label": "PUNTOS = PAUSAS",
+            "detail": "Marca cada punto como señal visual para frenar y respirar al hablar."
+          },
+          {
+            "label": "CONCORDANCIA Y PUENTES",
+            "detail": "Comprueba plurales/géneros y los conectores «y» / «pero»."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c32-5-1",
+          "conceptTag": "plantilla-cronometro",
+          "conceptLabel": "Plantilla con código de color y cronometraje",
+          "type": "case-analysis",
+          "typeLabel": "Laboratorio de guiones",
+          "criterionId": "5.1-gui",
+          "oaId": "OA5",
+          "saberBasico": "B · Producción escrita: estructura y cronometraje del guion",
+          "prompt": "¿Por qué es tan importante usar la plantilla con código de color y cronometrar el guion en la Sesión 6?",
+          "contextCard": {
+            "badge": "Sesión 6 · Ficha 6 (Laboratorio de guiones)",
+            "title": "Escaleta cronometrada del equipo",
+            "body": "1. Sintonía y saludo (15 s) · 2. Sección informativa con 5W (60 s) · 3. Transición musical (10 s) · 4. Sección poética con ritmo (45 s) · 5. Despedida (10 s) · Total: 2 min 20 s.",
+            "highlight": "Riesgo de aula: guion sin cronometrar. La radio va ajustada al reloj."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Porque separa claramente la noticia del poema, muestra quién habla en cada momento y asegura que el podcast encaje en el tiempo real de emisión.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No hace falta cronometrar ni separar secciones: podemos improvisar cuando encendamos la tablet.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un guion sin cronometrar ni ordenar provoca saltos y descontrol al grabar."
+            },
+            {
+              "id": "c",
+              "text": "Para escribir la noticia y el poema mezclados en el mismo párrafo sin avisar al oyente.",
+              "isCorrect": false,
+              "wrongHintBrief": "El oyente necesita notar con claridad cuándo termina la noticia y cuándo empieza el poema."
+            }
+          ],
+          "positiveFeedback": "¡Excelente! En la radio el tiempo va ajustado y el código de color evita saltos o confusiones en plena grabación.",
+          "missionConnection": "Un guion ágil y cronometrado es la clave del nivel 4 en la rúbrica de Guion radiofónico.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-5-1-1",
+              "stepTitle": "Paso 1 · Utilidad del código de color",
+              "question": "Si en la plantilla cada rol o sección tiene su propio color, ¿qué ventaja tiene al leer delante del micrófono?",
+              "clue": "Imagina estar frente al micrófono con un poco de nervios.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Cada compañero ve de un vistazo cuándo le toca hablar y qué sección entra.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El código de color es un apoyo visual DUA genial para no perderse."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Ninguna, solo sirve para gastar rotuladores.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: ver tu color te indica al segundo cuándo entra tu turno."
+                }
+              ]
+            },
+            {
+              "id": "s32-5-1-2",
+              "stepTitle": "Paso 2 · El reloj de la emisora",
+              "question": "¿Por qué pide la guía cronometrar el guion antes de grabar?",
+              "clue": "En el Recreo de las Ondas hay varios equipos emitiendo.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Porque la radio va ajustada al tiempo y así comprobamos si es demasiado corto o demasiado largo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Ahora selecciona la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Para ver qué equipo lee más rápido en cinco segundos.",
+                  "isRightDirection": false,
+                  "feedback": "No es una carrera de velocidad, sino ajustar la duración al programa."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-5-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Las dos secciones",
+            "prompt": "¿Qué dos secciones obligatorias debe incluir el guion de cada equipo de 3.º en SA2?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Una sección informativa (noticia del colegio con las 5W) y una sección poética (poema con ritmo y entonación).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Dos listas de la compra sin saludar al público.",
+                "isCorrect": false,
+                "wrongHintBrief": "Nuestro podcast combina noticia escolar (5W) y poema recitado."
+              },
+              {
+                "id": "rc",
+                "text": "Solo música sin ninguna palabra.",
+                "isCorrect": false,
+                "wrongHintBrief": "La música acompaña las transiciones, pero las protagonistas son vuestras palabras."
+              }
+            ],
+            "positiveFeedback": "¡Clavado! Así informamos con rigor y emocionamos con la música de la voz.",
+            "socraticMiniHint": "Recuerda la pregunta guía: informar (noticia) y emocionar (poema)."
+          }
+        },
+        {
+          "id": "c32-5-2",
+          "conceptTag": "bisturi-imprescindibles",
+          "conceptLabel": "Revisar con «Mis Imprescindibles»",
+          "type": "editing-lab",
+          "typeLabel": "Bisturí de puntuación",
+          "criterionId": "5.1-gui",
+          "oaId": "OA5",
+          "saberBasico": "B/D · Revisión entre iguales con lista de cotejo",
+          "prompt": "¿Qué corrección con «Mis Imprescindibles» (mayúsculas, puntos, concordancia y conectores) deja este borrador limpio para cabina?",
+          "contextCard": {
+            "badge": "Sesión 7 · Bisturí de puntuación",
+            "title": "Fragmento del guion sin revisar",
+            "body": "«hola radio del cole hoy martes la clase de tercero ganaron un premio en el concurso de dibujo y estaban cansados no dejaron de sonreír»",
+            "highlight": "Revisión entre pares: devolver una mejora concreta mirando la lista «Mis Imprescindibles»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«¡Hola, radio del cole! Hoy martes, la clase de tercero ganó un premio en el concurso de dibujo. Estaban cansados, pero no dejaron de sonreír.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Hola radio del cole hoy martes la clase de tercero ganaron un premio en el concurso de dibujo y estaban cansados no dejaron de sonreír.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Siguen faltando pausas internas, la concordancia «la clase ganó» y el contraste «pero»."
+            },
+            {
+              "id": "c",
+              "text": "Decir «está todo genial» sin mirar la lista «Mis Imprescindibles» para acabar rápido.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una revisión vaga no ayuda al equipo; «Mis Imprescindibles» busca mejoras concretas."
+            }
+          ],
+          "positiveFeedback": "¡Bisturí de precisión! Corregiste mayúsculas, pusiste puntos claros, arreglaste «la clase ganó» y usaste «pero» en el contraste.",
+          "missionConnection": "Esta revisión entre iguales convierte el borrador en un guion profesional listo para ensayar.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-5-2-1",
+              "stepTitle": "Paso 1 · Radar de concordancia",
+              "question": "Mira «la clase de tercero ganaron». «La clase» es singular: ¿qué verbo le corresponde?",
+              "clue": "Una clase ganó; dos clases ganaron.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«ganó» (la clase de tercero ganó un premio).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Primera cirugía del bisturí conseguida."
+                },
+                {
+                  "id": "s1b",
+                  "text": "«ganaron» está perfecto con «la clase».",
+                  "isRightDirection": false,
+                  "feedback": "«La clase» es un grupo en singular, así que concuerda con «ganó»."
+                }
+              ]
+            },
+            {
+              "id": "s32-5-2-2",
+              "stepTitle": "Paso 2 · Puntos y contraste",
+              "question": "Mira el cierre: «estaban cansados» frente a «no dejaron de sonreír». ¿Qué conector y qué puntos necesita?",
+              "clue": "Cansados vs. sonreír es un contraste claro.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Necesita «pero» para marcar el contraste y puntos tras el saludo y tras «dibujo».",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Ahora selecciona la versión completamente revisada."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No necesita ningún punto ni conector.",
+                  "isRightDirection": false,
+                  "feedback": "Sin puntos ni «pero», el locutor se ahoga y el contraste se pierde."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-5-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Lista de cotejo",
+            "prompt": "Al revisar entre iguales en la Sesión 7, ¿qué cuatro aspectos comprueba nuestra lista «Mis Imprescindibles»?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Mayúsculas, puntos (como pausas), concordancia y conectores («y» / «pero»).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Solo si el lápiz tenía punta.",
+                "isCorrect": false,
+                "wrongHintBrief": "La lista revisa aspectos lingüísticos clave para el texto y la locución."
+              },
+              {
+                "id": "rc",
+                "text": "Cambiar el tema de la noticia por otro inventado.",
+                "isCorrect": false,
+                "wrongHintBrief": "Revisar mejora la claridad y corrección del guion del compañero, no borra su idea."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Esos cuatro puntos garantizan un guion claro, correcto y fácil de locutar.",
+            "socraticMiniHint": "Consulta el cartel «Mis Imprescindibles» de esta estación."
+          }
+        },
+        {
+          "id": "c32-5-3",
+          "conceptTag": "puntos-como-pausas",
+          "conceptLabel": "Marcar los puntos como señales de pausa",
+          "type": "decision",
+          "typeLabel": "Señales de cabina",
+          "criterionId": "5.1-gui",
+          "oaId": "OA5",
+          "saberBasico": "B/D · Puntuación al servicio de la locución oral",
+          "prompt": "¿Por qué marcamos los puntos del guion como señales de pausa (como un pequeño stop) antes de pasar al ensayo?",
+          "contextCard": {
+            "badge": "Sesión 7 · Nota clave de la guía",
+            "title": "Guion marcado para locutar",
+            "body": "«El miércoles inauguramos el rincón de lectura. [STOP · RESPIRA] Está junto a la biblioteca. [STOP · RESPIRA] Ahora, disfrutad de nuestro poema.»",
+            "highlight": "Riesgo de aula: revisar el texto sin pensar en la locución."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Porque al locutar vemos la señal a tiempo, hacemos una pausa real, respiramos y dejamos que el oyente asimile cada idea.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Para que el locutor se quede callado medio minuto en cada punto.",
+              "isCorrect": false,
+              "wrongHintBrief": "La pausa del punto es breve y natural (un respiro), no un silencio larguísimo."
+            },
+            {
+              "id": "c",
+              "text": "Para saltarnos los puntos más deprisa al ver la marca.",
+              "isCorrect": false,
+              "wrongHintBrief": "Justo al revés: la señal recuerda frenar un instante para dar aire y claridad."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! En la radio los signos de puntuación dejan de ser reglas aburridas y se vuelven señales de tráfico para tu voz.",
+          "missionConnection": "Con el guion marcado así, tu ensayo en el espejo saldrá mucho más fluido.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-5-3-1",
+              "stepTitle": "Paso 1 · Lo que oye el público",
+              "question": "¿Qué pasa si un guion tiene los puntos bien puestos en el papel, pero al locutar los ignoramos y seguimos de largo?",
+              "clue": "Recuerda que el público no está viendo tu hoja.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Para el oyente es como si no hubiera puntos: todo se amontona.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Quien escucha no ve los puntos, solo oye las pausas."
+                },
+                {
+                  "id": "s1b",
+                  "text": "El oyente ve los puntos flotando en el aire.",
+                  "isRightDirection": false,
+                  "feedback": "En la radio la única forma de «ver» un punto es oír tu pausa."
+                }
+              ]
+            },
+            {
+              "id": "s32-5-3-2",
+              "stepTitle": "Paso 2 · El efecto de la señal",
+              "question": "¿Cómo nos ayuda marcar visualmente cada punto en la Sesión 7?",
+              "clue": "Piensa en un semáforo breve antes de seguir.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Nos avisa justo a tiempo para frenar un instante, respirar y separar ideas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Nos obliga a leer susurrando.",
+                  "isRightDirection": false,
+                  "feedback": "La señal de pausa controla el ritmo y la respiración manteniendo buen volumen."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-5-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Transición limpia",
+            "prompt": "En el guion terminas la noticia del huerto y pasas al poema de las semillas. ¿Qué frase sirve mejor de puente?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«(Pausa y sintonía breve) Y después de nuestra noticia del huerto, llega el momento de emocionaros con nuestro poema.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Empezar el primer verso pegado a la última palabra de la noticia sin pausa.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin transición ni pausa, el oyente cree que el poema sigue siendo parte de la noticia."
+              },
+              {
+                "id": "rc",
+                "text": "Cortar la grabación y olvidarse de leer el poema.",
+                "isCorrect": false,
+                "wrongHintBrief": "El podcast necesita las dos secciones: informativa y poética."
+              }
+            ],
+            "positiveFeedback": "¡Suena a radio profesional! Avisa al oyente con claridad y diferencia las dos secciones.",
+            "socraticMiniHint": "Avisa al oyente de que cambias de sección con una pausa y una frase puente."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 5 · Bisturí afinado",
+        "prompt": "¿Qué cambio de «Mis Imprescindibles» mejoró más el sonido de vuestro guion al leerlo en voz alta?"
+      }
+    },
+    {
+      "id": "e6-ensayo-grabacion",
+      "order": 6,
+      "title": "Ensayo en el espejo y Recreo de las Ondas",
+      "subtitle": "Ensaya con una mejora concreta, graba respetando roles y celebra la audición final",
+      "phase": "Preparación, Producción Multimodal y Cierre (5E: Elaborar / Evaluar)",
+      "sessionsRef": "Sesiones 8–10 · Actividades A8, A9 y A10",
+      "icon": "Users",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "3.1-voz",
+        "3.2-eq"
+      ],
+      "oaIds": [
+        "OA2",
+        "OA6"
+      ],
+      "saberBasicoSummary": "Ensayo cooperativo con retroalimentación concreta, grabación por roles (locutor, técnico, editor) y metacognición.",
+      "introStory": "¡Recta final hacia la emisión! Ensayamos por parejas cuidándonos con respeto (Pausa Emocional), entramos al rincón de grabación con los tres roles muy claros y celebramos juntos el Recreo de las Ondas con La diana de la radio.",
+      "helperPoster": {
+        "title": "Panel de Cabina · Roles y Respeto",
+        "subtitle": "En la radio nadie habla a la vez: cada rol tiene su momento",
+        "items": [
+          {
+            "label": "LOCUTOR/A",
+            "detail": "Lee con dicción clara, volumen audible, pausas y entonación."
+          },
+          {
+            "label": "TÉCNICO/A",
+            "detail": "Controla el dispositivo y el silencio; marca las entradas con la mano."
+          },
+          {
+            "label": "EDITOR/A",
+            "detail": "Sigue el guion a color, controla el cronómetro y verifica las secciones."
+          },
+          {
+            "label": "ENSAYO EN EL ESPEJO",
+            "detail": "Reconoce un acierto y acuerda una mejora concreta por escrito (Ficha 7)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c32-6-1",
+          "conceptTag": "ensayo-espejo",
+          "conceptLabel": "Dar una mejora concreta en el ensayo",
+          "type": "case-analysis",
+          "typeLabel": "Pausa emocional · Ensayo",
+          "criterionId": "3.1-voz",
+          "oaId": "OA2",
+          "saberBasico": "B · Producción oral y coevaluación constructiva (Ficha 7)",
+          "prompt": "En el ensayo por parejas, tu compañero lee con voz muy clara pero corre un poco en la despedida. ¿Qué le escribes en la Ficha 7?",
+          "contextCard": {
+            "badge": "Sesión 8 · Ficha 7 (Ensayo en el espejo)",
+            "title": "Pausa Emocional · Ayuda mutua",
+            "body": "Atreverse a poner la voz requiere confianza. Escuchamos con respeto y acordamos por escrito una mejora concreta de dicción, volumen o pausas.",
+            "highlight": "Riesgo de aula: ensayo poco serio o comentarios vagos sin mejora concreta."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Tu volumen y tu entonación en la noticia suenan genial; como mejora concreta, haz una pausa breve antes de la despedida y baja un poco la velocidad al final.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Todo mal, hablas rarísimo y no sirves para la radio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso hiere y quita confianza. Ensayamos para apoyarnos, nunca para burlarnos."
+            },
+            {
+              "id": "c",
+              "text": "«Está todo perfecto» (sin haber escuchado de verdad y sin proponer ninguna mejora).",
+              "isCorrect": false,
+              "wrongHintBrief": "Un ensayo sin mejora concreta desaprovecha la oportunidad de brillar al grabar."
+            }
+          ],
+          "positiveFeedback": "¡Excelente ayuda mutua! Empiezas reconociendo lo que hace bien y le das una mejora concreta, amable y fácil de aplicar antes de grabar.",
+          "missionConnection": "Esta actitud convierte el aula en un estudio seguro donde todos se atreven a poner su voz.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-6-1-1",
+              "stepTitle": "Paso 1 · Cuidar la confianza",
+              "question": "¿Por qué ayuda empezar el comentario diciendo algo que tu pareja ha hecho bien?",
+              "clue": "Piensa cómo te sientes tú cuando vas a hablar al micrófono.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Porque da confianza y valentía para atreverse a hablar al micrófono.",
+                  "isRightDirection": true,
+                  "feedback": "¡Sí! Sentirse escuchado y valorado ayuda a mejorar sin miedo."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Para no tener que escuchar el resto del ensayo.",
+                  "isRightDirection": false,
+                  "feedback": "Escuchamos todo con atención para poder dar después una sugerencia concreta."
+                }
+              ]
+            },
+            {
+              "id": "s32-6-1-2",
+              "stepTitle": "Paso 2 · Qué es una mejora concreta",
+              "question": "¿Qué hace que una sugerencia de la Ficha 7 sea «concreta»?",
+              "clue": "Compara «hazlo mejor» con «haz una pausa antes de la despedida».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Que indica exactamente qué ajustar (por ejemplo, una pausa o bajar la velocidad en una frase).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ya puedes marcar la mejor retroalimentación."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Decir solo «hazlo mejor» sin explicar cómo.",
+                  "isRightDirection": false,
+                  "feedback": "«Hazlo mejor» es demasiado vago; una mejora concreta señala el punto exacto a practicar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-6-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Dicción",
+            "prompt": "Durante el ensayo notas que una palabra larga («responsabilidad») se te traba. ¿Qué te conviene hacer?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Practicarla despacio separando sílabas con tu pareja y subrayarla en el guion para pronunciarla clara.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Decirla rapidísimo entre dientes para que nadie la note.",
+                "isCorrect": false,
+                "wrongHintBrief": "Decirla entre dientes hace que el oyente no entienda esa parte."
+              },
+              {
+                "id": "rc",
+                "text": "Dejar de ensayar y enfadarte.",
+                "isCorrect": false,
+                "wrongHintBrief": "Para eso existe el ensayo: equivocarse practicando es parte natural de aprender."
+              }
+            ],
+            "positiveFeedback": "¡Muy buena estrategia de locutor! Ensayar las palabras difíciles antes de grabar evita tropiezos.",
+            "socraticMiniHint": "Divide la palabra en sílabas y practícala sin prisas."
+          }
+        },
+        {
+          "id": "c32-6-2",
+          "conceptTag": "roles-grabacion",
+          "conceptLabel": "Cooperar con roles y turnos al grabar",
+          "type": "decision",
+          "typeLabel": "Luz roja en cabina",
+          "criterionId": "3.2-eq",
+          "oaId": "OA6",
+          "saberBasico": "B · Interacción y cooperación: roles y turnos en la grabación",
+          "prompt": "¿Cómo debe coordinarse el equipo durante la grabación en la Sesión 9 para lograr un podcast limpio y de nivel 4?",
+          "contextCard": {
+            "badge": "Sesión 9 · Grabando el podcast",
+            "title": "Rincón de grabación · Tablet y micrófono",
+            "body": "Tres roles imprescindibles: locutor (voz), técnico (dispositivo y entradas silenciosas) y editor (guion a color y cronómetro).",
+            "highlight": "Riesgo de aula: hablar todos a la vez. Cada rol tiene su momento; el técnico marca las entradas."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "El técnico pulsa grabar y marca las entradas en silencio con la mano, el locutor habla respetando su turno y pausas, y el editor sigue el guion y el reloj ayudando al equipo.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Hablar los tres a la vez para terminar antes y discutir con el micrófono abierto quién pulsa el botón.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si todos hablan a la vez, la grabación se estropea y el oyente no entiende nada."
+            },
+            {
+              "id": "c",
+              "text": "Que una persona haga los tres roles sola mientras los otros dos miran sin participar.",
+              "isCorrect": false,
+              "wrongHintBrief": "El podcast es un producto cooperativo: cada persona cumple su rol."
+            }
+          ],
+          "positiveFeedback": "¡Coordinación de emisora profesional! Cada rol cumple su función, se respetan los turnos y el micrófono recoge una voz limpia sin ruidos.",
+          "missionConnection": "Esta coordinación es el corazón del criterio 3.2 y el nivel 4 de Cooperación en el equipo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-6-2-1",
+              "stepTitle": "Paso 1 · Señas silenciosas",
+              "question": "¿Por qué el técnico marca las entradas con un gesto de la mano en lugar de gritar «¡YA, HABLA!»?",
+              "clue": "Piensa qué recoge un micrófono encendido.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Porque el micrófono está abierto y cualquier grito se grabaría encima del programa.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En la radio, detrás del micrófono nos comunicamos con gestos silenciosos."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Porque al técnico no le dejan mirar al locutor.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: técnico y locutor se miran para coordinar la entrada en silencio."
+                }
+              ]
+            },
+            {
+              "id": "s32-6-2-2",
+              "stepTitle": "Paso 2 · El papel del editor",
+              "question": "Mientras el locutor habla, ¿qué hace el editor?",
+              "clue": "Mira el panel de roles de cabina.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Sigue el guion en silencio, controla el cronómetro y verifica que están las dos secciones.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Ahora elige la opción que muestra cooperación real."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Interrumpe en voz alta cada dos palabras.",
+                  "isRightDirection": false,
+                  "feedback": "Si algo hay que repetirlo, se comenta al parar la grabación, nunca pisando la voz."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-6-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Panel de roles",
+            "prompt": "Comprobar el silencio del rincón de grabación, pulsar «Grabar» y dar paso al locutor con una seña silenciosa corresponde al rol de...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Técnico/a de sonido.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Público del recreo.",
+                "isCorrect": false,
+                "wrongHintBrief": "El público escucha el programa después; en cabina esa tarea es del técnico."
+              },
+              {
+                "id": "rc",
+                "text": "Nadie: la tablet se enciende sola.",
+                "isCorrect": false,
+                "wrongHintBrief": "Necesitamos un técnico responsable que coordine la grabación."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! El técnico controla el dispositivo y marca las entradas.",
+            "socraticMiniHint": "Repasa los tres roles: locutor (voz), editor (guion/tiempo) y..."
+          }
+        },
+        {
+          "id": "c32-6-3",
+          "conceptTag": "cierre-emision-diana",
+          "conceptLabel": "Escucha compartida y metacognición",
+          "type": "case-analysis",
+          "typeLabel": "Cierre de emisión",
+          "criterionId": "3.2-eq",
+          "oaId": "OA6",
+          "saberBasico": "B/F · Audición compartida, respeto y autoevaluación (Diana y ticket)",
+          "prompt": "En la Sesión 10 escuchamos los podcasts de todos los equipos y completamos «La diana de la radio» y el ticket de salida. ¿Qué actitud demuestra madurez y respeto?",
+          "contextCard": {
+            "badge": "Sesión 10 · Cierre de emisión",
+            "title": "Hacia el Recreo de las Ondas y puente a la SA3",
+            "body": "Escuchamos los programas de toda la clase, valoramos nuestro aprendizaje con «La diana de la radio» y preparamos la emisión para el patio y las familias.",
+            "highlight": "Riesgo de aula: cierre apresurado sin escuchar ni valorar el trabajo de todos."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Escuchar con atención los podcasts de todos los equipos, valorar su esfuerzo y completar con sinceridad «La diana de la radio» y el ticket de salida.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Hablar con el de al lado mientras suenan los podcasts de otros equipos y atender solo cuando suena el mío.",
+              "isCorrect": false,
+              "wrongHintBrief": "El respeto de turnos también vale como público: todos los equipos merecen nuestra escucha."
+            },
+            {
+              "id": "c",
+              "text": "Marcar el máximo en «La diana de la radio» sin leer ni pensar en qué mejoré.",
+              "isCorrect": false,
+              "wrongHintBrief": "La autoevaluación sincera sirve para descubrir tus puntos fuertes y qué seguir mejorando."
+            }
+          ],
+          "positiveFeedback": "¡Brillante cierre de emisión! Escuchar a los demás con respeto y reflexionar sobre lo aprendido nos prepara ya para la SA3 (El diario de mis ideas).",
+          "missionConnection": "¡Has completado las 6 estaciones! Ya puedes abrir el Taller de Podcast del Recreo de las Ondas.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s32-6-3-1",
+              "stepTitle": "Paso 1 · Valorar a toda la clase",
+              "question": "¿Por qué reservamos tiempo real en la Sesión 10 para escuchar los podcasts de todos los equipos?",
+              "clue": "Todos los equipos han trabajado 10 sesiones para este momento.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Para celebrar y valorar el trabajo de toda la clase y aprender también escuchando a los demás.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La radio cobra sentido cuando hay una comunidad que escucha."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Solo para perder tiempo hasta que suene el timbre.",
+                  "isRightDirection": false,
+                  "feedback": "La audición compartida es uno de los momentos más importantes y emocionantes de toda la SA2."
+                }
+              ]
+            },
+            {
+              "id": "s32-6-3-2",
+              "stepTitle": "Paso 2 · Tu espejo de aprendizaje",
+              "question": "¿Para qué sirven «La diana de la radio» y el ticket de salida?",
+              "clue": "Son herramientas de autoevaluación personal.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Para pensar con sinceridad qué hemos aprendido y qué nos llevamos para próximas misiones.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Selecciona la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Para tachar el trabajo de los demás equipos.",
+                  "isRightDirection": false,
+                  "feedback": "La diana es tu espejo personal para reconocer tus logros y retos."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r32-6-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Hilo del trimestre",
+            "prompt": "En SA1 contamos un cuento, en SA2 creamos la radio de clase y en SA3 escribiremos un diario personal. ¿Qué tienen en común?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "El hilo conductor del trimestre: «escribir para que me entiendan» (contar, informar y expresar lo que siento).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Que en las tres hay que usar un micrófono obligatoriamente.",
+                "isCorrect": false,
+                "wrongHintBrief": "El micrófono es propio del podcast (SA2); el hilo común es escribir para que nos entiendan."
+              },
+              {
+                "id": "rc",
+                "text": "Que ninguna se revisa antes de terminar.",
+                "isCorrect": false,
+                "wrongHintBrief": "En todas revisamos con precisión usando nuestra lista «Mis Imprescindibles»."
+              }
+            ],
+            "positiveFeedback": "¡Lo tienes clarísimo! Cada género pone la lengua al servicio de una comunicación real.",
+            "socraticMiniHint": "Recuerda el título del hilo conductor del primer trimestre."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 6 · ¡En el aire!",
+        "prompt": "¿En qué rol de cabina (locutor, técnico o editor) te sentiste más cómodo y qué aprendiste del trabajo en equipo?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Taller de Podcast · Recreo de las Ondas",
+    "subtitle": "Simulador de Emisión Escolar (5 decisiones alineadas con la rúbrica de SA2)",
+    "intro": "¡Bienvenidos a la cabina de Radio 3.º! Elige el soporte DUA de trabajo y la noticia del colegio para vuestro programa, y toma 5 decisiones paso a paso (5W, voz y entonación, conectores y frases claras, guion cronometrado y grabación cooperativa) para emitir en el Recreo de las Ondas.",
+    "formats": [
+      {
+        "id": "fmt-guion-color",
+        "title": "Guion con código de color",
+        "subtitle": "Plantilla visual en papel con colores por rol (locutor, técnico, editor) y marcas de pausa.",
+        "icon": "FileText",
+        "strengths": "Apoyo visual DUA excelente para ver al instante quién habla y dónde respirar."
+      },
+      {
+        "id": "fmt-podcast-audio",
+        "title": "Cabina de Podcast (Audio)",
+        "subtitle": "Grabación con tablet o Chromebook y micrófono escolar con sintonía y dos secciones.",
+        "icon": "Mic",
+        "strengths": "Producto sonoro real listo para emitir en el Recreo de las Ondas y compartir con familias."
+      },
+      {
+        "id": "fmt-voz-texto",
+        "title": "Guion con apoyo Voz a Texto",
+        "subtitle": "Dictado asistido por voz a texto (apoyo DUA) + lectura ensayada por parejas antes de emitir.",
+        "icon": "Sparkles",
+        "strengths": "Facilita volcar las ideas con fluidez y centrar la energía en el ritmo, las 5W y la revisión."
+      }
+    ],
+    "topics": [
+      {
+        "id": "noticia-huerto",
+        "title": "Huerto Escolar + Poema de las semillas",
+        "globalHook": "Sostenibilidad escolar: el cuidado del huerto y la naturaleza contada por la radio.",
+        "personalHook": "El alumnado de 3.º planta fresas y lechugas en el patio trasero para celebrar el Día de la Tierra.",
+        "badge": "Sección Naturaleza",
+        "emoji": "🌱"
+      },
+      {
+        "id": "noticia-biblioteca",
+        "title": "Rincón de Biblioteca + Poema del viento y los libros",
+        "globalHook": "Animación lectora: compartir el entusiasmo por los cómics y la lectura en comunidad.",
+        "personalHook": "Se estrena el nuevo rincón de cómics y cojines de colores en la biblioteca del colegio.",
+        "badge": "Sección Cultura",
+        "emoji": "📚"
+      },
+      {
+        "id": "noticia-patio",
+        "title": "Torneo Cooperativo + Poema del equipo",
+        "globalHook": "Convivencia activa: deportes y juegos en equipo donde nadie se queda fuera.",
+        "personalHook": "Las clases organizan juegos cooperativos en el patio para celebrar la convivencia escolar.",
+        "badge": "Sección Convivencia",
+        "emoji": "🏅"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim32-1",
+        "order": 1,
+        "title": "1 · Información relevante: caza de las 5W",
+        "instruction": "Prepara la sección informativa (Sesión 2 · Ficha 2): selecciona los datos que vais a contar para que el oyente se entere a la primera.",
+        "rubricDimensionId": "rub-5w",
+        "criterionId": "4.1-5w",
+        "tip": "Comprueba siempre las cinco preguntas (qué, quién, cuándo, dónde, por qué) con palabras breves y ordenadas.",
+        "options": [
+          {
+            "id": "s32-1-a",
+            "label": "Contar solo «pasó una cosa muy guay en el cole» sin concretar ningún dato.",
+            "previewText": "[Sin 5W]: «Hola, ayer pasó una cosa muy chula con unos niños y nos divertimos mucho.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no identifica la información importante (error «Noticia sin las 5W»)."
+          },
+          {
+            "id": "s32-1-b",
+            "label": "Incluir qué ocurrió y quién participó, pero olvidar cuándo, dónde y por qué.",
+            "previewText": "[5W incompletas]: «Los alumnos de 3.º hicieron una actividad muy divertida.» (Faltan cuándo, dónde y por qué).",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): localizas algunas de las 5W, pero al oyente aún le faltan datos esenciales."
+          },
+          {
+            "id": "s32-1-c",
+            "label": "Seleccionar las 5W con precisión y contarlas de forma breve, viva y ordenada para que el oyente las retenga a la primera.",
+            "previewText": "[Sección informativa · 5W completas y ágiles]: «¡Última hora en el colegio! Este jueves por la mañana, el alumnado de 3.º estrenó la actividad en nuestro patio para celebrar la convivencia y aprender juntos.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): seleccionas lo relevante y lo cuentas de forma breve y ordenada para el oyente."
+          },
+          {
+            "id": "s32-1-d",
+            "label": "Incluir las 5W con claridad en el borrador de la noticia.",
+            "previewText": "[5W claras]: «El jueves por la mañana, los alumnos de 3.º participaron en la actividad en el colegio para celebrarlo juntos.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): identificas las 5W con claridad; afinar el gancho y el orden para el oído te sube al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim32-2",
+        "order": 2,
+        "title": "2 · Voz, ritmo y entonación en cabina",
+        "instruction": "Prepara la sección poética y la locución (Sesiones 3 y 8 · Fichas 3 y 7): decide cómo vas a usar tu voz frente al micrófono.",
+        "rubricDimensionId": "rub-voz",
+        "criterionId": "3.1-voz",
+        "tip": "Marca las sílabas fuertes y las pausas en el guion, y recuerda que el ensayo por parejas busca una mejora concreta.",
+        "options": [
+          {
+            "id": "s32-2-a",
+            "label": "Leer todo el guion y el poema con voz monótona, bajita y sin ninguna pausa.",
+            "previewText": "[Lectura plana]: Voz bajita y uniforme sin respetar exclamaciones, preguntas ni ritmo del poema.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): lectura monótona o inaudible que hace desconectar al público."
+          },
+          {
+            "id": "s32-2-b",
+            "label": "Empezar con buen volumen, pero acelerar al final y perder el ritmo en algunos versos.",
+            "previewText": "[Locución irregular]: Volumen alto al inicio, pero ritmo apresurado y desigual en la mitad del poema.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): locución irregular en volumen o ritmo; ensayar las marcas de pausa te dará seguridad."
+          },
+          {
+            "id": "s32-2-c",
+            "label": "Locutar con voz expresiva, sílabas fuertes marcadas con ritmo, subidas y bajadas de entonación y pausas ensayadas por parejas que atrapan al oyente.",
+            "previewText": "[Locución expresiva · Partitura de voz]: Volumen limpio, ritmo musical marcado en la Ficha 3, entonación viva en preguntas/exclamaciones y pausas exactas ensayadas con la Ficha 7.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): locución expresiva que capta la atención y da vida al texto."
+          },
+          {
+            "id": "s32-2-d",
+            "label": "Locutar con volumen claro, ritmo estable y entonación adecuada en noticia y poema.",
+            "previewText": "[Locución adecuada]: Volumen audible, ritmo constante y buena entonación durante todo el programa.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): volumen, ritmo y entonación adecuados; dar un toque aún más expresivo y musical te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim32-3",
+        "order": 3,
+        "title": "3 · Conectores («y» / «pero») y oraciones para el oído",
+        "instruction": "Pule las frases de tu noticia (Sesiones 4, 5 y 7 · Fichas 4 y 5): une y contrasta con «y» y «pero» y parte las frases largas cuidando la concordancia.",
+        "rubricDimensionId": "rub-con",
+        "criterionId": "9.1-con",
+        "tip": "«y» suma (puente recto) y «pero» contrasta (puente que gira). En la radio, corto y claro gana.",
+        "options": [
+          {
+            "id": "s32-3-a",
+            "label": "Dejar una sola frase larguísima sin puntos, sin conectores y con errores de concordancia.",
+            "previewText": "[Frase confusa]: «Los alumnos preparó la actividad y llovió y cambiamos de sitio y salió bien sin parar de leer.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): frases confusas y sin conectores precisos que se pierden al escucharlas."
+          },
+          {
+            "id": "s32-3-b",
+            "label": "Usar solo «y» para todo y dejar alguna frase demasiado larga donde cuesta respirar.",
+            "previewText": "[Solo «y»]: «Preparamos el material y empezó a llover y nos fuimos al gimnasio y allí seguimos jugando muy contentos.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): usas «y» pero apenas contrastas y alguna frase se alarga demasiado."
+          },
+          {
+            "id": "s32-3-c",
+            "label": "Encadenar oraciones breves y concordadas usando «y» para sumar, «pero» para contrastar y puntos marcados como pausas para entenderse a la primera.",
+            "previewText": "[Escritura para el oído · Nivel 4]: «El equipo preparó el espacio y avisó a todas las clases, pero la lluvia nos sorprendió. [PAUSA] Entonces trasladamos la fiesta al gimnasio y disfrutamos aún más.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): encadenas ideas con precisión; todas las frases suenan concordadas y se entienden a la primera."
+          },
+          {
+            "id": "s32-3-d",
+            "label": "Usar «y» y «pero» en oraciones simples, claras y revisadas con «Mis Imprescindibles».",
+            "previewText": "[Oraciones claras]: «Preparamos el material y avisamos a clase, pero empezó a llover. Al final lo hicimos en el gimnasio.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): usas «y» / «pero» y construyes oraciones simples y claras."
+          }
+        ]
+      },
+      {
+        "id": "sim32-4",
+        "order": 4,
+        "title": "4 · Guion radiofónico y cronometraje",
+        "instruction": "Revisa la arquitectura de tu guion (Sesiones 6 y 7 · Ficha 6): organiza las dos secciones con código de color y mide el tiempo de emisión.",
+        "rubricDimensionId": "rub-gui",
+        "criterionId": "5.1-gui",
+        "tip": "La radio va ajustada al reloj: separa bien la sección informativa y la poética y marca las pausas con «Mis Imprescindibles».",
+        "options": [
+          {
+            "id": "s32-4-a",
+            "label": "Improvisar sin guion ni reloj, mezclando la noticia y el poema sin orden.",
+            "previewText": "[Guion desordenado]: Sin saludo, sin transiciones ni cronometraje; las dos secciones se mezclan sin aviso.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): guion incompleto o desordenado; sin plantilla ni reloj la emisión se pierde.",
+            "imageSvgId": "radio-alert",
+            "attribution": "Alerta de Emisión · Falta planificar con la plantilla de guion (Ficha 6)"
+          },
+          {
+            "id": "s32-4-b",
+            "label": "Escribir la noticia y el poema, pero con saltos bruscos y sin cronometrar cuánto dura.",
+            "previewText": "[Guion con saltos]: Están las dos secciones, pero sin transición ni control de minutos.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): tiene las dos secciones pero con saltos; añade transiciones y cronometra la lectura.",
+            "imageSvgId": "radio-sports",
+            "attribution": "Borrador de guion · Conviene añadir código de color y cronometraje"
+          },
+          {
+            "id": "s32-4-c",
+            "label": "Completar un guion ágil con código de color, saludo, noticia (5W), transición musical, poema marcado, despedida y cronometraje exacto (~2 min) revisado con «Mis Imprescindibles».",
+            "previewText": "[Guion Maestro · Recreo de las Ondas]: Plantilla a color (locutor, técnico, editor), noticia con 5W y poema bien diferenciados, puntos marcados como pausas y duración cronometrada de 2 minutos.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): guion ágil y cronometrado, pensado para sonar bien y mantener el interés de principio a fin.",
+            "imageSvgId": "radio-garden",
+            "attribution": "Radio de nuestra clase · Guion maestro cronometrado (CC BY 4.0)"
+          },
+          {
+            "id": "s32-4-d",
+            "label": "Preparar un guion ordenado con la sección informativa y la sección poética bien diferenciadas.",
+            "previewText": "[Guion diferenciado]: Saludo, sección informativa clara, paso a la sección poética y despedida final.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): guion con sección informativa y poética bien diferenciadas; afinar el ritmo y cronometraje lo lleva al nivel 4.",
+            "imageSvgId": "radio-library",
+            "attribution": "Radio escolar · Guion revisado con dos secciones (CC BY 4.0)"
+          }
+        ]
+      },
+      {
+        "id": "sim32-5",
+        "order": 5,
+        "title": "5 · Cooperación en el equipo y emisión final",
+        "instruction": "Cierra la misión en cabina (Sesiones 9 y 10): coordina los roles de locutor, técnico y editor para grabar sin pisaros y participa en la audición compartida.",
+        "rubricDimensionId": "rub-eq",
+        "criterionId": "3.2-eq",
+        "tip": "En cabina nadie habla a la vez: el técnico marca entradas en silencio, cada rol cumple su papel y luego escuchamos a todos los equipos.",
+        "options": [
+          {
+            "id": "s32-5-a",
+            "label": "Hablar todos a la vez, ignorar los roles y no escuchar los podcasts de los otros equipos.",
+            "previewText": "[Sin turnos ni roles]: Voces pisadas en cabina, discusiones sobre el micrófono y falta de escucha en el cierre.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no respeta turnos ni su rol; en equipo cada persona necesita su espacio para que el programa salga."
+          },
+          {
+            "id": "s32-5-b",
+            "label": "Cumplir el rol solo a ratos y despistarse cuando toca dar paso o seguir el guion.",
+            "previewText": "[Cooperación irregular]: A veces se respetan los turnos, pero falta coordinación entre locutor, técnico y editor.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): cumples tu rol de forma irregular; acordar señas silenciosas mejora mucho la grabación."
+          },
+          {
+            "id": "s32-5-c",
+            "label": "Asumir el rol con entusiasmo (locutor, técnico o editor), coordinar entradas silenciosas, ayudar a los compañeros en los nervios y escuchar con respeto en el Recreo de las Ondas.",
+            "previewText": "[Equipo de Emisión Ejemplar]: Señas silenciosas del técnico, locución serena por turnos, control de tiempo del editor, apoyo mutuo ante los nervios y escucha atenta a todos los equipos en la audición final.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): cooperas activamente, ayudas a los demás y haces que todo el equipo de radio funcione."
+          },
+          {
+            "id": "s32-5-d",
+            "label": "Asumir el rol asignado durante la grabación y respetar los turnos de todo el equipo.",
+            "previewText": "[Buen trabajo en equipo]: Cada integrante cumple su rol y respeta los turnos de palabra en cabina.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): asumes tu rol y respetas los turnos; apoyar activamente a tus compañeros te eleva al nivel 4."
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · La Diana de la Radio",
+      "dianaPrompt": "Evalúa con sinceridad tu trabajo como equipo de radio escolar (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        {
+          "id": "caza-5w",
+          "label": "Identificar y contar las 5W de una noticia con claridad"
+        },
+        {
+          "id": "voz-ritmo",
+          "label": "Usar la voz, el ritmo, las pausas y la entonación al hablar"
+        },
+        {
+          "id": "conectores-oido",
+          "label": "Usar «y» / «pero» y escribir frases claras para el oído"
+        },
+        {
+          "id": "roles-turnos",
+          "label": "Cooperar en mi rol (locutor, técnico, editor) y respetar turnos"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida (Recreo de las Ondas · Puente a SA3): ¿qué gran secreto de la radio te llevas de esta misión?",
+      "exitTicketChoices": [
+        "Que en la radio quien escucha no puede releer: por eso las 5W claras y las frases cortas con puntos como pausas son clave.",
+        "Que la voz tiene música: marcar el ritmo, las sílabas fuertes y la entonación da vida al poema y engancha al público.",
+        "Que «y» suma ideas como un puente recto, mientras que «pero» gira para marcar un contraste que el oyente entiende al vuelo.",
+        "Que un podcast sale genial cuando cooperamos con roles claros (locutor, técnico, editor), nos damos mejoras concretas y respetamos los turnos."
+      ]
+    }
+  }
+}

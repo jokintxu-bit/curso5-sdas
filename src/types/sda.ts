@@ -222,7 +222,11 @@ export type IllustrationSvgId =
   | 'diary-pride'
   | 'diary-relief'
   | 'diary-friendship'
-  | 'diary-checklist';
+  | 'diary-checklist'
+  | 'radio-garden'
+  | 'radio-library'
+  | 'radio-sports'
+  | 'radio-alert';
 
 export interface SimulatorDecisionOption {
   id: string;
