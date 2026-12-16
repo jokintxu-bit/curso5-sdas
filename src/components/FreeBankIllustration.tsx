@@ -40,6 +40,161 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'bookclub-nospoiler') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          SIN OPINIÓN · FINAL DESTRIPADO
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta del Club de Críticos
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: revisa mayúsculas, puntos y sinónimos, deja intriga sin destripar el final y añade un motivo.
+        </p>
+      </div>
+    );
+  }
+
+  const isBookClubTopic =
+    topicId === 'dragon-biblioteca' ||
+    topicId === 'detective-recreo' ||
+    topicId === 'isla-tortugas' ||
+    imageId === 'bookclub-dragon' ||
+    imageId === 'bookclub-detective' ||
+    imageId === 'bookclub-turtle';
+
+  if (isBookClubTopic) {
+    const clubTheme =
+      topicId === 'detective-recreo'
+        ? 'detective'
+        : topicId === 'isla-tortugas'
+        ? 'turtle'
+        : topicId === 'dragon-biblioteca'
+        ? 'dragon'
+        : imageId === 'bookclub-detective'
+        ? 'detective'
+        : imageId === 'bookclub-turtle'
+        ? 'turtle'
+        : 'dragon';
+
+    if (clubTheme === 'detective') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-200 bg-gradient-to-b from-amber-50 via-indigo-50 to-slate-100"
+          role="img"
+          aria-label="Ficha literaria del Mural de los Sabios para libro de misterio"
+        >
+          {/* Portada del libro */}
+          <rect x="28" y="46" width="106" height="108" rx="8" fill="#312E81" stroke="#1E1B4B" strokeWidth="2" />
+          <rect x="38" y="46" width="8" height="108" fill="#4338CA" />
+          {/* Lupa */}
+          <circle cx="84" cy="88" r="16" fill="#E0E7FF" stroke="#FDE047" strokeWidth="3" />
+          <line x1="96" y1="100" x2="108" y2="112" stroke="#FDE047" strokeWidth="4" strokeLinecap="round" />
+          <text x="84" y="130" fontSize="8" fontWeight="700" textAnchor="middle" fill="#FFFFFF">
+            EL RELOJ PARADO
+          </text>
+          <text x="84" y="143" fontSize="8" textAnchor="middle" fill="#FDE047">
+            ★★★★★
+          </text>
+          {/* Ficha del Mural */}
+          <rect x="156" y="46" width="216" height="108" rx="10" fill="#FFFFFF" stroke="#6366F1" strokeWidth="2" />
+          <text x="170" y="67" fontSize="9.5" fontWeight="700" fill="#312E81">
+            MURAL DE LOS SABIOS · 3.º
+          </text>
+          <rect x="170" y="76" width="130" height="7" rx="3" fill="#C7D2FE" />
+          <rect x="170" y="90" width="116" height="7" rx="3" fill="#E2E8F0" />
+          <rect x="170" y="104" width="124" height="7" rx="3" fill="#E2E8F0" />
+          <rect x="170" y="122" width="112" height="18" rx="8" fill="#FEF3C7" stroke="#F59E0B" strokeWidth="1" />
+          <text x="226" y="134" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            RESERVADO EN LA GALA
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#312E81">
+            SA8 · Ficha Literaria: Nora y el misterio del reloj parado
+          </text>
+        </svg>
+      );
+    }
+
+    if (clubTheme === 'turtle') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-teal-200 bg-gradient-to-b from-sky-100 via-teal-50 to-emerald-100"
+          role="img"
+          aria-label="Ficha literaria del Mural de los Sabios sobre el viaje de la tortuga azul"
+        >
+          {/* Portada del libro */}
+          <rect x="28" y="46" width="106" height="108" rx="8" fill="#0F766E" stroke="#134E4A" strokeWidth="2" />
+          <rect x="38" y="46" width="8" height="108" fill="#14B8A6" />
+          {/* Tortuga estilizada */}
+          <ellipse cx="86" cy="90" rx="20" ry="14" fill="#38BDF8" stroke="#E0F2FE" strokeWidth="2" />
+          <circle cx="110" cy="88" r="6" fill="#BAE6FD" />
+          <text x="86" y="128" fontSize="8" fontWeight="700" textAnchor="middle" fill="#FFFFFF">
+            LA TORTUGA AZUL
+          </text>
+          <text x="86" y="142" fontSize="8" textAnchor="middle" fill="#FDE047">
+            ★★★★★
+          </text>
+          {/* Ficha del Mural */}
+          <rect x="156" y="46" width="216" height="108" rx="10" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+          <text x="170" y="67" fontSize="9.5" fontWeight="700" fill="#115E59">
+            MURAL DE LOS SABIOS · 3.º
+          </text>
+          <rect x="170" y="76" width="136" height="7" rx="3" fill="#99F6E4" />
+          <rect x="170" y="90" width="122" height="7" rx="3" fill="#E2E8F0" />
+          <rect x="170" y="104" width="128" height="7" rx="3" fill="#E2E8F0" />
+          <rect x="170" y="122" width="126" height="18" rx="8" fill="#DCFCE7" stroke="#22C55E" strokeWidth="1" />
+          <text x="233" y="134" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#166534">
+            CONECTORES + SINÓNIMOS ✓
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#0F766E">
+            SA8 · Ficha Literaria: El viaje de la pequeña tortuga azul
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-amber-200 bg-gradient-to-b from-amber-50 via-orange-50 to-parchment-100"
+        role="img"
+        aria-label="Ficha literaria del Mural de los Sabios para El dragón que escondía cuentos"
+      >
+        {/* Portada del libro */}
+        <rect x="28" y="46" width="106" height="108" rx="8" fill="#B45309" stroke="#78350F" strokeWidth="2" />
+        <rect x="38" y="46" width="8" height="108" fill="#D97706" />
+        {/* Libro abierto mágico */}
+        <path d="M62 88 Q84 74 106 88 L106 106 Q84 94 62 106 Z" fill="#FEF3C7" stroke="#F59E0B" strokeWidth="1.5" />
+        <line x1="84" y1="81" x2="84" y2="100" stroke="#D97706" strokeWidth="1.5" />
+        <circle cx="84" cy="68" r="4" fill="#FDE047" />
+        <text x="84" y="128" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#FFFFFF">
+          EL DRAGÓN DE CUENTOS
+        </text>
+        <text x="84" y="142" fontSize="8" textAnchor="middle" fill="#FDE047">
+          ★★★★★
+        </text>
+        {/* Ficha del Mural */}
+        <rect x="156" y="46" width="216" height="108" rx="10" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+        <text x="170" y="67" fontSize="9.5" fontWeight="700" fill="#92400E">
+          MURAL DE LOS SABIOS · 3.º
+        </text>
+        <rect x="170" y="76" width="134" height="7" rx="3" fill="#FDE68A" />
+        <rect x="170" y="90" width="118" height="7" rx="3" fill="#E2E8F0" />
+        <rect x="170" y="104" width="128" height="7" rx="3" fill="#E2E8F0" />
+        <rect x="170" y="122" width="132" height="18" rx="8" fill="#FEF3C7" stroke="#D97706" strokeWidth="1" />
+        <text x="236" y="134" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+          TARJETA DE RESERVA LISTA ✓
+        </text>
+        <text x="16" y="24" fontSize="11" fontWeight="700" fill="#92400E">
+          SA8 · Ficha Literaria: El dragón que escondía cuentos
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'aid-noisy-design') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

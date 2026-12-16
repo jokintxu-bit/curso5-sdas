@@ -1,0 +1,2958 @@
+{
+  "id": "3-sa8",
+  "code": "SA8",
+  "title": "Nuestro rincón de lectura",
+  "subtitle": "Analiza un libro (personajes, escenario y trama), resúmelo con conectores temporales y sinónimos, y recomiéndalo con una opinión razonada en la Gala Literaria.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "3.º de Primaria · Segundo Ciclo",
+  "trimester": "3.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · La palabra que emociona, comparte y recuerda",
+  "mission": {
+    "badge": "Misión SA8 · Club de Críticos Literarios",
+    "headline": "¡Descubre tesoros en el rincón de lectura y contagia las ganas de leer!",
+    "contextStory": "Nuestro rincón de lectura está lleno de libros, pero nadie sabe cuál elegir. Hoy la clase se convierte en un club de críticos literarios con «carné de crítico». Aprenderemos a analizar los elementos de una historia, hacer predicciones con pistas, resumir con conectores temporales y sinónimos sin destripar el final, y dar una opinión razonada para que otros compañeros reserven el libro en la Gala Literaria.",
+    "challengeQuestion": "¿Cómo puedo contar y valorar un libro para que otro compañero quiera leerlo?",
+    "finalProductTitle": "Ficha Literaria de Recomendación + Gala y Mural de los Sabios",
+    "finalProductDescription": "Una Ficha Literaria de Recomendación con personajes, escenario, resumen ordenado con conectores temporales y sinónimos (sin destripar el final) y opinión razonada, revisada con «Check-revisión» y «Mesa de Editores», presentada en la Gala Literaria y expuesta en el Mural de los Sabios.",
+    "emotionalPause": "Compartir un libro que te ha gustado y defenderlo ante la clase es muy valiente, y también es normal que a otros compañeros les gusten historias diferentes. En la Gala Literaria y en la Mesa de Editores escuchamos con empatía y cuidamos siempre los gustos ajenos.",
+    "campBaseNote": "Supera las 6 estaciones del Club de Críticos Literarios para desbloquear el Taller de tu Ficha Literaria de Recomendación. Si dudas en algún reto, tu tutor socrático investigará contigo paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Elementos narrativos",
+      "definition": "Las piezas principales de una historia: personajes (quiénes actúan), escenario (dónde y cuándo sucede) y trama (qué ocurre).",
+      "example": "Personaje: Nora · Escenario: el patio del colegio · Trama: busca por qué se paró el reloj antiguo.",
+      "supportNote": "EN: Story elements · VA: Elements narratius · AR: عناصر القصة (anasir al-qissa)"
+    },
+    {
+      "term": "Predicción lectora",
+      "definition": "Idea o hipótesis sobre qué puede pasar en el nudo o conflicto del libro apoyada en pistas reales de la portada, el título o el texto.",
+      "example": "«Creo que el dragón no es malvado porque en el capítulo 1 protege un libro roto».",
+      "supportNote": "EN: Reading prediction · VA: Predicció lectora · AR: توقع قرائي (tawaqqu' qira'i)"
+    },
+    {
+      "term": "Conectores temporales",
+      "definition": "Palabras que unen y ordenan los momentos del resumen paso a paso para que se entienda sin saltos.",
+      "example": "«Al principio...», «Después...», «Entonces...», «Más tarde...», «Al final...».",
+      "supportNote": "EN: Time connectors · VA: Connectors temporals · AR: روابط زمنية (rawabit zamaniyya)"
+    },
+    {
+      "term": "Sinónimo",
+      "definition": "Palabra distinta que tiene un significado igual o muy parecido y nos ayuda a evitar repeticiones en la ficha.",
+      "example": "Cambiar un segundo «grande» por «enorme», o «alegre» por «contento».",
+      "supportNote": "EN: Synonym · VA: Sinònim · AR: مرادف (muradif)"
+    },
+    {
+      "term": "Opinión razonada",
+      "definition": "Valoración personal sobre un libro acompañada de al menos un motivo claro que explique por qué lo recomiendas.",
+      "example": "«Recomiendo este cuento porque tiene pistas divertidas y te hace reír en cada capítulo».",
+      "supportNote": "EN: Reasoned opinion · VA: Opinió raonada · AR: رأي معلل (ra'y mu'allal)"
+    },
+    {
+      "term": "Mesa de Editores",
+      "definition": "Revisión amable en pareja usando la «lista del editor» para mejorar mayúsculas, puntos, concordancia y cambiar repeticiones por sinónimos.",
+      "example": "«Tu resumen engancha mucho; puedes cambiar el segundo «dijo» por «exclamó» o «preguntó»».",
+      "supportNote": "EN: Editors' desk · VA: Taula d'editors · AR: طاولة المحررين (tawilat al-muharririn)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE3",
+      "title": "Presentación oral e interacción cooperativa y empática",
+      "officialText": "Producir textos orales y multimodales con coherencia, claridad y registro adecuados para expresar ideas, sentimientos y conceptos; construir conocimiento; establecer vínculos personales; y participar con autonomía y una actitud cooperativa y empática en interacciones orales variadas."
+    },
+    {
+      "id": "CE4",
+      "title": "Comprensión e interpretación de elementos narrativos e inferencias",
+      "officialText": "Comprender e interpretar textos escritos y multimodales, reconociendo el sentido global, las ideas principales y la información explícita, realizando reflexiones elementales sobre aspectos formales y de contenido, para adquirir y construir conocimiento y para responder a necesidades e intereses comunicativos diversos."
+    },
+    {
+      "id": "CE7",
+      "title": "Lectura autónoma, valoración personal y disfrute compartido",
+      "officialText": "Leer de manera autónoma obras diversas seleccionadas atendiendo a sus gustos e intereses, compartiendo las experiencias de lectura, para iniciar la construcción de la identidad lectora, para fomentar el gusto por la lectura como fuente de placer y para disfrutar de su dimensión social y cultural."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión lingüística: conectores, ortografía y sinónimos",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.2-ele",
+      "competencyId": "CE4",
+      "oaId": "OA1",
+      "oaTitle": "Identificar los elementos narrativos de un libro (personajes, escenario y trama)",
+      "saberBasico": "C · Elementos narrativos del libro (personajes, escenario, trama)",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL2",
+        "CCL3",
+        "CCEC2"
+      ],
+      "classroomRisk": "Confundir el resumen entero con los elementos de la estructura, o identificar los personajes y el escenario de forma vaga.",
+      "teacherInterventionTip": "Dejar visible el organizador «Detective de tramas» (Ficha 1) durante toda la SA para separar visualmente personajes, escenario y trama."
+    },
+    {
+      "id": "4.2-pre",
+      "competencyId": "CE4",
+      "oaId": "OA2",
+      "oaTitle": "Formular predicciones justificadas sobre el conflicto o nudo de la historia",
+      "saberBasico": "C · Predicciones sobre el conflicto o nudo",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL2",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Adivinar al azar sin apoyarse en ninguna pista del título, la portada o los primeros capítulos.",
+      "teacherInterventionTip": "Pedir siempre la fórmula de la ficha «¿Qué pasará?»: «Creo que ocurrirá... porque he visto la pista...»."
+    },
+    {
+      "id": "9.2-res",
+      "competencyId": "CE9",
+      "oaId": "OA3",
+      "oaTitle": "Redactar una ficha de recomendación con resumen (inicio, nudo, desenlace sin spoiler) y conectores temporales",
+      "saberBasico": "D · Ficha de recomendación: resumen con conectores temporales",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2"
+      ],
+      "classroomRisk": "Escribir un resumen entrecortado sin conectores temporales o destripar el final entero quitando la intriga.",
+      "teacherInterventionTip": "Usar la plantilla «Mapa del Tesoro» y el cartel de conectores temporales («Al principio», «Después», «Entonces», «Al final») recordando dejar intriga sin contar el final."
+    },
+    {
+      "id": "7.2-opi",
+      "competencyId": "CE7",
+      "oaId": "OA4",
+      "oaTitle": "Expresar una opinión razonada sobre el libro, dando al menos un motivo",
+      "saberBasico": "C · Opinión razonada sobre el libro; compartir la experiencia lectora",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL1",
+        "CCEC2",
+        "CPSAA1"
+      ],
+      "classroomRisk": "Entregar una «Ficha sin opinión» o poner solo «me gusta mucho» sin dar ningún motivo, o elegir un libro al azar.",
+      "teacherInterventionTip": "Si a partir de A5 persiste el error «Ficha sin opinión», usar la ficha de refuerzo añadiendo siempre una opinión con «porque...»."
+    },
+    {
+      "id": "9.2-rev",
+      "competencyId": "CE9",
+      "oaId": "OA5",
+      "oaTitle": "Revisar y mejorar el texto (mayúsculas, puntos, concordancia y sinónimos)",
+      "saberBasico": "D · Revisión (mayúsculas, puntos, concordancia) y sinónimos",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "CPSAA5"
+      ],
+      "classroomRisk": "No revisar el borrador, dejar muchas repeticiones de palabras o dar correcciones vagas en la Mesa de Editores.",
+      "teacherInterventionTip": "Guiar la autorrevisión paso a paso con «Check-revisión» (A7) y pedir en la Mesa de Editores (A8) sugerir al menos un sinónimo concreto donde haya repetición."
+    },
+    {
+      "id": "3.2-gal",
+      "competencyId": "CE3",
+      "oaId": "OA6",
+      "oaTitle": "Presentar la recomendación en la Gala Literaria con entusiasmo y escucha cooperativa",
+      "saberBasico": "B · Presentación en la Gala Literaria; interacción cooperativa",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL5",
+        "CC3",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Leer la ficha con voz plana sin levantar la mirada o no escuchar con respeto las recomendaciones de otros compañeros.",
+      "teacherInterventionTip": "Ensayar mostrando la portada del libro y contando con entusiasmo el motivo principal; usar las «tarjetas de reserva» para reforzar la escucha empática."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-ele",
+      "criterionId": "4.2-ele",
+      "dimension": "Elementos narrativos",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "No identifica los elementos del libro."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Identifica algún elemento de forma vaga."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Identifica personajes, escenario y trama."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Analiza los elementos con detalle y capta la esencia de la historia."
+        }
+      ]
+    },
+    {
+      "id": "rub-res",
+      "criterionId": "9.2-res",
+      "dimension": "Resumen y conectores temporales",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "Resumen desordenado o incompleto."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Resumen con saltos, sin conectores."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Resumen con inicio, nudo y desenlace enlazados con conectores."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Resumen claro y ágil que despierta interés sin destripar el final."
+        }
+      ]
+    },
+    {
+      "id": "rub-opi",
+      "criterionId": "7.2-opi",
+      "dimension": "Opinión razonada",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "No da opinión o la da sin motivo."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Opinión con un motivo poco claro."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Opinión con al menos un motivo."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Opinión personal y convincente que anima a leer el libro."
+        }
+      ]
+    },
+    {
+      "id": "rub-rev",
+      "criterionId": "9.2-rev",
+      "dimension": "Revisión (ortografía y sinónimos)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "No revisa; muchas repeticiones y errores."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Revisa parcialmente."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Revisa ortografía y usa sinónimos para evitar repeticiones."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Texto pulido, variado y correcto tras una revisión cuidada."
+        }
+      ]
+    },
+    {
+      "id": "rub-gal",
+      "criterionId": "3.2-gal",
+      "dimension": "Presentación en la Gala",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1 – 4,9",
+          "descriptor": "No presenta o lee sin interés."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5 – 6,4",
+          "descriptor": "Presenta con poca claridad o entusiasmo."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5 – 8,4",
+          "descriptor": "Presenta con claridad y escucha a los demás."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5 – 10",
+          "descriptor": "Presenta con entusiasmo contagioso y coopera con el grupo."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st38-1",
+      "order": 1,
+      "title": "El Bazar de Historias y Detectives de Tramas",
+      "subtitle": "Elige un libro con criterio usando tu «carné de crítico» y separa personajes, escenario y trama como un detective.",
+      "phase": "Enganchar y Explorar",
+      "sessionsRef": "Sesiones 1–2 · A1 y A2",
+      "icon": "Search",
+      "accentColor": "amber",
+      "criterionIds": [
+        "7.2-opi",
+        "4.2-ele"
+      ],
+      "oaIds": [
+        "OA4",
+        "OA1"
+      ],
+      "saberBasicoSummary": "Elegir un libro por interés e identificar personajes, escenario y trama",
+      "introStory": "¡Bienvenidos al Bazar de Historias! Las estanterías del rincón de lectura están llenas de aventuras esperando a que alguien las descubra. Toma tu «carné de crítico» y tu lupa de «Detective de tramas» para empezar la misión.",
+      "helperPoster": {
+        "title": "Organizador «Detective de Tramas» · Ficha 1",
+        "subtitle": "Cómo explorar un libro y separar sus piezas:",
+        "items": [
+          {
+            "label": "Elegir con motivo",
+            "detail": "Mira la portada, el título, la contraportada y las primeras páginas antes de elegir (no cojas un libro al azar)."
+          },
+          {
+            "label": "Personajes y Escenario",
+            "detail": "Personajes: quiénes viven la historia (protagonista y secundarios). Escenario: dónde y cuándo ocurre."
+          },
+          {
+            "label": "Trama (estructura)",
+            "detail": "Qué problema o aventura mueve la historia desde el inicio hasta el desenlace."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st38-1-c1",
+          "conceptTag": "elegir-libro-con-motivo",
+          "conceptLabel": "Elegir un libro del rincón de lectura por un motivo claro y no al azar",
+          "type": "decision",
+          "typeLabel": "El Bazar de Historias · A1",
+          "criterionId": "7.2-opi",
+          "oaId": "OA4",
+          "saberBasico": "C · Opinión razonada sobre el libro; compartir la experiencia lectora",
+          "prompt": "Estás en el Bazar de Historias con tu «carné de crítico» para elegir un libro que luego recomendarás. ¿Cuál de estas cuatro decisiones sigue un buen criterio lector?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 1",
+            "title": "No elijas con los ojos cerrados",
+            "body": "Elegir un libro pensando en tus gustos (tema, portada, autor o contraportada) hace que disfrutes mucho más la lectura."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Cerrar los ojos y coger el primer libro que toque mi mano para acabar rápido.",
+              "isCorrect": false,
+              "wrongHintBrief": "Elegir al azar puede hacerte coger un libro que no encaje con tus intereses."
+            },
+            {
+              "id": "b",
+              "text": "Coger el libro más fino de toda la estantería sin mirar de qué trata.",
+              "isCorrect": false,
+              "wrongHintBrief": "Elegir solo por el grosor sin ver el tema ni la contraportada es elegir sin criterio."
+            },
+            {
+              "id": "c",
+              "text": "Mirar la portada, leer la contraportada y elegir «El dragón que escondía cuentos» porque me encantan las historias de fantasía y humor.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "Coger el mismo libro que mi amigo aunque a mí no me guste nada ese tema.",
+              "isCorrect": false,
+              "wrongHintBrief": "Tu «carné de crítico» busca respetar tus propios gustos lectores."
+            }
+          ],
+          "positiveFeedback": "¡Excelente estreno de tu carné de crítico! Has explorado portada y contraportada y elegido el libro por un motivo claro ligado a tus gustos.",
+          "missionConnection": "Cuando disfrutas de verdad un libro elegido por ti, luego es facilísimo contagiar tus ganas de leerlo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-1-c1-s1",
+              "stepTitle": "Paso 1 · Comprobar cómo exploran los lectores",
+              "question": "Antes de llevarte un libro del rincón de lectura, ¿qué pistas puedes mirar para saber si te gustará?",
+              "clue": "Piensa en la portada, el título y el resumen de la parte de atrás (contraportada).",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La portada, la contraportada y si el tema conecta con mis intereses.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así eliges con criterio y no al azar."
+                },
+                {
+                  "id": "b",
+                  "text": "Nada, basta con cerrar los ojos y señalar uno.",
+                  "isRightDirection": false,
+                  "feedback": "Si eliges al azar es muy fácil aburrirse luego con la lectura."
+                }
+              ]
+            },
+            {
+              "id": "st38-1-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la decisión con criterio",
+              "question": "¿Qué opción explica que miró portada y contraportada y dio un motivo real ligado a sus gustos?",
+              "clue": "Fíjate en la tercera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que elige «El dragón que escondía cuentos» tras leer la contraportada porque le gusta la fantasía y el humor.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que elige solo el libro más fino.",
+                  "isRightDirection": false,
+                  "feedback": "El número de páginas por sí solo no dice si la historia te va a atrapar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-1-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Elegir con motivo",
+            "prompt": "¿Cuál de estas notas está mejor escrita en el «carné de crítico» de la Sesión 1?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«He elegido «Nora y el misterio del reloj parado» porque me encantan los libros de detectives y pistas.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«He elegido este libro porque sí.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No explica ningún motivo real."
+              },
+              {
+                "id": "c",
+                "text": "«He cogido uno cualquiera del primer estante.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una elección al azar."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Ya sabes elegir un libro con motivo y criterio lector.",
+            "socraticMiniHint": "Elige la nota que explica qué tema o pista llamó tu atención."
+          }
+        },
+        {
+          "id": "st38-1-c2",
+          "conceptTag": "separar-elementos-narrativos",
+          "conceptLabel": "Separar correctamente personajes, escenario y trama en el organizador",
+          "type": "classification",
+          "typeLabel": "Detective de Tramas · Ficha 1",
+          "criterionId": "4.2-ele",
+          "oaId": "OA1",
+          "saberBasico": "C · Elementos narrativos del libro (personajes, escenario, trama)",
+          "prompt": "Estás rellenando la Ficha 1 («Detective de tramas») sobre «El dragón que escondía cuentos». ¿En cuál de estas cuatro tarjetas está bien clasificado el ESCENARIO?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 1",
+            "title": "Cada pieza en su casilla",
+            "body": "No mezcles personajes, escenario y trama: el ESCENARIO responde siempre a ¿dónde y cuándo ocurre la historia?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Escenario: «Un dragón tímido llamado Brasa y una niña bibliotecaria llamada Alba.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Brasa y Alba son los PERSONAJES, no el escenario."
+            },
+            {
+              "id": "b",
+              "text": "Escenario: «Un pueblo de montaña con una biblioteca antigua durante un invierno lleno de nieve.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Escenario: «Los libros desaparecen misteriosamente y Alba sigue huellas de humo para encontrarlos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso cuenta qué ocurre en la historia: es la TRAMA."
+            },
+            {
+              "id": "d",
+              "text": "Escenario: «Me ha gustado mucho porque el final es muy gracioso.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es una opinión personal, no el escenario del libro."
+            }
+          ],
+          "positiveFeedback": "¡Lupa de detective perfecta! Lugar (un pueblo de montaña con una biblioteca antigua) y tiempo (un invierno lleno de nieve) forman el escenario exacto.",
+          "missionConnection": "Separar bien personajes, escenario y trama evita mezclar todo al escribir tu Ficha Literaria.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-1-c2-s1",
+              "stepTitle": "Paso 1 · Recordar qué pregunta responde el escenario",
+              "question": "¿A qué preguntas responde el elemento «ESCENARIO» en una historia?",
+              "clue": "Piensa en el decorado de una obra de teatro.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "A ¿dónde y cuándo ocurre la historia?",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Quienes actúan son personajes, y lo que pasa es la trama."
+                },
+                {
+                  "id": "b",
+                  "text": "A quién es el protagonista.",
+                  "isRightDirection": false,
+                  "feedback": "El protagonista pertenece a la casilla de personajes."
+                }
+              ]
+            },
+            {
+              "id": "st38-1-c2-s2",
+              "stepTitle": "Paso 2 · Localizar el lugar y el tiempo",
+              "question": "¿Cuál de las tarjetas indica el lugar y la época donde ocurre el cuento?",
+              "clue": "Busca el pueblo de montaña, la biblioteca antigua y el invierno.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Un pueblo de montaña con una biblioteca antigua durante un invierno lleno de nieve.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«Un dragón tímido llamado Brasa y una niña llamada Alba.»",
+                  "isRightDirection": false,
+                  "feedback": "Esos son los personajes."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-1-c2-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Elementos narrativos",
+            "prompt": "En el libro «El viaje de la pequeña tortuga azul», ¿cuál de estas tarjetas corresponde a los PERSONAJES?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Coral (la pequeña tortuga azul), Don Pulpo Sabio y una gaviota curiosa.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Un arrecife lleno de corales de colores en el océano.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso es el escenario (el lugar)."
+              },
+              {
+                "id": "c",
+                "text": "«Coral busca una playa limpia donde reunirse con su familia.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso describe la trama (qué ocurre)."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Ya sabes colocar personajes, escenario y trama cada uno en su casilla.",
+            "socraticMiniHint": "Elige la tarjeta que nombra a los seres que protagonizan y actúan en la historia."
+          }
+        },
+        {
+          "id": "st38-1-c3",
+          "conceptTag": "analizar-protagonista-trama",
+          "conceptLabel": "Identificar protagonista, escenario y conflicto inicial en un fragmento",
+          "type": "source-reading",
+          "typeLabel": "Lectura de detective · Ficha 1",
+          "criterionId": "4.2-ele",
+          "oaId": "OA1",
+          "saberBasico": "C · Elementos narrativos del libro (personajes, escenario, trama)",
+          "prompt": "Lee el inicio de «Nora y el misterio del reloj parado»: «El lunes por la mañana, en el patio antiguo del colegio, Nora descubrió que el gran reloj de la torre se había detenido justo a las once y media y que las agujas señalaban una ventana cerrada». ¿Qué análisis es completo y exacto?",
+          "contextCard": {
+            "badge": "Sesión 2 · Lectura silenciosa",
+            "title": "Captar la esencia de la historia",
+            "body": "Para llegar al Nivel 4 en Elementos narrativos, no basta con poner una palabra suelta: identifica con detalle protagonista, escenario y conflicto."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Protagonista: un reloj · Escenario: una casa · Trama: Nora llega tarde a cenar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Relee el texto: la protagonista es Nora, ocurre en el patio del colegio por la mañana y el misterio es el reloj detenido."
+            },
+            {
+              "id": "b",
+              "text": "Protagonista: Nora · Escenario: el patio antiguo del colegio un lunes por la mañana · Trama inicial: el reloj de la torre se detiene apuntando a una ventana cerrada.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Solo dice que es lunes y hay un patio.",
+              "isCorrect": false,
+              "wrongHintBrief": "Es demasiado vago y se olvida de la protagonista y del misterio."
+            },
+            {
+              "id": "d",
+              "text": "El libro es aburrido porque habla de un colegio.",
+              "isCorrect": false,
+              "wrongHintBrief": "No identifica ningún elemento narrativo del fragmento."
+            }
+          ],
+          "positiveFeedback": "¡Análisis de detective experto! Has captado a la protagonista, el lugar y momento exactos y el misterio que arranca la trama.",
+          "missionConnection": "Anotar estos tres datos en la Ficha 1 te da la base perfecta para tu ficha de recomendación.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-1-c3-s1",
+              "stepTitle": "Paso 1 · Comprobar los tres datos en el fragmento",
+              "question": "Según el fragmento, ¿quién hace el descubrimiento y dónde está?",
+              "clue": "Lee la primera línea con calma.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Nora, en el patio antiguo del colegio un lunes por la mañana.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahora solo falta comprobar cuál es el misterio."
+                },
+                {
+                  "id": "b",
+                  "text": "Un niño en su casa por la noche.",
+                  "isRightDirection": false,
+                  "feedback": "El texto dice claramente «El lunes por la mañana, en el patio antiguo del colegio, Nora...»."
+                }
+              ]
+            },
+            {
+              "id": "st38-1-c3-s2",
+              "stepTitle": "Paso 2 · Elegir el análisis completo",
+              "question": "¿Qué opción recoge a Nora, el patio antiguo el lunes por la mañana y el misterio del reloj detenido?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La segunda opción (Protagonista: Nora · Escenario: patio antiguo... · Trama: el reloj detenido).",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice solo que es lunes y hay un patio.",
+                  "isRightDirection": false,
+                  "feedback": "Falta la protagonista y el conflicto."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-1-c3-ref",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo · Identificar elementos",
+            "prompt": "Lee: «En una aldea junto al mar, Leo encontró un mapa enrollado dentro de una caracola gigante». ¿Cuál es el escenario y quién es el protagonista?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Protagonista: Leo · Escenario: una aldea junto al mar.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Protagonista: la aldea · Escenario: un mapa.",
+                "isCorrect": false,
+                "wrongHintBrief": "Están cambiados: Leo es el personaje y la aldea junto al mar es el lugar."
+              },
+              {
+                "id": "c",
+                "text": "No aparece ningún personaje en la frase.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sí aparece Leo como protagonista."
+              }
+            ],
+            "positiveFeedback": "¡Genial! Ya dominas la lupa de Detective de Tramas.",
+            "socraticMiniHint": "Personaje = quién actúa (Leo); Escenario = dónde ocurre (aldea junto al mar)."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 1",
+        "prompt": "Piensa en el último cuento o libro que leíste: ¿quién era el protagonista y cuál era su escenario principal?"
+      }
+    },
+    {
+      "id": "st38-2",
+      "order": 2,
+      "title": "¿Qué Pasará? Pistas y Predicciones",
+      "subtitle": "Formula hipótesis sobre el conflicto o nudo de la historia apoyándote siempre en pistas reales del libro.",
+      "phase": "Explorar e Inferir",
+      "sessionsRef": "Sesión 3 · A3",
+      "icon": "Compass",
+      "accentColor": "teal",
+      "criterionIds": [
+        "4.2-pre"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Formular predicciones justificadas sobre el conflicto apoyadas en pistas del libro",
+      "introStory": "¡Un buen crítico literario sabe leer entre líneas! Antes de terminar el libro, en la Sesión 3 («¿Qué pasará?») nos detenemos en mitad de la historia para recoger pistas y predecir qué conflicto o sorpresa va a ocurrir en el nudo.",
+      "helperPoster": {
+        "title": "Ficha «¿Qué pasará?» · Cómo predecir con pistas",
+        "subtitle": "Predecir NO es adivinar a lo loco: es pensar como un investigador.",
+        "items": [
+          {
+            "label": "1. Recoge pistas",
+            "detail": "Fíjate en detalles de la portada, el título, los objetos extraños o lo que dicen los personajes."
+          },
+          {
+            "label": "2. Formula tu hipótesis",
+            "detail": "Usa la frase modelo: «Creo que pasará... porque en el libro aparece la pista...»."
+          },
+          {
+            "label": "3. Comprueba al leer",
+            "detail": "Al seguir leyendo descubrirás si tu predicción se cumplió o si la historia te sorprendió."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st38-2-c1",
+          "conceptTag": "prediccion-con-pistas",
+          "conceptLabel": "Formular una predicción sobre el nudo apoyada en pistas del texto",
+          "type": "case-analysis",
+          "typeLabel": "Inferencia guiada · Sesión 3",
+          "criterionId": "4.2-pre",
+          "oaId": "OA2",
+          "saberBasico": "C · Predicciones sobre el conflicto o nudo",
+          "prompt": "En el capítulo 2 de «El dragón que escondía cuentos», Alba descubre huellas tibias de ceniza junto a la estantería de aventuras y encuentra una nota que dice: «Prometo devolverlos cuando aprenda a leerlos». ¿Cuál es la mejor predicción justificada?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 3",
+            "title": "No adivines sin base",
+            "body": "Una predicción fuerte siempre señala la pista exacta del texto en la que se apoya."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Creo que aparecerán extraterrestres en bicicleta porque me gustan mucho los ovnis.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una idea inventada al azar sin ninguna pista en el texto."
+            },
+            {
+              "id": "b",
+              "text": "«Creo que el dragón no quiere robar los libros por maldad, sino que necesita ayuda para aprender a leer, porque dejó una nota prometiendo devolverlos y huellas de ceniza.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«No sé qué pasará, ya lo veré luego.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No intenta formular ninguna hipótesis a partir de las pistas."
+            },
+            {
+              "id": "d",
+              "text": "«Creo que el dragón destruirá el pueblo entero porque todos los dragones son malos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Ignora la pista clave de la nota amable («Prometo devolverlos...»)."
+            }
+          ],
+          "positiveFeedback": "¡Predicción brillante! Has leído con atención las dos pistas (las huellas de ceniza y la nota amable) para deducir el verdadero corazón del nudo.",
+          "missionConnection": "Hacer buenas predicciones te ayuda a comprender a fondo el conflicto antes de resumirlo en tu ficha.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-2-c1-s1",
+              "stepTitle": "Paso 1 · Leer las dos pistas del capítulo 2",
+              "question": "¿Qué nos dice la nota «Prometo devolverlos cuando aprenda a leerlos» sobre las intenciones del dragón?",
+              "clue": "Piensa si un dragón malvado dejaría una nota educada prometiendo devolver los cuentos.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Que no quiere hacer daño, sino que desea aprender a leer y devolver los cuentos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Esa pista desmonta la idea del dragón malvado."
+                },
+                {
+                  "id": "b",
+                  "text": "Que van a llegar extraterrestres en bicicleta.",
+                  "isRightDirection": false,
+                  "feedback": "No hay ninguna pista de extraterrestres en el libro."
+                }
+              ]
+            },
+            {
+              "id": "st38-2-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la hipótesis justificada",
+              "question": "¿Qué opción apoya su predicción en la nota y en las huellas de ceniza?",
+              "clue": "Mira la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que predice que el dragón necesita ayuda para aprender a leer apoyándose en la nota y la ceniza.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice que destruirá el pueblo.",
+                  "isRightDirection": false,
+                  "feedback": "Esa idea contradice la pista amable de la nota."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-2-c1-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Predecir con pista",
+            "prompt": "En «Nora y el misterio del reloj parado», las agujas del reloj señalan una ventana cerrada del desván donde se oye un suave «pío, pío». ¿Qué predicción se apoya en las pistas?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Creo que en el mecanismo del reloj o detrás de la ventana hay un nido de pájaros que atascó las agujas, porque se oye «pío, pío» justo allí.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Creo que el reloj se convertirá en un submarino mágico porque sí.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No usa ninguna pista del texto."
+              },
+              {
+                "id": "c",
+                "text": "«Creo que nadie volverá al patio del colegio.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No responde al misterio de la ventana ni al sonido «pío, pío»."
+              }
+            ],
+            "positiveFeedback": "¡Qué buena deducción! Unir la ventana señalada y el sonido «pío, pío» es pensar como un gran detective lector.",
+            "socraticMiniHint": "Elige la predicción que explica el sonido «pío, pío» junto a la ventana."
+          }
+        },
+        {
+          "id": "st38-2-c2",
+          "conceptTag": "pistas-portada-titulo",
+          "conceptLabel": "Usar portada, título y contraportada para anticipar el conflicto",
+          "type": "source-reading",
+          "typeLabel": "Pistas de la portada",
+          "criterionId": "4.2-pre",
+          "oaId": "OA2",
+          "saberBasico": "C · Predicciones sobre el conflicto o nudo",
+          "prompt": "Observas la portada de «El viaje de la pequeña tortuga azul»: aparece una tortuguita mirando una red de plástico flotando cerca de un arrecife y una flecha hacia una isla lejana. ¿Qué conflicto anticipan estas pistas?",
+          "contextCard": {
+            "badge": "Sesión 3 · Leer pistas visuales",
+            "title": "Las portadas hablan",
+            "body": "Antes de abrir un capítulo, el título y las ilustraciones de la portada ya nos dan pistas muy fiables sobre el problema que tendrá que superar el protagonista."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Que la tortuga tendrá que sortear peligros como los plásticos del mar mientras busca llegar a una isla segura.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Que la tortuga va a abrir una pastelería en la montaña.",
+              "isCorrect": false,
+              "wrongHintBrief": "Ninguna pista de la portada ni del título habla de montañas ni pastelerías."
+            },
+            {
+              "id": "c",
+              "text": "Que no le va a pasar ningún problema en todo el libro.",
+              "isCorrect": false,
+              "wrongHintBrief": "La red de plástico flotando y el largo viaje anuncian claramente un conflicto o reto."
+            },
+            {
+              "id": "d",
+              "text": "Que es un libro de recetas de cocina marina.",
+              "isCorrect": false,
+              "wrongHintBrief": "El título «El viaje de la pequeña tortuga azul» indica una historia narrativa de aventuras."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! La red de plástico, el arrecife y la isla lejana anuncian un viaje de superación y cuidado del mar.",
+          "missionConnection": "Aprender a leer las pistas de la portada te servirá tanto para predecir como para explicar el libro en la Gala.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-2-c2-s1",
+              "stepTitle": "Paso 1 · Enumerar los elementos de la portada",
+              "question": "¿Qué dos elementos de la portada señalan un obstáculo y una meta para la tortuga?",
+              "clue": "Fíjate en lo que flota cerca del arrecife y en lo que señala la flecha.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La red de plástico (obstáculo) y la isla lejana (meta del viaje).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Un obstáculo + una meta forman el corazón del conflicto."
+                },
+                {
+                  "id": "b",
+                  "text": "Una montaña y una pastelería.",
+                  "isRightDirection": false,
+                  "feedback": "Esos elementos no aparecen en la portada."
+                }
+              ]
+            },
+            {
+              "id": "st38-2-c2-s2",
+              "stepTitle": "Paso 2 · Elegir la predicción coherente",
+              "question": "¿Qué opción une el peligro de los plásticos con el viaje hacia la isla segura?",
+              "clue": "Mira la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La primera opción (sortear peligros como los plásticos mientras busca llegar a una isla segura).",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice que no habrá ningún problema.",
+                  "isRightDirection": false,
+                  "feedback": "Sin problema o conflicto no habría nudo ni aventura."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-2-c2-ref",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo · Pistas del título",
+            "prompt": "Un libro se titula «El mapa perdido del capitán Tomás» y en la portada hay un baúl con candado y una brújula rota. ¿Qué conflicto es más probable?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Alguien intentará encontrar el mapa perdido y abrir el baúl a pesar de tener la brújula rota.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "El capitán Tomás aprenderá a tocar el piano en una escuela.",
+                "isCorrect": false,
+                "wrongHintBrief": "No se relaciona con el mapa, el baúl ni la brújula."
+              },
+              {
+                "id": "c",
+                "text": "Es un diccionario de animales del bosque.",
+                "isCorrect": false,
+                "wrongHintBrief": "El título y los dibujos muestran una aventura de búsqueda."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Sabes leer perfectamente las pistas de portada y título.",
+            "socraticMiniHint": "Conecta el mapa perdido, el baúl con candado y la brújula rota."
+          }
+        },
+        {
+          "id": "st38-2-c3",
+          "conceptTag": "diferenciar-hipotesis-de-adivinanza",
+          "conceptLabel": "Distinguir una predicción justificada de una adivinanza sin pruebas",
+          "type": "decision",
+          "typeLabel": "Comprobador de pistas",
+          "criterionId": "4.2-pre",
+          "oaId": "OA2",
+          "saberBasico": "C · Predicciones sobre el conflicto o nudo",
+          "prompt": "En parejas completáis la ficha «¿Qué pasará?». ¿Cuál de estas cuatro frases cumple la regla de una predicción bien justificada?",
+          "contextCard": {
+            "badge": "Fórmula de la Sesión 3",
+            "title": "Hipótesis + Pista del libro",
+            "body": "Una predicción justificada siempre tiene dos partes: lo que crees que pasará + la pista del libro que te hace pensarlo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Creo que el protagonista encontrará a su perro porque en la página 14 oyó un ladrido detrás del granero viejo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«A mí me da la sensación de que ganará la lotería, no sé por qué.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Dice «no sé por qué»: no se apoya en ninguna pista del libro."
+            },
+            {
+              "id": "c",
+              "text": "«Creo que pasará algo guay.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es demasiado vaga y no señala ninguna pista concreta."
+            },
+            {
+              "id": "d",
+              "text": "«Seguro que aparecen dinosaurios gigantes aunque el libro sea de un colegio normal.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Contradice el tipo de historia y no tiene base en el texto."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! Tiene la hipótesis clara («encontrará a su perro») y la pista exacta del libro («en la página 14 oyó un ladrido detrás del granero»).",
+          "missionConnection": "Justificar tus ideas con pistas del texto es un superpoder que usarás en todas las lecturas del curso.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-2-c3-s1",
+              "stepTitle": "Paso 1 · Comprobar las dos partes obligatorias",
+              "question": "¿Qué dos partes debe tener una predicción bien hecha en la ficha «¿Qué pasará?»?",
+              "clue": "Piensa en la fórmula de la tarjeta de ayuda.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Lo que creo que va a ocurrir + la pista concreta del libro que lo apoya.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Sin la pista del libro sería solo adivinar."
+                },
+                {
+                  "id": "b",
+                  "text": "Decir «algo guay» sin mirar el texto.",
+                  "isRightDirection": false,
+                  "feedback": "Eso no muestra comprensión del conflicto."
+                }
+              ]
+            },
+            {
+              "id": "st38-2-c3-s2",
+              "stepTitle": "Paso 2 · Elegir la frase con pista exacta",
+              "question": "¿Cuál de las opciones menciona incluso la página y el detalle concreto del libro?",
+              "clue": "Mira la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La del ladrido detrás del granero viejo en la página 14.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bingo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La de ganar la lotería «no sé por qué».",
+                  "isRightDirection": false,
+                  "feedback": "Esa frase reconoce que no tiene ninguna pista."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-2-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Hipótesis + Pista",
+            "prompt": "¿Cuál de estas predicciones está bien justificada?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Creo que Don Pulpo ayudará a la tortuga porque en el capítulo 1 le dibujó un mapa de las corrientes marinas.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Creo que pasará algo misterioso porque sí.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Falta concretar qué pasará y qué pista lo indica."
+              },
+              {
+                "id": "c",
+                "text": "«Adivino que el libro acaba en el espacio.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No da ninguna pista del libro."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Apoyarte en el mapa de las corrientes del capítulo 1 hace tu hipótesis muy sólida.",
+            "socraticMiniHint": "Elige la predicción que incluye «porque» + una pista concreta de la lectura."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 2",
+        "prompt": "La próxima vez que empieces un libro nuevo, haz una pausa tras el primer capítulo y pregúntate: «¿Qué pista me anuncia el problema?»."
+      }
+    },
+    {
+      "id": "st38-3",
+      "order": 3,
+      "title": "El Mapa del Tesoro Narrativo",
+      "subtitle": "Domina la estructura de la ficha de recomendación (inicio, nudo, desenlace sin spoiler + opinión) para despertar curiosidad.",
+      "phase": "Construcción",
+      "sessionsRef": "Sesión 4 · A4",
+      "icon": "BookOpen",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "4.2-ele",
+        "9.2-res"
+      ],
+      "oaIds": [
+        "OA1",
+        "OA3"
+      ],
+      "saberBasicoSummary": "Plantilla «Mapa del Tesoro»: inicio, nudo, cierre con intriga (sin spoiler) y opinión",
+      "introStory": "¡Despliega el «Mapa del Tesoro Narrativo»! En la Sesión 4 aprendemos cómo se organiza una ficha de recomendación para que enganche a tus compañeros sin contarles el secreto del final.",
+      "helperPoster": {
+        "title": "Plantilla «Mapa del Tesoro» · Sesión 4",
+        "subtitle": "Las cuatro paradas de una ficha literaria ganadora:",
+        "items": [
+          {
+            "label": "1. Datos y elementos",
+            "detail": "Título, autor/a, personajes principales y escenario donde comienza todo."
+          },
+          {
+            "label": "2. Inicio y Nudo",
+            "detail": "Cuenta cómo empieza la historia y cuál es el problema o reto principal."
+          },
+          {
+            "label": "3. Intriga sin destripar",
+            "detail": "NO cuentes el final secreto: termina el resumen con una pregunta o pista que dé ganas de leer el libro."
+          },
+          {
+            "label": "4. Opinión razonada",
+            "detail": "Cierra explicando si lo recomiendas y dando al menos un motivo claro."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st38-3-c1",
+          "conceptTag": "orden-mapa-del-tesoro",
+          "conceptLabel": "Ordenar las partes de la plantilla «Mapa del Tesoro Narrativo»",
+          "type": "classification",
+          "typeLabel": "Mapa del Tesoro · A4",
+          "criterionId": "4.2-ele",
+          "oaId": "OA1",
+          "saberBasico": "C · Elementos narrativos del libro (personajes, escenario, trama)",
+          "prompt": "Estás colocando las piezas de la plantilla «Mapa del Tesoro» sobre la pizarra. ¿Qué orden sigue la estructura completa de una ficha de recomendación?",
+          "contextCard": {
+            "badge": "Sesión 4 · Estructura clara",
+            "title": "Paso a paso por el Mapa del Tesoro",
+            "body": "Seguir un orden claro ayuda a que cualquier compañero de 3.º entienda tu ficha de un vistazo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "1. Título, autor y elementos (personajes/escenario) → 2. Resumen ordenado (inicio, nudo y cierre con intriga) → 3. Opinión razonada.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "1. Contar el final secreto → 2. Poner el título al final de todo → 3. No escribir opinión.",
+              "isCorrect": false,
+              "wrongHintBrief": "Destripa el final, desordena el título y olvida la opinión."
+            },
+            {
+              "id": "c",
+              "text": "1. Copiar una página entera del libro palabra por palabra.",
+              "isCorrect": false,
+              "wrongHintBrief": "Copiar una página no es resumir ni recomendar el libro."
+            },
+            {
+              "id": "d",
+              "text": "1. Poner cinco estrellas y nada más.",
+              "isCorrect": false,
+              "wrongHintBrief": "Faltan todos los elementos narrativos, el resumen y los motivos."
+            }
+          ],
+          "positiveFeedback": "¡Mapa del Tesoro dominado! Ese orden guía al lector desde los datos básicos hasta la intriga del resumen y tu opinión final.",
+          "missionConnection": "Esta misma plantilla te servirá de guía en la Sesión 6 para escribir tu primer borrador sin perderte.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-3-c1-s1",
+              "stepTitle": "Paso 1 · Comprobar por dónde se empieza y por dónde se acaba",
+              "question": "Cuando lees una ficha de recomendación en el rincón de lectura, ¿qué necesitas saber primero y qué va al final?",
+              "clue": "Primero necesitas saber qué libro es y de qué trata; al final, por qué lo recomienda tu compañero.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Primero título/elementos, luego el resumen con intriga y al final la opinión razonada.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ese es el recorrido natural del Mapa del Tesoro."
+                },
+                {
+                  "id": "b",
+                  "text": "Primero el final secreto y sin opinión.",
+                  "isRightDirection": false,
+                  "feedback": "Eso estropearía la lectura y no daría motivos para elegir el libro."
+                }
+              ]
+            },
+            {
+              "id": "st38-3-c1-s2",
+              "stepTitle": "Paso 2 · Elegir el orden completo",
+              "question": "¿Cuál de las opciones reúne esos tres grandes bloques en orden?",
+              "clue": "Mira la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La primera opción (Título/elementos → Resumen con intriga → Opinión razonada).",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La de copiar una página entera.",
+                  "isRightDirection": false,
+                  "feedback": "Una ficha resume con tus propias palabras."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-3-c1-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Partes de la ficha",
+            "prompt": "En el «Mapa del Tesoro», ¿qué parte corresponde al NUDO de la historia?",
+            "options": [
+              {
+                "id": "a",
+                "text": "El problema, misterio o reto principal que tienen que resolver los personajes.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "El nombre de la editorial y el número de páginas.",
+                "isCorrect": false,
+                "wrongHintBrief": "Esos son datos de la portada/ficha."
+              },
+              {
+                "id": "c",
+                "text": "Las estrellas que le pongo al terminar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso pertenece a la opinión final."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! El nudo es siempre el problema o aventura central que engancha al lector.",
+            "socraticMiniHint": "Recuerda: inicio (presentación), nudo (problema/reto), desenlace (cierre)."
+          }
+        },
+        {
+          "id": "st38-3-c2",
+          "conceptTag": "resumen-con-intriga-sin-spoiler",
+          "conceptLabel": "Resumir el inicio y el nudo despertando interés sin destripar el final",
+          "type": "case-analysis",
+          "typeLabel": "Riesgo de aula · Sin spoilers",
+          "criterionId": "9.2-res",
+          "oaId": "OA3",
+          "saberBasico": "D · Ficha de recomendación: resumen con conectores temporales",
+          "prompt": "Vas a escribir el resumen de «El dragón que escondía cuentos» para animar a tu clase a leerlo. ¿Qué resumen despierta intriga SIN destripar el desenlace?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 4",
+            "title": "¡Prohibido destripar el final!",
+            "body": "En una ficha de recomendación contamos el inicio y el problema (nudo), pero dejamos el desenlace en misterio para que tu compañero quiera descubrirlo leyendo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Al principio desaparecen los cuentos del pueblo. Después, Alba sigue huellas de ceniza hasta una cueva. Al final, Alba le enseña a leer al dragón Brasa y le regalan un carné de biblioteca el último día de invierno.»",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Cuidado! Cuenta exactamente todo lo que pasa al final y quita la sorpresa al lector."
+            },
+            {
+              "id": "b",
+              "text": "«Al principio desaparecen misteriosamente los libros de la biblioteca del pueblo. Después, Alba sigue unas extrañas huellas de ceniza hasta una cueva nevada. ¿Conseguirá recuperar los cuentos y descubrir el secreto de quien los esconde?»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Es un libro de un dragón y pasan cosas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es demasiado corto y vago; no cuenta ni el inicio ni el problema."
+            },
+            {
+              "id": "d",
+              "text": "«Al final el dragón aprende a leer todas las letras y hacen una fiesta con tarta.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Solo cuenta el final (spoiler) y se salta el inicio y el nudo."
+            }
+          ],
+          "positiveFeedback": "¡Resumen de Nivel 4! Enlaza inicio y nudo con conectores temporales («Al principio», «Después») y cierra con una pregunta que te hace querer coger el libro ya mismo.",
+          "missionConnection": "Cerrar el resumen con una pregunta de intriga es el truco favorito de los mejores críticos literarios.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-3-c2-s1",
+              "stepTitle": "Paso 1 · Comprobar qué pasa si cuentas el final",
+              "question": "Si tu ficha cuenta que Alba enseña a leer al dragón y le regalan un carné al final, ¿qué pierde tu compañero al leer el libro?",
+              "clue": "Piensa cómo te sientes cuando alguien te cuenta el final de una peli antes de verla.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Pierde la sorpresa y la intriga de descubrir el secreto por sí mismo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Por eso cerramos el resumen dejando intriga."
+                },
+                {
+                  "id": "b",
+                  "text": "No pierde nada, cuanto más del final cuentes mejor.",
+                  "isRightDirection": false,
+                  "feedback": "En una recomendación literaria siempre protegemos el desenlace."
+                }
+              ]
+            },
+            {
+              "id": "st38-3-c2-s2",
+              "stepTitle": "Paso 2 · Elegir el resumen con intriga",
+              "question": "¿Cuál de las opciones cuenta el inicio y las huellas de ceniza y termina con una pregunta de misterio?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que acaba preguntando: «¿Conseguirá recuperar los cuentos y descubrir el secreto...?».",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice solo «es un libro de un dragón y pasan cosas».",
+                  "isRightDirection": false,
+                  "feedback": "Eso no resume nada ni despierta curiosidad."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-3-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Cierre con intriga",
+            "prompt": "¿Cuál de estos finales de resumen despierta ganas de leer «Nora y el misterio del reloj parado» sin destripar el desenlace?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Entonces Nora escucha un sonido extraño en el desván. ¿Logrará descubrir quién detuvo las agujas antes de que acabe la semana?»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Al final suben al desván, encuentran tres crías de gorrión en el engranaje y el conserje les construye una casita.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Destripa completamente el misterio del libro."
+              },
+              {
+                "id": "c",
+                "text": "«Y ya está, fin del cuento.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No genera ninguna intriga ni anima a leer."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Esa pregunta final atrapa al instante a cualquier lector.",
+            "socraticMiniHint": "Elige la opción que deja la pregunta abierta sin revelar qué había en el desván."
+          }
+        },
+        {
+          "id": "st38-3-c3",
+          "conceptTag": "detectar-saltos-en-resumen",
+          "conceptLabel": "Detectar saltos o información que falta en un resumen incompleto",
+          "type": "decision",
+          "typeLabel": "Control de claridad",
+          "criterionId": "9.2-res",
+          "oaId": "OA3",
+          "saberBasico": "D · Ficha de recomendación: resumen con conectores temporales",
+          "prompt": "Lees el resumen de un compañero: «Coral sale del arrecife. Luego llega un pulpo. ¿Lo logrará?». ¿Por qué el lector no termina de entender la historia y cómo se arregla?",
+          "contextCard": {
+            "badge": "Rúbrica · Resumen claro",
+            "title": "Evita los saltos bruscos",
+            "body": "Un resumen demasiado telegráfico deja huecos: el lector necesita saber brevemente quién es Coral, qué busca y qué obstáculo encuentra."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Tiene saltos y falta explicar quién es Coral y cuál es su problema; se mejora indicando: «Al principio, Coral, una pequeña tortuga azul, pierde de vista a su familia tras una tormenta. Después conoce a Don Pulpo, que le da un mapa para superar los peligros del mar. ¿Logrará reencontrarse con los suyos?».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Está perfecto así de corto; cuanto menos se entienda, más misterio da.",
+              "isCorrect": false,
+              "wrongHintBrief": "El misterio viene de no contar el final, no de dejar el resumen sin sentido ni contexto."
+            },
+            {
+              "id": "c",
+              "text": "Se mejora borrando también lo del pulpo y dejando solo «Coral nada».",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso lo dejaría todavía más vacío e incompleto."
+            },
+            {
+              "id": "d",
+              "text": "Se mejora poniendo veinte signos de exclamación al final.",
+              "isCorrect": false,
+              "wrongHintBrief": "Las exclamaciones no explican quién es Coral ni cuál es el conflicto."
+            }
+          ],
+          "positiveFeedback": "¡Gran mejora! Ahora el lector entiende quién es Coral, por qué inicia su viaje y qué papel tiene Don Pulpo, manteniendo la intriga final.",
+          "missionConnection": "Asegúrate siempre de que un compañero que NO ha leído tu libro entienda perfectamente tu resumen.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-3-c3-s1",
+              "stepTitle": "Paso 1 · Ponerse en la piel de quien no leyó el libro",
+              "question": "Si lees solo «Coral sale del arrecife. Luego llega un pulpo. ¿Lo logrará?», ¿sabes qué es lo que intenta lograr Coral?",
+              "clue": "Nadie explica todavía quién es Coral ni cuál es su meta.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No se sabe: falta presentar quién es Coral y qué problema o meta tiene.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Sin explicar la meta, la pregunta «¿Lo logrará?» queda coja."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, se entiende todo perfectamente.",
+                  "isRightDirection": false,
+                  "feedback": "Solo lo entiende quien ya leyó el libro; un lector nuevo queda perdido."
+                }
+              ]
+            },
+            {
+              "id": "st38-3-c3-s2",
+              "stepTitle": "Paso 2 · Elegir el resumen claro y ágil",
+              "question": "¿Cuál de las opciones explica quién es Coral, su problema y cómo le ayuda Don Pulpo?",
+              "clue": "Mira la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La primera opción (presenta a la tortuga azul, la tormenta, el mapa de Don Pulpo y la intriga).",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que añade veinte exclamaciones.",
+                  "isRightDirection": false,
+                  "feedback": "Eso no completa la información que falta."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-3-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Resumen completo",
+            "prompt": "¿Qué dato falta en este resumen para que se entienda el nudo?: «Al principio, Leo encuentra una llave dorada en la playa. ¿Podrá conseguirlo?»",
+            "options": [
+              {
+                "id": "a",
+                "text": "Falta contar qué quiere abrir o qué obstáculo encuentra con la llave (el nudo).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Falta decir el precio del libro en la librería.",
+                "isCorrect": false,
+                "wrongHintBrief": "El precio no forma parte del resumen narrativo."
+              },
+              {
+                "id": "c",
+                "text": "No falta nada, ya se entiende todo.",
+                "isCorrect": false,
+                "wrongHintBrief": "No sabemos qué es «conseguirlo» porque falta el nudo."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Explicar el nudo hace que la pregunta final enganche de verdad.",
+            "socraticMiniHint": "Fíjate en que pregunta «¿Podrá conseguirlo?» sin haber dicho todavía qué intenta conseguir."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 3",
+        "prompt": "Imagina una pregunta final llena de intriga que pondrías al terminar el resumen de tu libro favorito."
+      }
+    },
+    {
+      "id": "st38-4",
+      "order": 4,
+      "title": "Palabras que Unen: Conectores y Sinónimos",
+      "subtitle": "Enlaza tu resumen con conectores temporales y evita repeticiones aburridas usando sinónimos precisos.",
+      "phase": "Práctica guiada",
+      "sessionsRef": "Sesión 5 · A5",
+      "icon": "GitBranch",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "9.2-res",
+        "9.2-rev"
+      ],
+      "oaIds": [
+        "OA3",
+        "OA5"
+      ],
+      "saberBasicoSummary": "Conectores temporales («al principio», «después», «entonces», «al final») y sinónimos",
+      "introStory": "¡Llegamos al taller «Palabras que Unen»! Un resumen con frases cortadas («y luego... y luego...») o que repite siempre la misma palabra aburre al lector. Hoy aprenderemos a encadenar el tiempo con conectores y a dar color al texto con sinónimos.",
+      "helperPoster": {
+        "title": "Cartel «Palabras que Unen» · Sesión 5",
+        "subtitle": "Dos trucos para que tu resumen fluya como un río:",
+        "items": [
+          {
+            "label": "Conectores temporales",
+            "detail": "Inicio: «Al principio», «Un día». Nudo: «Después», «Entonces», «Más tarde», «De repente». Cierre: «Finalmente», «Al final»."
+          },
+          {
+            "label": "Sinónimos contra repeticiones",
+            "detail": "Si repites «niña», usa «joven», «protagonista» o su nombre; si repites «dijo», prueba «preguntó», «exclamó» o «respondió»."
+          },
+          {
+            "label": "Usa el diccionario",
+            "detail": "Comprueba siempre que el sinónimo encaje bien en tu frase."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st38-4-c1",
+          "conceptTag": "enlazar-conectores-temporales",
+          "conceptLabel": "Enlazar un resumen entrecortado usando conectores temporales variados",
+          "type": "editing-lab",
+          "typeLabel": "Palabras que unen · A5",
+          "criterionId": "9.2-res",
+          "oaId": "OA3",
+          "saberBasico": "D · Ficha de recomendación: resumen con conectores temporales",
+          "prompt": "Mira este resumen entrecortado: «Nora entra en el patio. Mira el reloj parado. Oye un ruido en el desván. Llama a su amigo Pablo para investigar». ¿Qué versión lo enlaza mejor con conectores temporales?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 5",
+            "title": "Adiós al resumen entrecortado",
+            "body": "Los conectores temporales («Al principio», «De repente», «Entonces») unen los hechos en orden y hacen mucho más agradable la lectura."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Nora entra en el patio y luego mira el reloj y luego oye un ruido y luego llama a Pablo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Repite tres veces «y luego» sin variedad."
+            },
+            {
+              "id": "b",
+              "text": "«Al principio, Nora entra en el patio y descubre el reloj parado. De repente, oye un ruido en el desván. Entonces llama a su amigo Pablo para investigar juntos.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«Al final, Nora entra en el patio. Al principio, llama a Pablo. Antes, oye un ruido.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Los conectores están al revés y desordenan el tiempo de la historia."
+            },
+            {
+              "id": "d",
+              "text": "«Patio. Reloj. Ruido. Pablo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Son palabras sueltas sin oraciones ni conectores."
+            }
+          ],
+          "positiveFeedback": "¡Resumen ágil y ordenadísimo! «Al principio», «De repente» y «Entonces» guían al lector escena por escena sin repetir ni una sola palabra.",
+          "missionConnection": "Esta fluidez temporal te asegura el Nivel 4 en Resumen y conectores temporales.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-4-c1-s1",
+              "stepTitle": "Paso 1 · Evitar repetir «y luego»",
+              "question": "¿Por qué conviene sustituir «y luego... y luego... y luego» por conectores temporales variados?",
+              "clue": "Piensa qué pasa con el ritmo del cuento cuando dices «De repente» justo al oír un ruido misterioso.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Porque marca mejor cada momento (inicio, sorpresa y acción siguiente) y evita repeticiones.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! «De repente» incluso añade suspense a la historia."
+                },
+                {
+                  "id": "b",
+                  "text": "No conviene; «y luego» es el único conector temporal que existe.",
+                  "isRightDirection": false,
+                  "feedback": "Tenemos muchos conectores útiles: «Al principio», «Después», «De repente», «Entonces», «Más tarde»..."
+                }
+              ]
+            },
+            {
+              "id": "st38-4-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la versión en orden temporal correcto",
+              "question": "¿Cuál de las opciones usa «Al principio», «De repente» y «Entonces» respetando el orden de los hechos?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que empieza con «Al principio, Nora entra en el patio...».",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que empieza con «Al final, Nora entra en el patio».",
+                  "isRightDirection": false,
+                  "feedback": "Entrar en el patio es el comienzo, no el final."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-4-c1-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Conectores temporales",
+            "prompt": "Une correctamente estas tres escenas en orden: 1) Alba ve desaparecer un libro · 2) Sigue huellas de ceniza · 3) Encuentra una cueva.",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Primero, Alba ve desaparecer un libro. Después, sigue unas huellas de ceniza. Más tarde, encuentra una cueva escondida.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Al final, Alba ve desaparecer un libro. Primero, encuentra una cueva.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Invierte el orden de los hechos."
+              },
+              {
+                "id": "c",
+                "text": "«Alba ve un libro y luego huellas y luego cueva.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Repite «y luego» y faltan verbos."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! «Primero», «Después» y «Más tarde» ordenan las escenas con total claridad.",
+            "socraticMiniHint": "Usa conectores distintos siguiendo el orden 1 → 2 → 3."
+          }
+        },
+        {
+          "id": "st38-4-c2",
+          "conceptTag": "sustituir-repeticiones-sinonimos",
+          "conceptLabel": "Sustituir palabras repetidas por sinónimos adecuados en la ficha",
+          "type": "editing-lab",
+          "typeLabel": "Taller de sinónimos · A5",
+          "criterionId": "9.2-rev",
+          "oaId": "OA5",
+          "saberBasico": "D · Revisión (mayúsculas, puntos, concordancia) y sinónimos",
+          "prompt": "Mira este texto con palabras repetidas: «La tortuga era una tortuga muy rápida que vivía en un mar muy grande y buscaba una isla muy grande». ¿Qué versión evita las repeticiones usando buenos sinónimos?",
+          "contextCard": {
+            "badge": "Sesión 5 · Sinónimos",
+            "title": "Caza las repeticiones",
+            "body": "Cuando una palabra aparece dos veces muy cerca («tortuga... tortuga», «grande... grande»), cámbiala por un sinónimo o expresión equivalente."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Coral era una tortuga veloz que vivía en un océano inmenso y buscaba una isla enorme.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«La tortuga era una tortuga rápida en un mar grande y buscaba una isla grande y grande.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Mantiene e incluso aumenta las repeticiones."
+            },
+            {
+              "id": "c",
+              "text": "«La tortuga era muy lenta y vivía en un charco diminuto.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Lenta» y «diminuto» son ANTÓNIMOS (lo contrario), no sinónimos."
+            },
+            {
+              "id": "d",
+              "text": "«La cosa era una cosa rápida en un sitio cosa.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Cosa» empobrece el texto y repite todavía más."
+            }
+          ],
+          "positiveFeedback": "¡Pulido de editor! Has cambiado las repeticiones por «Coral», «veloz», «océano inmenso» y «enorme» manteniendo exactamente el significado.",
+          "missionConnection": "Usar sinónimos en tu ficha hace que suene variada, rica y súper agradable de leer.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-4-c2-s1",
+              "stepTitle": "Paso 1 · Distinguir sinónimo de antónimo",
+              "question": "Si queremos cambiar «grande» sin cambiar el significado de la frase, ¿debemos usar «enorme / inmenso» o «diminuto»?",
+              "clue": "Sinónimo = significado parecido; antónimo = significado contrario.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Enorme» o «inmenso», porque significan lo mismo que «grande».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! «Diminuto» sería el antónimo y cambiaría la historia."
+                },
+                {
+                  "id": "b",
+                  "text": "«Diminuto», porque es una palabra diferente.",
+                  "isRightDirection": false,
+                  "feedback": "Ser diferente no basta: un sinónimo debe mantener el mismo sentido."
+                }
+              ]
+            },
+            {
+              "id": "st38-4-c2-s2",
+              "stepTitle": "Paso 2 · Elegir la frase sin repeticiones",
+              "question": "¿Cuál de las opciones sustituye «tortuga», «rápida», «mar» y «grande» con sinónimos exactos?",
+              "clue": "Fíjate en la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Coral era una tortuga veloz que vivía en un océano inmenso y buscaba una isla enorme.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que usa «cosa» tres veces.",
+                  "isRightDirection": false,
+                  "feedback": "«Cosa» es un comodín que repite y no describe."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-4-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Sinónimos",
+            "prompt": "Sustituye la palabra repetida en: «El dragón estaba muy contento cuando leyó el cuento y Alba también estaba muy contenta».",
+            "options": [
+              {
+                "id": "a",
+                "text": "«El dragón estaba muy contento cuando leyó el cuento y Alba también se sintió feliz (o alegre).»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«El dragón estaba muy contento y Alba estaba muy triste.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Triste» es lo contrario de «contenta» (antónimo)."
+              },
+              {
+                "id": "c",
+                "text": "«El dragón estaba contento y Alba estaba contenta y contenta.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue repitiendo la misma palabra."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! «Feliz» o «alegre» son sinónimos perfectos de «contenta».",
+            "socraticMiniHint": "Busca un sinónimo de «contenta» que signifique alegría."
+          }
+        },
+        {
+          "id": "st38-4-c3",
+          "conceptTag": "seleccionar-conector-temporal-exacto",
+          "conceptLabel": "Elegir el conector temporal adecuado para cada momento de la trama",
+          "type": "classification",
+          "typeLabel": "Selector de conectores",
+          "criterionId": "9.2-res",
+          "oaId": "OA3",
+          "saberBasico": "D · Ficha de recomendación: resumen con conectores temporales",
+          "prompt": "Completa el hueco de este resumen: «Al principio todo parecía tranquilo en la biblioteca del pueblo. ________, Alba oyó un estornudo con chispas detrás de la estantería de cuentos». ¿Qué conector temporal encaja mejor para marcar la sorpresa?",
+          "contextCard": {
+            "badge": "Cartel de Conectores · Sesión 5",
+            "title": "Un conector para cada momento",
+            "body": "«Al principio» abre la calma inicial; «De repente» anuncia el suceso inesperado que arranca el nudo; «Al final» cierra."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Al principio",
+              "isCorrect": false,
+              "wrongHintBrief": "Ya se usó «Al principio» en la primera frase; ahora llega un suceso inesperado."
+            },
+            {
+              "id": "b",
+              "text": "De repente",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Finalmente",
+              "isCorrect": false,
+              "wrongHintBrief": "«Finalmente» sirve para cerrar, no para anunciar el comienzo del misterio."
+            },
+            {
+              "id": "d",
+              "text": "Antes de empezar",
+              "isCorrect": false,
+              "wrongHintBrief": "El estornudo ocurre después de la calma inicial, no antes."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! «De repente» rompe la calma inicial y hace que el lector se quede pegado a la siguiente línea.",
+          "missionConnection": "Elegir el conector justo da emoción y ritmo a tu resumen.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-4-c3-s1",
+              "stepTitle": "Paso 1 · Observar qué pasa en la segunda frase",
+              "question": "Todo estaba tranquilo y ocurre un estornudo con chispas detrás de la estantería. ¿Eso es un cierre tranquilo o una sorpresa repentina?",
+              "clue": "Piensa qué expresión usamos en los cuentos cuando algo ocurre por sorpresa.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Una sorpresa repentina: por eso encaja «De repente».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! «De repente» despierta la intriga al instante."
+                },
+                {
+                  "id": "b",
+                  "text": "Es el final del cuento.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario, ¡ahí empieza el misterio!"
+                }
+              ]
+            },
+            {
+              "id": "st38-4-c3-s2",
+              "stepTitle": "Paso 2 · Confirmar el conector exacto",
+              "question": "¿Cuál de las opciones marca esa sorpresa repentina?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«De repente»",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "«Finalmente»",
+                  "isRightDirection": false,
+                  "feedback": "«Finalmente» es un conector de cierre."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-4-c3-ref",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Conector de inicio",
+            "prompt": "¿Qué conector temporal encaja mejor al empezar un resumen?: «________, Coral nadaba feliz con su familia junto al arrecife».",
+            "options": [
+              {
+                "id": "a",
+                "text": "Al principio",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Por último",
+                "isCorrect": false,
+                "wrongHintBrief": "«Por último» sirve para cerrar, no para empezar."
+              },
+              {
+                "id": "c",
+                "text": "Después de terminar",
+                "isCorrect": false,
+                "wrongHintBrief": "Aquí estamos presentando el comienzo de la historia."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! «Al principio» sitúa el comienzo de la historia con claridad.",
+            "socraticMiniHint": "Elige el conector que indica el comienzo."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 4",
+        "prompt": "Piensa tres conectores temporales que usarás en tu ficha y busca un sinónimo para la palabra «bonito» o «divertido»."
+      }
+    },
+    {
+      "id": "st38-5",
+      "order": 5,
+      "title": "Borrador, Bisturí de Puntuación y Mesa de Editores",
+      "subtitle": "Redacta una opinión razonada con motivo, revisa mayúsculas, puntos y concordancia y mejora el léxico en pareja.",
+      "phase": "Elaborar y Revisión",
+      "sessionsRef": "Sesiones 6–8 · A6, A7 y A8",
+      "icon": "ClipboardCheck",
+      "accentColor": "rose",
+      "criterionIds": [
+        "7.2-opi",
+        "9.2-rev"
+      ],
+      "oaIds": [
+        "OA4",
+        "OA5"
+      ],
+      "saberBasicoSummary": "Opinión razonada con motivo, autorrevisión «Check-revisión» y coevaluación «Mesa de Editores»",
+      "introStory": "¡Manos a la obra con tu ficha! En las sesiones 6, 7 y 8 redactamos el primer borrador con nuestra opinión razonada, pasamos el «Bisturí de Puntuación» (mayúsculas, puntos y concordancia) y nos convertimos en editores amables en la «Mesa de Editores».",
+      "helperPoster": {
+        "title": "Listas «Check-revisión» y «Lista del Editor» · A6–A8",
+        "subtitle": "Comprueba estos cuatro imprescindibles antes de la Gala:",
+        "items": [
+          {
+            "label": "1. Opinión con motivo",
+            "detail": "Nunca dejes la «Ficha sin opinión»: añade al menos un «porque...» claro que anime a leer el libro."
+          },
+          {
+            "label": "2. Mayúsculas y puntos",
+            "detail": "Mayúscula al empezar cada oración y en los nombres propios (Nora, Alba, Brasa). Punto al terminar cada idea."
+          },
+          {
+            "label": "3. Concordancia",
+            "detail": "Comprueba género y número («los libros mágicos», «una historia divertida»)."
+          },
+          {
+            "label": "4. Mesa de Editores (sinónimos)",
+            "detail": "Al revisar la ficha de tu pareja, destaca algo bueno y sugiere un sinónimo concreto donde haya repetición."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st38-5-c1",
+          "conceptTag": "opinion-razonada-con-motivo",
+          "conceptLabel": "Corregir el error «Ficha sin opinión» escribiendo una opinión razonada convincente",
+          "type": "decision",
+          "typeLabel": "Error frecuente · Ficha 2",
+          "criterionId": "7.2-opi",
+          "oaId": "OA4",
+          "saberBasico": "C · Opinión razonada sobre el libro; compartir la experiencia lectora",
+          "prompt": "Un compañero termina su ficha de «El dragón que escondía cuentos» escribiendo solo: «Me ha gustado». ¿Qué cambio corrige el error «Ficha sin opinión» y sube al Nivel 4?",
+          "contextCard": {
+            "badge": "Indicador clave · Sesión 6",
+            "title": "Evita la «Ficha sin opinión»",
+            "body": "Poner solo «me ha gustado» no explica a otro niño de 3.º por qué debería coger ese libro. Una opinión razonada da al menos un motivo personal y claro."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Dejar «Me ha gustado mucho mucho mucho» y dibujar una carita sonriente.",
+              "isCorrect": false,
+              "wrongHintBrief": "Repetir «mucho» no explica ningún motivo concreto."
+            },
+            {
+              "id": "b",
+              "text": "«Recomiendo este libro a toda la clase porque el dragón Brasa es muy gracioso, las ilustraciones ayudan a seguir las pistas y demuestra que nunca es tarde para aprender a leer.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Quitar la frase «Me ha gustado» y dejar solo el resumen.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una ficha sin opinión no cumple el reto de valorar el libro."
+            },
+            {
+              "id": "d",
+              "text": "Escribir «Léelo porque te lo mando yo».",
+              "isCorrect": false,
+              "wrongHintBrief": "Mandar a alguien leer un libro sin dar razones no convence ni anima."
+            }
+          ],
+          "positiveFeedback": "¡Opinión convincente de Nivel 4! Da motivos personales claros (humor, ilustraciones con pistas y un mensaje bonito) que dan ganas de reservar el libro.",
+          "missionConnection": "Esta parte es la que más mirarán tus compañeros en el Mural de los Sabios para elegir su próxima lectura.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-5-c1-s1",
+              "stepTitle": "Paso 1 · Comprobar qué falta en «Me ha gustado»",
+              "question": "Si lees solo «Me ha gustado», ¿sabes por qué le gustó el libro a tu compañero?",
+              "clue": "Falta la palabra mágica «porque...» seguida de motivos reales.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No, falta explicar al menos un motivo concreto de por qué merece la pena leerlo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Dar motivos concretos es lo que anima a los demás."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, con poner «mucho mucho mucho» ya se explica todo.",
+                  "isRightDirection": false,
+                  "feedback": "Repetir «mucho» no cuenta qué tiene de especial el libro."
+                }
+              ]
+            },
+            {
+              "id": "st38-5-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la opinión personal y convincente",
+              "question": "¿Cuál de las opciones da motivos claros sobre el dragón, las ilustraciones y el mensaje del libro?",
+              "clue": "Mira la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La que empieza con «Recomiendo este libro a toda la clase porque el dragón Brasa es muy gracioso...».",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que quita la opinión y deja solo el resumen.",
+                  "isRightDirection": false,
+                  "feedback": "Sin opinión no hay ficha de recomendación."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-5-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Opinión con motivo",
+            "prompt": "¿Cuál de estas opiniones sobre «Nora y el misterio del reloj parado» anima de verdad a un compañero a leerlo?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Me ha encantado porque puedes jugar a resolver las pistas junto a Nora y los capítulos son cortitos y emocionantes.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Está bien.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No da ningún motivo."
+              },
+              {
+                "id": "c",
+                "text": "«Tiene tapas duras.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es solo un dato físico, no una opinión sobre la lectura."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Explicar las pistas y los capítulos cortos convence al instante.",
+            "socraticMiniHint": "Elige la opinión que lleva «porque» y explica qué disfrutaría el lector."
+          }
+        },
+        {
+          "id": "st38-5-c2",
+          "conceptTag": "bisturi-puntuacion-concordancia",
+          "conceptLabel": "Aplicar el «Bisturí de Puntuación» revisando mayúsculas, puntos y concordancia",
+          "type": "editing-lab",
+          "typeLabel": "Bisturí de Puntuación · A7",
+          "criterionId": "9.2-rev",
+          "oaId": "OA5",
+          "saberBasico": "D · Revisión (mayúsculas, puntos, concordancia) y sinónimos",
+          "prompt": "Pasas tu borrador por la lista «Check-revisión» (Sesión 7) y encuentras esto: «al principio nora y pablo buscan unas pistas misterioso en el patio después suben al desván». ¿Qué versión aplica bien el Bisturí de Puntuación?",
+          "contextCard": {
+            "badge": "Sesión 7 · Check-revisión",
+            "title": "Tres chequeos rápidos",
+            "body": "1) Mayúsculas al empezar, tras punto y en nombres propios. 2) Punto entre ideas distintas. 3) Concordancia de género y número."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Al principio, Nora y Pablo buscan unas pistas misteriosas en el patio. Después, suben al desván.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Al principio nora y pablo buscan unas pistas misterioso en el patio después suben al desván»",
+              "isCorrect": false,
+              "wrongHintBrief": "Siguen faltando las mayúsculas en Nora y Pablo, los puntos y la concordancia en «misteriosas»."
+            },
+            {
+              "id": "c",
+              "text": "«Al Principio, Nora Y Pablo Buscan Unas Pistas Misteriosas En El Patio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No se ponen mayúsculas en todas las palabras, solo al principio de oración y en nombres propios."
+            },
+            {
+              "id": "d",
+              "text": "«Al principio, Nora y Pablo buscan unas pistas misterioso en el patio. después suben al desván.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Todavía fallan «misterioso» (debe ser «misteriosas») y la mayúscula tras el punto («Después»)."
+            }
+          ],
+          "positiveFeedback": "¡Cirugía ortográfica impecable! Mayúsculas en inicio, tras punto y en Nora/Pablo, puntos bien puestos y concordancia exacta en «pistas misteriosas».",
+          "missionConnection": "Pasar siempre la lista «Check-revisión» deja tu ficha impecable para exponerla en el Mural de los Sabios.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-5-c2-s1",
+              "stepTitle": "Paso 1 · Contar los errores del borrador original",
+              "question": "En «al principio nora y pablo buscan unas pistas misterioso... después», ¿qué fallos detectamos?",
+              "clue": "Mira nombres propios, el adjetivo de «pistas» y el punto antes de «después».",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Faltan mayúsculas en «Al», «Nora», «Pablo» y «Después», falta un punto antes de «Después» y «misterioso» debe ser «misteriosas».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Lo has detectado todo."
+                },
+                {
+                  "id": "b",
+                  "text": "Hay que poner mayúscula en todas las palabras de la frase.",
+                  "isRightDirection": false,
+                  "feedback": "Solo van con mayúscula el inicio de oración, tras punto y los nombres propios."
+                }
+              ]
+            },
+            {
+              "id": "st38-5-c2-s2",
+              "stepTitle": "Paso 2 · Elegir el texto corregido",
+              "question": "¿Cuál de las opciones aplica todas esas correcciones sin pasarse?",
+              "clue": "Fíjate en la primera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "«Al principio, Nora y Pablo buscan unas pistas misteriosas en el patio. Después, suben al desván.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que deja «después» en minúscula tras el punto.",
+                  "isRightDirection": false,
+                  "feedback": "Después de un punto siempre escribimos con mayúscula."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-5-c2-ref",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Check-revisión",
+            "prompt": "Elige la oración correctamente revisada (mayúsculas, punto y concordancia):",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Un día, Alba encontró un libro antiguo en la cueva. Entonces conoció al dragón Brasa.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«un día alba encontró un libro antigua en la cueva entonces conoció al dragón brasa»",
+                "isCorrect": false,
+                "wrongHintBrief": "Faltan mayúsculas, puntos y concordancia («antiguo»)."
+              },
+              {
+                "id": "c",
+                "text": "«Un día, Alba encontró un libro antiguo en la cueva. entonces conoció a brasa.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Faltan mayúsculas en «Entonces» (tras punto) y en «Brasa» (nombre propio)."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Tu Bisturí de Puntuación funciona de maravilla.",
+            "socraticMiniHint": "Comprueba mayúsculas al empezar, tras punto y en Alba/Brasa, y que «libro antiguo» concuerde."
+          }
+        },
+        {
+          "id": "st38-5-c3",
+          "conceptTag": "mesa-editores-sinonimo-concreto",
+          "conceptLabel": "Coevaluar en la Mesa de Editores con amabilidad sugiriendo sinónimos concretos",
+          "type": "case-analysis",
+          "typeLabel": "Mesa de Editores · A8",
+          "criterionId": "9.2-rev",
+          "oaId": "OA5",
+          "saberBasico": "D · Revisión (mayúsculas, puntos, concordancia) y sinónimos",
+          "prompt": "En la Mesa de Editores (Sesión 8) lees la ficha de tu compañero y ves que ha escrito tres veces la palabra «divertido». ¿Qué consejo sigue bien la «lista del editor»?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 8",
+            "title": "Evita la corrección vaga",
+            "body": "En la Mesa de Editores ayudamos con amabilidad: destacamos algo bueno y proponemos un sinónimo concreto donde hay repetición."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Está bien, no cambies nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es demasiado vaga y no le ayuda a corregir las tres repeticiones de «divertido»."
+            },
+            {
+              "id": "b",
+              "text": "«Qué aburrido, repites siempre las mismas palabras.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No es amable ni ofrece ningún sinónimo concreto para mejorar."
+            },
+            {
+              "id": "c",
+              "text": "«Tu resumen deja mucha intriga y da ganas de leer el libro; como repites tres veces «divertido», te sugiero cambiar uno por «gracioso» y otro por «entretenido».»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "d",
+              "text": "«Cambia algunas palabras por otras.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una sugerencia vaga: no dice qué palabra cambiar ni qué sinónimo usar."
+            }
+          ],
+          "positiveFeedback": "¡Editor de cinco estrellas! Cuidas el trabajo de tu compañero con cariño y le ofreces dos sinónimos concretos («gracioso» y «entretenido») listos para usar.",
+          "missionConnection": "Cuando nos ayudamos así en la Mesa de Editores, todas las fichas del Mural de los Sabios brillan mucho más.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-5-c3-s1",
+              "stepTitle": "Paso 1 · Revisar qué hace un buen editor",
+              "question": "Si ves una repetición en la ficha de tu compañero, ¿qué ayuda más: decir «cambia algunas palabras» o proponer un sinónimo concreto?",
+              "clue": "Piensa qué te resultaría más útil y fácil de aplicar en tu borrador.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Valorar algo positivo y sugerir un sinónimo concreto (como «gracioso» o «entretenido»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así la coevaluación se convierte en aprendizaje real."
+                },
+                {
+                  "id": "b",
+                  "text": "Decir solo «está bien» para acabar antes.",
+                  "isRightDirection": false,
+                  "feedback": "Eso deja las repeticiones sin pulir."
+                }
+              ]
+            },
+            {
+              "id": "st38-5-c3-s2",
+              "stepTitle": "Paso 2 · Elegir el comentario del editor",
+              "question": "¿Cuál de las opciones felicita la intriga del resumen y sugiere «gracioso» y «entretenido»?",
+              "clue": "Fíjate en la tercera opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La tercera opción (valora la intriga y propone «gracioso» y «entretenido»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice «cambia algunas palabras por otras».",
+                  "isRightDirection": false,
+                  "feedback": "Es demasiado vaga y no señala ni la palabra ni el sinónimo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-5-c3-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Consejo de editor",
+            "prompt": "En la ficha de tu pareja aparece dos veces seguidas el verbo «caminó». ¿Qué sugerencia de la Mesa de Editores es la mejor?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Me encanta tu opinión razonada; para no repetir «caminó», puedes cambiar el segundo por «anduvo» o «avanzó».»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Repites verbos, arréglalo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No es amable ni da un sinónimo concreto."
+              },
+              {
+                "id": "c",
+                "text": "«Todo perfecto, no cambies nada.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No ayuda a evitar la repetición."
+              }
+            ],
+            "positiveFeedback": "¡Genial! «Anduvo» o «avanzó» son sinónimos estupendos y tu tono es muy amable.",
+            "socraticMiniHint": "Elige la sugerencia amable que propone un sinónimo concreto de «caminó»."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 5",
+        "prompt": "Recuerda los tres pasos de la revisión: opinión con motivo + Bisturí de puntuación + sinónimos en la Mesa de Editores."
+      }
+    },
+    {
+      "id": "st38-6",
+      "order": 6,
+      "title": "Gala Literaria y El Mural de los Sabios",
+      "subtitle": "Presenta tu recomendación con entusiasmo sin leer la ficha, escucha con respeto, reserva libros y reflexiona en tu Ticket Literario.",
+      "phase": "Socialización y Cierre",
+      "sessionsRef": "Sesiones 9–10 · A9 y A10",
+      "icon": "Megaphone",
+      "accentColor": "sky",
+      "criterionIds": [
+        "3.2-gal",
+        "7.2-opi"
+      ],
+      "oaIds": [
+        "OA6",
+        "OA4"
+      ],
+      "saberBasicoSummary": "Presentación oral en la Gala Literaria, escucha cooperativa, tarjetas de reserva y Ticket Literario",
+      "introStory": "¡Se abre el telón de la Gala Literaria! Ha llegado el momento de presentar tu libro ante la clase para contagiar las ganas de leer, repartir las «tarjetas de reserva» y colgar tu ficha terminada en «El Mural de los Sabios».",
+      "helperPoster": {
+        "title": "Guía de la Gala Literaria y el Mural · Sesiones 9 y 10",
+        "subtitle": "Cómo contagiar la magia de la lectura en comunidad:",
+        "items": [
+          {
+            "label": "1. Presenta sin leer pegado",
+            "detail": "Enseña la portada del libro, mira a tus compañeros y cuenta con entusiasmo por qué te atrapó."
+          },
+          {
+            "label": "2. Escucha y tarjetas de reserva",
+            "detail": "Escucha en silencio atento y respeta los gustos ajenos; apunta en tu tarjeta de reserva los libros que te gustaría leer."
+          },
+          {
+            "label": "3. Mural de los Sabios y Ticket",
+            "detail": "Cuelga tu ficha limpia en el mural y reflexiona en tu Ticket Literario sobre qué libro recomendado quieres leer y por qué."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "st38-6-c1",
+          "conceptTag": "presentar-gala-con-entusiasmo",
+          "conceptLabel": "Presentar la recomendación en la Gala con entusiasmo y sin leer de corrido",
+          "type": "decision",
+          "typeLabel": "Gala Literaria · A9",
+          "criterionId": "3.2-gal",
+          "oaId": "OA6",
+          "saberBasico": "B · Presentación en la Gala Literaria; interacción cooperativa",
+          "prompt": "Te toca salir en la Gala Literaria (Sesión 9) a recomendar tu libro. ¿Qué manera de presentar contagia de verdad las ganas de leer a tus compañeros?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 9",
+            "title": "No leas la ficha tapándote la cara",
+            "body": "El objetivo de la Gala es animar a otros a coger el libro: mostrar la portada, mirar al público y hablar con ilusión funciona mil veces mejor que leer de corrido."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Taparme la cara con la ficha y leer todo en voz bajita y sin hacer pausas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Leer tapándote la cara y en voz plana hace que nadie sienta curiosidad por el libro."
+            },
+            {
+              "id": "b",
+              "text": "Mostrar la portada del libro, mirar a mis compañeros, contar con entusiasmo el misterio sin destripar el final y decir el motivo por el que se lo recomiendo.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Salir, decir solo el título y sentarme enseguida.",
+              "isCorrect": false,
+              "wrongHintBrief": "Solo con el título nadie sabe de qué trata ni por qué merece la pena leerlo."
+            },
+            {
+              "id": "d",
+              "text": "Contar todo el final secreto para demostrar que me lo he leído entero.",
+              "isCorrect": false,
+              "wrongHintBrief": "Destripar el final quita las ganas de reservar el libro."
+            }
+          ],
+          "positiveFeedback": "¡Presentación contagiosa de Nivel 4! Enseñar la portada, mirar a la clase y transmitir ilusión hará que lluevan tarjetas de reserva para tu libro.",
+          "missionConnection": "Esta seguridad hablando ante tus compañeros te preparará también para compartir tu propia historia en la SA9.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-6-c1-s1",
+              "stepTitle": "Paso 1 · Pensar como público de la Gala",
+              "question": "Cuando un compañero te recomienda un libro en clase, ¿qué te da más ganas de leerlo?",
+              "clue": "Compara alguien que lee tapándose la cara con alguien que te mira y te enseña la portada con ilusión.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Que me mire, enseñe la portada y cuente con entusiasmo la intriga y su motivo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El entusiasmo se contagia mirando y hablando con claridad."
+                },
+                {
+                  "id": "b",
+                  "text": "Que lea súper bajito mirando solo al folio.",
+                  "isRightDirection": false,
+                  "feedback": "Así cuesta escucharle y no transmite ilusión."
+                }
+              ]
+            },
+            {
+              "id": "st38-6-c1-s2",
+              "stepTitle": "Paso 2 · Elegir la mejor presentación",
+              "question": "¿Cuál de las opciones muestra la portada, mira a la clase, deja intriga y explica su motivo?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La segunda opción (mostrar portada, mirar, contar el misterio sin spoiler y explicar el motivo).",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que cuenta todo el final secreto.",
+                  "isRightDirection": false,
+                  "feedback": "Recuerda proteger siempre el final."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-6-c1-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Hablar en la Gala",
+            "prompt": "Si te pones un poco nervioso al empezar tu presentación en la Gala Literaria, ¿qué truco te ayuda más?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Sujetar el libro enseñando la portada, respirar despacio y echar un vistazo rápido a 3 palabras clave de tu ficha mientras miras a tus amigos.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Esconderte detrás de la silla y no mirar a nadie.",
+                "isCorrect": false,
+                "wrongHintBrief": "No permite compartir tu recomendación con claridad."
+              },
+              {
+                "id": "c",
+                "text": "Hablar tan deprisa que nadie entienda el título.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ir despacio y claro siempre ayuda a que te escuchen mejor."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Enseñar la portada y mirar a tus amigos da muchísima seguridad.",
+            "socraticMiniHint": "Elige el truco que combina respirar, enseñar el libro y mirar a tus compañeros."
+          }
+        },
+        {
+          "id": "st38-6-c2",
+          "conceptTag": "escucha-cooperativa-respeto-gustos",
+          "conceptLabel": "Practicar la escucha cooperativa y el respeto por los gustos lectores ajenos",
+          "type": "case-analysis",
+          "typeLabel": "Pausa emocional · Gala Literaria",
+          "criterionId": "3.2-gal",
+          "oaId": "OA6",
+          "saberBasico": "B · Presentación en la Gala Literaria; interacción cooperativa",
+          "prompt": "En la Gala Literaria, una compañera recomienda con mucha ilusión un libro sobre animales marinos que a ti no te llama tanto la atención como los de detectives. ¿Cuál es la actitud cooperativa y empática?",
+          "contextCard": {
+            "badge": "Pausa emocional · SA8",
+            "title": "Respetamos todos los gustos lectores",
+            "body": "Cada lector tiene sus temas favoritos. Escuchar con respeto, aplaudir el esfuerzo y hacer preguntas amables hace del rincón de lectura un lugar acogedor para todos."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Decirle en voz alta que los libros de animales son para pequeños y aburren.",
+              "isCorrect": false,
+              "wrongHintBrief": "Desprecia los gustos de tu compañera y falta al respeto."
+            },
+            {
+              "id": "b",
+              "text": "Escucharla con atención, aplaudir su presentación y respetar que a otros compañeros les encante ese libro aunque yo reserve uno de misterio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "Ponerme a dibujar y hablar mientras ella expone porque no es mi tema favorito.",
+              "isCorrect": false,
+              "wrongHintBrief": "No escuchar falta al respeto a quien presenta."
+            },
+            {
+              "id": "d",
+              "text": "Interrumpirla para hablar de mi libro de detectives.",
+              "isCorrect": false,
+              "wrongHintBrief": "Rompe el turno y la escucha cooperativa."
+            }
+          ],
+          "positiveFeedback": "¡Empatía lectora de diez! Escuchar con cariño y celebrar que cada compañero tenga gustos propios enriquece nuestra biblioteca de aula.",
+          "missionConnection": "Esta actitud cooperativa forma parte directa de la rúbrica de la Gala Literaria.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-6-c2-s1",
+              "stepTitle": "Paso 1 · Recordar cómo cuidamos el club de lectura",
+              "question": "¿Hace falta que a toda la clase le guste exactamente el mismo tipo de libro?",
+              "clue": "Piensa por qué un rincón de lectura tiene libros de fantasía, misterio, humor y naturaleza.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No: tener gustos distintos es genial, y siempre escuchamos y respetamos las recomendaciones de todos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El respeto hace que cada uno se sienta feliz compartiendo su libro."
+                },
+                {
+                  "id": "b",
+                  "text": "Sí, solo debemos escuchar los libros que nos gusten a nosotros.",
+                  "isRightDirection": false,
+                  "feedback": "Escuchar temas distintos también nos enseña y cuida a nuestros compañeros."
+                }
+              ]
+            },
+            {
+              "id": "st38-6-c2-s2",
+              "stepTitle": "Paso 2 · Elegir la conducta empática",
+              "question": "¿Cuál de las opciones muestra escucha, aplauso y respeto hacia los gustos ajenos?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Escuchar con atención, aplaudir y respetar otros gustos aunque yo reserve uno de misterio.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "Hablar o dibujar mientras presenta.",
+                  "isRightDirection": false,
+                  "feedback": "Eso rompe la escucha cooperativa."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-6-c2-ref",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Tarjetas de reserva",
+            "prompt": "¿Para qué sirven las «tarjetas de reserva» al final de la Gala Literaria?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Para apuntar el libro recomendado por un compañero que te han dado ganas de leer después de escucharle.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "Para poner nota mala a los libros que no te gustan.",
+                "isCorrect": false,
+                "wrongHintBrief": "Las tarjetas de reserva celebran las ganas de leer, no critican negativamente."
+              },
+              {
+                "id": "c",
+                "text": "Para guardarlas en blanco sin escuchar la Gala.",
+                "isCorrect": false,
+                "wrongHintBrief": "Son una prueba real de escucha y contagio lector."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Ver que un compañero reserva tu libro gracias a tu ficha es una alegría enorme.",
+            "socraticMiniHint": "Piensa qué significa «reservar» un libro de la biblioteca de aula."
+          }
+        },
+        {
+          "id": "st38-6-c3",
+          "conceptTag": "reflexion-ticket-literario",
+          "conceptLabel": "Reflexionar sobre el proceso lector en el «Ticket Literario» sin quedarse en lo superficial",
+          "type": "decision",
+          "typeLabel": "El Mural de los Sabios · A10",
+          "criterionId": "7.2-opi",
+          "oaId": "OA4",
+          "saberBasico": "C · Opinión razonada sobre el libro; compartir la experiencia lectora",
+          "prompt": "En la Sesión 10 colgáis las fichas en «El Mural de los Sabios» y rellenáis el «Ticket Literario». ¿Qué respuesta demuestra una reflexión lectora verdadera (evitando el riesgo de reflexión superficial)?",
+          "contextCard": {
+            "badge": "Riesgo de aula · Sesión 10",
+            "title": "Reflexiona de verdad sobre tu viaje lector",
+            "body": "Un buen Ticket Literario no dice solo «me ha gustado la actividad»: cuenta qué has aprendido al escribir tu ficha y qué libro recomendado te apetece leer y por qué."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Todo guay.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es demasiado superficial: no explica qué aprendiste ni qué libro te llamó la atención."
+            },
+            {
+              "id": "b",
+              "text": "«He aprendido a resumir usando conectores temporales sin destripar el final, y he reservado «El viaje de la pequeña tortuga azul» porque la ficha de mi compañera me despertó mucha curiosidad por cómo supera las corrientes del mar.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "c",
+              "text": "«No me acuerdo de ningún libro de la Gala.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No refleja escucha ni reflexión sobre el Mural de los Sabios."
+            },
+            {
+              "id": "d",
+              "text": "«Mi libro es el único bueno del mural.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No muestra apertura ni curiosidad hacia las recomendaciones de los demás."
+            }
+          ],
+          "positiveFeedback": "¡Ticket Literario brillante! Reconoces lo que has aprendido escribiendo y explicas con razones qué nueva lectura vas a empezar.",
+          "missionConnection": "¡Estación 6 superada! Ya puedes entrar al Taller de tu Ficha Literaria de Recomendación.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "st38-6-c3-s1",
+              "stepTitle": "Paso 1 · Comprobar qué hace valioso un Ticket Literario",
+              "question": "Según la Sesión 10, ¿qué dos cosas enriquecen tu reflexión final en el Mural de los Sabios?",
+              "clue": "Piensa en lo que aprendiste a hacer y en el próximo libro que quieres leer.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Explicar algo concreto que aprendí al hacer la ficha y qué libro recomendado quiero leer y por qué.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso demuestra una reflexión lectora real."
+                },
+                {
+                  "id": "b",
+                  "text": "Escribir solo «todo guay» para terminar rápido.",
+                  "isRightDirection": false,
+                  "feedback": "Eso es una reflexión superficial que no cuenta tu experiencia."
+                }
+              ]
+            },
+            {
+              "id": "st38-6-c3-s2",
+              "stepTitle": "Paso 2 · Elegir el Ticket Literario completo",
+              "question": "¿Cuál de las opciones explica qué aprendió con los conectores y qué libro ha reservado con su motivo?",
+              "clue": "Fíjate en la segunda opción.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "La segunda opción (conectores sin destripar el final + reserva de «La pequeña tortuga azul» con motivo).",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Vuelve al reto y márcala."
+                },
+                {
+                  "id": "b",
+                  "text": "La que dice «mi libro es el único bueno».",
+                  "isRightDirection": false,
+                  "feedback": "El Mural de los Sabios nos ayuda a descubrir muchos libros buenos de toda la clase."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "st38-6-c3-ref",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Ticket Literario",
+            "prompt": "¿Cuál de estas frases completa mejor la pregunta «¿Qué libro del Mural de los Sabios te apetece leer y por qué?»?",
+            "options": [
+              {
+                "id": "a",
+                "text": "«Me apetece leer «El dragón que escondía cuentos» porque su resumen me dejó intrigado por saber cómo aprende a leer el dragón.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "b",
+                "text": "«Cualquiera, me da igual.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No elige un libro concreto ni da ningún motivo."
+              },
+              {
+                "id": "c",
+                "text": "«Ninguno.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No muestra curiosidad por el rincón de lectura."
+              }
+            ],
+            "positiveFeedback": "¡Maravilloso! Ya estás listo para construir tu propia Ficha Literaria en el taller final.",
+            "socraticMiniHint": "Elige la respuesta que nombra un libro concreto y explica la curiosidad que te despertó."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de cierre · Estación 6",
+        "prompt": "¡Enhorabuena! Has superado las 6 estaciones del Club de Críticos Literarios. Entra al Taller de tu Ficha Literaria de Recomendación."
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Taller de tu Ficha Literaria de Recomendación",
+    "subtitle": "Crea paso a paso tu ficha para la Gala Literaria y el Mural de los Sabios",
+    "intro": "Elige el formato de tu ficha (DUA: ilustrada, manuscrita o grabada en audio) y un libro de nuestro rincón de lectura. Toma las 5 decisiones clave alineadas con la rúbrica de la SA8 y mira en directo cómo queda tu ficha antes de cerrar en El Mural de los Sabios (Sesión 10).",
+    "formats": [
+      {
+        "id": "ficha-ilustrada",
+        "title": "Ficha Ilustrada para el Mural",
+        "subtitle": "Ficha visual con portada dibujada, mapa narrativo y estrellas de recomendación",
+        "icon": "BookOpen",
+        "strengths": "Ideal para exponer en El Mural de los Sabios: entra por los ojos y anima a tus compañeros a reservar el libro."
+      },
+      {
+        "id": "ficha-manuscrita",
+        "title": "Ficha Clásica de Crítico (Plantilla)",
+        "subtitle": "Esquema guiado paso a paso con elementos, conectores temporales y opinión",
+        "icon": "FileText",
+        "strengths": "Apoyo visual excelente (DUA): te ayuda a organizar cada bloque con calma y sin saltarte ningún paso."
+      },
+      {
+        "id": "audioguia-lectora",
+        "title": "Recomendación en Audio (DUA)",
+        "subtitle": "Guion breve de crítica literaria para grabar con entusiasmo para la biblioteca",
+        "icon": "Mic",
+        "strengths": "Perfecta si te expresas mejor hablando (DUA): tu voz contagia la emoción del libro a toda la clase."
+      }
+    ],
+    "topics": [
+      {
+        "id": "dragon-biblioteca",
+        "title": "«El dragón que escondía cuentos»",
+        "globalHook": "El poder de la lectura compartida y la amistad",
+        "personalHook": "La biblioteca de un pueblo nevado y un dragón curioso",
+        "badge": "Fantasía · Humor",
+        "emoji": "🐉"
+      },
+      {
+        "id": "detective-recreo",
+        "title": "«Nora y el misterio del reloj parado»",
+        "globalHook": "Curiosidad investigadora y trabajo en equipo",
+        "personalHook": "Un colegio antiguo con un enigma en el patio",
+        "badge": "Misterio · Detectives",
+        "emoji": "🔎"
+      },
+      {
+        "id": "isla-tortugas",
+        "title": "«El viaje de la pequeña tortuga azul»",
+        "globalHook": "Cuidado del mar, valentía y cooperación",
+        "personalHook": "Un arrecife de colores y una aventura por el océano",
+        "badge": "Naturaleza · Aventura",
+        "emoji": "🐢"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim38-1",
+        "order": 1,
+        "title": "1 · Elementos narrativos (Detective de tramas)",
+        "instruction": "Completa el bloque de elementos de tu libro (Ficha 1): presenta con claridad a los personajes, el escenario y el arranque de la trama.",
+        "rubricDimensionId": "rub-ele",
+        "criterionId": "4.2-ele",
+        "tip": "Recuerda la Ficha 1: separa bien quiénes son los personajes, dónde/cuándo ocurre el escenario y qué problema mueve la historia.",
+        "options": [
+          {
+            "id": "s38-1-a",
+            "label": "No identificar los elementos y escribir solo «pasan cosas en un sitio».",
+            "previewText": "Sale alguien en un sitio y pasan varias cosas.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no identifica personajes, escenario ni trama del libro."
+          },
+          {
+            "id": "s38-1-b",
+            "label": "Nombrar solo a un personaje de forma vaga sin aclarar el escenario ni la trama.",
+            "previewText": "El libro trata de un protagonista que vive una aventura.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): identifica un elemento de forma muy vaga; faltan escenario y detalles de la historia."
+          },
+          {
+            "id": "s38-1-c",
+            "label": "Analizar con detalle personajes principales, escenario (lugar y momento) y la esencia del conflicto narrativo.",
+            "previewText": "PERSONAJES: protagonista valiente y curiosa junto a un aliado inesperado · ESCENARIO: un lugar lleno de pistas y ambiente especial · ESENCIA DE LA TRAMA: un misterio inicial que despierta la investigación y el trabajo en equipo.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): analizas los elementos narrativos con detalle y captas la esencia exacta de la historia."
+          },
+          {
+            "id": "s38-1-d",
+            "label": "Identificar correctamente personajes, escenario y trama principal.",
+            "previewText": "Personajes principales claros, escenario definido y presentación breve del problema central.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): identificas personajes, escenario y trama; añadir algún detalle vivo te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim38-2",
+        "order": 2,
+        "title": "2 · Resumen con conectores temporales (sin destripar el final)",
+        "instruction": "Redacta el resumen de la historia (Mapa del Tesoro + Palabras que Unen) enlazando las escenas con conectores temporales y dejando intriga.",
+        "rubricDimensionId": "rub-res",
+        "criterionId": "9.2-res",
+        "tip": "Usa conectores temporales variados («Al principio», «De repente», «Después», «Entonces») y cierra con una pregunta de intriga sin contar el final.",
+        "options": [
+          {
+            "id": "s38-2-a",
+            "label": "Escribir un resumen desordenado que además destripa el final secreto.",
+            "previewText": "Al final lo resuelven todo y hacen una fiesta. Antes pasó algo al principio.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): resumen desordenado que destripa el final y quita las ganas de leer."
+          },
+          {
+            "id": "s38-2-b",
+            "label": "Resumir con saltos bruscos y sin conectores temporales.",
+            "previewText": "Empieza normal. Encuentra una pista. Busca solución. Acaba bien.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): resumen con saltos y sin conectores que unan las escenas."
+          },
+          {
+            "id": "s38-2-c",
+            "label": "Redactar un resumen claro y ágil enlazado con conectores temporales variados que despierta mucha curiosidad sin destripar el final.",
+            "previewText": "Al principio todo parece tranquilo en nuestro escenario. De repente, aparece una pista inesperada que cambia los planes del protagonista. Después, junto a un amigo especial, sigue el rastro de la aventura superando obstáculos. ¿Conseguirá resolver el secreto antes de que sea tarde?",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): resumen claro, ágil y perfectamente enlazado que despierta un gran interés sin destripar el final."
+          },
+          {
+            "id": "s38-2-d",
+            "label": "Enlazar inicio, nudo y cierre con conectores temporales claros.",
+            "previewText": "Al principio conocemos al protagonista. Después surge el problema principal y más tarde busca ayuda para resolverlo.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): resumen bien ordenado con conectores; cerrar con una pregunta de intriga te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim38-3",
+        "order": 3,
+        "title": "3 · Opinión razonada (con motivo que anime a leer)",
+        "instruction": "Completa la parte más importante para convencer a tu clase (Ficha 2): da tu opinión personal explicando con motivos por qué recomiendas el libro.",
+        "rubricDimensionId": "rub-opi",
+        "criterionId": "7.2-opi",
+        "tip": "Evita la «Ficha sin opinión»: añade siempre «porque...» y cuenta qué hace especial esta lectura.",
+        "options": [
+          {
+            "id": "s38-3-a",
+            "label": "Dejar la ficha sin opinión o poner solo «me gustó porque sí».",
+            "previewText": "Me gustó porque sí.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no da ningún motivo real que ayude a otro compañero a elegir el libro."
+          },
+          {
+            "id": "s38-3-b",
+            "label": "Dar una opinión corta con un motivo todavía poco claro.",
+            "previewText": "Me gustó porque está bien y tiene dibujos.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): apunta un motivo, pero todavía es poco concreto para convencer."
+          },
+          {
+            "id": "s38-3-c",
+            "label": "Escribir una opinión personal, cálida y convincente con motivos concretos que animan a reservar el libro en el rincón de lectura.",
+            "previewText": "Recomiendo muchísimo este libro a los lectores de 3.º porque mezcla misterio, humor y amistad en capítulos ágiles que te hacen sentir parte de la aventura. Si te gusta investigar pistas y sorprenderte con cada página, ¡este libro te va a atrapar!",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): opinión personal, sincera y súper convincente que contagia las ganas de leer."
+          },
+          {
+            "id": "s38-3-d",
+            "label": "Expresar una opinión clara acompañada de al menos un motivo comprensible.",
+            "previewText": "Recomiendo este libro porque es entretenido y sus personajes trabajan en equipo para resolver el misterio.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): opinión con motivo claro; añadir un detalle personal sobre qué sentiste al leerlo te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim38-4",
+        "order": 4,
+        "title": "4 · Revisión: Bisturí de Puntuación y Mesa de Editores (Sinónimos)",
+        "instruction": "Pasa tu ficha por «Check-revisión» (Sesión 7) y por la «Mesa de Editores» (Sesión 8) para pulir ortografía, concordancia y sinónimos antes de colgarla en el Mural.",
+        "rubricDimensionId": "rub-rev",
+        "criterionId": "9.2-rev",
+        "tip": "Comprueba mayúsculas en nombres propios y tras punto, concordancia y cambia las palabras repetidas por sinónimos.",
+        "options": [
+          {
+            "id": "s38-4-a",
+            "label": "Entregar el primer borrador sin revisar, con faltas de mayúsculas, repeticiones y final destripado.",
+            "previewText": "[Sin revisar]: faltan mayúsculas y puntos, se repite tres veces «grande» y no pasó por la Mesa de Editores.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): falta revisión de ortografía y léxico; la lista «Check-revisión» te ayudará paso a paso.",
+            "imageSvgId": "bookclub-nospoiler",
+            "attribution": "Alerta del Club de Críticos: revisa mayúsculas, puntos, sinónimos y protege el final"
+          },
+          {
+            "id": "s38-4-b",
+            "label": "Corregir solo un par de mayúsculas, pero dejar todavía palabras repetidas.",
+            "previewText": "[Revisión parcial]: Se corrigieron algunas mayúsculas, pero aún quedan repeticiones que se pueden mejorar con sinónimos.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): revisión parcial; sugerir sinónimos en la Mesa de Editores pulirá mucho tu ficha.",
+            "imageSvgId": "bookclub-detective",
+            "attribution": "Borrador en revisión · Falta sustituir algunas palabras repetidas por sinónimos"
+          },
+          {
+            "id": "s38-4-c",
+            "label": "Aplicar entera la lista «Check-revisión» (mayúsculas, puntos y concordancia) e incorporar los sinónimos concretos sugeridos en la Mesa de Editores.",
+            "previewText": "[Sello de la Mesa de Editores · Versión Final Pulida]: Mayúsculas, puntos y concordancia revisados al detalle, repeticiones sustituidas por sinónimos variados («enorme», «veloz», «entretenido») y ficha lista para el Mural de los Sabios.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): texto pulido, variado y correcto tras una autorrevisión y coevaluación cuidadas.",
+            "imageSvgId": "bookclub-dragon",
+            "attribution": "Mural de los Sabios · 3.º de Primaria · Ficha revisada y lista para reservar (CC BY 4.0)"
+          },
+          {
+            "id": "s38-4-d",
+            "label": "Revisar mayúsculas, puntos y concordancia y cambiar una repetición por un sinónimo.",
+            "previewText": "[Ficha revisada]: Ortografía corregida y sinónimos aplicados para evitar repeticiones principales.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): revisas ortografía y usas sinónimos; una segunda lectura en voz alta te lleva al nivel 4.",
+            "imageSvgId": "bookclub-turtle",
+            "attribution": "Ficha Literaria revisada · Lista para el rincón de lectura (CC BY 4.0)"
+          }
+        ]
+      },
+      {
+        "id": "sim38-5",
+        "order": 5,
+        "title": "5 · Presentación en la Gala Literaria y Mural de los Sabios",
+        "instruction": "Prepara cómo presentarás tu ficha en la Gala Literaria (Sesión 9) para conseguir «tarjetas de reserva» y cómo colaborarás con tu grupo.",
+        "rubricDimensionId": "rub-gal",
+        "criterionId": "3.2-gal",
+        "tip": "Recuerda: enseña la portada, habla con ilusión sin leer la ficha pegada a la cara y escucha con respeto las recomendaciones de tus compañeros.",
+        "options": [
+          {
+            "id": "s38-5-a",
+            "label": "Leer la ficha entera sin levantar la vista ni mostrar ningún interés.",
+            "previewText": "[Lectura sin interés]: Leo rápido mirando al suelo sin enseñar la portada ni escuchar después a los demás.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): leer sin interés ni mirar al público no contagia las ganas de leer."
+          },
+          {
+            "id": "s38-5-b",
+            "label": "Presentar el libro en voz bajita y con poco entusiasmo.",
+            "previewText": "[Poca claridad]: Enseño el libro un segundo, pero hablo muy bajito y deprisa.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): das un primer paso, pero necesitas hablar más claro y mostrar ilusión."
+          },
+          {
+            "id": "s38-5-c",
+            "label": "Presentar con entusiasmo contagioso enseñando la portada, mirar a la clase, escuchar con empatía a los demás y colgar mi ficha en El Mural de los Sabios.",
+            "previewText": "[Gala Literaria · Entusiasmo contagioso]: «¡Hola, club de críticos! Hoy os traigo un libro lleno de intriga y amistad. Mirad esta portada: si os gustan las aventuras con pistas, os animo a reservarlo en nuestra tarjeta y leer mi ficha en El Mural de los Sabios.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): presentas con entusiasmo contagioso, respetas los gustos ajenos y cooperas de maravilla con toda la clase."
+          },
+          {
+            "id": "s38-5-d",
+            "label": "Presentar la recomendación con claridad y escuchar con respeto a los compañeros.",
+            "previewText": "[Presentación clara]: Explico de qué trata el libro con voz clara, doy mi motivo y escucho atentamente al resto del grupo.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): presentas con claridad y escuchas bien; poner todavía más emoción al mostrar el libro te lleva al nivel 4."
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · El Mural de los Sabios y Ticket Literario",
+      "dianaPrompt": "Valora tu progreso en la Diana AtL como crítico literario de 3.º (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        {
+          "id": "elementos-prediccion",
+          "label": "Identificar elementos y hacer predicciones con pistas"
+        },
+        {
+          "id": "resumen-conectores",
+          "label": "Resumir con conectores temporales sin destripar el final"
+        },
+        {
+          "id": "opinion-revision",
+          "label": "Dar opinión razonada y revisar ortografía y sinónimos"
+        },
+        {
+          "id": "gala-escucha",
+          "label": "Presentar con entusiasmo y escuchar con respeto"
+        }
+      ],
+      "exitTicketPrompt": "Ticket Literario (Sesión 10): ¿qué has descubierto al recomendar un libro y escuchar a tus compañeros antes de contar tu propia historia en la SA9?",
+      "exitTicketChoices": [
+        "Que resumir con conectores temporales sin destripar el final y dar un buen motivo anima de verdad a otros compañeros a leer.",
+        "Que revisar con «Check-revisión» y cambiar repeticiones por sinónimos en la Mesa de Editores deja mi ficha mucho más bonita y clara.",
+        "Que en la Gala Literaria y el Mural de los Sabios he descubierto nuevos libros que ya tengo ganas de reservar y leer.",
+        "Que compartir mis gustos lectores con respeto me ha dado confianza para escribir mi propia biografía escolar en la próxima SA9."
+      ]
+    }
+  }
+}

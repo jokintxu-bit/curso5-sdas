@@ -214,7 +214,11 @@ export type IllustrationSvgId =
   | 'rhythm-rain'
   | 'rhythm-playground'
   | 'rhythm-star'
-  | 'rhythm-forced-alert';
+  | 'rhythm-forced-alert'
+  | 'bookclub-dragon'
+  | 'bookclub-detective'
+  | 'bookclub-turtle'
+  | 'bookclub-nospoiler';
 
 export interface SimulatorDecisionOption {
   id: string;
