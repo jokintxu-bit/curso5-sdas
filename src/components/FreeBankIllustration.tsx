@@ -40,6 +40,170 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'tale-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          SIN DESENLACE · SIN REVISAR
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de la Biblioteca de Fantasía
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: un cuento necesita inicio, nudo y desenlace, concordancia, punto y mayúscula y una edición limpia e ilustrada.
+        </p>
+      </div>
+    );
+  }
+
+  const isTaleTopic =
+    topicId === 'llave-oxidada' ||
+    topicId === 'pluma-dorada' ||
+    topicId === 'mapa-quemado' ||
+    imageId === 'tale-key' ||
+    imageId === 'tale-feather' ||
+    imageId === 'tale-map';
+
+  if (isTaleTopic) {
+    const taleTheme =
+      topicId === 'pluma-dorada'
+        ? 'feather'
+        : topicId === 'mapa-quemado'
+        ? 'map'
+        : topicId === 'llave-oxidada'
+        ? 'key'
+        : imageId === 'tale-feather'
+        ? 'feather'
+        : imageId === 'tale-map'
+        ? 'map'
+        : 'key';
+
+    if (taleTheme === 'feather') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-sky-200 bg-gradient-to-b from-sky-50 via-amber-50 to-parchment-100"
+          role="img"
+          aria-label="Cuento de fantasía encuadernado inspirado en la pluma dorada para la Biblioteca de Fantasía"
+        >
+          {/* Portada del cuento encuadernado */}
+          <rect x="28" y="42" width="152" height="114" rx="8" fill="#FFFFFF" stroke="#0284C7" strokeWidth="2" />
+          <rect x="28" y="42" width="18" height="114" rx="4" fill="#0369A1" />
+          <path d="M90 112 Q110 68 142 60 Q128 92 94 114 Z" fill="#FDE047" stroke="#D97706" strokeWidth="2" />
+          <line x1="82" y1="120" x2="136" y2="66" stroke="#B45309" strokeWidth="2" strokeLinecap="round" />
+          <text x="112" y="138" fontSize="8" fontWeight="700" textAnchor="middle" fill="#075985">
+            LA PLUMA DORADA
+          </text>
+          {/* Ficha de préstamo Biblioteca de Fantasía */}
+          <rect x="200" y="42" width="174" height="114" rx="10" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+          <rect x="214" y="54" width="146" height="16" rx="4" fill="#E0F2FE" />
+          <text x="287" y="65" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0369A1">
+            INICIO · NUDO · DESENLACE ✓
+          </text>
+          <rect x="214" y="78" width="146" height="16" rx="4" fill="#FEF3C7" />
+          <text x="287" y="89" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            ILUSTRACIÓN COHERENTE ✓
+          </text>
+          <text x="287" y="114" fontSize="8" fontWeight="700" textAnchor="middle" fill="#0F172A">
+            REVISADO · MIS IMPRESCINDIBLES
+          </text>
+          <rect x="220" y="124" width="134" height="20" rx="8" fill="#DCFCE7" />
+          <text x="287" y="137" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#166534">
+            BIBLIOTECA DE FANTASÍA
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#075985">
+            SA1 · Aventuras de papel: Libro ilustrado y encuadernado
+          </text>
+        </svg>
+      );
+    }
+
+    if (taleTheme === 'map') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-amber-200 bg-gradient-to-b from-amber-50 via-parchment-100 to-rose-50"
+          role="img"
+          aria-label="Cuento de fantasía encuadernado inspirado en el mapa quemado para la Biblioteca de Fantasía"
+        >
+          {/* Portada del cuento */}
+          <rect x="28" y="42" width="152" height="114" rx="8" fill="#FFFBEB" stroke="#B45309" strokeWidth="2" />
+          <rect x="28" y="42" width="18" height="114" rx="4" fill="#92400E" />
+          <path d="M68 106 Q92 78 118 94 T152 68" fill="none" stroke="#DC2626" strokeWidth="2.5" strokeDasharray="4 3" />
+          <circle cx="68" cy="106" r="4" fill="#059669" />
+          <text x="152" y="72" fontSize="13" fontWeight="900" textAnchor="middle" fill="#DC2626">
+            ×
+          </text>
+          <text x="112" y="138" fontSize="8" fontWeight="700" textAnchor="middle" fill="#92400E">
+            EL MAPA QUEMADO
+          </text>
+          {/* Tarjeta de edición */}
+          <rect x="200" y="42" width="174" height="114" rx="10" fill="#FFFFFF" stroke="#059669" strokeWidth="2" />
+          <rect x="214" y="54" width="146" height="16" rx="4" fill="#FEF3C7" />
+          <text x="287" y="65" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            INICIO · NUDO · DESENLACE ✓
+          </text>
+          <rect x="214" y="78" width="146" height="16" rx="4" fill="#DCFCE7" />
+          <text x="287" y="89" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#166534">
+            CALIGRAFÍA Y PORTADA ✓
+          </text>
+          <text x="287" y="114" fontSize="8" fontWeight="700" textAnchor="middle" fill="#0F172A">
+            CÍRCULO DE CUENTACUENTOS
+          </text>
+          <rect x="220" y="124" width="134" height="20" rx="8" fill="#FEF3C7" />
+          <text x="287" y="137" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            BIBLIOTECA DE FANTASÍA
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#92400E">
+            SA1 · Aventuras de papel: Cuento encuadernado de aventura
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-indigo-200 bg-gradient-to-b from-indigo-50 via-parchment-100 to-amber-50"
+        role="img"
+        aria-label="Cuento de fantasía encuadernado inspirado en la llave oxidada para la Biblioteca de Fantasía"
+      >
+        {/* Portada del cuento encuadernado */}
+        <rect x="28" y="42" width="152" height="114" rx="8" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="2" />
+        <rect x="28" y="42" width="18" height="114" rx="4" fill="#4338CA" />
+        {/* Llave mágica */}
+        <circle cx="88" cy="88" r="14" fill="#FEF3C7" stroke="#B45309" strokeWidth="2.5" />
+        <circle cx="88" cy="88" r="5" fill="#FFFFFF" stroke="#B45309" strokeWidth="1.5" />
+        <line x1="102" y1="88" x2="152" y2="88" stroke="#B45309" strokeWidth="3.5" strokeLinecap="round" />
+        <line x1="136" y1="88" x2="136" y2="100" stroke="#B45309" strokeWidth="3" strokeLinecap="round" />
+        <line x1="147" y1="88" x2="147" y2="98" stroke="#B45309" strokeWidth="3" strokeLinecap="round" />
+        <text x="112" y="138" fontSize="8" fontWeight="700" textAnchor="middle" fill="#3730A3">
+          LA LLAVE OXIDADA
+        </text>
+        {/* Ficha catálogo Biblioteca de Fantasía */}
+        <rect x="200" y="42" width="174" height="114" rx="10" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+        <rect x="214" y="54" width="146" height="16" rx="4" fill="#E0E7FF" />
+        <text x="287" y="65" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#3730A3">
+          SUJETO · CONCORDANCIA · PUNTO ✓
+        </text>
+        <rect x="214" y="78" width="146" height="16" rx="4" fill="#FEF3C7" />
+        <text x="287" y="89" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+          PORTADA E ILUSTRACIÓN ✓
+        </text>
+        <text x="287" y="114" fontSize="8" fontWeight="700" textAnchor="middle" fill="#1E1B4B">
+          LISTO PARA PRÉSTAMO EN AULA
+        </text>
+        <rect x="220" y="124" width="134" height="20" rx="8" fill="#E0E7FF" />
+        <text x="287" y="137" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#3730A3">
+          BIBLIOTECA DE FANTASÍA
+        </text>
+        <text x="16" y="24" fontSize="11" fontWeight="700" fill="#3730A3">
+          SA1 · Aventuras de papel: La Caja de los Mundos
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'radio-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

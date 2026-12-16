@@ -226,7 +226,11 @@ export type IllustrationSvgId =
   | 'radio-garden'
   | 'radio-library'
   | 'radio-sports'
-  | 'radio-alert';
+  | 'radio-alert'
+  | 'tale-key'
+  | 'tale-feather'
+  | 'tale-map'
+  | 'tale-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

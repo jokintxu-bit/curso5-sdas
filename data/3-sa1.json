@@ -1,0 +1,2831 @@
+{
+  "id": "3-sa1",
+  "code": "SA1",
+  "title": "Aventuras de papel",
+  "subtitle": "Abre La Caja de los Mundos, descubre las piezas del cuento (inicio, nudo y desenlace), domina el sujeto y predicado, la concordancia y el punto, y crea tu propio cuento ilustrado para la Biblioteca de Fantasía.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "3.º de Primaria · Segundo Ciclo",
+  "trimester": "1.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · Escribir para que me entiendan",
+  "mission": {
+    "badge": "Misión SA1 · Biblioteca de Fantasía",
+    "headline": "¡Abre La Caja de los Mundos y escribe tu propio cuento de fantasía!",
+    "contextStory": "Hoy ha aparecido en clase «La Caja de los Mundos» llena de objetos misteriosos: una llave oxidada, una pluma dorada y un mapa quemado. Cada objeto es la semilla de una historia increíble. Para que nuestros compañeros disfruten leyéndola en la Biblioteca de Fantasía del aula, aprenderemos las piezas del cuento, el sujeto y el predicado, la concordancia de sustantivo y adjetivo, las señales de tráfico de la puntuación y el bisturí de palabras.",
+    "challengeQuestion": "¿Cómo escribo un cuento de fantasía que otros puedan leer y entender de verdad?",
+    "finalProductTitle": "Cuento de fantasía ilustrado y encuadernado (Biblioteca de Fantasía)",
+    "finalProductDescription": "Un cuento de fantasía original, planificado con organizador gráfico, redactado con inicio, nudo y desenlace, revisado entre iguales con «Mis Imprescindibles», pasado a limpio con caligrafía cuidada, ilustrado y encuadernado para el catálogo de préstamo del aula.",
+    "emotionalPause": "Verse capaz de crear una historia entera y compartirla es un superpoder. El «bisturí de palabras» entre parejas no es un juicio sino ayuda mutua: cada autor mejora su cuento con una pista concreta. Y en el Círculo de cuentacuentos, si hay nervios, se puede leer un fragmento o en pareja: aquí se valora la dicción y el respeto, no la valentía.",
+    "campBaseNote": "Supera las 6 estaciones de La Caja de los Mundos para desbloquear el Taller de Edición de la Biblioteca de Fantasía. Si dudas en algún reto, tu tutor socrático te guiará paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Estructura del cuento (inicio, nudo, desenlace)",
+      "definition": "Las tres partes ordenadas de un relato: el inicio presenta personajes y escenario, el nudo plantea el problema o aventura y el desenlace lo resuelve cerrando la historia.",
+      "example": "Inicio: Lucía halló una llave en el bosque · Nudo: la puerta desapareció · Desenlace: descifró el acertijo y volvió a casa.",
+      "supportNote": "EN: Story structure (beginning, middle, ending) · VA: Estructura del conte · AR: بنية القصة (بداية، عقدة، نهاية)"
+    },
+    {
+      "term": "Sujeto y predicado",
+      "definition": "Las dos partes de una oración simple: el sujeto indica quién realiza la acción y el predicado cuenta qué hace.",
+      "example": "[El dragón azul] (sujeto: quién) + [guardaba la llave oxidada] (predicado: qué hace).",
+      "supportNote": "EN: Subject & predicate · VA: Subjecte i predicat · AR: الفاعل والخبر / الجملة البسيطة"
+    },
+    {
+      "term": "Concordancia (sustantivo + adjetivo)",
+      "definition": "Acuerdo exacto en género (masculino/femenino) y número (singular/plural) entre el nombre y el adjetivo que lo describe.",
+      "example": "«El gigante aterrador» (masc. sing.) · «Las hadas veloces» (fem. plur.), nunca «las hadas veloz».",
+      "supportNote": "EN: Noun-adjective agreement · VA: Concordança (nom i adjectiu) · AR: التطابق بين الاسم والصفة"
+    },
+    {
+      "term": "Señales de tráfico (punto y mayúscula)",
+      "definition": "Signos que ordenan las ideas del cuento: el punto indica dónde para la voz para cerrar una idea, y después siempre comienza una mayúscula.",
+      "example": "«La pluma brilló en la noche. Entonces el mapa mostró una isla secreta.»",
+      "supportNote": "EN: Period & capital letter · VA: Punt i majúscula · AR: النقطة والحرف الكبير"
+    },
+    {
+      "term": "Bisturí de palabras («Mis Imprescindibles»)",
+      "definition": "Revisión entre iguales con lista de cotejo para detectar y arreglar fallos de concordancia, mayúsculas y puntos devolviendo una mejora concreta.",
+      "example": "«Tu historia atrapa mucho; como mejora, añade punto y mayúscula al empezar el nudo.»",
+      "supportNote": "EN: Peer editing checklist · VA: Revisió entre iguals · AR: المراجعة المتبادلة للنص"
+    },
+    {
+      "term": "Biblioteca de Fantasía y Círculo de cuentacuentos",
+      "definition": "Espacio real del aula donde se exponen y prestan los cuentos encuadernados y se comparten en voz alta cuidando la dicción y los turnos.",
+      "example": "Pasar a limpio, dibujar una portada coherente con la historia y leer con claridad en círculo.",
+      "supportNote": "EN: Classroom fantasy library · VA: Biblioteca de Fantasia · AR: مكتبة الخيال وحلقة القراءة"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE4",
+      "title": "Comprensión lectora y reconocimiento de la estructura del cuento",
+      "officialText": "Comprender e interpretar textos escritos y multimodales, reconociendo el sentido global, las ideas principales y la información explícita, realizando reflexiones elementales sobre aspectos formales y de contenido, para adquirir y construir conocimiento y para responder a necesidades e intereses comunicativos diversos."
+    },
+    {
+      "id": "CE5",
+      "title": "Producción escrita planificada, ilustrada y compartida",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión gramatical, puntuación y revisión del texto propio",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.1-est",
+      "competencyId": "CE4",
+      "oaId": "OA1",
+      "oaTitle": "Identificar el tema, los personajes, el escenario y las tres partes de un cuento (inicio, nudo, desenlace)",
+      "saberBasico": "C · Educación literaria: elementos del cuento (personajes, escenario) y estructura inicio-nudo-desenlace",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "CCEC2"
+      ],
+      "classroomRisk": "Confundir resumen con estructura o caer en el error frecuente «Cuento sin desenlace» (cortar la historia sin resolver el problema).",
+      "teacherInterventionTip": "Centrar el análisis en «dónde empieza el problema y dónde se resuelve». Si en A5 sigue apareciendo «Cuento sin desenlace», parar y planificar las tres partes en el esquema antes de seguir escribiendo."
+    },
+    {
+      "id": "9.1-sp",
+      "competencyId": "CE9",
+      "oaId": "OA2",
+      "oaTitle": "Reconocer el sujeto y el predicado en oraciones simples",
+      "saberBasico": "D · Reflexión sobre la lengua: el sujeto (quién) y el predicado (qué hace) en oraciones simples",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Memorizar definiciones abstractas sin saber localizar quién hace la acción en una frase real.",
+      "teacherInterventionTip": "Trabajar siempre manipulativamente con tarjetas de frases movibles preguntando «¿quién realiza la acción?» (sujeto) y «¿qué hace?» (predicado)."
+    },
+    {
+      "id": "9.1-con",
+      "competencyId": "CE9",
+      "oaId": "OA3",
+      "oaTitle": "Usar sustantivos y adjetivos que concuerdan para describir personajes y mundos",
+      "saberBasico": "D · Concordancia de sustantivo y adjetivo (género y número) para describir con precisión",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "CCEC3"
+      ],
+      "classroomRisk": "Escribir adjetivos que no concuerdan con el sustantivo (por ejemplo, «las hadas veloz»).",
+      "teacherInterventionTip": "Marcar el género y el número antes de escribir y mantener visible el diccionario de imágenes de adjetivos (Ficha 4)."
+    },
+    {
+      "id": "9.1-pun",
+      "competencyId": "CE9",
+      "oaId": "OA4",
+      "oaTitle": "Aplicar el punto y la mayúscula para separar y ordenar las ideas",
+      "saberBasico": "D · La puntuación (punto y mayúscula) como organizadora del sentido al leer en voz alta",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Poner puntos de manera mecánica al final de cada renglón o no poner ninguno.",
+      "teacherInterventionTip": "Leer siempre en voz alta el texto: el punto va donde la voz para porque termina una idea, y justo después entra la mayúscula."
+    },
+    {
+      "id": "5.1-cue",
+      "competencyId": "CE5",
+      "oaId": "OA5",
+      "oaTitle": "Planificar y redactar un cuento de fantasía con inicio, nudo y desenlace, ilustrarlo y encuadernarlo",
+      "saberBasico": "B · Producción escrita: planificación con organizador gráfico, redacción, caligrafía e ilustración coherente",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD3",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Empezar a escribir sin planificar el esquema previo o dejar que la ilustración robe tiempo al texto.",
+      "teacherInterventionTip": "El organizador gráfico (Ficha 6) es requisito previo casilla a casilla (clave para TDAH), ofreciendo voz a texto si procede; en S8 el texto ya está cerrado para pasar a limpio e ilustrar."
+    },
+    {
+      "id": "9.2-rev",
+      "competencyId": "CE9",
+      "oaId": "OA6",
+      "oaTitle": "Revisar su cuento y el de un compañero con «Mis Imprescindibles» y leerlo en voz alta con buena dicción",
+      "saberBasico": "D · Revisión propia y entre pares («bisturí de palabras»); lectura en voz alta y autoevaluación",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "CPSAA5",
+        "CC3"
+      ],
+      "classroomRisk": "Dar correcciones vagas («está bien»), bloquearse por nervios al leer o rellenar la diana a la ligera sin evidencias.",
+      "teacherInterventionTip": "Usar la lista «Mis Imprescindibles» para señalar dónde falla y proponer un arreglo concreto; en S9 permitir leer un fragmento o en pareja si hay nervios; en S10 pedir una evidencia por casilla."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-est",
+      "criterionId": "4.1-est",
+      "dimension": "Elementos y estructura del cuento",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "No se distinguen las partes ni los elementos del cuento."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Aparecen algunos elementos, pero la estructura es confusa."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "El cuento tiene personajes, escenario e inicio-nudo-desenlace reconocibles."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Estructura clara y bien encadenada, con un nudo y un desenlace que cierran la historia."
+        }
+      ]
+    },
+    {
+      "id": "rub-sp",
+      "criterionId": "9.1-con",
+      "dimension": "Sujeto, predicado y concordancia",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Frases con errores frecuentes de concordancia."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Concordancia irregular; alguna frase se entiende mal."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Construye oraciones simples con concordancia correcta."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Frases variadas y bien construidas, con sustantivos y adjetivos que concuerdan siempre."
+        }
+      ]
+    },
+    {
+      "id": "rub-pun",
+      "criterionId": "9.1-pun",
+      "dimension": "Puntuación (punto y mayúscula)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Apenas usa puntos ni mayúsculas."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Uso irregular que dificulta la lectura."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Separa las ideas con punto y mayúscula con pocos fallos."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Puntúa con seguridad; el texto se lee con fluidez y buen ritmo."
+        }
+      ]
+    },
+    {
+      "id": "rub-rev",
+      "criterionId": "9.2-rev",
+      "dimension": "Proceso de escritura y revisión",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "No planifica ni incorpora las mejoras."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Planifica de forma incompleta o corrige poco."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Planifica con el esquema y aplica la mejora acordada en la revisión."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Planifica, revisa a fondo y añade mejoras propias fruto de su autorrevisión."
+        }
+      ]
+    },
+    {
+      "id": "rub-pre",
+      "criterionId": "5.1-cue",
+      "dimension": "Presentación y lectura en voz alta",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Presentación descuidada; lee sin claridad."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Presentación mejorable o lectura poco clara."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Cuento limpio e ilustrado; lee con dicción adecuada."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Presentación cuidada y atractiva; lee con expresividad que capta a quien escucha."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-caja-heroes",
+      "order": 1,
+      "title": "La Caja de los Mundos y Cazadores de héroes",
+      "subtitle": "Descubre las semillas de la fantasía y caza personajes, escenario e inicio-nudo-desenlace",
+      "phase": "Activación y Exploración (5E: Enganchar / Explorar)",
+      "sessionsRef": "Sesiones 1–2 · Actividades A1 y A2",
+      "icon": "BookOpen",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "4.1-est"
+      ],
+      "oaIds": [
+        "OA1"
+      ],
+      "saberBasicoSummary": "Elementos del cuento (personajes, escenario) y estructura narrativa (inicio, nudo y desenlace).",
+      "introStory": "Al abrir «La Caja de los Mundos» aparecen una llave oxidada, una pluma dorada y un mapa quemado. Luego, convertidos en Cazadores de héroes, abrimos cuentos de la biblioteca de aula para descubrir de qué piezas están hechos.",
+      "helperPoster": {
+        "title": "Cartel de Aula · Las Partes del Cuento",
+        "subtitle": "No confundas un resumen con la estructura: localiza dónde empieza y se resuelve el problema",
+        "items": [
+          {
+            "label": "PERSONAJES Y ESCENARIO",
+            "detail": "Quién vive la historia y dónde y cuándo ocurre."
+          },
+          {
+            "label": "INICIO",
+            "detail": "Presenta al protagonista, el lugar y el momento en que todo empieza."
+          },
+          {
+            "label": "NUDO",
+            "detail": "Surge el problema, reto o aventura que cambia la calma inicial."
+          },
+          {
+            "label": "DESENLACE",
+            "detail": "Se resuelve el problema y se cierra la historia con sentido."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c31-1-1",
+          "conceptTag": "semilla-fantasia",
+          "conceptLabel": "Qué hace fantástico a un cuento",
+          "type": "case-analysis",
+          "typeLabel": "La Caja de los Mundos",
+          "criterionId": "4.1-est",
+          "oaId": "OA1",
+          "saberBasico": "C · Educación literaria: imaginación y semillas de un cuento de fantasía",
+          "prompt": "Sacamos una llave oxidada de «La Caja de los Mundos» (Sesión 1 · Ficha 1). ¿Qué idea convierte mejor ese objeto en la semilla de un cuento de fantasía?",
+          "contextCard": {
+            "badge": "Sesión 1 · Ficha 1 (La Caja de los Mundos)",
+            "title": "Objetos mágicos del aula",
+            "body": "Una llave oxidada, una pluma dorada y un mapa quemado esperan una historia que otros compañeros puedan leer y entender en la Biblioteca de Fantasía.",
+            "highlight": "Pregunta guía: ¿qué historia mágica esconde este objeto y cómo la contaré para que otros la entiendan?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Imaginar que la llave abre una puerta invisible en un árbol antiguo hacia un reino donde los libros vuelan, con un protagonista y un reto por resolver.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Escribir solo «la llave es de metal y mide cinco centímetros» sin ningún personaje ni aventura.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso describe un objeto real, pero todavía no imagina un mundo fantástico ni una historia."
+            },
+            {
+              "id": "c",
+              "text": "Lanzar diez objetos al aire a la vez y no elegir ninguna idea concreta en la Ficha 1.",
+              "isCorrect": false,
+              "wrongHintBrief": "Conviene enfocar la imaginación en una semilla concreta para poder construir la historia."
+            }
+          ],
+          "positiveFeedback": "¡Gran chispa creativa! Un objeto cotidiano se vuelve fantástico cuando abre un mundo imaginario con protagonista y misterio.",
+          "missionConnection": "Esta semilla será el punto de partida de tu cuento para la Biblioteca de Fantasía.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-1-1-1",
+              "stepTitle": "Paso 1 · Realidad vs. Fantasía",
+              "question": "¿Qué diferencia un cuento de fantasía de una lista de medidas de una llave real?",
+              "clue": "Piensa en los cuentos que más te hacen soñar.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "La fantasía inventa elementos mágicos o maravillosos y una aventura con personajes.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La fantasía transforma lo cotidiano en una puerta hacia mundos imaginarios."
+                },
+                {
+                  "id": "s1b",
+                  "text": "En un cuento de fantasía no puede haber personajes ni aventuras.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: todo cuento necesita personajes que vivan una aventura."
+                }
+              ]
+            },
+            {
+              "id": "s31-1-1-2",
+              "stepTitle": "Paso 2 · Elegir la semilla",
+              "question": "Para que la Ficha 1 te ayude de verdad a empezar, ¿qué necesitas anotar?",
+              "clue": "Combina el objeto con un mundo mágico y un reto.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Una idea clara de mundo fantástico, protagonista y misterio ligado al objeto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Ahora selecciona la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Dejar la ficha en blanco.",
+                  "isRightDirection": false,
+                  "feedback": "Anotar tus primeras ideas en la Ficha 1 da vida a tu futura historia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-1-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Semilla mágica",
+            "prompt": "¿Para quién vamos a escribir nuestro cuento de fantasía en esta misión SA1?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Para lectores reales: nuestros compañeros, que lo sacarán de la Biblioteca de Fantasía del aula.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Para esconderlo en un cajón donde nadie lo lea jamás.",
+                "isCorrect": false,
+                "wrongHintBrief": "Nuestros cuentos encuadernados entran en el catálogo de préstamo del aula."
+              },
+              {
+                "id": "rc",
+                "text": "Para que solo tenga dibujos sin ninguna palabra.",
+                "isCorrect": false,
+                "wrongHintBrief": "Las ilustraciones acompañan a un texto claro y bien escrito."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Saber que habrá lectores reales nos motiva a escribir claro y con cariño.",
+            "socraticMiniHint": "Recuerda el producto final de SA1: Biblioteca de Fantasía del aula."
+          }
+        },
+        {
+          "id": "c31-1-2",
+          "conceptTag": "inicio-nudo-desenlace",
+          "conceptLabel": "Distinguir inicio, nudo y desenlace",
+          "type": "source-reading",
+          "typeLabel": "Cazadores de héroes",
+          "criterionId": "4.1-est",
+          "oaId": "OA1",
+          "saberBasico": "C · Estructura del cuento: dónde empieza el problema y dónde se resuelve",
+          "prompt": "En trío analizamos este cuento breve para la Ficha 2. ¿Qué opción identifica bien sus tres partes sin mezclarlas?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 2 (Cazadores de héroes)",
+            "title": "El mapa de las nubes",
+            "body": "(1) En un valle rodeado de niebla vivía Nora, una aprendiz de cartógrafa muy curiosa. (2) Una mañana, el viento robó el mapa quemado del torreón y el pueblo perdió el camino hacia la fuente. (3) Nora siguió el rastro de chispas hasta una cueva, recuperó el mapa y guio a todos de vuelta sanos y salvos.",
+            "highlight": "Riesgo de aula: confundir resumen con estructura. Busca dónde empieza el problema (nudo) y dónde se resuelve (desenlace)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Inicio: (1) presenta a Nora y el valle · Nudo: (2) el viento roba el mapa y surge el problema · Desenlace: (3) Nora recupera el mapa y resuelve el conflicto.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Inicio: (2) el viento roba el mapa · Nudo: (1) Nora vivía en un valle · Desenlace: falta.",
+              "isCorrect": false,
+              "wrongHintBrief": "Están cambiados de orden: primero conocemos al personaje y escenario (inicio), luego surge el problema (nudo) y al final se resuelve (desenlace)."
+            },
+            {
+              "id": "c",
+              "text": "Todo el cuento es solo inicio porque es corto.",
+              "isCorrect": false,
+              "wrongHintBrief": "Aunque sea breve, tiene las tres partes completas: presentación, problema y solución."
+            }
+          ],
+          "positiveFeedback": "¡Caza perfecta! Has distinguido exactamente dónde se presenta el mundo, dónde estalla el problema y cómo se resuelve.",
+          "missionConnection": "Cuando planifiques tu cuento en la Ficha 6, usarás exactamente estos tres bloques.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-1-2-1",
+              "stepTitle": "Paso 1 · Encontrar el problema",
+              "question": "¿En qué parte del texto (1, 2 o 3) aparece el problema que rompe la tranquilidad?",
+              "clue": "Busca el momento en que alguien pierde algo importante.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "En (2), cuando el viento roba el mapa quemado y el pueblo pierde el camino.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ese problema es el NUDO del cuento."
+                },
+                {
+                  "id": "s1b",
+                  "text": "En (1), cuando nos dicen cómo se llama Nora.",
+                  "isRightDirection": false,
+                  "feedback": "En (1) todavía no hay ningún problema: solo nos presentan a la protagonista y el escenario (INICIO)."
+                }
+              ]
+            },
+            {
+              "id": "s31-1-2-2",
+              "stepTitle": "Paso 2 · Encontrar la solución",
+              "question": "Y en la parte (3), Nora recupera el mapa y guía a todos de vuelta. ¿Qué parte del cuento es?",
+              "clue": "Es el cierre donde el problema queda resuelto.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "El DESENLACE, porque resuelve el problema y cierra la historia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Ya tienes las tres piezas ordenadas: (1) Inicio, (2) Nudo, (3) Desenlace."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Otro inicio distinto.",
+                  "isRightDirection": false,
+                  "feedback": "Cuando se resuelve el conflicto del nudo estamos en el desenlace."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-1-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Partes del cuento",
+            "prompt": "En un cuento, «un dragón travieso apaga todas las farolas del pueblo y nadie ve el camino» pertenece al...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Nudo (es el problema o conflicto principal).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Desenlace (ya se ha resuelto todo).",
+                "isCorrect": false,
+                "wrongHintBrief": "Todavía no se han vuelto a encender las farolas: el problema acaba de estallar."
+              },
+              {
+                "id": "rc",
+                "text": "Título de la contraportada.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ese conflicto es el corazón del nudo del relato."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! El nudo es el momento en que estalla el problema que el héroe tendrá que resolver.",
+            "socraticMiniHint": "Pregúntate: ¿presenta el lugar, plantea un problema o lo resuelve?"
+          }
+        },
+        {
+          "id": "c31-1-3",
+          "conceptTag": "error-sin-desenlace",
+          "conceptLabel": "Detectar el error «Cuento sin desenlace»",
+          "type": "editing-lab",
+          "typeLabel": "Alerta de estructura",
+          "criterionId": "4.1-est",
+          "oaId": "OA1",
+          "saberBasico": "C · Evitar el error frecuente «Cuento sin desenlace»",
+          "prompt": "Lee este borrador de un compañero. ¿Qué error frecuente de la unidad comete y cómo debería arreglarlo?",
+          "contextCard": {
+            "badge": "Error frecuente de SA1 · Cuento sin desenlace",
+            "title": "Borrador incompleto",
+            "body": "«En un castillo flotante vivía Leo con su búho mecánico. Un día la pluma dorada que hacía volar el castillo cayó al mar oscuro y empezaron a hundirse lentamente. Fin.»",
+            "highlight": "Señal de dominio: detectar cuándo un cuento se corta en seco sin cerrar el problema."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Es un «Cuento sin desenlace»: plantea el problema en el nudo pero pone «Fin» sin contar cómo Leo y su búho rescatan la pluma o salvan el castillo.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Está perfecto porque poner la palabra «Fin» ya cuenta como desenlace completo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Escribir «Fin» no resuelve la aventura: el lector se queda colgado sin saber qué pasó con el castillo."
+            },
+            {
+              "id": "c",
+              "text": "Le sobra el inicio: habría que borrar el castillo y el búho.",
+              "isCorrect": false,
+              "wrongHintBrief": "El inicio y el nudo son buenísimos; lo único que falta es escribir un desenlace que cierre la historia."
+            }
+          ],
+          "positiveFeedback": "¡Ojo de editor! Has cazado el error «Cuento sin desenlace». Un buen cierre resuelve el reto del nudo y deja satisfecho al lector.",
+          "missionConnection": "Planificar el desenlace en tu organizador gráfico (Ficha 6) te asegura llegar al nivel 4 de estructura.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-1-3-1",
+              "stepTitle": "Paso 1 · Comprobar el cierre",
+              "question": "Al llegar a la palabra «Fin», ¿sabemos si el castillo se salvó o si recuperaron la pluma dorada?",
+              "clue": "Vuelve a leer la última frase del borrador.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, el cuento se corta justo en medio del peligro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Falta resolver el problema que se abrió en el nudo."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, ya explicaron cómo lo salvaron.",
+                  "isRightDirection": false,
+                  "feedback": "Lee de nuevo: solo dice que empezaron a hundirse y luego pone «Fin»."
+                }
+              ]
+            },
+            {
+              "id": "s31-1-3-2",
+              "stepTitle": "Paso 2 · Arreglar la estructura",
+              "question": "¿Qué parte del cuento hay que añadir antes de escribir «Fin»?",
+              "clue": "Es la tercera parte de nuestro cartel de aula.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "El desenlace, explicando cómo Leo y su búho resuelven el peligro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Nada, basta con poner «Fin» en letras más grandes.",
+                  "isRightDirection": false,
+                  "feedback": "Las letras grandes no cierran la trama; hace falta un desenlace real."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-1-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Cerrar la historia",
+            "prompt": "¿Cuál de estos finales cierra de verdad la aventura de Leo y el castillo flotante?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«El búho mecánico se zambulló como una flecha, atrapó la pluma dorada y la devolvió a la torre. El castillo volvió a elevarse entre las nubes.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Y entonces pasó algo y se acabó.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Pasó algo» no explica cómo se resolvió el problema del castillo."
+              },
+              {
+                "id": "rc",
+                "text": "«Había una vez un gato azul.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso cambia a otra historia distinta sin cerrar la anterior."
+              }
+            ],
+            "positiveFeedback": "¡Qué buen desenlace! Conecta con los personajes y cierra el conflicto del nudo.",
+            "socraticMiniHint": "El desenlace debe resolver el problema concreto del castillo y la pluma."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 1 · Mapa del cuento",
+        "prompt": "¿Qué objeto mágico elegirías de La Caja de los Mundos y qué problema (nudo) provocaría en tu cuento?"
+      }
+    },
+    {
+      "id": "e2-lab-oracion",
+      "order": 2,
+      "title": "El laboratorio de la oración: sujeto y predicado",
+      "subtitle": "Manipula frases movibles para separar quién realiza la acción y qué hace",
+      "phase": "Exploración gramatical (5E: Explorar)",
+      "sessionsRef": "Sesión 3 · Actividad A3",
+      "icon": "Search",
+      "accentColor": "teal",
+      "criterionIds": [
+        "9.1-sp"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Reflexión sobre la lengua: el sujeto (quién) y el predicado (qué hace) en oraciones simples.",
+      "introStory": "¡Nos ponemos la bata de científicos del lenguaje! En la Sesión 3 trabajamos en parejas con tarjetas de frases recortables para descubrir el secreto de toda oración clara: quién hace la acción (sujeto) y qué hace (predicado).",
+      "helperPoster": {
+        "title": "Tarjetas de Laboratorio · Sujeto y Predicado",
+        "subtitle": "Trabaja siempre con la frase movible: ¿QUIÉN? + ¿QUÉ HACE?",
+        "items": [
+          {
+            "label": "SUJETO (¿QUIÉN?)",
+            "detail": "La persona, animal o ser que realiza la acción de la oración."
+          },
+          {
+            "label": "PREDICADO (¿QUÉ HACE?)",
+            "detail": "La acción (verbo) y todo lo que se cuenta sobre el sujeto."
+          },
+          {
+            "label": "TRUCO DEL VERBO",
+            "detail": "Busca primero el verbo (la acción) y pregúntale «¿quién lo hace?»."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c31-2-1",
+          "conceptTag": "separar-sujeto-predicado",
+          "conceptLabel": "Separar sujeto y predicado con tarjetas",
+          "type": "classification",
+          "typeLabel": "Frases recortables",
+          "criterionId": "9.1-sp",
+          "oaId": "OA2",
+          "saberBasico": "D · Sujeto (quién) y predicado (qué hace) en oraciones simples",
+          "prompt": "Recortamos esta tarjeta de la Ficha 3 en dos trozos: sujeto (quién) y predicado (qué hace). ¿Dónde está el corte correcto?",
+          "contextCard": {
+            "badge": "Sesión 3 · Ficha 3 (El laboratorio de la oración)",
+            "title": "Tarjeta de oración fantástica",
+            "body": "«La joven inventora encontró una llave brillante bajo el puente.»",
+            "highlight": "Pregunta clave del laboratorio: ¿quién encontró la llave? ¿Qué hizo?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Sujeto: «La joven inventora» · Predicado: «encontró una llave brillante bajo el puente».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Sujeto: «La joven inventora encontró» · Predicado: «una llave brillante bajo el puente».",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Ojo! El verbo «encontró» siempre va dentro del predicado porque dice qué hace el sujeto."
+            },
+            {
+              "id": "c",
+              "text": "Sujeto: «bajo el puente» · Predicado: «La joven inventora encontró una llave».",
+              "isCorrect": false,
+              "wrongHintBrief": "«Bajo el puente» indica el lugar, no quién realiza la acción."
+            }
+          ],
+          "positiveFeedback": "¡Corte de laboratorio impecable! El sujeto es «La joven inventora» (quién) y el predicado arranca con el verbo «encontró...» (qué hace).",
+          "missionConnection": "Dominar sujeto y predicado hará que cada frase de tu cuento sea clara y fácil de leer.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-2-1-1",
+              "stepTitle": "Paso 1 · Encontrar el verbo",
+              "question": "¿Cuál es la palabra de acción (verbo) en «La joven inventora encontró una llave brillante bajo el puente»?",
+              "clue": "Busca qué ocurrió o qué hizo el personaje.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«encontró».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y recuerda: el verbo siempre pertenece al predicado."
+                },
+                {
+                  "id": "s1b",
+                  "text": "«puente».",
+                  "isRightDirection": false,
+                  "feedback": "«Puente» es un lugar (sustantivo). La acción es «encontró»."
+                }
+              ]
+            },
+            {
+              "id": "s31-2-1-2",
+              "stepTitle": "Paso 2 · Preguntar ¿quién?",
+              "question": "Pregúntale al verbo: ¿quién encontró una llave brillante?",
+              "clue": "Esa respuesta exacta es el sujeto.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«La joven inventora».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! «La joven inventora» es el sujeto y todo lo demás desde «encontró» es el predicado."
+                },
+                {
+                  "id": "s2b",
+                  "text": "«bajo el puente».",
+                  "isRightDirection": false,
+                  "feedback": "«Bajo el puente» responde a dónde, no a quién."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-2-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Quién y qué hace",
+            "prompt": "En la oración «El zorro plateado cruzó el bosque helado», ¿cuál es el sujeto?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«El zorro plateado» (quién cruzó).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«cruzó el bosque helado».",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso es el predicado (qué hace el zorro)."
+              },
+              {
+                "id": "rc",
+                "text": "«el bosque helado».",
+                "isCorrect": false,
+                "wrongHintBrief": "El bosque no es quien cruza, sino el lugar que cruza el zorro."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! «El zorro plateado» realiza la acción de cruzar.",
+            "socraticMiniHint": "Pregunta al verbo: ¿quién cruzó el bosque helado?"
+          }
+        },
+        {
+          "id": "c31-2-2",
+          "conceptTag": "sujeto-movible",
+          "conceptLabel": "Localizar el sujeto cuando cambia de posición",
+          "type": "case-analysis",
+          "typeLabel": "Frase movible",
+          "criterionId": "9.1-sp",
+          "oaId": "OA2",
+          "saberBasico": "D · Reconocer el sujeto aunque no esté al principio de la frase",
+          "prompt": "En el taller manipulativo movemos las tarjetas de sitio: «Por el cielo oscuro volaban las luciérnagas doradas». ¿Cuál es el sujeto?",
+          "contextCard": {
+            "badge": "Sesión 3 · Truco de la frase movible",
+            "title": "Sujeto en movimiento",
+            "body": "«Por el cielo oscuro volaban las luciérnagas doradas.»",
+            "highlight": "¡No te fíes solo de la primera palabra! Pregunta siempre al verbo quién hace la acción."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«las luciérnagas doradas», porque son quienes realizan la acción de volar.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Por el cielo oscuro», porque está al principio de la frase.",
+              "isCorrect": false,
+              "wrongHintBrief": "El cielo no vuela; «Por el cielo oscuro» dice por dónde volaban."
+            },
+            {
+              "id": "c",
+              "text": "«volaban», porque es la palabra más importante.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Volaban» es el verbo (núcleo del predicado), no el sujeto."
+            }
+          ],
+          "positiveFeedback": "¡Nivel científico! Comprobaste quién vuela («las luciérnagas doradas») sin caer en la trampa de elegir siempre las primeras palabras.",
+          "missionConnection": "Variar el orden de las frases dará ritmo y magia a tu cuento de fantasía.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-2-2-1",
+              "stepTitle": "Paso 1 · Probar con el verbo",
+              "question": "El verbo es «volaban» (plural). ¿Quiénes volaban por el cielo oscuro?",
+              "clue": "Además, fíjate en el plural: concuerda con el verbo «volaban».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«las luciérnagas doradas».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Si cambias a «la luciérnaga dorada», el verbo cambia a «volaba». ¡Prueba infalible del sujeto!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "«el cielo oscuro».",
+                  "isRightDirection": false,
+                  "feedback": "«El cielo» está en singular y no es lo que vuela."
+                }
+              ]
+            },
+            {
+              "id": "s31-2-2-2",
+              "stepTitle": "Paso 2 · Confirmar la regla",
+              "question": "¿El sujeto tiene que ir siempre al principio de la oración?",
+              "clue": "Acabas de comprobarlo con las tarjetas movibles.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "No, puede aparecer al principio o al final; lo localizamos preguntando «¿quién?» al verbo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Ahora elige la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Sí, siempre son las dos primeras palabras.",
+                  "isRightDirection": false,
+                  "feedback": "En esta oración las primeras palabras indican el lugar, y el sujeto está al final."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-2-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Sujeto al final",
+            "prompt": "En «De la caja misteriosa salió un gato con alas», ¿quién es el sujeto?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«un gato con alas».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«De la caja misteriosa».",
+                "isCorrect": false,
+                "wrongHintBrief": "«De la caja misteriosa» indica desde dónde salió."
+              },
+              {
+                "id": "rc",
+                "text": "«salió».",
+                "isCorrect": false,
+                "wrongHintBrief": "«Salió» es el verbo del predicado."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Quien salió de la caja fue «un gato con alas».",
+            "socraticMiniHint": "Pregúntale al verbo «salió»: ¿quién salió?"
+          }
+        },
+        {
+          "id": "c31-2-3",
+          "conceptTag": "concordancia-sujeto-verbo",
+          "conceptLabel": "Relación sujeto-verbo en oraciones claras",
+          "type": "editing-lab",
+          "typeLabel": "Ajuste de tarjetas",
+          "criterionId": "9.1-sp",
+          "oaId": "OA2",
+          "saberBasico": "D · Relación sujeto-verbo y oración completa",
+          "prompt": "Una pareja juntó mal dos tarjetas en el laboratorio: «Los guardianes del bosque abrió la puerta secreta». ¿Cómo queda bien construida la oración?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Los guardianes del bosque abrieron la puerta secreta» (sujeto en plural concuerda con verbo en plural).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Los guardianes del bosque la puerta secreta» (quitar el verbo para evitar fallos).",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin verbo no hay predicado ni acción: no se entiende qué hicieron los guardianes."
+            },
+            {
+              "id": "c",
+              "text": "Dejar «abrió» porque da igual si es uno o varios guardianes.",
+              "isCorrect": false,
+              "wrongHintBrief": "El sujeto y el verbo siempre deben concordar en número para que la frase suene bien."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! «Los guardianes» (plural) pide el verbo «abrieron» (plural). Así la oración se entiende de maravilla.",
+          "missionConnection": "Esta regla evita errores al redactar el borrador de tu cuento.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-2-3-1",
+              "stepTitle": "Paso 1 · Contar el sujeto",
+              "question": "El sujeto es «Los guardianes del bosque». ¿Es uno solo o son varios?",
+              "clue": "Fíjate en «Los» y en la -es de «guardianes».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Son varios (plural).",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Por tanto, la acción del predicado también tiene que estar en plural."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Es uno solo (singular).",
+                  "isRightDirection": false,
+                  "feedback": "«El guardián» sería uno; «Los guardianes» son varios."
+                }
+              ]
+            },
+            {
+              "id": "s31-2-3-2",
+              "stepTitle": "Paso 2 · Elegir el verbo",
+              "question": "¿Cuál es la forma correcta del verbo para «Los guardianes»?",
+              "clue": "Él abrió · Ellos...",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«abrieron».",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Marca ahora la oración completa correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Quitar el verbo del todo.",
+                  "isRightDirection": false,
+                  "feedback": "Una oración necesita siempre su verbo en el predicado."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-2-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Sujeto y verbo",
+            "prompt": "¿Cuál de estas tarjetas forma una oración completa y bien concordada?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Las estrellas mágicas iluminaron el camino de piedra».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Las estrellas mágicas iluminó el camino de piedra».",
+                "isCorrect": false,
+                "wrongHintBrief": "«Las estrellas» es plural, así que el verbo debe ser «iluminaron»."
+              },
+              {
+                "id": "rc",
+                "text": "«Las estrellas mágicas el camino de piedra».",
+                "isCorrect": false,
+                "wrongHintBrief": "Falta el verbo de la acción."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Sujeto en plural + verbo en plural = oración impecable.",
+            "socraticMiniHint": "Comprueba que haya verbo y que concuerde con «Las estrellas»."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 2 · Regla propia anotada",
+        "prompt": "Explica con tus propias palabras cómo encuentras en 3 segundos el sujeto y el predicado de una frase."
+      }
+    },
+    {
+      "id": "e3-retrato-magico",
+      "order": 3,
+      "title": "Retrato mágico: sustantivos y adjetivos",
+      "subtitle": "Crea a tu protagonista con sustantivos y adjetivos precisos que concuerden siempre",
+      "phase": "Construcción (5E: Explicar)",
+      "sessionsRef": "Sesión 4 · Actividad A4",
+      "icon": "Sparkles",
+      "accentColor": "rose",
+      "criterionIds": [
+        "9.1-con"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Concordancia de sustantivo y adjetivo en género y número para describir personajes y mundos.",
+      "introStory": "¡Sacamos el diccionario de imágenes de adjetivos! En la Sesión 4 diseñamos el retrato mágico de nuestro protagonista. Para que el lector lo imagine con nitidez, cada sustantivo y cada adjetivo deben concordar en género y número.",
+      "helperPoster": {
+        "title": "Diccionario Visual · Retrato Mágico",
+        "subtitle": "Marca el género (M/F) y el número (S/P) antes de escribir",
+        "items": [
+          {
+            "label": "MASC. SING.",
+            "detail": "el gigante aterrador · un mapa antiguo"
+          },
+          {
+            "label": "FEM. SING.",
+            "detail": "la pluma dorada · una llave oxidada"
+          },
+          {
+            "label": "MASC. PLUR.",
+            "detail": "los bosques misteriosos · unos dragones valientes"
+          },
+          {
+            "label": "FEM. PLUR.",
+            "detail": "las hadas veloces (nunca «las hadas veloz»)"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c31-3-1",
+          "conceptTag": "corregir-hadas-veloz",
+          "conceptLabel": "Corregir género y número entre nombre y adjetivo",
+          "type": "editing-lab",
+          "typeLabel": "Retrato mágico",
+          "criterionId": "9.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Concordancia sustantivo-adjetivo (evitar «las hadas veloz»)",
+          "prompt": "En la revisión de la Ficha 4 aparece el ejemplo de riesgo de la guía: «las hadas veloz» y «unos árboles mágica». ¿Cuál es la corrección impecable?",
+          "contextCard": {
+            "badge": "Sesión 4 · Ficha 4 (Retrato mágico)",
+            "title": "Comprobar género y número antes de escribir",
+            "body": "Borrador con fallos: «En el valle vivían las hadas veloz entre unos árboles mágica.»",
+            "highlight": "Riesgo de aula: adjetivos que no concuerdan con su sustantivo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«En el valle vivían las hadas veloces entre unos árboles mágicos.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«En el valle vivían las hadas veloz entre unos árboles mágicos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Hadas» es plural, así que el adjetivo debe ir en plural: «veloces»."
+            },
+            {
+              "id": "c",
+              "text": "«En el valle vivían las hadas veloces entre unos árboles mágica.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Árboles» es masculino plural: pide «mágicos», no «mágica»."
+            }
+          ],
+          "positiveFeedback": "¡Concordancia de 10! «Las hadas veloces» (plural) y «unos árboles mágicos» (masculino plural) suenan perfectos.",
+          "missionConnection": "Con este control de género y número, el retrato de tu protagonista brillará en el cuento.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-3-1-1",
+              "stepTitle": "Paso 1 · El plural de «veloz»",
+              "question": "«Hadas» está en plural (varias hadas). ¿Cómo cambia «veloz» cuando habla de varias?",
+              "clue": "Las palabras acabadas en -z hacen el plural en -ces (pez → peces, veloz → ...).",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«veloces» (las hadas veloces).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! «Veloz» pasa a «veloces»."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Se queda «veloz» igual.",
+                  "isRightDirection": false,
+                  "feedback": "«Veloz» es para una sola (el hada veloz); para varias necesitamos «veloces»."
+                }
+              ]
+            },
+            {
+              "id": "s31-3-1-2",
+              "stepTitle": "Paso 2 · Género y número de «árboles»",
+              "question": "Decimos «el árbol / los árboles». ¿Es masculino o femenino, singular o plural?",
+              "clue": "Fíjate en «unos» y en la terminación -es.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Masculino plural, así que concuerda con «mágicos».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Ahora elige la frase con las dos correcciones."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Femenino singular.",
+                  "isRightDirection": false,
+                  "feedback": "«Unos árboles» es masculino plural y pide «mágicos»."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-3-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Pareja que concuerda",
+            "prompt": "¿Cuál de estos grupos de sustantivo + adjetivo concuerda perfectamente?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«unas llaves oxidadas» (femenino plural).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«unas llaves oxidado».",
+                "isCorrect": false,
+                "wrongHintBrief": "«Llaves» es femenino plural, así que debe ser «oxidadas»."
+              },
+              {
+                "id": "rc",
+                "text": "«un llaves oxidadas».",
+                "isCorrect": false,
+                "wrongHintBrief": "El artículo también debe concordar: «unas llaves oxidadas»."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Artículo, sustantivo y adjetivo van juntos en femenino plural.",
+            "socraticMiniHint": "Comprueba que las tres palabras coincidan en femenino y plural."
+          }
+        },
+        {
+          "id": "c31-3-2",
+          "conceptTag": "adjetivos-precisos",
+          "conceptLabel": "Elegir adjetivos precisos del diccionario visual",
+          "type": "case-analysis",
+          "typeLabel": "Descripción viva",
+          "criterionId": "9.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Describir personajes y mundos con vocabulario preciso",
+          "prompt": "Queremos retratar al guardián del puente en la Ficha 4 (como el modelado «el gigante aterrador»). ¿Qué descripción ayuda al lector a imaginarlo mejor?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Un gigante bonachón con barba plateada, ojos brillantes y unas botas gigantescas llenas de barro mágico.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Un gigante cosa que era muy normal y normal.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Cosa» y «normal» no pintan ninguna imagen clara en la mente del lector."
+            },
+            {
+              "id": "c",
+              "text": "«Un gigante alta y guapas con botas pequeño.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Tiene varios errores de concordancia que confunden al leer."
+            }
+          ],
+          "positiveFeedback": "¡Retrato digno de libro ilustrado! Usaste sustantivos y adjetivos precisos que concuerdan todos y pintan al personaje.",
+          "missionConnection": "Además, cuando ilustres tu cuento en la Sesión 8, esta descripción te guiará para dibujar detalles coherentes.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-3-2-1",
+              "stepTitle": "Paso 1 · Pintar con palabras",
+              "question": "Si lees «barba plateada» y «botas gigantescas», ¿puedes imaginar y dibujar fácilmente al personaje?",
+              "clue": "Compara con decir solo «era normal».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sí, esos adjetivos precisos nos dan color, tamaño y carácter.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Un buen adjetivo es como un pincel de colores."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, «normal» describe mucho mejor.",
+                  "isRightDirection": false,
+                  "feedback": "«Normal» no nos dice ni de qué color ni de qué tamaño es nada."
+                }
+              ]
+            },
+            {
+              "id": "s31-3-2-2",
+              "stepTitle": "Paso 2 · Revisar la concordancia",
+              "question": "¿Concuerdan «un gigante bonachón», «barba plateada» y «botas gigantescas»?",
+              "clue": "Comprueba género y número en las tres parejas.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Sí, las tres concuerdan perfectamente.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Ya puedes marcar la mejor descripción."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No, están todas mal.",
+                  "isRightDirection": false,
+                  "feedback": "Míralas bien: gigante (m.s.) bonachón (m.s.), barba (f.s.) plateada (f.s.), botas (f.p.) gigantescas (f.p.). ¡Todas concuerdan!"
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-3-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Escenario mágico",
+            "prompt": "¿Cuál de estas frases describe mejor un escenario fantástico con concordancia correcta?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Un bosque silencioso con árboles altísimos y luciérnagas doradas».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Un bosque silenciosa con árboles altísima».",
+                "isCorrect": false,
+                "wrongHintBrief": "«Bosque» y «árboles» son masculinos: «silencioso», «altísimos»."
+              },
+              {
+                "id": "rc",
+                "text": "«Un sitio que había cosas».",
+                "isCorrect": false,
+                "wrongHintBrief": "No usa adjetivos descriptivos que nos ayuden a imaginar el lugar."
+              }
+            ],
+            "positiveFeedback": "¡Qué escenario tan visual y bien concordado!",
+            "socraticMiniHint": "Busca imágenes claras y concordancia en masculino y femenino."
+          }
+        },
+        {
+          "id": "c31-3-3",
+          "conceptTag": "concordancia-plural-singular",
+          "conceptLabel": "Transformar una descripción de singular a plural",
+          "type": "editing-lab",
+          "typeLabel": "Cambio de número",
+          "criterionId": "9.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Concordancia sistemática al cambiar el número",
+          "prompt": "En tu cuento decides que en lugar de un personaje haya varios: pasa «la exploradora valiente y astuta» a plural cuidando todas las palabras.",
+          "options": [
+            {
+              "id": "a",
+              "text": "«las exploradoras valientes y astutas».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«las exploradoras valiente y astuta».",
+              "isCorrect": false,
+              "wrongHintBrief": "Si pones «las exploradoras» en plural, ambos adjetivos deben pasar también a plural."
+            },
+            {
+              "id": "c",
+              "text": "«los exploradoras valientes y astutos».",
+              "isCorrect": false,
+              "wrongHintBrief": "«Exploradoras» es femenino plural: todo debe quedar en femenino plural."
+            }
+          ],
+          "positiveFeedback": "¡Impecable! Cambiaste artículo, sustantivo y los dos adjetivos a femenino plural sin perder la concordancia.",
+          "missionConnection": "Así aseguras el nivel 4 de la rúbrica: «sustantivos y adjetivos que concuerdan siempre».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-3-3-1",
+              "stepTitle": "Paso 1 · Mantener el género",
+              "question": "«La exploradora» es femenino. Al pasarlo a plural, ¿sigue siendo femenino?",
+              "clue": "La → las.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sí, «las exploradoras» sigue siendo femenino.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahora solo queda poner en plural también sus cualidades."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, cambia a «los».",
+                  "isRightDirection": false,
+                  "feedback": "El plural de «la» es «las»."
+                }
+              ]
+            },
+            {
+              "id": "s31-3-3-2",
+              "stepTitle": "Paso 2 · Plural de los dos adjetivos",
+              "question": "¿Cómo quedan «valiente» y «astuta» acompañando a «las exploradoras»?",
+              "clue": "Añadimos -s a ambos adjetivos.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«valientes y astutas».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Solo cambia el primero.",
+                  "isRightDirection": false,
+                  "feedback": "Todos los adjetivos que describen al sustantivo deben concordar con él."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-3-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · De plural a singular",
+            "prompt": "Pasa a singular «los dragones pequeños y traviesos»:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«el dragón pequeño y travieso».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«el dragón pequeños y travieso».",
+                "isCorrect": false,
+                "wrongHintBrief": "«Pequeños» se quedó en plural; debe ser «pequeño»."
+              },
+              {
+                "id": "rc",
+                "text": "«la dragón pequeño y travieso».",
+                "isCorrect": false,
+                "wrongHintBrief": "«Dragón» es masculino: «el dragón»."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Todas las piezas concuerdan en masculino singular.",
+            "socraticMiniHint": "Asegúrate de quitar la pluralidad a todas las palabras."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 3 · Personaje vivo",
+        "prompt": "Describe en una frase a tu protagonista con dos adjetivos precisos y comprueba su género y número."
+      }
+    },
+    {
+      "id": "e4-senales-trafico",
+      "order": 4,
+      "title": "Señales de tráfico: punto y mayúscula",
+      "subtitle": "Lee en voz alta para descubrir dónde para la voz y señaliza el texto con punto y mayúscula",
+      "phase": "Práctica guiada (5E: Explicar)",
+      "sessionsRef": "Sesión 5 · Actividad A5",
+      "icon": "SlidersHorizontal",
+      "accentColor": "amber",
+      "criterionIds": [
+        "9.1-pun"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "La puntuación (punto y mayúscula) como señal de tráfico que ordena las ideas del cuento.",
+      "introStory": "Hemos intentado leer en voz alta un cuento sin un solo punto ¡y nadie ha entendido nada! Hoy colocamos las «señales de tráfico» en la Ficha 5: el punto indica dónde para la voz y la mayúscula abre la nueva idea.",
+      "helperPoster": {
+        "title": "Señales de Tráfico · Punto y Mayúscula",
+        "subtitle": "Lee siempre en voz alta: el punto no va al final del renglón, va donde la voz para",
+        "items": [
+          {
+            "label": "PUNTO (STOP)",
+            "detail": "Cierra una idea completa e indica a la voz que haga una pausa."
+          },
+          {
+            "label": "MAYÚSCULA (SALIDA)",
+            "detail": "Siempre al empezar el texto, justo después de punto y en nombres propios."
+          },
+          {
+            "label": "AUTOCHEQUEO",
+            "detail": "Revisa tres frases propias leyéndolas en voz alta antes de entregar."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c31-4-1",
+          "conceptTag": "senalar-texto-sin-puntos",
+          "conceptLabel": "Señalizar un texto sin puntos ni mayúsculas",
+          "type": "editing-lab",
+          "typeLabel": "Señales de tráfico",
+          "criterionId": "9.1-pun",
+          "oaId": "OA4",
+          "saberBasico": "D · Uso funcional del punto y la mayúscula",
+          "prompt": "Lee en voz alta este texto sin puntuar de la Ficha 5 y elige la versión que coloca las señales de tráfico (punto y mayúscula) donde realmente termina cada idea.",
+          "contextCard": {
+            "badge": "Sesión 5 · Ficha 5 (Señales de tráfico)",
+            "title": "Texto sin puntos que no se entiende",
+            "body": "«mateo abrió la caja de madera dentro brillaba una pluma dorada de pronto la pluma empezó a flotar hacia la ventana»",
+            "highlight": "Riesgo de aula: puntuación mecánica. Escucha en voz alta dónde termina cada idea."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Mateo abrió la caja de madera. Dentro brillaba una pluma dorada. De pronto, la pluma empezó a flotar hacia la ventana.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Mateo abrió la. Caja de madera dentro. Brillaba una pluma dorada de pronto la pluma empezó a flotar hacia la ventana»",
+              "isCorrect": false,
+              "wrongHintBrief": "Poner puntos en medio de «la. Caja» corta las frases sin sentido (puntuación mecánica)."
+            },
+            {
+              "id": "c",
+              "text": "«Mateo abrió la caja de madera dentro brillaba una pluma dorada de pronto la pluma empezó a flotar hacia la ventana.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Solo hay punto final: las tres ideas siguen pegadas sin descanso para la voz."
+            }
+          ],
+          "positiveFeedback": "¡Tráfico ordenado a la perfección! Tres ideas claras separadas por punto y seguidas de mayúscula, más la mayúscula inicial de «Mateo».",
+          "missionConnection": "Cuando tu compañero lea tu cuento en la Biblioteca de Fantasía, las pausas le harán disfrutar cada frase.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-4-1-1",
+              "stepTitle": "Paso 1 · Contar las ideas",
+              "question": "Lee despacio el fragmento: (1) Mateo abre la caja, (2) dentro brilla una pluma, (3) la pluma empieza a flotar. ¿Cuántas ideas completas hay?",
+              "clue": "Cada acción completa cierra una oración.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Hay tres ideas completas, así que necesitamos tres puntos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y después de cada punto empezamos con mayúscula."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Solo hay una idea.",
+                  "isRightDirection": false,
+                  "feedback": "Fíjate: primero abre la caja, luego describe la pluma y después la pluma flota. Son tres ideas distintas."
+                }
+              ]
+            },
+            {
+              "id": "s31-4-1-2",
+              "stepTitle": "Paso 2 · ¿Dónde NO va un punto?",
+              "question": "¿Tiene sentido poner un punto entre «la» y «caja» («Mateo abrió la. Caja»)?",
+              "clue": "Lee en voz alta «Mateo abrió la.» — queda colgado.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "No, porque la idea no ha terminado. El punto va al acabar la idea completa.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Marca ahora la versión perfectamente señalizada."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Sí, da igual dónde caiga el punto.",
+                  "isRightDirection": false,
+                  "feedback": "El punto ordena el sentido: solo va cuando la idea está completa."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-4-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Punto y mayúscula",
+            "prompt": "¿Cuál de estas frases aplica bien el punto y la mayúscula?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«El mapa se iluminó. Nora sonrió feliz.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«El mapa se iluminó. nora sonrió feliz»",
+                "isCorrect": false,
+                "wrongHintBrief": "Tras punto (y siendo nombre propio) «Nora» va en mayúscula, y falta el punto final."
+              },
+              {
+                "id": "rc",
+                "text": "«el mapa se iluminó Nora sonrió feliz»",
+                "isCorrect": false,
+                "wrongHintBrief": "Faltan la mayúscula inicial y los puntos."
+              }
+            ],
+            "positiveFeedback": "¡Estupendo! Mayúscula inicial, punto tras la primera idea, mayúscula en Nora y punto final.",
+            "socraticMiniHint": "Revisa: inicio en mayúscula, punto tras la primera idea, mayúscula después y punto final."
+          }
+        },
+        {
+          "id": "c31-4-2",
+          "conceptTag": "mayusculas-nombres-propios",
+          "conceptLabel": "Usar mayúsculas en inicio, tras punto y en nombres propios",
+          "type": "editing-lab",
+          "typeLabel": "Semáforo de mayúsculas",
+          "criterionId": "9.1-pun",
+          "oaId": "OA4",
+          "saberBasico": "D · Reglas básicas de mayúscula en la narración",
+          "prompt": "¿Qué oración tiene TODAS las mayúsculas bien puestas (inicio de frase, después de punto y nombres propios de personajes y lugares)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Aquel día, Sofía cruzó el río Cristal. Allí encontró al dragón Bruno.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«aquel día, sofía cruzó el río cristal. allí encontró al dragón bruno.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Faltan todas las mayúsculas: inicio («Aquel»), nombres propios («Sofía», «Cristal», «Bruno») y tras punto («Allí»)."
+            },
+            {
+              "id": "c",
+              "text": "«Aquel Día, Sofía Cruzó El Río Cristal. Allí Encontró Al Dragón Bruno.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No ponemos mayúscula en todas las palabras, solo al empezar, tras punto y en nombres propios."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! Mayúscula en «Aquel» (inicio), «Sofía», «Cristal» y «Bruno» (nombres propios) y «Allí» (después de punto).",
+          "missionConnection": "Revisar las mayúsculas es uno de los pilares de la lista «Mis Imprescindibles».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-4-2-1",
+              "stepTitle": "Paso 1 · Los tres lugares de la mayúscula",
+              "question": "¿En qué tres casos usamos mayúscula en nuestros cuentos?",
+              "clue": "Piensa en el principio, después de un punto y en los nombres de personas o lugares.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Al empezar el texto, después de punto y en nombres propios (Sofía, Cristal, Bruno).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Esos son los tres casos esenciales."
+                },
+                {
+                  "id": "s1b",
+                  "text": "En absolutamente todas las palabras de la frase.",
+                  "isRightDirection": false,
+                  "feedback": "Las palabras comunes como «día», «cruzó» o «dragón» van en minúscula en medio de la oración."
+                }
+              ]
+            },
+            {
+              "id": "s31-4-2-2",
+              "stepTitle": "Paso 2 · Comprobar la opción",
+              "question": "Mira «Allí encontró al dragón Bruno». ¿Por qué «Allí» y «Bruno» llevan mayúscula pero «dragón» no?",
+              "clue": "Uno va tras punto, otro es nombre propio y el tercero es nombre común.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«Allí» va tras punto y «Bruno» es nombre propio; «dragón» es nombre común.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Ahora elige la oración correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Por casualidad.",
+                  "isRightDirection": false,
+                  "feedback": "Cada mayúscula obedece a una regla clara."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-4-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Nombres propios",
+            "prompt": "¿Cuál de estas frases usa bien la mayúscula en el nombre propio del lugar?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«El viaje comenzó en la isla Esmeralda.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«el viaje comenzó en la isla esmeralda.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Faltan la mayúscula inicial («El») y el nombre propio («Esmeralda»)."
+              },
+              {
+                "id": "rc",
+                "text": "«El Viaje Comenzó En La Isla Esmeralda.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sobran mayúsculas en las palabras comunes."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! Inicio («El») y nombre propio («Esmeralda») con mayúscula.",
+            "socraticMiniHint": "Solo el inicio y el nombre propio de la isla llevan mayúscula."
+          }
+        },
+        {
+          "id": "c31-4-3",
+          "conceptTag": "autochequeo-voz-alta",
+          "conceptLabel": "Evitar la puntuación mecánica leyendo en voz alta",
+          "type": "case-analysis",
+          "typeLabel": "Prueba de la voz",
+          "criterionId": "9.1-pun",
+          "oaId": "OA4",
+          "saberBasico": "D · Estrategia de autochequeo de puntuación en voz alta",
+          "prompt": "Un alumno pone un punto al final de cada renglón de su cuaderno aunque la frase no haya terminado. ¿Qué consejo de la Sesión 5 le ayuda a corregirlo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Leer su cuento en voz alta: el punto solo se pone donde la voz se detiene porque termina una idea, no cuando se acaba el margen del cuaderno.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Seguir poniendo un punto al final de cada línea para que quede simétrico.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso rompe las frases por la mitad y hace que el cuento se lea a trompicones."
+            },
+            {
+              "id": "c",
+              "text": "Borrar todos los puntos del cuento entero.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin ningún punto el lector tampoco entiende dónde acaba una idea y empieza la siguiente."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! El punto sigue el sentido de las ideas y el descanso de la voz, nunca el borde derecho de la hoja.",
+          "missionConnection": "Esta estrategia te ayudará en el autochequeo de tus frases y en el Bisturí de palabras.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-4-3-1",
+              "stepTitle": "Paso 1 · ¿Cuándo acaba una oración?",
+              "question": "Si una frase empieza en la línea 1 y sigue en la línea 2 («El duende escondió la llave / debajo de la piedra»), ¿lleva punto tras «llave»?",
+              "clue": "Comprueba si la idea terminó en «llave» o en «piedra».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, la idea termina en «piedra», así que el punto va después de «piedra».",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! El renglón cambia, pero la idea continúa."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, cada renglón debe llevar un punto obligatorio.",
+                  "isRightDirection": false,
+                  "feedback": "Una oración puede ocupar más de un renglón sin llevar punto en medio."
+                }
+              ]
+            },
+            {
+              "id": "s31-4-3-2",
+              "stepTitle": "Paso 2 · El mejor truco",
+              "question": "¿Cómo descubres fácilmente dónde termina cada idea al revisar tu cuaderno?",
+              "clue": "Usa tu voz y tu oído.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Leyéndolo en voz alta para notar dónde para la voz de forma natural.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Midíendolo con una regla en centímetros.",
+                  "isRightDirection": false,
+                  "feedback": "Las ideas no se miden con regla, sino con sentido y lectura en voz alta."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-4-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Fluidez al leer",
+            "prompt": "¿Para qué sirven el punto y la mayúscula en un cuento de fantasía?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Para separar y ordenar las ideas, de modo que quien lo lea entienda bien la historia y lleve buen ritmo.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Solo para gastar más tinta en el cuaderno.",
+                "isCorrect": false,
+                "wrongHintBrief": "Los signos de puntuación son las señales que hacen comprensible el cuento."
+              },
+              {
+                "id": "rc",
+                "text": "Para que nadie pueda leer más de dos palabras seguidas.",
+                "isCorrect": false,
+                "wrongHintBrief": "Solo ponemos punto cuando se completa una idea."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Puntuar con seguridad hace que el cuento se lea con fluidez y buen ritmo.",
+            "socraticMiniHint": "Recuerda: la puntuación está al servicio del lector."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 4 · Semáforo en verde",
+        "prompt": "¿Cómo notas al leer en voz alta que te has olvidado de poner un punto en una frase?"
+      }
+    },
+    {
+      "id": "e5-arquitectos-bisturi",
+      "order": 5,
+      "title": "Arquitectos de historias y Bisturí de palabras",
+      "subtitle": "Planifica casilla a casilla con el organizador y mejora tu borrador con «Mis Imprescindibles»",
+      "phase": "Producción y Revisión (5E: Elaborar)",
+      "sessionsRef": "Sesiones 6–7 · Actividades A6 y A7",
+      "icon": "ClipboardCheck",
+      "accentColor": "sky",
+      "criterionIds": [
+        "5.1-cue",
+        "9.2-rev"
+      ],
+      "oaIds": [
+        "OA5",
+        "OA6"
+      ],
+      "saberBasicoSummary": "Planificación con organizador gráfico (Ficha 6), redacción del borrador y revisión por pares («Mis Imprescindibles»).",
+      "introStory": "¡Manos a los planos! En la Sesión 6 somos Arquitectos de historias y rellenamos nuestro organizador gráfico antes de escribir el borrador. Luego, en la Sesión 7, sacamos el «Bisturí de palabras» con la lista «Mis Imprescindibles» para ayudarnos en pareja.",
+      "helperPoster": {
+        "title": "Planos y Bisturí · Sesiones 6 y 7",
+        "subtitle": "Primero planifica casilla a casilla; después revisa con una mejora concreta",
+        "items": [
+          {
+            "label": "ORGANIZADOR (FICHA 6)",
+            "detail": "Personaje + escenario + inicio + nudo + desenlace antes del borrador."
+          },
+          {
+            "label": "CONCORDANCIA",
+            "detail": "Revisa sustantivo-adjetivo y sujeto-verbo."
+          },
+          {
+            "label": "MAYÚSCULAS Y PUNTOS",
+            "detail": "Señaliza cada idea para que se lea con fluidez."
+          },
+          {
+            "label": "MEJORA CONCRETA",
+            "detail": "En pareja, señala exactamente dónde falla y propón el arreglo con cariño."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c31-5-1",
+          "conceptTag": "planificar-organizador",
+          "conceptLabel": "Planificar con el organizador antes de redactar",
+          "type": "decision",
+          "typeLabel": "Arquitectos de historias",
+          "criterionId": "5.1-cue",
+          "oaId": "OA5",
+          "saberBasico": "B · Producción escrita: planificación previa (Ficha 6)",
+          "prompt": "Al empezar la Sesión 6, un compañero quiere saltarse el organizador gráfico (Ficha 6) y escribir el cuento del tirón. ¿Por qué conviene completar primero el esquema casilla a casilla?",
+          "contextCard": {
+            "badge": "Sesión 6 · Ficha 6 (Arquitectos de historias)",
+            "title": "Plano del cuento",
+            "body": "Casilla 1: Personaje y adjetivos · Casilla 2: Escenario · Casilla 3: Inicio · Casilla 4: Nudo (problema) · Casilla 5: Desenlace (solución).",
+            "highlight": "Riesgo de aula: escribir sin planificar. El esquema es requisito y ayuda a dividir el trabajo en pasos cortos."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Porque ordena las ideas paso a paso, asegura que no falte el desenlace y evita quedarse en blanco a mitad de la historia.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No sirve para nada: escribir sin pensar nunca causa olvidos ni historias sin final.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cuando escribimos sin plano es muy fácil enredarse o acabar en «Cuento sin desenlace»."
+            },
+            {
+              "id": "c",
+              "text": "Solo sirve para copiar un cuento que ya existe en la biblioteca.",
+              "isCorrect": false,
+              "wrongHintBrief": "El organizador sirve para planificar tu propia historia original."
+            }
+          ],
+          "positiveFeedback": "¡Pensamiento de arquitecto! Igual que una casa necesita planos, un cuento bien planificado tiene cimientos fuertes y cierre redondo.",
+          "missionConnection": "Además, trabajar casilla a casilla (y con apoyo de voz a texto si hace falta) hace la escritura mucho más llevadera.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-5-1-1",
+              "stepTitle": "Paso 1 · Evitar el bloqueo",
+              "question": "Si te cuesta saber cómo empezar un cuento o cómo terminarlo, ¿qué te ayuda más?",
+              "clue": "Piensa en tener cinco casillas pequeñas frente a una hoja enorme en blanco.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Rellenar las casillas pequeñas del organizador gráfico una a una.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Trocear el reto en casillas quita el miedo a la hoja en blanco."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Mirar la hoja vacía sin ningún plan.",
+                  "isRightDirection": false,
+                  "feedback": "Sin un plan previo es mucho más fácil dispersarse o bloquearse."
+                }
+              ]
+            },
+            {
+              "id": "s31-5-1-2",
+              "stepTitle": "Paso 2 · Proteger el desenlace",
+              "question": "Si ya has anotado el desenlace en la Casilla 5 antes de redactar, ¿qué error frecuente evitas?",
+              "clue": "Recuerda el error de la Estación 1.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Evitas quedarte sin tiempo o sin idea y entregar un «Cuento sin desenlace».",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Selecciona la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Ninguno, el esquema no afecta al final.",
+                  "isRightDirection": false,
+                  "feedback": "Tener pensado el desenlace desde el esquema te garantiza llegar bien al cierre."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-5-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Pasos de la escritura",
+            "prompt": "¿Cuál es el orden correcto del proceso de escritura en SA1?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "1. Planificar con el esquema (S6) → 2. Redactar borrador (S6) → 3. Revisar con «Mis Imprescindibles» (S7) → 4. Pasar a limpio e ilustrar (S8).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "1. Encuadernar hojas en blanco → 2. Pensar el título el último día.",
+                "isCorrect": false,
+                "wrongHintBrief": "Primero planificamos, escribimos y revisamos; al final editamos y encuadernamos."
+              },
+              {
+                "id": "rc",
+                "text": "1. Pasar a limpio sin revisar → 2. Hacer el esquema después de terminar.",
+                "isCorrect": false,
+                "wrongHintBrief": "El esquema va al principio y la revisión antes de pasar a limpio."
+              }
+            ],
+            "positiveFeedback": "¡Ruta completa dominada! Así trabajan los escritores de verdad.",
+            "socraticMiniHint": "Piensa qué va antes: el plano, el borrador, la revisión o la edición final."
+          }
+        },
+        {
+          "id": "c31-5-2",
+          "conceptTag": "bisturi-palabras-respeto",
+          "conceptLabel": "Dar una mejora concreta en el Bisturí de palabras",
+          "type": "case-analysis",
+          "typeLabel": "Pausa emocional · Bisturí",
+          "criterionId": "9.2-rev",
+          "oaId": "OA6",
+          "saberBasico": "D · Revisión entre pares como ayuda concreta con «Mis Imprescindibles»",
+          "prompt": "En la Sesión 7 (Bisturí de palabras) lees el borrador de tu pareja con la lista «Mis Imprescindibles». La historia es muy divertida, pero ves «unas botas mágico» y falta un punto antes del desenlace. ¿Qué devolución das?",
+          "contextCard": {
+            "badge": "Sesión 7 · Pausa Emocional (Bisturí de palabras)",
+            "title": "Revisar es ayudar, nunca juzgar",
+            "body": "La lista «Mis Imprescindibles» comprueba concordancia, mayúsculas y puntos para dar una pista concreta que ayude a escribir mejor.",
+            "highlight": "Riesgo de aula: corrección vaga («está bien») o comentario hiriente."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Tu historia me ha encantado por lo original del puente mágico; como mejora concreta, cambia “unas botas mágico” por “unas botas mágicas” y pon un punto antes del desenlace.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Está todo perfecto» (sin leer la lista de cotejo para terminar pronto).",
+              "isCorrect": false,
+              "wrongHintBrief": "Una corrección vaga deja errores sin arreglar antes de pasar a limpio."
+            },
+            {
+              "id": "c",
+              "text": "«Tu cuento está fatal y tienes muchos fallos» sin señalar dónde ni cómo arreglarlo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso desanima y no ayuda: el bisturí de palabras cuida al autor y propone una solución concreta."
+            }
+          ],
+          "positiveFeedback": "¡Bisturí amable y preciso! Valoraste lo bueno del cuento, señalaste el fallo exacto y propusiste el arreglo concreto.",
+          "missionConnection": "Aceptar estas pistas y aplicarlas en tu borrador demuestra madurez de autor.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-5-2-1",
+              "stepTitle": "Paso 1 · Tono de ayuda",
+              "question": "¿Cuál es la finalidad del «Bisturí de palabras» entre compañeros?",
+              "clue": "Recuerda la Pausa Emocional de esta SA.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Ayudarnos con respeto a mejorar el texto antes de pasarlo a limpio.",
+                  "isRightDirection": true,
+                  "feedback": "¡Sí! No es un juicio, sino un equipo de editores que se ayudan."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Burlar o criticar al compañero sin proponer mejoras.",
+                  "isRightDirection": false,
+                  "feedback": "Las críticas hirientes bloquean; las pistas concretas y respetuosas ayudan a crecer."
+                }
+              ]
+            },
+            {
+              "id": "s31-5-2-2",
+              "stepTitle": "Paso 2 · Evitar comentarios vagos",
+              "question": "¿Qué obliga a hacer la lista «Mis Imprescindibles» cuando encuentras un fallo?",
+              "clue": "Piensa en dos pasos: localizar y proponer.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Señalar exactamente dónde falla y proponer el arreglo concreto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahora elige la mejor devolución."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Decir «está todo bien» sin mirar.",
+                  "isRightDirection": false,
+                  "feedback": "Si decimos que está todo bien sin revisar, los fallos pasarán al libro final."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-5-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Aceptar la mejora",
+            "prompt": "Tu pareja te señala con respeto que te falta una mayúscula después de punto en el segundo párrafo. ¿Cuál es la mejor reacción de autor?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Darle las gracias, anotar la mejora y corregir la mayúscula en el borrador.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Enfadarte y no cambiar nada porque nadie toca tu texto.",
+                "isCorrect": false,
+                "wrongHintBrief": "Hasta los escritores famosos tienen editores: corregir es parte de escribir mejor."
+              },
+              {
+                "id": "rc",
+                "text": "Romper el cuento entero y empezar de cero.",
+                "isCorrect": false,
+                "wrongHintBrief": "Un pequeño fallo de mayúscula se arregla en dos segundos y tu historia sigue siendo genial."
+              }
+            ],
+            "positiveFeedback": "¡Actitud de gran escritor! Aceptar la corrección te acerca al nivel 4.",
+            "socraticMiniHint": "Corregir un fallo no borra tu talento; hace que brille aún más."
+          }
+        },
+        {
+          "id": "c31-5-3",
+          "conceptTag": "aplicar-bisturi-borrador",
+          "conceptLabel": "Aplicar «Mis Imprescindibles» a un borrador real",
+          "type": "editing-lab",
+          "typeLabel": "Cirugía del borrador",
+          "criterionId": "9.2-rev",
+          "oaId": "OA6",
+          "saberBasico": "D · Incorporar mejoras de concordancia, mayúsculas y puntos",
+          "prompt": "Aplica el bisturí completo de «Mis Imprescindibles» a este borrador para dejarlo listo antes de la Sesión 8:",
+          "contextCard": {
+            "badge": "Sesión 7 · Borrador antes de pasar a limpio",
+            "title": "Fragmento para operar",
+            "body": "«el mapa quemado guiaron a clara hasta unas cuevas misterioso allí halló el cofre»"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«El mapa quemado guio a Clara hasta unas cuevas misteriosas. Allí halló el cofre.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«El mapa quemado guiaron a Clara hasta unas cuevas misterioso. allí halló el cofre.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Faltan tres arreglos: «guio» (singular), «misteriosas» (fem. plur.) y «Allí» con mayúscula tras punto."
+            },
+            {
+              "id": "c",
+              "text": "«el mapa quemado guio a clara hasta unas cuevas misteriosas allí halló el cofre»",
+              "isCorrect": false,
+              "wrongHintBrief": "Faltan las mayúsculas («El», «Clara», «Allí») y los puntos."
+            }
+          ],
+          "positiveFeedback": "¡Operación completada con éxito! Corregiste sujeto-verbo («guio»), concordancia («cuevas misteriosas»), mayúsculas («El», «Clara», «Allí») y puntos.",
+          "missionConnection": "Con el texto ya cerrado y limpio en S7, podrás disfrutar la edición ilustrada en S8 sin prisas.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-5-3-1",
+              "stepTitle": "Paso 1 · Concordancia doble",
+              "question": "Revisa dos concordancias: «el mapa quemado guiaron» y «unas cuevas misterioso». ¿Cómo deben quedar?",
+              "clue": "Mapa = singular; cuevas = femenino plural.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«el mapa quemado guio» y «unas cuevas misteriosas».",
+                  "isRightDirection": true,
+                  "feedback": "¡Excelente! Ya arreglaste las dos concordancias."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Estaban bien como estaban.",
+                  "isRightDirection": false,
+                  "feedback": "«El mapa» (uno) no concuerda con «guiaron» (varios), ni «cuevas» con «misterioso»."
+                }
+              ]
+            },
+            {
+              "id": "s31-5-3-2",
+              "stepTitle": "Paso 2 · Punto y mayúsculas",
+              "question": "¿Dónde van el punto y las mayúsculas en el fragmento?",
+              "clue": "Inicio, nombre propio «Clara», punto antes de «Allí», «Allí» en mayúscula y punto final.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«El», «Clara», punto tras «misteriosas», «Allí» en mayúscula y punto final.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la versión completamente corregida."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No hace falta ningún punto.",
+                  "isRightDirection": false,
+                  "feedback": "Hay dos ideas claras: llegar a las cuevas y hallar el cofre."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-5-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Último repaso",
+            "prompt": "¿Qué frase está lista para pasar a limpio sin ningún fallo?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«La llave oxidada abrió la puerta secreta. Hugo entró despacio.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«La llave oxidado abrió la puerta secreta. hugo entró despacio»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Oxidada» (femenino), «Hugo» (mayúscula) y punto final."
+              },
+              {
+                "id": "rc",
+                "text": "«la llave oxidada abrieron la puerta secreta hugo entró despacio.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Faltan «La», «abrió», punto, «Hugo»."
+              }
+            ],
+            "positiveFeedback": "¡Lista para la imprenta de 3.º!",
+            "socraticMiniHint": "Revisa género/número, verbo, mayúsculas y dos puntos."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 5 · Manos de editor",
+        "prompt": "¿Cuál de los puntos de «Mis Imprescindibles» te ayudó a descubrir un fallo que antes no habías visto?"
+      }
+    },
+    {
+      "id": "e6-mundo-circulo",
+      "order": 6,
+      "title": "Mundo ilustrado, Círculo y Diana del autor",
+      "subtitle": "Edita e ilustra tu libro con mimo, lee con dicción en círculo y reflexiona con evidencias",
+      "phase": "Edición, Socialización y Cierre (5E: Elaborar / Evaluar)",
+      "sessionsRef": "Sesiones 8–10 · Actividades A8, A9 y A10",
+      "icon": "Users",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "5.1-cue",
+        "9.2-rev"
+      ],
+      "oaIds": [
+        "OA5",
+        "OA6"
+      ],
+      "saberBasicoSummary": "Edición cuidada e ilustración coherente (S8), lectura compartida en círculo con respeto (S9) y metacognición con evidencias (S10).",
+      "introStory": "¡Tu historia cobra vida en papel! Pasamos a limpio el texto ya cerrado, dibujamos una portada e ilustraciones coherentes, encuadernamos para la Biblioteca de Fantasía, compartimos en el Círculo de cuentacuentos y cerramos con «La diana de mis aventuras».",
+      "helperPoster": {
+        "title": "Guía del Autor Publicado · Sesiones 8–10",
+        "subtitle": "Calidad editorial, escucha respetuosa y reflexión con pruebas",
+        "items": [
+          {
+            "label": "EDICIÓN (S8)",
+            "detail": "Texto ya revisado → caligrafía limpia, portada e ilustración fiel a la historia."
+          },
+          {
+            "label": "CUENTACUENTOS (S9)",
+            "detail": "Dicción clara, entonación y turnos. Si hay nervios: fragmento o en pareja."
+          },
+          {
+            "label": "DIANA CON EVIDENCIA (S10)",
+            "detail": "Cada casilla que marques en «La diana de mis aventuras» lleva un ejemplo real."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c31-6-1",
+          "conceptTag": "edicion-ilustracion-coherente",
+          "conceptLabel": "Pasar a limpio e ilustrar en coherencia con el texto",
+          "type": "decision",
+          "typeLabel": "Mundo ilustrado",
+          "criterionId": "5.1-cue",
+          "oaId": "OA5",
+          "saberBasico": "B · Edición final: caligrafía, portada, ilustración coherente y encuadernación",
+          "prompt": "En la Sesión 8 (Mundo ilustrado · Ficha 7) pasas tu cuento a limpio para encuadernarlo. ¿Qué decisión asegura un libro de nivel 4 sin que el dibujo robe tiempo al texto?",
+          "contextCard": {
+            "badge": "Sesión 8 · Ficha 7 (Mundo ilustrado)",
+            "title": "Taller de edición para la Biblioteca de Fantasía",
+            "body": "El texto ya quedó cerrado y corregido en S7. Ahora cuidamos la caligrafía, la portada con título y autor, una ilustración fiel al cuento y la encuadernación.",
+            "highlight": "Riesgo de aula: que la ilustración robe tiempo al texto o no coincida con lo escrito."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Pasar primero a limpio el texto ya corregido con letra clara y márgenes limpios, y después dibujar una portada e ilustración que muestren exactamente al personaje y escenario descritos.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Pasar 30 minutos coloreando un coche de carreras aunque el cuento trate de un bosque mágico, y copiar el texto corriendo en los últimos 5 minutos.",
+              "isCorrect": false,
+              "wrongHintBrief": "La ilustración debe ser coherente con el texto y nunca robarle tiempo a la caligrafía limpia."
+            },
+            {
+              "id": "c",
+              "text": "Entregar el borrador sucio lleno de tachones y sin portada.",
+              "isCorrect": false,
+              "wrongHintBrief": "El cuento va a la Biblioteca de Fantasía para que otros compañeros lo disfruten: merece una edición cuidada."
+            }
+          ],
+          "positiveFeedback": "¡Edición de librería! Priorizar el texto limpio y luego ilustrar fielmente lo descrito crea un libro precioso para la Biblioteca de Fantasía.",
+          "missionConnection": "Así alcanzas el nivel 4 en Presentación: cuidada, limpia y atractiva.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-6-1-1",
+              "stepTitle": "Paso 1 · Orden del taller",
+              "question": "En la Sesión 8, ¿qué conviene asegurar primero antes de dedicar tiempo extra al coloreado?",
+              "clue": "Recuerda el riesgo de aula de S8.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Pasar a limpio el texto completo con buena letra y portada.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Primero el texto limpio, y después las ilustraciones."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Dibujar toda la hora y dejar el texto a medias.",
+                  "isRightDirection": false,
+                  "feedback": "Si el texto queda a medias, el lector no podrá leer tu aventura."
+                }
+              ]
+            },
+            {
+              "id": "s31-6-1-2",
+              "stepTitle": "Paso 2 · Ilustración coherente",
+              "question": "Si tu texto describe un dragón azul con una llave oxidada, ¿qué debe aparecer en la ilustración?",
+              "clue": "Texto e imagen cuentan la misma historia.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Ese dragón azul con su llave oxidada en el escenario del cuento.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Ahora elige la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Cualquier dibujo que no tenga nada que ver con la historia.",
+                  "isRightDirection": false,
+                  "feedback": "Una ilustración coherente ayuda al lector a meterse en tu mundo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-6-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Portada completa",
+            "prompt": "¿Qué tres elementos no pueden faltar en la portada de tu cuento encuadernado?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Título atractivo del cuento, nombre del autor/a e ilustración relacionada con la historia.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Solo una hoja en blanco sin título.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin título ni autor nadie sabrá qué aventura guarda tu libro en la estantería."
+              },
+              {
+                "id": "rc",
+                "text": "El texto entero apretado en la portada.",
+                "isCorrect": false,
+                "wrongHintBrief": "El texto va en las páginas interiores; la portada presenta título, autoría e imagen."
+              }
+            ],
+            "positiveFeedback": "¡Portada de libro auténtico lista para el catálogo de préstamo!",
+            "socraticMiniHint": "Mira cualquier cuento de la biblioteca: ¿qué ves siempre en su portada?"
+          }
+        },
+        {
+          "id": "c31-6-2",
+          "conceptTag": "circulo-cuentacuentos",
+          "conceptLabel": "Lectura en voz alta y apoyo ante los nervios",
+          "type": "case-analysis",
+          "typeLabel": "Círculo de cuentacuentos",
+          "criterionId": "9.2-rev",
+          "oaId": "OA6",
+          "saberBasico": "B/D · Lectura compartida con dicción, entonación y respeto de turnos",
+          "prompt": "En la Sesión 9 (Círculo de cuentacuentos) una compañera siente muchos nervios al leer delante de toda la clase. ¿Qué solución encaja mejor con el espíritu de la sesión?",
+          "contextCard": {
+            "badge": "Sesión 9 · Círculo de cuentacuentos",
+            "title": "Compartir con cuidado y respeto",
+            "body": "Leemos los cuentos encuadernados en círculo cuidando la dicción, la entonación y el respeto de turnos, y los incorporamos al catálogo de préstamo.",
+            "highlight": "Riesgo de aula: nervios al leer. Se ofrece leer un fragmento o en pareja; se valora la dicción, no la valentía."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Ofrecerle leer su fragmento favorito o hacerlo en pareja con un compañero, mientras el círculo escucha en silencio atento y después valora qué parte le gustó y por qué.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Obligarla a leer de pie a toda velocidad aunque se bloquee y reírse si se traba.",
+              "isCorrect": false,
+              "wrongHintBrief": "En el Círculo de cuentacuentos cuidamos a todos: reírse o presionar destruye la confianza."
+            },
+            {
+              "id": "c",
+              "text": "Hablar con el de al lado mientras otros compañeros leen sus cuentos.",
+              "isCorrect": false,
+              "wrongHintBrief": "La escucha activa y el respeto de turnos son parte esencial del círculo."
+            }
+          ],
+          "positiveFeedback": "¡Qué clase tan respetuosa! Dar la opción de leer un fragmento o en pareja y escuchar con atención hace que todos disfruten compartiendo sus historias.",
+          "missionConnection": "Esta escucha activa te prepara directamente para el trabajo en equipo de la radio (SA2).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-6-2-1",
+              "stepTitle": "Paso 1 · ¿Qué se valora en S9?",
+              "question": "En el Círculo de cuentacuentos, ¿qué se valora de verdad al leer en voz alta?",
+              "clue": "Mira la nota docente de la Sesión 9.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "La dicción clara, la entonación y el respeto de turnos, no el no tener nervios.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Tener nervios es normal y existen apoyos como leer un fragmento o en pareja."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Leer más rápido que nadie sin mirar al público.",
+                  "isRightDirection": false,
+                  "feedback": "Leer rápido empeora la dicción; lo importante es pronunciar claro y disfrutar."
+                }
+              ]
+            },
+            {
+              "id": "s31-6-2-2",
+              "stepTitle": "Paso 2 · El cierre del círculo",
+              "question": "Al acabar las lecturas, ¿qué compartimos en los últimos 5 minutos?",
+              "clue": "Valora positivamente el trabajo de tus compañeros.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Un cuento que nos haya gustado y por qué.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Ahora elige la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Quién se equivocó más veces.",
+                  "isRightDirection": false,
+                  "feedback": "Celebramos lo que nos emocionó y por qué."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-6-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Buena dicción",
+            "prompt": "¿Qué ayuda más a que toda la clase entienda tu cuento cuando lo lees en círculo?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Pronunciar claro, respetar las pausas de los puntos y dar expresividad a las voces de los personajes.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Taparte la boca con el libro y susurrar rapidísimo.",
+                "isCorrect": false,
+                "wrongHintBrief": "Si te tapas la boca y susurras, tu historia no llegará al círculo."
+              },
+              {
+                "id": "rc",
+                "text": "Leer sin mirar los puntos hasta quedarte sin aire.",
+                "isCorrect": false,
+                "wrongHintBrief": "Los puntos te ayudan a respirar y dar ritmo al cuento."
+              }
+            ],
+            "positiveFeedback": "¡Dicción de cuentacuentos profesional!",
+            "socraticMiniHint": "Pronuncia claro, usa los puntos para pausar y pon emoción."
+          }
+        },
+        {
+          "id": "c31-6-3",
+          "conceptTag": "diana-con-evidencia",
+          "conceptLabel": "Autoevaluarse con evidencias concretas en la Diana",
+          "type": "case-analysis",
+          "typeLabel": "La diana del autor",
+          "criterionId": "5.1-cue",
+          "oaId": "OA5",
+          "saberBasico": "F · Metacognición: «La diana de mis aventuras» con evidencias y puente a SA2",
+          "prompt": "En la Sesión 10 completas «La diana de mis aventuras» y el ticket de salida. ¿Qué alumno evita el riesgo de hacer la «diana a la ligera»?",
+          "contextCard": {
+            "badge": "Sesión 10 · La diana del autor",
+            "title": "Reflexionar con pruebas reales",
+            "body": "Nos situamos en la diana, explicamos lo que más nos ha costado y lo que más nos gusta en el ticket de salida, y abrimos el puente a la SA2 (contar por la radio).",
+            "highlight": "Riesgo de aula: diana a la ligera. Pide una evidencia concreta por cada casilla marcada."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Quien se pone un 3 o un 4 en puntuación y aporta una prueba real: «En el borrador me faltaban dos puntos, pero con “Mis Imprescindibles” los puse y lo leí fluido en el círculo».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Quien marca todo en el nivel 4 en dos segundos sin leer los ejes ni explicar por qué.",
+              "isCorrect": false,
+              "wrongHintBrief": "Marcar sin pensar ni dar evidencias es hacer la diana a la ligera y no ayuda a aprender."
+            },
+            {
+              "id": "c",
+              "text": "Quien deja el ticket de salida en blanco porque ya entregó el cuento ayer.",
+              "isCorrect": false,
+              "wrongHintBrief": "Reflexionar sobre lo que más costó y lo que más gustó consolida el aprendizaje para SA2."
+            }
+          ],
+          "positiveFeedback": "¡Autoevaluación de nivel 4! Justificar tu nota con una evidencia real demuestra que eres dueño de tu aprendizaje.",
+          "missionConnection": "¡Has superado las 6 estaciones! Ya puedes entrar al Taller de Edición de la Biblioteca de Fantasía.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s31-6-3-1",
+              "stepTitle": "Paso 1 · Qué es una evidencia",
+              "question": "Si dices «mejoré mi concordancia», ¿cuál es una evidencia concreta que lo demuestra?",
+              "clue": "Busca un ejemplo real sacado de tus fichas o tu cuento.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«Corregí “las hadas veloz” por “las hadas veloces” en mi borrador de la Ficha 6.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso es una prueba observable de tu mejora."
+                },
+                {
+                  "id": "s1b",
+                  "text": "«Porque sí.»",
+                  "isRightDirection": false,
+                  "feedback": "«Porque sí» no muestra ninguna evidencia real de tu trabajo."
+                }
+              ]
+            },
+            {
+              "id": "s31-6-3-2",
+              "stepTitle": "Paso 2 · Mirar hacia SA2",
+              "question": "¿Cómo nos sirve lo aprendido en SA1 cuando lleguemos a la siguiente misión (SA2: La radio de nuestra clase)?",
+              "clue": "Piensa en el hilo conductor «escribir para que me entiendan».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La concordancia, los puntos como pausas y la buena dicción nos servirán directamente para escribir guiones y hablar en la radio.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante puente hacia SA2! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No tiene ninguna relación.",
+                  "isRightDirection": false,
+                  "feedback": "Todo lo aprendido sobre frases claras, puntuación y dicción te da ventaja en SA2."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r31-6-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Ticket de salida",
+            "prompt": "¿Qué dos preguntas clave respondemos en el ticket de salida de la Sesión 10?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Lo que más me ha costado y lo que más me gusta de mi cuento y de lo aprendido.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Cuántas páginas tienen los cuentos de los demás.",
+                "isCorrect": false,
+                "wrongHintBrief": "El ticket de salida mira tu propio proceso: logros y dificultades superadas."
+              },
+              {
+                "id": "rc",
+                "text": "Ninguna, se entrega vacío.",
+                "isCorrect": false,
+                "wrongHintBrief": "Siempre cerramos reflexionando sobre nuestro aprendizaje."
+              }
+            ],
+            "positiveFeedback": "¡Cierre perfecto de autor!",
+            "socraticMiniHint": "Reconocer qué te costó y qué te gustó te ayuda a crecer en la siguiente SA."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 6 · Autor en la Biblioteca",
+        "prompt": "¿Qué es lo que más orgullo te da de ver tu cuento encuadernado listo para que lo lean tus compañeros?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Taller de Edición · Biblioteca de Fantasía",
+    "subtitle": "Simulador de Creación de tu Cuento Ilustrado (5 decisiones alineadas con la rúbrica de SA1)",
+    "intro": "¡Bienvenido al taller de autores de 3.º! Elige tu formato DUA de creación y el objeto mágico de La Caja de los Mundos, y toma 5 decisiones clave (estructura inicio-nudo-desenlace, sujeto-predicado y concordancia, puntuación, revisión «Mis Imprescindibles» y edición + lectura en círculo) para publicar tu libro en la Biblioteca de Fantasía.",
+    "formats": [
+      {
+        "id": "fmt-manuscrito",
+        "title": "Cuento manuscrito encuadernado",
+        "subtitle": "Escrito a mano con caligrafía cuidada, portada propia, ilustraciones y encuadernación artesanal.",
+        "icon": "BookOpen",
+        "strengths": "Producto tangible listo para el catálogo de préstamo de la Biblioteca de Fantasía del aula."
+      },
+      {
+        "id": "fmt-organizador-visual",
+        "title": "Edición con Organizador Visual",
+        "subtitle": "Planificación casilla a casilla con apoyos visuales (diccionario de adjetivos y señales de tráfico).",
+        "icon": "FileText",
+        "strengths": "Divide la escritura en metas cortas visibles, ideal para sostener la atención paso a paso."
+      },
+      {
+        "id": "fmt-voz-texto",
+        "title": "Borrador Voz a Texto + Libro Ilustrado",
+        "subtitle": "Dictado inicial de apoyo voz a texto (DUA) para volcar la historia, revisado y pasado a limpio con dibujos.",
+        "icon": "Sparkles",
+        "strengths": "Desbloquea la creatividad y permite centrar la energía en concordancia, puntuación e ilustración."
+      }
+    ],
+    "topics": [
+      {
+        "id": "llave-oxidada",
+        "title": "La llave oxidada y la puerta del árbol",
+        "globalHook": "La curiosidad abre puertas hacia mundos donde los libros y las ideas cobran vida.",
+        "personalHook": "Tu protagonista encuentra una llave oxidada en el patio que abre un pasadizo secreto.",
+        "badge": "Objeto 1 · La Caja de los Mundos",
+        "emoji": "🗝️"
+      },
+      {
+        "id": "pluma-dorada",
+        "title": "La pluma dorada y el cielo de papel",
+        "globalHook": "La imaginación y la amistad permiten superar cualquier miedo o tormenta.",
+        "personalHook": "Una pluma dorada hace flotar todo lo que dibuja tu personaje hasta que se pierde en las nubes.",
+        "badge": "Objeto 2 · La Caja de los Mundos",
+        "emoji": "🪶"
+      },
+      {
+        "id": "mapa-quemado",
+        "title": "El mapa quemado de la isla escondida",
+        "globalHook": "Explorar con ingenio y cooperación ayuda a resolver misterios antiguos.",
+        "personalHook": "Un mapa medio quemado señala una isla secreta donde falta la última pieza para salvar el valle.",
+        "badge": "Objeto 3 · La Caja de los Mundos",
+        "emoji": "🗺️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim31-1",
+        "order": 1,
+        "title": "1 · Elementos y estructura del cuento",
+        "instruction": "Diseña la columna vertebral de tu historia (Sesiones 2 y 6 · Fichas 2 y 6): presenta personajes y escenario y encadena inicio, nudo y desenlace.",
+        "rubricDimensionId": "rub-est",
+        "criterionId": "4.1-est",
+        "tip": "Evita el error frecuente «Cuento sin desenlace»: asegúrate de que el final resuelva el problema del nudo.",
+        "options": [
+          {
+            "id": "s31-1-a",
+            "label": "Escribir frases sueltas sin personajes claros ni orden, y poner «Fin» sin resolver nada.",
+            "previewText": "[Sin estructura]: «Había algo mágico y pasó una cosa rara y luego un ruido. Fin.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no se distinguen las partes ni los elementos del cuento."
+          },
+          {
+            "id": "s31-1-b",
+            "label": "Presentar al personaje y empezar un problema, pero dejar el final confuso o cortado en seco.",
+            "previewText": "[Estructura confusa · Sin desenlace]: «Lucía encontró el objeto mágico en el bosque y cayó en una trampa oscura. Fin.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): aparecen algunos elementos, pero la estructura queda incompleta sin desenlace claro."
+          },
+          {
+            "id": "s31-1-c",
+            "label": "Construir una estructura clara y bien encadenada: inicio atractivo con protagonista y escenario, nudo emocionante con reto y desenlace redondo que cierra la historia.",
+            "previewText": "[Estructura Nivel 4]: Inicio (presenta protagonista, escenario y objeto mágico) → Nudo (un contratiempo amenaza el mundo mágico) → Desenlace (el protagonista usa su ingenio, resuelve el reto y regresa transformado).",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): estructura clara y bien encadenada, con un nudo y un desenlace que cierran la historia."
+          },
+          {
+            "id": "s31-1-d",
+            "label": "Incluir personajes, escenario y las tres partes reconocibles (inicio, nudo y desenlace).",
+            "previewText": "[Estructura reconocible]: Se distinguen el inicio con el personaje y el lugar, el problema del nudo y la solución final.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): personajes, escenario e inicio-nudo-desenlace reconocibles; encadenarlos con aún más tensión y cierre redondo te sube al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim31-2",
+        "order": 2,
+        "title": "2 · Sujeto, predicado y concordancia",
+        "instruction": "Retrata a tu personaje y redacta las acciones (Sesiones 3 y 4 · Fichas 3 y 4) cuidando la relación sujeto-verbo y la concordancia sustantivo-adjetivo.",
+        "rubricDimensionId": "rub-sp",
+        "criterionId": "9.1-con",
+        "tip": "Comprueba siempre género y número («el gigante aterrador», «las hadas veloces») y que sujeto y verbo concuerden.",
+        "options": [
+          {
+            "id": "s31-2-a",
+            "label": "Dejar errores frecuentes de concordancia como «las hadas veloz abrió la puertas mágico».",
+            "previewText": "[Errores frecuentes]: «Las hadas veloz encontró unas puertas mágico y entró rápido.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): frases con errores frecuentes de concordancia que dificultan entender la escena."
+          },
+          {
+            "id": "s31-2-b",
+            "label": "Acierto en la mayoría de frases, pero se cuela alguna discordancia que hace chirriar la lectura.",
+            "previewText": "[Concordancia irregular]: «La exploradora valiente cruzó el puente antiguo y vieron unas luciérnagas brillante.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): concordancia irregular; revisa los plurales y géneros antes de seguir."
+          },
+          {
+            "id": "s31-2-c",
+            "label": "Construir frases variadas y muy expresivas con sujeto y predicado claros y sustantivos y adjetivos precisos que concuerdan siempre.",
+            "previewText": "[Gramática viva · Nivel 4]: «La joven exploradora observó el valle silencioso. Entre los árboles altísimos volaban las hadas veloces con sus linternas doradas.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): frases variadas y bien construidas, con sustantivos y adjetivos que concuerdan siempre."
+          },
+          {
+            "id": "s31-2-d",
+            "label": "Construir oraciones simples correctas con buena concordancia de sujeto, sustantivo y adjetivo.",
+            "previewText": "[Oraciones correctas]: «La exploradora valiente cruzó el bosque oscuro y encontró la llave oxidada.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): oraciones simples con concordancia correcta; enriquecer la variedad y precisión de adjetivos te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim31-3",
+        "order": 3,
+        "title": "3 · Puntuación: punto y mayúscula",
+        "instruction": "Coloca las «señales de tráfico» en tu relato (Sesión 5 · Ficha 5): separa las ideas con punto y abre con mayúscula tras cada punto y en nombres propios.",
+        "rubricDimensionId": "rub-pun",
+        "criterionId": "9.1-pun",
+        "tip": "Lee tu párrafo en voz alta: el punto va donde la voz para porque termina una idea, nunca de forma mecánica al final de cada renglón.",
+        "options": [
+          {
+            "id": "s31-3-a",
+            "label": "Escribir todo el cuento seguido sin apenas puntos ni mayúsculas.",
+            "previewText": "[Sin señales]: «entonces nora giró la llave y se abrió un pasadizo brillante y todos entraron felices»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): apenas usa puntos ni mayúsculas; el lector se pierde al leer."
+          },
+          {
+            "id": "s31-3-b",
+            "label": "Poner algunos puntos, pero de manera irregular o olvidando mayúsculas después de punto.",
+            "previewText": "[Uso irregular]: «Nora giró la. Llave y se abrió el pasadizo. entonces entraron despacio»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): uso irregular que dificulta la lectura; lee en voz alta para ajustar las paradas."
+          },
+          {
+            "id": "s31-3-c",
+            "label": "Puntuar con seguridad cada idea con punto y mayúscula (inicio, tras punto y nombres propios) logrando una lectura fluida y con gran ritmo.",
+            "previewText": "[Puntuación fluida · Nivel 4]: «Nora giró la llave oxidada. Al instante, una puerta invisible se iluminó en el roble. Ella respiró hondo y cruzó hacia el valle Esmeralda.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): puntúas con seguridad; el texto se lee con fluidez y buen ritmo."
+          },
+          {
+            "id": "s31-3-d",
+            "label": "Separar las ideas principales con punto y mayúscula con muy pocos fallos.",
+            "previewText": "[Puntuación clara]: «Nora giró la llave oxidada. Se abrió una puerta en el árbol. Entonces entró despacio.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): separas las ideas con punto y mayúscula con pocos fallos."
+          }
+        ]
+      },
+      {
+        "id": "sim31-4",
+        "order": 4,
+        "title": "4 · Proceso de escritura y Bisturí de palabras",
+        "instruction": "Aplica el proceso completo (Sesiones 6 y 7 · Ficha 6 y «Mis Imprescindibles»): planifica con el esquema, recibe la pista de tu pareja y realiza tu propia autorrevisión.",
+        "rubricDimensionId": "rub-rev",
+        "criterionId": "9.2-rev",
+        "tip": "El Bisturí de palabras es ayuda mutua: escucha la pista concreta de tu pareja y haz una segunda lectura propia para pulir detalles.",
+        "options": [
+          {
+            "id": "s31-4-a",
+            "label": "No completar el organizador previo y pasar a limpio sin revisar ni incorporar ninguna mejora.",
+            "previewText": "[Sin planificación ni revisión]: Borrador improvisado que pasa directo al libro con fallos sin corregir.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no planifica ni incorpora mejoras; falta seguir el proceso de escritura."
+          },
+          {
+            "id": "s31-4-b",
+            "label": "Rellenar solo medio esquema o corregir únicamente una falta suelta sin mirar «Mis Imprescindibles».",
+            "previewText": "[Proceso incompleto]: Esquema a medias y revisión muy superficial.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): planifica de forma incompleta o corrige poco; completa el esquema y toda la lista de cotejo."
+          },
+          {
+            "id": "s31-4-c",
+            "label": "Completar todo el organizador gráfico casilla a casilla, aplicar la mejora concreta acordada en el Bisturí de palabras y añadir mejoras propias tras una autorrevisión a fondo.",
+            "previewText": "[Proceso Ejemplar · Nivel 4]: Organizador completo (personaje, escenario, 3 partes) + cotejo «Mis Imprescindibles» aplicado + mejora propia de vocabulario y ritmo antes de la edición final.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): planificas, revisas a fondo y añades mejoras propias fruto de tu autorrevisión."
+          },
+          {
+            "id": "s31-4-d",
+            "label": "Planificar el cuento con el organizador gráfico y aplicar en el borrador la mejora acordada con tu pareja.",
+            "previewText": "[Planificación y mejora]: Esquema completo y corrección incorporada siguiendo «Mis Imprescindibles».",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): planificas con el esquema y aplicas la mejora acordada; añadir una autorrevisión propia te lleva al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim31-5",
+        "order": 5,
+        "title": "5 · Presentación ilustrada y Círculo de cuentacuentos",
+        "instruction": "Edita y comparte tu obra (Sesiones 8 y 9 · Ficha 7): pasa a limpio con buena letra, ilustra en coherencia con el cuento, encuaderna y lee con expresividad en el círculo.",
+        "rubricDimensionId": "rub-pre",
+        "criterionId": "5.1-cue",
+        "tip": "El texto ya está cerrado en S7: en S8 luce tu caligrafía e ilustración coherente, y en S9 lee con claridad (o un fragmento/en pareja si hay nervios).",
+        "options": [
+          {
+            "id": "s31-5-a",
+            "label": "Entregar hojas arrugadas sin encuadernar ni portada y leer de forma inaudible.",
+            "previewText": "[Presentación descuidada]: Sin portada, sin encuadernar, texto con tachones y lectura poco clara.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): presentación descuidada y lectura sin claridad.",
+            "imageSvgId": "tale-alert",
+            "attribution": "Alerta de Biblioteca · Revisa caligrafía, portada, ilustración y dicción"
+          },
+          {
+            "id": "s31-5-b",
+            "label": "Hacer un dibujo apresurado que no coincide del todo con el texto o leer con poca claridad en algunos tramos.",
+            "previewText": "[Presentación mejorable]: Portada sencilla, ilustración parcial y lectura desigual en el círculo.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): presentación mejorable o lectura poco clara; ensaya la dicción y cuida los detalles.",
+            "imageSvgId": "tale-map",
+            "attribution": "Borrador ilustrado · Conviene alinear ilustración y pulir la lectura"
+          },
+          {
+            "id": "s31-5-c",
+            "label": "Encuadernar un cuento con caligrafía cuidada, portada atractiva e ilustraciones fieles al relato, y leer en el Círculo de cuentacuentos con dicción y expresividad que atrapan al grupo.",
+            "previewText": "[Edición de Lujo · Biblioteca de Fantasía]: Caligrafía limpia, portada con título y autor, ilustraciones coherentes, encuadernación cuidada y lectura expresiva en el Círculo lista para el catálogo de préstamo.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): presentación cuidada y atractiva; lees con expresividad que capta a quien escucha.",
+            "imageSvgId": "tale-key",
+            "attribution": "Biblioteca de Fantasía · 3.º de Primaria · Cuento encuadernado (CC BY 4.0)"
+          },
+          {
+            "id": "s31-5-d",
+            "label": "Presentar el cuento limpio, ilustrado y encuadernado, y leerlo en voz alta con buena dicción respetando los turnos.",
+            "previewText": "[Libro limpio e ilustrado]: Caligrafía legible, dibujo coherente y buena dicción en el Círculo de cuentacuentos.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): cuento limpio e ilustrado y lectura con dicción adecuada; sumar aún más expresividad y mimo visual te lleva al nivel 4.",
+            "imageSvgId": "tale-feather",
+            "attribution": "Biblioteca de Fantasía · Edición escolar limpia (CC BY 4.0)"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · La Diana de mis Aventuras",
+      "dianaPrompt": "Sitúate con sinceridad en tus logros como escritor de cuentos y piensa una evidencia real por cada eje (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        {
+          "id": "estructura-cuento",
+          "label": "Organizar mi cuento con inicio, nudo y desenlace claro"
+        },
+        {
+          "id": "sujeto-concordancia",
+          "label": "Cuidar sujeto, predicado y concordancia de sustantivo y adjetivo"
+        },
+        {
+          "id": "senales-puntuacion",
+          "label": "Usar el punto y la mayúscula leyendo en voz alta"
+        },
+        {
+          "id": "bisturi-circulo",
+          "label": "Revisar con «Mis Imprescindibles» y leer con dicción en círculo"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida (Puente a SA2 · La radio de nuestra clase): ¿qué gran aprendizaje te llevas de tu primera aventura de papel?",
+      "exitTicketChoices": [
+        "Que planificar primero con el organizador gráfico (inicio, nudo y desenlace) me ayuda a escribir una historia completa sin quedarme sin final.",
+        "Que la concordancia (sustantivo + adjetivo y sujeto + verbo) y las señales de tráfico (punto y mayúscula) hacen que cualquiera entienda mi cuento al leerlo.",
+        "Que el «Bisturí de palabras» entre parejas es una ayuda genial: aceptar una pista concreta hace que mi texto mejore muchísimo.",
+        "Que ver mi cuento ilustrado y encuadernado en la Biblioteca de Fantasía me da ilusión para el siguiente reto: ¡contar historias por la radio en SA2!"
+      ]
+    }
+  }
+}
