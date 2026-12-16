@@ -250,7 +250,11 @@ export type IllustrationSvgId =
   | 'manual-corridor'
   | 'manual-patio'
   | 'manual-materials'
-  | 'manual-alert';
+  | 'manual-alert'
+  | 'podcast-ocean'
+  | 'podcast-climate'
+  | 'podcast-water'
+  | 'podcast-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

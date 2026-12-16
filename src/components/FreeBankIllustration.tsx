@@ -40,6 +40,139 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'podcast-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          UNA SOLA FUENTE · LECTURA MONÓTONA
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de Estudio de Divulgación
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: contrasta al menos dos fuentes fiables, evita exagerar datos y marca pausas y énfasis en el guion para que la voz se oiga nítida.
+        </p>
+      </div>
+    );
+  }
+
+  const isPodcastTopic =
+    topicId === 'ods-oceano' ||
+    topicId === 'ods-clima' ||
+    topicId === 'ods-agua' ||
+    imageId === 'podcast-ocean' ||
+    imageId === 'podcast-climate' ||
+    imageId === 'podcast-water';
+
+  if (isPodcastTopic) {
+    const podTheme =
+      topicId === 'ods-clima'
+        ? 'climate'
+        : topicId === 'ods-agua'
+        ? 'water'
+        : topicId === 'ods-oceano'
+        ? 'ocean'
+        : imageId === 'podcast-climate'
+        ? 'climate'
+        : imageId === 'podcast-water'
+        ? 'water'
+        : 'ocean';
+
+    const cfg =
+      podTheme === 'climate'
+        ? {
+            border: 'border-amber-200',
+            bg: 'from-amber-50 via-parchment-100 to-emerald-50',
+            stroke: '#D97706',
+            headerBg: '#FEF3C7',
+            headerText: '#92400E',
+            title: 'PODCAST · ODS 13 · ACCIÓN POR EL CLIMA',
+            badge: '2+ FUENTES · REGISTRO FORMAL · PROSODIA ✓',
+            waveColor: '#D97706',
+            accent: '#059669',
+            tag: 'CALOR URBANO Y SOMBRA',
+          }
+        : podTheme === 'water'
+        ? {
+            border: 'border-sky-200',
+            bg: 'from-sky-50 via-parchment-100 to-teal-50',
+            stroke: '#0284C7',
+            headerBg: '#E0F2FE',
+            headerText: '#075985',
+            title: 'PODCAST · ODS 6 · HUELLA HÍDRICA Y AHORRO',
+            badge: '2+ FUENTES · REGISTRO FORMAL · PROSODIA ✓',
+            waveColor: '#0284C7',
+            accent: '#0D9488',
+            tag: 'AGUA LIMPIA EN EL COLE',
+          }
+        : {
+            border: 'border-indigo-200',
+            bg: 'from-sky-50 via-parchment-100 to-indigo-50',
+            stroke: '#0369A1',
+            headerBg: '#E0F2FE',
+            headerText: '#0C4A6E',
+            title: 'PODCAST · ODS 14 · MICROPLÁSTICOS Y OCÉANO',
+            badge: '2+ FUENTES · REGISTRO FORMAL · PROSODIA ✓',
+            waveColor: '#0369A1',
+            accent: '#4F46E5',
+            tag: 'VIDA SUBMARINA EN ACCIÓN',
+          };
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className={`w-full h-36 rounded-xl border ${cfg.border} bg-gradient-to-b ${cfg.bg}`}
+        role="img"
+        aria-label={`Estudio de grabación de podcast científico sobre ${cfg.title}`}
+      >
+        <rect x="22" y="18" width="356" height="144" rx="12" fill="#FFFFFF" stroke={cfg.stroke} strokeWidth="2" />
+        <rect x="22" y="18" width="356" height="28" rx="12" fill={cfg.headerBg} />
+        <text x="200" y="36" fontSize="9" fontWeight="800" textAnchor="middle" fill={cfg.headerText}>
+          {cfg.title}
+        </text>
+        {/* Micrófono de estudio */}
+        <rect x="44" y="60" width="68" height="84" rx="10" fill="#F8FAFC" stroke={cfg.stroke} strokeWidth="1.5" />
+        <rect x="68" y="70" width="20" height="32" rx="10" fill={cfg.stroke} />
+        <path d="M60 92 A18 18 0 0 0 96 92" fill="none" stroke={cfg.stroke} strokeWidth="2" />
+        <line x1="78" y1="110" x2="78" y2="124" stroke={cfg.stroke} strokeWidth="2" />
+        <line x1="66" y1="124" x2="90" y2="124" stroke={cfg.stroke} strokeWidth="2.5" strokeLinecap="round" />
+        <circle cx="98" cy="70" r="4" fill="#E11D48" />
+        <text x="78" y="138" fontSize="6.8" fontWeight="800" textAnchor="middle" fill="#E11D48">
+          EN EL AIRE
+        </text>
+        {/* Onda sonora + Guion con pausas */}
+        <rect x="124" y="60" width="238" height="50" rx="8" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1.2" />
+        <text x="136" y="74" fontSize="7" fontWeight="700" fill={cfg.headerText}>
+          GUION: ENGANCHA → EXPLICA → INVITA A ACTUAR
+        </text>
+        {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17].map((i) => {
+          const heights = [8, 16, 22, 12, 6, 18, 26, 14, 10, 24, 18, 8, 14, 22, 16, 10, 18, 9];
+          const h = heights[i % heights.length];
+          return (
+            <rect
+              key={i}
+              x={138 + i * 12}
+              y={94 - h / 2}
+              width="5"
+              height={h}
+              rx="2.5"
+              fill={i % 4 === 0 ? cfg.accent : cfg.waveColor}
+            />
+          );
+        })}
+        {/* Insignia inferior */}
+        <rect x="124" y="118" width="144" height="26" rx="7" fill={cfg.headerBg} />
+        <text x="196" y="134" fontSize="7" fontWeight="800" textAnchor="middle" fill={cfg.headerText}>
+          {cfg.tag}
+        </text>
+        <rect x="274" y="118" width="88" height="26" rx="7" fill="#ECFDF5" stroke="#34D399" strokeWidth="1.2" />
+        <text x="318" y="134" fontSize="6.8" fontWeight="800" textAnchor="middle" fill="#065F46">
+          GALA S9 · RIGOR ✓
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'manual-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

@@ -1,0 +1,2795 @@
+{
+  "id": "sa2",
+  "code": "SA2",
+  "title": "Divulgadores científicos",
+  "subtitle": "Conviértete en divulgador: elige un ODS, investígalo y crea un podcast que explique el problema y anime a actuar.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "5.º de Primaria · Tercer Ciclo",
+  "trimester": "1.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · La palabra que transforma: describir, divulgar y convivir",
+  "mission": {
+    "badge": "Misión SA2 · Estudio de Divulgación Científica",
+    "headline": "¡Investiga un ODS con rigor y estrena tu podcast en la Gala de Divulgación!",
+    "contextStory": "Nuestro aula se ha convertido en un estudio de divulgación. Al escuchar fragmentos de podcasts científicos reales sobre el océano y el clima nos hacemos una pregunta clave: ¿cómo consiguen explicar problemas enormes de forma tan clara y creíble? No opinando sin pruebas, sino contrastando fuentes, usando un registro formal preciso y cuidando su voz. Ahora tu equipo elige un aspecto concreto de un ODS para investigar, escribir su guion y grabar un podcast que informe y anime a actuar.",
+    "challengeQuestion": "¿Cómo podemos investigar un Objetivo de Desarrollo Sostenible en varias fuentes fiables, separar datos de opiniones y producir un podcast con registro formal y buena prosodia que explique el problema e invite a actuar?",
+    "finalProductTitle": "Podcast científico de divulgación sobre un ODS (o vídeo-ensayo)",
+    "finalProductDescription": "Un episodio de divulgación científica (en formato podcast de audio, vídeo-ensayo o guion radiofónico ilustrado en directo) basado en al menos dos fuentes contrastadas, glosario técnico propio, registro formal claro, estructura en tres partes (engancha, explica, invita a actuar), revisión cruzada en Mesa de redacción y estreno en la Gala de Divulgación.",
+    "emotionalPause": "Divulgar ciencia exige honestidad intelectual: no exagerar ni manipular datos para convencer. Y en la Gala practicamos la escucha crítica y respetuosa, valorando cada podcast con criterio y sin descalificar.",
+    "campBaseNote": "Supera las 6 estaciones del estudio (A1–A10) para desbloquear el Estudio de Producción de tu Podcast ODS. Si tropiezas en algún reto, el tutor te guiará con pistas socráticas paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Divulgación científica (Podcast)",
+      "definition": "Explicar conocimientos y datos comprobados sobre un reto real (como un ODS) de manera clara, rigurosa y atractiva para que cualquier oyente los comprenda y quiera actuar.",
+      "example": "Un episodio de 3 minutos que explica con datos de la ONU cómo reducir plásticos de un solo uso en el colegio.",
+      "supportNote": "EN: Science communication podcast · VA: Divulgació científica · AR: التوعية العلمية (بودكاست)"
+    },
+    {
+      "term": "Contraste de fuentes",
+      "definition": "Comprobar una información en al menos dos fuentes fiables e independientes, preguntándose siempre «¿quién lo dice y cómo lo sabe?» antes de darla por válida.",
+      "example": "Verificar una cifra sobre ahorro de agua comparando un informe oficial de la ONU y una enciclopedia científica escolar.",
+      "supportNote": "EN: Cross-checking sources · VA: Contrast de fonts · AR: التحقق من المصادر ومقارنتها"
+    },
+    {
+      "term": "Dato frente a opinión",
+      "definition": "Un dato es un hecho comprobable y medible con fuente verificable; una opinión es una valoración personal que puede disfrazarse de dato si no se revisa con espíritu crítico.",
+      "example": "Dato: «Según la UNESCO, el 80 % de los residuos marinos son plásticos.» Opinión: «Los océanos son el lugar más bonito del mundo.»",
+      "supportNote": "EN: Fact vs. opinion · VA: Dada enfront d'opinió · AR: الحقيقة مقابل الرأي"
+    },
+    {
+      "term": "Léxico técnico (Glosario ODS)",
+      "definition": "Conjunto de palabras precisas propias de un tema científico que dan credibilidad al podcast y deben explicarse con un ejemplo propio comprensible para la audiencia.",
+      "example": "Microplástico: fragmento de plástico menor de 5 mm que llega al mar, como las fibras que suelta una prenda sintética al lavarla.",
+      "supportNote": "EN: Technical vocabulary · VA: Lèxic tècnic · AR: المصطلحات العلمية المتخصصة"
+    },
+    {
+      "term": "Registro formal claro",
+      "definition": "Forma cuidada, precisa y respetuosa de hablar ante un público, evitando expresiones coloquiales («un montón de rollos») pero sin volverse rebuscado ni difícil de entender.",
+      "example": "En vez de «un montón de bichos la palman por la basura», decir «numerosas especies marinas sufren graves daños por los residuos plásticos».",
+      "supportNote": "EN: Clear formal register · VA: Registre formal clar · AR: الأسلوب الرسمي الواضح"
+    },
+    {
+      "term": "Prosodia y locución",
+      "definition": "Manejo expresivo de la voz al grabar el podcast: entonación variada, ritmo equilibrado, pausas marcadas en el guion y énfasis en las palabras clave para sostener la atención.",
+      "example": "Marcar con «/» una pausa antes de dar un dato impactante y subrayar la palabra clave que se quiere enfatizar.",
+      "supportNote": "EN: Prosody & voice delivery · VA: Prosòdia i locució · AR: التنغيم والإلقاء الصوتي"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE3",
+      "title": "Producción oral y multimodal con buena prosodia",
+      "officialText": "Producir textos orales y multimodales con coherencia, claridad y registro adecuados para expresar ideas, sentimientos y conceptos; construir conocimiento; establecer vínculos personales; y participar con autonomía y una actitud cooperativa y empática en interacciones orales variadas."
+    },
+    {
+      "id": "CE5",
+      "title": "Producción de textos escritos y multimodales",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE6",
+      "title": "Alfabetización informacional y contraste de fuentes",
+      "officialText": "Buscar, seleccionar y contrastar información procedente de dos o más fuentes, de forma planificada, evaluando su fiabilidad y reconociendo algunos riesgos de manipulación y desinformación, para transformarla en conocimiento y para comunicarla de manera creativa, adoptando un punto de vista personal y respetuoso con la propiedad intelectual."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión sobre el lenguaje, revisión y ética",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "6.1-fue",
+      "competencyId": "CE6",
+      "oaId": "OA1",
+      "oaTitle": "Buscar y contrastar información en fuentes diversas, evaluando su fiabilidad y distinguiendo dato de opinión",
+      "saberBasico": "B · Alfabetización informacional: acotar el ODS, buscar en al menos dos fuentes fiables y distinguir dato frente a opinión (A1–A3 · Fichas 1–3)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL3",
+        "CD1",
+        "CD2"
+      ],
+      "classroomRisk": "Elegir un ODS demasiado amplio, copiar el primer resultado de internet o confundir «lo dice internet» / opiniones disfrazadas de dato con información contrastada.",
+      "teacherInterventionTip": "Dejar visible el cartel «¿Quién lo dice y cómo lo sabe?» (Ficha 2–3) y exigir siempre mínimo dos fuentes fiables anotando de dónde sale cada dato."
+    },
+    {
+      "id": "9.1-reg",
+      "competencyId": "CE9",
+      "oaId": "OA3",
+      "oaTitle": "Emplear un registro formal y el léxico específico de los ODS con precisión",
+      "saberBasico": "D · Reflexión sobre la lengua: glosario técnico con ejemplos propios y transformación del registro coloquial al formal claro (A4–A5 · Fichas 4–5)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Copiar definiciones del diccionario sin entenderlas o confundir el registro formal con un lenguaje complicado y rebuscado.",
+      "teacherInterventionTip": "Pedir siempre un ejemplo propio por término en la Ficha 4 y recordar en la Ficha 5 que formal significa claro, preciso y respetuoso, nunca rebuscado."
+    },
+    {
+      "id": "6.2-sin",
+      "competencyId": "CE6",
+      "oaId": "OA2",
+      "oaTitle": "Sintetizar información multimodal (vídeo, infografía, texto) en un mensaje propio y coherente",
+      "saberBasico": "B · Síntesis y recreación de información de fuentes diversas con palabras propias y cita de fuentes (A2, A6)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL3",
+        "CD2",
+        "CD3"
+      ],
+      "classroomRisk": "Error frecuente de la unidad: «Copiar y pegar de una sola fuente» sin reelaborar las ideas con palabras propias ni citar de dónde procede cada dato.",
+      "teacherInterventionTip": "Si a partir de A5 persiste el copia y pega de una sola fuente, parar y aplicar la ficha de refuerzo: contrastar dos fuentes y explicar la idea con palabras propias."
+    },
+    {
+      "id": "5.1-gui",
+      "competencyId": "CE5",
+      "oaId": "OA4",
+      "oaTitle": "Planificar y redactar el guion del podcast con coherencia y adecuación",
+      "saberBasico": "B · Producción escrita del guion radiofónico: entrada que engancha, desarrollo que explica con rigor y llamada a la acción con transiciones ágiles (A6)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD3"
+      ],
+      "classroomRisk": "Convertir el guion en un «muro de datos» sueltos y aburridos sin hilo conductor ni llamada final a la acción.",
+      "teacherInterventionTip": "Mantener visible la plantilla de guion en tres bloques (Engancha → Explica → Invita a actuar) y leer en voz alta las transiciones para comprobar cómo suenan."
+    },
+    {
+      "id": "9.2-rev",
+      "competencyId": "CE9",
+      "oaId": "OA6",
+      "oaTitle": "Revisar textos propios y ajenos y reflexionar sobre el impacto ético del mensaje",
+      "saberBasico": "D · Revisión cruzada con la Lista de cotejo del editor (rigor de datos y registro) y reflexión ética en la Diana del divulgador (A7, A10)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "CC2",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Revisar solo faltas de ortografía ignorando el rigor de las fuentes o el tono formal, exagerar cifras para impactar o hacer una reflexión ética de compromiso sin ejemplos reales.",
+      "teacherInterventionTip": "Usar la Lista de cotejo del editor en S7 (2 mejoras concretas de rigor y registro) y preguntar en S10 por un momento concreto en que dudaron de una fuente."
+    },
+    {
+      "id": "3.1-pod",
+      "competencyId": "CE3",
+      "oaId": "OA5",
+      "oaTitle": "Producir un texto oral con entonación, ritmo y registro adecuados, apoyado en soporte digital",
+      "saberBasico": "B · Producción oral y escucha crítica: ensayo con marcas prosódicas, grabación del podcast y feedback respetuoso en la Gala de divulgación (A8–A9)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CCL5",
+        "CD3"
+      ],
+      "classroomRisk": "Leer de corrido con voz monótona o inaudible en la grabación (S8), o dar feedback vago o descalificador en la Gala (S9).",
+      "teacherInterventionTip": "Marcar en el guion pausas (/) y palabras a enfatizar antes de pulsar REC, y usar en S9 la hoja de feedback (una cosa que funciona + una mejora amable)."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-fue",
+      "criterionId": "6.1-fue",
+      "dimension": "Búsqueda y contraste de fuentes",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Usa una sola fuente sin valorarla."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Usa dos fuentes pero no distingue bien dato de opinión."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Contrasta al menos dos fuentes y separa datos de opiniones."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Contrasta varias fuentes, detecta sesgos y justifica por qué unas son más fiables."
+        }
+      ]
+    },
+    {
+      "id": "rub-reg",
+      "criterionId": "9.1-reg",
+      "dimension": "Registro y léxico técnico",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Registro coloquial y sin léxico propio del tema."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Registro irregular; usa algún término técnico."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Mantiene el registro formal y usa el léxico del ODS con corrección."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Registro formal preciso y natural; el léxico técnico está bien integrado y explicado."
+        }
+      ]
+    },
+    {
+      "id": "rub-gui",
+      "criterionId": "5.1-gui",
+      "dimension": "Guion: coherencia y estructura",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Datos sueltos sin estructura clara."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Estructura reconocible pero con saltos."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Guion con entrada, desarrollo y llamada a la acción bien enlazados."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Guion cohesionado y ágil, pensado para el oído, con transiciones cuidadas."
+        }
+      ]
+    },
+    {
+      "id": "rub-pod",
+      "criterionId": "3.1-pod",
+      "dimension": "Producción oral (prosodia)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Lee monótono o inaudible."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Locución irregular en ritmo o volumen."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Entonación, ritmo y pausas adecuados al mensaje."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Locución expresiva que sostiene la atención y refuerza el sentido."
+        }
+      ]
+    },
+    {
+      "id": "rub-rev",
+      "criterionId": "9.2-rev",
+      "dimension": "Revisión y ética del mensaje",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "No revisa ni valora la honestidad del mensaje."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Revisa la forma pero no el rigor."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Aplica las mejoras y evita exageraciones o datos sin fuente."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Revisa a fondo y argumenta las decisiones para que el mensaje sea honesto y claro."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-rastreadores-filtro",
+      "order": 1,
+      "title": "El reto de la ola y Filtro de verdad",
+      "subtitle": "Acota tu ODS, rastrea al menos dos fuentes fiables y separa datos comprobados de opiniones",
+      "phase": "Activación, exploración y diagnóstico (5E: Enganchar / Explorar)",
+      "sessionsRef": "Sesiones 1–3 · Actividades A1–A3 (Fichas 1, 2 y 3)",
+      "icon": "Search",
+      "accentColor": "sky",
+      "criterionIds": [
+        "6.1-fue"
+      ],
+      "oaIds": [
+        "OA1"
+      ],
+      "saberBasicoSummary": "Elección acotada del ODS, contraste de dos o más fuentes fiables («¿quién lo dice y cómo lo sabe?») y clasificación dato frente a opinión.",
+      "introStory": "Tras escuchar podcasts científicos reales en «El reto de la ola» (Sesión 1), salimos a investigar con la Ficha 2 («Rastreadores de evidencias») y pasamos todas las afirmaciones por el «Filtro de verdad» (Sesión 3 · Ficha 3) para descartar bulos y opiniones disfrazadas de dato.",
+      "helperPoster": {
+        "title": "Cartel · Filtro de Verdad y Fuentes Fiables (Fichas 1–3)",
+        "subtitle": "No confundas «lo dice internet» con «es verdad»",
+        "items": [
+          {
+            "label": "1. ACOTA TU ODS",
+            "detail": "No intentes explicar «todo el clima»; elige un foco concreto y abarcable (ej. islas de calor o plásticos en costas)."
+          },
+          {
+            "label": "2. ¿QUIÉN LO DICE Y CÓMO LO SABE?",
+            "detail": "Comprueba autoría, organismo (ONU, universidades, bibliotecas científicas), fecha y contrasta en mínimo 2 fuentes."
+          },
+          {
+            "label": "3. DATO VS. OPINIÓN",
+            "detail": "Dato = comprobable con cifras y fuente. Opinión = valoración personal (ojo con opiniones disfrazadas de dato)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c52-1-1",
+          "conceptTag": "acotar-tema-ods",
+          "conceptLabel": "Acotar un ODS a un enfoque concreto y manejable para un podcast",
+          "type": "decision",
+          "typeLabel": "El reto de la ola (S1)",
+          "criterionId": "6.1-fue",
+          "oaId": "OA1",
+          "saberBasico": "B · Acotar el foco de investigación de un ODS para hacerlo riguroso y abarcable (A1 · Ficha 1)",
+          "prompt": "Al cierre de la Sesión 1, tres equipos eligen el enfoque de su podcast de 3 minutos sobre el ODS 14 (Vida submarina). Recordando el riesgo de aula de S1 («elegir un ODS demasiado amplio»), ¿qué equipo ha definido el tema mejor acotado y viable?",
+          "contextCard": {
+            "badge": "Sesión 1 · El reto de la ola (Ficha 1)",
+            "title": "Nota docente de S1",
+            "body": "Un podcast escolar breve necesita un problema concreto para poder investigarlo con datos reales y proponer una acción realista.",
+            "highlight": "Riesgo: abarcar todo un ODS sin concretar nada."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Equipo A: «Cómo llegan los microplásticos de los envases escolares al mar y qué tres gestos diarios los reducen.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Equipo B: «Toda la historia de todos los océanos, peces, barcos y playas del planeta Tierra.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es inabarcable en 3 minutos: acabaríais diciendo generalidades sin datos profundos."
+            },
+            {
+              "id": "c",
+              "text": "Equipo C: «Por qué me gusta mucho ir a la playa en verano con mis amigos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es una anécdota personal, no un problema científico vinculado al ODS 14."
+            }
+          ],
+          "positiveFeedback": "¡Enfoque de divulgador profesional! El Equipo A acota un fenómeno concreto (microplásticos de envases), investigable en fuentes científicas y conectado con acciones reales.",
+          "missionConnection": "Con un enfoque claro podrás buscar fuentes mucho más precisas en la Sesión 2.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-1-1-1",
+              "stepTitle": "Paso 1 · Medir el tamaño del tema",
+              "question": "¿Cabe «toda la historia de todos los océanos y peces del planeta» con rigor en un podcast de 3 minutos?",
+              "clue": "Más concreto = más riguroso.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, es demasiado amplio; conviene centrarse en un problema concreto del ODS.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Acotar permite investigar de verdad."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, cuanto más general mejor.",
+                  "isRightDirection": false,
+                  "feedback": "Un tema demasiado amplio obliga a quedarse en la superficie."
+                }
+              ]
+            },
+            {
+              "id": "s52-1-1-2",
+              "stepTitle": "Paso 2 · Elegir el problema concreto",
+              "question": "¿Qué equipo conecta un problema científico concreto del ODS 14 con acciones reales?",
+              "clue": "Vuelve a leer al Equipo A.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "El Equipo A.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Selecciona ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "El Equipo C.",
+                  "isRightDirection": false,
+                  "feedback": "El Equipo C habla de sus vacaciones, no del ODS 14."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-1-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Acotar el ODS 6",
+            "prompt": "¿Cuál de estos temas acota mejor el ODS 6 (Agua limpia y saneamiento) para un podcast escolar?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Cuántos litros pierde un grifo que gotea en el colegio y cómo detectar fugas a tiempo.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«El agua en el universo entero.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Demasiado amplio y alejado de una acción concreta."
+              },
+              {
+                "id": "rc",
+                "text": "«Mi bebida favorita cuando tengo sed.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No aborda ningún reto del ODS 6."
+              }
+            ],
+            "positiveFeedback": "¡Tema concreto, medible y accionable!",
+            "socraticMiniHint": "Busca un problema específico con datos comprobables y solución práctica."
+          }
+        },
+        {
+          "id": "c52-1-2",
+          "conceptTag": "evaluar-fiabilidad-fuentes",
+          "conceptLabel": "Evaluar la fiabilidad de las fuentes preguntando «¿quién lo dice y cómo lo sabe?»",
+          "type": "case-analysis",
+          "typeLabel": "Rastreadores de evidencias (S2)",
+          "criterionId": "6.1-fue",
+          "oaId": "OA1",
+          "saberBasico": "B · Contraste en al menos dos fuentes fiables con evaluación de autoría y sesgos (A2 · Ficha 2)",
+          "prompt": "En la Sesión 2 (Ficha 2) investigáis sobre energías renovables (ODS 7) y encontráis tres páginas. ¿Qué par de fuentes cumple el NIVEL 4 de la rúbrica (contraste fiable justificado y detección de sesgos)?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 2 (Rastreadores de evidencias)",
+            "title": "Las tres páginas encontradas",
+            "body": "1) Informe infantil-juvenil de la ONU / Agencia Internacional de Energía con fecha y datos citados. 2) Artículo divulgativo de la enciclopedia científica de la biblioteca escolar. 3) Vídeo viral anónimo de una cuenta que vende generadores y afirma sin pruebas que «las placas solares son un timo total».",
+            "highlight": "Pregúntate siempre: ¿quién lo dice, con qué interés y cómo lo sabe?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Contrastar la fuente 1 y la fuente 2 (organismo científico oficial + enciclopedia verificada) y descartar la fuente 3 porque es anónima, no aporta pruebas y tiene sesgo comercial al vender otro producto.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Usar solo la fuente 3 porque tiene un millón de visitas y «si está en internet por algo será».",
+              "isCorrect": false,
+              "wrongHintBrief": "Riesgo de S3: las visitas no prueban verdad, y la cuenta tiene un interés comercial evidente."
+            },
+            {
+              "id": "c",
+              "text": "Usar solo la fuente 1 sin contrastar con ninguna otra porque con una web oficial ya basta.",
+              "isCorrect": false,
+              "wrongHintBrief": "La Ficha 2 exige contrastar mínimo DOS fuentes y anotar de dónde sale cada dato."
+            }
+          ],
+          "positiveFeedback": "¡Rastreador de nivel 4! Has contrastado dos fuentes fiables e independientes y además has detectado el sesgo comercial y la falta de evidencias en la tercera.",
+          "missionConnection": "Anotar la fuente exacta de cada cifra en la Ficha 2 hará que tu podcast sea creíble en la Gala.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-1-2-1",
+              "stepTitle": "Paso 1 · Detectar el sesgo",
+              "question": "Si una cuenta anónima vende generadores y ataca a las placas solares sin pruebas, ¿es una fuente imparcial y fiable?",
+              "clue": "Pregúntate qué interés económico hay detrás.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, tiene un sesgo comercial y no cita estudios comprobables.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Queda descartada en el Filtro de verdad."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, porque tiene muchas visitas.",
+                  "isRightDirection": false,
+                  "feedback": "La popularidad viral no equivale a rigor científico."
+                }
+              ]
+            },
+            {
+              "id": "s52-1-2-2",
+              "stepTitle": "Paso 2 · Regla del contraste",
+              "question": "¿Cuántas fuentes fiables como mínimo exige la Ficha 2 para contrastar tus datos?",
+              "clue": "Contrastar significa comparar más de una.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Al menos dos fuentes fiables (fuente 1 + fuente 2).",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Una sola sin comprobar nada más.",
+                  "isRightDirection": false,
+                  "feedback": "Usar una sola fuente sin contrastar es nivel 1 en la rúbrica."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-1-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Fuente fiable",
+            "prompt": "¿Cuál de estas señales indica que una fuente es fiable para tu investigación de ODS?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Identifica a su autor o institución científica, indica fecha de publicación y explica de dónde salen sus datos.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Tiene un titular alarmista en mayúsculas («¡INCREÍBLE! ¡NO TE LO CREERÁS!») y ningún autor.",
+                "isCorrect": false,
+                "wrongHintBrief": "El sensacionalismo anónimo es una señal típica de desinformación."
+              },
+              {
+                "id": "rc",
+                "text": "Es un comentario anónimo en un foro que empieza por «Me han dicho que…».",
+                "isCorrect": false,
+                "wrongHintBrief": "Un rumor anónimo no es una fuente verificable."
+              }
+            ],
+            "positiveFeedback": "¡Radar de fiabilidad activado!",
+            "socraticMiniHint": "Busca autoría reconocible, fecha y origen de los datos."
+          }
+        },
+        {
+          "id": "c52-1-3",
+          "conceptTag": "dato-vs-opinion-disfrazada",
+          "conceptLabel": "Distinguir un dato verificable de una opinión (incluso disfrazada de dato)",
+          "type": "classification",
+          "typeLabel": "Filtro de verdad (S3)",
+          "criterionId": "6.1-fue",
+          "oaId": "OA1",
+          "saberBasico": "B · Distinguir dato contrastado frente a opinión u opinión disfrazada de dato (A3 · Ficha 3)",
+          "prompt": "En el juego de tarjetas de la Sesión 3 (Ficha 3) aparecen tres afirmaciones sobre el clima (ODS 13). Identifica cuál es un DATO VERIFICABLE (y no una opinión ni una opinión disfrazada de dato).",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Según la Organización Meteorológica Mundial (2024), la temperatura media global superó en más de 1,4 °C los niveles preindustriales.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Es un hecho demostrado que plantar árboles es la actividad más aburrida pero más guay del colegio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Trampa clásica de S3! Es una opinión disfrazada de dato usando «es un hecho demostrado»."
+            },
+            {
+              "id": "c",
+              "text": "«Todo el mundo sabe que en verano hace demasiado calor y eso es insoportable.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Todo el mundo sabe» e «insoportable» expresan una percepción subjetiva, no una cifra verificable."
+            }
+          ],
+          "positiveFeedback": "¡Filtro de verdad impecable! Has reconocido el dato comprobable (con institución, año y medición) y has desenmascarado la opinión disfrazada de dato.",
+          "missionConnection": "Llevar solo datos verificados a tu guion convierte tu podcast en un referente serio en la Gala.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-1-3-1",
+              "stepTitle": "Paso 1 · Ojo con el disfraz",
+              "question": "Si alguien escribe «Es un hecho demostrado que algo es aburrido o guay», ¿se convierte en un dato científico solo por poner «es un hecho demostrado»?",
+              "clue": "«Aburrido» y «guay» son valoraciones subjetivas.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, sigue siendo una opinión disfrazada de dato.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Lo que importa es si se puede medir y comprobar en una fuente."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, si dice «hecho demostrado» ya es un dato.",
+                  "isRightDirection": false,
+                  "feedback": "Muchas opiniones usan esa fórmula precisamente para engañar al lector."
+                }
+              ]
+            },
+            {
+              "id": "s52-1-3-2",
+              "stepTitle": "Paso 2 · Comprobar medición y fuente",
+              "question": "¿Qué tarjeta ofrece una medición exacta (+1,4 °C) y cita una institución científica con año?",
+              "clue": "Mira la primera tarjeta.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera tarjeta (Organización Meteorológica Mundial, 2024).",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La tercera («Todo el mundo sabe…»).",
+                  "isRightDirection": false,
+                  "feedback": "«Todo el mundo sabe» no cita ninguna fuente ni cifra."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-1-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · ¿Dato u opinión?",
+            "prompt": "Clasifica esta frase de una tarjeta de S3: «En mi barrio casi nadie recicla bien porque la gente es muy despistada».",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Es una opinión (generalización sin mediciones ni fuente verificable).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Es un dato científico contrastado.",
+                "isCorrect": false,
+                "wrongHintBrief": "«Casi nadie» y «muy despistada» son apreciaciones personales sin cifras."
+              },
+              {
+                "id": "rc",
+                "text": "Es una cita textual de la ONU.",
+                "isCorrect": false,
+                "wrongHintBrief": "No cita ningún estudio ni organismo."
+              }
+            ],
+            "positiveFeedback": "¡Opinión detectada a la primera!",
+            "socraticMiniHint": "Pregunta: ¿hay una cifra medible y una fuente comprobable, o solo una impresión personal?"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 1 · El poder de preguntar «¿cómo lo sabe?»",
+        "prompt": "¿Recuerdas alguna noticia o vídeo de redes que parecía un dato pero resultó ser una opinión o un bulo? ¿Qué pista te habría ayudado a detectarlo?"
+      }
+    },
+    {
+      "id": "e2-glosario-registro",
+      "order": 2,
+      "title": "El diccionario del futuro y Arquitectura de la voz",
+      "subtitle": "Construye el glosario técnico de tu ODS con ejemplos propios y domina el registro formal claro",
+      "phase": "Construcción y práctica guiada (5E: Explicar)",
+      "sessionsRef": "Sesiones 4–5 · Actividades A4–A5 (Fichas 4 y 5)",
+      "icon": "BookOpen",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "9.1-reg"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Glosario técnico del ODS explicado con ejemplos propios y paso del registro coloquial al registro formal claro y respetuoso (no rebuscado).",
+      "introStory": "En la Sesión 4 («El diccionario del futuro» · Ficha 4) construimos el glosario técnico de cada ODS y subimos tres términos al panel común de clase. En la Sesión 5 («Arquitectura de la voz» · Ficha 5) entrenamos el registro formal frente al coloquial: preciso y natural, nunca rebuscado.",
+      "helperPoster": {
+        "title": "Cartel · Léxico Técnico y Registro Formal Claro (Fichas 4 y 5)",
+        "subtitle": "Formal = claro, preciso y respetuoso (NO complicado ni rebuscado)",
+        "items": [
+          {
+            "label": "GLOSARIO CON EJEMPLO PROPIO",
+            "detail": "No copies la definición del diccionario sin entenderla: explícala con claridad y añade un ejemplo cercano para el oyente."
+          },
+          {
+            "label": "EVITA COMODINES COLOQUIALES",
+            "detail": "Sustituye «un montón de cosas», «súper mal», «la gente pasa» por términos precisos («residuos», «ecosistema», «desperdicio»)."
+          },
+          {
+            "label": "HUYE DE LO REBUSCADO",
+            "detail": "Si un compañero de 5.º no entiende una frase al escucharla, simplifícala manteniendo la precisión científica."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c52-2-1",
+          "conceptTag": "glosario-ejemplo-propio",
+          "conceptLabel": "Integrar un término técnico del ODS explicándolo con un ejemplo propio claro",
+          "type": "case-analysis",
+          "typeLabel": "El diccionario del futuro (S4)",
+          "criterionId": "9.1-reg",
+          "oaId": "OA3",
+          "saberBasico": "D · Comprensión y explicación funcional del léxico técnico del ODS (A4 · Ficha 4)",
+          "prompt": "En la Sesión 4 (Ficha 4) tres equipos preparan la ficha del término técnico «huella hídrica» para el panel común y su podcast. Recordando la nota docente de S4 («no copiar definiciones sin entenderlas; pide un ejemplo propio»), ¿qué ficha alcanza el NIVEL 4?",
+          "contextCard": {
+            "badge": "Sesión 4 · Ficha 4 (El diccionario del futuro)",
+            "title": "Riesgo de aula: copiar definiciones opacas",
+            "body": "En un podcast de divulgación, soltar un término técnico sin explicarlo hace que la audiencia desconecte.",
+            "highlight": "Nivel 4 de rúbrica: el léxico técnico está bien integrado y explicado con naturalidad."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Huella hídrica: cantidad total de agua dulce usada para fabricar lo que consumimos. Ejemplo propio: una sola camiseta de algodón puede necesitar más de 2.500 litros de agua desde el cultivo hasta la tienda.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Huella hídrica: indicador multidimensional del volumen de apropiación antropogénica de recursos hídricos directos e indirectos per cápita.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Está copiado de forma técnica y opaca, sin ejemplo propio ni traducción comprensible para el oyente."
+            },
+            {
+              "id": "c",
+              "text": "«Huella hídrica: es como cuando pisas un charco con las zapatillas mojadas en el patio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Confunde el sentido literal de «huella» con el concepto científico del ODS 6."
+            }
+          ],
+          "positiveFeedback": "¡Divulgación de 10! Has definido el término con rigor científico y lo has vuelto inmediato y memorable gracias a un ejemplo propio cotidiano.",
+          "missionConnection": "Aportar tres términos así al panel común de aula enriquecerá los guiones de toda la clase.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-2-1-1",
+              "stepTitle": "Paso 1 · Comprobar rigor y claridad",
+              "question": "Si un oyente de 5.º escucha «apropiación antropogénica multidimensional», ¿entiende el concepto o se pierde?",
+              "clue": "Divulgar es acercar la ciencia con rigor, no presumir de palabras incomprensibles.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Se pierde; necesita una definición precisa pero clara y un ejemplo propio.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así funciona el Diccionario del futuro."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Lo entiende todo a la primera.",
+                  "isRightDirection": false,
+                  "feedback": "Al escuchar un podcast sin poder releer, las definiciones copiadas tan densas bloquean la comprensión."
+                }
+              ]
+            },
+            {
+              "id": "s52-2-1-2",
+              "stepTitle": "Paso 2 · Elegir rigor + ejemplo propio",
+              "question": "¿Cuál de las opciones define correctamente «huella hídrica» Y añade un ejemplo propio?",
+              "clue": "Compara la primera con la tercera.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción (agua dulce usada para fabricar productos + ejemplo de la camiseta).",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Selecciona ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La tercera (pisar un charco).",
+                  "isRightDirection": false,
+                  "feedback": "Pisar un charco no tiene nada que ver con el agua usada para producir bienes."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-2-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Explicar «biodiversidad»",
+            "prompt": "¿Qué forma integra mejor el término «biodiversidad» en un podcast sobre el ODS 15?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Proteger la biodiversidad —es decir, la gran variedad de plantas, animales y hongos de un ecosistema— ayuda a que el bosque resista mejor las sequías.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Hay que cuidar la biodiversidad porque sí, que es una palabra larga muy científica.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Usa la palabra pero no explica qué significa."
+              },
+              {
+                "id": "rc",
+                "text": "«Hay que cuidar los bichos y las hierbas del monte.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Elimina el léxico técnico y cae en un registro coloquial."
+              }
+            ],
+            "positiveFeedback": "¡Término técnico integrado y aclarado con naturalidad!",
+            "socraticMiniHint": "Usa el término técnico y añade una breve aclaración entre rayas o con un ejemplo."
+          }
+        },
+        {
+          "id": "c52-2-2",
+          "conceptTag": "transformar-coloquial-a-formal",
+          "conceptLabel": "Transformar enunciados coloquiales en registro formal claro y respetuoso",
+          "type": "editing-lab",
+          "typeLabel": "Arquitectura de la voz (S5)",
+          "criterionId": "9.1-reg",
+          "oaId": "OA3",
+          "saberBasico": "D · Transformación de registro coloquial a formal claro evitando lo rebuscado (A5 · Ficha 5)",
+          "prompt": "En parejas (Sesión 5 · Ficha 5) debéis transformar esta frase coloquial para vuestro podcast: «Oye, que tiramos un montón de comida a la basura y eso es una pasada de malo para el planeta». ¿Qué transformación logra un registro FORMAL, CLARO y NATURAL?",
+          "contextCard": {
+            "badge": "Sesión 5 · Ficha 5 (Arquitectura de la voz)",
+            "title": "Riesgo de aula: confundir formal con complicado",
+            "body": "Frase original coloquial: «Oye, que tiramos un montón de comida a la basura y eso es una pasada de malo para el planeta».",
+            "highlight": "Nota docente S5: formal es claro y respetuoso, no rebuscado."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Cada año desperdiciamos grandes cantidades de alimentos en buen estado, lo que genera un grave impacto ambiental en el planeta.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Incurrimos en una descomunal dilapidación alimentaria que ocasiona perniciosas secuelas planetarias inenarrables.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Has caído en el riesgo de S5: es artificial y rebuscado, difícil de seguir al oído."
+            },
+            {
+              "id": "c",
+              "text": "«Pues nada, que la gente tira mogollón de comida y así no hay quien salve la Tierra.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue siendo coloquial («pues nada», «mogollón», «así no hay quien…»)."
+            }
+          ],
+          "positiveFeedback": "¡Registro formal de nivel 4! Preciso («desperdiciamos», «alimentos», «impacto ambiental»), respetuoso y completamente natural para escuchar en un podcast.",
+          "missionConnection": "Esta claridad respetuosa dará autoridad y cercanía a tu episodio en la Gala.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-2-2-1",
+              "stepTitle": "Paso 1 · Eliminar muletillas coloquiales",
+              "question": "En la frase original, ¿qué expresiones sobran en un registro formal de divulgación?",
+              "clue": "Fíjate en «Oye», «un montón» y «una pasada de malo».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«Oye», «un montón» y «una pasada de malo» son demasiado coloquiales.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y también debemos evitar pasarnos al extremo rebuscado."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Ninguna, todas son lenguaje científico formal.",
+                  "isRightDirection": false,
+                  "feedback": "«Una pasada de malo» es propio de una charla informal, no de un podcast científico."
+                }
+              ]
+            },
+            {
+              "id": "s52-2-2-2",
+              "stepTitle": "Paso 2 · Claro vs. Rebuscado",
+              "question": "Compara «desperdiciamos grandes cantidades de alimentos… grave impacto ambiental» frente a «descomunal dilapidación alimentaria… secuelas inenarrables». ¿Cuál suena clara y natural?",
+              "clue": "Formal ≠ rebuscado.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción: es precisa, formal y fácil de entender al escucharla.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La de «dilapidación» e «inenarrables».",
+                  "isRightDirection": false,
+                  "feedback": "Esa resulta artificial y aleja a la audiencia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-2-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Precisión léxica",
+            "prompt": "Sustituye los comodines coloquiales en «Las fábricas echan cosas malas al aire y por eso hace más calor»:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Las industrias emiten gases contaminantes a la atmósfera que intensifican el calentamiento global.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Las fábricas sueltan rollos súper feos al cielo y nos asamos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Mantiene un tono coloquial y palabras comodín."
+              },
+              {
+                "id": "rc",
+                "text": "«Las factorías expelen efluvios mefíticos atmosféricos de índole térmica.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es demasiado rebuscado para divulgación escolar."
+              }
+            ],
+            "positiveFeedback": "¡Formal, preciso y cristalino!",
+            "socraticMiniHint": "«Cosas malas» → «gases contaminantes»; «echan» → «emiten»."
+          }
+        },
+        {
+          "id": "c52-2-3",
+          "conceptTag": "adecuacion-registro-situacion",
+          "conceptLabel": "Mantener un registro coherente durante todo el episodio sin saltos coloquiales",
+          "type": "case-analysis",
+          "typeLabel": "Control de registro",
+          "criterionId": "9.1-reg",
+          "oaId": "OA3",
+          "saberBasico": "D · Coherencia del registro formal a lo largo de todo el texto divulgativo (A5–A6)",
+          "prompt": "Escuchas un fragmento de ensayo: «Según la OMS, la calidad del aire urbano afecta a nuestra salud respiratoria. ¡Bueno chavales, menuda movida, así que dejad el coche aparcado y a darle caña a la bici!» ¿En qué nivel de la rúbrica de «Registro y léxico técnico» estaría este fragmento y por qué?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nivel 2 (En desarrollo / registro irregular), porque empieza con registro formal y léxico técnico («salud respiratoria») pero salta de golpe a expresiones coloquiales («menuda movida», «a darle caña»).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Nivel 4 (Avanzado), porque mezclar lenguaje científico con «menuda movida» demuestra gran precisión formal.",
+              "isCorrect": false,
+              "wrongHintBrief": "Romper el registro formal con jerga callejera resta credibilidad al podcast divulgativo."
+            },
+            {
+              "id": "c",
+              "text": "Nivel 1, porque no usa ni una sola palabra técnica.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sí usa términos técnicos al principio («OMS», «calidad del aire urbano», «salud respiratoria»): el problema es la irregularidad del registro."
+            }
+          ],
+          "positiveFeedback": "¡Ojo de editor! Detectaste el salto brusco de registro: mantener un tono cercano pero siempre formal («Podemos mejorar el aire que respiramos eligiendo desplazamientos a pie o en bicicleta») lo sube directo al nivel 4.",
+          "missionConnection": "Esta misma mirada te servirá en la Mesa de redacción (Sesión 7) para pulir el guion de tus compañeros.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-2-3-1",
+              "stepTitle": "Paso 1 · Analizar las dos mitades",
+              "question": "¿Tienen el mismo registro la primera oración («calidad del aire urbano… salud respiratoria») y la segunda («menuda movida… a darle caña»)?",
+              "clue": "Una suena a divulgación científica y la otra a conversación de recreo.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, hay un salto brusco de formal a muy coloquial.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso se llama registro irregular."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, ambas son igual de formales.",
+                  "isRightDirection": false,
+                  "feedback": "«Menuda movida» y «darle caña» son expresiones coloquiales."
+                }
+              ]
+            },
+            {
+              "id": "s52-2-3-2",
+              "stepTitle": "Paso 2 · Ubicarlo en la rúbrica",
+              "question": "Si usa algún término técnico pero su registro es irregular, ¿qué nivel de la rúbrica describe exactamente eso?",
+              "clue": "Nivel 2: «Registro irregular; usa algún término técnico».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Nivel 2 (En desarrollo).",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Nivel 4 (Avanzado).",
+                  "isRightDirection": false,
+                  "feedback": "El nivel 4 exige registro formal preciso y natural en todo el podcast."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-2-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Cerrar con cercanía formal",
+            "prompt": "Reescribe «¡Bueno chavales, menuda movida, a darle caña a la bici!» manteniendo cercanía pero en registro formal claro:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Ante este reto, cada familia puede contribuir eligiendo la bicicleta o caminar en los trayectos cortos al colegio.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Oye tíos, pillad la bici que esto es un marrón.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue siendo igual de coloquial."
+              },
+              {
+                "id": "rc",
+                "text": "«Prohibido usar coches bajo cualquier concepto.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Cambia el sentido y usa un tono impositivo que no invita a actuar."
+              }
+            ],
+            "positiveFeedback": "¡Cierre formal, cercano e inspirador!",
+            "socraticMiniHint": "Puedes ser cercano y motivador sin usar jerga coloquial."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 2 · Claro, preciso y natural",
+        "prompt": "Escribe una palabra técnica de un ODS y explícala con un ejemplo propio que entendería un amigo de 3.º de Primaria."
+      }
+    },
+    {
+      "id": "e3-sintesis-propia",
+      "order": 3,
+      "title": "Síntesis multimodal con voz propia",
+      "subtitle": "Supera el copia y pega: integra vídeo, infografía y texto en un mensaje propio citando fuentes",
+      "phase": "Transformación de la información (5E: Explicar / Elaborar)",
+      "sessionsRef": "Sesiones 2, 3 y 6 · Actividades A2, A3 y A6",
+      "icon": "GitBranch",
+      "accentColor": "teal",
+      "criterionIds": [
+        "6.2-sin"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Síntesis de fuentes multimodales diversas (vídeo, infografía, texto) con palabras propias y cita de origen, superando el error frecuente de copiar y pegar de una sola fuente.",
+      "introStory": "El error más frecuente de esta unidad es «copiar y pegar de una sola fuente». Un auténtico divulgador lee una infografía, escucha un vídeo científico y consulta un artículo, reúne las ideas clave y las explica con su propia voz citando siempre de dónde procede cada dato.",
+      "helperPoster": {
+        "title": "Cartel · Antídoto contra el Copia y Pega (OA2)",
+        "subtitle": "2 fuentes distintas + tus palabras + cita clara de autoría",
+        "items": [
+          {
+            "label": "1. EXTRAE PALABRAS CLAVE",
+            "detail": "Anota solo cifras, hechos e ideas principales en tu Ficha 2, nunca párrafos enteros copiados."
+          },
+          {
+            "label": "2. CRUZA FORMATOS",
+            "detail": "Une lo que aporta una infografía (porcentajes), un vídeo (causas) y un texto (soluciones) en una explicación coherente."
+          },
+          {
+            "label": "3. CITA LA FUENTE EN VOZ ALTA",
+            "detail": "«Según los datos de UNICEF…», «Como explica el informe de la Agencia Europea de Medio Ambiente…»."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c52-3-1",
+          "conceptTag": "superar-copia-y-pega",
+          "conceptLabel": "Sintetizar dos fuentes con palabras propias en lugar de copiar y pegar de una sola",
+          "type": "editing-lab",
+          "typeLabel": "Antídoto contra el copia y pega",
+          "criterionId": "6.2-sin",
+          "oaId": "OA2",
+          "saberBasico": "B · Recreación de información procedente de varias fuentes con cita expresa (OA2 · A6)",
+          "prompt": "Tienes dos fuentes sobre el ODS 12 (Consumo responsable): una infografía de la FAO («un tercio de los alimentos producidos en el mundo se pierde o desperdicia») y un artículo escolar («planificar la compra y ajustar las raciones en el comedor reduce hasta la mitad los restos»). ¿Qué fragmento de guion sintetiza AMBAS fuentes con voz propia y sin copiar y pegar?",
+          "contextCard": {
+            "badge": "Error frecuente de la unidad (Guía de aula)",
+            "title": "Señal roja: «Copiar y pegar de una sola fuente»",
+            "body": "Fuente 1 (Infografía FAO): un tercio de los alimentos producidos se desperdicia. Fuente 2 (Artículo escolar): planificar y ajustar raciones reduce a la mitad los restos.",
+            "highlight": "Usa dos fuentes, escribe la idea con tus palabras y cita de dónde sale el dato."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Según datos de la FAO, casi uno de cada tres alimentos que se producen acaba desperdiciándose; sin embargo, como recoge un estudio escolar sobre comedores, gestos sencillos como planificar la compra y ajustar las raciones pueden reducir esos restos a la mitad.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Un tercio de los alimentos producidos en el mundo se pierde o desperdicia. Fin del dato.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Has copiado literalmente una sola fuente sin citarla ni integrarla con la segunda."
+            },
+            {
+              "id": "c",
+              "text": "«El 99 % de toda la comida del universo se tira cada día porque nadie sabe cocinar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Inventa una cifra exagerada (99 %) que contradice los datos reales de las fuentes."
+            }
+          ],
+          "positiveFeedback": "¡Síntesis multimodal brillante! Has unido el dato global (FAO) con la solución cercana (estudio escolar), usando tus propias palabras y citando ambas fuentes.",
+          "missionConnection": "Cuando en clase alguien corrige espontáneamente el «copia y pega de una sola fuente», es la señal verde de que la unidad funciona.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-3-1-1",
+              "stepTitle": "Paso 1 · Comprobar cuántas fuentes entran",
+              "question": "Si solo repites la frase de la infografía de la FAO, ¿estás sintetizando dos fuentes o copiando una?",
+              "clue": "Sintetizar significa unir información de varias fuentes en una idea nueva.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Copiando una sola fuente; falta integrar la segunda fuente y citarlas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Unir problema global + solución cercana crea una síntesis potente."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sintetizando perfectamente las dos.",
+                  "isRightDirection": false,
+                  "feedback": "En la segunda opción no aparece nada sobre raciones ni planificación."
+                }
+              ]
+            },
+            {
+              "id": "s52-3-1-2",
+              "stepTitle": "Paso 2 · Verificar fidelidad a los datos",
+              "question": "¿Qué opción combina ambas fuentes con fidelidad, conectores claros y cita de origen?",
+              "clue": "Descarta la cifra inventada del 99 %.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Selecciónala ahora."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La del 99 %.",
+                  "isRightDirection": false,
+                  "feedback": "Exagerar «un tercio» hasta «99 %» rompe la honestidad científica."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-3-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Citar fuentes en audio",
+            "prompt": "Como un podcast se escucha y no tiene notas a pie de página, ¿cómo se cita una fuente con naturalidad al hablar?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Integrándola en la frase: «Según el informe de UNICEF de 2024…» o «De acuerdo con la Agencia Estatal de Meteorología…».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Leyendo en voz alta toda la dirección web letra por letra («h-t-t-p-s-dos-puntos-barra-barra…»).",
+                "isCorrect": false,
+                "wrongHintBrief": "Leer una URL larga corta el ritmo del podcast; basta nombrar la institución y el informe."
+              },
+              {
+                "id": "rc",
+                "text": "No mencionar ninguna fuente para parecer más misterioso.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin citar la fuente, la audiencia no sabe si el dato es fiable o inventado."
+              }
+            ],
+            "positiveFeedback": "¡Cita sonora natural y rigurosa!",
+            "socraticMiniHint": "Nombra el organismo o medio de forma breve dentro de la propia frase."
+          }
+        },
+        {
+          "id": "c52-3-2",
+          "conceptTag": "integrar-fuentes-multimodales",
+          "conceptLabel": "Combinar información de distintos formatos (vídeo, infografía, texto) sin contradicciones",
+          "type": "source-reading",
+          "typeLabel": "Cruce multimodal",
+          "criterionId": "6.2-sin",
+          "oaId": "OA2",
+          "saberBasico": "B · Transformación de información de vídeo, infografía y texto en explicación oral coherente (OA2)",
+          "prompt": "Sobre el ODS 15 (Bosques y biodiversidad) consultas tres formatos: 1) Un gráfico muestra que los árboles urbanos reducen entre 2 °C y 4 °C la temperatura de la calle; 2) Un vídeo explica que sus raíces filtran el agua de lluvia; 3) Un folleto local propone crear alcorques con flores para polinizadores. ¿Qué síntesis aprovecha los tres formatos con coherencia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Los árboles en nuestra ciudad cumplen una doble función clave: según los datos climáticos refrescan la calle entre 2 y 4 grados y sus raíces ayudan a filtrar la lluvia; además, cuidar sus alcorques con flores favorece a los insectos polinizadores del barrio.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«El gráfico tiene barras verdes, el vídeo dura 4 minutos y el folleto tiene letras azules.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Describes el aspecto externo de las fuentes en vez de sintetizar el conocimiento que aportan."
+            },
+            {
+              "id": "c",
+              "text": "«Los árboles solo sirven para bajar la temperatura, nada más.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Ignoras dos de las tres fuentes y añades un «solo» que contradice la evidencia."
+            }
+          ],
+          "positiveFeedback": "¡Síntesis multimodal de nivel 4! Has tejido datos del gráfico, explicación del vídeo y propuesta local en un solo mensaje ágil y riguroso.",
+          "missionConnection": "Esta habilidad te permitirá resumir tus Fichas 2–5 en el guion de la Sesión 6.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-3-2-1",
+              "stepTitle": "Paso 1 · ¿Qué aporta cada formato?",
+              "question": "De las tres opciones, ¿cuál recoge la temperatura del gráfico, las raíces del vídeo Y los alcorques con flores del folleto?",
+              "clue": "Comprueba que estén las tres ideas.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Une los tres aportes con conectores claros."
+                },
+                {
+                  "id": "s1b",
+                  "text": "La segunda (barras verdes, 4 minutos, letras azules).",
+                  "isRightDirection": false,
+                  "feedback": "Eso habla del formato físico, no del contenido científico."
+                }
+              ]
+            },
+            {
+              "id": "s52-3-2-2",
+              "stepTitle": "Paso 2 · Verificar el respeto a la evidencia",
+              "question": "¿Es honesto decir «solo sirven para bajar la temperatura» cuando otra fuente demostró que también filtran el agua?",
+              "clue": "No debemos recortar evidencias importantes.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "No, debemos integrar todas las evidencias relevantes con fidelidad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Sí, da igual omitir las demás fuentes.",
+                  "isRightDirection": false,
+                  "feedback": "Sintetizar es integrar la información clave, no empobrecerla."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-3-2",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Tomar notas propias",
+            "prompt": "¿Cuál es la mejor técnica en la Ficha 2 para evitar copiar y pegar al investigar en Chromebooks?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Leer la fuente, cerrar o apartar la pestaña y apuntar la idea en esquema con tus palabras más el nombre de la fuente y el dato exacto.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Pulsar Ctrl+C y Ctrl+V en un documento y cambiar solo dos palabras.",
+                "isCorrect": false,
+                "wrongHintBrief": "Cambiar dos palabras sigue siendo plagio y no garantiza comprensión."
+              },
+              {
+                "id": "rc",
+                "text": "No leer nada e inventar datos aproximados.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin investigación real no hay divulgación científica."
+              }
+            ],
+            "positiveFeedback": "¡Técnica anti-plagio de investigadores profesionales!",
+            "socraticMiniHint": "Leer → comprender → anotar en esquema propio + citar la fuente."
+          }
+        },
+        {
+          "id": "c52-3-3",
+          "conceptTag": "respeto-propiedad-intelectual",
+          "conceptLabel": "Respetar la propiedad intelectual en datos, textos y banco de sonidos",
+          "type": "decision",
+          "typeLabel": "Ética de la autoría",
+          "criterionId": "6.2-sin",
+          "oaId": "OA2",
+          "saberBasico": "B · Respeto a la propiedad intelectual al citar fuentes y usar banco de sonidos libre (CE6 · A6, A8)",
+          "prompt": "Para la música de entrada y los efectos del podcast (Sesión 8) y las citas del guion (Sesión 6), ¿qué práctica respeta la propiedad intelectual que exige la CE6?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Escribir el guion con palabras propias citando las fuentes de cada dato, y elegir efectos/música del banco de sonidos libre indicando su licencia o autoría en los créditos.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Copiar el texto de otro podcast famoso palabra por palabra y usar canciones comerciales protegidas sin permiso.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso vulnera la propiedad intelectual tanto en el texto como en el audio."
+            },
+            {
+              "id": "c",
+              "text": "Usar los datos de un estudio científico pero decir al aire que «los hemos descubierto nosotros esta mañana».",
+              "isCorrect": false,
+              "wrongHintBrief": "Apropiarse de una investigación ajena falta a la honestidad intelectual."
+            }
+          ],
+          "positiveFeedback": "¡Respeto ejemplar a la autoría! Reconocer el trabajo ajeno y usar bancos libres fortalece tu credibilidad como divulgador.",
+          "missionConnection": "Ya tienes las ideas sintetizadas y éticas: pasemos a darles forma de guion radiofónico.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-3-3-1",
+              "stepTitle": "Paso 1 · ¿Por qué citar al autor?",
+              "question": "Cuando citas a un organismo o científico en tu podcast, ¿pierdes mérito o ganas credibilidad?",
+              "clue": "Piensa qué te convence más como oyente.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Ganas credibilidad, porque demuestras que tus datos están respaldados y respetas a quienes investigaron.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y lo mismo aplica al banco de sonidos libre."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Pierdes mérito; es mejor decir que todo es tuyo.",
+                  "isRightDirection": false,
+                  "feedback": "Ningún divulgador serio oculta sus fuentes: citarlas demuestra rigor."
+                }
+              ]
+            },
+            {
+              "id": "s52-3-3-2",
+              "stepTitle": "Paso 2 · Elegir la práctica ética",
+              "question": "¿Cuál de las tres opciones cuida tanto la autoría del guion como la del sonido?",
+              "clue": "Revisa la primera tarjeta.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Selecciónala ahora."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La de usar canciones protegidas y copiar otro podcast.",
+                  "isRightDirection": false,
+                  "feedback": "Eso incumple directamente la CE6."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-3-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Créditos de cierre",
+            "prompt": "¿Qué cierre breve de podcast cumple mejor el respeto a la propiedad intelectual?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Gracias por escucharnos. Datos consultados en la ONU y la biblioteca escolar; música del Banco de Sonidos Libre (CC BY).»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Adiós, todo esto nos lo hemos sacado de internet.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«De internet» no es una cita válida de fuentes ni de música."
+              },
+              {
+                "id": "rc",
+                "text": "Cortar el audio de golpe sin despedida ni créditos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Un cierre sin despedida ni créditos deja el podcast incompleto."
+              }
+            ],
+            "positiveFeedback": "¡Créditos profesionales en 10 segundos!",
+            "socraticMiniHint": "Nombra las fuentes principales y la procedencia de la música libre."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 3 · Tu voz sobre datos reales",
+        "prompt": "¿Por qué crees que citar de dónde sale un dato hace que tu podcast convenza más que copiar un texto sin decir su origen?"
+      }
+    },
+    {
+      "id": "e4-guionistas-ciencia",
+      "order": 4,
+      "title": "Guionistas de ciencia",
+      "subtitle": "Estructura tu guion pensado para el oído: engancha, explica con rigor e invita a actuar",
+      "phase": "Producción escrita (5E: Elaborar)",
+      "sessionsRef": "Sesión 6 · Actividad A6 (Plantilla de guion)",
+      "icon": "FileText",
+      "accentColor": "amber",
+      "criterionIds": [
+        "5.1-gui"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "Planificación y redacción de un guion de podcast cohesionado, pensado para el oído, con entrada que engancha, desarrollo bien enlazado y llamada a la acción.",
+      "introStory": "En la Sesión 6 («Guionistas de ciencia») transformamos las Fichas 2–5 en el borrador del guion del podcast. El gran riesgo es escribir un «muro de datos» aburrido: por eso usamos la plantilla en tres bloques —Engancha, Explica, Invita a actuar— con transiciones pensadas para el oído.",
+      "helperPoster": {
+        "title": "Cartel · Plantilla de Guion del Podcast (Sesión 6)",
+        "subtitle": "Un guion se escribe para ser ESCUCHADO, no para ser un muro de datos",
+        "items": [
+          {
+            "label": "1. ENTRADA (ENGANCHA)",
+            "detail": "Pregunta sorprendente, escena cercana o dato breve que atrapa la atención y presenta el ODS y al equipo."
+          },
+          {
+            "label": "2. DESARROLLO (EXPLICA)",
+            "detail": "2–3 ideas clave con datos contrastados, glosario técnico explicado y transiciones ágiles entre locutores."
+          },
+          {
+            "label": "3. CIERRE (INVITA A ACTUAR)",
+            "detail": "Resumen breve + 1 o 2 acciones concretas realizables hoy en el cole o en casa + créditos de fuentes."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c52-4-1",
+          "conceptTag": "evitar-muro-de-datos",
+          "conceptLabel": "Evitar el «muro de datos» y estructurar el guion en entrada, desarrollo y llamada a la acción",
+          "type": "case-analysis",
+          "typeLabel": "Guionistas de ciencia (S6)",
+          "criterionId": "5.1-gui",
+          "oaId": "OA4",
+          "saberBasico": "B · Estructura tripartita del guion radiofónico (engancha, explica, invita a actuar) (A6)",
+          "prompt": "En la Sesión 6 comparas dos borradores de guion sobre el ODS 6 (Agua limpia). ¿Cuál evita el riesgo de aula («guion que es un muro de datos») y alcanza el NIVEL 4 de la rúbrica?",
+          "contextCard": {
+            "badge": "Sesión 6 · Plantilla de guion",
+            "title": "Riesgo de aula: muro de datos sin estructura",
+            "body": "Un listado seguido de cifras sin preguntas, transiciones ni llamada a la acción aburre al oyente en 20 segundos.",
+            "highlight": "Fórmula ganadora: Engancha → Explica → Invita a actuar."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Borrador A: abre con «¿Sabías que un grifo goteando puede malgastar 30 litros al día?» (engancha), enlaza dos datos contrastados con el término «huella hídrica» bien explicado (explica) y cierra proponiendo revisar los grifos del cole esta semana (invita a actuar).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Borrador B: enumera 14 estadísticas seguidas sobre ríos, embalses y precipitaciones sin saludo, sin transiciones y termina diciendo «ya está».",
+              "isCorrect": false,
+              "wrongHintBrief": "Es el clásico «muro de datos» sin entrada, cohesión ni llamada a la acción."
+            },
+            {
+              "id": "c",
+              "text": "Borrador C: cuenta un chiste largo sobre peces, saluda a los amigos y no aporta ningún dato ni acción sobre el ODS 6.",
+              "isCorrect": false,
+              "wrongHintBrief": "Pierde por completo el desarrollo científico y el propósito divulgativo."
+            }
+          ],
+          "positiveFeedback": "¡Estructura de podcast de nivel 4! El Borrador A atrapa al oyente desde el primer segundo, explica con claridad y deja una propuesta concreta para actuar.",
+          "missionConnection": "El borrador de la Sesión 6 es el hito mínimo que protege tu producto final sin agobios.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-4-1-1",
+              "stepTitle": "Paso 1 · Comprobar los tres bloques",
+              "question": "¿Cuáles son los tres bloques imprescindibles de la plantilla de guion de la Sesión 6?",
+              "clue": "Mira el cartel de Plantilla de Guion.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Entrada (engancha), desarrollo (explica) y cierre (invita a actuar).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Sin esos tres bloques el podcast cojea."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Solo acumular 14 estadísticas seguidas.",
+                  "isRightDirection": false,
+                  "feedback": "Eso produce un muro de datos que el oyente no logra retener."
+                }
+              ]
+            },
+            {
+              "id": "s52-4-1-2",
+              "stepTitle": "Paso 2 · Elegir el borrador completo",
+              "question": "¿Cuál de los tres borradores cumple los tres bloques con rigor?",
+              "clue": "Revisa el Borrador A.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "El Borrador A.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "El Borrador C.",
+                  "isRightDirection": false,
+                  "feedback": "El Borrador C no contiene ningún dato científico."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-4-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Gancho de entrada",
+            "prompt": "¿Cuál de estas entradas engancha mejor a la audiencia de un podcast sobre el ODS 14 (Plásticos en el mar)?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Imagina que cada minuto llegara al mar un camión lleno de plástico. Hoy en Ciencia en 5.º descubrimos cómo evitarlo.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Hola, vamos a leer el trabajo obligatorio de Lengua sobre el punto catorce.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No despierta curiosidad ni suena a podcast real."
+              },
+              {
+                "id": "rc",
+                "text": "«El polietileno tereftalato tiene fórmula molecular C10H8O4…»",
+                "isCorrect": false,
+                "wrongHintBrief": "Arrancar con una fórmula química sin contexto desconecta al oyente."
+              }
+            ],
+            "positiveFeedback": "¡Gancho radiofónico de primera!",
+            "socraticMiniHint": "Empieza con una imagen mental clara o una pregunta que despierte curiosidad."
+          }
+        },
+        {
+          "id": "c52-4-2",
+          "conceptTag": "transiciones-pensadas-para-el-oido",
+          "conceptLabel": "Escribir frases breves y transiciones ágiles pensadas para el oído",
+          "type": "editing-lab",
+          "typeLabel": "Escribir para el oído",
+          "criterionId": "5.1-gui",
+          "oaId": "OA4",
+          "saberBasico": "B · Cohesión, transiciones entre locutores y frases pensadas para la escucha (A6)",
+          "prompt": "En tu equipo de tres, Locutor 1 termina de explicar el problema del calor urbano y pasa el turno a Locutor 2 para explicar soluciones. ¿Qué transición hace el guion ágil y pensado para el oído?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Ahora que conocemos por qué suben las temperaturas en nuestras calles, ¿qué podemos hacer desde el colegio? Nos lo explica Martín con dos propuestas comprobadas.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Fin del apartado 1. Ahora lee Martín el apartado 2.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Suena mecánico y cortado, como leer un examen en voz alta en vez de un podcast."
+            },
+            {
+              "id": "c",
+              "text": "No poner ninguna transición y escribir una única oración de 70 palabras sin puntos para leerla sin respirar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Las oraciones interminables sin pausas ahogan al locutor y confunden a quien escucha."
+            }
+          ],
+          "positiveFeedback": "¡Transición de estudio profesional! Resume el paso anterior, lanza una pregunta puente y cede la palabra con naturalidad.",
+          "missionConnection": "Un guion con buenas transiciones facilita enormemente la locución expresiva en la Sesión 8.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-4-2-1",
+              "stepTitle": "Paso 1 · Diferencia entre leer un folio y escuchar un podcast",
+              "question": "Cuando alguien escucha un podcast sin ver el texto, ¿le ayudan las preguntas puente y los avisos suaves de cambio de tema?",
+              "clue": "En audio, la transición sustituye a los títulos y párrafos visuales.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sí, las preguntas puente orientan al oyente y mantienen su atención.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El oído necesita señales claras pero naturales."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, es mejor leer 70 palabras seguidas sin respirar.",
+                  "isRightDirection": false,
+                  "feedback": "Eso impide seguir el hilo al escuchar."
+                }
+              ]
+            },
+            {
+              "id": "s52-4-2-2",
+              "stepTitle": "Paso 2 · Natural vs. Mecánico",
+              "question": "¿Cuál de las opciones conecta problema y solución de forma fluida y natural?",
+              "clue": "Compara la primera con «Fin del apartado 1».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "«Fin del apartado 1. Ahora lee Martín».",
+                  "isRightDirection": false,
+                  "feedback": "Esa fórmula suena fría y cortada."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-4-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Acortar para el oído",
+            "prompt": "¿Cómo conviene escribir los datos en un guion pensado para el oído?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Con oraciones claras de longitud media, una idea principal por frase y conectores que guíen la escucha.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Con párrafos de seis líneas sin ningún punto y seguido.",
+                "isCorrect": false,
+                "wrongHintBrief": "Así nadie puede respirar ni seguir la idea al escuchar."
+              },
+              {
+                "id": "rc",
+                "text": "Con abreviaturas y tablas sin redactar para improvisar todo al grabar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Improvisar sin guion redactado suele provocar silencios, repeticiones y saltos de registro."
+              }
+            ],
+            "positiveFeedback": "¡Escritura sonora dominada!",
+            "socraticMiniHint": "Piensa en la respiración del locutor y la memoria del oyente."
+          }
+        },
+        {
+          "id": "c52-4-3",
+          "conceptTag": "llamada-accion-realista",
+          "conceptLabel": "Redactar una llamada a la acción concreta, realista y motivadora para el cierre",
+          "type": "decision",
+          "typeLabel": "Invita a actuar",
+          "criterionId": "5.1-gui",
+          "oaId": "OA4",
+          "saberBasico": "B · Cierre del guion con llamada a la acción concreta coherente con el ODS investigado (A6)",
+          "prompt": "El reto de la SA2 pide crear un podcast «que explique el problema y anime a actuar». ¿Qué cierre logra una llamada a la acción eficaz y realista para compañeros de 5.º y familias?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Esta misma semana podemos empezar con dos gestos sencillos: traer botella reutilizable al patio y revisar que las luces del aula queden apagadas al salir. Cada pequeño hábito suma.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Así que cambiad todas las leyes mundiales mañana por la mañana o el planeta desaparecerá el viernes.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es irrealizable para un oyente escolar y cae en el alarmismo exagerado."
+            },
+            {
+              "id": "c",
+              "text": "«Bueno, el problema es muy triste y no se puede hacer nada. Adiós.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Desanima a la audiencia e incumple la parte de «animar a actuar» del reto."
+            }
+          ],
+          "positiveFeedback": "¡Llamada a la acción brillante! Concreta, alcanzable desde hoy, respetuosa y llena de esperanza basada en hechos.",
+          "missionConnection": "Con el borrador del guion completo, estás listo para la Mesa de redacción de la Sesión 7.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-4-3-1",
+              "stepTitle": "Paso 1 · ¿Alarmismo o acción concreta?",
+              "question": "Si dices a un oyente de 10 años «o cambias las leyes mundiales mañana o el planeta desaparece el viernes», ¿le das una acción realista o le bloqueas con miedo?",
+              "clue": "La divulgación honesta propone pasos posibles sin exagerar.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Le bloquea con alarmismo exagerado; es mejor proponer gestos concretos y posibles.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Lo concreto mueve a la acción."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Es una propuesta muy realista para esta tarde.",
+                  "isRightDirection": false,
+                  "feedback": "Ningún alumno puede cambiar leyes internacionales de un día para otro, pero sí sus hábitos en el cole."
+                }
+              ]
+            },
+            {
+              "id": "s52-4-3-2",
+              "stepTitle": "Paso 2 · Elegir el cierre motivador",
+              "question": "¿Qué cierre ofrece dos acciones concretas y alcanzables esta misma semana?",
+              "clue": "Revisa la primera opción.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción (botella reutilizable y apagar luces al salir).",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Selecciónala ahora."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La de «no se puede hacer nada».",
+                  "isRightDirection": false,
+                  "feedback": "Rendirse no anima a actuar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-4-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Coherencia con el ODS",
+            "prompt": "Si tu podcast trata sobre el ODS 12 (Reducir el desperdicio de alimentos), ¿qué llamada a la acción es coherente con el tema?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Pide en el comedor la ración que realmente vas a comer y guarda la fruta del almuerzo para la merienda si te sobra.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Ordena tus lápices de colores al acabar Plástica.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es un buen hábito, pero no tiene relación con el desperdicio de alimentos."
+              },
+              {
+                "id": "rc",
+                "text": "«No comas nada en toda la semana.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No es saludable ni sensato."
+              }
+            ],
+            "positiveFeedback": "¡Coherencia total entre datos y propuesta de acción!",
+            "socraticMiniHint": "La acción final debe atacar directamente el problema explicado en el desarrollo."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 4 · Pensado para escuchar",
+        "prompt": "¿Cuál de las tres partes del guion (engancha, explica o invita a actuar) te parece más clave para que el oyente recuerde tu podcast?"
+      }
+    },
+    {
+      "id": "e5-mesa-redaccion-etica",
+      "order": 5,
+      "title": "Mesa de redacción y honestidad ética",
+      "subtitle": "Revisa rigor de datos y registro con la lista de cotejo del editor y cuida la honestidad del mensaje",
+      "phase": "Revisión y reflexión ética (5E: Elaborar / Evaluar)",
+      "sessionsRef": "Sesiones 7 y 10 · Actividades A7 y A10 (Lista de cotejo + Diana)",
+      "icon": "ClipboardCheck",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "9.2-rev"
+      ],
+      "oaIds": [
+        "OA6"
+      ],
+      "saberBasicoSummary": "Revisión cruzada centrada en rigor de datos y registro formal (dos mejoras concretas, no solo ortografía) y honestidad intelectual en la Diana del divulgador.",
+      "introStory": "Antes de encender los micrófonos, cada guion pasa por la «Mesa de redacción» (Sesión 7) con la Lista de cotejo del editor. Y en la Sesión 10 («Diana del divulgador») nos hacemos la pregunta ética más importante de toda la SA: ¿fui honesto con los datos o exageré para convencer?",
+      "helperPoster": {
+        "title": "Cartel · Mesa de Redacción y Ética Científica (S7 y S10)",
+        "subtitle": "No revises solo tildes: revisa RIGOR + REGISTRO + HONESTIDAD",
+        "items": [
+          {
+            "label": "1. RIGOR DE DATOS",
+            "detail": "¿Cada dato tiene fuente fiable citada? ¿Se eliminaron exageraciones o cifras inventadas?"
+          },
+          {
+            "label": "2. REGISTRO Y LÉXICO",
+            "detail": "¿Es formal, claro y sin saltos coloquiales? ¿Están explicados los términos técnicos del ODS?"
+          },
+          {
+            "label": "3. DOS MEJORAS CONCRETAS",
+            "detail": "La lista de cotejo del editor exige devolver 2 propuestas concretas y aplicables al equipo autor."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c52-5-1",
+          "conceptTag": "revision-rigor-y-registro",
+          "conceptLabel": "Centrar la revisión cruzada en rigor de datos y registro formal (más allá de la ortografía)",
+          "type": "case-analysis",
+          "typeLabel": "Mesa de redacción (S7)",
+          "criterionId": "9.2-rev",
+          "oaId": "OA6",
+          "saberBasico": "D · Coevaluación del guion con la Lista de cotejo del editor: rigor + registro (A7)",
+          "prompt": "En la Sesión 7 revisas este fragmento del equipo vecino: «En el mundo se tiran millones de toneladas de plastico cada segundo porque a la peña le da igual todo». ¿Qué devolución cumple bien la Lista de cotejo del editor?",
+          "contextCard": {
+            "badge": "Sesión 7 · Mesa de redacción",
+            "title": "Riesgo de aula: revisar solo la ortografía",
+            "body": "Fragmento recibido: «En el mundo se tiran millones de toneladas de plastico cada segundo porque a la peña le da igual todo».",
+            "highlight": "Nota docente S7: devuelve 2 mejoras concretas de rigor de datos y registro formal (además de corregir la tilde)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Mejora 1 (rigor): comprobar la cifra exagerada (“millones de toneladas cada segundo”) en vuestras dos fuentes y citar el organismo exacto. Mejora 2 (registro): sustituir “a la peña le da igual todo” por “aún faltan hábitos de reducción y reciclaje”. Además, poner tilde en “plástico”.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Todo perfecto, solo os falta poner la tilde en “plástico”. ¡A grabar!»",
+              "isCorrect": false,
+              "wrongHintBrief": "Has revisado solo la ortografía dejando pasar una cifra falsa/exagerada y un registro muy coloquial."
+            },
+            {
+              "id": "c",
+              "text": "«Vuestro guion es un desastre y no sirve para nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Descalificar sin proponer dos mejoras concretas incumple las normas de la Mesa de redacción."
+            }
+          ],
+          "positiveFeedback": "¡Redactor jefe de nivel 4! Has cazado la exageración sin fuente, has corregido el registro coloquial con una alternativa concreta y has añadido la tilde con respeto.",
+          "missionConnection": "Esta revisión cruzada convierte un borrador irregular en un guion digno de la Gala de Divulgación.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-5-1-1",
+              "stepTitle": "Paso 1 · Mirar más allá de la tilde",
+              "question": "Si solo pones la tilde en «plástico», ¿siguen dentro del guion una cifra exagerada sin fuente y la expresión «a la peña le da igual todo»?",
+              "clue": "El foco de S7 es el rigor de los datos y el registro.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sí, y ambos fallos estropearían la credibilidad del podcast.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Por eso la Lista de cotejo pide mejoras de rigor y registro."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, con la tilde ya es riguroso y formal.",
+                  "isRightDirection": false,
+                  "feedback": "Una palabra bien acentuada no corrige una cifra falsa ni un tono coloquial."
+                }
+              ]
+            },
+            {
+              "id": "s52-5-1-2",
+              "stepTitle": "Paso 2 · Elegir la devolución con 2 mejoras concretas",
+              "question": "¿Cuál de las opciones aporta dos mejoras concretas (rigor + registro) en tono constructivo?",
+              "clue": "Revisa la primera devolución.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Elige ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La tercera («es un desastre»).",
+                  "isRightDirection": false,
+                  "feedback": "Descalificar nunca ayuda a mejorar un guion."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-5-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Lista de cotejo del editor",
+            "prompt": "¿Cuál de estas preguntas pertenece directamente a la Lista de cotejo del editor de la SA2?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«¿Cada dato relevante indica su fuente fiable y evita exageraciones para convencer?»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«¿El guion incluye al menos cinco chistes coloquiales?»",
+                "isCorrect": false,
+                "wrongHintBrief": "El podcast busca rigor divulgativo y registro formal claro."
+              },
+              {
+                "id": "rc",
+                "text": "«¿Han copiado la página web entera sin cambiar ni una coma?»",
+                "isCorrect": false,
+                "wrongHintBrief": "Copiar una fuente es justo el error que debemos evitar."
+              }
+            ],
+            "positiveFeedback": "¡Criterio de revisión del editor clavado!",
+            "socraticMiniHint": "Recuerda los dos ejes de S7: rigor de datos + registro formal."
+          }
+        },
+        {
+          "id": "c52-5-2",
+          "conceptTag": "honestidad-intelectual-no-manipular",
+          "conceptLabel": "Rechazar exageraciones o manipulaciones aunque busquen una «buena causa»",
+          "type": "case-analysis",
+          "typeLabel": "Ética de la divulgación",
+          "criterionId": "9.2-rev",
+          "oaId": "OA6",
+          "saberBasico": "F · Pausa emocional: honestidad intelectual y rechazo de la manipulación (A7, A10)",
+          "prompt": "Durante la edición del guion, alguien del equipo dice: «El estudio oficial dice que se recicla el 40 % de los envases, pero digamos que solo es el 5 % para asustar más al público y que reciclen». ¿Cuál es la postura ética correcta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mantener el dato real del 40 % citando la fuente: manipular o exagerar cifras rompe la confianza en la ciencia y convierte la divulgación en desinformación, aunque la intención sea buena.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Inventar el 5 % porque para una causa ecologista vale todo, incluso mentir con los números.",
+              "isCorrect": false,
+              "wrongHintBrief": "Pausa emocional de la SA2: nunca exagerar ni manipular datos para convencer."
+            },
+            {
+              "id": "c",
+              "text": "Quitar todos los datos del guion para no tener que comprobar ninguno.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin datos contrastados desaparece el rigor científico del podcast."
+            }
+          ],
+          "positiveFeedback": "¡Honestidad intelectual sobresaliente! Un divulgador serio convence con la verdad verificada (ya es impactante que aún quede un 60 % por mejorar), nunca falseando cifras.",
+          "missionConnection": "Esta decisión ética es exactamente lo que argumentarás en la Diana del divulgador (Sesión 10).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-5-2-1",
+              "stepTitle": "Paso 1 · ¿Qué pasa si te pillan exagerando?",
+              "question": "Si la audiencia descubre que cambiaste un 40 % real por un 5 % inventado, ¿volverá a confiar en tu podcast?",
+              "clue": "La credibilidad cuesta mucho ganarla y un segundo perderla.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, perderíamos toda credibilidad y caeríamos en la desinformación.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La verdad bien contada ya tiene fuerza suficiente."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, al público le gusta que le mientan con los datos.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: la ciencia y la divulgación se sostienen en la honestidad."
+                }
+              ]
+            },
+            {
+              "id": "s52-5-2-2",
+              "stepTitle": "Paso 2 · Mantener el dato real",
+              "question": "¿Cuál es la opción honesta y rigurosa?",
+              "clue": "Mantener el 40 % real con su fuente.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Inventar el 5 %.",
+                  "isRightDirection": false,
+                  "feedback": "Alterar datos es manipulación."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-5-2",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · ¿Cómo contar el 40 % con rigor?",
+            "prompt": "Si el dato comprobado es que se recicla el 40 % de los envases, ¿qué frase lo comunica con rigor y fuerza sin mentir?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Según el informe oficial, hoy se recicla el 40 % de los envases: es un avance, pero aún queda un 60 % que podemos mejorar entre todos.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Nadie recicla jamás ni un solo envase en todo el país.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Contradice el dato real del 40 %."
+              },
+              {
+                "id": "rc",
+                "text": "«El 40 % es suficiente, ya no hace falta reciclar más.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Oculta que todavía queda un 60 % sin reciclar."
+              }
+            ],
+            "positiveFeedback": "¡Rigor matemático y fuerza divulgativa sin una sola exageración!",
+            "socraticMiniHint": "Si se recicla el 40 %, el dato real complementario es que falta un 60 %."
+          }
+        },
+        {
+          "id": "c52-5-3",
+          "conceptTag": "reflexion-etica-concreta-s10",
+          "conceptLabel": "Hacer una reflexión ética concreta en la Diana del divulgador (no de compromiso)",
+          "type": "source-reading",
+          "typeLabel": "Diana del divulgador (S10)",
+          "criterionId": "9.2-rev",
+          "oaId": "OA6",
+          "saberBasico": "D · Reflexión metacognitiva y ética basada en un momento concreto de duda sobre fuentes (A10)",
+          "prompt": "En la Sesión 10 («Diana del divulgador») debéis escribir una reflexión ética sobre vuestra honestidad con los datos y tender el puente a la SA3. Recordando el riesgo de aula de S10 («reflexión de compromiso; pregunta por un momento concreto en que dudaron de una fuente»), ¿qué reflexión es auténtica y de NIVEL 4?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«En la Sesión 3 encontramos un blog que decía que reciclar no sirve de nada, pero al preguntar “¿quién lo dice?” vimos que no tenía autor ni estudios; lo descartamos y usamos dos informes fiables. Así aprendí que la palabra rigurosa informa y prepara el terreno para convivir mejor en la SA3.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Me ha gustado mucho la unidad, todo ha salido súper bien y fui 100 % perfecto en todo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es la típica «reflexión de compromiso»: no menciona ningún momento concreto de duda ni evidencia."
+            },
+            {
+              "id": "c",
+              "text": "«No dudamos de ninguna fuente porque cogimos lo primero que salió en el buscador.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Admite no haber aplicado el contraste de fuentes ni el Filtro de verdad."
+            }
+          ],
+          "positiveFeedback": "¡Metacognición de nivel 4! Citas un momento real de duda con una fuente, argumentas cómo decidiste con criterio y conectas la divulgación rigurosa con el paso siguiente hacia la convivencia (SA3).",
+          "missionConnection": "Esta conciencia crítica es una herramienta para toda la vida dentro y fuera del colegio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-5-3-1",
+              "stepTitle": "Paso 1 · Evidencia concreta vs. Frase hecha",
+              "question": "¿Por qué «todo salió súper bien y fui perfecto» es una reflexión de compromiso?",
+              "clue": "No cuenta ningún hecho concreto vivido durante la investigación.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Porque no relata ningún momento concreto en que tuviéramos que comprobar o descartar una fuente.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La reflexión real siempre se apoya en ejemplos concretos."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Porque es demasiado larga.",
+                  "isRightDirection": false,
+                  "feedback": "El problema no es la longitud, sino que no demuestra pensamiento crítico real."
+                }
+              ]
+            },
+            {
+              "id": "s52-5-3-2",
+              "stepTitle": "Paso 2 · Elegir la reflexión fundamentada",
+              "question": "¿Cuál de las opciones relata una duda real sobre una fuente y conecta con el siguiente paso del trimestre?",
+              "clue": "Revisa la primera tarjeta.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La de «cogimos lo primero del buscador».",
+                  "isRightDirection": false,
+                  "feedback": "Esa confirma que no hubo contraste de fuentes."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-5-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Incorporar mejoras de S7",
+            "prompt": "En los últimos 5 minutos de la Sesión 7 recibes dos mejoras concretas del equipo revisor sobre tu guion. ¿Qué haces antes de pasar a grabar en la Sesión 8?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Las reviso con mi equipo, las incorporo al guion definitivo y compruebo leyéndolo en voz alta que ahora suena más claro y riguroso.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Las dejo sin leer porque ya queremos pasar directamente al micrófono.",
+                "isCorrect": false,
+                "wrongHintBrief": "Grabar un guion sin corregir traslada todos los fallos al audio final."
+              },
+              {
+                "id": "rc",
+                "text": "Borro todo el guion y empiezo otro tema distinto.",
+                "isCorrect": false,
+                "wrongHintBrief": "Revisar sirve para pulir el guion, no para tirar el trabajo hecho."
+              }
+            ],
+            "positiveFeedback": "¡Ciclo de edición completado antes de grabar!",
+            "socraticMiniHint": "Aplica las mejoras en el guion y pruébalo en voz alta antes de pulsar REC."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 5 · Honestidad ante el micrófono",
+        "prompt": "¿En qué momento de una investigación puede ser tentador exagerar un dato, y por qué merece más la pena ser 100 % honesto?"
+      }
+    },
+    {
+      "id": "e6-grabacion-y-gala",
+      "order": 6,
+      "title": "Grabación en el aire y Gala de divulgación",
+      "subtitle": "Ensaya la prosodia marcando pausas y énfasis, graba tu podcast y practica la escucha respetuosa",
+      "phase": "Producción multimodal y socialización (5E: Elaborar / Evaluar)",
+      "sessionsRef": "Sesiones 8–9 · Actividades A8–A9 (Grabación + Hoja de feedback)",
+      "icon": "Mic",
+      "accentColor": "rose",
+      "criterionIds": [
+        "3.1-pod"
+      ],
+      "oaIds": [
+        "OA5"
+      ],
+      "saberBasicoSummary": "Locución expresiva con pausas, entonación y énfasis marcados en el guion, uso equilibrado del banco de sonidos y escucha crítica amable en la Gala.",
+      "introStory": "¡Luz roja encendida! En la Sesión 8 («Grabación en el aire») ensayamos la locución para no leer de corrido ni monótono y grabamos con Chromebooks, micrófono y banco de sonidos. Después, en la Sesión 9 («Gala de divulgación»), estrenamos los podcasts y completamos la hoja de feedback con respeto.",
+      "helperPoster": {
+        "title": "Cartel · Cabina de Grabación y Gala de Divulgación (S8–S9)",
+        "subtitle": "La prosodia da vida al rigor · El feedback cuida y hace crecer",
+        "items": [
+          {
+            "label": "MARCA TU GUION",
+            "detail": "Antes de grabar, señala pausas con «/» y subraya las palabras clave que vas a enfatizar con tu entonación."
+          },
+          {
+            "label": "RITMO Y BANCO DE SONIDOS",
+            "detail": "Habla a velocidad tranquila, vocaliza claro y mantén la música de fondo suave para que nunca tape la voz."
+          },
+          {
+            "label": "HOJA DE FEEDBACK (S9)",
+            "detail": "Escucha crítica y respetuosa: anota SIEMPRE 1 cosa concreta que funciona bien + 1 mejora amable y útil."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c52-6-1",
+          "conceptTag": "marcas-prosodia-guion",
+          "conceptLabel": "Preparar el guion con marcas de pausa y énfasis para evitar una lectura monótona",
+          "type": "editing-lab",
+          "typeLabel": "Ensayo de locución (S8)",
+          "criterionId": "3.1-pod",
+          "oaId": "OA5",
+          "saberBasico": "B · Entonación, ritmo, pausas y énfasis en la grabación del podcast (A8)",
+          "prompt": "En el ensayo de 10 minutos de la Sesión 8 notas que al leer el dato principal del guion suena rápido y monótono. Recordando la nota docente de S8 («marca en el guion dónde pausar y qué palabra enfatizar»), ¿qué estrategia lleva tu locución al NIVEL 4?",
+          "contextCard": {
+            "badge": "Sesión 8 · Grabación en el aire",
+            "title": "Riesgo de aula: leer de corrido y monótono",
+            "body": "Frase del guion: «¿Sabías que cada año millones de toneladas de plástico terminan en el mar? Pero hoy podemos cambiar esa cifra.»",
+            "highlight": "Una buena pausa antes del dato clave y el énfasis en la palabra exacta sostienen la atención del oyente."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Marcar en el guion la entonación interrogativa, poner una pausa breve (/) antes de «millones de toneladas» y subrayar «HOY» y «CAMBIAR» para darles énfasis al grabar con ritmo pausado.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leer lo más deprisa posible sin parar en los signos de interrogación ni en los puntos para acabar pronto la grabación.",
+              "isCorrect": false,
+              "wrongHintBrief": "Leer acelerado y plano produce una locución monótona difícil de entender (nivel 1–2)."
+            },
+            {
+              "id": "c",
+              "text": "Gritar todas las palabras al máximo volumen pegado al micrófono.",
+              "isCorrect": false,
+              "wrongHintBrief": "Gritar satura el micrófono, fatiga al oyente y elimina los matices de entonación."
+            }
+          ],
+          "positiveFeedback": "¡Locución de nivel 4! Marcar pausas y palabras clave en el guion transforma una lectura plana en una voz expresiva que atrapa a la audiencia.",
+          "missionConnection": "Aplica estas mismas marcas con lápiz en tu guion impreso justo antes de pasar al rincón de grabación.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-6-1-1",
+              "stepTitle": "Paso 1 · ¿Qué pasa cuando todo suena igual?",
+              "question": "Si lees sin pausas y siempre con el mismo tono plano, ¿sabe el oyente cuál es el dato más importante?",
+              "clue": "La pausa y el énfasis son como el subrayado de la voz.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, las pausas y el énfasis destacan las ideas clave y sostienen la atención.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y marcarlo en el guion te ayuda a recordarlo ante el micrófono."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, leer rápido y plano es lo más claro.",
+                  "isRightDirection": false,
+                  "feedback": "En la rúbrica, leer monótono corresponde al nivel 1."
+                }
+              ]
+            },
+            {
+              "id": "s52-6-1-2",
+              "stepTitle": "Paso 2 · Elegir la preparación profesional",
+              "question": "¿Cuál de las opciones usa marcas de pausa, entonación y palabras subrayadas con ritmo equilibrado?",
+              "clue": "Revisa la primera tarjeta.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Elige ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Gritar todo al máximo volumen.",
+                  "isRightDirection": false,
+                  "feedback": "Gritar distorsiona el audio y molesta a quien escucha."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-6-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Prueba de sonido",
+            "prompt": "Antes de grabar el episodio completo de 3 minutos en la Sesión 8, ¿qué paso técnico ahorra disgustos?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Grabar una prueba de 10 segundos y escucharla para comprobar que el volumen es claro, no hay ruido de fondo y no satura.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Grabar todo del tirón sin comprobar si el micrófono está enchufado.",
+                "isCorrect": false,
+                "wrongHintBrief": "Si el micrófono falla o está bajo, perderías toda la toma."
+              },
+              {
+                "id": "rc",
+                "text": "Grabar justo al lado del pasillo con la puerta abierta durante el recreo.",
+                "isCorrect": false,
+                "wrongHintBrief": "El ruido exterior hará inaudible la locución."
+              }
+            ],
+            "positiveFeedback": "¡Técnico de sonido nivel experto!",
+            "socraticMiniHint": "Diez segundos de prueba evitan repetir cinco minutos de grabación."
+          }
+        },
+        {
+          "id": "c52-6-2",
+          "conceptTag": "equilibrio-sonido-y-voz",
+          "conceptLabel": "Usar el banco de sonidos como apoyo expresivo sin tapar nunca la voz",
+          "type": "decision",
+          "typeLabel": "Edición sonora",
+          "criterionId": "3.1-pod",
+          "oaId": "OA5",
+          "saberBasico": "B · Uso funcional del banco de sonidos y soporte digital al servicio de la claridad oral (A8)",
+          "prompt": "Al editar el audio en Chromebook con el banco de sonidos (Sesión 8), ¿qué mezcla sonora refuerza mejor el sentido de tu podcast sobre el océano (ODS 14)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Una cortinilla breve de 4 segundos de olas suaves al inicio, música muy bajita (o silencio limpio) mientras hablan los locutores para que la voz se oiga nítida, y una breve sintonía de cierre.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Poner efectos de bocinas, explosiones y aplausos a todo volumen cada cinco segundos encima de la voz.",
+              "isCorrect": false,
+              "wrongHintBrief": "Satura el audio, tapa el mensaje y resta seriedad a la divulgación científica."
+            },
+            {
+              "id": "c",
+              "text": "Poner la música más alta que las voces porque «la canción mola mucho».",
+              "isCorrect": false,
+              "wrongHintBrief": "Si la música tapa las voces, el mensaje científico se vuelve inaudible."
+            }
+          ],
+          "positiveFeedback": "¡Mezcla sonora impecable! La voz clara es siempre la protagonista y el sonido del mar ambienta brevemente al principio y al final para reforzar el sentido.",
+          "missionConnection": "Un audio limpio hace que todo el grupo disfrute vuestro estreno en la Gala de Divulgación.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-6-2-1",
+              "stepTitle": "Paso 1 · ¿Quién es la protagonista del podcast?",
+              "question": "En un podcast de divulgación científica, ¿qué debe escucharse con mayor claridad: la música de fondo o las voces con los datos?",
+              "clue": "El sonido acompaña, nunca compite con la voz.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Siempre las voces con el mensaje.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La ambientación entra suave en entrada, transiciones o cierre."
+                },
+                {
+                  "id": "s1b",
+                  "text": "La música a tope y efectos de explosiones.",
+                  "isRightDirection": false,
+                  "feedback": "Eso distrae y dificulta entender los datos."
+                }
+              ]
+            },
+            {
+              "id": "s52-6-2-2",
+              "stepTitle": "Paso 2 · Elegir la mezcla equilibrada",
+              "question": "¿Cuál de las opciones ambienta el tema sin tapar nunca la locución?",
+              "clue": "Mira la primera opción.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción (cortinilla breve + voz nítida + cierre suave).",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La de bocinas cada cinco segundos.",
+                  "isRightDirection": false,
+                  "feedback": "Los ruidos continuos rompen la concentración del oyente."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-6-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Plan B de grabación",
+            "prompt": "Si en la Sesión 8 falla el micrófono o los Chromebooks (Plan B de la Guía de aula), ¿cómo mantenéis el aprendizaje esencial?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Hacemos la emisión radiofónica en directo cuidando igualmente la entonación, el ritmo, las pausas y la escucha respetuosa.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Cancelamos la Gala y entregamos solo las hojas sin leer nada en voz alta.",
+                "isCorrect": false,
+                "wrongHintBrief": "Lo irrenunciable es la producción oral (CE3), no el aparato."
+              },
+              {
+                "id": "rc",
+                "text": "Nos ponemos a hablar todos a la vez sin turnos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin turnos ni silencio de escucha no hay divulgación posible."
+              }
+            ],
+            "positiveFeedback": "¡Plan B dominado: lo irrenunciable es la tarea, no el soporte!",
+            "socraticMiniHint": "Recuerda el Plan B de la Guía de aula: mantén la tarea y cambia el soporte."
+          }
+        },
+        {
+          "id": "c52-6-3",
+          "conceptTag": "feedback-critico-respetuoso-gala",
+          "conceptLabel": "Practicar la escucha crítica y respetuosa con la hoja de feedback en la Gala",
+          "type": "case-analysis",
+          "typeLabel": "Gala de divulgación (S9)",
+          "criterionId": "3.1-pod",
+          "oaId": "OA5",
+          "saberBasico": "B · Escucha crítica y empática en la Gala: una cosa que funciona + una mejora amable (A9)",
+          "prompt": "En la Gala de divulgación (Sesión 9), tras escuchar el podcast de otro equipo sobre energía limpia (ODS 7), debes rellenar la hoja de feedback evitando el riesgo de aula («feedback vago o descalificador»). ¿Qué nota cumple exactamente lo pedido?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Lo que funciona: habéis explicado muy bien el término “energía fotovoltaica” citando dos fuentes claras. Mejora amable: si hacéis una pausa un poco más larga antes del dato final, impactará todavía más.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Muy bien, me ha gustado.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es demasiado vago: no dice qué funcionó en concreto ni propone una mejora amable."
+            },
+            {
+              "id": "c",
+              "text": "«Qué aburrido, leíais fatal y no me ha interesado nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es descalificador y hiere en vez de ayudar a crecer."
+            }
+          ],
+          "positiveFeedback": "¡Escucha crítica y empática de nivel 4! Reconoces un logro concreto y ofreces una sugerencia prosódica útil con total respeto.",
+          "missionConnection": "¡Has superado las 6 estaciones! Ya tienes desbloqueado el Estudio de Producción de tu Podcast ODS.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s52-6-3-1",
+              "stepTitle": "Paso 1 · Los dos ingredientes de la hoja de S9",
+              "question": "¿Qué dos elementos pide obligatoriamente la hoja de feedback de la Gala de divulgación?",
+              "clue": "Mira la nota docente de S9.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Una cosa concreta que funciona bien + una mejora amable.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así el feedback nunca es vago ni hiriente."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Solo poner «muy bien» o criticar sin piedad.",
+                  "isRightDirection": false,
+                  "feedback": "Justo esos son los dos extremos que evitamos en la Gala."
+                }
+              ]
+            },
+            {
+              "id": "s52-6-3-2",
+              "stepTitle": "Paso 2 · Elegir la tarjeta completa",
+              "question": "¿Cuál de las opciones señala un logro concreto y una mejora prosódica amable?",
+              "clue": "Revisa la primera opción.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Selecciónala ahora."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La segunda («muy bien, me ha gustado»).",
+                  "isRightDirection": false,
+                  "feedback": "Le falta concreción y la mejora amable."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r52-6-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Aprendizaje de cierre S9",
+            "prompt": "En los últimos 5 minutos de la Gala (S9) compartís «un aprendizaje que te llevas de otro equipo». ¿Qué intervención demuestra escucha activa real?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Del equipo del ODS 14 me llevo el dato de la UNESCO sobre plásticos en el mar y cómo hicieron una pausa antes de la llamada a la acción.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«No me acuerdo de ninguno porque estaba hablando con mi compañero.»",
+                "isCorrect": false,
+                "wrongHintBrief": "La escucha respetuosa es parte fundamental de la CE3 y de la Gala."
+              },
+              {
+                "id": "rc",
+                "text": "«Me llevo que nuestro podcast fue el único bueno.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No muestra escucha ni reconocimiento del trabajo de otros equipos."
+              }
+            ],
+            "positiveFeedback": "¡Escucha activa y aprendizaje compartido de 10!",
+            "socraticMiniHint": "Menciona un dato concreto o un recurso de voz que hayas aprendido de otro grupo."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 6 · Voz que transforma",
+        "prompt": "¿Qué cambio notaste en tu voz al ensayar pausas y énfasis antes de grabar, y qué te llevas de escuchar a los demás equipos?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Estudio de Producción · Podcast Científico ODS",
+    "subtitle": "Elige formato divulgativo y foco de ODS, y toma 5 decisiones de rigor, registro, guion, prosodia y ética para estrenar tu episodio en la Gala.",
+    "intro": "Bienvenido al estudio de grabación de 5.º. Escoge el formato multimodal que mejor potencia tu voz (podcast de audio, vídeo-ensayo o emisión radiofónica con guion ilustrado) y un reto concreto de ODS, y toma las 5 decisiones clave alineadas con la rúbrica antes de cerrar con tu Diana del divulgador.",
+    "formats": [
+      {
+        "id": "podcast-audio",
+        "title": "Podcast Científico en Audio",
+        "subtitle": "Episodio grabado con Chromebook, micrófono y banco de sonidos libre",
+        "icon": "Mic",
+        "strengths": "Centra toda la fuerza en la prosodia, la claridad del guion y el rigor de las fuentes citadas."
+      },
+      {
+        "id": "video-ensayo",
+        "title": "Vídeo-Ensayo Divulgativo",
+        "subtitle": "Locución expresiva apoyada en gráficos simples y términos del glosario en pantalla",
+        "icon": "Video",
+        "strengths": "Combina la fuerza de la voz con apoyos visuales que refuerzan cifras y conceptos técnicos."
+      },
+      {
+        "id": "ficha-radio",
+        "title": "Emisión en Directo + Guion Ilustrado",
+        "subtitle": "Lectura radiofónica en vivo en la Gala con panel visual del glosario ODS",
+        "icon": "FileText",
+        "strengths": "Opción accesible DUA y Plan B infalible que mantiene intactos el rigor, la voz y el público real."
+      }
+    ],
+    "topics": [
+      {
+        "id": "ods-oceano",
+        "title": "ODS 14 · Microplásticos y vida marina",
+        "globalHook": "Los océanos producen gran parte del oxígeno del planeta, pero millones de toneladas de plástico amenazan sus ecosistemas cada año.",
+        "personalHook": "Cada recreo vemos envoltorios y botellas de un solo uso que podemos sustituir con gestos sencillos en el colegio.",
+        "badge": "ODS 14 · Vida submarina",
+        "emoji": "🌊"
+      },
+      {
+        "id": "ods-clima",
+        "title": "ODS 13 · Calor urbano y acción por el clima",
+        "globalHook": "El aumento de las temperaturas globales provoca olas de calor más frecuentes que afectan a nuestras ciudades y patios.",
+        "personalHook": "Notamos la diferencia entre caminar por una calle sin sombra y un patio arbolado o ir al cole a pie y en bici.",
+        "badge": "ODS 13 · Acción por el clima",
+        "emoji": "🌍"
+      },
+      {
+        "id": "ods-agua",
+        "title": "ODS 6 · Huella hídrica y ahorro de agua",
+        "globalHook": "El agua dulce disponible es un recurso limitado y esencial para la salud y la vida en todo el mundo.",
+        "personalHook": "Un solo grifo mal cerrado o goteando en los aseos del cole pierde decenas de litros cada día sin que nos demos cuenta.",
+        "badge": "ODS 6 · Agua limpia",
+        "emoji": "💧"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim52-1",
+        "order": 1,
+        "title": "Búsqueda y contraste de fuentes",
+        "instruction": "Decide cómo seleccionar y verificar los datos de tu ODS en las Fichas 2 y 3:",
+        "rubricDimensionId": "rub-fue",
+        "criterionId": "6.1-fue",
+        "tip": "Fichas 2–3: contrasta varias fuentes fiables, separa dato de opinión y justifica por qué descartas una fuente con sesgo.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Contrastar varias fuentes fiables y detectar sesgos",
+            "previewText": "Contrastamos un informe oficial de la ONU, una enciclopedia científica de la biblioteca y datos locales; separamos datos de opiniones y descartamos un vídeo viral anónimo explicando su sesgo.",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Contraste sólido de varias fuentes, detección de sesgos y justificación clara de fiabilidad."
+          },
+          {
+            "id": "s1-3",
+            "label": "Contrastar dos fuentes y separar dato de opinión",
+            "previewText": "Consultamos dos webs educativas fiables, anotamos de dónde sale cada cifra en la Ficha 2 y clasificamos los datos aparte de las opiniones.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Cumple el contraste en dos fuentes; justificar qué sesgo tenían las descartadas lo eleva al nivel 4."
+          },
+          {
+            "id": "s1-2",
+            "label": "Usar dos fuentes pero mezclar datos y opiniones",
+            "previewText": "Abrimos dos páginas distintas, pero incluimos frases como «todo el mundo sabe que es horrible» como si fueran datos científicos.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Pasa cada afirmación por el Filtro de verdad (Ficha 3) para separar hechos de valoraciones."
+          },
+          {
+            "id": "s1-1",
+            "label": "Copiar y pegar de una sola fuente sin valorarla",
+            "previewText": "Copiamos el primer resultado que salió en el buscador sin mirar quién lo escribió ni contrastarlo con ninguna otra fuente.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). Error frecuente de la unidad: una sola fuente sin valorar ni contrastar."
+          }
+        ]
+      },
+      {
+        "id": "sim52-2",
+        "order": 2,
+        "title": "Registro formal y léxico técnico del ODS",
+        "instruction": "Elige cómo redactar el lenguaje y el glosario técnico de tu episodio (Fichas 4 y 5):",
+        "rubricDimensionId": "rub-reg",
+        "criterionId": "9.1-reg",
+        "tip": "Formal significa claro, preciso y respetuoso (no rebuscado), integrando el léxico técnico con ejemplos propios.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Registro formal preciso y natural + glosario explicado",
+            "previewText": "«Según la UNESCO, los microplásticos —fragmentos menores de 5 mm, como las fibras que suelta una prenda sintética al lavarse— afectan a los ecosistemas marinos y entran en la cadena alimentaria.»",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Registro formal natural y preciso con léxico técnico integrado y explicado con un ejemplo cercano."
+          },
+          {
+            "id": "s2-3",
+            "label": "Registro formal mantenido y léxico del ODS correcto",
+            "previewText": "«Según la UNESCO, los microplásticos dañan los ecosistemas marinos y requieren medidas responsables de reducción de residuos.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Muy buen registro formal y vocabulario; añadir un breve ejemplo propio al término técnico lo sube al nivel 4."
+          },
+          {
+            "id": "s2-2",
+            "label": "Registro irregular con algún término técnico",
+            "previewText": "«Los ecosistemas marinos están hechos polvo porque la gente tira mogollón de plásticos al agua.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Mezcla léxico técnico («ecosistemas marinos») con expresiones coloquiales («hechos polvo», «mogollón»)."
+          },
+          {
+            "id": "s2-1",
+            "label": "Registro coloquial y sin léxico propio del ODS",
+            "previewText": "«Oye, que hay un montón de cosas malas en el mar y eso es súper feo para los bichos.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). Registro coloquial con palabras comodín y sin vocabulario científico del ODS."
+          }
+        ]
+      },
+      {
+        "id": "sim52-3",
+        "order": 3,
+        "title": "Guion: coherencia y estructura pensada para el oído",
+        "instruction": "Organiza tu plantilla de guion en la Sesión 6 para evitar un muro de datos:",
+        "rubricDimensionId": "rub-gui",
+        "criterionId": "5.1-gui",
+        "tip": "Plantilla de S6: Engancha (entrada) → Explica (desarrollo con transiciones ágiles) → Invita a actuar (cierre realista).",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Guion cohesionado, ágil y pensado para el oído",
+            "previewText": "Entrada con pregunta gancho, desarrollo con dos datos contrastados unidos por preguntas puente entre locutores y cierre con dos acciones realistas para el cole esta semana + créditos de fuentes.",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Guion ágil, cohesionado y con transiciones cuidadas pensadas para la escucha."
+          },
+          {
+            "id": "s3-3",
+            "label": "Entrada, desarrollo y llamada a la acción bien enlazados",
+            "previewText": "Saludo presentando el ODS, bloque central con datos correctos y cierre animando a colaborar en clase y en casa.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Estructura clara y completa; cuidar las transiciones sonoras entre locutores lo acerca al nivel 4."
+          },
+          {
+            "id": "s3-2",
+            "label": "Estructura reconocible pero con saltos bruscos",
+            "previewText": "Tiene presentación y varios datos, pero cambia de tema de golpe («Fin del punto 1, ahora lee Ana») y apenas invita a actuar.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Añade frases puente y concreta la llamada a la acción."
+          },
+          {
+            "id": "s3-1",
+            "label": "Muro de datos sueltos sin estructura clara",
+            "previewText": "Lista de doce cifras seguidas sin entrada, sin transiciones ni cierre, terminando con un «ya hemos acabado».",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). Riesgo clásico de S6: muro de datos difícil de seguir al oído."
+          }
+        ]
+      },
+      {
+        "id": "sim52-4",
+        "order": 4,
+        "title": "Producción oral (prosodia) y montaje en estudio",
+        "instruction": "Prepara la grabación en la Sesión 8 cuidando entonación, ritmo, pausas y equilibrio sonoro:",
+        "rubricDimensionId": "rub-pod",
+        "criterionId": "3.1-pod",
+        "tip": "Nota de S8: marca pausas (/) y palabras a enfatizar en el guion, haz prueba de 10 segundos y deja la voz siempre nítida.",
+        "options": [
+          {
+            "id": "s4-4",
+            "label": "Locución expresiva con marcas de pausa, énfasis y audio limpio",
+            "previewText": "Ensayamos con pausas (/) y palabras clave subrayadas, hacemos prueba de micrófono y grabamos con entonación expresiva que sostiene la atención, acompañados de una cortinilla breve y suave.",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Locución expresiva que sostiene la atención y refuerza el sentido del mensaje científico.",
+            "imageSvgId": "podcast-ocean",
+            "attribution": "Estudio de Divulgación Escolar · Banco de Sonidos Libre (CC BY 4.0)"
+          },
+          {
+            "id": "s4-3",
+            "label": "Entonación, ritmo y pausas adecuados al mensaje",
+            "previewText": "Grabamos con volumen claro, respetando los puntos y signos de interrogación, y con música suave al principio y al final.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Muy buena claridad y ritmo; subrayar énfasis en los datos clave lo eleva al nivel 4.",
+            "imageSvgId": "podcast-climate",
+            "attribution": "Estudio de Acción Climática · Banco de Sonidos Libre (CC BY 4.0)"
+          },
+          {
+            "id": "s4-2",
+            "label": "Locución irregular en ritmo o volumen",
+            "previewText": "En unas partes se acelera la lectura y en otras baja demasiado el volumen respecto a la música de fondo.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Haz una prueba de 10 segundos antes de grabar y baja la música de fondo.",
+            "imageSvgId": "podcast-water",
+            "attribution": "Estudio de Agua Limpia · Banco de Sonidos Libre (CC BY 4.0)"
+          },
+          {
+            "id": "s4-1",
+            "label": "Lectura monótona o tapada por efectos ruidosos",
+            "previewText": "Leemos de corrido sin pausas ni entonación mientras suenan bocinas y música demasiado alta encima de las voces.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). Una lectura plana o inaudible impide que el mensaje científico llegue en la Gala.",
+            "imageSvgId": "podcast-alert",
+            "attribution": "Alerta de estudio · Revisión de prosodia y rigor (S8)"
+          }
+        ]
+      },
+      {
+        "id": "sim52-5",
+        "order": 5,
+        "title": "Revisión en Mesa de redacción y ética del mensaje",
+        "instruction": "Cierra la edición (S7), el estreno en la Gala (S9) y la reflexión ética (S10):",
+        "rubricDimensionId": "rub-rev",
+        "criterionId": "9.2-rev",
+        "tip": "S7 y S10: aplica 2 mejoras concretas de rigor y registro, evita exageraciones y argumenta tus decisiones éticas.",
+        "options": [
+          {
+            "id": "s5-4",
+            "label": "Revisión a fondo + honestidad argumentada + feedback amable",
+            "previewText": "Incorporamos las 2 mejoras de rigor y registro de la Lista de cotejo del editor, eliminamos cualquier exageración sin fuente, damos feedback concreto y amable en la Gala y argumentamos nuestra honestidad en la Diana.",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Revisión rigurosa y defensa argumentada de un mensaje honesto, claro y respetuoso."
+          },
+          {
+            "id": "s5-3",
+            "label": "Aplicar mejoras y evitar datos sin fuente ni exageraciones",
+            "previewText": "Corregimos el guion siguiendo la lista de cotejo del equipo vecino, comprobamos que ningún dato esté exagerado y participamos con respeto en la Gala.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Buen trabajo ético y de revisión; argumentar un caso concreto de duda sobre fuentes en la Diana lo lleva al nivel 4."
+          },
+          {
+            "id": "s5-2",
+            "label": "Revisar solo ortografía sin comprobar el rigor",
+            "previewText": "Corregimos tildes y mayúsculas, pero no verificamos si una cifra estaba exagerada ni revisamos el tono formal.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). En la Mesa de redacción el foco principal es el rigor de los datos y el registro."
+          },
+          {
+            "id": "s5-1",
+            "label": "No revisar ni valorar la honestidad del mensaje",
+            "previewText": "Grabamos el primer borrador sin revisión cruzada y exageramos una cifra «para impactar más».",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). Sin revisión ni honestidad intelectual el podcast pierde credibilidad."
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · Diana del divulgador y reflexión ética",
+      "dianaPrompt": "Sitúate con honestidad en los 5 ejes de la Diana del divulgador, piensa en un momento concreto en que dudaste de una fuente y tiende el puente hacia la SA3 (la palabra para convivir):",
+      "dianaAxes": [
+        {
+          "id": "diana-fue",
+          "label": "Contraste de fuentes y dato/opinión"
+        },
+        {
+          "id": "diana-reg",
+          "label": "Registro formal y léxico técnico"
+        },
+        {
+          "id": "diana-gui",
+          "label": "Guion ágil pensado para el oído"
+        },
+        {
+          "id": "diana-pod",
+          "label": "Prosodia, pausas y locución"
+        },
+        {
+          "id": "diana-rev",
+          "label": "Revisión y honestidad ética"
+        }
+      ],
+      "exitTicketPrompt": "Reflexión ética final: ¿qué compromiso de divulgador responsable te llevas al terminar esta SA2?",
+      "exitTicketChoices": [
+        "Preguntarme siempre «¿quién lo dice y cómo lo sabe?» y contrastar en dos fuentes antes de creer o compartir un dato.",
+        "Explicar la ciencia con palabras propias, claras y precisas, sin copiar y pegar ni exagerar cifras para convencer.",
+        "Preparar siempre mi voz marcando pausas y énfasis para que quien me escucha comprenda y disfrute el mensaje.",
+        "Practicar la escucha crítica y respetuosa aportando algo concreto que funciona y una mejora amable, preparando el camino hacia la convivencia (SA3)."
+      ]
+    }
+  }
+}
