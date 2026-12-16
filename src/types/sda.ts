@@ -230,7 +230,11 @@ export type IllustrationSvgId =
   | 'tale-key'
   | 'tale-feather'
   | 'tale-map'
-  | 'tale-alert';
+  | 'tale-alert'
+  | 'bio-milestones'
+  | 'bio-friends'
+  | 'bio-projects'
+  | 'bio-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

@@ -40,6 +40,192 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'bio-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          VIVENCIAS SIN ORDEN · SIN REVISAR
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta del Álbum Autobiográfico
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: ordena tus hitos en pasado con adverbios de tiempo, liga tus emociones y cuida la caligrafía e ilustración para las familias.
+        </p>
+      </div>
+    );
+  }
+
+  const isBioTopic =
+    topicId === 'mis-logros' ||
+    topicId === 'amistad-aula' ||
+    topicId === 'proyectos-lengua' ||
+    imageId === 'bio-milestones' ||
+    imageId === 'bio-friends' ||
+    imageId === 'bio-projects';
+
+  if (isBioTopic) {
+    const bioTheme =
+      topicId === 'amistad-aula'
+        ? 'friends'
+        : topicId === 'proyectos-lengua'
+        ? 'projects'
+        : topicId === 'mis-logros'
+        ? 'milestones'
+        : imageId === 'bio-friends'
+        ? 'friends'
+        : imageId === 'bio-projects'
+        ? 'projects'
+        : 'milestones';
+
+    if (bioTheme === 'friends') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-rose-200 bg-gradient-to-b from-rose-50 via-amber-50 to-parchment-100"
+          role="img"
+          aria-label="Álbum autobiográfico El rastro de mis pasos centrado en amistades y convivencias de 3.º"
+        >
+          {/* Álbum abierto */}
+          <rect x="26" y="42" width="166" height="114" rx="8" fill="#FFFFFF" stroke="#E11D48" strokeWidth="2" />
+          <line x1="109" y1="42" x2="109" y2="156" stroke="#FDA4AF" strokeWidth="1.5" />
+          {/* Foto pegada en la página izquierda */}
+          <rect x="38" y="54" width="58" height="44" rx="5" fill="#FFE4E6" stroke="#FB7185" strokeWidth="1.5" />
+          <text x="67" y="81" fontSize="18" textAnchor="middle">
+            🤝
+          </text>
+          <text x="67" y="114" fontSize="7" fontWeight="700" textAnchor="middle" fill="#9F1239">
+            AMISTAD EN 3.º
+          </text>
+          {/* Texto en página derecha */}
+          <line x1="118" y1="60" x2="180" y2="60" stroke="#94A3B8" strokeWidth="1.5" />
+          <line x1="118" y1="74" x2="176" y2="74" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="118" y1="88" x2="180" y2="88" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="118" y1="102" x2="170" y2="102" stroke="#CBD5E1" strokeWidth="1.5" />
+          <rect x="118" y="118" width="64" height="16" rx="6" fill="#FFE4E6" />
+          <text x="150" y="129" fontSize="7" fontWeight="700" textAnchor="middle" fill="#9F1239">
+            EN PASADO ✓
+          </text>
+          {/* Línea de vida y Círculo */}
+          <rect x="210" y="42" width="164" height="114" rx="10" fill="#FFFFFF" stroke="#F59E0B" strokeWidth="2" />
+          <line x1="226" y1="76" x2="358" y2="76" stroke="#F59E0B" strokeWidth="2.5" strokeLinecap="round" />
+          <circle cx="242" cy="76" r="6" fill="#FB7185" />
+          <circle cx="292" cy="76" r="6" fill="#F59E0B" />
+          <circle cx="342" cy="76" r="6" fill="#10B981" />
+          <text x="292" y="60" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            PRIMERO · LUEGO · AL FINAL
+          </text>
+          <text x="292" y="106" fontSize="8" fontWeight="700" textAnchor="middle" fill="#9F1239">
+            EL RASTRO DE MIS PASOS
+          </text>
+          <rect x="224" y="120" width="136" height="22" rx="8" fill="#FEF3C7" />
+          <text x="292" y="134" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            EXPOSICIÓN A FAMILIAS ✓
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#9F1239">
+            SA9 · Mi biografía escolar: Recuerdos y amistad en 3.º
+          </text>
+        </svg>
+      );
+    }
+
+    if (bioTheme === 'projects') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-teal-200 bg-gradient-to-b from-teal-50 via-parchment-100 to-sky-50"
+          role="img"
+          aria-label="Álbum autobiográfico El rastro de mis pasos con los proyectos de Lengua de todo el curso"
+        >
+          {/* Álbum abierto */}
+          <rect x="26" y="42" width="166" height="114" rx="8" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+          <line x1="109" y1="42" x2="109" y2="156" stroke="#99F6E4" strokeWidth="1.5" />
+          <rect x="38" y="54" width="58" height="44" rx="5" fill="#CCFBF1" stroke="#14B8A6" strokeWidth="1.5" />
+          <text x="67" y="81" fontSize="18" textAnchor="middle">
+            🎙️
+          </text>
+          <text x="67" y="114" fontSize="7" fontWeight="700" textAnchor="middle" fill="#115E59">
+            PROYECTOS 3.º
+          </text>
+          <line x1="118" y1="60" x2="180" y2="60" stroke="#94A3B8" strokeWidth="1.5" />
+          <line x1="118" y1="74" x2="176" y2="74" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="118" y1="88" x2="180" y2="88" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="118" y1="102" x2="170" y2="102" stroke="#CBD5E1" strokeWidth="1.5" />
+          <rect x="118" y="118" width="64" height="16" rx="6" fill="#CCFBF1" />
+          <text x="150" y="129" fontSize="7" fontWeight="700" textAnchor="middle" fill="#115E59">
+            IMAGEN+TEXTO ✓
+          </text>
+          {/* Línea de vida del año */}
+          <rect x="210" y="42" width="164" height="114" rx="10" fill="#FFFFFF" stroke="#0284C7" strokeWidth="2" />
+          <line x1="226" y1="76" x2="358" y2="76" stroke="#0284C7" strokeWidth="2.5" strokeLinecap="round" />
+          <circle cx="242" cy="76" r="6" fill="#6366F1" />
+          <circle cx="292" cy="76" r="6" fill="#0D9488" />
+          <circle cx="342" cy="76" r="6" fill="#F59E0B" />
+          <text x="292" y="60" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0369A1">
+            CUENTO · RADIO · POEMA · BIO
+          </text>
+          <text x="292" y="106" fontSize="8" fontWeight="700" textAnchor="middle" fill="#0F766E">
+            CÁPSULA DEL TIEMPO
+          </text>
+          <rect x="224" y="120" width="136" height="22" rx="8" fill="#E0F2FE" />
+          <text x="292" y="134" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#075985">
+            EXPOSICIÓN A FAMILIAS ✓
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#115E59">
+            SA9 · Mi biografía escolar: Un año de proyectos en Lengua
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-amber-200 bg-gradient-to-b from-amber-50 via-parchment-100 to-emerald-50"
+        role="img"
+        aria-label="Álbum autobiográfico El rastro de mis pasos con línea de vida, logros y emociones de 3.º"
+      >
+        {/* Álbum abierto */}
+        <rect x="26" y="42" width="166" height="114" rx="8" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+        <line x1="109" y1="42" x2="109" y2="156" stroke="#FCD34D" strokeWidth="1.5" />
+        <rect x="38" y="54" width="58" height="44" rx="5" fill="#FEF3C7" stroke="#F59E0B" strokeWidth="1.5" />
+        <text x="67" y="81" fontSize="18" textAnchor="middle">
+          🌟
+        </text>
+        <text x="67" y="114" fontSize="7" fontWeight="700" textAnchor="middle" fill="#92400E">
+          MIS LOGROS 3.º
+        </text>
+        <line x1="118" y1="60" x2="180" y2="60" stroke="#94A3B8" strokeWidth="1.5" />
+        <line x1="118" y1="74" x2="176" y2="74" stroke="#CBD5E1" strokeWidth="1.5" />
+        <line x1="118" y1="88" x2="180" y2="88" stroke="#CBD5E1" strokeWidth="1.5" />
+        <line x1="118" y1="102" x2="170" y2="102" stroke="#CBD5E1" strokeWidth="1.5" />
+        <rect x="118" y="118" width="64" height="16" rx="6" fill="#DCFCE7" />
+        <text x="150" y="129" fontSize="7" fontWeight="700" textAnchor="middle" fill="#166534">
+          CALIGRAFÍA ✓
+        </text>
+        {/* Línea de vida y exposición */}
+        <rect x="210" y="42" width="164" height="114" rx="10" fill="#FFFFFF" stroke="#10B981" strokeWidth="2" />
+        <line x1="226" y1="76" x2="358" y2="76" stroke="#10B981" strokeWidth="2.5" strokeLinecap="round" />
+        <circle cx="242" cy="76" r="6" fill="#F59E0B" />
+        <circle cx="292" cy="76" r="6" fill="#10B981" />
+        <circle cx="342" cy="76" r="6" fill="#0EA5E9" />
+        <text x="292" y="60" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#065F46">
+          1.º TRIM · 2.º TRIM · 3.º TRIM
+        </text>
+        <text x="292" y="106" fontSize="8" fontWeight="700" textAnchor="middle" fill="#92400E">
+          EL RASTRO DE MIS PASOS
+        </text>
+        <rect x="224" y="120" width="136" height="22" rx="8" fill="#DCFCE7" />
+        <text x="292" y="134" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#166534">
+          BASTÓN DE LA PALABRA ✓
+        </text>
+        <text x="16" y="24" fontSize="11" fontWeight="700" fill="#92400E">
+          SA9 · Mi biografía escolar: Álbum ilustrado final
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'tale-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
