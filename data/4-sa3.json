@@ -1,0 +1,2815 @@
+{
+  "id": "4-sa3",
+  "code": "SA3",
+  "title": "Voces cercanas",
+  "subtitle": "Abre «El baúl de los recuerdos», descubre el poder de la entonación y la memoria oral, domina los marcadores temporales, pregunta con arte y sin palabras comodín, y publica un relato biográfico con QR para la Gala de Voces Cercanas.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "4.º de Primaria · Segundo Ciclo",
+  "trimester": "1.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · Contar el mundo con rigor y con voz",
+  "mission": {
+    "badge": "Misión SA3 · Gala de Voces Cercanas",
+    "headline": "¡Rescata una historia de vida cercana para que su voz no se pierda!",
+    "contextStory": "Hoy abrimos «El baúl de los recuerdos» y escuchamos testimonios reales de personas mayores. Cada voz guarda vivencias irrepetibles que se perderían si nadie las recogiera. Aprenderemos cómo la entonación y las pausas dan vida a un relato, cómo ordenar una biografía con marcadores temporales, cómo hacer preguntas abiertas que inviten a contar, cómo sustituir palabras «comodín» por sinónimos precisos y cómo textualizar una entrevista en un relato biográfico leído en la Gala de Voces Cercanas y publicado con código QR.",
+    "challengeQuestion": "¿Cómo recojo y cuento la historia de vida de alguien cercano para que su voz no se pierda?",
+    "finalProductTitle": "Relato biográfico con código QR (Gala de Voces Cercanas)",
+    "finalProductDescription": "Un relato biográfico elaborado a partir de una entrevista a una persona mayor cercana, ordenado cronológicamente (infancia, juventud, hoy) con marcadores temporales y léxico preciso, revisado con «Críticos Amigos», leído con entonación en la Gala de Voces Cercanas y publicado con código QR.",
+    "emotionalPause": "Escuchar a una persona mayor con respeto, valorar su experiencia y cuidar cómo se cuenta su vida es un verdadero puente entre generaciones. Practicamos la escucha activa sin interrumpir y la coevaluación «Críticos Amigos» para mejorar el relato sin herir jamás su valor humano.",
+    "campBaseNote": "Supera las 6 estaciones de El Baúl de los Recuerdos para desbloquear el Taller de Relato Biográfico y Código QR. Si dudas en algún reto, tu tutor socrático investigará contigo paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Memoria oral y relato biográfico",
+      "definition": "Narración escrita que recoge y ordena hechos reales de la vida de otra persona obtenidos a través de su testimonio oral para conservar su memoria.",
+      "example": "Entrevistar a un abuelo o una vecina y transformar sus recuerdos en un relato ordenado y emotivo.",
+      "supportNote": "EN: Oral history & biography · VA: Memòria oral i relat biogràfic · AR: الذاكرة الشفهية والسيرة الغيرية"
+    },
+    {
+      "term": "Entonación y pausas",
+      "definition": "Matices expresivos de la voz (alegría, ternura, sorpresa, pausa breve) que dan sentido y emoción al relato oral al leerlo o escucharlo.",
+      "example": "Decir «¡Nunca olvidaré aquella escuela!» con emoción y una pausa antes de la anécdota clave.",
+      "supportNote": "EN: Intonation & pauses · VA: Entonació i pauses · AR: التنغيم والوقفات الصوتية"
+    },
+    {
+      "term": "Marcadores temporales",
+      "definition": "Expresiones que actúan como columna vertebral de la biografía ordenando las etapas de una vida en el tiempo.",
+      "example": "«Al principio», «en su infancia», «años después», «más tarde», «en la actualidad», «al final».",
+      "supportNote": "EN: Time markers · VA: Marcadors temporals · AR: الروابط الزمنية"
+    },
+    {
+      "term": "Pregunta abierta vs. cerrada",
+      "definition": "La pregunta cerrada solo obtiene «sí» o «no»; la pregunta abierta invita a recordar y contar historias detalladas.",
+      "example": "Cerrada: «¿Le gustaba la escuela?» → Abierta: «¿Qué recuerdos guarda de su primera maestra y de los recreos?».",
+      "supportNote": "EN: Open vs. closed questions · VA: Pregunta oberta i tancada · AR: السؤال المفتوح والسؤال المغلق"
+    },
+    {
+      "term": "Palabras «comodín» y sinónimos",
+      "definition": "Palabras demasiado genéricas (cosa, hacer, bueno) que empobrecen el relato y debemos sustituir por sinónimos precisos que mantengan el sentido exacto.",
+      "example": "«Hacía cosas buenas en el taller» → «Tallaba figuras delicadas de madera en su taller».",
+      "supportNote": "EN: Generic words & precise synonyms · VA: Paraules comodí i sinònims · AR: الكلمات العامة والمرادفات الدقيقة"
+    },
+    {
+      "term": "Coevaluación «Críticos Amigos»",
+      "definition": "Revisión respetuosa entre compañeros con checklist que señala aciertos y propone mejoras concretas de orden, léxico y cohesión cuidando la voz del entrevistado.",
+      "example": "«Tu entrevista emociona mucho; añade dos marcadores temporales para separar juventud y actualidad.»",
+      "supportNote": "EN: Critical friends peer review · VA: Coavaluació «Crítics Amics» · AR: التقييم التبادلي البناء"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE3",
+      "title": "Expresión, entonación, escucha activa e interacción oral empática",
+      "officialText": "Producir textos orales y multimodales con coherencia, claridad y registro adecuados para expresar ideas, sentimientos y conceptos; construir conocimiento; establecer vínculos personales; y participar con autonomía y una actitud cooperativa y empática en interacciones orales variadas."
+    },
+    {
+      "id": "CE5",
+      "title": "Planificación de guion y escritura biográfica cohesionada",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE9",
+      "title": "Precisión léxica (sinónimos) y revisión guiada del texto",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.1-voz",
+      "competencyId": "CE3",
+      "oaId": "OA1",
+      "oaTitle": "Reconocer y aplicar cómo la entonación y las pausas dan vida al relato oral y valorar la memoria oral",
+      "saberBasico": "B · Comprensión y expresión oral: entonación y pausas que dan vida al relato; memoria oral",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CCL5",
+        "CCEC1"
+      ],
+      "classroomRisk": "Ver los testimonios como «cosas de viejos» o leer plano sin adaptar la entonación a la emoción del pasaje.",
+      "teacherInterventionTip": "Enmarcar la SA como rescatar historias únicas irrepetibles y practicar por parejas decir la misma frase con alegría, tristeza y sorpresa (Ficha 2)."
+    },
+    {
+      "id": "5.1-mar",
+      "competencyId": "CE5",
+      "oaId": "OA2",
+      "oaTitle": "Ordenar cronológicamente una vida usando marcadores temporales",
+      "saberBasico": "D · Orden cronológico: marcadores temporales («al principio», «años después», «al final»)",
+      "block": "Bloque B/D · Producción escrita y Cohesión",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Caer en el error frecuente «Relato sin orden temporal» (saltar entre épocas sin marcadores que orienten al lector).",
+      "teacherInterventionTip": "Dejar visible el banco de marcadores temporales durante toda la unidad. Si en A5 persiste «Relato sin orden temporal», parar y reforzar con las tarjetas de etapas (Ficha 3)."
+    },
+    {
+      "id": "3.1-pre",
+      "competencyId": "CE3",
+      "oaId": "OA3",
+      "oaTitle": "Preguntar con arte (preguntas abiertas) y aplicar la escucha activa y la repregunta en la entrevista",
+      "saberBasico": "B · Interacción oral: pregunta abierta vs. cerrada, escucha activa y repregunta",
+      "block": "Bloque B · Comunicación e Interacción oral",
+      "descriptors": [
+        "CCL5",
+        "CC3",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Hacer preguntas cerradas de sí/no, interrumpir a la persona mayor o seguir leyendo el guion sin escuchar ni repreguntar.",
+      "teacherInterventionTip": "Enseñar fórmulas de apertura («¿Cómo...?», «¿Qué recuerda de...?») en la Ficha 4 y modelar la escucha respetuosa con repreguntas espontáneas."
+    },
+    {
+      "id": "9.1-sin",
+      "competencyId": "CE9",
+      "oaId": "OA4",
+      "oaTitle": "Enriquecer el léxico sustituyendo palabras «comodín» por sinónimos precisos",
+      "saberBasico": "D · Léxico preciso: sinónimos en contexto para sustituir palabras genéricas (cosa, hacer, bueno)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2"
+      ],
+      "classroomRisk": "Abusar de palabras comodín o elegir en el diccionario un sinónimo que no encaja con el sentido real de la frase.",
+      "teacherInterventionTip": "Usar el diccionario de sinónimos (Ficha 5) comprobando siempre en voz alta que la palabra elegida mantiene intacto el sentido del testimonio."
+    },
+    {
+      "id": "5.1-rel",
+      "competencyId": "CE5",
+      "oaId": "OA5",
+      "oaTitle": "Planificar el guion de entrevista (infancia, juventud, hoy) y textualizar las respuestas en un relato biográfico cohesionado",
+      "saberBasico": "B · Producción escrita: guion cronológico de entrevista (Ficha 6) y textualización del relato biográfico",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD3",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Hacer un guion de sí/no o limitar la Sesión 8 a transcribir pregunta-respuesta sin ordenar ni cohesionar el relato.",
+      "teacherInterventionTip": "Asegurar la estructura infancia → juventud → hoy en la Ficha 6 y modelar cómo transformar una respuesta grabada en párrafos narrativos cohesionados."
+    },
+    {
+      "id": "9.2-gal",
+      "competencyId": "CE9",
+      "oaId": "OA6",
+      "oaTitle": "Revisar el relato con «Críticos Amigos», compartirlo con voz entonada en la Gala (con QR) y reflexionar en el porfolio",
+      "saberBasico": "D/B · Revisión «Críticos Amigos», lectura expresiva, publicación con QR y cierre metacognitivo",
+      "block": "Bloque D/B · Revisión y Socialización",
+      "descriptors": [
+        "CCL2",
+        "CC3",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Dar coevaluación vaga, leer sin cuidado en la Gala o hacer un cierre apresurado sin conectar las tres formas de contar el mundo del trimestre.",
+      "teacherInterventionTip": "Usar el checklist «Críticos Amigos» para mejoras concretas, ensayar la entonación de S2 antes de la Gala con QR y reservar 20 minutos en S10 para conectar SA1, SA2 y SA3."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-voz",
+      "criterionId": "3.1-voz",
+      "dimension": "Entonación y escucha",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Lee o escucha sin atención ni expresividad."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Entonación o escucha irregulares."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Lee con entonación adecuada y escucha activamente."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Lee con expresividad que emociona y escucha con empatía ejemplar."
+        }
+      ]
+    },
+    {
+      "id": "rub-mar",
+      "criterionId": "5.1-mar",
+      "dimension": "Orden cronológico (marcadores)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "El relato no sigue un orden temporal."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Orden parcial; faltan marcadores."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Ordena la vida con marcadores temporales claros."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Encadena las etapas con fluidez; el relato se sigue sin esfuerzo."
+        }
+      ]
+    },
+    {
+      "id": "rub-pre",
+      "criterionId": "3.1-pre",
+      "dimension": "Arte de preguntar y entrevista",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Preguntas cerradas; no deja hablar."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Mezcla preguntas abiertas y cerradas."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Usa preguntas abiertas y escucha para repreguntar."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Conduce la entrevista con soltura; sus preguntas hacen brotar la historia."
+        }
+      ]
+    },
+    {
+      "id": "rub-sin",
+      "criterionId": "9.1-sin",
+      "dimension": "Léxico y cohesión del relato",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Léxico pobre y frases sueltas."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Algún sinónimo; cohesión irregular."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Usa sinónimos precisos y conecta las ideas."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Léxico rico y variado; el relato es cohesionado y agradable de leer."
+        }
+      ]
+    },
+    {
+      "id": "rub-rel",
+      "criterionId": "9.2-gal",
+      "dimension": "Producción y revisión del relato",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Relato incompleto o sin revisar."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Relato con estructura, poco revisado."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Relato completo, revisado con la coevaluación."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Relato cuidado que integra las mejoras y respeta la voz de la persona."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-baul-voz",
+      "order": 1,
+      "title": "El baúl de los recuerdos y Detectives de la voz",
+      "subtitle": "Descubre el valor de la memoria oral y cómo la entonación y las pausas cambian el sentido",
+      "phase": "Activación y Exploración (5E: Enganchar / Explorar)",
+      "sessionsRef": "Sesiones 1–2 · Actividades A1 y A2",
+      "icon": "Mic",
+      "accentColor": "amber",
+      "criterionIds": [
+        "3.1-voz"
+      ],
+      "oaIds": [
+        "OA1"
+      ],
+      "saberBasicoSummary": "Valor de la memoria oral de las personas mayores y papel expresivo de la entonación y las pausas.",
+      "introStory": "Abrimos «El baúl de los recuerdos» y escuchamos testimonios reales de personas mayores. Después, como Detectives de la voz (Ficha 2), comprobamos con tarjetas de emoción cómo la misma frase cambia por completo según la entonación y las pausas.",
+      "helperPoster": {
+        "title": "Cartel de Escucha · Memoria Oral y Voz",
+        "subtitle": "Rescatar una memoria cercana es darle voz con emoción y respeto",
+        "items": [
+          {
+            "label": "MEMORIA ORAL",
+            "detail": "Historias únicas que no salen en libros y se perderían sin alguien que escuche."
+          },
+          {
+            "label": "ENTONACIÓN",
+            "detail": "La misma frase transmite alegría, tristeza o sorpresa según cómo subes y bajas la voz."
+          },
+          {
+            "label": "PAUSAS CON SENTIDO",
+            "detail": "Una pausa breve antes de un recuerdo importante atrapa la atención del público."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c43-1-1",
+          "conceptTag": "valor-memoria-oral",
+          "conceptLabel": "Comprender por qué importa rescatar la memoria oral",
+          "type": "case-analysis",
+          "typeLabel": "El baúl de los recuerdos",
+          "criterionId": "3.1-voz",
+          "oaId": "OA1",
+          "saberBasico": "B · Valor social y humano de la memoria oral (A1)",
+          "prompt": "En la Sesión 1 escuchamos el audio de una vecina de 82 años contando cómo era su escuela rural. Un compañero murmura «son cosas de viejos». ¿Qué respuesta explica mejor el sentido real de esta misión?",
+          "contextCard": {
+            "badge": "Sesión 1 · Ficha 1 (El baúl de los recuerdos)",
+            "title": "Audio del baúl · Testimonio real",
+            "body": "«En invierno caminábamos tres kilómetros con un brasero pequeño, pero aprendimos a leer entre risas y canciones que nadie ha escrito todavía...»",
+            "highlight": "Riesgo de aula: verlo como «cosas de viejos». Enmárcalo como rescatar historias únicas que importan."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Esas memorias son un tesoro irrepetible sobre cómo vivían nuestras familias y barrios; si nadie las escucha y las escribe, desaparecerán para siempre.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Da igual escucharlas porque seguro que todas salen idénticas en internet.",
+              "isCorrect": false,
+              "wrongHintBrief": "Las vivencias personales de nuestros mayores no están en internet: solo existen en su memoria hasta que alguien las recoge."
+            },
+            {
+              "id": "c",
+              "text": "Solo sirven las historias inventadas con superhéroes; las vidas reales no enseñan nada.",
+              "isCorrect": false,
+              "wrongHintBrief": "Escuchar experiencias reales crea vínculos entre generaciones y nos enseña a comprender el mundo."
+            }
+          ],
+          "positiveFeedback": "¡Gran sensibilidad! Recoger testimonios cercanos convierte la lengua en un puente vivo entre generaciones.",
+          "missionConnection": "Esta mirada respetuosa guiará tu entrevista y tu relato para la Gala de Voces Cercanas.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-1-1-1",
+              "stepTitle": "Paso 1 · ¿Dónde está guardada esa historia?",
+              "question": "Si una abuela recuerda juegos, canciones y anécdotas de su infancia que nunca se publicaron, ¿qué ocurre si nadie la entrevista?",
+              "clue": "Piensa en la pregunta guía de SA3.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Esa historia única se perderá para siempre.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Escuchar y escribir su testimonio hace que su voz permanezca."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Se guarda sola automáticamente en un libro.",
+                  "isRightDirection": false,
+                  "feedback": "Ninguna memoria oral se escribe sola: necesita a alguien que pregunte y escuche con cariño."
+                }
+              ]
+            },
+            {
+              "id": "s43-1-1-2",
+              "stepTitle": "Paso 2 · Valor humano",
+              "question": "¿Por qué emociona tanto a nuestras familias la Gala de Voces Cercanas?",
+              "clue": "Piensa en el vínculo intergeneracional.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Porque reconoce y preserva la experiencia de personas queridas y cercanas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Ahora marca la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Porque solo importa terminar rápido la ficha.",
+                  "isRightDirection": false,
+                  "feedback": "Aquí el valor está en la persona y en su historia real."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-1-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Fuente humana",
+            "prompt": "¿Cuál es la fuente principal de información para redactar nuestro relato biográfico en SA3?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Una persona mayor cercana a la que entrevistamos con escucha activa y respeto.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Copiar la biografía de un personaje de videojuego.",
+                "isCorrect": false,
+                "wrongHintBrief": "Trabajamos con memoria oral real de alguien cercano."
+              },
+              {
+                "id": "rc",
+                "text": "Inventar datos al azar sin hablar con nadie.",
+                "isCorrect": false,
+                "wrongHintBrief": "El rigor biográfico exige fidelidad a lo que cuenta la persona entrevistada."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! La persona entrevistada es la fuente viva de nuestro relato.",
+            "socraticMiniHint": "Recuerda el título de la SA: «Voces cercanas»."
+          }
+        },
+        {
+          "id": "c43-1-2",
+          "conceptTag": "entonacion-cambia-sentido",
+          "conceptLabel": "Descubrir cómo la entonación transmite emociones distintas",
+          "type": "case-analysis",
+          "typeLabel": "Detectives de la voz",
+          "criterionId": "3.1-voz",
+          "oaId": "OA1",
+          "saberBasico": "B · Entonación expresiva con tarjetas de emoción (A2)",
+          "prompt": "En la Sesión 2 (Ficha 2) probamos por parejas decir la frase «Aquel verano nos mudamos de ciudad» con tres tarjetas de emoción: alegría, tristeza y sorpresa. ¿Qué descubrimos?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 2 (Detectives de la voz)",
+            "title": "Experimento vocal en parejas",
+            "body": "Misma frase: «Aquel verano nos mudamos de ciudad».\nTarjetas: 😊 Alegría · 😢 Nostalgia/tristeza · 😮 Sorpresa.",
+            "highlight": "Riesgo de aula: leer plano. La entonación, el ritmo y las pausas cambian completamente cómo recibe el público la frase."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Que las mismas palabras cambian de sentido emocional según el tono, el ritmo y las pausas: leer plano borra los sentimientos reales del testimonio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Que la entonación no influye en nada: da igual leer como un robot porque las palabras escritas son las mismas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Al escuchar una voz plana, el público no percibe si aquella mudanza fue una ilusión, una pena o una sorpresa."
+            },
+            {
+              "id": "c",
+              "text": "Que para emocionar hay que gritar todas las palabras al máximo volumen.",
+              "isCorrect": false,
+              "wrongHintBrief": "Emocionar no es gritar: la nostalgia o la ternura piden precisamente una voz cálida, serena y pausada."
+            }
+          ],
+          "positiveFeedback": "¡Oído de detective! Has comprobado que la entonación y las pausas dan alma al texto y respetan la emoción de quien nos confió su historia.",
+          "missionConnection": "Aplicarás directamente este descubrimiento al leer tu relato en la Gala de Voces Cercanas (S9).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-1-2-1",
+              "stepTitle": "Paso 1 · Probar dos emociones",
+              "question": "Si alguien dice «Aquel verano nos mudamos de ciudad» con voz suave, lenta y pausa larga, ¿qué emoción transmite?",
+              "clue": "Compara voz rápida y luminosa con voz suave y pausada.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Nostalgia o tristeza por dejar atrás su casa.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y con voz viva y ascendente transmitiría alegría o ilusión."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Exactamente lo mismo que leer con voz de robot.",
+                  "isRightDirection": false,
+                  "feedback": "Fíjate cómo el ritmo lento y el tono suave cambian por completo la emoción que siente quien escucha."
+                }
+              ]
+            },
+            {
+              "id": "s43-1-2-2",
+              "stepTitle": "Paso 2 · Consecuencia para la Gala",
+              "question": "Entonces, ¿por qué practicamos las tarjetas de emoción antes de llegar a la Gala?",
+              "clue": "Piensa en el nivel 4 de «Entonación y escucha».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Para no leer plano y adaptar nuestra voz a los sentimientos reales de la persona entrevistada.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Para gritar lo más fuerte posible.",
+                  "isRightDirection": false,
+                  "feedback": "No se trata de volumen máximo, sino de matices expresivos y pausas."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-1-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Voz y emoción",
+            "prompt": "Vas a leer en la Gala el momento en que tu abuelo recibió su primera bicicleta tras años ahorrando. ¿Qué entonación encaja mejor?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Una voz cálida e ilusionada, haciendo una breve pausa justo antes de revelar la sorpresa de la bicicleta.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Un tono plano y acelerado sin mirar ni respirar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Leer plano y sin pausas quita toda la magia al recuerdo."
+              },
+              {
+                "id": "rc",
+                "text": "Tono enfadado y agresivo.",
+                "isCorrect": false,
+                "wrongHintBrief": "El tono debe corresponderse con la ilusión del recuerdo."
+              }
+            ],
+            "positiveFeedback": "¡Qué gran lectura expresiva!",
+            "socraticMiniHint": "Acompaña la emoción alegre del recuerdo con pausa de expectación."
+          }
+        },
+        {
+          "id": "c43-1-3",
+          "conceptTag": "pausas-relato-oral",
+          "conceptLabel": "Usar las pausas para dar claridad y emoción al testimonio",
+          "type": "decision",
+          "typeLabel": "Escala de observación",
+          "criterionId": "3.1-voz",
+          "oaId": "OA1",
+          "saberBasico": "B · Pausas expresivas y ritmo en la lectura oral (A2)",
+          "prompt": "En la escala de observación de la Sesión 2, tu pareja lee un testimonio emotivo muy deprisa y sin parar en los puntos ni en los cambios de etapa. ¿Qué ajuste le sugieres?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bajar el ritmo, respirar en cada punto y hacer una pausa ligeramente más larga al pasar de una etapa de la vida a otra para que el público saboree el recuerdo.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leer todavía más rápido para acabar en veinte segundos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Acelerar atropella la memoria de la persona entrevistada y dificulta la comprensión."
+            },
+            {
+              "id": "c",
+              "text": "Dejar de vocalizar las últimas sílabas de cada frase.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una buena dicción exige pronunciar claro hasta el final de cada oración."
+            }
+          ],
+          "positiveFeedback": "¡Consejo de oro! Las pausas bien colocadas son el silencio que permite al público emocionarse e imaginar la historia.",
+          "missionConnection": "Esta escala de observación te prepara para brillar en la Gala de Voces Cercanas.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-1-3-1",
+              "stepTitle": "Paso 1 · Qué hace la pausa",
+              "question": "¿Por qué una breve pausa antes de un dato importante o al cambiar de etapa ayuda tanto al oyente?",
+              "clue": "Piensa en el tiempo que necesita tu mente para imaginar una escena.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Le da aire al lector y tiempo al oyente para procesar la escena y notar el cambio de época.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El ritmo pausado hace la lectura mucho más comprensible y emotiva."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Solo sirve para alargar el texto sin motivo.",
+                  "isRightDirection": false,
+                  "feedback": "Las pausas son una herramienta expresiva esencial en la oralidad."
+                }
+              ]
+            },
+            {
+              "id": "s43-1-3-2",
+              "stepTitle": "Paso 2 · Elegir la mejora",
+              "question": "Si alguien lee atropelladamente, ¿cuál es el ajuste concreto más eficaz?",
+              "clue": "Ritmo más sereno + pausas en puntos y cambios de etapa.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Bajar la velocidad y respetar las pausas de los puntos y párrafos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Acelerar aún más.",
+                  "isRightDirection": false,
+                  "feedback": "Acelerar empeora la claridad y apaga la emoción."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-1-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Escucha analítica",
+            "prompt": "¿Qué dos elementos de la voz analizamos especialmente en la Ficha 2 «Detectives de la voz»?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "La entonación (matices emocionales) y las pausas que dan ritmo y vida al relato.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Solo el tamaño del micrófono.",
+                "isCorrect": false,
+                "wrongHintBrief": "Analizamos los recursos expresivos de la propia voz."
+              },
+              {
+                "id": "rc",
+                "text": "El color de la carpeta.",
+                "isCorrect": false,
+                "wrongHintBrief": "Nos fijamos en cómo la voz transmite emoción."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Entonación y pausas son la llave de una gran lectura oral.",
+            "socraticMiniHint": "Recuerda el objetivo OA1 de esta unidad."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 1 · Rescatar una voz",
+        "prompt": "¿A qué persona mayor cercana te gustaría entrevistar y qué historia suya te da más curiosidad descubrir?"
+      }
+    },
+    {
+      "id": "e2-reloj-palabras",
+      "order": 2,
+      "title": "El reloj de las palabras: marcadores temporales",
+      "subtitle": "Ordena una vida desordenada en etapas cronológicas usando marcadores temporales claros",
+      "phase": "Construcción (5E: Explorar / Explicar)",
+      "sessionsRef": "Sesión 3 · Actividad A3",
+      "icon": "History",
+      "accentColor": "sky",
+      "criterionIds": [
+        "5.1-mar"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Orden cronológico de la biografía mediante marcadores temporales («al principio», «años después», «al final»).",
+      "introStory": "Cuando alguien recuerda su vida, a veces salta de su infancia a ayer y vuelve atrás. En la Sesión 3 (Ficha 3 · El reloj de las palabras) usamos tarjetas de etapas y nuestro banco de marcadores temporales para construir la columna vertebral de la biografía.",
+      "helperPoster": {
+        "title": "Banco de Marcadores Temporales · El Reloj de las Palabras",
+        "subtitle": "Los marcadores son la columna vertebral que evita el «Relato sin orden temporal»",
+        "items": [
+          {
+            "label": "INICIO / INFANCIA",
+            "detail": "Al principio, en su infancia, cuando era niño/a, en aquellos primeros años..."
+          },
+          {
+            "label": "EVOLUCIÓN / JUVENTUD",
+            "detail": "Años después, más tarde, con el paso del tiempo, al crecer, entonces..."
+          },
+          {
+            "label": "CIERRE / ACTUALIDAD",
+            "detail": "Finalmente, hoy en día, en la actualidad, al mirar atrás..."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c43-2-1",
+          "conceptTag": "error-relato-sin-orden",
+          "conceptLabel": "Corregir el error «Relato sin orden temporal»",
+          "type": "editing-lab",
+          "typeLabel": "El reloj de las palabras",
+          "criterionId": "5.1-mar",
+          "oaId": "OA2",
+          "saberBasico": "D · Ordenar una vida desordenada con marcadores temporales (A3)",
+          "prompt": "En la Ficha 3 recibimos tres tarjetas desordenadas sobre la vida de Carmen. ¿Qué ordenación corrige el error «Relato sin orden temporal» encadenando las etapas con fluidez?",
+          "contextCard": {
+            "badge": "Sesión 3 · Ficha 3 (Error frecuente: Relato sin orden temporal)",
+            "title": "Tarjetas de etapas desordenadas",
+            "body": "A) Hoy en día enseña a sus nietos a hornear pan los domingos.\nB) Cuando tenía ocho años ayudaba a su madre a amasar en el pueblo.\nC) Años después se mudó a la ciudad y abrió su propia panadería.",
+            "highlight": "Riesgo de aula: relato sin orden. Usa marcadores temporales del principio al final."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "B → C → A: «En su infancia, cuando tenía ocho años, ayudaba a amasar en el pueblo. Años después se mudó a la ciudad y abrió su propia panadería. Hoy en día enseña a sus nietos a hornear pan los domingos.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A → B → C: «Hoy en día enseña a sus nietos. Cuando tenía ocho años ayudaba en el pueblo. Años después abrió una panadería.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Empieza por el presente y luego salta a la infancia sin aclarar el orden cronológico."
+            },
+            {
+              "id": "c",
+              "text": "C → A → B: «Abrió una panadería, enseña a sus nietos, tenía ocho años» sin ningún marcador temporal.",
+              "isCorrect": false,
+              "wrongHintBrief": "Desordena las etapas y elimina los marcadores temporales."
+            }
+          ],
+          "positiveFeedback": "¡Columna vertebral impecable! Infancia (B) → Juventud/adultez (C) → Actualidad (A), todo enlazado con marcadores claros.",
+          "missionConnection": "Así conseguirás que el relato de tu persona entrevistada se siga sin esfuerzo (Nivel 4).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-2-1-1",
+              "stepTitle": "Paso 1 · Ordenar las tres etapas",
+              "question": "En la vida de Carmen, ¿qué etapa ocurrió primero, cuál en medio y cuál ocurre hoy?",
+              "clue": "Infancia (8 años) → Adultez (abrir panadería) → Hoy (nietos).",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Primero B (ocho años), después C (abrió su panadería) y finalmente A (hoy enseña a sus nietos).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Orden cronológico B → C → A."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Primero A (enseñar a sus nietos) y después B (tener ocho años).",
+                  "isRightDirection": false,
+                  "feedback": "Primero fue niña de ocho años y muchos años después tuvo nietos."
+                }
+              ]
+            },
+            {
+              "id": "s43-2-1-2",
+              "stepTitle": "Paso 2 · Unir con marcadores",
+              "question": "¿Qué expresiones ayudan al lector a notar el paso de los años entre una tarjeta y otra?",
+              "clue": "Mira el banco de marcadores temporales.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«En su infancia», «Años después» y «Hoy en día».",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Quitar todas las referencias al tiempo.",
+                  "isRightDirection": false,
+                  "feedback": "Sin marcadores temporales el relato pierde fluidez y orden."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-2-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Banco de marcadores",
+            "prompt": "¿Cuál de estos grupos contiene SOLO marcadores temporales útiles para ordenar una biografía?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Al principio, años después, con el paso del tiempo, en la actualidad.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Porque, sin embargo, aunque, pero.",
+                "isCorrect": false,
+                "wrongHintBrief": "Esos son conectores de causa o contraste, no marcadores temporales."
+              },
+              {
+                "id": "rc",
+                "text": "Abuelo, plaza, bicicleta, escuela.",
+                "isCorrect": false,
+                "wrongHintBrief": "Esos son sustantivos, no marcadores de tiempo."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Ya dominas el banco de marcadores temporales.",
+            "socraticMiniHint": "Busca expresiones que indiquen en qué momento de la vida pasa cada hecho."
+          }
+        },
+        {
+          "id": "c43-2-2",
+          "conceptTag": "encadenar-marcadores-variados",
+          "conceptLabel": "Evitar repetir el mismo marcador temporal todo el rato",
+          "type": "editing-lab",
+          "typeLabel": "Fluidez temporal",
+          "criterionId": "5.1-mar",
+          "oaId": "OA2",
+          "saberBasico": "D · Variedad de marcadores temporales para encadenar etapas con fluidez",
+          "prompt": "Un compañero ha escrito: «Después fue al colegio, después aprendió carpintería, después construyó barcos y después se jubiló». ¿Qué versión encadena las etapas con fluidez (Nivel 4)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«En su infancia fue a la escuela del pueblo. Al cumplir dieciséis años aprendió carpintería. Más tarde construyó barcas en el puerto y, finalmente, al jubilarse empezó a tallar maquetas.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Después fue a la escuela, después aprendió, después construyó y después se jubiló.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Repetir «después» cuatro veces seguidas resulta monótono y no precisa las etapas de la vida."
+            },
+            {
+              "id": "c",
+              "text": "Quitar todos los conectores y escribir: «Escuela. Carpintería. Barcos. Jubilación.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso son palabras sueltas, no un relato biográfico cohesionado."
+            }
+          ],
+          "positiveFeedback": "¡Nivel 4 de fluidez! Variaste los marcadores («En su infancia», «Al cumplir dieciséis años», «Más tarde», «finalmente») y el relato se lee sin esfuerzo.",
+          "missionConnection": "Esta variedad eleva el estilo de tu relato biográfico final.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-2-2-1",
+              "stepTitle": "Paso 1 · Detectar la repetición",
+              "question": "¿Qué problema suena al leer en voz alta «después... después... después... después»?",
+              "clue": "Escucha el ritmo repetitivo.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Suena repetitivo y no distingue bien infancia, juventud y madurez.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Variar los marcadores da riqueza y claridad."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Es la forma más elegante de escribir una biografía.",
+                  "isRightDirection": false,
+                  "feedback": "Nuestro banco de marcadores ofrece muchas alternativas precisas para evitar repetir siempre la misma palabra."
+                }
+              ]
+            },
+            {
+              "id": "s43-2-2-2",
+              "stepTitle": "Paso 2 · Elegir marcadores variados",
+              "question": "¿Cuál de las opciones sustituye la repetición por etapas precisas y variadas?",
+              "clue": "Busca «En su infancia», «Al cumplir dieciséis años», «Más tarde», «finalmente».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La versión que combina varios marcadores distintos adaptados a cada etapa.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Ahora márcala."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La lista de cuatro sustantivos sueltos.",
+                  "isRightDirection": false,
+                  "feedback": "Necesitamos oraciones completas enlazadas con fluidez."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-2-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Cambiar un «después»",
+            "prompt": "Completa la transición entre infancia y actualidad: «Cuando era niña jugaba a la comba en la plaza. ______, disfruta viendo jugar allí a sus nietas».",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Hoy en día» (o «En la actualidad»).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Al principio».",
+                "isCorrect": false,
+                "wrongHintBrief": "«Al principio» señala el inicio, no el momento actual."
+              },
+              {
+                "id": "rc",
+                "text": "«Antes de nacer».",
+                "isCorrect": false,
+                "wrongHintBrief": "No encaja temporalmente con ver jugar a sus nietas."
+              }
+            ],
+            "positiveFeedback": "¡Clavado! «Hoy en día» enlaza el pasado con el presente con total claridad.",
+            "socraticMiniHint": "El verbo «disfruta» está en presente: elige un marcador de actualidad."
+          }
+        },
+        {
+          "id": "c43-2-3",
+          "conceptTag": "etapas-biografia",
+          "conceptLabel": "Identificar el bloque temporal de cada recuerdo",
+          "type": "classification",
+          "typeLabel": "Tarjetas de etapas",
+          "criterionId": "5.1-mar",
+          "oaId": "OA2",
+          "saberBasico": "D · Clasificación de vivencias en las tres grandes etapas (infancia, juventud, hoy)",
+          "prompt": "Durante la entrevista, el abuelo cuenta: «Con veinte años conseguí mi primer trabajo como electricista y conocí a vuestra abuela en las fiestas del pueblo». ¿En qué bloque cronológico del relato va este recuerdo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "En el bloque central de JUVENTUD (entre la infancia y la actualidad), enlazado con marcadores como «Al crecer» o «En su juventud».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "En el bloque de INFANCIA, antes de aprender a caminar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Con veinte años y primer trabajo ya está en su juventud, no en la infancia."
+            },
+            {
+              "id": "c",
+              "text": "En el bloque de HOY, como si hubiera pasado esta mañana.",
+              "isCorrect": false,
+              "wrongHintBrief": "Fue hace décadas cuando tenía veinte años: pertenece a la juventud."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! Ubicar cada anécdota en su bloque (infancia → juventud → hoy) hace que el relato sea ordenado y coherente.",
+          "missionConnection": "Esta misma estructura en tres bloques es la que usarás en tu guion de entrevista (Ficha 6).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-2-3-1",
+              "stepTitle": "Paso 1 · Fijarse en la edad",
+              "question": "El testimonio dice «Con veinte años conseguí mi primer trabajo». ¿A qué etapa de la vida corresponden los veinte años?",
+              "clue": "Infancia (niño) · Juventud (joven, primer trabajo) · Hoy (persona mayor).",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A la juventud.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Va en el bloque central de la biografía."
+                },
+                {
+                  "id": "s1b",
+                  "text": "A la primera infancia.",
+                  "isRightDirection": false,
+                  "feedback": "Con veinte años ya ha dejado atrás la infancia."
+                }
+              ]
+            },
+            {
+              "id": "s43-2-3-2",
+              "stepTitle": "Paso 2 · Marcador adecuado",
+              "question": "¿Qué marcador temporal encaja para abrir ese bloque de juventud?",
+              "clue": "Señala el paso desde la niñez hacia los veinte años.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«En su juventud» o «Años después, al cumplir veinte años».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "«Cuando era un bebé».",
+                  "isRightDirection": false,
+                  "feedback": "Eso contradice la edad del testimonio."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-2-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Infancia, juventud, hoy",
+            "prompt": "¿Cuál es la secuencia cronológica correcta para organizar un relato biográfico completo?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Infancia → Juventud / madurez → Hoy (actualidad y balance de vida).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Juventud → Hoy → Infancia sin avisar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Saltar sin orden temporal confunde al lector."
+              },
+              {
+                "id": "rc",
+                "text": "Solo mencionar el año en que nació y acabar ahí.",
+                "isCorrect": false,
+                "wrongHintBrief": "Un relato biográfico recorre varias etapas de la vida."
+              }
+            ],
+            "positiveFeedback": "¡Secuencia cronológica dominada!",
+            "socraticMiniHint": "Empieza por los primeros años y avanza hacia el presente."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 2 · Columna vertebral",
+        "prompt": "¿Qué tres marcadores temporales de tu banco vas a usar seguro para enlazar infancia, juventud y hoy?"
+      }
+    },
+    {
+      "id": "e3-arte-preguntar",
+      "order": 3,
+      "title": "El arte de preguntar: abiertas y escucha activa",
+      "subtitle": "Transforma preguntas cerradas de sí/no en preguntas abiertas que hagan brotar historias",
+      "phase": "Práctica guiada (5E: Explicar)",
+      "sessionsRef": "Sesión 4 · Actividad A4",
+      "icon": "Search",
+      "accentColor": "teal",
+      "criterionIds": [
+        "3.1-pre"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Interacción oral: clasificación y transformación de preguntas cerradas en abiertas; repregunta desde la escucha activa.",
+      "introStory": "Si preguntas «¿Le gustaba ir al colegio?», te responderán «Sí» y la conversación se apaga. En la Sesión 4 (Ficha 4 · El arte de preguntar) entrenamos preguntas abiertas que abren puertas a recuerdos llenos de detalles.",
+      "helperPoster": {
+        "title": "Cartel · El Arte de Preguntar",
+        "subtitle": "Evita los interrogatorios de «sí / no»: pregunta para que brote la historia",
+        "items": [
+          {
+            "label": "PREGUNTA CERRADA",
+            "detail": "Se contesta con «sí», «no» o un dato suelto («¿Tenía bicicleta?»)."
+          },
+          {
+            "label": "PREGUNTA ABIERTA",
+            "detail": "Invita a recordar y describir: «¿Cómo...?», «¿Qué recuerda de...?», «¿Por qué...?»."
+          },
+          {
+            "label": "REPREGUNTA",
+            "detail": "Nace de escuchar de verdad lo que acaba de contar: «¡Qué curioso! ¿Y cómo ocurrió aquello?»."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c43-3-1",
+          "conceptTag": "abierta-vs-cerrada",
+          "conceptLabel": "Distinguir pregunta abierta y cerrada",
+          "type": "classification",
+          "typeLabel": "Ficha 4 · Clasificación",
+          "criterionId": "3.1-pre",
+          "oaId": "OA3",
+          "saberBasico": "B · Diferenciar pregunta cerrada (sí/no) de pregunta abierta (A4)",
+          "prompt": "En la Ficha 4 clasificamos preguntas para nuestra entrevista. ¿Cuál de estas tres preguntas es ABIERTA e invita realmente a contar una historia?",
+          "contextCard": {
+            "badge": "Sesión 4 · Ficha 4 (El arte de preguntar)",
+            "title": "Pruebas de entrevista",
+            "body": "Queremos evitar respuestas secas de «sí» o «no» y lograr que nuestro entrevistado nos regale recuerdos ricos.",
+            "highlight": "Riesgo de aula: preguntas de sí/no. Empieza con «¿Cómo...?» o «¿Qué recuerda de...?»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«¿Qué recuerda de los juegos a los que jugaba en la calle cuando tenía mi edad y con quién jugaba?»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«¿Jugaba en la calle cuando era pequeño?»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una pregunta cerrada: se puede contestar simplemente «Sí» y se corta el relato."
+            },
+            {
+              "id": "c",
+              "text": "«¿Nació usted en 1948?»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una pregunta cerrada de sí/no que no invita a contar ninguna vivencia."
+            }
+          ],
+          "positiveFeedback": "¡Pregunta de oro! Empieza con «¿Qué recuerda de...?» y abre la puerta a anécdotas, amigos y detalles del pasado.",
+          "missionConnection": "Llevar preguntas abiertas a la entrevista asegura que tendrás material maravilloso para tu relato.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-3-1-1",
+              "stepTitle": "Paso 1 · La prueba del «sí / no»",
+              "question": "Si alguien te pregunta «¿Jugaba en la calle cuando era pequeño?», ¿puedes responder con una sola palabra?",
+              "clue": "Prueba a contestar mentalmente.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sí, basta con responder «Sí» o «No», así que es una pregunta cerrada.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso nos indica que conviene abrirla mucho más."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, obliga a contar una historia de cinco minutos.",
+                  "isRightDirection": false,
+                  "feedback": "En realidad mucha gente contesta simplemente «Sí» y espera la siguiente pregunta."
+                }
+              ]
+            },
+            {
+              "id": "s43-3-1-2",
+              "stepTitle": "Paso 2 · Abrir la puerta",
+              "question": "¿Con qué fórmulas empiezan las preguntas abiertas del cartel de aula?",
+              "clue": "Invitan a describir y narrar.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«¿Cómo...?», «¿Qué recuerda de...?», «¿Cómo se sintió cuando...?».",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Ahora elige la pregunta abierta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "«¿Sí o no?».",
+                  "isRightDirection": false,
+                  "feedback": "Eso cierra la respuesta al instante."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-3-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · ¿Abierta o cerrada?",
+            "prompt": "¿Cuál de estas preguntas es ABIERTA?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«¿Cómo era un día normal en su primer trabajo y qué le sorprendió más?»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«¿Tuvo trabajo de joven?»",
+                "isCorrect": false,
+                "wrongHintBrief": "Se responde con «sí» o «no» (cerrada)."
+              },
+              {
+                "id": "rc",
+                "text": "«¿Le gustaba su jefe?»",
+                "isCorrect": false,
+                "wrongHintBrief": "También es cerrada de sí/no."
+              }
+            ],
+            "positiveFeedback": "¡Excelente! Invita a describir una jornada completa y una emoción real.",
+            "socraticMiniHint": "Descarta las que se pueden contestar solo con «sí» o «no»."
+          }
+        },
+        {
+          "id": "c43-3-2",
+          "conceptTag": "transformar-cerrada-abierta",
+          "conceptLabel": "Transformar una pregunta cerrada en abierta",
+          "type": "editing-lab",
+          "typeLabel": "Transformador de preguntas",
+          "criterionId": "3.1-pre",
+          "oaId": "OA3",
+          "saberBasico": "B · Reescritura de preguntas cerradas a abiertas (A4)",
+          "prompt": "Transforma esta pregunta cerrada de la Ficha 4 —«¿Le gustaba su colegio de pequeño?»— en una pregunta abierta que haga brotar recuerdos:",
+          "options": [
+            {
+              "id": "a",
+              "text": "«¿Qué anécdota especial recuerda de su colegio de pequeño y cómo eran sus profesores y compañeros?»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«¿Le gustaba mucho o poco su colegio?»",
+              "isCorrect": false,
+              "wrongHintBrief": "Solo da dos opciones cortas («mucho» o «poco»); sigue cerrando el relato."
+            },
+            {
+              "id": "c",
+              "text": "«¿Iba al colegio todos los días, sí o no?»",
+              "isCorrect": false,
+              "wrongHintBrief": "Incluso la hace más cerrada y parecida a un interrogatorio."
+            }
+          ],
+          "positiveFeedback": "¡Transformación brillante! Pide una anécdota concreta y detalles de personas, lo que garantiza una respuesta llena de vida.",
+          "missionConnection": "Revisa así todas las preguntas de tu guion antes de la Sesión 7.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-3-2-1",
+              "stepTitle": "Paso 1 · Evitar el «mucho o poco»",
+              "question": "Si cambias «¿Le gustaba?» por «¿Le gustaba mucho o poco?», ¿te obliga a contar una anécdota?",
+              "clue": "Prueba a contestar: «Mucho».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, se puede contestar con una sola palabra («mucho»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Necesitamos pedir recuerdos, escenas o anécdotas."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, es la pregunta más abierta posible.",
+                  "isRightDirection": false,
+                  "feedback": "Elegir entre «mucho» y «poco» sigue siendo una respuesta cerrada."
+                }
+              ]
+            },
+            {
+              "id": "s43-3-2-2",
+              "stepTitle": "Paso 2 · Pedir historia",
+              "question": "¿Qué palabras hacen brotar una historia completa sobre el colegio de antes?",
+              "clue": "«¿Qué anécdota recuerda...? ¿Cómo eran...?»",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Preguntar por una anécdota especial y cómo eran sus profes y amigos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la transformación correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Añadir «¿sí o no?» al final.",
+                  "isRightDirection": false,
+                  "feedback": "Eso cierra todavía más la conversación."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-3-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Abrir otra pregunta",
+            "prompt": "¿Cómo transformas «¿Cocina usted bien?» en una buena pregunta abierta?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«¿Cuál es el plato que más recuerda de su infancia y quién le enseñó a prepararlo?»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«¿Sabe hacer tortillas, sí o no?»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue siendo una pregunta cerrada."
+              },
+              {
+                "id": "rc",
+                "text": "«¿Cocina usted?»",
+                "isCorrect": false,
+                "wrongHintBrief": "Se responde con una sola palabra."
+              }
+            ],
+            "positiveFeedback": "¡Qué buena pregunta! Seguro que despierta recuerdos familiares preciosos.",
+            "socraticMiniHint": "Pregunta por recuerdos y personas, no por un simple sí/no."
+          }
+        },
+        {
+          "id": "c43-3-3",
+          "conceptTag": "escucha-y-repregunta",
+          "conceptLabel": "Repreguntar a partir de la escucha activa",
+          "type": "case-analysis",
+          "typeLabel": "Escucha y repregunta",
+          "criterionId": "3.1-pre",
+          "oaId": "OA3",
+          "saberBasico": "B · Escucha activa para repreguntar con naturalidad (OA3 / A7)",
+          "prompt": "Durante la entrevista, tu abuela dice con ojos brillantes: «Cuando tenía doce años gané un concurso de dibujo y con el premio compré un reloj para mi padre». ¿Cuál es la mejor repregunta nacida de la escucha activa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«¡Qué gesto tan bonito! ¿Qué dibujó en aquel concurso y cómo reaccionó su padre cuando le regaló el reloj?»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Ignorar lo que acaba de contar y leer mecánicamente la siguiente pregunta del papel: «Pregunta 4: ¿cuál es su comida favorita?».",
+              "isCorrect": false,
+              "wrongHintBrief": "Ir a lo tuyo sin escuchar corta una historia preciosa que estaba a punto de brotar."
+            },
+            {
+              "id": "c",
+              "text": "Interrumpirla a mitad de frase para contarle un dibujo que hiciste tú ayer.",
+              "isCorrect": false,
+              "wrongHintBrief": "En la entrevista el protagonismo es de la persona mayor: primero escuchamos con atención."
+            }
+          ],
+          "positiveFeedback": "¡Entrevistador de nivel 4! Escuchaste de verdad, valoraste su emoción y lanzaste una repregunta que hará brotar el mejor pasaje de tu relato.",
+          "missionConnection": "En la Sesión 7 verás cómo una buena repregunta multiplica la magia de la entrevista.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-3-3-1",
+              "stepTitle": "Paso 1 · Detectar el tesoro",
+              "question": "Cuando a tu entrevistada le brillan los ojos contando un recuerdo especial, ¿conviene cambiar bruscamente de tema o profundizar en ese momento?",
+              "clue": "Escuchar activamente es tirar del hilo que emociona a la persona.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Profundizar con una repregunta sobre ese dibujo y la reacción de su padre.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahí está el corazón emocional del relato."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Cambiar enseguida a preguntar qué desayuna hoy.",
+                  "isRightDirection": false,
+                  "feedback": "Cambiar de tema hace sentir a la persona que no la estás escuchando."
+                }
+              ]
+            },
+            {
+              "id": "s43-3-3-2",
+              "stepTitle": "Paso 2 · Formular la repregunta",
+              "question": "¿Cómo muestra tu repregunta que de verdad la has escuchado?",
+              "clue": "Recoge un detalle que ella acaba de decir.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Mencionando el dibujo del concurso y la reacción de su padre al recibir el reloj.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Interrumpiéndola para hablar solo de mí.",
+                  "isRightDirection": false,
+                  "feedback": "Dejamos terminar y mantenemos el foco en su historia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-3-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Reglas de escucha activa",
+            "prompt": "¿Cuál de estas actitudes demuestra escucha activa durante «La gran entrevista»?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Mirar a la persona, dejarla terminar sin interrumpir, asentir con interés y repreguntar sobre lo que cuenta.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Mirar el techo mientras repite «ajá, ajá» sin escuchar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso transmite desinterés y apaga la entrevista."
+              },
+              {
+                "id": "rc",
+                "text": "Cortar cada respuesta a los tres segundos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Las personas mayores necesitan tiempo tranquilo para recordar."
+              }
+            ],
+            "positiveFeedback": "¡Escucha activa ejemplar!",
+            "socraticMiniHint": "Combina mirada, silencio respetuoso, interés y repregunta."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 3 · Preguntas que abren puertas",
+        "prompt": "Inventa una pregunta abierta que empiece por «¿Qué recuerda de...?» para tu entrevista."
+      }
+    },
+    {
+      "id": "e4-lab-sinonimos",
+      "order": 4,
+      "title": "Laboratorio de sinónimos: adiós palabras «comodín»",
+      "subtitle": "Sustituye «cosa», «hacer» y «bueno» por sinónimos precisos comprobando que mantengan el sentido",
+      "phase": "Práctica guiada (5E: Explicar)",
+      "sessionsRef": "Sesión 5 · Actividad A5",
+      "icon": "Sparkles",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "9.1-sin"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "Enriquecimiento léxico: sustitución de palabras «comodín» por sinónimos precisos en contexto con el diccionario.",
+      "introStory": "«Hizo una cosa muy buena» no pinta nada en la mente del lector. En la Sesión 5 (Ficha 5 · Laboratorio de sinónimos) abrimos los diccionarios de sinónimos para cambiar palabras comodín por verbos, nombres y adjetivos exactos sin perder el sentido.",
+      "helperPoster": {
+        "title": "Cartel · Laboratorio de Sinónimos",
+        "subtitle": "Cambia el comodín, pero comprueba siempre que el sinónimo encaja en el contexto",
+        "items": [
+          {
+            "label": "EVITAR «COSA»",
+            "detail": "Cambia por: herramienta, recuerdo, juguete, oficio, detalle, tesoro."
+          },
+          {
+            "label": "EVITAR «HACER»",
+            "detail": "Cambia por: construir, cocinar, coser, organizar, reparar, pintar, redactar."
+          },
+          {
+            "label": "EVITAR «BUENO»",
+            "detail": "Cambia por: generoso, sabroso, hábil, cariñoso, inolvidable, justo."
+          },
+          {
+            "label": "PRUEBA DE SENTIDO",
+            "detail": "Relee la frase entera: el sinónimo debe significar exactamente lo que dijo la persona."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c43-4-1",
+          "conceptTag": "sustituir-comodines",
+          "conceptLabel": "Sustituir palabras «comodín» por vocabulario preciso",
+          "type": "editing-lab",
+          "typeLabel": "Laboratorio de sinónimos",
+          "criterionId": "9.1-sin",
+          "oaId": "OA4",
+          "saberBasico": "D · Sustituir «cosa», «hacer», «bueno» por sinónimos precisos (A5)",
+          "prompt": "En la Ficha 5 mejoramos esta frase llena de palabras comodín: «Mi abuelo hacía cosas muy buenas en su taller de madera». ¿Qué versión enriquece el léxico con precisión?",
+          "contextCard": {
+            "badge": "Sesión 5 · Ficha 5 (Laboratorio de sinónimos)",
+            "title": "Frase con tres palabras «comodín»",
+            "body": "«Mi abuelo hacía cosas muy buenas en su taller de madera.»",
+            "highlight": "Palabras comodín a sustituir: «hacía», «cosas», «buenas»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Mi abuelo tallaba muebles y juguetes artesanales con gran destreza en su taller de madera.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Mi abuelo hacía muchas cosas superbuenas en su sitio de madera.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Mantiene «hacía», «cosas», «superbuenas» y además cambia «taller» por otro comodín («sitio»)."
+            },
+            {
+              "id": "c",
+              "text": "«Mi abuelo hacía objetos buenos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue usando «hacía» y «buenos» sin concretar el oficio de carpintero."
+            }
+          ],
+          "positiveFeedback": "¡Menudo salto de calidad! «Tallaba», «muebles y juguetes artesanales» y «con gran destreza» pintan al instante el taller en la mente del lector.",
+          "missionConnection": "Un léxico rico y variado hace tu relato biográfico mucho más agradable de leer (Nivel 4).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-4-1-1",
+              "stepTitle": "Paso 1 · Cambiar el verbo «hacer»",
+              "question": "Si trabaja la madera en un taller, ¿qué verbo es mucho más preciso que «hacía»?",
+              "clue": "Piensa en un carpintero o artesano.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«Tallaba» o «construía».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ese verbo ya nos deja ver sus manos trabajando la madera."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Dejar «hacía» porque vale para todo.",
+                  "isRightDirection": false,
+                  "feedback": "Justo porque «hacer» vale para todo, no describe ninguna acción concreta."
+                }
+              ]
+            },
+            {
+              "id": "s43-4-1-2",
+              "stepTitle": "Paso 2 · Cambiar «cosas buenas»",
+              "question": "¿Qué sustantivos y adjetivos sustituyen con precisión a «cosas buenas» en una carpintería?",
+              "clue": "Nombra qué fabricaba y con qué calidad.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«Muebles y juguetes artesanales con gran destreza».",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Marca ahora la frase enriquecida."
+                },
+                {
+                  "id": "s2b",
+                  "text": "«Cosas superbuenas».",
+                  "isRightDirection": false,
+                  "feedback": "«Cosas superbuenas» sigue siendo un comodín vago."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-4-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Adiós al comodín «hacer»",
+            "prompt": "Sustituye «hacer» por el verbo más preciso en «Mi abuela hacía bizcochos de naranja cada domingo»:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Mi abuela horneaba (o preparaba) bizcochos de naranja cada domingo.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Mi abuela hacía cosas de naranja.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Añade otro comodín («cosas») en lugar de precisar."
+              },
+              {
+                "id": "rc",
+                "text": "«Mi abuela reparaba bizcochos de naranja.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Los bizcochos no se reparan; se hornean o cocinan."
+              }
+            ],
+            "positiveFeedback": "¡Qué rico suena «horneaba»! Precisión total.",
+            "socraticMiniHint": "Elige un verbo propio de la cocina y la repostería."
+          }
+        },
+        {
+          "id": "c43-4-2",
+          "conceptTag": "sinonimo-en-contexto",
+          "conceptLabel": "Comprobar que el sinónimo encaja con el sentido del contexto",
+          "type": "case-analysis",
+          "typeLabel": "Prueba del diccionario",
+          "criterionId": "9.1-sin",
+          "oaId": "OA4",
+          "saberBasico": "D · Evitar el riesgo de «sinónimo que no encaja» (A5)",
+          "prompt": "Un alumno busca «bueno» en el diccionario para cambiar «Mi vecina era una persona muy buena con todo el barrio» y encuentra tres sinónimos: «sabrosa», «generosa» y «sana». ¿Cuál encaja realmente en el contexto?",
+          "contextCard": {
+            "badge": "Sesión 5 · Nota clave del diccionario",
+            "title": "No todos los sinónimos sirven en cualquier frase",
+            "body": "Frase original: «Mi vecina era una persona muy buena con todo el barrio.»",
+            "highlight": "Riesgo de aula: sinónimo que no encaja. Comprueba siempre que mantiene el sentido exacto."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«generosa» (o «bondadosa / amable»), porque describe cómo trataba con cariño y ayuda a todo el barrio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«sabrosa», porque en el diccionario aparecía como sinónimo de «bueno».",
+              "isCorrect": false,
+              "wrongHintBrief": "«Sabrosa» sirve para una comida («una sopa buena = sabrosa»), ¡nunca para describir la bondad de una vecina!"
+            },
+            {
+              "id": "c",
+              "text": "«sana», aunque el texto hable de su amabilidad y no de su salud.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Sana» cambia el sentido original: el testimonio hablaba de su generosidad, no de su estado médico."
+            }
+          ],
+          "positiveFeedback": "¡Excelente criterio léxico! Comprobaste el contexto antes de sustituir: «generosa» mantiene y enriquece el sentido exacto.",
+          "missionConnection": "Esta prueba evita errores cómicos o imprecisiones al revisar tu relato biográfico.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-4-2-1",
+              "stepTitle": "Paso 1 · Leer el sentido completo",
+              "question": "Cuando dices «una vecina muy buena con todo el barrio», ¿de qué cualidad estás hablando?",
+              "clue": "Comida rica, salud o trato amable y solidario.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "De su amabilidad y ganas de ayudar a los vecinos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahora busca el sinónimo que expresa esa cualidad."
+                },
+                {
+                  "id": "s1b",
+                  "text": "De que sabe muy rica como un pastel.",
+                  "isRightDirection": false,
+                  "feedback": "¡Claro que no! «Sabrosa» solo sirve para alimentos."
+                }
+              ]
+            },
+            {
+              "id": "s43-4-2-2",
+              "stepTitle": "Paso 2 · Elegir el sinónimo exacto",
+              "question": "Entre «sabrosa», «sana» y «generosa», ¿cuál mantiene el sentido exacto del trato con el barrio?",
+              "clue": "Quien ayuda y comparte es...",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«generosa».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "«sabrosa».",
+                  "isRightDirection": false,
+                  "feedback": "Recuerda: «sabrosa» no encaja con personas."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-4-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Sinónimo exacto",
+            "prompt": "En «Guardaba una cosa muy valiosa en el cajón: las cartas de su hermano», ¿qué sustantivo sustituye mejor a «cosa»?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«un recuerdo» o «un tesoro».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«un edificio».",
+                "isCorrect": false,
+                "wrongHintBrief": "Un edificio no cabe en un cajón ni se refiere a unas cartas."
+              },
+              {
+                "id": "rc",
+                "text": "«una máquina».",
+                "isCorrect": false,
+                "wrongHintBrief": "Las cartas no son una máquina; son un recuerdo o tesoro."
+              }
+            ],
+            "positiveFeedback": "¡Muy bien! «Un recuerdo muy valioso» suena preciso y emotivo.",
+            "socraticMiniHint": "Piensa qué representan emocionalmente las cartas de un hermano."
+          }
+        },
+        {
+          "id": "c43-4-3",
+          "conceptTag": "evitar-repeticiones-lexicas",
+          "conceptLabel": "Evitar repeticiones en un párrafo biográfico",
+          "type": "editing-lab",
+          "typeLabel": "Pulido de estilo",
+          "criterionId": "9.1-sin",
+          "oaId": "OA4",
+          "saberBasico": "D · Cohesión léxica sustituyendo repeticiones con sinónimos precisos",
+          "prompt": "Mejora este fragmento evitando repetir tres veces el verbo «dijo» y la palabra «bonito»: «Nos dijo que el pueblo era muy bonito. Luego nos dijo que las fiestas eran bonitas y nos dijo una canción bonita».",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Nos contó que el pueblo era acogedor. Luego recordó unas fiestas inolvidables y nos cantó una melodía entrañable.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Nos dijo que el pueblo era bonito y nos dijo que todo era bonito.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Mantiene las mismas repeticiones de «dijo» y «bonito»."
+            },
+            {
+              "id": "c",
+              "text": "«Nos gritó que el pueblo era espantoso y luego calló.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Cambia por completo el significado real de lo que contó la persona entrevistada."
+            }
+          ],
+          "positiveFeedback": "¡Estilo de escritor! Cambiaste «dijo» por «contó / recordó / cantó» y «bonito» por «acogedor / inolvidables / entrañable» respetando el testimonio.",
+          "missionConnection": "Esta riqueza léxica convertirá tu relato en una lectura deliciosa para la Gala.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-4-3-1",
+              "stepTitle": "Paso 1 · Variar «dijo»",
+              "question": "Si alguien narra un recuerdo y luego entona una canción, ¿qué verbos son más precisos que repetir «dijo»?",
+              "clue": "Contar, recordar, cantar.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«Contó», «recordó» y «cantó».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Cada verbo describe la acción real con precisión."
+                },
+                {
+                  "id": "s1b",
+                  "text": "«Gritó» y «calló».",
+                  "isRightDirection": false,
+                  "feedback": "Eso cambia por completo el sentido del testimonio."
+                }
+              ]
+            },
+            {
+              "id": "s43-4-3-2",
+              "stepTitle": "Paso 2 · Matizar «bonito»",
+              "question": "¿Por qué «acogedor», «inolvidables» y «entrañable» mejoran el texto frente a repetir «bonito»?",
+              "clue": "Cada adjetivo aporta un matiz distinto y exacto.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Porque pintan con riqueza el pueblo, las fiestas y la canción sin repetir palabras.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la versión enriquecida."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No mejoran nada.",
+                  "isRightDirection": false,
+                  "feedback": "Enriquecen enormemente la expresividad del relato."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-4-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Verbos de testimonio",
+            "prompt": "¿Cuál de estos grupos ofrece verbos precisos para introducir recuerdos en lugar de repetir siempre «dijo»?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Recordó, explicó, relató, confesó, compartió.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Dijo, dijo, dijo, habló.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue siendo muy repetitivo."
+              },
+              {
+                "id": "rc",
+                "text": "Saltó, nadó, durmió, corrió.",
+                "isCorrect": false,
+                "wrongHintBrief": "Esos verbos no sirven para introducir testimonios orales."
+              }
+            ],
+            "positiveFeedback": "¡Gran repertorio de verbos para tu relato biográfico!",
+            "socraticMiniHint": "Busca verbos que expresen el acto de contar o rememorar."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 4 · Palabras con brillo",
+        "prompt": "¿Qué palabra «comodín» sueles usar más al escribir y por qué dos sinónimos la vas a sustituir en tu relato?"
+      }
+    },
+    {
+      "id": "e5-guion-entrevista",
+      "order": 5,
+      "title": "Arquitectos del guion y La gran entrevista",
+      "subtitle": "Diseña un guion cronológico con preguntas abiertas y recoge el testimonio con escucha activa y respeto",
+      "phase": "Planificación y Recogida (5E: Elaborar)",
+      "sessionsRef": "Sesiones 6–7 · Actividades A6 y A7",
+      "icon": "FileText",
+      "accentColor": "rose",
+      "criterionIds": [
+        "5.1-rel",
+        "3.1-pre"
+      ],
+      "oaIds": [
+        "OA5",
+        "OA3"
+      ],
+      "saberBasicoSummary": "Planificación del guion cronológico (infancia, juventud, hoy) y realización/grabación respetuosa de la entrevista.",
+      "introStory": "¡Listos para el encuentro real! En la Sesión 6 construimos nuestro guion de entrevista en la Ficha 6 (infancia, juventud, hoy) ensayando una pregunta en pareja. En la Sesión 7 realizamos y grabamos o transcribimos «La gran entrevista» cuidando la escucha activa.",
+      "helperPoster": {
+        "title": "Protocolo de Entrevista · Sesiones 6 y 7",
+        "subtitle": "Un buen guion ordena el tiempo; una buena escucha hace brotar la historia",
+        "items": [
+          {
+            "label": "BLOQUE 1 · INFANCIA",
+            "detail": "Saludo respetuoso + 2–3 preguntas abiertas sobre su niñez y escuela."
+          },
+          {
+            "label": "BLOQUE 2 · JUVENTUD",
+            "detail": "2–3 preguntas abiertas sobre oficios, sueños, viajes o cambios."
+          },
+          {
+            "label": "BLOQUE 3 · HOY",
+            "detail": "Qué le hace feliz hoy, qué consejo daría a niños de 4.º y agradecimiento."
+          },
+          {
+            "label": "EN LA GRABACIÓN (S7)",
+            "detail": "Pedir permiso para grabar, no interrumpir y repreguntar con cariño."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c43-5-1",
+          "conceptTag": "guion-cronologico-abierto",
+          "conceptLabel": "Planificar el guion de entrevista por etapas con preguntas abiertas",
+          "type": "decision",
+          "typeLabel": "Arquitectos del guion",
+          "criterionId": "5.1-rel",
+          "oaId": "OA5",
+          "saberBasico": "B · Estructura del guion de entrevista: infancia, juventud, hoy (A6)",
+          "prompt": "Estás completando la Ficha 6 (guion de entrevista). ¿Cuál de estos guiones está mejor planificado para recoger una biografía completa?",
+          "contextCard": {
+            "badge": "Sesión 6 · Ficha 6 (Arquitectos del guion)",
+            "title": "Plantilla de guion cronológico",
+            "body": "Presentación y permiso → Infancia → Juventud → Hoy → Agradecimiento final.",
+            "highlight": "Riesgo de aula: guion de sí/no o sin orden cronológico."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Un guion con saludo amable, tres bloques ordenados (infancia, juventud, hoy) con 2–3 preguntas abiertas por bloque y un cierre de agradecimiento, ensayado antes con un compañero.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Una lista de quince preguntas de «sí/no» mezcladas sin orden sobre colores, edades y comidas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un guion de sí/no sin orden produce respuestas secas y desordenadas."
+            },
+            {
+              "id": "c",
+              "text": "Ir a la entrevista sin escribir ninguna pregunta para improvisar sobre la marcha.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin planificación es fácil quedarse en blanco u olvidar etapas enteras de su vida."
+            }
+          ],
+          "positiveFeedback": "¡Guion de periodista de nivel 4! Ordenado en tres etapas, lleno de preguntas abiertas y ensayado antes de grabar.",
+          "missionConnection": "Con este guion la entrevista fluirá con naturalidad y luego te resultará facilísimo textualizarla.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-5-1-1",
+              "stepTitle": "Paso 1 · Orden del guion",
+              "question": "¿Por qué organizamos las preguntas del guion en tres bloques: infancia, juventud y hoy?",
+              "clue": "Piensa en el relato biográfico que escribirás después.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Porque así recorremos su vida en orden cronológico y no nos dejamos ninguna etapa.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Facilita tanto el recuerdo del entrevistado como tu redacción posterior."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No importa el orden de las preguntas.",
+                  "isRightDirection": false,
+                  "feedback": "Ordenar por etapas evita saltos bruscos y confusiones."
+                }
+              ]
+            },
+            {
+              "id": "s43-5-1-2",
+              "stepTitle": "Paso 2 · Ensayo previo",
+              "question": "¿Para qué dedicamos 5 minutos de la Sesión 6 a ensayar una pregunta con un compañero?",
+              "clue": "Comprobar claridad, amabilidad y si realmente es abierta.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Para comprobar que suena amable, clara y que invita a contar una historia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Para memorizar las respuestas de mentira.",
+                  "isRightDirection": false,
+                  "feedback": "Las respuestas reales vendrán de nuestra persona mayor; ensayamos solo el modo de preguntar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-5-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Cierre de entrevista",
+            "prompt": "¿Cuál es la mejor forma de cerrar la entrevista en la Sesión 7?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Preguntar qué consejo daría a los niños de hoy y agradecerle de corazón su tiempo y sus recuerdos.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Apagar la grabadora de golpe e irse sin despedirse.",
+                "isCorrect": false,
+                "wrongHintBrief": "La despedida respetuosa y el agradecimiento son esenciales en la Pausa Emocional."
+              },
+              {
+                "id": "rc",
+                "text": "Decirle que sus recuerdos eran demasiado largos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Valoramos siempre con cariño el regalo de su memoria."
+              }
+            ],
+            "positiveFeedback": "¡Un cierre cálido que deja una sonrisa en quien nos regaló su historia!",
+            "socraticMiniHint": "Termina con gratitud y una pregunta abierta sobre el presente."
+          }
+        },
+        {
+          "id": "c43-5-2",
+          "conceptTag": "etica-grabacion-entrevista",
+          "conceptLabel": "Aplicar ética y normas de escucha activa al grabar",
+          "type": "case-analysis",
+          "typeLabel": "La gran entrevista",
+          "criterionId": "5.1-rel",
+          "oaId": "OA5",
+          "saberBasico": "B · Uso responsable del dispositivo y normas éticas de la entrevista (A7)",
+          "prompt": "Vas a realizar «La gran entrevista» con tu Chromebook o grabadora en la Sesión 7. ¿Qué protocolo combina rigor técnico y máximo respeto a la persona mayor?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Explicar para qué es el proyecto, pedir permiso antes de pulsar grabar, comprobar el sonido en un lugar tranquilo, escuchar sin interrumpir y tomar notas breves de fechas y palabras clave.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Grabarla a escondidas sin avisar y poner música alta de fondo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Grabar sin permiso falta al respeto ético y la música alta estropea el audio."
+            },
+            {
+              "id": "c",
+              "text": "No mirar a la persona y pasarse toda la entrevista escribiendo sin escuchar nada.",
+              "isCorrect": false,
+              "wrongHintBrief": "Por eso grabamos o tomamos solo palabras clave: para poder mirar a la persona y escucharla de verdad."
+            }
+          ],
+          "positiveFeedback": "¡Protocolo impecable! Pedir permiso, cuidar el ambiente sonoro y escuchar con presencia plena honran el testimonio recibido.",
+          "missionConnection": "Además, un audio limpio te permitirá recuperar citas exactas al redactar el relato y preparar el código QR.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-5-2-1",
+              "stepTitle": "Paso 1 · Permiso y confianza",
+              "question": "Antes de empezar a grabar la voz de una persona, ¿qué debemos hacer siempre?",
+              "clue": "Es una regla básica de respeto y ciudadanía digital.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Explicar el proyecto de la Gala y pedir su permiso para grabar y compartir su historia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El consentimiento genera confianza y respeto."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Grabar en secreto para que no se entere.",
+                  "isRightDirection": false,
+                  "feedback": "Nunca grabamos a nadie sin su permiso."
+                }
+              ]
+            },
+            {
+              "id": "s43-5-2-2",
+              "stepTitle": "Paso 2 · Apuntes breves vs. mirada",
+              "question": "Si ya estás grabando el audio con permiso, ¿conviene mirar a los ojos y anotar solo palabras clave o copiar cada sílaba mirando al papel?",
+              "clue": "Piensa en cómo se siente la persona que habla.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Mirar con atención y anotar solo palabras clave y fechas; luego el audio ayuda a precisar.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Elige ahora el protocolo completo."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No mirarla nunca durante toda la charla.",
+                  "isRightDirection": false,
+                  "feedback": "La mirada atenta es parte esencial de la escucha empática."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-5-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Plan B técnico",
+            "prompt": "Si falla la grabadora justo antes de la entrevista (Plan B de aula), ¿qué haces?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Mantener la entrevista tomando notas claras de las ideas principales y citas clave en tu guion (Ficha 6).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Cancelar todo e inventar la vida de la persona.",
+                "isCorrect": false,
+                "wrongHintBrief": "Lo irrenunciable es la escucha y la tarea, no el dispositivo."
+              },
+              {
+                "id": "rc",
+                "text": "Quedarse sin hacer ninguna pregunta.",
+                "isCorrect": false,
+                "wrongHintBrief": "Con lápiz y guion puedes recoger igualmente una historia maravillosa."
+              }
+            ],
+            "positiveFeedback": "¡Gran aplicación del Plan B! Lo esencial es la conversación y el respeto.",
+            "socraticMiniHint": "Cambia el soporte (papel y notas), pero mantén la entrevista real."
+          }
+        },
+        {
+          "id": "c43-5-3",
+          "conceptTag": "de-entrevista-a-relato",
+          "conceptLabel": "Distinguir transcripción literal de relato biográfico textualizado",
+          "type": "editing-lab",
+          "typeLabel": "Salto al relato",
+          "criterionId": "5.1-rel",
+          "oaId": "OA5",
+          "saberBasico": "B · Textualización: convertir respuestas en relato ordenado (evitar transcribir sin ordenar)",
+          "prompt": "Tienes estas notas de la entrevista: «P: ¿Dónde nació? R: Pues en Bilbao en 1949, uy no, antes viví en un caserío, bueno sí, luego vine a la ciudad a los 18». ¿Cuál es la mejor forma de textualizarlo en tu relato biográfico (Sesión 8)?",
+          "contextCard": {
+            "badge": "Sesión 8 · Taller de textualización",
+            "title": "De la conversación oral al relato biográfico",
+            "body": "En una charla real la gente duda, rectifica o salta de tema; al textualizar, ordenamos y damos forma sin inventar nada.",
+            "highlight": "Riesgo de aula: transcribir sin ordenar. Convierte las respuestas en un relato con marcadores temporales."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Nació en 1949 y pasó su infancia rodeado de prados en un caserío familiar. Años después, al cumplir los dieciocho, se trasladó a Bilbao para iniciar una nueva etapa.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Copiar literalmente: «P: ¿Dónde nació? R: Pues uy no, bueno sí, luego vine» tal cual sin ordenar ni quitar muletillas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es una transcripción en bruto sin textualizar ni ordenar como relato biográfico."
+            },
+            {
+              "id": "c",
+              "text": "Inventar que nació en París en 1990 porque suena más moderno.",
+              "isCorrect": false,
+              "wrongHintBrief": "Textualizar limpia y ordena el texto, pero SIEMPRE respeta la verdad y la voz de la persona entrevistada."
+            }
+          ],
+          "positiveFeedback": "¡Textualización de nivel 4! Eliminaste muletillas, ordenaste infancia → juventud con marcadores y respetaste al 100 % los hechos reales.",
+          "missionConnection": "Esta transformación es el corazón del Taller de textualización de la Sesión 8.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-5-3-1",
+              "stepTitle": "Paso 1 · ¿Qué limpiamos al textualizar?",
+              "question": "Al pasar una grabación oral a relato biográfico escrito, ¿debemos dejar «P: / R:», «pues», «uy no» o transformarlo en párrafos narrativos ordenados?",
+              "clue": "Piensa en cómo se lee una biografía en un libro.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Transformarlo en párrafos narrativos claros con marcadores temporales, conservando intactos los hechos reales.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y si queremos, podemos incluir alguna cita bonita entre comillas."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Dejar todas las dudas «uy no, bueno sí» sin ordenar nada.",
+                  "isRightDirection": false,
+                  "feedback": "Eso deja el texto desordenado y difícil de leer en la Gala."
+                }
+              ]
+            },
+            {
+              "id": "s43-5-3-2",
+              "stepTitle": "Paso 2 · Fidelidad absoluta",
+              "question": "¿Podemos cambiar el lugar o el año de nacimiento para que suene diferente?",
+              "clue": "Estamos contando la vida real de una persona cercana.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Nunca: siempre respetamos los datos reales y la voz de la persona.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la versión correctamente textualizada."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Sí, da igual cambiar los datos.",
+                  "isRightDirection": false,
+                  "feedback": "Cambiar datos reales falta al rigor biográfico y al respeto a la persona."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-5-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Incluir una cita real",
+            "prompt": "¿Cómo puedes conservar la «voz viva» de la persona entrevistada dentro de tu relato biográfico?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Incluyendo entre comillas alguna frase memorable que dijo textualmente (por ejemplo: «Nunca perdí las ganas de aprender»).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No mencionar nunca sus palabras ni sus sentimientos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sus expresiones auténticas dan emoción y verdad al relato."
+              },
+              {
+                "id": "rc",
+                "text": "Copiar solo las preguntas sin las respuestas.",
+                "isCorrect": false,
+                "wrongHintBrief": "El protagonista del relato es su testimonio, no solo tus preguntas."
+              }
+            ],
+            "positiveFeedback": "¡Gran recurso periodístico y biográfico! Una cita entre comillas hace escuchar su voz dentro del texto.",
+            "socraticMiniHint": "Las comillas guardan las palabras exactas más emotivas del entrevistado."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 5 · Puente entre generaciones",
+        "prompt": "¿Qué fue lo que más te sorprendió o emocionó al escuchar o simular la entrevista?"
+      }
+    },
+    {
+      "id": "e6-textualizacion-gala",
+      "order": 6,
+      "title": "Críticos Amigos, Gala con QR y Termómetro",
+      "subtitle": "Revisa con empatía, comparte tu relato con voz entonada y código QR y cierra el 1.º trimestre",
+      "phase": "Revisión, Socialización y Cierre (5E: Elaborar / Evaluar)",
+      "sessionsRef": "Sesiones 8–10 · Actividades A8, A9 y A10",
+      "icon": "Users",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "9.2-gal"
+      ],
+      "oaIds": [
+        "OA6"
+      ],
+      "saberBasicoSummary": "Coevaluación «Críticos Amigos», lectura entonada en la Gala de Voces Cercanas con código QR y cierre del porfolio trimestral.",
+      "introStory": "Pulimos el relato con la coevaluación «Críticos Amigos», preparamos la lectura entonada y el código QR para la Gala de Voces Cercanas y cerramos el 1.º trimestre con «El termómetro de mi escucha» conectando nuestras tres formas de contar el mundo.",
+      "helperPoster": {
+        "title": "Gala de Voces Cercanas y Cierre · Sesiones 8–10",
+        "subtitle": "Cuidar la forma, emocionar con la voz y honrar las tres formas de contar el mundo",
+        "items": [
+          {
+            "label": "CRÍTICOS AMIGOS (S8)",
+            "detail": "Revisa orden temporal, sinónimos y cohesión cuidando el valor personal del texto."
+          },
+          {
+            "label": "GALA + CÓDIGO QR (S9)",
+            "detail": "Lectura entonada (S2), escucha respetuosa y publicación con QR para familias."
+          },
+          {
+            "label": "TERMÓMETRO Y PORFOLIO (S10)",
+            "detail": "Conecta SA1 (relato transmedia), SA2 (verificación) y SA3 (memoria oral)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c43-6-1",
+          "conceptTag": "criticos-amigos-respeto",
+          "conceptLabel": "Aplicar la coevaluación «Críticos Amigos» sin herir el valor personal",
+          "type": "case-analysis",
+          "typeLabel": "Pausa emocional · Críticos Amigos",
+          "criterionId": "9.2-gal",
+          "oaId": "OA6",
+          "saberBasico": "D · Coevaluación constructiva y empática con checklist (A8)",
+          "prompt": "En la Sesión 8 revisas con el checklist «Críticos Amigos» el relato de un compañero sobre su abuelo. La historia es muy emotiva, pero repite tres veces la palabra «cosa» y falta un marcador temporal antes de la juventud. ¿Qué devolución das?",
+          "contextCard": {
+            "badge": "Sesión 8 · Checklist «Críticos Amigos»",
+            "title": "Mejorar el relato cuidando la memoria",
+            "body": "Revisamos orden cronológico (Ficha 3), léxico sin comodines (Ficha 5) y cohesión respetando la voz de la persona entrevistada.",
+            "highlight": "Pausa emocional: ayudar a mejorar el texto sin herir nunca su valor personal."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Me ha emocionado mucho la historia de tu abuelo marinero; como mejora concreta, añade un marcador como “Años después” al empezar la juventud y cambia las tres “cosas” por sustantivos precisos como “redes” o “herramientas”.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«La vida de tu abuelo es aburrida, cámbiala por otra.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Nunca juzgamos la vida de la persona entrevistada: revisamos solo la forma de contarla con máximo respeto."
+            },
+            {
+              "id": "c",
+              "text": "«Todo perfecto, no cambies nada» sin leer el checklist «Críticos Amigos».",
+              "isCorrect": false,
+              "wrongHintBrief": "Una revisión vaga no ayuda al compañero a alcanzar el nivel 4."
+            }
+          ],
+          "positiveFeedback": "¡Crítico Amigo ejemplar! Honraste el valor humano del testimonio y diste dos mejoras precisas y fáciles de aplicar.",
+          "missionConnection": "Integrar estas mejoras convierte un buen borrador en un relato digno de publicarse con QR.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-6-1-1",
+              "stepTitle": "Paso 1 · Qué revisamos y qué respetamos",
+              "question": "En «Críticos Amigos», ¿podemos corregir marcadores temporales y palabras comodín, o podemos criticar la vida del abuelo?",
+              "clue": "Distingue forma lingüística de valor personal.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Respetamos siempre la vida y la voz de la persona; sugerimos mejoras de lenguaje (marcadores, sinónimos, cohesión).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso protege el corazón del relato mientras eleva su calidad."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Podemos burlarnos o pedir que cambie la vida del entrevistado.",
+                  "isRightDirection": false,
+                  "feedback": "Jamás herimos el valor personal de una historia familiar."
+                }
+              ]
+            },
+            {
+              "id": "s43-6-1-2",
+              "stepTitle": "Paso 2 · Concreción útil",
+              "question": "¿Por qué ayuda nombrar exactamente «Años después» y sustituir «cosa» por «redes/herramientas»?",
+              "clue": "Compara una pista concreta con decir solo «mejóralo».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Porque tu compañero sabe enseguida qué ajustar en los últimos 5 minutos de la sesión.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Marca ahora la mejor devolución."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No sirve de ayuda.",
+                  "isRightDirection": false,
+                  "feedback": "Las mejoras concretas son el motor del aprendizaje entre iguales."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-6-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Checklist final",
+            "prompt": "¿Qué tres aspectos comprueba el checklist «Críticos Amigos» antes de la Gala?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Orden cronológico con marcadores, léxico preciso sin comodines y cohesión que respeta la voz de la persona.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Solo si el relato tiene más de diez páginas.",
+                "isCorrect": false,
+                "wrongHintBrief": "No valoramos cantidad sin cuidado, sino claridad, orden y riqueza léxica."
+              },
+              {
+                "id": "rc",
+                "text": "Si tiene suficientes preguntas de sí/no copiadas.",
+                "isCorrect": false,
+                "wrongHintBrief": "El relato biográfico está textualizado en párrafos, no como cuestionario."
+              }
+            ],
+            "positiveFeedback": "¡Checklist dominado al detalle!",
+            "socraticMiniHint": "Recuerda las Fichas 3 y 5 que usamos junto al checklist en S8."
+          }
+        },
+        {
+          "id": "c43-6-2",
+          "conceptTag": "gala-voces-cercanas-qr",
+          "conceptLabel": "Cuidar la lectura entonada, el código QR y la escucha en la Gala",
+          "type": "decision",
+          "typeLabel": "Gala de Voces Cercanas",
+          "criterionId": "9.2-gal",
+          "oaId": "OA6",
+          "saberBasico": "B/D · Lectura entonada, publicación con QR y escucha empática en la Gala (A9)",
+          "prompt": "Llega la Sesión 9 (Gala de Voces Cercanas) con invitados y publicación de los relatos en el panel con códigos QR. ¿Qué actuación alcanza el nivel 4?",
+          "contextCard": {
+            "badge": "Sesión 9 · Gala de Voces Cercanas",
+            "title": "Compartir y preservar las voces del barrio y las familias",
+            "body": "Leemos con la entonación entrenada en S2, escuchamos con respeto a los compañeros y colgamos cada relato con su código QR de audio.",
+            "highlight": "Riesgo de aula: leer sin cuidado olvidando la entonación y las pausas."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Leer mi relato con voz cuidada, pausas y emoción que hagan sentir la historia, escuchar con empatía a los demás y comentar al cierre qué historia me emocionó y por qué, dejando listo el QR para las familias.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leer rapidísimo mirando solo al suelo y distraerme en cuanto termina mi turno.",
+              "isCorrect": false,
+              "wrongHintBrief": "Leer sin cuidado y desconectar en los turnos de los demás incumple la entonación y la escucha empática."
+            },
+            {
+              "id": "c",
+              "text": "Publicar el código QR con un enlace roto o un borrador sin revisar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Antes de publicar el QR comprobamos que el relato revisado y el audio funcionen perfectamente."
+            }
+          ],
+          "positiveFeedback": "¡Gala inolvidable! Has unido expresividad oral, escucha empática y publicación responsable con código QR.",
+          "missionConnection": "Ahora las familias podrán escanear el QR y volver a escuchar estas voces siempre que quieran.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-6-2-1",
+              "stepTitle": "Paso 1 · Recuperar la Sesión 2",
+              "question": "¿Por qué la guía nos recuerda en la Gala la entonación entrenada en la Sesión 2?",
+              "clue": "Una historia emotiva leída en tono plano pierde fuerza.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Porque las pausas y la expresividad transmiten el cariño hacia la persona entrevistada y emocionan al público.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Tu voz es el altavoz de su memoria."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Para acabar la gala en dos minutos.",
+                  "isRightDirection": false,
+                  "feedback": "La Gala necesita calma, cuidado y respeto."
+                }
+              ]
+            },
+            {
+              "id": "s43-6-2-2",
+              "stepTitle": "Paso 2 · Valorar a los demás",
+              "question": "¿Cómo cerramos los últimos 5 minutos de la Gala de Voces Cercanas?",
+              "clue": "Escucha empática convertida en palabras.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Compartiendo qué historia de un compañero nos emocionó y por qué.",
+                  "isRightDirection": true,
+                  "feedback": "¡Precioso! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Saliendo sin escuchar a nadie.",
+                  "isRightDirection": false,
+                  "feedback": "Escuchar y agradecer es tan importante como leer."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-6-2",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · ¿Para qué sirve el QR?",
+            "prompt": "¿Qué aporta publicar el relato biográfico acompañado de un código QR en el panel del colegio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Permite que las familias y el centro lean el relato y escuchen la voz real o la lectura entonada, preservando la memoria.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Sustituye por completo la necesidad de escribir bien el relato.",
+                "isCorrect": false,
+                "wrongHintBrief": "Lo digital suma valor al relato escrito bien revisado, nunca lo sustituye."
+              },
+              {
+                "id": "rc",
+                "text": "Solo sirve de adorno sin enlazar a ningún audio o texto.",
+                "isCorrect": false,
+                "wrongHintBrief": "El QR enlaza al relato o audio publicado para darle público real."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Tecnología al servicio de la memoria y la comunicación.",
+            "socraticMiniHint": "Recuerda: lo digital entra cuando aporta valor comunicativo."
+          }
+        },
+        {
+          "id": "c43-6-3",
+          "conceptTag": "espejo-aprendizaje-trimestre",
+          "conceptLabel": "Conectar las tres formas de contar el mundo del 1.º trimestre",
+          "type": "case-analysis",
+          "typeLabel": "El espejo del aprendizaje",
+          "criterionId": "9.2-gal",
+          "oaId": "OA6",
+          "saberBasico": "F · Diana «El termómetro de mi escucha», cierre del porfolio y síntesis del 1.º trimestre (A10)",
+          "prompt": "En la Sesión 10 (El espejo del aprendizaje) cerramos el porfolio del 1.º trimestre de 4.º con «El termómetro de mi escucha». ¿Qué reflexión conecta correctamente las tres SA del trimestre?",
+          "contextCard": {
+            "badge": "Sesión 10 · Cierre del 1.º Trimestre de 4.º",
+            "title": "Hilo conductor: Contar el mundo con rigor y con voz",
+            "body": "SA1: relato multimodal (historias que se expanden) · SA2: verificación crítica (verdades que se verifican) · SA3: Voces cercanas (memorias que se escuchan).",
+            "highlight": "Riesgo de aula: cierre apresurado sin conectar las tres formas de contar el mundo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Este trimestre aprendí a contar el mundo con rigor y con voz de tres maneras: expandiendo historias (SA1), verificando bulos con criterio (SA2) y escuchando con respeto para preservar una memoria cercana (SA3).»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Las tres unidades no tienen nada que ver entre sí y no hace falta revisar el porfolio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Todas forman parte del mismo hilo conductor y comparten herramientas de planificación, rigor y revisión."
+            },
+            {
+              "id": "c",
+              "text": "«En el termómetro de mi escucha pongo todo al máximo sin pensar en qué mejoré.»",
+              "isCorrect": false,
+              "wrongHintBrief": "La autoevaluación sincera en el porfolio te ayuda a reconocer tus avances reales."
+            }
+          ],
+          "positiveFeedback": "¡Cierre magistral del 1.º trimestre! Ya tienes desbloqueado el Taller de Relato Biográfico y Código QR para tu simulación final.",
+          "missionConnection": "¡Pasa al simulador final para construir un relato digno de la Gala de Voces Cercanas!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s43-6-3-1",
+              "stepTitle": "Paso 1 · El hilo del trimestre",
+              "question": "¿Cuál es el hilo conductor que une SA1 (relato transmedia), SA2 (verificación de bulos) y SA3 (Voces cercanas)?",
+              "clue": "Está en la portada del trimestre.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«Contar el mundo con rigor y con voz».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Imaginación multimodal, rigor crítico y escucha empática."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No tienen ningún hilo en común.",
+                  "isRightDirection": false,
+                  "feedback": "Las tres ponen la lengua y la revisión al servicio de comunicar con rigor y voz propia."
+                }
+              ]
+            },
+            {
+              "id": "s43-6-3-2",
+              "stepTitle": "Paso 2 · Valor del porfolio",
+              "question": "¿Para qué sirve cerrar el porfolio y el «Termómetro de mi escucha» sin prisas en la Sesión 10?",
+              "clue": "Es tu espejo del aprendizaje.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Para ver todas mis evidencias juntas, reconocer cómo he mejorado al escuchar y escribir, y prepararme para el 2.º trimestre.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Elige ahora la reflexión más completa."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Para guardar las hojas sin mirarlas.",
+                  "isRightDirection": false,
+                  "feedback": "El porfolio cobra sentido cuando reflexionas sobre tu evolución."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r43-6-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Termómetro de escucha",
+            "prompt": "¿Por qué se llama «El termómetro de mi escucha» la diana final de SA3?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Porque medir nuestra escucha activa y respeto hacia los mayores y compañeros es el corazón de «Voces cercanas».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Porque medimos la temperatura del patio.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una metáfora para autoevaluar nuestra escucha, entonación y escritura."
+              },
+              {
+                "id": "rc",
+                "text": "Porque solo evalúa si hicimos silencio sin participar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Evalúa la escucha activa, el arte de preguntar, el orden y el relato completo."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Saber escuchar de verdad es el inicio de contar bien una vida.",
+            "socraticMiniHint": "Piensa en la habilidad más humana que entrenamos en toda la SA3."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 6 · Voces que permanecen",
+        "prompt": "¿Qué frase o enseñanza de la persona mayor que entrevistaste te gustaría guardar para siempre?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Taller de Relato Biográfico · Gala de Voces Cercanas",
+    "subtitle": "Simulador de Entrevista, Textualización y Publicación con QR (5 decisiones alineadas con la rúbrica de SA3)",
+    "intro": "¡Bienvenido a la redacción de Voces Cercanas! Elige el formato DUA de producción y la historia de vida que vas a rescatar, y toma 5 decisiones paso a paso (entonación y escucha, orden cronológico con marcadores, arte de preguntar, léxico con sinónimos, y textualización + revisión «Críticos Amigos» con QR) para emocionar en la Gala.",
+    "formats": [
+      {
+        "id": "fmt-relato-qr",
+        "title": "Relato Biográfico + Tarjeta QR",
+        "subtitle": "Documento textualizado e ilustrado con código QR que enlaza al audio del testimonio o lectura entonada.",
+        "icon": "FileText",
+        "strengths": "Producto multimodal estrella de la Gala para que familias y centro lean y escuchen la memoria."
+      },
+      {
+        "id": "fmt-audio-testimonio",
+        "title": "Audio-Relato Entonado (Grabadora)",
+        "subtitle": "Entrevista grabada y lectura expresiva con marcas de emoción y pausas (apoyo DUA oral).",
+        "icon": "Mic",
+        "strengths": "Permite lucir la entonación, las pausas y la calidez de la voz real de la persona mayor."
+      },
+      {
+        "id": "fmt-guion-apoyo",
+        "title": "Relato con Plantilla y Banco Léxico",
+        "subtitle": "Redacción guiada etapa por etapa con tarjetas de marcadores, sinónimos y apoyo opcional voz a texto.",
+        "icon": "Sparkles",
+        "strengths": "Estructura en metas cortas visibles que sostienen la atención y garantizan orden y cohesión."
+      }
+    ],
+    "topics": [
+      {
+        "id": "abuelo-escuela",
+        "title": "La escuela de antes (Abuelo o abuela)",
+        "globalHook": "Historia de la educación cotidiana: cómo aprendían, jugaban y soñaban nuestros mayores.",
+        "personalHook": "Los recuerdos escolares, maestros y juegos en la calle de tu abuelo o abuela.",
+        "badge": "Testimonio Familiar",
+        "emoji": "🧳"
+      },
+      {
+        "id": "vecina-barrio",
+        "title": "La memoria viva del barrio (Vecina o vecino mayor)",
+        "globalHook": "Memoria comunitaria: cómo cambiaron las plazas, tiendas y fiestas de nuestro entorno.",
+        "personalHook": "Las anécdotas de una persona mayor del barrio que recuerda cómo era todo hace sesenta años.",
+        "badge": "Memoria del Entorno",
+        "emoji": "🏘️"
+      },
+      {
+        "id": "oficio-antiguo",
+        "title": "Manos con historia: un oficio tradicional",
+        "globalHook": "Patrimonio del trabajo artesanal: panadería, carpintería, costura o marinería contados en primera voz.",
+        "personalHook": "La trayectoria vital y aprendizajes de alguien que dedicó décadas a un oficio con pasión.",
+        "badge": "Oficios y Saberes",
+        "emoji": "🛠️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim43-1",
+        "order": 1,
+        "title": "1 · Entonación, pausas y escucha empática",
+        "instruction": "Prepara tu voz y tu actitud (Sesiones 1, 2 y 9 · Ficha 2): decide cómo vas a escuchar el testimonio y cómo lo leerás en la Gala de Voces Cercanas.",
+        "rubricDimensionId": "rub-voz",
+        "criterionId": "3.1-voz",
+        "tip": "Recuerda las tarjetas de emoción de la Sesión 2: la entonación y las pausas dan vida al recuerdo.",
+        "options": [
+          {
+            "id": "s43-1-a",
+            "label": "Leer plano sin pausas ni emoción y escuchar distraído a los demás en la Gala.",
+            "previewText": "[Lectura plana]: Voz monótona, sin pausas emocionales y falta de atención en los turnos de otros compañeros.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): lee o escucha sin atención ni expresividad."
+          },
+          {
+            "id": "s43-1-b",
+            "label": "Mostrar buena intención, pero con entonación desigual o distracciones puntuales al escuchar.",
+            "previewText": "[Expresividad irregular]: Algunas frases salen claras, pero el ritmo se acelera en momentos emotivos.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): entonación o escucha irregulares; ensayar con tarjetas de emoción te dará seguridad."
+          },
+          {
+            "id": "s43-1-c",
+            "label": "Leer con expresividad, pausas medidas y calidez que emocionan al público de la Gala, y escuchar cada relato de los compañeros con empatía ejemplar.",
+            "previewText": "[Voz que emociona · Nivel 4]: Ritmo sereno, pausas antes de las citas clave, entonación fiel a cada emoción del testimonio y escucha empática ejemplar durante toda la Gala.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): lees con expresividad que emociona y escuchas con empatía ejemplar."
+          },
+          {
+            "id": "s43-1-d",
+            "label": "Leer el relato con entonación adecuada y pausas en los puntos, y escuchar activamente a los demás.",
+            "previewText": "[Lectura adecuada]: Buena dicción, entonación clara y respeto activo en la Gala.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): lees con entonación adecuada y escuchas activamente."
+          }
+        ]
+      },
+      {
+        "id": "sim43-2",
+        "order": 2,
+        "title": "2 · Orden cronológico y marcadores temporales",
+        "instruction": "Ordena la vida de tu protagonista (Sesión 3 · Ficha 3): enlaza infancia, juventud y actualidad evitando el error «Relato sin orden temporal».",
+        "rubricDimensionId": "rub-mar",
+        "criterionId": "5.1-mar",
+        "tip": "Varía tu banco de marcadores («En su infancia», «Años después», «Más tarde», «Hoy en día») para que el relato fluya.",
+        "options": [
+          {
+            "id": "s43-2-a",
+            "label": "Saltar sin aviso del presente a la infancia y a la juventud sin ningún marcador temporal.",
+            "previewText": "[Relato sin orden temporal]: «Hoy hace pan. Nació en el pueblo. Se casó a los veinte años. Tenía una maestra simpática.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): el relato no sigue un orden temporal y confunde al lector."
+          },
+          {
+            "id": "s43-2-b",
+            "label": "Ordenar parte de las etapas, pero repetir siempre «después» o dejar algún salto sin marcador.",
+            "previewText": "[Orden parcial]: «De pequeño iba al cole. Después trabajó. Después vive aquí.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): orden parcial y faltan marcadores variados."
+          },
+          {
+            "id": "s43-2-c",
+            "label": "Encadenar infancia, juventud y actualidad con marcadores temporales variados y precisos para que la historia se siga sin ningún esfuerzo.",
+            "previewText": "[Columna vertebral · Nivel 4]: «En su infancia recorría los caminos del pueblo hacia la escuela. Años después, al cumplir dieciocho, aprendió su oficio en la ciudad. Hoy en día comparte aquellas enseñanzas con su familia.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): encadenas las etapas con fluidez; el relato se sigue sin esfuerzo."
+          },
+          {
+            "id": "s43-2-d",
+            "label": "Ordenar la vida cronológicamente con marcadores temporales claros en cada bloque.",
+            "previewText": "[Orden claro]: «Al principio vivió en el pueblo. Años después trabajó en la ciudad. Al final disfruta de su familia.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): ordenas la vida con marcadores temporales claros."
+          }
+        ]
+      },
+      {
+        "id": "sim43-3",
+        "order": 3,
+        "title": "3 · Arte de preguntar y conducción de la entrevista",
+        "instruction": "Diseña y conduce la entrevista (Sesiones 4, 6 y 7 · Fichas 4 y 6): formula preguntas abiertas y escucha para repreguntar con soltura.",
+        "rubricDimensionId": "rub-pre",
+        "criterionId": "3.1-pre",
+        "tip": "Si las preguntas son de sí/no, la persona no cuenta su historia. Usa «¿Cómo...?», «¿Qué recuerda de...?» y tira del hilo de sus respuestas.",
+        "options": [
+          {
+            "id": "s43-3-a",
+            "label": "Hacer solo preguntas cerradas de sí/no e interrumpir antes de que termine de recordar.",
+            "previewText": "[Interrogatorio cerrado]: «¿Fue al cole? ¿Le gustó? ¿Trabajó mucho?» (Respuestas cortas sin historia).",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): preguntas cerradas y no deja hablar a la persona entrevistada."
+          },
+          {
+            "id": "s43-3-b",
+            "label": "Mezclar algunas preguntas abiertas con varias preguntas cerradas y ceñirse rígidamente al papel sin repreguntar.",
+            "previewText": "[Guion mixto]: Alterna una buena pregunta con varias de sí/no y pasa al punto siguiente sin repreguntar.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): mezcla preguntas abiertas y cerradas; abre todas tus preguntas y escucha para repreguntar."
+          },
+          {
+            "id": "s43-3-c",
+            "label": "Conducir la entrevista con soltura, permiso y respeto: guion cronológico de preguntas abiertas («¿Qué recuerda de...?») y repreguntas empáticas que hacen brotar anécdotas únicas.",
+            "previewText": "[Entrevista fluida · Nivel 4]: «¿Qué anécdota recuerda con más cariño de su juventud? — ¡Qué emocionante! ¿Y cómo logró superar aquel momento tan difícil?»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): conduces la entrevista con soltura; tus preguntas hacen brotar la historia."
+          },
+          {
+            "id": "s43-3-d",
+            "label": "Preparar preguntas abiertas por etapas y hacer al menos una repregunta escuchando con atención.",
+            "previewText": "[Entrevista abierta]: Preguntas abiertas sobre infancia, juventud y hoy + repregunta atenta.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): usas preguntas abiertas y escuchas para repreguntar."
+          }
+        ]
+      },
+      {
+        "id": "sim43-4",
+        "order": 4,
+        "title": "4 · Léxico preciso (sinónimos) y cohesión del relato",
+        "instruction": "Enriquece tu relato (Sesiones 5 y 8 · Ficha 5): elimina palabras «comodín» (cosa, hacer, bueno) con el diccionario de sinónimos y cohesiona los párrafos.",
+        "rubricDimensionId": "rub-sin",
+        "criterionId": "9.1-sin",
+        "tip": "Comprueba siempre en voz alta que el sinónimo elegido encaja con el sentido exacto del contexto.",
+        "options": [
+          {
+            "id": "s43-4-a",
+            "label": "Dejar frases sueltas llenas de comodines como «hizo muchas cosas buenas en un sitio bonito».",
+            "previewText": "[Léxico pobre]: «Hacía cosas buenas en su trabajo. Era bueno y hacía cosas con la familia.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): léxico pobre y frases sueltas que no transmiten la riqueza del testimonio."
+          },
+          {
+            "id": "s43-4-b",
+            "label": "Cambiar algún comodín, pero mantener repeticiones o meter un sinónimo que no encaja bien en la frase.",
+            "previewText": "[Cohesión irregular]: Cambia una palabra con el diccionario, pero deja varias repeticiones de «dijo» y «cosa».",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): algún sinónimo y cohesión irregular; relee en voz alta para pulir."
+          },
+          {
+            "id": "s43-4-c",
+            "label": "Construir un relato cohesionado, rico y muy agradable de leer sustituyendo todos los comodines por verbos, nombres y adjetivos precisos en contexto y citas vivas entre comillas.",
+            "previewText": "[Léxico y cohesión · Nivel 4]: «Tallaba muebles artesanales con paciencia y generosidad. Aún hoy sonríe al recordar: “Cada pieza guardaba el cariño de quien la encargaba”.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): léxico rico y variado; el relato es cohesionado y muy agradable de leer."
+          },
+          {
+            "id": "s43-4-d",
+            "label": "Sustituir las palabras comodín por sinónimos precisos adecuados al contexto y conectar bien las ideas.",
+            "previewText": "[Léxico preciso]: Cambia «hacer», «cosa» y «bueno» por términos exactos y enlaza bien las oraciones.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): usas sinónimos precisos y conectas las ideas."
+          }
+        ]
+      },
+      {
+        "id": "sim43-5",
+        "order": 5,
+        "title": "5 · Producción, revisión «Críticos Amigos» y publicación con QR",
+        "instruction": "Cierra el proceso (Sesiones 8 y 9): textualiza la entrevista sin copiarla en bruto, aplica las mejoras de «Críticos Amigos» respetando la voz del mayor y publica con QR.",
+        "rubricDimensionId": "rub-rel",
+        "criterionId": "9.2-gal",
+        "tip": "Textualizar ordena y embellece el relato, respetando siempre la verdad y la voz de la persona entrevistada.",
+        "options": [
+          {
+            "id": "s43-5-a",
+            "label": "Entregar la transcripción sin ordenar ni revisar y sin preparar el código QR.",
+            "previewText": "[Sin textualizar ni revisar]: «P: ¿Qué pasó? R: Pues bueno...» sin revisión ni edición para la Gala.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): relato incompleto o sin revisar.",
+            "imageSvgId": "voices-alert",
+            "attribution": "Alerta de Voces Cercanas · Textualiza, ordena y revisa con «Críticos Amigos»"
+          },
+          {
+            "id": "s43-5-b",
+            "label": "Dar estructura al relato, pero incorporar muy pocas mejoras de la coevaluación.",
+            "previewText": "[Poco revisado]: Tiene estructura básica, pero quedaron pendientes las sugerencias de «Críticos Amigos».",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): relato con estructura, pero poco revisado.",
+            "imageSvgId": "voices-artisan",
+            "attribution": "Borrador de relato biográfico · Conviene integrar toda la coevaluación"
+          },
+          {
+            "id": "s43-5-c",
+            "label": "Textualizar un relato biográfico cuidado que integra todas las mejoras de «Críticos Amigos», respeta con fidelidad la voz de la persona mayor y se publica listo con su código QR en la Gala.",
+            "previewText": "[Relato Publicado con QR · Nivel 4]: Entrevista textualizada con maestría, mejoras de «Críticos Amigos» integradas, citas auténticas que preservan su voz y tarjeta QR verificada para la Gala de Voces Cercanas.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): relato cuidado que integra las mejoras y respeta la voz de la persona.",
+            "imageSvgId": "voices-grandpa",
+            "attribution": "Gala de Voces Cercanas · 4.º de Primaria · Relato biográfico con QR (CC BY 4.0)"
+          },
+          {
+            "id": "s43-5-d",
+            "label": "Entregar el relato biográfico completo, revisado con la coevaluación «Críticos Amigos» y acompañado de su código QR.",
+            "previewText": "[Relato completo y revisado]: Textualizado en párrafos claros, revisado en equipo y listo para la Gala.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): relato completo y revisado con la coevaluación; pulir aún más la fidelidad emocional a su voz te sube al nivel 4.",
+            "imageSvgId": "voices-neighbor",
+            "attribution": "Voces Cercanas · Relato biográfico revisado con QR (CC BY 4.0)"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · El Termómetro de mi Escucha (Cierre del 1.º Trimestre de 4.º)",
+      "dianaPrompt": "Mide con sinceridad tu aprendizaje en SA3 y al cerrar el porfolio del 1.º trimestre (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        {
+          "id": "entonacion-escucha",
+          "label": "Leer con entonación expresiva y escuchar con empatía"
+        },
+        {
+          "id": "marcadores-orden",
+          "label": "Ordenar una biografía con marcadores temporales claros"
+        },
+        {
+          "id": "preguntas-abiertas",
+          "label": "Formular preguntas abiertas y repreguntar en la entrevista"
+        },
+        {
+          "id": "sinonimos-revision",
+          "label": "Sustituir comodines por sinónimos y revisar con «Críticos Amigos»"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida (Cierre del 1.º Trimestre · Relato transmedia, Verificación y Memoria oral): ¿qué descubrimiento te llevas?",
+      "exitTicketChoices": [
+        "Que una buena pregunta abierta («¿Cómo...?», «¿Qué recuerda de...?») y escuchar sin interrumpir hacen brotar historias únicas que no están en ningún libro.",
+        "Que los marcadores temporales y los sinónimos precisos (sin palabras comodín) convierten una entrevista en un relato biográfico emocionante y claro.",
+        "Que la entonación, las pausas y la coevaluación «Críticos Amigos» son una forma de respeto hacia la memoria de nuestros mayores.",
+        "Que este trimestre he aprendido a contar el mundo con rigor y con voz: creando relatos (SA1), verificando verdades (SA2) y rescatando memorias cercanas con QR (SA3)."
+      ]
+    }
+  }
+}

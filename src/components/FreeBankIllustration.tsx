@@ -40,6 +40,174 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'voices-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          SIN ORDEN · PREGUNTAS SÍ/NO
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de Voces Cercanas
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: haz preguntas abiertas, ordena la vida con marcadores temporales, cambia palabras comodín y revisa con «Críticos Amigos».
+        </p>
+      </div>
+    );
+  }
+
+  const isVoicesTopic =
+    topicId === 'abuelo-escuela' ||
+    topicId === 'vecina-barrio' ||
+    topicId === 'oficio-antiguo' ||
+    imageId === 'voices-grandpa' ||
+    imageId === 'voices-neighbor' ||
+    imageId === 'voices-artisan';
+
+  if (isVoicesTopic) {
+    const voicesTheme =
+      topicId === 'vecina-barrio'
+        ? 'neighbor'
+        : topicId === 'oficio-antiguo'
+        ? 'artisan'
+        : topicId === 'abuelo-escuela'
+        ? 'grandpa'
+        : imageId === 'voices-neighbor'
+        ? 'neighbor'
+        : imageId === 'voices-artisan'
+        ? 'artisan'
+        : 'grandpa';
+
+    if (voicesTheme === 'neighbor') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-teal-200 bg-gradient-to-b from-teal-50 via-parchment-100 to-amber-50"
+          role="img"
+          aria-label="Relato biográfico publicado con código QR sobre la historia del barrio para la Gala de Voces Cercanas"
+        >
+          {/* Hoja de relato biográfico */}
+          <rect x="26" y="42" width="176" height="114" rx="8" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+          <text x="40" y="61" fontSize="8" fontWeight="700" fill="#115E59">
+            MEMORIA DEL BARRIO · 4.º
+          </text>
+          <line x1="40" y1="74" x2="188" y2="74" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="40" y1="88" x2="180" y2="88" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="40" y1="102" x2="186" y2="102" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="40" y1="116" x2="164" y2="116" stroke="#CBD5E1" strokeWidth="1.5" />
+          <rect x="40" y="128" width="146" height="17" rx="6" fill="#CCFBF1" />
+          <text x="113" y="139" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#115E59">
+            INFANCIA → JUVENTUD → HOY ✓
+          </text>
+          {/* Tarjeta QR de la Gala */}
+          <rect x="218" y="42" width="156" height="114" rx="10" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+          {/* Patrón QR estilizado */}
+          <rect x="266" y="54" width="60" height="54" rx="4" fill="#FFFBEB" stroke="#B45309" strokeWidth="1.5" />
+          <rect x="272" y="60" width="14" height="14" fill="#1E293B" />
+          <rect x="306" y="60" width="14" height="14" fill="#1E293B" />
+          <rect x="272" y="88" width="14" height="14" fill="#1E293B" />
+          <rect x="291" y="75" width="10" height="10" fill="#0D9488" />
+          <rect x="306" y="88" width="6" height="6" fill="#1E293B" />
+          <rect x="314" y="96" width="6" height="6" fill="#1E293B" />
+          <text x="296" y="123" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            ESCUCHA CON CÓDIGO QR
+          </text>
+          <rect x="234" y="130" width="124" height="18" rx="7" fill="#FEF3C7" />
+          <text x="296" y="142" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            GALA VOCES CERCANAS
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#115E59">
+            SA3 · Voces cercanas: Relato biográfico con QR (Barrio)
+          </text>
+        </svg>
+      );
+    }
+
+    if (voicesTheme === 'artisan') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-200 bg-gradient-to-b from-indigo-50 via-parchment-100 to-amber-50"
+          role="img"
+          aria-label="Relato biográfico publicado con código QR sobre un oficio tradicional para la Gala de Voces Cercanas"
+        >
+          <rect x="26" y="42" width="176" height="114" rx="8" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="2" />
+          <text x="40" y="61" fontSize="8" fontWeight="700" fill="#3730A3">
+            OFICIOS CON MEMORIA · 4.º
+          </text>
+          <line x1="40" y1="74" x2="188" y2="74" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="40" y1="88" x2="180" y2="88" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="40" y1="102" x2="186" y2="102" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="40" y1="116" x2="164" y2="116" stroke="#CBD5E1" strokeWidth="1.5" />
+          <rect x="40" y="128" width="146" height="17" rx="6" fill="#E0E7FF" />
+          <text x="113" y="139" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            SINÓNIMOS Y COHESIÓN ✓
+          </text>
+          <rect x="218" y="42" width="156" height="114" rx="10" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="2" />
+          <rect x="266" y="54" width="60" height="54" rx="4" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="1.5" />
+          <rect x="272" y="60" width="14" height="14" fill="#1E293B" />
+          <rect x="306" y="60" width="14" height="14" fill="#1E293B" />
+          <rect x="272" y="88" width="14" height="14" fill="#1E293B" />
+          <rect x="291" y="75" width="10" height="10" fill="#4F46E5" />
+          <rect x="306" y="88" width="6" height="6" fill="#1E293B" />
+          <rect x="314" y="96" width="6" height="6" fill="#1E293B" />
+          <text x="296" y="123" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            AUDIO + RELATO EN QR
+          </text>
+          <rect x="234" y="130" width="124" height="18" rx="7" fill="#E0E7FF" />
+          <text x="296" y="142" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            GALA VOCES CERCANAS
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#3730A3">
+            SA3 · Voces cercanas: Relato biográfico de un oficio
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-amber-200 bg-gradient-to-b from-amber-50 via-parchment-100 to-rose-50"
+        role="img"
+        aria-label="Relato biográfico publicado con código QR sobre la escuela de antes de un abuelo o abuela"
+      >
+        {/* Relato biográfico */}
+        <rect x="26" y="42" width="176" height="114" rx="8" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+        <text x="40" y="61" fontSize="8" fontWeight="700" fill="#92400E">
+          LA ESCUELA DE ANTES · 4.º
+        </text>
+        <line x1="40" y1="74" x2="188" y2="74" stroke="#CBD5E1" strokeWidth="1.5" />
+        <line x1="40" y1="88" x2="180" y2="88" stroke="#CBD5E1" strokeWidth="1.5" />
+        <line x1="40" y1="102" x2="186" y2="102" stroke="#CBD5E1" strokeWidth="1.5" />
+        <line x1="40" y1="116" x2="164" y2="116" stroke="#CBD5E1" strokeWidth="1.5" />
+        <rect x="40" y="128" width="146" height="17" rx="6" fill="#FEF3C7" />
+        <text x="113" y="139" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+          CRÍTICOS AMIGOS + QR ✓
+        </text>
+        {/* Tarjeta QR y Gala */}
+        <rect x="218" y="42" width="156" height="114" rx="10" fill="#FFFFFF" stroke="#E11D48" strokeWidth="2" />
+        <rect x="266" y="54" width="60" height="54" rx="4" fill="#FFF1F2" stroke="#E11D48" strokeWidth="1.5" />
+        <rect x="272" y="60" width="14" height="14" fill="#1E293B" />
+        <rect x="306" y="60" width="14" height="14" fill="#1E293B" />
+        <rect x="272" y="88" width="14" height="14" fill="#1E293B" />
+        <rect x="291" y="75" width="10" height="10" fill="#E11D48" />
+        <rect x="306" y="88" width="6" height="6" fill="#1E293B" />
+        <rect x="314" y="96" width="6" height="6" fill="#1E293B" />
+        <text x="296" y="123" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#9F1239">
+          VOZ ENTONADA + QR
+        </text>
+        <rect x="234" y="130" width="124" height="18" rx="7" fill="#FFE4E6" />
+        <text x="296" y="142" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#9F1239">
+          GALA VOCES CERCANAS
+        </text>
+        <text x="16" y="24" fontSize="11" fontWeight="700" fill="#92400E">
+          SA3 · Voces cercanas: El baúl de los recuerdos
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'bio-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

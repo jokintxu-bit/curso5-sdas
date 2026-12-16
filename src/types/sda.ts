@@ -234,7 +234,11 @@ export type IllustrationSvgId =
   | 'bio-milestones'
   | 'bio-friends'
   | 'bio-projects'
-  | 'bio-alert';
+  | 'bio-alert'
+  | 'voices-grandpa'
+  | 'voices-neighbor'
+  | 'voices-artisan'
+  | 'voices-alert';
 
 export interface SimulatorDecisionOption {
   id: string;
