@@ -1,0 +1,2789 @@
+{
+  "id": "sa3",
+  "code": "SA3",
+  "title": "Manual para un Mundo Mejor",
+  "subtitle": "Crea el manual que haga que nuestro cole sea un lugar mejor: detecta un problema real de convivencia y escribe el manual que ayude a resolverlo.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "5.º de Primaria · Tercer Ciclo",
+  "trimester": "1.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · La palabra que transforma: describir, divulgar y convivir",
+  "mission": {
+    "badge": "Misión SA3 · Laboratorio de Convivencia Ciudadana",
+    "headline": "¡Escribe el manual que mejore de verdad la convivencia en nuestro cole!",
+    "contextStory": "Hoy la clase ha intentado jugar a un juego cuyas reglas «se habían perdido». El caos ha demostrado algo sin que nadie tuviera que dar un discurso: sin instrucciones claras, ordenadas y justas, convivir se complica. Ahora cada equipo elige un problema real del centro —los pasillos, el patio o el cuidado del material— para redactar, maquetar, probar con lectores reales y exponer su «Manual para un Mundo Mejor».",
+    "challengeQuestion": "¿Cómo podemos detectar un problema real de convivencia del centro y redactar un manual instructivo-normativo claro, asertivo, accesible y probado por lectores reales que ayude a resolverlo?",
+    "finalProductTitle": "Manual para un Mundo Mejor (Multimodal y Probado)",
+    "finalProductDescription": "Un manual instructivo-normativo (en formato cartel de pasillo, manual ilustrado/collage o ficha digital accesible) con estructura completa, conectores de secuencia, verbo instructivo uniforme (infinitivo o imperativo), lenguaje asertivo en positivo, iconos que aclaran cada paso y validación real en el Círculo de probadores antes de exponerlo en un punto visible del centro.",
+    "emotionalPause": "Escribir normas para convivir mejor es entrenar el lenguaje asertivo: decir con respeto lo que SÍ conviene hacer sin herir ni reprochar. Las reglas justas y bien explicadas nos protegen a todas y a todos.",
+    "campBaseNote": "Completa las 6 estaciones del taller (A1–A10) para desbloquear el Constructor del Manual para un Mundo Mejor. Si tropiezas en algún reto, el tutor te guiará con pistas socráticas paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Texto instructivo-normativo",
+      "definition": "Texto que explica de manera ordenada cómo realizar una acción o cómo convivir con normas claras y justas (título, ámbito o materiales y pasos secuenciados).",
+      "example": "Manual para desplazarse con calma por los pasillos del colegio en 4 pasos claros.",
+      "supportNote": "EN: Instructional / Normative text · VA: Text instructiu i normatiu · AR: نص إرشادي وتنظيمي"
+    },
+    {
+      "term": "Conectores de secuencia",
+      "definition": "Palabras o expresiones que enlazan los pasos en orden lógico-cronológico para que el lector sepa qué va antes y qué va después.",
+      "example": "En primer lugar, a continuación, después, seguidamente, por último.",
+      "supportNote": "EN: Sequence connectors · VA: Connectors de seqüència · AR: روابط التسلسل الزمني"
+    },
+    {
+      "term": "Infinitivo e imperativo instructivo",
+      "definition": "Las dos formas verbales propias de las instrucciones: infinitivo (caminar, guardar, escuchar) o imperativo (camina, guarda, escucha). Hay que elegir una y mantenerla uniforme en todo el manual.",
+      "example": "Uniforme en infinitivo: «1. Caminar por la derecha. 2. Hablar en tono suave. 3. Dejar libre la puerta.»",
+      "supportNote": "EN: Infinitive / Imperative verbs · VA: Infinitiu i imperatiu · AR: المصدر وصيغة الأمر"
+    },
+    {
+      "term": "Lenguaje asertivo en positivo",
+      "definition": "Forma respetuosa y clara de expresar una norma indicando qué SÍ debe hacerse y por qué ayuda al bien común, evitando prohibiciones secas o reproches.",
+      "example": "En lugar de «¡No corras, que siempre molestas!», escribir «Camina despacio por la derecha para llegar a salvo sin choques».",
+      "supportNote": "EN: Positive assertive language · VA: Llenguatge assertiu en positiu · AR: لغة إيجابية وحازمة باحترام"
+    },
+    {
+      "term": "Accesibilidad multimodal",
+      "definition": "Diseño en el que el texto y los iconos o apoyos visuales se refuerzan mutuamente para que cualquier persona del centro comprenda cada paso a primera vista.",
+      "example": "Colocar un icono de flecha a la derecha junto al paso «Circular por el lado derecho del pasillo».",
+      "supportNote": "EN: Multimodal accessibility · VA: Accessibilitat multimodal · AR: سهولة الوصول متعددة الوسائط"
+    },
+    {
+      "term": "Prueba de usabilidad (Círculo de probadores)",
+      "definition": "Validación práctica en la que lectores reales ejecutan de verdad los pasos del manual y anotan en la hoja del probador qué se entiende y qué falla antes de publicarlo.",
+      "example": "Un probador intenta seguir el paso 3 y detecta que falta indicar dónde se guarda la caja de tizas.",
+      "supportNote": "EN: Usability test · VA: Prova d'usabilitat · AR: اختبار قابلية الاستخدام"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE5",
+      "title": "Producción de textos escritos y multimodales",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión sobre el lenguaje y conciencia lingüística",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    },
+    {
+      "id": "CE10",
+      "title": "La palabra al servicio de la convivencia democrática",
+      "officialText": "Poner las propias prácticas comunicativas al servicio de la convivencia democrática utilizando un lenguaje no discriminatorio e inclusivo, detectando y rechazando los abusos de poder a través de la palabra para favorecer un uso no solo eficaz sino también ético del lenguaje."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "9.1-est",
+      "competencyId": "CE9",
+      "oaId": "OA1",
+      "oaTitle": "Analizar la estructura y las marcas lingüísticas de textos instructivos reales, identificando sus partes",
+      "saberBasico": "D · Reflexión sobre la lengua: estructura y marcas lingüísticas del texto instructivo (A1–A2 · Ficha 1)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Describir el tema o contenido del manual («va de juegos») en vez de analizar su estructura («cómo está hecho»: título, materiales/ámbito, pasos numerados y marcas lingüísticas).",
+      "teacherInterventionTip": "Mantener visible el cartel de partes del texto instructivo (Ficha 1) y preguntar siempre «¿cómo está organizado?» antes que «¿de qué trata?»."
+    },
+    {
+      "id": "5.1-sec",
+      "competencyId": "CE5",
+      "oaId": "OA2",
+      "oaTitle": "Redactar un texto instructivo coherente usando conectores de secuencia y las formas verbales adecuadas",
+      "saberBasico": "B · Producción escrita: orden lógico-cronológico, conectores de secuencia y formas verbales instructivas (infinitivo/imperativo) (A3–A4 · Fichas 2 y 3)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD3"
+      ],
+      "classroomRisk": "Ordenar los pasos sin poner conectores de secuencia o mezclar formas verbales distintas en el mismo manual («coge / cogerás / hay que coger»).",
+      "teacherInterventionTip": "Tener a la vista el cartel de conectores de secuencia y el cartel de formas verbales; elegir infinitivo O imperativo antes de redactar y mantenerlo de principio a fin."
+    },
+    {
+      "id": "10.1-ase",
+      "competencyId": "CE10",
+      "oaId": "OA3",
+      "oaTitle": "Formular normas orientadas al bien común empleando un lenguaje asertivo y respetuoso",
+      "saberBasico": "B · La palabra al servicio de la convivencia: lenguaje asertivo, en positivo y no discriminatorio (A5 · Ficha 4)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL5",
+        "CC2",
+        "CC3"
+      ],
+      "classroomRisk": "Error frecuente de la unidad: escribir normas solo en negativo, impositivas o con reproche («No corras», «Prohibido molestar») en vez de indicar qué SÍ hacer y su sentido común.",
+      "teacherInterventionTip": "Si a partir de A5 persiste el error de redactar solo en negativo, detener la clase y practicar juntos la reformulación positiva («no corras» → «camina despacio para evitar golpes»)."
+    },
+    {
+      "id": "9.2-rev",
+      "competencyId": "CE9",
+      "oaId": "OA5",
+      "oaTitle": "Revisar y mejorar textos propios y ajenos mediante coevaluación estructurada",
+      "saberBasico": "D · Revisión y mejora de textos propios y ajenos mediante la lista de cotejo del editor (A6)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Limitar la coevaluación a señalar solo faltas de ortografía o dar comentarios vagos («está bien») sin aportar dos mejoras concretas de claridad instructiva y tono asertivo.",
+      "teacherInterventionTip": "Usar de forma obligatoria la Lista de cotejo del editor (S6): cada equipo revisor debe devolver exactamente dos mejoras concretas y aplicables sobre claridad y tono."
+    },
+    {
+      "id": "5.1-mul",
+      "competencyId": "CE5",
+      "oaId": "OA4",
+      "oaTitle": "Diseñar un producto multimodal accesible donde texto e imagen se refuercen",
+      "saberBasico": "B · Producto multimodal accesible: combinación funcional de texto, jerarquía visual e iconos (A7)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD2",
+        "CD3"
+      ],
+      "classroomRisk": "Decorar el manual con dibujos o pegatinas que distraen en lugar de usar iconos funcionales que ayuden a comprender cada paso de un vistazo.",
+      "teacherInterventionTip": "En la Sesión 7 pedir que cada equipo justifique qué paso aclara cada icono; el soporte digital (Chromebook) entra solo cuando aporta claridad real."
+    },
+    {
+      "id": "10.2-usa",
+      "competencyId": "CE10",
+      "oaId": "OA6",
+      "oaTitle": "Validar la eficacia real del manual con probadores, difundirlo en la comunidad y reflexionar sobre el uso ético de la palabra",
+      "saberBasico": "B · Trabajo en equipo, prueba de usabilidad (Círculo de probadores), difusión ciudadana y reflexión metacognitiva (A1, A8, A9, A10 · Diana)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL5",
+        "CC3",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Probadores que «hacen como que entienden» sin ejecutar los pasos, dejar los manuales guardados en el aula sin exponerlos o cerrar la SA con prisas sin conectar el trimestre.",
+      "teacherInterventionTip": "Pedir a cada probador que ejecute de verdad un paso al azar en S8, colgar los manuales en un espacio real del centro en S9 y reservar 25 min en S10 para la Diana y el cierre."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-est",
+      "criterionId": "9.1-est",
+      "dimension": "Estructura del texto instructivo",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "No se reconocen las partes del manual."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Estructura incompleta o desordenada."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Manual con título, materiales/ámbito y pasos ordenados."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Estructura clara y completa, fácil de seguir, con apartados bien delimitados."
+        }
+      ]
+    },
+    {
+      "id": "rub-sec",
+      "criterionId": "5.1-sec",
+      "dimension": "Conectores y formas verbales",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Pasos sin conectar y verbos mezclados."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Algún conector; formas verbales irregulares."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Usa conectores de secuencia y una forma verbal instructiva coherente."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Conexión fluida entre pasos y uso seguro y uniforme del verbo instructivo."
+        }
+      ]
+    },
+    {
+      "id": "rub-ase",
+      "criterionId": "10.1-ase",
+      "dimension": "Lenguaje asertivo y bien común",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Normas en negativo, confusas o con reproche."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Mezcla normas claras con otras impositivas."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Formula las normas en positivo, con respeto y orientación al bien común."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Lenguaje asertivo y cuidado que invita a cumplir la norma y explica su sentido."
+        }
+      ]
+    },
+    {
+      "id": "rub-mul",
+      "criterionId": "5.1-mul",
+      "dimension": "Accesibilidad multimodal",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Solo texto o imágenes que no ayudan."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Texto e imagen presentes pero poco integrados."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Texto e iconos se refuerzan y facilitan la comprensión."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Diseño accesible y cuidado en el que cada apoyo visual aclara un paso."
+        }
+      ]
+    },
+    {
+      "id": "rub-usa",
+      "criterionId": "10.2-usa",
+      "dimension": "Revisión y eficacia (usabilidad)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "No revisa ni tiene en cuenta a los lectores."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Revisa la forma pero no prueba el manual."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Aplica las mejoras y corrige lo que falló en la prueba de usabilidad."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Revisa a fondo y ajusta el manual según los probadores hasta que funciona."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-detectives-manuales",
+      "order": 1,
+      "title": "El caos sin reglas y Detectives de manuales",
+      "subtitle": "Descubre por qué hacen falta instrucciones claras y deduce la estructura de manuales reales",
+      "phase": "Activación y exploración (5E: Enganchar / Explorar)",
+      "sessionsRef": "Sesiones 1–2 · Actividades A1–A2 (Ficha 1)",
+      "icon": "Search",
+      "accentColor": "teal",
+      "criterionIds": [
+        "9.1-est"
+      ],
+      "oaIds": [
+        "OA1"
+      ],
+      "saberBasicoSummary": "Estructura del texto instructivo-normativo (título, ámbito/materiales, pasos numerados y marcas visuales) mediante análisis inductivo.",
+      "introStory": "Tras el caos de jugar sin reglas en la Sesión 1, nos convertimos en detectives de manuales (Sesión 2 · Ficha 1). Analizamos manuales reales de la biblioteca y en Chromebooks fijándonos en CÓMO están hechos, no solo en de qué tratan.",
+      "helperPoster": {
+        "title": "Cartel · Anatomía de un Manual Real (Ficha 1)",
+        "subtitle": "Fíjate en cómo está construido el texto, no solo en su tema",
+        "items": [
+          {
+            "label": "1. TÍTULO CLARO",
+            "detail": "Anuncia al instante qué acción o espacio regula (ej. «Manual de uso del rincón de juegos»)."
+          },
+          {
+            "label": "2. ÁMBITO / MATERIALES",
+            "detail": "Indica dónde se aplica, quién participa o qué elementos se necesitan antes de empezar."
+          },
+          {
+            "label": "3. PASOS NUMERADOS",
+            "detail": "Acciones breves, en orden lógico, con verbos de acción y apoyo visual que facilita seguirlas."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c53-1-1",
+          "conceptTag": "analisis-inductivo-estructura",
+          "conceptLabel": "Distinguir estructura («cómo está hecho») frente a tema («de qué trata»)",
+          "type": "case-analysis",
+          "typeLabel": "Detectives de manuales",
+          "criterionId": "9.1-est",
+          "oaId": "OA1",
+          "saberBasico": "D · Identificar las partes estructurales de un texto instructivo real (A2 · Ficha 1)",
+          "prompt": "En la Sesión 2 (Ficha 1) tres equipos analizan un manual de reciclaje escolar para deducir su estructura. ¿Qué equipo ha hecho un verdadero análisis estructural («cómo está hecho») y no solo un resumen del tema?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 1 (Detectives de manuales)",
+            "title": "Nota de aula del detective",
+            "body": "Al analizar manuales reales de la biblioteca y Chromebooks, el riesgo principal es contar de qué trata el manual en vez de señalar sus partes y marcas lingüísticas.",
+            "highlight": "Pregúntate: ¿qué piezas repiten todos los manuales eficaces?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Equipo A: «Tiene un título directo, un bloque con los contenedores necesarios, cinco pasos numerados en infinitivo e iconos que aclaran cada residuo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Equipo B: «Trata sobre cuidar el medio ambiente y reciclar plástico porque el planeta es muy importante.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso describe el tema («de qué trata»), pero no explica cómo está construido el manual."
+            },
+            {
+              "id": "c",
+              "text": "Equipo C: «Es muy bonito porque tiene letras de colores verdes y nos ha gustado leerlo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una opinión sobre el aspecto, no un análisis de las partes ni marcas del texto instructivo."
+            }
+          ],
+          "positiveFeedback": "¡Ojo clínico de detective! El Equipo A identificó las cuatro marcas clave del género: título, bloque de materiales/ámbito, pasos numerados con verbo instructivo e iconos aclaratorios.",
+          "missionConnection": "Esa plantilla estructural será el esqueleto de vuestro «Manual para un Mundo Mejor».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-1-1-1",
+              "stepTitle": "Paso 1 · Tema vs. Estructura",
+              "question": "Si dices «va sobre reciclar plástico», ¿estás diciendo de qué trata o cómo está organizado el texto?",
+              "clue": "La estructura son las piezas que se repiten aunque cambie el tema.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Estoy diciendo solo de qué trata (el tema), no su estructura.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Para ver la estructura buscamos sus bloques y marcas."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Estoy explicando toda su estructura.",
+                  "isRightDirection": false,
+                  "feedback": "Recuerda: un manual de cocina y uno de convivencia tratan temas distintos pero comparten la misma estructura."
+                }
+              ]
+            },
+            {
+              "id": "s53-1-1-2",
+              "stepTitle": "Paso 2 · Localizar las piezas",
+              "question": "¿Cuál de los tres equipos enumera piezas concretas del manual (título, materiales, pasos numerados, verbos e iconos)?",
+              "clue": "Vuelve a leer lo que dice el Equipo A.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "El Equipo A.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Ahora elige la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "El Equipo C.",
+                  "isRightDirection": false,
+                  "feedback": "El Equipo C solo habla de que le gustaron los colores."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-1-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Piezas de un manual",
+            "prompt": "¿Qué conjunto reúne las partes esenciales que comparten casi todos los textos instructivo-normativos?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Título claro + ámbito/materiales necesarios + pasos ordenados y numerados.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Érase una vez + nudo misterioso + desenlace sorpresa.",
+                "isCorrect": false,
+                "wrongHintBrief": "Esa es la estructura de un cuento narrativo, no de un manual instructivo."
+              },
+              {
+                "id": "rc",
+                "text": "Saludo formal + opinión personal + despedida con firma.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso corresponde a una carta o correo, no a un manual."
+              }
+            ],
+            "positiveFeedback": "¡Estructura del género instructivo dominada!",
+            "socraticMiniHint": "Piensa en un manual de juego de mesa: ¿qué aparece siempre antes de las instrucciones?"
+          }
+        },
+        {
+          "id": "c53-1-2",
+          "conceptTag": "necesidad-instrucciones-claras",
+          "conceptLabel": "Detectar qué falta cuando unas normas generan caos",
+          "type": "source-reading",
+          "typeLabel": "Diagnóstico del caos",
+          "criterionId": "9.1-est",
+          "oaId": "OA1",
+          "saberBasico": "D · Comprender la función comunicativa de cada apartado del texto instructivo (A1–A2)",
+          "prompt": "En el aula aparece este cartel pegado junto al armario de balones: «Cuando salgáis hacedlo bien y dejadlo todo donde toca para que no se líe». Nadie sabe quién saca los balones ni dónde guardarlos. ¿Qué elemento estructural imprescindible le falta?",
+          "contextCard": {
+            "badge": "Sesión 1–2 · Del caos a la claridad",
+            "title": "Cartel real que no funciona",
+            "body": "«Cuando salgáis hacedlo bien y dejadlo todo donde toca para que no se líe.»",
+            "highlight": "Un manual sin apartados claros ni pasos concretos deja el problema sin resolver."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Le faltan un título específico, el ámbito/material exacto (qué balones y qué cesta) y pasos numerados y concretos que cualquiera pueda ejecutar sin dudas.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Le falta escribirlo todo en mayúsculas y con signos de exclamación para asustar más.",
+              "isCorrect": false,
+              "wrongHintBrief": "Gritar con mayúsculas no aclara qué paso hay que hacer ni dónde va cada balón."
+            },
+            {
+              "id": "c",
+              "text": "No le falta nada: con decir «hacedlo bien» ya es un manual completo.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Hacerlo bien» es ambiguo; si cada alumno interpreta algo distinto, vuelve el caos de la Sesión 1."
+            }
+          ],
+          "positiveFeedback": "¡Diagnóstico certero! Cuando una instrucción es vaga («hacedlo bien»), cada persona interpreta una cosa. Definir ámbito, materiales y pasos concretos elimina el caos.",
+          "missionConnection": "Cuando recibáis vuestro problema de convivencia en el centro, aseguraréis estos tres bloques desde el primer borrador.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-1-2-1",
+              "stepTitle": "Paso 1 · Ponerse en lugar del lector nuevo",
+              "question": "Si llega hoy un alumno nuevo al cole y lee «dejadlo todo donde toca», ¿sabe en qué cesta guardar el balón?",
+              "clue": "Una buena instrucción no depende de «adivinar».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, porque no especifica ni el material ni el paso concreto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Falta concretar el ámbito, el material y cada paso."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, seguro que lo adivina.",
+                  "isRightDirection": false,
+                  "feedback": "En un manual real nada debe quedar a la adivinanza."
+                }
+              ]
+            },
+            {
+              "id": "s53-1-2-2",
+              "stepTitle": "Paso 2 · Elegir la solución estructural",
+              "question": "¿Qué piezas convierten esa frase vaga en un manual eficaz?",
+              "clue": "Consulta el cartel de Anatomía de un Manual.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Título específico, materiales/ámbito y pasos numerados concretos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Selecciona ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Poner letras gigantes y signos de exclamación.",
+                  "isRightDirection": false,
+                  "feedback": "Las exclamaciones suben el tono pero no añaden información útil."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-1-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Título preciso",
+            "prompt": "¿Cuál de estos títulos funciona mejor para un manual de convivencia del patio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Manual de turnos compartidos en la pista de fútbol del patio».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Cosas importantes del cole».",
+                "isCorrect": false,
+                "wrongHintBrief": "Es demasiado genérico: no dice qué espacio ni qué problema resuelve."
+              },
+              {
+                "id": "rc",
+                "text": "«¡Basta ya de peleas!»",
+                "isCorrect": false,
+                "wrongHintBrief": "Suena a reproche y no anuncia que sea una guía de pasos."
+              }
+            ],
+            "positiveFeedback": "¡Título claro, concreto y útil desde la primera lectura!",
+            "socraticMiniHint": "El título debe decir qué se regula y en qué lugar del cole."
+          }
+        },
+        {
+          "id": "c53-1-3",
+          "conceptTag": "marcas-linguisticas-manual",
+          "conceptLabel": "Reconocer las marcas lingüísticas propias del texto instructivo",
+          "type": "classification",
+          "typeLabel": "Radar de marcas",
+          "criterionId": "9.1-est",
+          "oaId": "OA1",
+          "saberBasico": "D · Marcas lingüísticas y tipográficas del texto instructivo (A2 · Ficha 1)",
+          "prompt": "En la puesta en común de la Sesión 2 («¿qué tienen todos los manuales en común?»), debéis marcar la ficha que reúne SOLO marcas lingüísticas y formales auténticas del texto instructivo.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Frases breves y directas, verbos de acción en infinitivo o imperativo, conectores de orden y numeración o viñetas claras.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Párrafos largos llenos de adjetivos poéticos, metáforas y verbos en pasado lejano («había una vez»).",
+              "isCorrect": false,
+              "wrongHintBrief": "Esas son marcas del texto literario-narrativo (como el retrato de la SA1), no de un manual."
+            },
+            {
+              "id": "c",
+              "text": "Diálogos con rayas, acotaciones teatrales y rimas al final de cada línea.",
+              "isCorrect": false,
+              "wrongHintBrief": "Esas marcas pertenecen al teatro o a la poesía, no al texto instructivo."
+            }
+          ],
+          "positiveFeedback": "¡Bingo! Frases directas, verbos de acción (infinitivo/imperativo), conectores de secuencia y apartados numerados son el ADN del texto instructivo.",
+          "missionConnection": "Ya tienes el mapa completo de la Ficha 1 para pasar a ordenar pasos y dominar los verbos.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-1-3-1",
+              "stepTitle": "Paso 1 · ¿Para qué sirve un manual?",
+              "question": "Si alguien consulta un manual en el pasillo o el patio, ¿necesita metáforas largas o indicaciones breves y numeradas?",
+              "clue": "Piensa en la rapidez y claridad de uso.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Indicaciones breves, verbos de acción claros y pasos numerados.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso garantiza que el manual se entienda en segundos."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Metáforas largas y rimas.",
+                  "isRightDirection": false,
+                  "feedback": "Las metáforas embellecen un poema, pero en un manual pueden confundir el paso."
+                }
+              ]
+            },
+            {
+              "id": "s53-1-3-2",
+              "stepTitle": "Paso 2 · Verificar el paquete completo",
+              "question": "¿Qué opción reúne frases breves, verbos en infinitivo/imperativo, conectores de orden y numeración?",
+              "clue": "Revisa la primera tarjeta.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Excelente! Marca la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La de los diálogos y rimas.",
+                  "isRightDirection": false,
+                  "feedback": "Esa mezcla marcas de teatro y poesía."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-1-3",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo · Reconocer el género",
+            "prompt": "Lee este fragmento: «1. En primer lugar, recoger el material usado. 2. A continuación, colocar cada estuche en su bandeja.» ¿A qué tipología textual del 1.º trimestre pertenece?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Texto instructivo-normativo (pasos numerados, conectores de secuencia y verbo en infinitivo).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Texto literario-descriptivo (retrato).",
+                "isCorrect": false,
+                "wrongHintBrief": "No describe rasgos ni busca belleza poética: da pasos claros de acción."
+              },
+              {
+                "id": "rc",
+                "text": "Texto informativo-divulgativo (podcast).",
+                "isCorrect": false,
+                "wrongHintBrief": "No explica un fenómeno informativo: organiza pasos concretos para convivir."
+              }
+            ],
+            "positiveFeedback": "¡Tipología instructivo-normativa identificada al instante!",
+            "socraticMiniHint": "Fíjate en los números (1., 2.), «En primer lugar» y los infinitivos («recoger», «colocar»)."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 1 · ¿Por qué las reglas nos cuidan?",
+        "prompt": "¿Qué pasó cuando intentasteis jugar sin reglas y qué parte de un manual consideras más importante para evitar el caos?"
+      }
+    },
+    {
+      "id": "e2-orden-y-verbo",
+      "order": 2,
+      "title": "Arquitectos del orden y Laboratorio del verbo",
+      "subtitle": "Secuencia pasos con conectores precisos y mantén uniforme el infinitivo o el imperativo",
+      "phase": "Construcción y práctica guiada (5E: Explicar)",
+      "sessionsRef": "Sesiones 3–4 · Actividades A3–A4 (Fichas 2 y 3)",
+      "icon": "SlidersHorizontal",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "5.1-sec"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Orden lógico-cronológico, conectores de secuencia y uso uniforme del verbo instructivo (infinitivo o imperativo) sin mezclar formas.",
+      "introStory": "En la Sesión 3 (Ficha 2) ordenamos tiras recortables uniéndolas con conectores de secuencia. Y en la Sesión 4 (Ficha 3) entramos al Laboratorio del verbo para elegir una sola forma verbal —infinitivo O imperativo— y mantenerla coherente de principio a fin.",
+      "helperPoster": {
+        "title": "Cartel · Conectores de Secuencia y Verbo Uniforme (Fichas 2 y 3)",
+        "subtitle": "Paso ordenado + conector + misma forma verbal en todo el manual",
+        "items": [
+          {
+            "label": "CONECTORES DE SECUENCIA",
+            "detail": "Inicio: En primer lugar / Primero · Desarrollo: A continuación / Después / Luego · Cierre: Por último / Finalmente."
+          },
+          {
+            "label": "OPCIÓN A · INFINITIVO",
+            "detail": "Terminados en -ar, -er, -ir: «Comprobar el material. Colocar las sillas. Cerrar la puerta.»"
+          },
+          {
+            "label": "OPCIÓN B · IMPERATIVO",
+            "detail": "Trato directo (tú / vosotros): «Comprueba el material. Coloca las sillas. Cierra la puerta.» ¡Nunca mezclar!"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c53-2-1",
+          "conceptTag": "orden-y-conectores-secuencia",
+          "conceptLabel": "Ordenar pasos lógicamente y enlazarlos con conectores de secuencia",
+          "type": "editing-lab",
+          "typeLabel": "Arquitectos del orden",
+          "criterionId": "5.1-sec",
+          "oaId": "OA2",
+          "saberBasico": "B · Orden lógico-cronológico y uso obligatorio de conectores de secuencia (A3 · Ficha 2)",
+          "prompt": "En la Sesión 3 (Ficha 2) tienes estas tres tiras recortables sobre devolver los Chromebooks al carro de carga: [X] Cerrar la puerta del carro y avisar al responsable. [Y] Guardar sesión y apagar el equipo. [Z] Conectar el cable de carga en la ranura de su número. ¿Qué versión ordena los pasos Y usa conectores de secuencia entre cada paso?",
+          "contextCard": {
+            "badge": "Sesión 3 · Ficha 2 (Arquitectos del orden)",
+            "title": "Riesgo de aula: pasos sin conectores",
+            "body": "Ordenar los pasos es solo la mitad del trabajo: los conectores de secuencia («En primer lugar», «A continuación», «Por último») guían al lector sin saltos.",
+            "highlight": "Comprueba primero qué acción debe suceder antes y después revisa los conectores."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "1. En primer lugar, guardar sesión y apagar el equipo. 2. A continuación, conectar el cable de carga en la ranura de su número. 3. Por último, cerrar la puerta del carro y avisar al responsable.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "1. Guardar sesión y apagar el equipo. 2. Conectar el cable de carga en la ranura de su número. 3. Cerrar la puerta del carro y avisar al responsable.",
+              "isCorrect": false,
+              "wrongHintBrief": "El orden es bueno, pero has caído en el riesgo de la S3: ¡faltan los conectores de secuencia!"
+            },
+            {
+              "id": "c",
+              "text": "1. En primer lugar, cerrar la puerta del carro. 2. Después, conectar el cable. 3. Por último, apagar el equipo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Hay conectores, pero el orden lógico es imposible: no puedes conectar el cable si ya cerraste el carro."
+            }
+          ],
+          "positiveFeedback": "¡Arquitectura impecable! Orden lógico real (apagar → conectar → cerrar) y conectores de secuencia precisos en cada paso.",
+          "missionConnection": "Esta cohesión evitará que los probadores de la Sesión 8 se pierdan al seguir vuestro manual.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-2-1-1",
+              "stepTitle": "Paso 1 · Orden cronológico real",
+              "question": "¿Qué debes hacer ANTES de meter el Chromebook en el carro y conectar el cable?",
+              "clue": "Piensa en el orden físico real.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Guardar sesión y apagar el equipo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Primero se apaga, luego se conecta y al final se cierra el carro."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Cerrar la puerta del carro.",
+                  "isRightDirection": false,
+                  "feedback": "Si cierras el carro primero, no podrás guardar el ordenador dentro."
+                }
+              ]
+            },
+            {
+              "id": "s53-2-1-2",
+              "stepTitle": "Paso 2 · Comprobar los conectores",
+              "question": "Entre las dos opciones que tienen el orden correcto, ¿cuál incluye conectores de secuencia («En primer lugar», «A continuación», «Por último»)?",
+              "clue": "Recuerda la exigencia de la Ficha 2.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La segunda opción, sin conectores.",
+                  "isRightDirection": false,
+                  "feedback": "La Ficha 2 exige enlazar los pasos con conectores de secuencia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-2-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Familia de conectores",
+            "prompt": "¿Cuál de estos grupos contiene SOLO conectores de secuencia temporal/lógica para un manual?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Primero, a continuación, después, seguidamente, por último.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Sin embargo, aunque, no obstante, en cambio.",
+                "isCorrect": false,
+                "wrongHintBrief": "Esos son conectores de contraste u oposición, no de secuencia."
+              },
+              {
+                "id": "rc",
+                "text": "Porque, ya que, puesto que, debido a.",
+                "isCorrect": false,
+                "wrongHintBrief": "Esos son conectores de causa, no de orden de pasos."
+              }
+            ],
+            "positiveFeedback": "¡Conectores de secuencia identificados con total seguridad!",
+            "socraticMiniHint": "Pregúntate cuáles indican «qué paso va primero, cuál va en medio y cuál cierra»."
+          }
+        },
+        {
+          "id": "c53-2-2",
+          "conceptTag": "coherencia-verbal-instructiva",
+          "conceptLabel": "Evitar la mezcla de formas verbales («coge / cogerás / hay que coger»)",
+          "type": "editing-lab",
+          "typeLabel": "El laboratorio del verbo",
+          "criterionId": "5.1-sec",
+          "oaId": "OA2",
+          "saberBasico": "D · Uso funcional y uniforme del infinitivo o del imperativo en instrucciones (A4 · Ficha 3)",
+          "prompt": "En el Laboratorio del verbo (Sesión 4 · Ficha 3) detectas este borrador con mezcla de formas verbales: «1. Primero, coge tu turno en la pizarra. 2. Después, esperarás en la línea azul. 3. Por último, hay que recoger los conos.» ¿Qué transformación al INFINITIVO mantiene el verbo 100 % uniforme?",
+          "contextCard": {
+            "badge": "Sesión 4 · Ficha 3 (El laboratorio del verbo)",
+            "title": "Riesgo de aula: mezclar formas verbales",
+            "body": "Borrador defectuoso: «coge» (imperativo) + «esperarás» (futuro) + «hay que recoger» (perífrasis).",
+            "highlight": "Regla de oro: elige UNA sola forma verbal (todo infinitivo O todo imperativo) y mantenla en todo el manual."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«1. Primero, coger tu turno en la pizarra. 2. Después, esperar en la línea azul. 3. Por último, recoger los conos.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«1. Primero, coger tu turno en la pizarra. 2. Después, espera en la línea azul. 3. Por último, recoger los conos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Has mezclado infinitivos («coger», «recoger») con un imperativo («espera»)."
+            },
+            {
+              "id": "c",
+              "text": "«1. Primero, cogerás tu turno. 2. Después, esperarías en la línea azul. 3. Por último, recoges los conos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Ahí hay futuro, condicional y presente: ninguna es infinitivo uniforme."
+            }
+          ],
+          "positiveFeedback": "¡Transformación de laboratorio de nivel 4! «Coger», «esperar» y «recoger» están todos en infinitivo (-er, -ar, -er): claridad total y uniformidad verbal.",
+          "missionConnection": "Esta coherencia es exactamente lo que valora el nivel 4 de la rúbrica en «Conectores y formas verbales».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-2-2-1",
+              "stepTitle": "Paso 1 · Reconocer el infinitivo",
+              "question": "¿En qué terminan siempre los verbos en infinitivo en español?",
+              "clue": "Las tres conjugaciones del verbo.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "En -ar, -er, -ir (coger, esperar, recoger).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así puedes comprobar rápido si todos los pasos están en infinitivo."
+                },
+                {
+                  "id": "s1b",
+                  "text": "En -rás o -ría.",
+                  "isRightDirection": false,
+                  "feedback": "Esas son terminaciones de futuro y condicional, no de infinitivo."
+                }
+              ]
+            },
+            {
+              "id": "s53-2-2-2",
+              "stepTitle": "Paso 2 · Revisar los tres pasos",
+              "question": "En la opción correcta, ¿los tres verbos («coger», «esperar», «recoger») terminan en -ar/-er/-ir?",
+              "clue": "Comprueba que no se cuele ningún «espera».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Sí, en la primera opción los tres están en infinitivo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora esa opción."
+                },
+                {
+                  "id": "s2b",
+                  "text": "En la segunda opción, porque «espera» es infinitivo.",
+                  "isRightDirection": false,
+                  "feedback": "«Espera» es imperativo (tú); su infinitivo es «esperar»."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-2-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Todo en imperativo",
+            "prompt": "Ahora transforma «1. Caminar por la derecha. 2. Bajar la voz. 3. Dejar pasar al salir.» a IMPERATIVO (tú) uniforme:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«1. Camina por la derecha. 2. Baja la voz. 3. Deja pasar al salir.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«1. Camina por la derecha. 2. Bajar la voz. 3. Dejarás pasar al salir.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Mezcla imperativo, infinitivo y futuro."
+              },
+              {
+                "id": "rc",
+                "text": "«1. Caminando por la derecha. 2. Bajando la voz. 3. Dejando pasar.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Esos son gerundios (-ando), no imperativos."
+              }
+            ],
+            "positiveFeedback": "¡Imperativo uniforme impecable!",
+            "socraticMiniHint": "Dirígete de tú al lector en los tres pasos: Camina, Baja, Deja."
+          }
+        },
+        {
+          "id": "c53-2-3",
+          "conceptTag": "eleccion-funcional-verbo",
+          "conceptLabel": "Elegir conscientemente entre infinitivo e imperativo según el destinatario",
+          "type": "decision",
+          "typeLabel": "Decisión de estilo instructivo",
+          "criterionId": "5.1-sec",
+          "oaId": "OA2",
+          "saberBasico": "B · Adecuación funcional del infinitivo (norma general) y del imperativo (trato cercano) (A4–A5)",
+          "prompt": "Vuestro equipo discute si redactar el «Manual del rincón de lectura» en infinitivo («Guardar el libro en su balda») o en imperativo («Guarda el libro en su balda»). ¿Qué decisión demuestra verdadero dominio del texto instructivo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ambas formas son válidas: el infinitivo suena a norma general para todo el centro y el imperativo suena más cercano; lo decisivo es acordar UNA y mantenerla en todos los pasos.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Usar infinitivo en los pasos impares e imperativo en los pares para que el manual sea más variado.",
+              "isCorrect": false,
+              "wrongHintBrief": "Alternar formas verbales sin motivo rompe la cohesión instructiva (nivel 1–2 en la rúbrica)."
+            },
+            {
+              "id": "c",
+              "text": "No usar verbos en las instrucciones porque solo confunden al lector.",
+              "isCorrect": false,
+              "wrongHintBrief": "El verbo de acción es el motor de toda instrucción: indica exactamente qué hacer."
+            }
+          ],
+          "positiveFeedback": "¡Criterio lingüístico maduro! Saber el matiz del infinitivo (general) y el imperativo (cercano) y comprometerse con una única forma eleva el manual al nivel 4.",
+          "missionConnection": "Anotad en la cabecera de vuestro borrador (Sesión 5) qué forma verbal elige vuestro equipo para no mezclarla.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-2-3-1",
+              "stepTitle": "Paso 1 · ¿Es obligatoria solo una de las dos?",
+              "question": "Según la Ficha 3 del Laboratorio del verbo, ¿sirven tanto el infinitivo como el imperativo para escribir un manual?",
+              "clue": "Revisa el cartel de formas verbales.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sí, las dos son formas instructivas válidas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La clave está en no mezclarlas dentro del mismo manual."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, el imperativo está prohibido.",
+                  "isRightDirection": false,
+                  "feedback": "El imperativo amable («Escucha», «Camina») es una forma instructiva muy habitual y respetuosa."
+                }
+              ]
+            },
+            {
+              "id": "s53-2-3-2",
+              "stepTitle": "Paso 2 · La regla de uniformidad",
+              "question": "Una vez elegida la forma verbal del equipo, ¿qué debemos hacer en los demás pasos?",
+              "clue": "Coherencia uniforme de principio a fin.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Mantener la misma forma verbal en todo el manual.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Ir alternando en cada paso.",
+                  "isRightDirection": false,
+                  "feedback": "Alternar formas hace irregular el texto instructivo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-2-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Detector de intruso verbal",
+            "prompt": "Encuentra el paso intruso que rompe la uniformidad en este manual en infinitivo: «1. Entrar en silencio. 2. Colocar la mochila bajo la mesa. 3. Saca tu cuaderno. 4. Escuchar la consigna.»",
+            "options": [
+              {
+                "id": "ra",
+                "text": "El paso 3 («Saca» está en imperativo; debería ser «Sacar tu cuaderno»).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "El paso 1 («Entrar» está mal).",
+                "isCorrect": false,
+                "wrongHintBrief": "«Entrar» es infinitivo, igual que «Colocar» y «Escuchar»."
+              },
+              {
+                "id": "rc",
+                "text": "No hay ningún intruso.",
+                "isCorrect": false,
+                "wrongHintBrief": "Mira el verbo del paso 3: «Saca» no termina en -ar/-er/-ir."
+              }
+            ],
+            "positiveFeedback": "¡Intruso verbal localizado y corregido!",
+            "socraticMiniHint": "Comprueba uno a uno: Entr-ar, Coloc-ar, Sac-a (¡ojo!), Escuch-ar."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 2 · Orden y pulso verbal",
+        "prompt": "¿Por qué crees que un lector sigue mejor un manual cuando todos los pasos usan el mismo tipo de verbo y conectores de secuencia?"
+      }
+    },
+    {
+      "id": "e3-borradores-paz",
+      "order": 3,
+      "title": "Borradores de paz y lenguaje asertivo",
+      "subtitle": "Transforma normas negativas o con reproche en acuerdos claros, respetuosos y en positivo",
+      "phase": "Producción del borrador (5E: Elaborar)",
+      "sessionsRef": "Sesión 5 · Actividad A5 (Fichas 2, 3 y 4)",
+      "icon": "Scale",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "10.1-ase"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Lenguaje asertivo, inclusivo y en positivo orientado al bien común, explicando el sentido de cada norma sin reproches.",
+      "introStory": "Llegamos al corazón ético de la SA3: «Borradores de paz» (Sesión 5). El error más frecuente al escribir normas es llenar el cartel de «¡NO hagas esto!» o de reproches. Aquí reformulamos cada norma diciendo qué SÍ hacer, con respeto y explicando cómo protege a toda la comunidad.",
+      "helperPoster": {
+        "title": "Cartel · Fórmula del Lenguaje Asertivo (Sesión 5)",
+        "subtitle": "Regla de oro: di qué SÍ hacer + por qué ayuda al bien común",
+        "items": [
+          {
+            "label": "EVITA EL NEGATIVO SECO",
+            "detail": "«No corras por el pasillo» solo dice qué NO hacer y suena a regañina."
+          },
+          {
+            "label": "REFORMULA EN POSITIVO",
+            "detail": "«Camina despacio por el lado derecho del pasillo.» (Indica la acción deseada)."
+          },
+          {
+            "label": "EXPLICA EL SENTIDO (NIVEL 4)",
+            "detail": "«…para evitar golpes y llegar a tiempo con calma.» (Invita a cumplirla por bien común)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c53-3-1",
+          "conceptTag": "reformulacion-positivo-asertivo",
+          "conceptLabel": "Reescribir normas negativas o con reproche en lenguaje asertivo y positivo",
+          "type": "editing-lab",
+          "typeLabel": "Borradores de paz",
+          "criterionId": "10.1-ase",
+          "oaId": "OA3",
+          "saberBasico": "B · Reformulación en positivo y lenguaje asertivo al servicio del bien común (A5)",
+          "prompt": "En el borrador de la Sesión 5 sobre los pasillos aparece esta norma: «¡No corráis ni gritéis como locos porque siempre molestáis a las demás clases!». ¿Qué reformulación alcanza el NIVEL 4 de la rúbrica (lenguaje asertivo, en positivo y explicando su sentido)?",
+          "contextCard": {
+            "badge": "Sesión 5 · Error frecuente de la unidad",
+            "title": "Alerta: escribir normas solo en negativo o con reproche",
+            "body": "Borrador inicial: «¡No corráis ni gritéis como locos porque siempre molestáis a las demás clases!»",
+            "highlight": "Nota docente S5: reformula «no corras» como «camina despacio» y añade el porqué para el bien común."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Camina despacio por la derecha y habla en voz suave para evitar choques y respetar el trabajo de las aulas vecinas.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Prohibido correr y prohibido gritar bajo sanción inmediata.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue siendo puramente negativo e impositivo, sin explicar qué hacer ni su sentido."
+            },
+            {
+              "id": "c",
+              "text": "«No corras por el pasillo porque molesta mucho.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Sigue formulada en negativo («No corras») y mantiene un tono de queja."
+            }
+          ],
+          "positiveFeedback": "¡Pura palabra que transforma! Indica la acción concreta en positivo («Camina despacio… habla en voz suave»), respeta a todos sin etiquetar («como locos») y explica el sentido común.",
+          "missionConnection": "Si alguien del grupo corrige espontáneamente una norma en negativo, es la señal verde de que el saber se ha instalado.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-3-1-1",
+              "stepTitle": "Paso 1 · Detectar el reproche y el negativo",
+              "question": "¿Por qué «como locos» y «siempre molestáis» dañan la eficacia de una norma de convivencia?",
+              "clue": "Piensa en cómo reaccionas tú cuando un cartel te insulta o te reprocha.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Porque faltan al respeto, ponen a la defensiva y no indican la acción positiva que ayuda.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El respeto abre puertas; el reproche las cierra."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Porque son demasiado educadas.",
+                  "isRightDirection": false,
+                  "feedback": "Al contrario: llamar «locos» a los compañeros es un reproche agresivo."
+                }
+              ]
+            },
+            {
+              "id": "s53-3-1-2",
+              "stepTitle": "Paso 2 · Buscar positivo + sentido",
+              "question": "¿Qué opción dice qué SÍ hacer («camina despacio», «habla en voz suave») y explica el beneficio para todos?",
+              "clue": "Revisa la primera propuesta.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Marca ahora esa opción."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La opción de «Prohibido correr bajo sanción».",
+                  "isRightDirection": false,
+                  "feedback": "«Prohibido» vuelve a formular la norma en negativo e impositivo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-3-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · De negativo a positivo",
+            "prompt": "Transforma «No dejes las tijeras y pinturas tiradas por la mesa» en una norma asertiva y en positivo:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Guarda las tijeras y pinturas en su bandeja al terminar para que el siguiente equipo las encuentre listas.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«No seas desordenado y no tires nada.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue en negativo y añade una etiqueta negativa («desordenado»)."
+              },
+              {
+                "id": "rc",
+                "text": "«Está terminantemente prohibido dejar cosas en la mesa.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es impositiva y no dice dónde guardar el material."
+              }
+            ],
+            "positiveFeedback": "¡Reescritura positiva y orientada al bien común!",
+            "socraticMiniHint": "Empieza con el verbo de acción deseada («Guarda…») y añade «para que…»."
+          }
+        },
+        {
+          "id": "c53-3-2",
+          "conceptTag": "lenguaje-inclusivo-no-discriminatorio",
+          "conceptLabel": "Detectar y corregir sesgos o exclusiones en las normas de patio",
+          "type": "case-analysis",
+          "typeLabel": "Normas que incluyen a todos",
+          "criterionId": "10.1-ase",
+          "oaId": "OA3",
+          "saberBasico": "B · Lenguaje inclusivo y rechazo de abusos de poder en la palabra normativa (CE10 · A5)",
+          "prompt": "Un equipo redacta una regla para el patio: «Los chicos mayores deciden las reglas del partido y los demás esperan fuera si no saben jugar bien». Desde la CE10 (convivencia democrática y lenguaje no discriminatorio), ¿cómo debemos reescribirla?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Acordar las reglas entre todas las personas participantes antes de empezar y rotar los equipos para que cualquier alumno o alumna pueda jugar y aprender.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Los chicos mayores deciden las reglas, pero con educación.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Mantiene un privilegio excluyente por edad y género; eso no es convivencia democrática."
+            },
+            {
+              "id": "c",
+              "text": "«Quien no sepa jugar muy bien debe quedarse sentado en un banco mirando.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Excluye a parte del alumnado del patio común."
+            }
+          ],
+          "positiveFeedback": "¡Ciudadanía democrática de 10! Has eliminado el abuso de poder y la discriminación, proponiendo participación compartida e inclusión real.",
+          "missionConnection": "Un «Manual para un Mundo Mejor» solo funciona si cuida y acoge a toda la comunidad del colegio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-3-2-1",
+              "stepTitle": "Paso 1 · Detectar la exclusión",
+              "question": "¿A quién deja fuera la frase «los chicos mayores deciden y los demás esperan fuera»?",
+              "clue": "Fíjate en género, edad y nivel de experiencia.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Excluye a chicas, a alumnado más pequeño y a quienes están aprendiendo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Detectaste el abuso de poder a través de la norma."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No excluye a nadie.",
+                  "isRightDirection": false,
+                  "feedback": "Dejar esperando fuera a «los demás» es una exclusión directa."
+                }
+              ]
+            },
+            {
+              "id": "s53-3-2-2",
+              "stepTitle": "Paso 2 · Proponer un acuerdo democrático",
+              "question": "¿Qué versión garantiza participación justa e inclusiva?",
+              "clue": "Busca palabras como «todas las personas participantes» y «rotar».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Acordar las reglas entre todas las personas participantes y rotar equipos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Selecciona ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Que decidan solo los mayores pero con educación.",
+                  "isRightDirection": false,
+                  "feedback": "Una norma injusta sigue siendo injusta aunque se diga con buenas palabras."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-3-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Voz inclusiva",
+            "prompt": "¿Cuál de estas fórmulas usa un lenguaje inclusivo y corresponsable en un manual escolar?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Cada persona del equipo revisa su zona antes de salir al recreo.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Que las chicas limpien la mesa mientras los chicos bajan el balón.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Reparte tareas con un estereotipo sexista."
+              },
+              {
+                "id": "rc",
+                "text": "«Que recoja el último que llegue como castigo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Convierte el cuidado común en un castigo en vez de corresponsabilidad."
+              }
+            ],
+            "positiveFeedback": "¡Lenguaje inclusivo y corresponsable impecable!",
+            "socraticMiniHint": "Elige la fórmula donde todas y todos comparten la responsabilidad por igual."
+          }
+        },
+        {
+          "id": "c53-3-3",
+          "conceptTag": "equilibrio-firmeza-respeto",
+          "conceptLabel": "Distinguir lenguaje asertivo frente a pasivo o agresivo",
+          "type": "classification",
+          "typeLabel": "Termómetro de asertividad",
+          "criterionId": "10.1-ase",
+          "oaId": "OA3",
+          "saberBasico": "F · Educación emocional y comunicación asertiva en normas de convivencia (A5)",
+          "prompt": "En la Pausa Emocional de la SA3 trabajamos la asertividad: ser claros y firmes sin herir. Ante el problema del turno en la fuente de agua del patio, clasifica cuál de las tres redacciones es verdaderamente ASERTIVA (ni agresiva ni pasiva).",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Hacer fila respetando el turno y beber durante 10 segundos para que todas las personas puedan refrescarse antes de que suene el timbre.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«¡Quien se cuele en la fuente es un egoísta y se queda sin beber!»",
+              "isCorrect": false,
+              "wrongHintBrief": "Estilo agresivo: insulta («egoísta») y amenaza en lugar de guiar la convivencia."
+            },
+            {
+              "id": "c",
+              "text": "«Bueno, si queréis haced fila, y si alguien se cuela pues da un poco igual.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Estilo pasivo: no protege el derecho de quienes esperan su turno."
+            }
+          ],
+          "positiveFeedback": "¡Asertividad perfecta! Firmeza en el acuerdo («respetar el turno y 10 segundos»), respeto absoluto y beneficio compartido.",
+          "missionConnection": "Con este borrador claro y asertivo ya estás listo para pasar por la Mesa de revisión técnica.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-3-3-1",
+              "stepTitle": "Paso 1 · Descartar agresivo y pasivo",
+              "question": "¿Cuál de las opciones cae en el estilo pasivo (no pone ninguna norma real que cuide el turno)?",
+              "clue": "Busca la que dice «da un poco igual».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "La tercera («si alguien se cuela pues da un poco igual»).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y la segunda es agresiva porque insulta."
+                },
+                {
+                  "id": "s1b",
+                  "text": "La primera.",
+                  "isRightDirection": false,
+                  "feedback": "La primera sí marca un acuerdo concreto y justo."
+                }
+              ]
+            },
+            {
+              "id": "s53-3-3-2",
+              "stepTitle": "Paso 2 · Confirmar la asertiva",
+              "question": "¿Qué hace asertiva a la primera opción?",
+              "clue": "Une claridad + respeto + sentido común.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Explica la conducta concreta con respeto y para el beneficio de todo el grupo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Que amenaza con castigos.",
+                  "isRightDirection": false,
+                  "feedback": "La primera no amenaza: invita a cuidarnos entre todos."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-3-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · ¿Por qué explicar el sentido?",
+            "prompt": "Al final de la Sesión 5 tenéis 5 minutos para marcar dos puntos a revisar del borrador. ¿Qué mejora eleva una norma de nivel 3 («Escucha a quien habla») a nivel 4?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Explicar su sentido para el bien común: «Escucha a quien tiene el turno de palabra para que todas las ideas sean valoradas sin interrupciones».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Subrayar «Escucha» con tres colores fluorescentes.",
+                "isCorrect": false,
+                "wrongHintBrief": "El color no explica el sentido cívico de la norma."
+              },
+              {
+                "id": "rc",
+                "text": "Cambiarla por «No hables cuando hablan otros».",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso retrocede a la formulación en negativo."
+              }
+            ],
+            "positiveFeedback": "¡Has dado el salto de nivel 3 a nivel 4 en lenguaje asertivo!",
+            "socraticMiniHint": "La rúbrica de nivel 4 dice: «invita a cumplir la norma y explica su sentido»."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 3 · Palabras que cuidan",
+        "prompt": "Elige una norma que suelas escuchar con un «¡No…!» en el cole y escríbela ahora en positivo explicando por qué nos ayuda a todos."
+      }
+    },
+    {
+      "id": "e4-revision-tecnica",
+      "order": 4,
+      "title": "Mesa de revisión técnica",
+      "subtitle": "Coevalúa con la lista de cotejo del editor devolviendo dos mejoras concretas de claridad y tono",
+      "phase": "Revisión entre iguales (5E: Elaborar)",
+      "sessionsRef": "Sesión 6 · Actividad A6 (Lista de cotejo del editor)",
+      "icon": "ClipboardCheck",
+      "accentColor": "amber",
+      "criterionIds": [
+        "9.2-rev"
+      ],
+      "oaIds": [
+        "OA5"
+      ],
+      "saberBasicoSummary": "Coevaluación estructurada con la Lista de cotejo del editor: foco en claridad de las instrucciones, coherencia verbal y tono asertivo (más allá de la ortografía).",
+      "introStory": "En la Sesión 6 nos sentamos en la «Mesa de revisión técnica» con la Lista de cotejo del editor. Intercambiamos borradores entre equipos para devolver DOS mejoras concretas y útiles sobre claridad instructiva y tono asertivo —no solo tildes ni comentarios vacíos—.",
+      "helperPoster": {
+        "title": "Cartel · Lista de Cotejo del Editor (Sesión 6)",
+        "subtitle": "No revises solo ortografía: devuelve 2 mejoras concretas",
+        "items": [
+          {
+            "label": "1. ESTRUCTURA Y CLARIDAD",
+            "detail": "¿Tiene título, ámbito/materiales y pasos ordenados sin lagunas ni ambigüedades?"
+          },
+          {
+            "label": "2. CONECTORES Y VERBO",
+            "detail": "¿Usa conectores de secuencia y mantiene SIEMPRE la misma forma verbal (infinitivo o imperativo)?"
+          },
+          {
+            "label": "3. TONO ASERTIVO",
+            "detail": "¿Están las normas en positivo y con respeto? Propón exactamente 2 cambios concretos para mejorar."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c53-4-1",
+          "conceptTag": "coevaluacion-concreta-no-vaga",
+          "conceptLabel": "Dar dos mejoras concretas de claridad y tono en lugar de comentarios vagos o solo ortográficos",
+          "type": "case-analysis",
+          "typeLabel": "Lista de cotejo del editor",
+          "criterionId": "9.2-rev",
+          "oaId": "OA5",
+          "saberBasico": "D · Coevaluación útil centrada en claridad instructiva y tono asertivo (A6)",
+          "prompt": "En la Sesión 6 revisas el borrador del equipo vecino sobre el uso de los balones: «1. Cojer el balon. 2. No pelearse por el campo. 3. Al acabar devolveras todo.» ¿Cuál de estas devoluciones aplica bien la Lista de cotejo del editor?",
+          "contextCard": {
+            "badge": "Sesión 6 · Mesa de revisión técnica",
+            "title": "Riesgo de aula: revisar solo ortografía o dar respuestas vagas",
+            "body": "Borrador recibido: «1. Cojer el balon. 2. No pelearse por el campo. 3. Al acabar devolveras todo.»",
+            "highlight": "El editor devuelve dos mejoras concretas de claridad/estructura/verbo y tono asertivo (además de pulir ortografía)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Mejora 1 (verbo y claridad): unificar todos los pasos en infinitivo y añadir conectores («En primer lugar, coger… Por último, devolver el balón en la cesta azul»). Mejora 2 (tono): cambiar el paso 2 a positivo («Acordar turnos de 10 minutos para compartir la pista»). Además, corregir «coger» y «balón».»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Está bastante bien, solo falta poner tilde en balón y escribir coger con g. ¡Buen trabajo!»",
+              "isCorrect": false,
+              "wrongHintBrief": "Has caído en el riesgo de la S6: revisar solo la ortografía ignorando el verbo mezclado, la norma negativa y la falta de detalle."
+            },
+            {
+              "id": "c",
+              "text": "«Está muy mal escrito, tenéis que repetirlo todo desde cero.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Un comentario destructivo y vago no ayuda al equipo autor a saber qué cambiar."
+            }
+          ],
+          "positiveFeedback": "¡Edición profesional! Has ido más allá de las faltas de ortografía: propusiste dos mejoras concretas, accionables y respetuosas sobre verbos/claridad y tono asertivo.",
+          "missionConnection": "Esta revisión es el hito mínimo de la Sesión 6 que protege la calidad del manual antes de maquetarlo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-4-1-1",
+              "stepTitle": "Paso 1 · ¿Basta corregir «cojer» y «balon»?",
+              "question": "Si solo corriges «coger» y «balón», ¿se arreglan la norma negativa («No pelearse») y el verbo en futuro («devolverás»)?",
+              "clue": "Recuerda el foco de la Sesión 6: claridad de las instrucciones y tono asertivo.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, seguirían fallando la claridad, la uniformidad verbal y el tono positivo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! La ortografía importa, pero el foco del editor es que el manual funcione y cuide el tono."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, con corregir dos faltas ya queda perfecto.",
+                  "isRightDirection": false,
+                  "feedback": "Un texto sin faltas de ortografía puede seguir siendo confuso o agresivo."
+                }
+              ]
+            },
+            {
+              "id": "s53-4-1-2",
+              "stepTitle": "Paso 2 · Elegir la devolución constructiva",
+              "question": "¿Cuál de las opciones propone dos mejoras concretas con ejemplos reales y con tono respetuoso?",
+              "clue": "Mira la primera devolución.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Selecciónala ahora."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La tercera («repetidlo todo desde cero»).",
+                  "isRightDirection": false,
+                  "feedback": "Eso desanima y no señala qué mejorar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-4-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Mejora concreta",
+            "prompt": "¿Cuál de estos comentarios de coevaluación es realmente útil para otro equipo?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«En el paso 3 falta decir dónde se entrega la llave del armario; sugerimos añadir “al docente de guardia”.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Muy chulo, un 10.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es amable, pero vago: no aporta ninguna mejora concreta."
+              },
+              {
+                "id": "rc",
+                "text": "«No me gusta nada vuestro tema.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una crítica personal que no ayuda a mejorar las instrucciones."
+              }
+            ],
+            "positiveFeedback": "¡Feedback concreto, verificable y respetuoso!",
+            "socraticMiniHint": "Una mejora útil indica en qué paso está el problema y propone cómo resolverlo."
+          }
+        },
+        {
+          "id": "c53-4-2",
+          "conceptTag": "detectar-paso-ambiguo",
+          "conceptLabel": "Detectar ambigüedades o pasos omitidos durante la revisión técnica",
+          "type": "editing-lab",
+          "typeLabel": "Caza de huecos",
+          "criterionId": "9.2-rev",
+          "oaId": "OA5",
+          "saberBasico": "D · Revisión de la suficiencia y precisión instructiva del borrador (A6)",
+          "prompt": "Al pasar la Lista de cotejo del editor por un «Manual de cuidado de libros de la biblioteca de aula» lees: «1. Primero, elige un libro. 2. A continuación, disfrútalo en tu mesa. 3. Por último, devuélvelo.» ¿Qué fallo de claridad técnica debes señalar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "El paso 1 y el paso 3 son incompletos: falta indicar cómo registrar el préstamo al cogerlo y en qué estantería o caja de devoluciones colocarlo al terminar.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Que usa demasiados conectores de secuencia y habría que borrar «Primero» y «Por último».",
+              "isCorrect": false,
+              "wrongHintBrief": "Los conectores están bien empleados; el fallo está en la información que falta para ejecutar los pasos."
+            },
+            {
+              "id": "c",
+              "text": "Que los verbos están mal porque mezcla formas.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Elige», «disfrútalo» y «devuélvelo» están los tres en imperativo uniforme."
+            }
+          ],
+          "positiveFeedback": "¡Gran detector de huecos! Aunque los conectores y verbos eran correctos, faltaban datos clave (registro del préstamo y lugar exacto de devolución) para que el manual funcione de verdad.",
+          "missionConnection": "Detectar huecos en la Sesión 6 ahorra fallos en el Círculo de probadores de la Sesión 8.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-4-2-1",
+              "stepTitle": "Paso 1 · Comprobar verbos y conectores",
+              "question": "Mira los verbos «elige», «disfrútalo», «devuélvelo» y los conectores «Primero», «A continuación», «Por último». ¿Fallan los verbos o los conectores?",
+              "clue": "Los tres verbos están en imperativo (tú).",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, verbos y conectores son correctos; el fallo está en la falta de precisión de los pasos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahora veamos qué información falta."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, están mezclados.",
+                  "isRightDirection": false,
+                  "feedback": "Compruébalo: elige (tú), disfruta (tú), devuelve (tú). Son todos imperativos."
+                }
+              ]
+            },
+            {
+              "id": "s53-4-2-2",
+              "stepTitle": "Paso 2 · Imaginar la acción real",
+              "question": "Si alguien quiere devolver el libro siguiendo «3. Por último, devuélvelo», ¿sabe si debe apuntarlo en la hoja de préstamos o en qué balda dejarlo?",
+              "clue": "Un manual eficaz no deja dudas prácticas.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "No, faltan el registro del préstamo y el lugar exacto de devolución.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Sí, con «devuélvelo» basta.",
+                  "isRightDirection": false,
+                  "feedback": "Si lo deja en cualquier mesa o en la balda equivocada, el libro se pierde."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-4-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Precisar una instrucción",
+            "prompt": "¿Qué versión del paso 3 elimina toda ambigüedad?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«3. Por último, tacha tu nombre en la hoja de préstamos y coloca el libro con el lomo visible en la balda de su color.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«3. Por último, déjalo bien puesto por ahí.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Por ahí» y «bien puesto» siguen siendo totalmente ambiguos."
+              },
+              {
+                "id": "rc",
+                "text": "«3. Por último, no pierdas el libro.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Está en negativo y no indica el procedimiento de devolución."
+              }
+            ],
+            "positiveFeedback": "¡Instrucción precisa al milímetro!",
+            "socraticMiniHint": "Indica el qué, el cómo y el dónde exacto."
+          }
+        },
+        {
+          "id": "c53-4-3",
+          "conceptTag": "incorporar-mejoras-editor",
+          "conceptLabel": "Aceptar e integrar las mejoras recibidas con actitud constructiva",
+          "type": "decision",
+          "typeLabel": "Incorporar las mejoras",
+          "criterionId": "9.2-rev",
+          "oaId": "OA5",
+          "saberBasico": "D · Integración efectiva de la retroalimentación entre iguales en los últimos 5 min de S6 (A6)",
+          "prompt": "En los últimos 5 minutos de la Sesión 6 recibís la hoja del equipo revisor con dos sugerencias claras: cambiar un paso negativo a positivo y añadir un conector entre el paso 2 y el 3. ¿Cómo actúa un equipo de nivel 4?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Lee las dos sugerencias sin enfadarse, comprueba que mejoran la claridad y el tono del manual y las incorpora de inmediato en el borrador revisado.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Guarda la hoja en la carpeta sin cambiar el borrador porque «a nosotros ya nos parecía perfecto».",
+              "isCorrect": false,
+              "wrongHintBrief": "Ignorar las revisiones impide mejorar el producto y suele provocar fallos ante los lectores reales."
+            },
+            {
+              "id": "c",
+              "text": "Se enfada con el equipo revisor y les busca fallos inventados en su manual.",
+              "isCorrect": false,
+              "wrongHintBrief": "La coevaluación es colaboración para ayudar a que todos los manuales del cole funcionen mejor."
+            }
+          ],
+          "positiveFeedback": "¡Mentalidad de edición de 10! Recibir sugerencias con calma e integrarlas convierte un primer borrador en un manual de calidad.",
+          "missionConnection": "Con el borrador revisado listo, pasáis a la Maquetación ética de la Sesión 7.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-4-3-1",
+              "stepTitle": "Paso 1 · ¿Para qué revisa otro equipo?",
+              "question": "¿El equipo revisor te señala mejoras para fastidiarte o para detectar lo que tú ya no ves de tanto leer tu texto?",
+              "clue": "Un lector externo ve fallos que al autor se le escapan.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Para ayudarnos a ver fallos que como autores pasamos por alto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Dos ojos externos valen oro."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Para bajarnos la nota.",
+                  "isRightDirection": false,
+                  "feedback": "En la S6 la revisión es formativa: sirve precisamente para subir la calidad antes de la entrega."
+                }
+              ]
+            },
+            {
+              "id": "s53-4-3-2",
+              "stepTitle": "Paso 2 · Pasar a la acción",
+              "question": "Si las dos sugerencias mejoran la claridad y el tono, ¿qué debes hacer en el cierre de la Sesión 6?",
+              "clue": "Mira el minutado de S6: «5' · Incorporación de las mejoras».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Incorporarlas en el borrador revisado.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Guardar la hoja sin tocar el texto.",
+                  "isRightDirection": false,
+                  "feedback": "Una revisión que no se aplica no mejora el manual."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-4-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Checklist del editor",
+            "prompt": "¿Cuál de estos ítems SÍ pertenece a la Lista de cotejo del editor de la SA3?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Todas las normas están formuladas en positivo y con una única forma verbal instructiva.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«El texto contiene al menos tres rimas consonantes y un protagonista mágico.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso sería de un poema o cuento, no de un manual de convivencia."
+              },
+              {
+                "id": "rc",
+                "text": "«El cartel tiene el mayor número posible de pegatinas brillantes.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Decorar en exceso distrae en lugar de aclarar."
+              }
+            ],
+            "positiveFeedback": "¡Ítem del editor clavado!",
+            "socraticMiniHint": "Busca los dos pilares lingüísticos de esta SA: positivo + verbo uniforme."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 4 · Mirada de editor",
+        "prompt": "¿Qué fue más fácil al revisar un manual ajeno: encontrar faltas de ortografía o detectar pasos poco claros? ¿Por qué?"
+      }
+    },
+    {
+      "id": "e5-maquetacion-etica",
+      "order": 5,
+      "title": "Maquetación ética y accesible",
+      "subtitle": "Combina texto, jerarquía visual e iconos funcionales que aclaren cada paso de un vistazo",
+      "phase": "Producción multimodal (5E: Elaborar)",
+      "sessionsRef": "Sesión 7 · Actividad A7 (Banco de iconos / Chromebooks)",
+      "icon": "Image",
+      "accentColor": "sky",
+      "criterionIds": [
+        "5.1-mul"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "Diseño multimodal accesible donde texto e imagen se refuerzan, evitando el adorno vacío y eligiendo soporte digital solo cuando aporta valor.",
+      "introStory": "En la Sesión 7 («Maquetación ética») damos forma definitiva al manual en cartulina, cartel o Chromebook. Recuerda la norma de oro del diseño accesible: cada icono debe ACLARAR un paso, nunca ser un adorno que distrae.",
+      "helperPoster": {
+        "title": "Cartel · Maquetación Ética y Accesible (Sesión 7)",
+        "subtitle": "Aclarar antes que decorar · Texto + icono en equipo",
+        "items": [
+          {
+            "label": "ICONO = CLARIDAD",
+            "detail": "Cada pictograma representa la acción exacta del paso (flecha, oreja, reloj, cesta) para que lo entienda cualquiera, incluso quien aprende español."
+          },
+          {
+            "label": "JERARQUÍA VISUAL",
+            "detail": "Título grande, números bien visibles, contraste claro y espacio en blanco para leer sin agobio."
+          },
+          {
+            "label": "DIGITAL CON SENTIDO",
+            "detail": "Los Chromebooks se usan si aportan legibilidad o acceso a pictogramas claros, no por defecto."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c53-5-1",
+          "conceptTag": "icono-aclara-no-decora",
+          "conceptLabel": "Distinguir apoyos visuales que aclaran un paso frente a decoración vacía",
+          "type": "case-analysis",
+          "typeLabel": "Aclarar vs. Decorar",
+          "criterionId": "5.1-mul",
+          "oaId": "OA4",
+          "saberBasico": "B · Relación funcional entre texto e icono en un manual accesible (A7)",
+          "prompt": "En la Sesión 7 dos equipos maquetan su «Manual de pasillos en calma». El Equipo 1 llena los bordes de estrellas, rayos y llamas de colores con letra cursiva diminuta; el Equipo 2 usa letra clara, números grandes y coloca un pictograma de pasos tranquilos junto al paso 1 y un símbolo de volumen bajo junto al paso 2. ¿Cuál cumple el nivel 4 de Accesibilidad multimodal?",
+          "contextCard": {
+            "badge": "Sesión 7 · Maquetación ética",
+            "title": "Riesgo de aula: decorar en vez de aclarar",
+            "body": "En un manual expuesto en el pasillo del cole, el lector solo dispone de unos segundos para comprenderlo.",
+            "highlight": "Nota docente S7: cada icono debe ayudar a entender un paso, no adornar."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "El Equipo 2, porque cada icono refuerza el significado exacto de su paso y la tipografía facilita la lectura rápida y accesible para todo el centro.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "El Equipo 1, porque las llamas y rayos llaman más la atención aunque cueste leer las normas.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si cuesta leer las normas y los dibujos no explican los pasos, la maquetación falla su objetivo."
+            },
+            {
+              "id": "c",
+              "text": "Ninguno: lo más accesible es escribir un folio lleno de texto seguido sin iconos ni números.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un bloque denso de solo texto dificulta la lectura rápida y reduce la accesibilidad DUA."
+            }
+          ],
+          "positiveFeedback": "¡Diseño accesible de nivel 4! En el Equipo 2, texto e icono trabajan juntos para que incluso un alumno de 1.º o recién llegado comprenda las normas al instante.",
+          "missionConnection": "Esta claridad visual hará brillar vuestro manual tanto en el Círculo de probadores como en el pasillo del cole.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-5-1-1",
+              "stepTitle": "Paso 1 · Pregunta del icono útil",
+              "question": "Si miras una llama de fuego en un manual de pasillos, ¿te explica que debes caminar despacio o solo adorna?",
+              "clue": "Compara una llama con un pictograma de pasos tranquilos.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Solo adorna y distrae; el pictograma de pasos tranquilos sí aclara la acción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso es maquetación ética."
+                },
+                {
+                  "id": "s1b",
+                  "text": "La llama explica perfectamente cómo caminar.",
+                  "isRightDirection": false,
+                  "feedback": "Una llama no tiene relación con caminar despacio por el pasillo."
+                }
+              ]
+            },
+            {
+              "id": "s53-5-1-2",
+              "stepTitle": "Paso 2 · Valorar la legibilidad",
+              "question": "¿Cuál de los dos equipos combina buena legibilidad e iconos vinculados a cada paso?",
+              "clue": "Revisa el diseño del Equipo 2.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "El Equipo 2.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "El Equipo 1.",
+                  "isRightDirection": false,
+                  "feedback": "El Equipo 1 usó letra cursiva diminuta y adornos sin relación."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-5-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Emparejar paso e icono",
+            "prompt": "Para el paso «2. A continuación, guarda los rotuladores tapados en su caja transparente», ¿qué icono aporta mayor claridad?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Un pictograma de rotuladores con tapa entrando en una caja etiquetada.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Un emoticono gigante de una pizza.",
+                "isCorrect": false,
+                "wrongHintBrief": "No guarda ninguna relación con guardar el material."
+              },
+              {
+                "id": "rc",
+                "text": "Un fondo de rayas negras y amarillas detrás del texto que dificulta leer.",
+                "isCorrect": false,
+                "wrongHintBrief": "Un fondo recargado empeora el contraste y perjudica la accesibilidad."
+              }
+            ],
+            "positiveFeedback": "¡Icono funcional elegido con criterio!",
+            "socraticMiniHint": "Elige la imagen que permita entender el paso incluso sin leer el texto."
+          }
+        },
+        {
+          "id": "c53-5-2",
+          "conceptTag": "accesibilidad-dua-contraste",
+          "conceptLabel": "Aplicar principios DUA de legibilidad y accesibilidad para toda la comunidad",
+          "type": "decision",
+          "typeLabel": "Accesibilidad universal",
+          "criterionId": "5.1-mul",
+          "oaId": "OA4",
+          "saberBasico": "B · Accesibilidad visual y diseño universal (DUA) en soportes comunitarios (A7)",
+          "prompt": "Vuestro manual va a colgarse en un punto visible del centro donde pasan alumnos de 1.º a 6.º, familias y alumnado con dificultades lectoras o que está aprendiendo español. ¿Qué decisión de maquetación lo hace más accesible para TODOS?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Usar letra sin adornos de tamaño grande, buen contraste de color, frases cortas numeradas, un icono claro por paso y palabras clave destacadas.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Escribir en letra amarilla clara sobre cartulina blanca y pegar el cartel a dos metros y medio de altura.",
+              "isCorrect": false,
+              "wrongHintBrief": "Sin contraste y demasiado alto resulta ilegible para casi todo el alumnado."
+            },
+            {
+              "id": "c",
+              "text": "Juntar los seis pasos en un único párrafo apretado sin espacios para ahorrar papel.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un bloque apretado sin espacios genera fatiga lectora y rompe la estructura del manual."
+            }
+          ],
+          "positiveFeedback": "¡Diseño DUA sobresaliente! Contraste claro, tamaño legible, pasos separados e iconos hacen que el manual llegue a toda la comunidad educativa.",
+          "missionConnection": "Pensar en lectores diversos desde la maquetación es parte esencial del compromiso cívico de esta SA.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-5-2-1",
+              "stepTitle": "Paso 1 · Contraste y tamaño",
+              "question": "¿Se lee bien una letra amarilla clara sobre fondo blanco desde un pasillo?",
+              "clue": "Piensa en el contraste entre texto y fondo.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, falta contraste; necesitamos letra oscura sobre fondo claro (o viceversa) y tamaño visible.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El contraste es la base de la accesibilidad visual."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, se lee perfectamente desde lejos.",
+                  "isRightDirection": false,
+                  "feedback": "El amarillo sobre blanco apenas se distingue a dos metros."
+                }
+              ]
+            },
+            {
+              "id": "s53-5-2-2",
+              "stepTitle": "Paso 2 · Apoyos para lectores diversos",
+              "question": "¿Qué ayuda tanto a niños pequeños como a alumnado con DEA o que está aprendiendo español?",
+              "clue": "Combina texto limpio e iconos claros.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Frases cortas numeradas, palabras clave destacadas y un icono claro por cada paso.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Selecciona ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Un único párrafo apretado sin espacios.",
+                  "isRightDirection": false,
+                  "feedback": "Eso dificulta localizar cada paso."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-5-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Altura y visibilidad",
+            "prompt": "Al colgar un manual de convivencia en el pasillo del colegio, ¿a qué altura conviene colocarlo?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A la altura de la vista del alumnado de Primaria, en un lugar bien iluminado y sin obstáculos.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Pegado cerca del techo para que nadie lo toque.",
+                "isCorrect": false,
+                "wrongHintBrief": "Si está demasiado alto, el alumnado no podrá leerlo ni seguirlo."
+              },
+              {
+                "id": "rc",
+                "text": "Escondido detrás de la puerta del almacén.",
+                "isCorrect": false,
+                "wrongHintBrief": "Un manual escondido no cumple su función comunitaria."
+              }
+            ],
+            "positiveFeedback": "¡Visibilidad real para un uso real!",
+            "socraticMiniHint": "Piensa quién va a leer el manual cada día."
+          }
+        },
+        {
+          "id": "c53-5-3",
+          "conceptTag": "uso-responsable-digital",
+          "conceptLabel": "Elegir soporte digital o manipulativo según el valor comunicativo que aporta",
+          "type": "decision",
+          "typeLabel": "Digital con propósito",
+          "criterionId": "5.1-mul",
+          "oaId": "OA4",
+          "saberBasico": "B · Uso responsable de herramientas digitales cuando aportan valor comunicativo (CD2, CD3 · A7)",
+          "prompt": "En la Sesión 7 podéis elegir entre maquetar en cartulina con recortes/dibujos claros o en Chromebook con pictogramas libres y luego imprimirlo. ¿Cuál es el criterio correcto de uso de la tecnología en esta SA?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Elegir el soporte (cartulina, collage o Chromebook) que mejor permita crear un manual limpio, legible y accesible en el tiempo disponible; lo digital entra cuando aporta valor comunicativo, no por obligación.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Usar siempre el Chromebook aunque perdamos 35 minutos eligiendo fuentes y no terminemos los pasos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si la herramienta digital distrae o retrasa el contenido, resta valor en vez de sumarlo."
+            },
+            {
+              "id": "c",
+              "text": "Descargar fotos con marca de agua de internet sin permiso y pegarlas sin revisar si se entienden.",
+              "isCorrect": false,
+              "wrongHintBrief": "Debemos usar bancos de iconos libres y éticos, sin marcas de agua ni infracciones de derechos."
+            }
+          ],
+          "positiveFeedback": "¡Criterio digital excelente! Como indica la Guía de aula, lo irrenunciable es la claridad de la tarea, y la tecnología entra cuando mejora de verdad la comunicación.",
+          "missionConnection": "Con el manual maquetado ya estáis listos para el momento de la verdad: el Círculo de probadores.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-5-3-1",
+              "stepTitle": "Paso 1 · ¿El medio o el mensaje?",
+              "question": "Si se cae la Wi-Fi o no hay Chromebooks en la Sesión 7 (Plan B), ¿se cancela el manual o se maqueta en cartulina con iconos claros?",
+              "clue": "Lo irrenunciable es la tarea, no el soporte.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Se maqueta en cartulina con iconos claros, manteniendo toda la calidad de la tarea.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El soporte está al servicio del manual."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Se cancela el proyecto hasta la semana siguiente.",
+                  "isRightDirection": false,
+                  "feedback": "Un buen equipo sabe adaptarse sin perder su objetivo."
+                }
+              ]
+            },
+            {
+              "id": "s53-5-3-2",
+              "stepTitle": "Paso 2 · Decisión responsable",
+              "question": "¿Cuál de las opciones resume bien el uso con propósito del soporte digital y manipulativo?",
+              "clue": "Revisa la primera opción.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Selecciónala ahora."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Usar fotos con marca de agua.",
+                  "isRightDirection": false,
+                  "feedback": "Las imágenes con marca de agua violan derechos y empeoran la legibilidad."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-5-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Triple formato DUA",
+            "prompt": "¿Por qué ofrece esta SA tres opciones de formato para el producto (cartel de texto+iconos, manual ilustrado/collage o ficha digital)?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Para aplicar el principio DUA de Acción y Expresión: permitir que cada equipo comunique con calidad eligiendo el soporte que mejor domina.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Para que cada equipo haga una tarea más fácil y sin normas.",
+                "isCorrect": false,
+                "wrongHintBrief": "Todos los formatos comparten exactamente los mismos criterios exigentes de la rúbrica."
+              },
+              {
+                "id": "rc",
+                "text": "Por casualidad, sin relación con la inclusión.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ofrecer múltiples formas de expresión es uno de los tres pilares del DUA."
+              }
+            ],
+            "positiveFeedback": "¡Principio DUA comprendido a la perfección!",
+            "socraticMiniHint": "Recuerda los tres principios DUA: Representación, Acción y Expresión, Implicación."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 5 · Cada imagen cuenta",
+        "prompt": "Señala un icono de tu manual y explica en una frase qué paso aclara para alguien que lee tu cartel por primera vez."
+      }
+    },
+    {
+      "id": "e6-probadores-y-diana",
+      "order": 6,
+      "title": "Círculo de probadores, difusión y Diana",
+      "subtitle": "Comprueba en vivo si el manual funciona, publícalo en el centro y cierra el trimestre con compromiso",
+      "phase": "Validación, difusión y metacognición (5E: Evaluar)",
+      "sessionsRef": "Sesiones 8–10 · Actividades A8–A10 (Hoja del probador + Diana)",
+      "icon": "Megaphone",
+      "accentColor": "rose",
+      "criterionIds": [
+        "10.2-usa"
+      ],
+      "oaIds": [
+        "OA6"
+      ],
+      "saberBasicoSummary": "Prueba real de usabilidad con lectores ejecutando pasos al azar, difusión comunitaria en el centro y autoevaluación ética (Diana + ticket de salida).",
+      "introStory": "Llegamos al gran cierre del primer trimestre (Sesiones 8, 9 y 10). En el «Círculo de probadores» lectores reales ejecutan vuestros pasos al azar para cazar cualquier fallo; luego exponemos los manuales en un punto visible del cole y cerramos con la «Diana del ciudadano» conectando las tres SA de «la palabra que transforma».",
+      "helperPoster": {
+        "title": "Cartel · Prueba de Usabilidad y Cierre Ciudadano (S8–S10)",
+        "subtitle": "Un manual solo está terminado cuando un lector real consigue usarlo sin ayuda",
+        "items": [
+          {
+            "label": "S8 · PRUEBA DE USABILIDAD",
+            "detail": "No vale decir «sí, se entiende»: el probador ejecuta de verdad un paso al azar y anota fallos en la Hoja del probador."
+          },
+          {
+            "label": "S9 · DIFUSIÓN REAL",
+            "detail": "Tras aplicar los ajustes, el manual sale del aula y se cuelga en el espacio del centro que regula (pasillo, patio, entrada)."
+          },
+          {
+            "label": "S10 · DIANA Y CIERRE",
+            "detail": "Autoevaluación en la Diana, ticket de salida con un compromiso concreto y conexión de SA1 (describir), SA2 (divulgar) y SA3 (convivir)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c53-6-1",
+          "conceptTag": "prueba-usabilidad-real",
+          "conceptLabel": "Realizar una prueba de usabilidad auténtica ejecutando pasos al azar",
+          "type": "case-analysis",
+          "typeLabel": "Círculo de probadores",
+          "criterionId": "10.2-usa",
+          "oaId": "OA6",
+          "saberBasico": "B · Validación empírica mediante prueba de usabilidad y Hoja del probador (A8)",
+          "prompt": "En el Círculo de probadores (Sesión 8), un compañero lee tu manual en 5 segundos y dice «sí, muy bien, se entiende todo» sin moverse de la silla. Según la Guía de aula, ¿qué debes pedirle para que la prueba de usabilidad sea real?",
+          "contextCard": {
+            "badge": "Sesión 8 · Círculo de probadores",
+            "title": "Riesgo de aula: probadores que «hacen como que entienden»",
+            "body": "Decir «se entiende» por educación no demuestra que el manual funcione en la vida real.",
+            "highlight": "Nota docente S8: pídeles ejecutar de verdad un paso al azar y registra en la hoja del probador cualquier duda."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Pedirle que ejecute de verdad un paso elegido al azar siguiendo únicamente lo que pone el manual (sin que tú le expliques nada de voz) y anotar en la Hoja del probador dónde dudó.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Dar la prueba por superada inmediatamente porque ya ha dicho que le parece bien.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si no ejecuta el paso, los fallos reales permanecerán ocultos hasta que el manual se cuelgue en el centro."
+            },
+            {
+              "id": "c",
+              "text": "Explicarle tú de palabra todo lo que tiene que hacer mientras él mira el cartel.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cuando el manual esté colgado en el pasillo tú no estarás al lado para explicarlo: debe funcionar solo."
+            }
+          ],
+          "positiveFeedback": "¡Validación científica de nivel 4! Al hacer ejecutar un paso al azar sin pistas orales descubres en segundos qué falta o qué confunde y puedes arreglarlo antes de exponer.",
+          "missionConnection": "Esa es la diferencia entre un nivel 2 (revisar sin probar) y un nivel 4 (ajustar según los probadores hasta que funciona).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-6-1-1",
+              "stepTitle": "Paso 1 · ¿Por qué no debes explicarlo tú de voz?",
+              "question": "Cuando el manual esté colgado en el pasillo o el patio el lunes por la mañana, ¿estarás tú al lado para aclarar dudas?",
+              "clue": "El manual debe sostenerse por sí mismo.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, el manual tendrá que funcionar solo con lectores reales.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Por eso el probador debe guiarse solo por el manual."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, me quedaré toda la semana junto al cartel.",
+                  "isRightDirection": false,
+                  "feedback": "Eso es imposible: un buen manual se entiende por sí solo."
+                }
+              ]
+            },
+            {
+              "id": "s53-6-1-2",
+              "stepTitle": "Paso 2 · Cómo probarlo de verdad",
+              "question": "¿Cómo comprobamos si el lector realmente entiende las instrucciones?",
+              "clue": "De las palabras a la acción real.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Pidiéndole ejecutar un paso al azar y anotando en la Hoja del probador qué funcionó y qué falló.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Selecciona ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Aceptando su «sí, está genial» sin probar nada.",
+                  "isRightDirection": false,
+                  "feedback": "Eso es justo el riesgo de la Sesión 8 que debemos evitar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-6-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Ajustar tras la prueba",
+            "prompt": "En la Hoja del probador dos lectores anotan que no sabían dónde estaba la «bandeja verde» citada en el paso 3. ¿Qué hacéis al inicio de la Sesión 9?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Ajustamos el paso 3 concretando «bandeja verde de la estantería junto a la ventana» y añadimos un icono de ubicación.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Borramos la Hoja del probador para que parezca que no hubo fallos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Los fallos detectados a tiempo son una oportunidad de oro para perfeccionar el manual."
+              },
+              {
+                "id": "rc",
+                "text": "Lo dejamos igual y decimos que los probadores no prestaron atención.",
+                "isCorrect": false,
+                "wrongHintBrief": "Si dos lectores fallan en el mismo punto, el fallo está en la instrucción, no en los lectores."
+              }
+            ],
+            "positiveFeedback": "¡Iteración real basada en evidencias!",
+            "socraticMiniHint": "Corregir lo que falló en la prueba convierte el manual en una herramienta eficaz."
+          }
+        },
+        {
+          "id": "c53-6-2",
+          "conceptTag": "difusion-comunitaria-impacto",
+          "conceptLabel": "Comprender por qué el manual debe salir del aula y actuar en la comunidad",
+          "type": "decision",
+          "typeLabel": "Difusión ciudadana",
+          "criterionId": "10.2-usa",
+          "oaId": "OA6",
+          "saberBasico": "B · Difusión pública y sentido comunitario real de la escritura normativa (A9)",
+          "prompt": "Llega la Sesión 9 («Difusión ciudadana»). Tras los ajustes finales, un compañero propone guardar todos los manuales dentro de una carpeta del aula «para que no se estropeen». ¿Cuál es la respuesta coherente con el propósito de la SA3?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Exponerlos en el espacio visible del centro donde ocurre cada problema (pasillos, patio, zona de material) y presentar brevemente cada manual para que mejore la convivencia real.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Guardarlos en la carpeta cerrada para que solo los vea el profesor al poner la nota.",
+              "isCorrect": false,
+              "wrongHintBrief": "Nota docente S9: dejarlo en el aula mata el sentido comunitario del reto."
+            },
+            {
+              "id": "c",
+              "text": "Colgar el manual del patio dentro del armario de escobas y el de pasillos en el almacén.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cada manual debe estar donde las personas necesitan consultarlo."
+            }
+          ],
+          "positiveFeedback": "¡Impacto comunitario de verdad! Escribir deja de ser un ejercicio solo para el cuaderno y se convierte en una herramienta real para mejorar el colegio.",
+          "missionConnection": "En la Sesión 9 vuestras palabras salen del aula y transforman el día a día del centro.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-6-2-1",
+              "stepTitle": "Paso 1 · ¿Para quién se escribió el manual?",
+              "question": "¿Cuál era la pregunta guía de toda la SA3?",
+              "clue": "Recuerda el reto inicial de la Sesión 1.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Crear un manual que haga de nuestro cole un lugar mejor resolviendo un problema real de convivencia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y para mejorar el cole, el cole tiene que poder verlo y usarlo."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Llenar una carpeta guardada en un cajón.",
+                  "isRightDirection": false,
+                  "feedback": "Un manual guardado en un cajón no cambia nada fuera del aula."
+                }
+              ]
+            },
+            {
+              "id": "s53-6-2-2",
+              "stepTitle": "Paso 2 · Elegir el lugar exacto",
+              "question": "¿Dónde debe exponerse cada manual en la Sesión 9?",
+              "clue": "Donde sucede la convivencia que regula.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "En el espacio visible del centro correspondiente (pasillo, patio, zona de material), junto a una presentación breve.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "En un armario cerrado.",
+                  "isRightDirection": false,
+                  "feedback": "Ahí nadie podría leerlo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-6-2",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Presentación breve en S9",
+            "prompt": "Al presentar vuestro manual al grupo en la Sesión 9 (5 minutos), ¿qué tres ideas conviene destacar?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Qué problema real resuelve, qué mejora incorporasteis tras el Círculo de probadores y en qué punto del centro se colocará.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Solo cuánto tardasteis en recortar las letras.",
+                "isCorrect": false,
+                "wrongHintBrief": "Lo importante es su valor comunicativo y ciudadano."
+              },
+              {
+                "id": "rc",
+                "text": "Leer todos los fallos de los demás equipos.",
+                "isCorrect": false,
+                "wrongHintBrief": "La presentación sirve para compartir vuestra aportación a la comunidad."
+              }
+            ],
+            "positiveFeedback": "¡Presentación ciudadana clara y con sentido!",
+            "socraticMiniHint": "Destaca problema real + mejora tras prueba + lugar de impacto."
+          }
+        },
+        {
+          "id": "c53-6-3",
+          "conceptTag": "cierre-trimestre-diana-compromiso",
+          "conceptLabel": "Conectar las tres SA del primer trimestre y asumir un compromiso ético personal",
+          "type": "source-reading",
+          "typeLabel": "Diana del ciudadano",
+          "criterionId": "10.2-usa",
+          "oaId": "OA6",
+          "saberBasico": "B · Metacognición con Diana, ticket de salida ciudadano y conexión del hilo «la palabra que transforma» (A10)",
+          "prompt": "En la Sesión 10 («Diana del ciudadano») cerramos el primer trimestre conectando las tres formas de «la palabra que transforma» (SA1, SA2 y SA3) y escribiendo un ticket de salida con un compromiso concreto. ¿Qué síntesis refleja fielmente el recorrido completo del trimestre?",
+          "options": [
+            {
+              "id": "a",
+              "text": "En el 1.º trimestre usamos la palabra para describir con belleza (SA1: texto literario-retrato), divulgar con rigor (SA2: informativo-podcast) y convivir con normas justas (SA3: manual instructivo-normativo); mi compromiso es cumplir y cuidar el tono asertivo cada día.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Las tres SA del trimestre trataron exactamente del mismo tipo de texto y mi compromiso es «portarme mejor en general».",
+              "isCorrect": false,
+              "wrongHintBrief": "Cada SA trabajó una tipología distinta y «portarme mejor en general» es demasiado vago para un ticket de salida concreto."
+            },
+            {
+              "id": "c",
+              "text": "La SA3 no tiene nada que ver con la SA1 ni la SA2 y la Diana solo sirve para ponerse siempre el máximo en todo sin reflexionar.",
+              "isCorrect": false,
+              "wrongHintBrief": "Las tres comparten el hilo «la palabra que transforma» y la Diana exige autoevaluación honesta con evidencias."
+            }
+          ],
+          "positiveFeedback": "¡Cierre de trimestre magistral! Has unido las tres tipologías (literaria, informativa e instructiva) bajo el hilo de «la palabra que transforma» y lo aterrizas en un compromiso ciudadano real.",
+          "missionConnection": "¡Has superado las 6 estaciones! Ya tienes desbloqueado el Constructor del Manual para un Mundo Mejor.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s53-6-3-1",
+              "stepTitle": "Paso 1 · Las tres caras de la palabra que transforma",
+              "question": "¿Qué tres acciones unen SA1, SA2 y SA3 en el primer trimestre de 5.º?",
+              "clue": "Mira el hilo conductor de la SA3.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Describir (retrato), divulgar (podcast) y convivir (manual).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Tres tipologías distintas al servicio de transformar el mundo."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Solo copiar dictados.",
+                  "isRightDirection": false,
+                  "feedback": "Cada SA culminó en una producción comunicativa con público real."
+                }
+              ]
+            },
+            {
+              "id": "s53-6-3-2",
+              "stepTitle": "Paso 2 · Compromiso concreto",
+              "question": "¿Cuál de las opciones conecta bien las tres SA y propone un compromiso ético concreto?",
+              "clue": "Revisa la primera tarjeta.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bravo! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La que dice «portarme mejor en general».",
+                  "isRightDirection": false,
+                  "feedback": "Un buen ticket de salida formula una acción concreta y comprobable."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r53-6-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Ticket de salida ciudadano",
+            "prompt": "¿Cuál de estos tickets de salida expresa un compromiso concreto y ético en la Sesión 10?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Cuando vea un conflicto por los turnos en el patio, recordaré el paso 2 del manual con tono tranquilo y en positivo en vez de gritar.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Me comprometo a hacer cosas buenas a veces.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es demasiado genérico; no dice cuándo ni qué harás."
+              },
+              {
+                "id": "rc",
+                "text": "«No tengo nada que mejorar porque ya lo sé todo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "La metacognición implica reconocer qué podemos seguir cuidando."
+              }
+            ],
+            "positiveFeedback": "¡Compromiso ciudadano auténtico y concreto!",
+            "socraticMiniHint": "Un buen compromiso dice: en qué situación, qué acción haré y con qué tono."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 6 · Mi compromiso ciudadano",
+        "prompt": "Escribe en una frase tu ticket de salida de la SA3: ¿qué acción concreta harás esta semana para que la convivencia en el cole sea mejor?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Constructor del Manual para un Mundo Mejor",
+    "subtitle": "Elige formato y problema real de convivencia, y toma 5 decisiones de autoría para publicar un manual claro, asertivo, accesible y probado.",
+    "intro": "Ha llegado el momento de ensamblar tu «Manual para un Mundo Mejor». Selecciona el soporte más accesible (cartel, ilustrado/collage o digital) y el problema real del centro, y toma las 5 decisiones clave de estructura, conectores/verbo, tono asertivo, maquetación ética y prueba de usabilidad antes de cerrar el trimestre con tu Diana del ciudadano.",
+    "formats": [
+      {
+        "id": "manual-cartel",
+        "title": "Cartel-Manual de Espacio Común",
+        "subtitle": "Texto limpio + iconos funcionales listo para colgar en pasillo, patio o aula",
+        "icon": "FileText",
+        "strengths": "Máxima visibilidad inmediata para toda la comunidad educativa al pasar por el espacio regulado."
+      },
+      {
+        "id": "manual-ilustrado",
+        "title": "Manual Ilustrado / Collage Accesible",
+        "subtitle": "Maquetación manipulativa en cartulina con pictogramas y código de colores",
+        "icon": "Image",
+        "strengths": "Gran fuerza visual y cercanía DUA para alumnado de todos los ciclos y familias."
+      },
+      {
+        "id": "manual-digital",
+        "title": "Manual Digital Accesible (Chromebook)",
+        "subtitle": "Ficha multimodal maquetada en digital lista para imprimir o compartir en el blog del centro",
+        "icon": "Globe",
+        "strengths": "Permite fácil actualización tras la prueba de usabilidad y difusión en la web escolar."
+      }
+    ],
+    "topics": [
+      {
+        "id": "manual-pasillos",
+        "title": "Pasillos en calma y seguros",
+        "globalHook": "Cuidar los espacios compartidos del centro garantiza seguridad, calma y respeto al aprendizaje de todas las aulas.",
+        "personalHook": "En los cambios de clase y al subir del recreo se producen carreras, empujones y ruido que interrumpen a otras clases.",
+        "badge": "Convivencia · Pasillos",
+        "emoji": "🚶"
+      },
+      {
+        "id": "manual-patio",
+        "title": "Patio inclusivo y turnos de juego",
+        "globalHook": "La convivencia democrática empieza garantizando que todas las personas tengan acceso justo al juego sin exclusiones.",
+        "personalHook": "Cada recreo surgen discusiones sobre quién usa la pista, cómo repartir los balones y cómo incluir a quien quiere sumarse.",
+        "badge": "Convivencia · Patio",
+        "emoji": "⚽"
+      },
+      {
+        "id": "manual-material",
+        "title": "Cuidado del material compartido del aula",
+        "globalHook": "Gestionar responsablemente los recursos comunes permite aprender mejor y alargar la vida útil del material escolar.",
+        "personalHook": "Al final del día aparecen rotuladores sin tapa, Chromebooks sin cargar y libros fuera de su balda.",
+        "badge": "Convivencia · Material común",
+        "emoji": "🧰"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim53-1",
+        "order": 1,
+        "title": "Estructura del manual instructivo",
+        "instruction": "Define el esqueleto completo de tu «Manual para un Mundo Mejor» (título, ámbito/materiales y pasos ordenados):",
+        "rubricDimensionId": "rub-est",
+        "criterionId": "9.1-est",
+        "tip": "Recuerda la Ficha 1 (Detectives de manuales): título directo + bloque de ámbito/materiales + pasos numerados y bien delimitados.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Estructura completa y apartados delimitados",
+            "previewText": "Título preciso («Manual de convivencia en [espacio]»), bloque inicial de Ámbito y Materiales necesarios, y 4 pasos numerados bien delimitados y fáciles de seguir de un vistazo.",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Estructura clara, completa y con apartados perfectamente delimitados."
+          },
+          {
+            "id": "s1-3",
+            "label": "Manual con título, ámbito y pasos ordenados",
+            "previewText": "Título adecuado, breve indicación del espacio y lista de pasos ordenados del 1 al 4.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Cumple la estructura esencial; delimitar visualmente el bloque de ámbito/materiales lo eleva al nivel 4."
+          },
+          {
+            "id": "s1-2",
+            "label": "Estructura incompleta o algo desordenada",
+            "previewText": "Tiene título y varias normas sueltas, pero falta indicar el ámbito/materiales y dos pasos están intercambiados.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Revisa la Ficha 1 para no olvidar el bloque de materiales/ámbito ni el orden lógico."
+          },
+          {
+            "id": "s1-1",
+            "label": "Párrafo seguido sin partes reconocibles",
+            "previewText": "«Hay que portarse bien en el cole y hacer las cosas ordenadas porque si no es un lío.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). No se reconocen ni el título, ni el ámbito ni los pasos numerados del texto instructivo."
+          }
+        ]
+      },
+      {
+        "id": "sim53-2",
+        "order": 2,
+        "title": "Conectores de secuencia y forma verbal uniforme",
+        "instruction": "Elige cómo enlazar los pasos y qué forma verbal instructiva aplicarás en todo el manual:",
+        "rubricDimensionId": "rub-sec",
+        "criterionId": "5.1-sec",
+        "tip": "Fichas 2 y 3: enlaza cada paso con conectores de secuencia y mantén SIEMPRE la misma forma verbal (todo infinitivo O todo imperativo).",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Conectores fluidos + infinitivo 100 % uniforme",
+            "previewText": "«1. En primer lugar, comprobar el espacio y preparar el turno. 2. A continuación, participar respetando el tiempo acordado. 3. Después, recoger el material en su lugar. 4. Por último, revisar juntos que todo queda listo.»",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Conexión fluida con conectores de secuencia variados y uso seguro y uniforme del infinitivo."
+          },
+          {
+            "id": "s2-3",
+            "label": "Conectores básicos + forma verbal coherente",
+            "previewText": "«1. Primero, prepara el turno. 2. Después, participa con respeto. 3. Luego, recoge el material. 4. Por último, revisa el espacio.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Forma verbal en imperativo coherente y conectores correctos; variar algún conector le da aún más fluidez."
+          },
+          {
+            "id": "s2-2",
+            "label": "Pocos conectores y mezcla leve de verbos",
+            "previewText": "«1. Primero, coger el turno. 2. Participa con respeto. 3. Recogerás el material al final.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Faltan conectores y se mezclan infinitivo, imperativo y futuro (riesgo de S4)."
+          },
+          {
+            "id": "s2-1",
+            "label": "Sin conectores y verbos mezclados",
+            "previewText": "«Coge el turno. Hay que participar. Recogerás todo. Se deja bien.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). Pasos desconectados y cuatro formas verbales distintas."
+          }
+        ]
+      },
+      {
+        "id": "sim53-3",
+        "order": 3,
+        "title": "Lenguaje asertivo y orientación al bien común",
+        "instruction": "Revisa el tono de tus normas para transformar prohibiciones en acuerdos respetuosos que inviten a cumplirlos:",
+        "rubricDimensionId": "rub-ase",
+        "criterionId": "10.1-ase",
+        "tip": "Evita el error frecuente («No corras»): di qué SÍ hacer, con lenguaje inclusivo y explicando su sentido para el bien común.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Positivo, inclusivo y explicando su sentido común",
+            "previewText": "«Desplazarse con calma y voz suave, escuchando a todas las personas y cuidando el material compartido para que todo el colegio disfrute de un espacio seguro y agradable.»",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Lenguaje asertivo, inclusivo y cuidado que invita a cumplir la norma explicando su sentido."
+          },
+          {
+            "id": "s3-3",
+            "label": "Formulado en positivo y con respeto",
+            "previewText": "«Caminar despacio, hablar en voz baja, respetar los turnos y guardar el material en su sitio.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Normas claras en positivo y respetuosas; explicar el «para qué» las eleva al nivel 4."
+          },
+          {
+            "id": "s3-2",
+            "label": "Mezcla normas positivas con otras impositivas",
+            "previewText": "«Camina despacio. Prohibido gritar. ¡No te cueles nunca!»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Aún quedan restos de prohibiciones en negativo que conviene reformular en positivo."
+          },
+          {
+            "id": "s3-1",
+            "label": "Normas solo en negativo y con reproche",
+            "previewText": "«¡No corráis, no molestéis y dejad de estropearlo todo como siempre!»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). Error frecuente de la unidad: solo negativo y con tono de reproche."
+          }
+        ]
+      },
+      {
+        "id": "sim53-4",
+        "order": 4,
+        "title": "Maquetación ética y accesibilidad multimodal",
+        "instruction": "Selecciona el diseño visual que mejor refuerza cada paso de tu manual sin distraer:",
+        "rubricDimensionId": "rub-mul",
+        "criterionId": "5.1-mul",
+        "tip": "Nota de S7 (Maquetación ética): cada icono debe ayudar a entender un paso concreto, nunca ser un adorno vacío.",
+        "options": [
+          {
+            "id": "s4-4",
+            "label": "Iconos funcionales paso a paso + alta legibilidad",
+            "previewText": "Diseño limpio con alto contraste, jerarquía visual clara y un pictograma específico junto a cada paso (circulación en calma / turnos inclusivos / material ordenado) para comprensión inmediata.",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Cada apoyo visual aclara un paso concreto y garantiza accesibilidad DUA para todo el centro.",
+            "imageSvgId": "manual-corridor",
+            "attribution": "Iconografía accesible del Aula · Banco Libre Escolar (CC BY 4.0)"
+          },
+          {
+            "id": "s4-3",
+            "label": "Texto claro acompañado de pictogramas útiles",
+            "previewText": "Manual legible con título destacado e iconos de apoyo que refuerzan las normas principales del patio o aula.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Texto e iconos se refuerzan bien; alinear un icono específico por cada paso afina aún más la accesibilidad.",
+            "imageSvgId": "manual-patio",
+            "attribution": "Pictogramas de Convivencia · Banco Libre Escolar (CC BY 4.0)"
+          },
+          {
+            "id": "s4-2",
+            "label": "Texto e imagen presentes pero poco integrados",
+            "previewText": "Incluye un esquema de material al final del cartel, pero los pasos superiores van sin iconos y con poco margen.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Acerca cada apoyo visual al paso que aclara y deja más aire entre apartados.",
+            "imageSvgId": "manual-materials",
+            "attribution": "Esquema de Material Común · Banco Libre Escolar (CC BY 4.0)"
+          },
+          {
+            "id": "s4-1",
+            "label": "Solo adornos recargados o bloque sin ayudas",
+            "previewText": "Bordes llenos de rayos y llamas que tapan la letra, sin pictogramas que expliquen ningún paso.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). Decorar sin aclarar perjudica la accesibilidad del manual.",
+            "imageSvgId": "manual-alert",
+            "attribution": "Alerta de diseño · Revisión de Maquetación ética (S7)"
+          }
+        ]
+      },
+      {
+        "id": "sim53-5",
+        "order": 5,
+        "title": "Revisión técnica, Círculo de probadores y difusión",
+        "instruction": "Decide cómo validarás y publicarás el manual antes de cerrar el trimestre con la Diana del ciudadano:",
+        "rubricDimensionId": "rub-usa",
+        "criterionId": "10.2-usa",
+        "tip": "Sesiones 6, 8 y 9: aplica 2 mejoras de la Lista de cotejo, pide a probadores ejecutar un paso al azar y cuelga el manual en un lugar visible del centro.",
+        "options": [
+          {
+            "id": "s5-4",
+            "label": "Cotejo del editor + prueba ejecutando paso real + ajustes + exposición",
+            "previewText": "Aplicamos las 2 mejoras de la Lista de cotejo del editor, pedimos a lectores reales ejecutar un paso al azar registrando todo en la Hoja del probador, ajustamos cada fallo y colgamos el manual en el punto visible del centro.",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Revisión a fondo y ajuste iterativo basado en probadores reales hasta que el manual funciona en la comunidad."
+          },
+          {
+            "id": "s5-3",
+            "label": "Coevaluación + corrección tras prueba de usabilidad",
+            "previewText": "Incorporamos las mejoras del equipo editor, probamos el manual con compañeros, corregimos lo detectado y lo presentamos en clase y en el pasillo.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Buen ciclo de revisión y usabilidad; asegurar que cada probador ejecuta un paso al azar sin pistas orales consolida el nivel 4."
+          },
+          {
+            "id": "s5-2",
+            "label": "Revisar solo ortografía sin prueba real",
+            "previewText": "Corregimos las tildes y faltas de ortografía entre nosotros, pero no hacemos la prueba de usabilidad ni recogemos la Hoja del probador.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Sin probar el manual con lectores reales no sabemos si funciona en la práctica."
+          },
+          {
+            "id": "s5-1",
+            "label": "Entregar el primer borrador sin revisar ni exponer",
+            "previewText": "Dejamos el primer borrador tal cual dentro de la carpeta del aula sin pasarlo por revisión ni colgarlo en el centro.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). No revisa, no prueba la usabilidad y priva al colegio de su manual."
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · Diana del ciudadano y cierre del 1.º trimestre",
+      "dianaPrompt": "Sitúate con honestidad en los 5 ejes de la Diana de la SA3 y conecta las tres caras de «la palabra que transforma» (describir, divulgar y convivir):",
+      "dianaAxes": [
+        {
+          "id": "diana-est",
+          "label": "Estructura clara del manual"
+        },
+        {
+          "id": "diana-sec",
+          "label": "Conectores y verbo uniforme"
+        },
+        {
+          "id": "diana-ase",
+          "label": "Lenguaje asertivo en positivo"
+        },
+        {
+          "id": "diana-mul",
+          "label": "Maquetación e iconos útiles"
+        },
+        {
+          "id": "diana-usa",
+          "label": "Revisión y prueba de usabilidad"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida ciudadano: elige el compromiso concreto con el que cierras el 1.º trimestre para usar la palabra al servicio de la convivencia:",
+      "exitTicketChoices": [
+        "Formular mis peticiones y acuerdos en positivo y con respeto en vez de usar reproches o prohibiciones secas.",
+        "Escuchar a los lectores reales cuando reviso un texto y ajustar lo que no se entiende antes de compartirlo.",
+        "Cuidar activamente los espacios comunes (pasillos, patio y material) recordando las normas con calma.",
+        "Usar las tres formas de «la palabra que transforma» (describir, divulgar y convivir) para mejorar nuestro colegio."
+      ]
+    }
+  }
+}

@@ -40,6 +40,158 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'manual-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          ADORNOS SIN CLARIDAD · TONO NEGATIVO
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de Maquetación ética
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: cada icono debe aclarar un paso concreto (no adornar) y las normas se formulan en positivo para el bien común.
+        </p>
+      </div>
+    );
+  }
+
+  const isManualTopic =
+    topicId === 'manual-pasillos' ||
+    topicId === 'manual-patio' ||
+    topicId === 'manual-material' ||
+    imageId === 'manual-corridor' ||
+    imageId === 'manual-patio' ||
+    imageId === 'manual-materials';
+
+  if (isManualTopic) {
+    const manualTheme =
+      topicId === 'manual-patio'
+        ? 'patio'
+        : topicId === 'manual-material'
+        ? 'materials'
+        : topicId === 'manual-pasillos'
+        ? 'corridor'
+        : imageId === 'manual-patio'
+        ? 'patio'
+        : imageId === 'manual-materials'
+        ? 'materials'
+        : 'corridor';
+
+    if (manualTheme === 'patio') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-emerald-200 bg-gradient-to-b from-emerald-50 via-parchment-100 to-teal-50"
+          role="img"
+          aria-label="Manual accesible de patio inclusivo con pasos numerados e iconos de turnos compartidos"
+        >
+          <rect x="24" y="20" width="352" height="140" rx="12" fill="#FFFFFF" stroke="#059669" strokeWidth="2" />
+          <rect x="24" y="20" width="352" height="30" rx="12" fill="#D1FAE5" />
+          <text x="200" y="39" fontSize="9.5" fontWeight="800" textAnchor="middle" fill="#065F46">
+            MANUAL · PATIO INCLUSIVO Y TURNOS DE JUEGO
+          </text>
+          {/* Paso 1 */}
+          <rect x="40" y="62" width="98" height="82" rx="8" fill="#ECFDF5" stroke="#34D399" strokeWidth="1.5" />
+          <circle cx="56" cy="76" r="9" fill="#059669" />
+          <text x="56" y="79" fontSize="8" fontWeight="800" textAnchor="middle" fill="#FFFFFF">1</text>
+          <circle cx="89" cy="100" r="14" fill="#FFFFFF" stroke="#059669" strokeWidth="1.5" />
+          <path d="M80 100 H98 M89 91 V109" stroke="#059669" strokeWidth="1.5" />
+          <text x="89" y="132" fontSize="7" fontWeight="700" textAnchor="middle" fill="#065F46">ACORDAR REGLAS</text>
+          {/* Paso 2 */}
+          <rect x="151" y="62" width="98" height="82" rx="8" fill="#ECFDF5" stroke="#34D399" strokeWidth="1.5" />
+          <circle cx="167" cy="76" r="9" fill="#059669" />
+          <text x="167" y="79" fontSize="8" fontWeight="800" textAnchor="middle" fill="#FFFFFF">2</text>
+          <circle cx="200" cy="100" r="14" fill="#FFFFFF" stroke="#0D9488" strokeWidth="1.5" />
+          <path d="M193 96 A9 9 0 1 1 193 104" fill="none" stroke="#0D9488" strokeWidth="2" />
+          <polygon points="191,92 197,95 192,99" fill="#0D9488" />
+          <text x="200" y="132" fontSize="7" fontWeight="700" textAnchor="middle" fill="#065F46">ROTAR TURNOS</text>
+          {/* Paso 3 */}
+          <rect x="262" y="62" width="98" height="82" rx="8" fill="#ECFDF5" stroke="#34D399" strokeWidth="1.5" />
+          <circle cx="278" cy="76" r="9" fill="#059669" />
+          <text x="278" y="79" fontSize="8" fontWeight="800" textAnchor="middle" fill="#FFFFFF">3</text>
+          <rect x="296" y="88" width="30" height="22" rx="4" fill="#FFFFFF" stroke="#059669" strokeWidth="1.5" />
+          <path d="M303 99 L309 105 L320 93" fill="none" stroke="#059669" strokeWidth="2" strokeLinecap="round" />
+          <text x="311" y="132" fontSize="7" fontWeight="700" textAnchor="middle" fill="#065F46">RECOGER MATERIAL</text>
+        </svg>
+      );
+    }
+
+    if (manualTheme === 'materials') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-amber-200 bg-gradient-to-b from-amber-50 via-parchment-100 to-sky-50"
+          role="img"
+          aria-label="Manual accesible de cuidado del material compartido del aula con pictogramas claros"
+        >
+          <rect x="24" y="20" width="352" height="140" rx="12" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+          <rect x="24" y="20" width="352" height="30" rx="12" fill="#FEF3C7" />
+          <text x="200" y="39" fontSize="9.5" fontWeight="800" textAnchor="middle" fill="#92400E">
+            MANUAL · CUIDADO DEL MATERIAL COMPARTIDO
+          </text>
+          {/* Paso 1 */}
+          <rect x="40" y="62" width="98" height="82" rx="8" fill="#FFFBEB" stroke="#F59E0B" strokeWidth="1.5" />
+          <circle cx="56" cy="76" r="9" fill="#D97706" />
+          <text x="56" y="79" fontSize="8" fontWeight="800" textAnchor="middle" fill="#FFFFFF">1</text>
+          <rect x="74" y="90" width="30" height="18" rx="3" fill="#FFFFFF" stroke="#D97706" strokeWidth="1.5" />
+          <line x1="80" y1="99" x2="98" y2="99" stroke="#D97706" strokeWidth="2" />
+          <text x="89" y="132" fontSize="7" fontWeight="700" textAnchor="middle" fill="#92400E">TAPAR Y REVISAR</text>
+          {/* Paso 2 */}
+          <rect x="151" y="62" width="98" height="82" rx="8" fill="#FFFBEB" stroke="#F59E0B" strokeWidth="1.5" />
+          <circle cx="167" cy="76" r="9" fill="#D97706" />
+          <text x="167" y="79" fontSize="8" fontWeight="800" textAnchor="middle" fill="#FFFFFF">2</text>
+          <rect x="184" y="88" width="32" height="22" rx="4" fill="#FEF3C7" stroke="#B45309" strokeWidth="1.5" />
+          <line x1="184" y1="96" x2="216" y2="96" stroke="#B45309" strokeWidth="1.5" />
+          <text x="200" y="132" fontSize="7" fontWeight="700" textAnchor="middle" fill="#92400E">BANDEJA Y BALDA</text>
+          {/* Paso 3 */}
+          <rect x="262" y="62" width="98" height="82" rx="8" fill="#FFFBEB" stroke="#F59E0B" strokeWidth="1.5" />
+          <circle cx="278" cy="76" r="9" fill="#D97706" />
+          <text x="278" y="79" fontSize="8" fontWeight="800" textAnchor="middle" fill="#FFFFFF">3</text>
+          <circle cx="311" cy="99" r="13" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+          <path d="M304 99 L309 104 L319 93" fill="none" stroke="#059669" strokeWidth="2" strokeLinecap="round" />
+          <text x="311" y="132" fontSize="7" fontWeight="700" textAnchor="middle" fill="#92400E">LISTO PARA TODOS</text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-teal-200 bg-gradient-to-b from-teal-50 via-parchment-100 to-sky-50"
+        role="img"
+        aria-label="Manual accesible de pasillos en calma con pictogramas funcionales y normas en positivo"
+      >
+        <rect x="24" y="20" width="352" height="140" rx="12" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+        <rect x="24" y="20" width="352" height="30" rx="12" fill="#CCFBF1" />
+        <text x="200" y="39" fontSize="9.5" fontWeight="800" textAnchor="middle" fill="#115E59">
+          MANUAL · PASILLOS EN CALMA Y SEGUROS
+        </text>
+        {/* Paso 1 */}
+        <rect x="40" y="62" width="98" height="82" rx="8" fill="#F0FDFA" stroke="#2DD4BF" strokeWidth="1.5" />
+        <circle cx="56" cy="76" r="9" fill="#0D9488" />
+        <text x="56" y="79" fontSize="8" fontWeight="800" textAnchor="middle" fill="#FFFFFF">1</text>
+        <line x1="74" y1="99" x2="100" y2="99" stroke="#0D9488" strokeWidth="2.5" strokeLinecap="round" />
+        <polygon points="98,93 108,99 98,105" fill="#0D9488" />
+        <text x="89" y="132" fontSize="7" fontWeight="700" textAnchor="middle" fill="#115E59">DERECHA Y CALMA</text>
+        {/* Paso 2 */}
+        <rect x="151" y="62" width="98" height="82" rx="8" fill="#F0FDFA" stroke="#2DD4BF" strokeWidth="1.5" />
+        <circle cx="167" cy="76" r="9" fill="#0D9488" />
+        <text x="167" y="79" fontSize="8" fontWeight="800" textAnchor="middle" fill="#FFFFFF">2</text>
+        <polygon points="186,96 194,96 202,89 202,109 194,102 186,102" fill="#0D9488" />
+        <path d="M207 95 Q212 99 207 103" fill="none" stroke="#0D9488" strokeWidth="2" strokeLinecap="round" />
+        <text x="200" y="132" fontSize="7" fontWeight="700" textAnchor="middle" fill="#115E59">VOZ SUAVE</text>
+        {/* Paso 3 */}
+        <rect x="262" y="62" width="98" height="82" rx="8" fill="#F0FDFA" stroke="#2DD4BF" strokeWidth="1.5" />
+        <circle cx="278" cy="76" r="9" fill="#0D9488" />
+        <text x="278" y="79" fontSize="8" fontWeight="800" textAnchor="middle" fill="#FFFFFF">3</text>
+        <circle cx="311" cy="99" r="13" fill="#E0F2FE" stroke="#0284C7" strokeWidth="1.5" />
+        <path d="M304 99 L309 104 L319 93" fill="none" stroke="#0284C7" strokeWidth="2" strokeLinecap="round" />
+        <text x="311" y="132" fontSize="7" fontWeight="700" textAnchor="middle" fill="#115E59">PROBADO EN S8 ✓</text>
+      </svg>
+    );
+  }
+
   if (imageId === 'transmedia-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

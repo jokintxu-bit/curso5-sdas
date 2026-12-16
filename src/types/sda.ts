@@ -246,7 +246,11 @@ export type IllustrationSvgId =
   | 'transmedia-podcast'
   | 'transmedia-video'
   | 'transmedia-chroma'
-  | 'transmedia-alert';
+  | 'transmedia-alert'
+  | 'manual-corridor'
+  | 'manual-patio'
+  | 'manual-materials'
+  | 'manual-alert';
 
 export interface SimulatorDecisionOption {
   id: string;
