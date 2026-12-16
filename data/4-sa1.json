@@ -1,0 +1,2806 @@
+{
+  "id": "4-sa1",
+  "code": "SA1",
+  "title": "Mundo Expandido",
+  "subtitle": "Abre la cápsula transmedia y cuenta una historia a la vez en texto y en audio o vídeo sin repetirte: domina tiempos verbales coherentes, el punto y coma con ritmo, la concordancia extensa y tu expansión con QR.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "4.º de Primaria · Segundo Ciclo",
+  "trimester": "1.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · Contar el mundo con rigor y con voz",
+  "mission": {
+    "badge": "Misión SA1 · Gala Transmedia",
+    "headline": "¡Abre la cápsula transmedia y expande tu historia en dos lenguajes!",
+    "contextStory": "Ha llegado al aula una «cápsula transmedia» con un código QR, un audio breve y un objeto misterioso que plantean un enigma sin resolver: la historia empieza en el papel y continúa en otro soporte. Para crear nuestro propio Relato Base y su Extensión Audiovisual (podcast, vídeo o croma) sin que se repitan, entrenaremos tiempos verbales coherentes, el punto y coma con percusión, la concordancia en oraciones extensas, la mesa de «Críticos Amigos» y la publicación con QR.",
+    "challengeQuestion": "¿Cómo puede una historia contarse a la vez con palabras y con imagen o sonido, sin repetirse?",
+    "finalProductTitle": "Relato Base + Extensión Audiovisual con QR (Gala Transmedia)",
+    "finalProductDescription": "Un Relato Base coherente y revisado con «Críticos Amigos» (tiempos verbales, punto y coma y concordancia extensa) coordinado con una Extensión Audiovisual (podcast, vídeo o croma) que aporta información nueva sin repetir el texto, presentada en la Gala Transmedia con código QR.",
+    "emotionalPause": "Atreverse a crear en dos lenguajes a la vez y poner tu borrador sobre la mesa de «Críticos Amigos» requiere confianza. La escalera de retroalimentación (claridad, valor y mejora concreta) es siempre ayuda mutua, nunca juicio: aceptar una sugerencia hace crecer tu obra.",
+    "campBaseNote": "Supera las 6 estaciones de Mundo Expandido para desbloquear el Atelier Transmedia con QR. Si dudas en algún reto, tu tutor socrático investigará contigo paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Narrativa transmedia",
+      "definition": "Forma de contar una historia repartida en dos o más lenguajes (texto + audio, vídeo o croma) donde cada soporte aporta información NUEVA sin repetir lo mismo.",
+      "example": "El Relato Base narra el descubrimiento de un faro cerrado y el audio del QR revela el mensaje secreto que sonaba dentro.",
+      "supportNote": "EN: Transmedia storytelling · VA: Narrativa transmèdia · AR: السرد العابر للوسائط"
+    },
+    {
+      "term": "Coherencia de tiempos verbales",
+      "definition": "Elegir un tiempo dominante (pasado, presente o futuro) y mantenerlo a lo largo del relato sin dar saltos involuntarios que confundan al lector.",
+      "example": "«Abrió la puerta, escuchó un crujido y encendió la linterna» (todo en pasado, sin saltar a «enciende»).",
+      "supportNote": "EN: Verb tense consistency · VA: Coherència dels temps verbals · AR: تناسق أزمنة الأفعال"
+    },
+    {
+      "term": "El punto y coma (;)",
+      "definition": "Signo de puntuación que marca una pausa intermedia —mayor que la coma (golpe corto) y menor que el punto— para dar ritmo y ordenar frases largas o relacionadas.",
+      "example": "«Llevaba una brújula oxidada, ya rota; un mapa antiguo, medio borrado; y una llave brillante.»",
+      "supportNote": "EN: Semicolon (;) · VA: El punt i coma (;) · AR: الفاصلة المنقوطة (؛)"
+    },
+    {
+      "term": "Concordancia compleja",
+      "definition": "Acuerdo exacto de género, número y persona entre sustantivos, adjetivos, sujetos y verbos incluso en oraciones extensas donde el verbo queda lejos del sujeto.",
+      "example": "«Las viejas llaves de cobre que colgaban del muro brillaron» (plural femenino + verbo plural).",
+      "supportNote": "EN: Complex agreement · VA: Concordança complexa · AR: التطابق النحوي في الجمل الطويلة"
+    },
+    {
+      "term": "Escalera de retroalimentación («Críticos Amigos»)",
+      "definition": "Revisión guiada en tres peldaños: 1) Clarificar (preguntar dudas), 2) Valorar (destacar un acierto) y 3) Sugerir una mejora concreta de puntuación o concordancia.",
+      "example": "«Me encantó el enigma del reloj; te sugiero usar un punto y coma en la enumeración del segundo párrafo.»",
+      "supportNote": "EN: Ladder of feedback · VA: Escala de retroalimentació · AR: سلم التغذية الراجعة البناءة"
+    },
+    {
+      "term": "Prosodia en la expansión audiovisual",
+      "definition": "Cuidado de la voz (volumen, ritmo, pausas y entonación) al grabar un podcast, vídeo o escena de croma y al presentarlo en la Gala Transmedia.",
+      "example": "Bajar el ritmo y crear suspense con la voz antes de revelar la pista nueva del QR.",
+      "supportNote": "EN: Prosody & vocal delivery · VA: Prosòdia audiovisual · AR: الأداء الصوتي والتنغيم"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE3",
+      "title": "Producción oral expresiva y expansión audiovisual con prosodia",
+      "officialText": "Producir textos orales y multimodales con coherencia, claridad y registro adecuados para expresar ideas, sentimientos y conceptos; construir conocimiento; establecer vínculos personales; y participar con autonomía y una actitud cooperativa y empática en interacciones orales variadas."
+    },
+    {
+      "id": "CE5",
+      "title": "Planificación y redacción de un texto multimodal coordinado",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión gramatical (tiempos, punto y coma, concordancia) y revisión",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "9.1-tie",
+      "competencyId": "CE9",
+      "oaId": "OA1",
+      "oaTitle": "Emplear los tiempos verbales simples (pasado, presente, futuro) con coherencia en la narración",
+      "saberBasico": "D · Reflexión sobre la lengua: los tiempos verbales simples en la narración",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Caer en el error frecuente «Cambiar de tiempo verbal sin querer» saltando de pasado a presente en mitad de una escena.",
+      "teacherInterventionTip": "Dejar visibles las tarjetas de tiempos verbales, marcar el tiempo dominante al empezar y, si en A5 persisten los saltos involuntarios, revisar los verbos en todo el texto con la ficha de refuerzo."
+    },
+    {
+      "id": "9.1-pyc",
+      "competencyId": "CE9",
+      "oaId": "OA2",
+      "oaTitle": "Aplicar la puntuación avanzada (el punto y coma) como pausa intermedia para dar ritmo al relato",
+      "saberBasico": "D · La puntuación avanzada: el punto y coma como pausa intermedia",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "CCEC3"
+      ],
+      "classroomRisk": "Confundir coma y punto y coma o no usar el punto y coma donde organiza enumeraciones complejas o ideas relacionadas.",
+      "teacherInterventionTip": "Trabajar el ritmo con percusión (coma = golpe corto, punto y coma = golpe medio) y aplicar el autochequeo de una frase propia en la Ficha 3."
+    },
+    {
+      "id": "9.1-con",
+      "competencyId": "CE9",
+      "oaId": "OA3",
+      "oaTitle": "Lograr la concordancia nominal y verbal (número, género, persona) en oraciones extensas, justificando las correcciones",
+      "saberBasico": "D · Concordancia nominal y verbal en oraciones extensas",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2"
+      ],
+      "classroomRisk": "Perder la concordancia cuando el sujeto está lejos del verbo en frases largas o corregir errores sin saber explicar por qué estaban mal.",
+      "teacherInterventionTip": "Usar el «detector de concordancias» (Ficha 4) pidiendo siempre justificar qué fallaba (número, género o persona)."
+    },
+    {
+      "id": "5.1-tra",
+      "competencyId": "CE5",
+      "oaId": "OA4",
+      "oaTitle": "Planificar un texto multimodal coordinando Relato Base y Extensión Audiovisual sin repetirse (Ficha 5) y redactar el borrador",
+      "saberBasico": "B · Producción escrita: planificación multimodal (texto ↔ audiovisual) y redacción del Relato Base",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD2",
+        "CD3"
+      ],
+      "classroomRisk": "Quedarse en la anécdota del QR o hacer que el vídeo/podcast repita exactamente lo mismo que el texto sin aportar información nueva.",
+      "teacherInterventionTip": "Exigir la Ficha 5 antes de redactar: definir en dos columnas qué cuenta el texto y qué información NUEVA aporta la expansión audiovisual."
+    },
+    {
+      "id": "9.2-rev",
+      "competencyId": "CE9",
+      "oaId": "OA5",
+      "oaTitle": "Revisar y mejorar el relato mediante la mesa de «Críticos Amigos» (escalera de retroalimentación) y reflexionar con evidencias",
+      "saberBasico": "D · Revisión y mejora del relato (puntuación y concordancia) y autoevaluación en Diana",
+      "block": "Bloque D/F · Revisión metalingüística y Metacognición",
+      "descriptors": [
+        "CCL2",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Dar crítica vaga («está chulo») en la mesa de Críticos Amigos o completar la Diana de metacognición a la ligera sin evidencias.",
+      "teacherInterventionTip": "Aplicar los 3 peldaños de la escalera de retroalimentación (clarificar, valorar, sugerir mejora concreta) y pedir una evidencia concreta por cada casilla de la Diana."
+    },
+    {
+      "id": "3.1-aud",
+      "competencyId": "CE3",
+      "oaId": "OA6",
+      "oaTitle": "Producir y exponer la expansión audiovisual (podcast, vídeo o croma) con prosodia adecuada y publicación con QR",
+      "saberBasico": "B · Producción oral: expansión audiovisual con prosodia adecuada y Gala Transmedia",
+      "block": "Bloque B · Comunicación oral y multimodal",
+      "descriptors": [
+        "CCL1",
+        "CCL5",
+        "CCEC1"
+      ],
+      "classroomRisk": "Dejar que lo técnico se coma el tiempo de grabación o leer sin expresividad en la Gala Transmedia.",
+      "teacherInterventionTip": "Cerrar el texto completamente en S7 antes del Atelier (S8), ensayar la prosodia y ofrecer lectura en pareja en la Gala (S9) si ayuda a dar seguridad."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-tie",
+      "criterionId": "9.1-tie",
+      "dimension": "Tiempos verbales en la narración",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Cambia de tiempo sin coherencia; se pierde el relato."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Mantiene el tiempo a ratos; hay saltos."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Usa los tiempos verbales con coherencia en toda la narración."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Domina los tiempos y los alterna con intención narrativa (por ejemplo, para dar viveza)."
+        }
+      ]
+    },
+    {
+      "id": "rub-pyc",
+      "criterionId": "9.1-pyc",
+      "dimension": "Puntuación (punto y coma)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "No usa el punto y coma o lo usa mal."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Lo intenta, con confusiones con la coma."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Usa el punto y coma para dar ritmo en los casos trabajados."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Puntúa con seguridad y su relato se lee con el ritmo buscado."
+        }
+      ]
+    },
+    {
+      "id": "rub-con",
+      "criterionId": "9.1-con",
+      "dimension": "Concordancia en oraciones extensas",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Errores frecuentes de concordancia."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Concordancia irregular en frases largas."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Mantiene la concordancia nominal y verbal en oraciones extensas."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Construye oraciones complejas y correctas, sin fallos de concordancia."
+        }
+      ]
+    },
+    {
+      "id": "rub-tra",
+      "criterionId": "5.1-tra",
+      "dimension": "Coordinación transmedia y revisión",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Texto y audiovisual repiten lo mismo o no encajan."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Se relacionan, pero la expansión aporta poco nuevo."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Texto y expansión se coordinan; la expansión aporta información nueva."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Coordinación creativa: cada lenguaje aporta algo distinto y el conjunto gana sentido."
+        }
+      ]
+    },
+    {
+      "id": "rub-aud",
+      "criterionId": "3.1-aud",
+      "dimension": "Producción y oralidad audiovisual",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Expansión inaudible o sin preparar; no expone."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Producción irregular en voz o claridad."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Produce y expone la expansión con prosodia adecuada."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Expansión cuidada y exposición expresiva que capta a la audiencia."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-capsula-tiempos",
+      "order": 1,
+      "title": "El misterio de la cápsula y Mecánicos del tiempo",
+      "subtitle": "Descubre cómo se expande una historia en dos lenguajes y mantén la coherencia de los tiempos verbales",
+      "phase": "Activación y Exploración (5E: Enganchar / Explorar)",
+      "sessionsRef": "Sesiones 1–2 · Actividades A1 y A2",
+      "icon": "Globe",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "5.1-tra",
+        "9.1-tie"
+      ],
+      "oaIds": [
+        "OA4",
+        "OA1"
+      ],
+      "saberBasicoSummary": "Narrativa transmedia (dos lenguajes sin repetirse) y coherencia de los tiempos verbales simples (pasado, presente, futuro).",
+      "introStory": "Al abrir la cápsula transmedia encontramos un QR que nos lanza un enigma sonoro sin resolver. En la Sesión 2 sacamos las tarjetas de Mecánicos del tiempo (Ficha 2) para evitar el error frecuente de la unidad: «Cambiar de tiempo verbal sin querer».",
+      "helperPoster": {
+        "title": "Tarjetas de Aula · Cápsula Transmedia y Tiempos",
+        "subtitle": "Elige un tiempo dominante y mantenlo; expande en otro lenguaje sin repetir",
+        "items": [
+          {
+            "label": "TRANSMEDIA",
+            "detail": "Texto + audio/vídeo se complementan: cada lenguaje aporta una pieza nueva."
+          },
+          {
+            "label": "PASADO",
+            "detail": "Cuenta hechos ya vividos: abrió, encontró, sonaba, descendieron."
+          },
+          {
+            "label": "PRESENTE",
+            "detail": "Sitúa la acción ahora mismo: abre, encuentra, suena, descienden."
+          },
+          {
+            "label": "FUTURO",
+            "detail": "Anuncia lo que ocurrirá: abrirá, encontrará, sonará, descenderán."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c41-1-1",
+          "conceptTag": "esencia-transmedia",
+          "conceptLabel": "Entender qué hace transmedia a una historia",
+          "type": "case-analysis",
+          "typeLabel": "El misterio de la cápsula",
+          "criterionId": "5.1-tra",
+          "oaId": "OA4",
+          "saberBasico": "B · Narrativa expandida: dos lenguajes que suman sin repetirse (A1)",
+          "prompt": "Al abrir la cápsula transmedia en la Sesión 1, un equipo piensa que hacer una historia transmedia es leer exactamente el mismo texto delante de la cámara. ¿Qué explicación corrige ese error?",
+          "contextCard": {
+            "badge": "Sesión 1 · Ficha 1 (El misterio de la cápsula)",
+            "title": "El secreto de «Mundo Expandido»",
+            "body": "En una historia expandida, el Relato Base cuenta una parte en palabras y la Extensión Audiovisual (QR) añade pistas, escenas o voces nuevas.",
+            "highlight": "Riesgo de aula: quedarse en la anécdota del QR o repetir lo mismo en ambos formatos."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Una historia transmedia reparte el relato en dos lenguajes coordinados: el texto cuenta una parte y el audio o vídeo aporta información NUEVA que enriquece el enigma sin repetir lo ya escrito.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Basta con poner un código QR bonito aunque el vídeo diga exactamente palabra por palabra lo mismo que el papel.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si el audiovisual repite el texto palabra por palabra, la historia no se expande."
+            },
+            {
+              "id": "c",
+              "text": "El texto y el vídeo deben tratar de dos historias totalmente desconectadas que no tengan nada que ver.",
+              "isCorrect": false,
+              "wrongHintBrief": "Deben encajar y formar parte del mismo universo narrativo."
+            }
+          ],
+          "positiveFeedback": "¡Exacto! Has captado el alma de Mundo Expandido: dos lenguajes que dialogan y hacen crecer el relato sin repetirse.",
+          "missionConnection": "Esta regla de oro guiará tu Ficha 5 de planificación transmedia.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-1-1-1",
+              "stepTitle": "Paso 1 · ¿Repetir o expandir?",
+              "question": "Si lees en el papel que «el faro ocultaba un diario secreto» y al escanear el QR oyes la grabación real de la última página de ese diario que NO salía en el papel, ¿repite o expande?",
+              "clue": "Comprueba si el QR añade información nueva.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Expande, porque el audio aporta una pista nueva que completa la historia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Cada lenguaje hace lo que mejor sabe hacer."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Repite exactamente lo mismo.",
+                  "isRightDirection": false,
+                  "feedback": "En el papel no estaba el mensaje del diario: el audio añade algo nuevo."
+                }
+              ]
+            },
+            {
+              "id": "s41-1-1-2",
+              "stepTitle": "Paso 2 · Coordinación",
+              "question": "¿El texto y la expansión audiovisual deben encajar en el mismo mundo o ir cada uno por su lado?",
+              "clue": "Forman una única historia contada en dos soportes.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Deben coordinarse dentro de la misma historia aportando información complementaria.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No tienen que tener relación entre sí.",
+                  "isRightDirection": false,
+                  "feedback": "Si no encajan, el lector/espectador se pierde."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-1-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · ¿Expande de verdad?",
+            "prompt": "¿Cuál de estos ejemplos SÍ es una verdadera expansión transmedia?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "El Relato Base narra el hallazgo de un reloj parado y el vídeo del QR muestra una noticia de televisión sobre el día en que se detuvo.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Leer en voz alta el mismo folio frente a la cámara sin añadir nada.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso solo repite el texto en otro soporte sin expandir el mundo."
+              },
+              {
+                "id": "rc",
+                "text": "Pegar un QR que abre una receta de flan dentro de un relato de detectives.",
+                "isCorrect": false,
+                "wrongHintBrief": "No encaja con la trama del relato."
+              }
+            ],
+            "positiveFeedback": "¡Qué idea tan creativa de expansión transmedia!",
+            "socraticMiniHint": "Busca la opción que encaja con la historia y añade datos nuevos."
+          }
+        },
+        {
+          "id": "c41-1-2",
+          "conceptTag": "clasificar-tiempos-simples",
+          "conceptLabel": "Identificar y clasificar pasado, presente y futuro en relatos modelo",
+          "type": "classification",
+          "typeLabel": "Ficha 2 · Tiempos verbales",
+          "criterionId": "9.1-tie",
+          "oaId": "OA1",
+          "saberBasico": "D · Clasificación de tiempos verbales simples en la narración (A2)",
+          "prompt": "En la Ficha 2 clasificamos los verbos de estas tres pistas de un relato modelo: (1) «El mapa señalaba una torre oculta», (2) «Ahora cruzan el puente silencioso», (3) «Mañana descubrirán la clave». ¿Qué orden de tiempos aparece?",
+          "options": [
+            {
+              "id": "a",
+              "text": "(1) Pasado («señalaba») · (2) Presente («cruzan») · (3) Futuro («descubrirán»).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "(1) Futuro · (2) Pasado · (3) Presente.",
+              "isCorrect": false,
+              "wrongHintBrief": "Revisa: «señalaba» ocurrió antes (pasado), «ahora cruzan» ocurre hoy (presente) y «mañana descubrirán» ocurrirá después (futuro)."
+            },
+            {
+              "id": "c",
+              "text": "Los tres verbos están en pasado.",
+              "isCorrect": false,
+              "wrongHintBrief": "Solo «señalaba» está en pasado; «cruzan» y «descubrirán» pertenecen a otros tiempos."
+            }
+          ],
+          "positiveFeedback": "¡Mecánica verbal perfecta! Identificaste pasado, presente y futuro al instante.",
+          "missionConnection": "Reconocer cada tiempo te permite mantener el tiempo dominante en tu Relato Base.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-1-2-1",
+              "stepTitle": "Paso 1 · Fijarse en los marcadores",
+              "question": "Mira las pistas «Ahora cruzan» y «Mañana descubrirán». ¿Qué tiempo corresponde a «ahora» y cuál a «mañana»?",
+              "clue": "Ahora = presente; mañana = futuro.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«Cruzan» es presente y «descubrirán» es futuro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y por tanto «señalaba» (antes) es pasado."
+                },
+                {
+                  "id": "s1b",
+                  "text": "«Mañana descubrirán» es pasado.",
+                  "isRightDirection": false,
+                  "feedback": "Lo que ocurrirá mañana todavía no ha pasado: es futuro."
+                }
+              ]
+            },
+            {
+              "id": "s41-1-2-2",
+              "stepTitle": "Paso 2 · Confirmar el orden (1)-(2)-(3)",
+              "question": "¿Cuál es entonces la secuencia exacta de (1), (2) y (3)?",
+              "clue": "Señalaba → cruzan → descubrirán.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Pasado, presente y futuro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Futuro, pasado y presente.",
+                  "isRightDirection": false,
+                  "feedback": "Empieza por «señalaba» (pasado)."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-1-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Tiempo dominante",
+            "prompt": "¿En qué tiempo dominante está narrado este fragmento? «Sofía escaneó el código, escuchó la sirena y corrió hacia el muelle.»",
+            "options": [
+              {
+                "id": "ra",
+                "text": "En pasado («escaneó», «escuchó», «corrió»).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "En futuro.",
+                "isCorrect": false,
+                "wrongHintBrief": "En futuro sería «escaneará, escuchará, correrá»."
+              },
+              {
+                "id": "rc",
+                "text": "En presente.",
+                "isCorrect": false,
+                "wrongHintBrief": "En presente sería «escanea, escucha, corre»."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Tres verbos coherentes en pasado.",
+            "socraticMiniHint": "¿Son acciones que ya sucedieron, suceden ahora o sucederán?"
+          }
+        },
+        {
+          "id": "c41-1-3",
+          "conceptTag": "error-cambio-tiempo-verbal",
+          "conceptLabel": "Corregir el error frecuente «Cambiar de tiempo verbal sin querer»",
+          "type": "editing-lab",
+          "typeLabel": "Alerta verbal",
+          "criterionId": "9.1-tie",
+          "oaId": "OA1",
+          "saberBasico": "D · Mantener el tiempo dominante sin saltos involuntarios (A2)",
+          "prompt": "Detecta y arregla el error frecuente de la unidad en este borrador: «Ayer entramos en el faro abandonado, encendemos la linterna y descubriremos una nota oculta».",
+          "contextCard": {
+            "badge": "Sesión 2 · Error frecuente: Cambiar de tiempo verbal sin querer",
+            "title": "Fragmento con saltos verbales",
+            "body": "«Ayer entramos (pasado) en el faro abandonado, encendemos (presente) la linterna y descubriremos (futuro) una nota oculta.»",
+            "highlight": "Riesgo de aula: cambiar de tiempo sin querer. Marca el tiempo dominante y mantenlo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Ayer entramos en el faro abandonado, encendimos la linterna y descubrimos una nota oculta.» (Todo coherente en pasado).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Ayer entraremos en el faro abandonado, encendimos la linterna y descubrimos una nota oculta.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Ayer entraremos» choca porque «ayer» pide pasado y «entraremos» es futuro."
+            },
+            {
+              "id": "c",
+              "text": "Dejar pasado, presente y futuro mezclados para que sea más variado.",
+              "isCorrect": false,
+              "wrongHintBrief": "Mezclar tiempos sin intención narrativa hace que el lector se pierda en la escena."
+            }
+          ],
+          "positiveFeedback": "¡Salto corregido! Como el relato arranca con «Ayer entramos», mantener «encendimos» y «descubrimos» en pasado da coherencia total a la escena.",
+          "missionConnection": "Esta revisión rápida de verbos evitará el error más común de todo el 1.º trimestre.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-1-3-1",
+              "stepTitle": "Paso 1 · Identificar el tiempo dominante",
+              "question": "La frase empieza diciendo «Ayer entramos…». ¿Qué tiempo manda en toda esa escena?",
+              "clue": "«Ayer» siempre señala lo que ya ocurrió.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "El pasado.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así que los otros dos verbos deben pasar también a pasado."
+                },
+                {
+                  "id": "s1b",
+                  "text": "El futuro.",
+                  "isRightDirection": false,
+                  "feedback": "«Ayer» no puede ir con futuro."
+                }
+              ]
+            },
+            {
+              "id": "s41-1-3-2",
+              "stepTitle": "Paso 2 · Ajustar los dos verbos intrusos",
+              "question": "¿Cómo pasan «encendemos» y «descubriremos» a pasado con «nosotros»?",
+              "clue": "Ayer nosotros...",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«encendimos» y «descubrimos».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la frase coherente."
+                },
+                {
+                  "id": "s2b",
+                  "text": "«encenderemos» y «descubrimos».",
+                  "isRightDirection": false,
+                  "feedback": "«Encenderemos» sigue siendo futuro."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-1-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Coherencia en presente",
+            "prompt": "Elige la versión coherente en PRESENTE de esta escena: «Leo la pista, giró la llave y abrirá el cofre»:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Leo la pista, giro la llave y abro el cofre.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Leí la pista, giro la llave y abro el cofre.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Leí» sigue en pasado mientras los otros están en presente."
+              },
+              {
+                "id": "rc",
+                "text": "«Leo la pista, girará la llave y abro el cofre.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Girará» salta al futuro y a otra persona."
+              }
+            ],
+            "positiveFeedback": "¡Coherencia impecable en presente!",
+            "socraticMiniHint": "Comprueba que los tres verbos sucedan «ahora mismo» con «yo»."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 1 · Reloj verbal afinado",
+        "prompt": "¿Qué tiempo verbal elegirías como dominante para tu Relato Base (pasado o presente) y por qué?"
+      }
+    },
+    {
+      "id": "e2-punto-coma",
+      "order": 2,
+      "title": "El laboratorio del punto y coma",
+      "subtitle": "Entrena el ritmo con percusión (coma = golpe corto, punto y coma = golpe medio) y da fluidez al relato",
+      "phase": "Exploración (5E: Explorar)",
+      "sessionsRef": "Sesión 3 · Actividad A3",
+      "icon": "Sparkles",
+      "accentColor": "rose",
+      "criterionIds": [
+        "9.1-pyc"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Función rítmica y organizadora del punto y coma (;) como pausa intermedia mayor que la coma.",
+      "introStory": "¡Sacamos instrumentos de percusión en clase! En la Sesión 3 (Ficha 3 · El laboratorio del punto y coma) comprobamos con el cuerpo que la coma es un golpe corto, el punto y coma un golpe medio y el punto un golpe fuerte, para dar ritmo a nuestras frases.",
+      "helperPoster": {
+        "title": "Cartel Rítmico · El Punto y Coma (;)",
+        "subtitle": "Pausa intermedia: mayor que la coma (,), menor que el punto (.)",
+        "items": [
+          {
+            "label": "COMA (,) · GOLPE CORTO",
+            "detail": "Separa elementos sencillos de una lista rápida."
+          },
+          {
+            "label": "PUNTO Y COMA (;) · GOLPE MEDIO",
+            "detail": "1) Separa elementos largos que ya llevan comas internas. 2) Une dos frases relacionadas sin cortarlas del todo."
+          },
+          {
+            "label": "DESPUÉS DE «;»",
+            "detail": "Siempre se continúa con MINÚSCULA (salvo nombre propio)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c41-2-1",
+          "conceptTag": "punto-coma-enumeracion-compleja",
+          "conceptLabel": "Usar el punto y coma en enumeraciones que ya llevan comas",
+          "type": "editing-lab",
+          "typeLabel": "Percusión y ritmo",
+          "criterionId": "9.1-pyc",
+          "oaId": "OA2",
+          "saberBasico": "D · Punto y coma en enumeraciones complejas con comas internas (A3)",
+          "prompt": "En la Ficha 3 queremos enumerar los tres objetos que sacamos de la cápsula, y cada objeto ya lleva una explicación con coma. ¿Dónde brilla el punto y coma (;) para dar ritmo y claridad?",
+          "contextCard": {
+            "badge": "Sesión 3 · Ficha 3 (El laboratorio del punto y coma)",
+            "title": "Enumeración compleja del relato",
+            "body": "Tres elementos largos: (1) una brújula dorada, sin aguja · (2) un mapa antiguo, con el borde quemado · (3) una cinta de audio, marcada con un número.",
+            "highlight": "Riesgo de aula: poner solo comas y mezclar todo. Usa «;» (golpe medio) entre bloques que ya tienen coma."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Dentro hallaron una brújula dorada, sin aguja; un mapa antiguo, con el borde quemado; y una cinta de audio, marcada con un número.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Dentro hallaron una brújula dorada, sin aguja, un mapa antiguo, con el borde quemado, y una cinta de audio, marcada con un número.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Con seis comas iguales cuesta distinguir dónde acaba un objeto y empieza el siguiente."
+            },
+            {
+              "id": "c",
+              "text": "«Dentro; hallaron; una; brújula; dorada; y; un; mapa.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Nunca ponemos punto y coma entre cada palabra suelta: corta el ritmo sin sentido."
+            }
+          ],
+          "positiveFeedback": "¡Ritmo de percusión exacto! El punto y coma separa los tres objetos principales (golpe medio) mientras la coma marca los detalles internos (golpe corto).",
+          "missionConnection": "Esta puntuación avanzada hará que tu Relato Base se lea con el ritmo buscado (Nivel 4).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-2-1-1",
+              "stepTitle": "Paso 1 · Distinguir bloques grandes",
+              "question": "Si cada objeto de la lista ya contiene una coma («una brújula dorada, sin aguja»), ¿qué signo separa mejor un objeto del siguiente?",
+              "clue": "Necesitamos una pausa un poco mayor que la coma.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "El punto y coma (;), que marca un golpe medio entre bloques.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así el lector ve de golpe los tres objetos."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Poner punto y coma después de absolutamente todas las palabras.",
+                  "isRightDirection": false,
+                  "feedback": "Eso rompe la frase en trocitos ilegibles."
+                }
+              ]
+            },
+            {
+              "id": "s41-2-1-2",
+              "stepTitle": "Paso 2 · Comprobar mayúsculas",
+              "question": "Después del punto y coma («; un mapa antiguo»), ¿escribimos con minúscula o mayúscula?",
+              "clue": "Mira el cartel rítmico de esta estación.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Con minúscula (salvo si es nombre propio).",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la oración bien puntuada."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Siempre con mayúscula.",
+                  "isRightDirection": false,
+                  "feedback": "Tras punto y seguido va mayúscula, pero tras punto y coma sigue minúscula."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-2-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Lista con «;»",
+            "prompt": "¿Cuál de estas frases usa bien el punto y coma para separar equipos y funciones?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Ana escribió el inicio, lleno de intriga; Leo grabó el podcast, con efectos de lluvia; y Vera diseñó el QR.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Ana; escribió el inicio y Leo; grabó el podcast.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Nunca separamos el sujeto («Ana») de su verbo («escribió») con coma ni con punto y coma."
+              },
+              {
+                "id": "rc",
+                "text": "«Ana escribió el inicio Leo grabó el podcast Vera diseñó el QR.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Faltan todos los signos de puntuación."
+              }
+            ],
+            "positiveFeedback": "¡Claridad y ritmo de 10!",
+            "socraticMiniHint": "Busca los «;» que separan los tres bloques largos con comas internas."
+          }
+        },
+        {
+          "id": "c41-2-2",
+          "conceptTag": "punto-coma-ideas-relacionadas",
+          "conceptLabel": "Unir dos oraciones muy relacionadas con punto y coma",
+          "type": "classification",
+          "typeLabel": "Pausa intermedia",
+          "criterionId": "9.1-pyc",
+          "oaId": "OA2",
+          "saberBasico": "D · Punto y coma para enlazar ideas estrechamente vinculadas y dar suspense",
+          "prompt": "En un momento de misterio del relato queremos unir dos ideas muy conectadas con una pausa media que mantenga la tensión. ¿Dónde funciona mejor el punto y coma?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«La puerta del faro seguía cerrada con candado; sin embargo, desde el interior llegaba el sonido de un reloj antiguo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«La puerta del faro; seguía cerrada con candado.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Nunca se pone punto y coma entre el sujeto («La puerta del faro») y el verbo («seguía»)."
+            },
+            {
+              "id": "c",
+              "text": "«La puerta del faro seguía cerrada;» (al final absoluto de todo el texto).",
+              "isCorrect": false,
+              "wrongHintBrief": "Al final de un texto siempre va punto final, nunca punto y coma."
+            }
+          ],
+          "positiveFeedback": "¡Excelente uso expresivo! Antes de «sin embargo» en una frase larga, el punto y coma marca la pausa exacta de suspense.",
+          "missionConnection": "Unir dos ideas relacionadas con «; sin embargo,» dará un toque literario a tu Relato Base.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-2-2-1",
+              "stepTitle": "Paso 1 · Regla de oro",
+              "question": "¿Se puede poner un punto y coma justo entre el sujeto («La puerta del faro») y su verbo («seguía»)?",
+              "clue": "Sujeto y verbo van siempre unidos.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, nunca se corta sujeto y verbo con coma ni punto y coma.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y tampoco termina un texto con punto y coma."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, queda muy bien cortar el sujeto del verbo.",
+                  "isRightDirection": false,
+                  "feedback": "Cortar sujeto y verbo es un error grave de puntuación."
+                }
+              ]
+            },
+            {
+              "id": "s41-2-2-2",
+              "stepTitle": "Paso 2 · Antes de «sin embargo»",
+              "question": "Mira «…cerrada con candado; sin embargo, desde el interior…». ¿Qué aporta esa pausa intermedia?",
+              "clue": "Prepara el giro de misterio.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Una pausa media elegante que conecta la puerta cerrada con el misterio del sonido interior.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No sirve para nada.",
+                  "isRightDirection": false,
+                  "feedback": "Da exactamente el ritmo de intriga que busca un buen narrador."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-2-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · ¿Cuándo NO usar «;»?",
+            "prompt": "¿En cuál de estos casos está MAL usado el punto y coma?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«El relojero antiguo; guardó la pista en la caja.» (Separa sujeto y verbo).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Buscamos en el sótano, entre cajas polvorientas; en el desván, junto a los mapas; y en el jardín.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Ahí está muy bien usado porque separa elementos largos con comas."
+              },
+              {
+                "id": "rc",
+                "text": "«El cielo se cubrió de nubes oscuras; pronto empezó a soplar un viento frío.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Ahí está bien usado porque une dos oraciones completas muy relacionadas."
+              }
+            ],
+            "positiveFeedback": "¡Exacto! Nunca separamos el sujeto del verbo con punto y coma.",
+            "socraticMiniHint": "Busca la frase donde el «;» parte el sujeto de su verbo."
+          }
+        },
+        {
+          "id": "c41-2-3",
+          "conceptTag": "autochequeo-ritmo-puntuacion",
+          "conceptLabel": "Elegir entre coma, punto y coma y punto según el ritmo buscado",
+          "type": "decision",
+          "typeLabel": "Autochequeo de ritmo",
+          "criterionId": "9.1-pyc",
+          "oaId": "OA2",
+          "saberBasico": "D · Diferenciar coma (golpe corto), punto y coma (medio) y punto (fuerte) (A3)",
+          "prompt": "En el autochequeo final de la Sesión 3 (últimos 5 minutos) revisas tu frase: «El viento apagó las farolas del puerto ___ nadie se atrevió a acercarse al espigón». Quieres unir ambas ideas manteniendo una pausa media y continuar con «nadie» en minúscula. ¿Qué signo eliges?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Punto y coma (;), porque son dos oraciones completas muy relacionadas (causa-efecto) y exige una pausa mayor que la coma manteniendo la continuidad con minúscula.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Ningún signo, pegar «puerto nadie» sin pausa.",
+              "isCorrect": false,
+              "wrongHintBrief": "Pegar dos oraciones sin signo confunde al lector."
+            },
+            {
+              "id": "c",
+              "text": "Punto y seguido (.) dejando «nadie» en minúscula.",
+              "isCorrect": false,
+              "wrongHintBrief": "Después de un punto siempre obligatoriamente va mayúscula («Nadie»)."
+            }
+          ],
+          "positiveFeedback": "¡Oído rítmico sobresaliente! El punto y coma encaja aquí como un guante: pausa intermedia, relación directa y minúscula a continuación.",
+          "missionConnection": "Ya dominas las tres pausas (coma, punto y coma, punto) para el Taller de textualización.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-2-3-1",
+              "stepTitle": "Paso 1 · Comprobar la pista de la minúscula",
+              "question": "Si después del signo viene «nadie» en minúscula, ¿puede ser un punto y seguido?",
+              "clue": "Tras punto siempre va mayúscula.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, el punto exige mayúscula; el punto y coma sí continúa en minúscula.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Primera pista resuelta."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, tras punto se escribe minúscula.",
+                  "isRightDirection": false,
+                  "feedback": "Recuerda la regla básica: tras punto siempre va mayúscula."
+                }
+              ]
+            },
+            {
+              "id": "s41-2-3-2",
+              "stepTitle": "Paso 2 · Confirmar la relación",
+              "question": "Que el viento apague las farolas y que nadie se acerque al espigón son dos oraciones completas muy relacionadas. ¿Qué signo da la pausa media exacta?",
+              "clue": "Golpe medio del juego de percusión.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "El punto y coma (;).",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No poner ningún signo.",
+                  "isRightDirection": false,
+                  "feedback": "Sin signo chocan las dos oraciones."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-2-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Escala de pausas",
+            "prompt": "Ordena de pausa más corta a pausa más larga los tres signos del juego de percusión de la Sesión 3:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Coma (,) → Punto y coma (;) → Punto (.).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Punto (.) → Coma (,) → Punto y coma (;).",
+                "isCorrect": false,
+                "wrongHintBrief": "El punto es la pausa más larga, no la más corta."
+              },
+              {
+                "id": "rc",
+                "text": "Los tres duran exactamente igual.",
+                "isCorrect": false,
+                "wrongHintBrief": "Cada signo marca un golpe distinto (corto, medio, fuerte)."
+              }
+            ],
+            "positiveFeedback": "¡Ritmo de puntuación dominado!",
+            "socraticMiniHint": "Golpe corto (,), golpe medio (;), golpe fuerte (.)."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 2 · Pausa con ritmo",
+        "prompt": "¿Cómo explicarías a un alumno de 3.º la diferencia entre una coma y un punto y coma?"
+      }
+    },
+    {
+      "id": "e3-concordancias",
+      "order": 3,
+      "title": "Detective de concordancias",
+      "subtitle": "Caza y justifica errores de número, género y persona incluso en oraciones extensas",
+      "phase": "Práctica guiada (5E: Explicar)",
+      "sessionsRef": "Sesión 4 · Actividad A4",
+      "icon": "Search",
+      "accentColor": "amber",
+      "criterionIds": [
+        "9.1-con"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Concordancia nominal y verbal (número, género, persona) en oraciones extensas con justificación razonada.",
+      "introStory": "En frases cortas casi nunca fallamos, pero cuando una oración de nuestro relato es larga el verbo puede despistarse lejos del sujeto. En la Sesión 4 (Ficha 4) usamos el «detector de concordancias» para cazar errores y explicar POR QUÉ estaban mal.",
+      "helperPoster": {
+        "title": "Cartel · Detector de Concordancias",
+        "subtitle": "No basta corregir de oído: explica qué fallaba (número, género o persona)",
+        "items": [
+          {
+            "label": "NÚMERO (S / P)",
+            "detail": "«Las pistas secretas… llevaron» (sujeto plural → verbo plural)."
+          },
+          {
+            "label": "GÉNERO (M / F)",
+            "detail": "«La antigua torre iluminada» (todos en femenino singular)."
+          },
+          {
+            "label": "PERSONA (1.ª/2.ª/3.ª)",
+            "detail": "«Mis amigos y yo descubrimos…» (yo + otros = nosotros, 1.ª plural)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c41-3-1",
+          "conceptTag": "concordancia-oracion-extensa",
+          "conceptLabel": "Mantener la concordancia sujeto-verbo en una oración larga",
+          "type": "editing-lab",
+          "typeLabel": "Detective de concordancias",
+          "criterionId": "9.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Concordancia de número en oraciones extensas con justificación (A4)",
+          "prompt": "Pasa el detector de concordancias por esta oración extensa de la Ficha 4: «Las páginas amarillentas del cuaderno escondido bajo el faro mostraba un mapa secreto». ¿Qué opción corrige Y justifica bien el error?",
+          "contextCard": {
+            "badge": "Sesión 4 · Ficha 4 (Detective de concordancias)",
+            "title": "Trampa del complemento cercano",
+            "body": "«Las páginas amarillentas [del cuaderno escondido bajo el faro] mostraba un mapa secreto.»",
+            "highlight": "Riesgo de aula: concordar el verbo con «faro» (singular) en vez de con el verdadero sujeto («Las páginas», plural)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Cambiar «mostraba» por «mostraban», porque el sujeto es «Las páginas amarillentas» (plural), no «el faro» (singular).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Dejar «mostraba» porque va justo al lado de «el faro», que es singular.",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Esa es la trampa de las oraciones extensas! El faro no mostraba el mapa: lo mostraban «las páginas»."
+            },
+            {
+              "id": "c",
+              "text": "Cambiar «mostraba» por «mostraban» porque «suena mejor», sin identificar el sujeto.",
+              "isCorrect": false,
+              "wrongHintBrief": "Recuerda la nota de S4: hay que explicar qué no concordaba (número del sujeto «las páginas»)."
+            }
+          ],
+          "positiveFeedback": "¡Detective de nivel 4! No caíste en la trampa de «el faro», localizaste el verdadero sujeto («Las páginas amarillentas», plural) y justificaste la concordancia.",
+          "missionConnection": "Esta precisión te permite escribir oraciones complejas y correctas sin fallos en tu Relato Base.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-3-1-1",
+              "stepTitle": "Paso 1 · ¿Quién realiza la acción?",
+              "question": "En esa oración larga, ¿qué es lo que mostraba un mapa secreto: el faro o las páginas amarillentas?",
+              "clue": "Haz la pregunta al verbo: ¿qué mostraba el mapa?",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«Las páginas amarillentas» (que está en plural).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Aunque esté lejos del verbo, sigue siendo el sujeto."
+                },
+                {
+                  "id": "s1b",
+                  "text": "«El faro».",
+                  "isRightDirection": false,
+                  "feedback": "«Bajo el faro» solo dice dónde estaba escondido el cuaderno."
+                }
+              ]
+            },
+            {
+              "id": "s41-3-1-2",
+              "stepTitle": "Paso 2 · Justificar el arreglo",
+              "question": "Como «Las páginas amarillentas» es plural, ¿cómo queda el verbo y por qué?",
+              "clue": "Concordancia de número sujeto-verbo.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«mostraban», para concordar en número (plural) con su sujeto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "«mostraba», en singular.",
+                  "isRightDirection": false,
+                  "feedback": "Plural + singular rompe la concordancia."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-3-1",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Sujeto lejano",
+            "prompt": "Corrige la concordancia en «Los mensajes misteriosos de la cápsula transmedia sorprendió a toda la clase»:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Los mensajes misteriosos de la cápsula transmedia sorprendieron a toda la clase.» (Sujeto plural → verbo plural).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Los mensajes misteriosos de la cápsula transmedia sorprendió a toda la clase.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Sorprendió» está en singular, pero el sujeto «Los mensajes» es plural."
+              },
+              {
+                "id": "rc",
+                "text": "«Los mensajes misteriosas de la cápsula sorprendieron.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Mensajes» es masculino plural («misteriosos»), no femenino."
+              }
+            ],
+            "positiveFeedback": "¡Caza perfecta del sujeto lejano!",
+            "socraticMiniHint": "Pregunta: ¿quiénes sorprendieron a la clase? «Los mensajes» (plural)."
+          }
+        },
+        {
+          "id": "c41-3-2",
+          "conceptTag": "concordancia-persona-compuesta",
+          "conceptLabel": "Concordancia de persona cuando el sujeto incluye «y yo»",
+          "type": "editing-lab",
+          "typeLabel": "Persona y número",
+          "criterionId": "9.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Concordancia de persona verbal en sujetos compuestos (A4)",
+          "prompt": "En el taller de la Ficha 4 aparece: «Mi hermana y yo descifraron el código QR antes del anochecer». ¿Cuál es la corrección justificada?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Mi hermana y yo desciframos el código QR», porque «mi hermana y yo» equivale a «nosotros/nosotras» (1.ª persona del plural), no a «ellos» (3.ª persona).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Mi hermana y yo descifré el código QR», porque acaba en «yo».",
+              "isCorrect": false,
+              "wrongHintBrief": "Son dos personas (mi hermana + yo), así que el verbo no puede ir en singular («descifré»)."
+            },
+            {
+              "id": "c",
+              "text": "«Mi hermana y yo descifrasteis el código QR».",
+              "isCorrect": false,
+              "wrongHintBrief": "«Descifrasteis» es 2.ª persona («vosotros»), pero tú estás incluido («yo»)."
+            }
+          ],
+          "positiveFeedback": "¡Justificación de 10! Siempre que el sujeto incluye «y yo», el verbo va en 1.ª persona del plural («nosotros/as» → «desciframos»).",
+          "missionConnection": "Muy útil si narras tu Relato Base en primera persona junto a otros personajes.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-3-2-1",
+              "stepTitle": "Paso 1 · Sustituir por un pronombre",
+              "question": "¿Por qué pronombre personal puedes sustituir «Mi hermana y yo»?",
+              "clue": "Tú estás dentro del grupo.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Por «nosotros / nosotras» (1.ª persona del plural).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Y con «nosotros» el verbo es «desciframos»."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Por «ellos».",
+                  "isRightDirection": false,
+                  "feedback": "«Ellos» sería si tú no estuvieras en el grupo."
+                }
+              ]
+            },
+            {
+              "id": "s41-3-2-2",
+              "stepTitle": "Paso 2 · Nombrar el tipo de fallo",
+              "question": "Entre número, género y persona, ¿qué fallaba en «descifraron» (ellos) frente a «desciframos» (nosotros)?",
+              "clue": "Ambos son plural, pero cambia la persona.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Fallaba la PERSONA (3.ª plural en vez de 1.ª plural).",
+                  "isRightDirection": true,
+                  "feedback": "¡Excelente razonamiento! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Fallaba el género.",
+                  "isRightDirection": false,
+                  "feedback": "Los verbos en pasado simple no cambian de género; fallaba la persona."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-3-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Sujeto compuesto",
+            "prompt": "Completa correctamente: «Hugo, Nora y yo ______ el vídeo del portal mágico».",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«grabamos» (1.ª persona plural = nosotros).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«grabaron» (3.ª persona plural = ellos).",
+                "isCorrect": false,
+                "wrongHintBrief": "Al aparecer «y yo», te incluyes tú («nosotros»)."
+              },
+              {
+                "id": "rc",
+                "text": "«grabé» (1.ª persona singular = yo).",
+                "isCorrect": false,
+                "wrongHintBrief": "Son tres personas, no una sola."
+              }
+            ],
+            "positiveFeedback": "¡Clavado! «Hugo, Nora y yo» = «nosotros grabamos».",
+            "socraticMiniHint": "Sustituye «Hugo, Nora y yo» por un solo pronombre."
+          }
+        },
+        {
+          "id": "c41-3-3",
+          "conceptTag": "concordancia-nominal-extensa",
+          "conceptLabel": "Mantener género y número en descripciones largas",
+          "type": "editing-lab",
+          "typeLabel": "Caza doble",
+          "criterionId": "9.1-con",
+          "oaId": "OA3",
+          "saberBasico": "D · Concordancia nominal (género y número) en oraciones complejas (A4)",
+          "prompt": "Corrige los dos fallos de concordancia en esta frase larga: «Aquella vieja grabaciones de radio guardaban unas pistas valioso para resolver el enigma».",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Aquellas viejas grabaciones de radio guardaban unas pistas valiosas para resolver el enigma.» (Femenino plural en ambos grupos nominales).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Aquellas viejas grabaciones de radio guardaban unas pistas valioso para resolver el enigma.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Falta concordar «valiosas» con «unas pistas» (femenino plural)."
+            },
+            {
+              "id": "c",
+              "text": "«Aquella vieja grabaciones de radio guardaba unas pistas valiosas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Aquella vieja» (singular) sigue chocando con «grabaciones» (plural)."
+            }
+          ],
+          "positiveFeedback": "¡Doble caza perfecta! «Aquellas viejas grabaciones» y «unas pistas valiosas» concuerdan al 100 % en femenino plural.",
+          "missionConnection": "Con este ojo clínico, tu Relato Base quedará limpio de concordancias rotas.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-3-3-1",
+              "stepTitle": "Paso 1 · Primer grupo nominal",
+              "question": "Mira «Aquella vieja grabaciones». ¿«Grabaciones» es singular o plural?",
+              "clue": "Acaba en -es y lleva verbo «guardaban».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Femenino plural → «Aquellas viejas grabaciones».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Primer fallo cazado."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Masculino singular.",
+                  "isRightDirection": false,
+                  "feedback": "Decimos «la grabación / las grabaciones»: femenino plural."
+                }
+              ]
+            },
+            {
+              "id": "s41-3-3-2",
+              "stepTitle": "Paso 2 · Segundo grupo nominal",
+              "question": "Ahora revisa «unas pistas valioso». ¿Qué le falta al adjetivo «valioso»?",
+              "clue": "«Pistas» es femenino plural.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Pasar a femenino plural: «unas pistas valiosas».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la oración completamente corregida."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Está bien en masculino singular.",
+                  "isRightDirection": false,
+                  "feedback": "El adjetivo debe concordar en género y número con «pistas»."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-3-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Oración impecable",
+            "prompt": "¿Cuál de estas oraciones extensas NO tiene ningún error de concordancia?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Las antiguas notas escondidas detrás del reloj señalaban dos coordenadas exactas.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Las antiguas notas escondidas detrás del reloj señalaba dos coordenadas exactas.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Las antiguas notas» (plural) pide «señalaban»."
+              },
+              {
+                "id": "rc",
+                "text": "«Las antiguas notas escondido detrás del reloj señalaban dos coordenadas exacto.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Falta concordar «escondidas» y «exactas» en femenino plural."
+              }
+            ],
+            "positiveFeedback": "¡Detector de concordancias en nivel experto!",
+            "socraticMiniHint": "Revisa género/número en los dos grupos nominales y en el verbo."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 3 · Caza justificada",
+        "prompt": "¿Por qué en una oración larga es tan fácil equivocarse de concordancia y qué truco usarás para evitarlo?"
+      }
+    },
+    {
+      "id": "e4-arquitectos-borrador",
+      "order": 4,
+      "title": "Arquitectos del guion transmedia y Textualización",
+      "subtitle": "Planifica en la Ficha 5 qué información NUEVA aporta cada lenguaje y redacta tu Relato Base integrando todo",
+      "phase": "Construcción y Producción (5E: Explicar / Elaborar)",
+      "sessionsRef": "Sesiones 5–6 · Actividades A5 y A6",
+      "icon": "GitBranch",
+      "accentColor": "sky",
+      "criterionIds": [
+        "5.1-tra",
+        "9.1-tie"
+      ],
+      "oaIds": [
+        "OA4",
+        "OA1"
+      ],
+      "saberBasicoSummary": "Organizador de planificación transmedia (Ficha 5: texto ↔ expansión no redundante) y redacción del Relato Base (A6).",
+      "introStory": "¡A diseñar los planos! En la Sesión 5 rellenamos la Ficha 5 para decidir qué cuenta el Relato Base y qué pista NUEVA aporta el podcast, vídeo o croma. En la Sesión 6 redactamos el borrador del Relato Base partiendo del plan y cuidando tiempos, punto y coma y concordancia.",
+      "helperPoster": {
+        "title": "Organizador Transmedia · Ficha 5 y Borrador (S5–S6)",
+        "subtitle": "Planifica primero por metas cortas: el audiovisual añade, nunca repite",
+        "items": [
+          {
+            "label": "RELATO BASE (TEXTO)",
+            "detail": "Plantea el mundo, personajes, enigma y el punto exacto donde aparece el QR."
+          },
+          {
+            "label": "EXPANSIÓN (AUDIO/VÍDEO)",
+            "detail": "Aporta una pista secreta, un testigo, un mapa animado o un mensaje de voz NUEVO."
+          },
+          {
+            "label": "AL REDACTAR (S6)",
+            "detail": "Integra: 1) Tiempo verbal coherente · 2) Punto y coma con ritmo · 3) Concordancia limpia."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c41-4-1",
+          "conceptTag": "plan-no-redundante-ficha5",
+          "conceptLabel": "Planificar una expansión que aporte información nueva (Ficha 5)",
+          "type": "decision",
+          "typeLabel": "Arquitectos transmedia",
+          "criterionId": "5.1-tra",
+          "oaId": "OA4",
+          "saberBasico": "B · Coordinación creativa texto ↔ expansión sin redundancia (A5)",
+          "prompt": "Estás completando tu Ficha 5 sobre un reloj de la plaza que se detiene cada medianoche. El Relato Base ya cuenta que Martín descubre una inscripción en la base del reloj. ¿Qué Extensión Audiovisual (QR) logra una coordinación creativa de nivel 4?",
+          "contextCard": {
+            "badge": "Sesión 5 · Ficha 5 (Arquitectos del guion transmedia)",
+            "title": "Regla de oro de la Ficha 5",
+            "body": "Columna A: Qué cuenta el texto · Columna B: Qué información NUEVA aporta la expansión audiovisual.",
+            "highlight": "Riesgo de aula: que el audiovisual repita el texto."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Un podcast breve (QR) donde se oye la grabación oculta del antiguo relojero explicando el código secreto que hay que pulsar a medianoche (dato nuevo que no estaba en el texto).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Un audio donde Martín vuelve a leer exactamente el mismo párrafo del papel contando que encontró una inscripción.",
+              "isCorrect": false,
+              "wrongHintBrief": "Repetir el mismo párrafo del texto no aporta información nueva (Nivel 1)."
+            },
+            {
+              "id": "c",
+              "text": "Un vídeo corto contando un partido de fútbol que no tiene nada que ver con el reloj.",
+              "isCorrect": false,
+              "wrongHintBrief": "No encaja con la historia del Relato Base."
+            }
+          ],
+          "positiveFeedback": "¡Coordinación creativa de nivel 4! Texto y podcast suman piezas distintas y al juntarse resuelven el enigma del reloj.",
+          "missionConnection": "Con esta Ficha 5 tan clara, tu Relato Base y tu Atelier audiovisual encajarán a la perfección.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-4-1-1",
+              "stepTitle": "Paso 1 · Comprobar la novedad",
+              "question": "¿Cuál de las opciones ofrece al lector una pista que NO aparece escrita en el Relato Base y que hace avanzar el misterio del reloj?",
+              "clue": "Busca una revelación nueva ligada directamente al reloj.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "El audio del antiguo relojero revelando el código secreto de medianoche.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Además aprovecha la magia del sonido (la voz del relojero)."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Volver a leer el párrafo del papel.",
+                  "isRightDirection": false,
+                  "feedback": "Eso repite lo que el lector ya sabe."
+                }
+              ]
+            },
+            {
+              "id": "s41-4-1-2",
+              "stepTitle": "Paso 2 · Verificar el encaje",
+              "question": "¿Encaja esa grabación con la inscripción que encontró Martín en el Relato Base?",
+              "clue": "Conecta directamente el papel con el código QR.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Sí: el papel abre el enigma y el QR da la pieza sonora clave.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No, el partido de fútbol encaja mejor.",
+                  "isRightDirection": false,
+                  "feedback": "El partido de fútbol rompe totalmente la historia del reloj."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-4-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Elegir expansión en croma",
+            "prompt": "Si tu Relato Base cuenta que unos exploradores encuentran un portal detrás de la biblioteca, ¿qué escena en croma expande mejor el texto sin repetirlo?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Una transmisión en directo (croma) desde el otro lado del portal mostrando cómo es ese mundo flotante y enviando una señal de ayuda.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Grabar una foto fija del folio escrito sin decir nada nuevo.",
+                "isCorrect": false,
+                "wrongHintBrief": "No añade ningún contenido visual ni narrativo nuevo."
+              },
+              {
+                "id": "rc",
+                "text": "Cantar una canción aleatoria sin relación con el portal.",
+                "isCorrect": false,
+                "wrongHintBrief": "Debe coordinarse con el enigma del relato."
+              }
+            ],
+            "positiveFeedback": "¡Qué buen uso narrativo del croma!",
+            "socraticMiniHint": "Aprovecha el croma para mostrar el mundo nuevo que el texto solo insinuó."
+          }
+        },
+        {
+          "id": "c41-4-2",
+          "conceptTag": "integrar-gramatica-borrador",
+          "conceptLabel": "Redactar el Relato Base integrando tiempos, punto y coma y concordancia",
+          "type": "editing-lab",
+          "typeLabel": "Taller de textualización",
+          "criterionId": "5.1-tra",
+          "oaId": "OA4",
+          "saberBasico": "B/D · Redacción del borrador integrando Fichas 2–5 sin improvisar (A6)",
+          "prompt": "En la Sesión 6 redactas el borrador del Relato Base a partir de tu Ficha 5. ¿Cuál de estos fragmentos integra bien los tres aprendizajes gramaticales (tiempo coherente + punto y coma + concordancia) e invita al QR?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Las viejas puertas del faro crujieron al abrirse. Dentro había tres pistas: una brújula dorada, sin cristal; una carta húmeda, casi borrada; y un código QR grabado en la pared. Al escanearlo, sonó una voz inesperada…»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Las viejas puertas del faro crujió al abrirse y dentro hay tres pistas y una carta húmedo y mañana escanearon el QR.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Rompe la concordancia («puertas crujió», «carta húmedo»), mezcla tiempos (pasado-presente-futuro) y omite el punto y coma."
+            },
+            {
+              "id": "c",
+              "text": "Escribir sin mirar la Ficha 5 y olvidar dónde entra la expansión audiovisual del QR.",
+              "isCorrect": false,
+              "wrongHintBrief": "Si no dejas el gancho del QR en el Relato Base, los dos lenguajes quedan desconectados."
+            }
+          ],
+          "positiveFeedback": "¡Borrador magistral! Tiempos coherentes en pasado, enumeración con punto y coma, concordancia impecable y un gancho perfecto hacia el audio del QR.",
+          "missionConnection": "Este nivel de redacción te prepara para brillar en la mesa de «Críticos Amigos» (S7).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-4-2-1",
+              "stepTitle": "Paso 1 · Comprobar los 3 pilares gramaticales",
+              "question": "Revisa la primera opción: «crujieron / había / sonó» (pasado), «;» en la lista compleja y «Las viejas puertas… crujieron». ¿Cumple los tres pilares?",
+              "clue": "Tiempos (S2) + punto y coma (S3) + concordancia (S4).",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sí, cumple los tres pilares y además deja un gancho claro hacia el QR.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Gramática al servicio de la intriga transmedia."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, falta mezclar futuro y presente.",
+                  "isRightDirection": false,
+                  "feedback": "Justo evitamos mezclar tiempos sin sentido."
+                }
+              ]
+            },
+            {
+              "id": "s41-4-2-2",
+              "stepTitle": "Paso 2 · El puente al audiovisual",
+              "question": "¿Por qué funciona tan bien terminar el párrafo con «Al escanearlo, sonó una voz inesperada…»?",
+              "clue": "Conecta el papel con la expansión audiovisual.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Porque invita al lector a escanear el QR justo en el momento de máxima intriga.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora el fragmento ganador."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Porque hace que nadie quiera escanear el QR.",
+                  "isRightDirection": false,
+                  "feedback": "Al revés: despierta muchísima curiosidad por oír esa voz."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-4-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Vencer el bloqueo en S6",
+            "prompt": "En la Sesión 6 dispones de 35 minutos para redactar el borrador. ¿Cómo avanzas mejor sin dispersarte?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Partiendo de la Ficha 5 por metas cortas (inicio → enigma → gancho al QR) y usando voz a texto de apoyo si te ayuda.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Tirando la Ficha 5 y empezando a escribir sin plan.",
+                "isCorrect": false,
+                "wrongHintBrief": "Escribir sin plan provoca bloqueos y desconexión con el audiovisual."
+              },
+              {
+                "id": "rc",
+                "text": "Poniéndote a grabar el vídeo antes de haber escrito el Relato Base.",
+                "isCorrect": false,
+                "wrongHintBrief": "Primero cerramos y revisamos el Relato Base (S6–S7); la grabación llega en S8."
+              }
+            ],
+            "positiveFeedback": "¡Excelente gestión del proceso de escritura!",
+            "socraticMiniHint": "Plan (Ficha 5) + metas cortas = borrador fluido."
+          }
+        },
+        {
+          "id": "c41-4-3",
+          "conceptTag": "alternancia-intencionada-tiempos",
+          "conceptLabel": "Distinguir cambio accidental de alternancia verbal con intención narrativa (Nivel 4)",
+          "type": "case-analysis",
+          "typeLabel": "Nivel 4 · Tiempos",
+          "criterionId": "9.1-tie",
+          "oaId": "OA1",
+          "saberBasico": "D · Alternar tiempos con intención narrativa (por ejemplo, estilo directo o viveza) vs. error accidental",
+          "prompt": "La rúbrica de Nivel 4 dice: «Domina los tiempos y los alterna con intención narrativa». ¿En cuál de estos fragmentos el cambio de pasado a presente o futuro SÍ tiene intención narrativa clara y correcta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Lucía abrió la cápsula en silencio y leyó la nota en voz alta: “Si escuchas este audio hoy, mañana encontrarás la llave junto al reloj”.» (Narración en pasado + cita directa en presente y futuro).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Lucía abrió la cápsula y lee la nota y luego escuchará un ruido ayer.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Son saltos accidentales incoherentes («escuchará… ayer»)."
+            },
+            {
+              "id": "c",
+              "text": "«Lucía abrirá ayer la cápsula mientras leía mañana.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Chocan por completo los adverbios de tiempo con los verbos."
+            }
+          ],
+          "positiveFeedback": "¡Maestría narrativa! Narrar en pasado y usar presente/futuro dentro del mensaje citado entre comillas es una alternancia con plena intención narrativa.",
+          "missionConnection": "Este truco literario da muchísima viveza a las pistas secretas de tu historia.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-4-3-1",
+              "stepTitle": "Paso 1 · Comillas y mensaje",
+              "question": "Si el narrador cuenta en pasado («abrió», «leyó») y reproduce entre comillas un mensaje dirigido al lector («Si escuchas… mañana encontrarás»), ¿tiene lógica ese cambio?",
+              "clue": "Una nota o un diálogo reproduce las palabras tal como suenan en ese instante.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sí, porque la narración se mantiene en pasado y las comillas reproducen la voz viva del mensaje.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso no es un descuido, sino un recurso narrativo de nivel 4."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, es igual de confuso que decir «abrirá ayer».",
+                  "isRightDirection": false,
+                  "feedback": "«Abrirá ayer» es imposible; en cambio, citar un mensaje entre comillas es totalmente correcto y expresivo."
+                }
+              ]
+            },
+            {
+              "id": "s41-4-3-2",
+              "stepTitle": "Paso 2 · Verificar el texto",
+              "question": "¿Cuál de las opciones muestra esa alternancia controlada y clara?",
+              "clue": "Busca el mensaje entre comillas bien delimitado.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La opción con «abrió / leyó» y la nota entre comillas en presente y futuro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Márcala ahora."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La que dice «escuchará un ruido ayer».",
+                  "isRightDirection": false,
+                  "feedback": "Ahí hay una contradicción temporal clara."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-4-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Cita con viveza",
+            "prompt": "¿Por qué funciona bien «El guardián susurró: “¡Corre, la puerta se cierra ahora mismo!”»?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Porque el narrador mantiene el pasado («susurró») y el diálogo directo usa presente («se cierra») para dar viveza y urgencia.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Porque es un error accidental que hay que borrar.",
+                "isCorrect": false,
+                "wrongHintBrief": "En estilo directo el presente dentro de las comillas es perfectamente correcto."
+              },
+              {
+                "id": "rc",
+                "text": "Porque faltan los verbos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Tiene verbos muy claros y bien conjugados."
+              }
+            ],
+            "positiveFeedback": "¡Dominas el nivel 4 de tiempos verbales!",
+            "socraticMiniHint": "Distingue la voz del narrador de las palabras directas del personaje."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 4 · Dos lenguajes en sintonía",
+        "prompt": "¿Qué pista o escena NUEVA guardará tu código QR que no revelarás en el Relato Base?"
+      }
+    },
+    {
+      "id": "e5-criticos-atelier",
+      "order": 5,
+      "title": "Mesa de «Críticos Amigos» y Atelier audiovisual",
+      "subtitle": "Usa la escalera de retroalimentación en trío y produce tu expansión (podcast, vídeo o croma) con buena prosodia",
+      "phase": "Revisión y Producción Multimodal (5E: Elaborar)",
+      "sessionsRef": "Sesiones 7–8 · Actividades A7 y A8",
+      "icon": "Video",
+      "accentColor": "teal",
+      "criterionIds": [
+        "9.2-rev",
+        "3.1-aud"
+      ],
+      "oaIds": [
+        "OA5",
+        "OA6"
+      ],
+      "saberBasicoSummary": "Coevaluación con escalera de retroalimentación (puntuación y concordancia) y producción audiovisual con prosodia (Ficha 6).",
+      "introStory": "En la Sesión 7 nos sentamos en tríos en la mesa de «Críticos Amigos» para subir la escalera de retroalimentación y dejar cerrado el texto. Así, en la Sesión 8 (Atelier audiovisual), toda la energía va a grabar nuestro podcast, vídeo o croma con gran prosodia.",
+      "helperPoster": {
+        "title": "Escalera de Retroalimentación y Atelier · S7–S8",
+        "subtitle": "Cierra el texto en S7 para que lo técnico no se coma el tiempo en S8",
+        "items": [
+          {
+            "label": "1. CLARIFICAR",
+            "detail": "«¿En qué momento exacto del relato entra el código QR?»"
+          },
+          {
+            "label": "2. VALORAR",
+            "detail": "«Me ha atrapado mucho el misterio del faro y el ritmo de tu inicio.»"
+          },
+          {
+            "label": "3. SUGERIR MEJORA",
+            "detail": "«Cambia “las llaves brillaba” por “brillaban” y pon “;” en la enumeración.»"
+          },
+          {
+            "label": "ATELIER (S8)",
+            "detail": "Graba podcast, vídeo o croma ensayando prosodia (volumen, pausas, emoción)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c41-5-1",
+          "conceptTag": "escalera-retroalimentacion",
+          "conceptLabel": "Aplicar los 3 peldaños de la escalera en «Críticos Amigos»",
+          "type": "case-analysis",
+          "typeLabel": "Pausa emocional · Críticos Amigos",
+          "criterionId": "9.2-rev",
+          "oaId": "OA5",
+          "saberBasico": "D · Escalera de retroalimentación (clarificar, valorar, mejorar) evitando la crítica vaga (A7)",
+          "prompt": "En la mesa de «Críticos Amigos» (Sesión 7) revisas el borrador de un compañero: tiene gran intriga, pero falla una concordancia («los mapas antiguo») y falta un punto y coma en una lista larga. ¿Qué intervención aplica la escalera de retroalimentación?",
+          "contextCard": {
+            "badge": "Sesión 7 · Mesa de «Críticos Amigos»",
+            "title": "Tres peldaños que ayudan de verdad",
+            "body": "Clarificar (preguntar) → Valorar (destacar aciertos) → Sugerir mejora concreta de puntuación y concordancia.",
+            "highlight": "Riesgo de aula: crítica vaga («está bien» o «está mal»)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«¿El vídeo del QR entra justo al abrir el cofre? (Clarificar). Me encanta el suspense del inicio (Valorar). Como mejora concreta, cambia “los mapas antiguo” por “antiguos” y pon punto y coma en la lista del segundo párrafo (Mejorar).»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Está muy chulo, no cambies nada» sin revisar el checklist de puntuación y concordancia.",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una crítica vaga que deja errores en el texto antes de publicarlo."
+            },
+            {
+              "id": "c",
+              "text": "«No me gusta tu historia, bórrala entera y haz otra de coches.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No respeta la obra del autor ni sigue los peldaños de ayuda de la escalera."
+            }
+          ],
+          "positiveFeedback": "¡Escalera subida con maestría! Clarificaste una duda, valoraste un acierto y diste dos mejoras exactas de concordancia y puntuación.",
+          "missionConnection": "Esta coevaluación hace que todos los relatos lleguen impecables a la Gala Transmedia.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-5-1-1",
+              "stepTitle": "Paso 1 · Los tres peldaños",
+              "question": "¿En qué orden funcionan mejor los tres peldaños de la escalera de retroalimentación?",
+              "clue": "Primero entender, luego reconocer lo bueno y después sugerir mejoras.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "1. Clarificar · 2. Valorar · 3. Sugerir una mejora concreta.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así el autor recibe la mejora con confianza y claridad."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Decir solo «está bien» sin mirar el texto.",
+                  "isRightDirection": false,
+                  "feedback": "Eso evita los tres peldaños y no mejora el borrador."
+                }
+              ]
+            },
+            {
+              "id": "s41-5-1-2",
+              "stepTitle": "Paso 2 · Foco de la Sesión 7",
+              "question": "¿En qué dos aspectos lingüísticos pone especial foco el checklist de «Críticos Amigos» en SA1?",
+              "clue": "Repasa las Estaciones 2 y 3.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "En puntuación (punto y coma, puntos) y concordancia (además de tiempos verbales).",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la intervención completa."
+                },
+                {
+                  "id": "s2b",
+                  "text": "En cambiar el tema de la historia por coches.",
+                  "isRightDirection": false,
+                  "feedback": "Respetamos siempre la creatividad del autor."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-5-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Incorporar mejoras",
+            "prompt": "En los últimos 5 minutos de la Sesión 7 ya tienes el checklist con dos mejoras concretas de tu trío. ¿Qué haces?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Incorporarlas enseguida en tu Relato Base para dejar el texto cerrado antes del Atelier audiovisual (S8).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Guardar el checklist sin tocar ni una coma del borrador.",
+                "isCorrect": false,
+                "wrongHintBrief": "Si no aplicas las mejoras, los errores pasarán a la publicación final."
+              },
+              {
+                "id": "rc",
+                "text": "Dejar las correcciones para la Sesión 8 en medio de la grabación.",
+                "isCorrect": false,
+                "wrongHintBrief": "En S8 el texto debe estar ya cerrado para aprovechar todo el tiempo grabando."
+              }
+            ],
+            "positiveFeedback": "¡Organización impecable de autor!",
+            "socraticMiniHint": "Cerrar el texto en S7 libera toda la S8 para tu producción audiovisual."
+          }
+        },
+        {
+          "id": "c41-5-2",
+          "conceptTag": "organizar-atelier-audiovisual",
+          "conceptLabel": "Gestionar el Atelier audiovisual sin que lo técnico se coma el tiempo",
+          "type": "decision",
+          "typeLabel": "Atelier audiovisual",
+          "criterionId": "3.1-aud",
+          "oaId": "OA6",
+          "saberBasico": "B · Producción de la expansión (podcast, vídeo o croma) cuidando tiempo y prosodia (A8)",
+          "prompt": "Llega la Sesión 8 (Atelier audiovisual · Ficha 6) con Chromebooks, grabadora y croma. ¿Qué plan de trabajo evita el riesgo de que lo técnico se coma los 35 minutos y garantiza una expansión cuidada?",
+          "contextCard": {
+            "badge": "Sesión 8 · Ficha 6 (Atelier audiovisual)",
+            "title": "Del guion breve a la grabación limpia",
+            "body": "El texto ya está cerrado en S7. En S8 producimos la expansión (30–60 s) cuidando la prosodia y el sonido.",
+            "highlight": "Riesgo de aula: que lo técnico se coma el tiempo y quede una grabación inaudible o a medias."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Llevar el breve guion de la expansión listo desde la Ficha 5, ensayar una vez la prosodia (volumen, pausas y entonación), hacer una prueba corta de sonido y grabar limpio sin perder tiempo en mil filtros.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Pasar 30 minutos probando efectos especiales aleatorios y grabar la voz deprisa y sin ensayar en el último minuto.",
+              "isCorrect": false,
+              "wrongHintBrief": "Los efectos nunca salvan una voz inaudible o sin preparar."
+            },
+            {
+              "id": "c",
+              "text": "Grabar en medio del ruido más fuerte del aula sin comprobar si se oye la voz.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una expansión inaudible impide disfrutar de la pista nueva en la Gala."
+            }
+          ],
+          "positiveFeedback": "¡Producción de estudio! Priorizar el guion breve, la prueba de sonido y una prosodia expresiva asegura un resultado de nivel 4.",
+          "missionConnection": "Tu expansión audiovisual sonará o se verá nítida al escanear el QR en la Gala.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-5-2-1",
+              "stepTitle": "Paso 1 · Lo esencial frente a lo accesorio",
+              "question": "En una grabación de 45 segundos para el QR, ¿qué es más importante: que la voz se oiga clara y emocionante o poner 20 filtros visuales?",
+              "clue": "Piensa en el público de la Gala Transmedia.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Que la voz y la información nueva lleguen claras, con buena prosodia y sin ruido.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Lo técnico está al servicio de la historia, no al revés."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Poner 20 filtros aunque no se entienda ninguna palabra.",
+                  "isRightDirection": false,
+                  "feedback": "Si no se entiende la pista, falla el propósito transmedia."
+                }
+              ]
+            },
+            {
+              "id": "s41-5-2-2",
+              "stepTitle": "Paso 2 · Prueba de sonido",
+              "question": "¿Por qué conviene hacer una prueba de 5 segundos antes de la toma definitiva?",
+              "clue": "Evita descubrir tarde que el micrófono estaba lejos o había ruido.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Para comprobar volumen, claridad y distancia al micrófono antes de grabar la escena entera.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Marca ahora el mejor plan de trabajo."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Para perder tiempo.",
+                  "isRightDirection": false,
+                  "feedback": "Ahorra tiempo porque evita repetir tomas estropeadas."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-5-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Triple opción DUA",
+            "prompt": "¿Qué tres opciones de expansión audiovisual ofrece el Atelier de la Sesión 8 para que cada alumno elija su canal más fuerte?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Podcast (audio), vídeo o escena en croma.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Solo un examen de memoria en silencio.",
+                "isCorrect": false,
+                "wrongHintBrief": "Trabajamos una producción multimodal expresiva."
+              },
+              {
+                "id": "rc",
+                "text": "Copiar el diccionario a mano.",
+                "isCorrect": false,
+                "wrongHintBrief": "Elegimos entre podcast, vídeo o croma."
+              }
+            ],
+            "positiveFeedback": "¡Triple canal DUA perfectamente claro!",
+            "socraticMiniHint": "Recuerda las tres opciones de la Ficha 6: podcast, vídeo o..."
+          }
+        },
+        {
+          "id": "c41-5-3",
+          "conceptTag": "prosodia-expansion-audiovisual",
+          "conceptLabel": "Cuidar la prosodia en la grabación de la pista",
+          "type": "case-analysis",
+          "typeLabel": "Prosodia en estudio",
+          "criterionId": "3.1-aud",
+          "oaId": "OA6",
+          "saberBasico": "B · Uso expresivo de ritmo, entonación y pausas en la expansión (A8)",
+          "prompt": "Estás grabando el audio del QR donde un explorador descubre un pasadizo secreto bajo la biblioteca: «¡Silencio! Escucha… las baldosas acaban de moverse». ¿Qué prosodia capta mejor a la audiencia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bajar ligeramente el tono con tensión en «¡Silencio!», hacer una pausa real tras «Escucha…» y pronunciar claro y con asombro «las baldosas acaban de moverse».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leer toda la frase rapidísimo con voz monótona de lista de la compra.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una voz monótona apaga todo el misterio de la escena."
+            },
+            {
+              "id": "c",
+              "text": "Susurrar tan bajito que la grabadora no capte ni una sílaba.",
+              "isCorrect": false,
+              "wrongHintBrief": "Incluso en un momento de suspense la voz debe ser perfectamente audible y clara."
+            }
+          ],
+          "positiveFeedback": "¡Prosodia de cine! Combinaste matiz emocional, pausa de suspense y perfecta dicción audible.",
+          "missionConnection": "Esta grabación hará que toda la clase se quede boquiabierta en la Gala Transmedia.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-5-3-1",
+              "stepTitle": "Paso 1 · Los puntos suspensivos",
+              "question": "¿Qué te piden los puntos suspensivos en «Escucha… las baldosas…» cuando estás grabando?",
+              "clue": "Piensa en el efecto de expectación.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Hacer una breve pausa de suspense para atrapar la atención del oyente.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El silencio bien medido crea intriga."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Saltar corriendo a la palabra siguiente sin parar.",
+                  "isRightDirection": false,
+                  "feedback": "Sin pausa se pierde el suspense de los puntos suspensivos."
+                }
+              ]
+            },
+            {
+              "id": "s41-5-3-2",
+              "stepTitle": "Paso 2 · Claridad audible",
+              "question": "Si quieres sonar misterioso, ¿debes susurrar inaudible o hablar suave pero muy bien vocalizado?",
+              "clue": "El público debe entender cada palabra.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Hablar suave pero claro y audible, con entonación de asombro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Marca ahora la mejor opción."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Susurrar de forma que no se oiga nada.",
+                  "isRightDirection": false,
+                  "feedback": "Una grabación inaudible impide disfrutar de la pista."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-5-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Plan B de grabación",
+            "prompt": "Si el croma falla justo en la Sesión 8 (Plan B de aula), ¿cómo mantienes intacta tu expansión transmedia?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Cambiar el soporte a un podcast o vídeo sencillo con una ilustración de fondo, manteniendo intacta la información nueva y la prosodia.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Renunciar a hacer la expansión audiovisual.",
+                "isCorrect": false,
+                "wrongHintBrief": "Lo irrenunciable es expandir la historia en dos lenguajes, no una herramienta concreta."
+              },
+              {
+                "id": "rc",
+                "text": "Repetir en voz alta el texto sin añadir nada.",
+                "isCorrect": false,
+                "wrongHintBrief": "Seguimos aportando la pista nueva planificada en la Ficha 5."
+              }
+            ],
+            "positiveFeedback": "¡Gran flexibilidad creativa!",
+            "socraticMiniHint": "Cambia el medio técnico, pero conserva tu pista nueva y tu buena prosodia."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 5 · Mesa y Atelier",
+        "prompt": "¿Qué sugerencia de «Críticos Amigos» mejoró más tu Relato Base antes de grabar tu expansión?"
+      }
+    },
+    {
+      "id": "e6-gala-diana",
+      "order": 6,
+      "title": "Gala transmedia y Diana de metacognición",
+      "subtitle": "Comparte tu obra en dos lenguajes con código QR, valora con criterio y reflexiona con evidencias",
+      "phase": "Socialización y Cierre Metacognitivo (5E: Evaluar)",
+      "sessionsRef": "Sesiones 9–10 · Actividades A9 y A10",
+      "icon": "Megaphone",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "3.1-aud",
+        "9.2-rev"
+      ],
+      "oaIds": [
+        "OA6",
+        "OA5"
+      ],
+      "saberBasicoSummary": "Exposición expresiva en la Gala Transmedia con QR, valoración argumentada, Diana con evidencias y puente a SA2.",
+      "introStory": "¡Se abre el telón de la Gala Transmedia (Sesión 9)! Presentamos nuestro Relato Base junto a su Extensión Audiovisual y publicamos los códigos QR en el panel del aula. En la Sesión 10 cerramos con la Diana de metacognición y el puente hacia la SA2 («Detectives del saber digital»).",
+      "helperPoster": {
+        "title": "Gala Transmedia y Cierre · Sesiones 9 y 10",
+        "subtitle": "Expresividad al presentar, evidencias en la Diana y mirada hacia SA2",
+        "items": [
+          {
+            "label": "GALA TRANSMEDIA (S9)",
+            "detail": "Lectura expresiva del Relato Base (puede ser en pareja) + reproducción del audiovisual con QR."
+          },
+          {
+            "label": "ESCUCHA Y VALORACIÓN",
+            "detail": "Comenta qué relato te sorprendió explicando cómo encajaron sus dos lenguajes."
+          },
+          {
+            "label": "DIANA CON EVIDENCIA (S10)",
+            "detail": "Aporta una prueba concreta por cada casilla marcada y abre el puente a SA2."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c41-6-1",
+          "conceptTag": "presentacion-gala-transmedia",
+          "conceptLabel": "Presentar el relato y la expansión con expresividad y fluidez",
+          "type": "decision",
+          "typeLabel": "Gala transmedia",
+          "criterionId": "3.1-aud",
+          "oaId": "OA6",
+          "saberBasico": "B · Exposición oral expresiva y coordinación en directo con el audiovisual (A9)",
+          "prompt": "Llega tu turno en la Gala Transmedia (Sesión 9). ¿Qué puesta en escena logra una exposición expresiva que capta a la audiencia (Nivel 4)?",
+          "contextCard": {
+            "badge": "Sesión 9 · Gala transmedia",
+            "title": "Texto + Audiovisual en directo",
+            "body": "Mostramos el Relato Base, damos paso a la expansión (podcast, vídeo o croma) y dejamos el código QR publicado en el panel del aula.",
+            "highlight": "Riesgo de aula: leer sin expresividad. Se recuerda la prosodia y se puede leer en pareja si ayuda."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Leer el Relato Base con buena prosodia y pausas (o en pareja si da más seguridad), frenar en el gancho de intriga para reproducir la expansión del QR con el altavoz/proyector y agradecer la escucha.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Poner el vídeo sin explicar de qué va el relato y luego leer el papel rapidísimo sin levantar la vista.",
+              "isCorrect": false,
+              "wrongHintBrief": "Rompe la secuencia pensada en la Ficha 5 y resta expresividad a la presentación."
+            },
+            {
+              "id": "c",
+              "text": "No probar el enlace del QR ni el volumen del altavoz antes de salir.",
+              "isCorrect": false,
+              "wrongHintBrief": "Comprobar que el QR y el audio funcionan asegura que tu trabajo brille sin sobresaltos."
+            }
+          ],
+          "positiveFeedback": "¡Puesta en escena de estreno! Coordinar la lectura expresiva con el salto exacto al audiovisual atrapa a toda la clase.",
+          "missionConnection": "Tu obra publicada con QR quedará en el panel de 4.º para que la explore todo el colegio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-6-1-1",
+              "stepTitle": "Paso 1 · El momento exacto del salto",
+              "question": "¿Cuándo genera más emoción reproducir el podcast, vídeo o croma durante tu presentación?",
+              "clue": "Piensa en el gancho del Relato Base.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Justo cuando el Relato Base llega al momento de intriga que apunta al QR.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así el público vive el efecto transmedia en directo."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Antes de que nadie sepa de qué trata la historia.",
+                  "isRightDirection": false,
+                  "feedback": "Sin contexto del Relato Base, la pista audiovisual pierde su fuerza."
+                }
+              ]
+            },
+            {
+              "id": "s41-6-1-2",
+              "stepTitle": "Paso 2 · Apoyo ante los nervios",
+              "question": "Si sientes nervios al leer delante de toda la clase en S9, ¿qué apoyo permite la guía?",
+              "clue": "Mira la nota docente de la Sesión 9.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Leer en pareja cuidando la prosodia y disfrutando la presentación.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Marca ahora la mejor puesta en escena."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Leer en voz inaudible mirando al suelo.",
+                  "isRightDirection": false,
+                  "feedback": "Con apoyo de tu pareja y buena prosodia tu historia llegará con fuerza."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-6-1",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Valorar un relato compañero",
+            "prompt": "En los últimos 5 minutos de la Gala debes comentar un relato que te haya sorprendido y por qué. ¿Qué valoración es más rica?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Me sorprendió el relato del faro porque el texto dejaba el misterio abierto y el podcast del QR aportó la voz del antiguo farero resolviendo la pista.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Me gustó porque sí.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Conviene justificar qué te sorprendió en la coordinación de los dos lenguajes."
+              },
+              {
+                "id": "rc",
+                "text": "«No escuché a nadie.»",
+                "isCorrect": false,
+                "wrongHintBrief": "La escucha atenta es clave en toda Gala de aula."
+              }
+            ],
+            "positiveFeedback": "¡Valoración específica y motivadora!",
+            "socraticMiniHint": "Explica cómo encajaron texto y expansión audiovisual."
+          }
+        },
+        {
+          "id": "c41-6-2",
+          "conceptTag": "diana-evidencia-concreta",
+          "conceptLabel": "Completar la Diana de metacognición con una evidencia concreta",
+          "type": "case-analysis",
+          "typeLabel": "Diana de metacognición",
+          "criterionId": "9.2-rev",
+          "oaId": "OA5",
+          "saberBasico": "F · Autoevaluación rigurosa en la Diana con evidencias concretas (A10)",
+          "prompt": "En la Sesión 10 rellenas la Diana sobre la integración de texto, imagen y voz. ¿Qué alumno evita el riesgo de hacer la «diana a la ligera»?",
+          "contextCard": {
+            "badge": "Sesión 10 · Diana de metacognición",
+            "title": "Cada casilla lleva su prueba",
+            "body": "Evaluamos tiempos verbales, punto y coma, concordancia y coordinación transmedia aportando ejemplos reales de nuestro trabajo.",
+            "highlight": "Riesgo de aula: diana a la ligera. Pide una evidencia concreta por casilla."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Quien marca su nivel en cada eje y escribe una evidencia real: «En el borrador había mezclado pasado y presente y “Críticos Amigos” me ayudó a unificarlo en pasado y a usar un punto y coma en la lista de pistas».",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Quien rodea el 4 en todas las casillas sin leer y deja la reflexión escrita vacía.",
+              "isCorrect": false,
+              "wrongHintBrief": "Rellenar sin pensar ni aportar pruebas es hacer la diana a la ligera."
+            },
+            {
+              "id": "c",
+              "text": "Quien se pone un 1 en todo sin recordar ningún logro conseguido en las 10 sesiones.",
+              "isCorrect": false,
+              "wrongHintBrief": "La autoevaluación honesta reconoce tanto lo que costó como los logros reales."
+            }
+          ],
+          "positiveFeedback": "¡Metacognición de nivel 4! Aportar una evidencia concreta de tu propio texto demuestra conciencia real de tu aprendizaje.",
+          "missionConnection": "Esta reflexión cierra con rigor tu proceso como autor multimodal.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-6-2-1",
+              "stepTitle": "Paso 1 · ¿Qué cuenta como evidencia?",
+              "question": "Si dices «aprendí a usar el punto y coma», ¿qué evidencia concreta lo demuestra?",
+              "clue": "Señala un lugar real de tu Relato Base.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«Lo usé en el segundo párrafo para separar los tres objetos de la cápsula que ya llevaban comas.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Es una prueba concreta y verificable."
+                },
+                {
+                  "id": "s1b",
+                  "text": "«Lo puse al azar en el 4.»",
+                  "isRightDirection": false,
+                  "feedback": "Marcar sin pruebas no te ayuda a ver qué dominas."
+                }
+              ]
+            },
+            {
+              "id": "s41-6-2-2",
+              "stepTitle": "Paso 2 · Balance realista",
+              "question": "¿Por qué sirve pensar tanto en lo que te salió genial como en lo que mejoraste gracias a «Críticos Amigos»?",
+              "clue": "Aprender es un proceso, no perfección instantánea.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Porque ves claramente cómo has progresado desde el primer borrador hasta la Gala.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No sirve para nada.",
+                  "isRightDirection": false,
+                  "feedback": "Ver tu progreso te da herramientas para la siguiente SA."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-6-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Prueba real",
+            "prompt": "¿Cuál de estas frases es una evidencia concreta para la casilla de «Coordinación transmedia»?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Mi texto contaba la entrada al reloj y mi vídeo del QR mostró la entrevista al relojero que añadía la clave final.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Todo muy bien.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No describe qué hizo el texto ni qué añadió el audiovisual."
+              },
+              {
+                "id": "rc",
+                "text": "«Porque me gustó el croma.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Explica qué información nueva aportó cada lenguaje."
+              }
+            ],
+            "positiveFeedback": "¡Evidencia concreta perfecta!",
+            "socraticMiniHint": "Nombra qué contó el texto y qué dato nuevo añadió el audiovisual."
+          }
+        },
+        {
+          "id": "c41-6-3",
+          "conceptTag": "puente-sa1-sa2",
+          "conceptLabel": "Conectar la narrativa transmedia (SA1) con la verificación digital (SA2)",
+          "type": "case-analysis",
+          "typeLabel": "Puente a la SA2",
+          "criterionId": "9.2-rev",
+          "oaId": "OA5",
+          "saberBasico": "F · Puente curricular de SA1 (crear relatos multimodales) a SA2 (verificar la verdad en la red) (A10)",
+          "prompt": "En los últimos 15 minutos de la Sesión 10 abrimos el puente hacia la SA2 («Detectives del saber digital»). ¿Qué conexión explica mejor el salto de SA1 a SA2?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«En SA1 hemos visto lo fácil y potente que es crear historias ficticias creíbles combinando texto, audio y vídeo; en SA2 usaremos ese conocimiento para detectar y verificar si lo que circula por la red es verdad o un bulo.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«En SA1 y SA2 no se usa nada de lo aprendido en gramática ni en producción multimodal.»",
+              "isCorrect": false,
+              "wrongHintBrief": "En SA2 reutilizamos la planificación, la revisión y la producción multimodal (infografía/podcast con QR)."
+            },
+            {
+              "id": "c",
+              "text": "«Como en SA1 creamos ficción, a partir de ahora todo lo que leamos en internet es igual de verdadero.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Justo al revés: saber cómo se fabrica un contenido multimodal nos enseña a verificarlo con ojo crítico."
+            }
+          ],
+          "positiveFeedback": "¡Puente brillantísimo! Has completado las 6 estaciones de Mundo Expandido y ya puedes abrir el Atelier Transmedia para tu simulación final.",
+          "missionConnection": "¡A por el simulador final para coordinar tu Relato Base y tu Extensión Audiovisual con QR!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s41-6-3-1",
+              "stepTitle": "Paso 1 · De creador a detective",
+              "question": "Ahora que sabes fabricar un vídeo, un podcast o un croma supercreíble para contar un misterio inventado, ¿qué te ayuda a entender sobre los vídeos que circulan en redes?",
+              "clue": "Conocer los trucos de producción despierta el ojo crítico.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Que un audio o vídeo muy bien hecho puede ser ficción o bulo, así que en SA2 aprenderemos a verificarlo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Qué gran conexión entre ambas misiones."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Que todo vídeo con efectos es una noticia real.",
+                  "isRightDirection": false,
+                  "feedback": "Tú mismo acabas de comprobar que con croma y audio podemos inventar mundos fantásticos."
+                }
+              ]
+            },
+            {
+              "id": "s41-6-3-2",
+              "stepTitle": "Paso 2 · Herramientas que siguen activas",
+              "question": "¿Qué herramientas de SA1 volverás a usar en SA2 y SA3?",
+              "clue": "Planificación, revisión «Críticos Amigos» y publicación con QR.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La planificación, la coevaluación «Críticos Amigos» y la publicación multimodal con código QR.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Ninguna.",
+                  "isRightDirection": false,
+                  "feedback": "Las tres SA del trimestre forman un mismo recorrido integrado."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r41-6-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Hilo de 4.º (1.º Trim.)",
+            "prompt": "¿Cuál es el hilo conductor que abre SA1 («Mundo Expandido») para todo el 1.º trimestre de 4.º?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Contar el mundo con rigor y con voz»: historias que se expanden (SA1), verdades que se verifican (SA2) y memorias que se escuchan (SA3).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Hacer ejercicios sueltos sin público real.",
+                "isCorrect": false,
+                "wrongHintBrief": "Cada SA culmina en una producción real compartida en gala y con QR."
+              },
+              {
+                "id": "rc",
+                "text": "Usar solo papel sin ningún lenguaje audiovisual.",
+                "isCorrect": false,
+                "wrongHintBrief": "Combinamos texto riguroso con formatos multimodales cuando suman valor."
+              }
+            ],
+            "positiveFeedback": "¡Hilo del trimestre clarísimo!",
+            "socraticMiniHint": "Recuerda las tres partes: expandir historias, verificar verdades y escuchar memorias."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 6 · Creador transmedia",
+        "prompt": "¿Qué disfrutaste más: cuidar la gramática y el ritmo del Relato Base o dar vida a tu pista audiovisual en el Atelier?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Atelier Transmedia · Mundo Expandido",
+    "subtitle": "Simulador de Relato Base + Extensión Audiovisual con QR (5 decisiones alineadas con la rúbrica de SA1)",
+    "intro": "¡Bienvenido al estudio de Mundo Expandido! Elige tu formato de expansión audiovisual (podcast, vídeo o croma) y el enigma de la cápsula transmedia, y toma 5 decisiones paso a paso (tiempos verbales, punto y coma, concordancia extensa, coordinación sin repetir + Críticos Amigos, y producción + Gala con QR) para sorprender a tu audiencia.",
+    "formats": [
+      {
+        "id": "fmt-podcast-qr",
+        "title": "Relato Base + Podcast (Audio QR)",
+        "subtitle": "Texto narrativo coordinado con una grabación de voz y efectos sonoros que revela una pista nueva.",
+        "icon": "Mic",
+        "strengths": "Aprovecha la prosodia, las pausas de suspense y la imaginación sonora del oyente."
+      },
+      {
+        "id": "fmt-video-qr",
+        "title": "Relato Base + Vídeo-Pista (QR)",
+        "subtitle": "Relato en papel enlazado con un vídeo breve (noticiario, diario grabado o pista visual) en código QR.",
+        "icon": "Video",
+        "strengths": "Combina palabra escrita y narrativa audiovisual para multiplicar la intriga."
+      },
+      {
+        "id": "fmt-croma-qr",
+        "title": "Relato Base + Escena Croma (QR)",
+        "subtitle": "Historia escrita más transmisión en croma desde el escenario fantástico (con apoyo opcional voz a texto).",
+        "icon": "Sparkles",
+        "strengths": "Permite transportar al público directamente al otro lado del enigma sin repetir el texto."
+      }
+    ],
+    "topics": [
+      {
+        "id": "enigma-faro",
+        "title": "El enigma del faro silencioso",
+        "globalHook": "Misterio costero: un faro apagado guarda una grabación oculta que solo se oye al escanear el QR.",
+        "personalHook": "Tu protagonista descubre tres objetos en el faro y activa el audio que revela la clave.",
+        "badge": "Cápsula 1 · Misterio Sonoro",
+        "emoji": "🗼"
+      },
+      {
+        "id": "enigma-reloj",
+        "title": "El reloj detenido de la plaza",
+        "globalHook": "Viaje en el tiempo: cada medianoche un reloj antiguo emite una pista nueva en vídeo.",
+        "personalHook": "Una inscripción en el pedestal conecta el Relato Base con un reportaje misterioso en QR.",
+        "badge": "Cápsula 2 · Misterio Temporal",
+        "emoji": "🕰️"
+      },
+      {
+        "id": "enigma-portal",
+        "title": "El portal detrás de la biblioteca",
+        "globalHook": "Fantasía expandida: un pasadizo entre estanterías lleva a un mundo flotante visto en croma.",
+        "personalHook": "Tu texto abre la puerta del portal y la escena en croma muestra qué ocurre al otro lado.",
+        "badge": "Cápsula 3 · Mundo Fantástico",
+        "emoji": "🌐"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim41-1",
+        "order": 1,
+        "title": "1 · Tiempos verbales en la narración",
+        "instruction": "Define el motor temporal de tu Relato Base (Sesión 2 · Ficha 2): elige el tiempo dominante y evita el error frecuente «Cambiar de tiempo verbal sin querer».",
+        "rubricDimensionId": "rub-tie",
+        "criterionId": "9.1-tie",
+        "tip": "Mantén el tiempo dominante con firmeza; solo altérnalo con intención narrativa clara (por ejemplo, en una cita o diálogo directo).",
+        "options": [
+          {
+            "id": "s41-1-a",
+            "label": "Saltar sin coherencia de pasado a presente y futuro en la misma escena («entramos, enciende y descubrirá ayer»).",
+            "previewText": "[Saltos incoherentes]: «Ayer entramos al faro, encendemos la linterna y mañana oímos una voz.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): cambia de tiempo sin coherencia y el relato se pierde."
+          },
+          {
+            "id": "s41-1-b",
+            "label": "Mantener el pasado en casi todo el relato, pero colar un par de saltos accidentales al presente.",
+            "previewText": "[Algún salto]: «Abrió la cápsula, miró el mapa y de pronto corre hacia la torre.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): mantiene el tiempo a ratos, pero hay saltos involuntarios."
+          },
+          {
+            "id": "s41-1-c",
+            "label": "Dominar el pasado como tiempo narrativo coherente y alternar con intención al presente/futuro dentro del mensaje citado entre comillas para dar viveza al enigma.",
+            "previewText": "[Dominio Temporal · Nivel 4]: «Lucía abrió la cápsula y leyó en voz alta la nota: “Si escuchas el QR hoy, mañana encontrarás la llave oculta”. Al instante, un destello iluminó la torre.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): dominas los tiempos y los alternas con intención narrativa para dar viveza."
+          },
+          {
+            "id": "s41-1-d",
+            "label": "Usar el pasado con total coherencia en todos los verbos de la narración sin saltos accidentales.",
+            "previewText": "[Tiempo coherente]: «Lucía abrió la cápsula, leyó la nota y siguió las pistas hacia la torre.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): usas los tiempos verbales con coherencia en toda la narración."
+          }
+        ]
+      },
+      {
+        "id": "sim41-2",
+        "order": 2,
+        "title": "2 · Puntuación avanzada: el punto y coma (;)",
+        "instruction": "Da ritmo a tu Relato Base (Sesión 3 · Ficha 3): utiliza el punto y coma como pausa intermedia (golpe medio) en enumeraciones complejas o ideas relacionadas.",
+        "rubricDimensionId": "rub-pyc",
+        "criterionId": "9.1-pyc",
+        "tip": "Recuerda: la coma es golpe corto y el punto y coma golpe medio; después de «;» va minúscula y nunca se corta sujeto y verbo.",
+        "options": [
+          {
+            "id": "s41-2-a",
+            "label": "No usar nunca el punto y coma o ponerlo mal separando el sujeto de su verbo.",
+            "previewText": "[Uso incorrecto]: «El faro antiguo; escondía un secreto sin comas ni ritmo.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no usa el punto y coma o lo usa mal."
+          },
+          {
+            "id": "s41-2-b",
+            "label": "Intentar usar el punto y coma, pero confundirlo en algún tramo con la coma simple o poner mayúscula detrás.",
+            "previewText": "[Confusión con la coma]: «Vio una llave; dorada; Y un mapa; antiguo.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): lo intenta con confusiones con la coma; repasa el juego rítmico."
+          },
+          {
+            "id": "s41-2-c",
+            "label": "Puntuar con seguridad usando el punto y coma tanto en enumeraciones con comas internas como antes de «sin embargo» para crear el ritmo exacto de suspense.",
+            "previewText": "[Ritmo de Nivel 4]: «En la mesa había tres pistas: una brújula dorada, sin aguja; una carta húmeda, casi borrada; y un código QR. Todo parecía inmóvil; sin embargo, una voz empezó a sonar.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): puntúas con seguridad y tu relato se lee con el ritmo buscado."
+          },
+          {
+            "id": "s41-2-d",
+            "label": "Usar correctamente el punto y coma en la enumeración compleja trabajada en la Ficha 3.",
+            "previewText": "[Ritmo adecuado]: «Trajeron una linterna, ya gastada; un mapa antiguo, medio roto; y una grabadora.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): usas el punto y coma para dar ritmo en los casos trabajados."
+          }
+        ]
+      },
+      {
+        "id": "sim41-3",
+        "order": 3,
+        "title": "3 · Concordancia en oraciones extensas",
+        "instruction": "Aplica el «detector de concordancias» (Sesión 4 · Ficha 4): asegúrate de que género, número y persona encajen siempre, incluso cuando el verbo queda lejos del sujeto.",
+        "rubricDimensionId": "rub-con",
+        "criterionId": "9.1-con",
+        "tip": "Identifica el verdadero sujeto antes de conjugar el verbo y revisa los sujetos compuestos con «y yo» (= nosotros).",
+        "options": [
+          {
+            "id": "s41-3-a",
+            "label": "Dejar errores frecuentes de concordancia como «las viejas notas escondido mostró pistas valioso».",
+            "previewText": "[Errores frecuentes]: «Las viejas notas del reloj mostró unas pistas muy curioso.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): errores frecuentes de concordancia que entorpecen la lectura."
+          },
+          {
+            "id": "s41-3-b",
+            "label": "Acertar en las frases cortas, pero perder la concordancia en una oración larga con sujeto lejano.",
+            "previewText": "[Irregular en frases largas]: «Las páginas amarillentas del cuaderno escondido bajo el faro mostraba un mapa.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): concordancia irregular en frases largas; localiza siempre el núcleo del sujeto."
+          },
+          {
+            "id": "s41-3-c",
+            "label": "Construir oraciones extensas y complejas con precisión total en género, número y persona («Mi hermana y yo desciframos…», «Las antiguas notas… señalaban…») sin un solo fallo.",
+            "previewText": "[Concordancia Compleja · Nivel 4]: «Las antiguas notas escondidas tras el reloj señalaban dos coordenadas exactas; mi hermana y yo las desciframos antes del anochecer.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): construyes oraciones complejas y correctas, sin fallos de concordancia."
+          },
+          {
+            "id": "s41-3-d",
+            "label": "Mantener correctamente la concordancia nominal y verbal en las oraciones extensas del borrador.",
+            "previewText": "[Concordancia correcta]: «Las antiguas notas del cuaderno señalaban dos pistas claras para nuestro equipo.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): mantienes la concordancia nominal y verbal en oraciones extensas."
+          }
+        ]
+      },
+      {
+        "id": "sim41-4",
+        "order": 4,
+        "title": "4 · Coordinación transmedia y mesa de «Críticos Amigos»",
+        "instruction": "Coordina los dos lenguajes (Sesiones 5 y 7 · Ficha 5 y Escalera): haz que la expansión aporte información NUEVA sin repetir el texto e integra las mejoras de tu trío.",
+        "rubricDimensionId": "rub-tra",
+        "criterionId": "5.1-tra",
+        "tip": "El texto y el audiovisual deben sumarse como piezas de un puzle, y el texto queda cerrado tras «Críticos Amigos».",
+        "options": [
+          {
+            "id": "s41-4-a",
+            "label": "Grabar el audiovisual leyendo exactamente el mismo texto del papel sin revisar el borrador.",
+            "previewText": "[Redundancia sin revisión]: El vídeo repite palabra por palabra el Relato Base y conserva fallos sin revisar.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): texto y audiovisual repiten lo mismo o no encajan.",
+            "imageSvgId": "transmedia-alert",
+            "attribution": "Alerta de Mundo Expandido · Planifica información nueva en la Ficha 5 y revisa en S7"
+          },
+          {
+            "id": "s41-4-b",
+            "label": "Relacionar ambos soportes, pero aportar solo un pequeño saludo extra y aplicar pocas sugerencias de «Críticos Amigos».",
+            "previewText": "[Expansión escasa]: El audio saluda pero apenas añade información nueva a la trama.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): se relacionan, pero la expansión aporta poco nuevo.",
+            "imageSvgId": "transmedia-video",
+            "attribution": "Borrador transmedia · Conviene añadir una pista clave nueva en la expansión"
+          },
+          {
+            "id": "s41-4-c",
+            "label": "Lograr una coordinación creativa donde el Relato Base (cerrado y mejorado con la escalera de «Críticos Amigos») abre el enigma y la expansión del QR aporta una pista o escena nueva que transforma el sentido del conjunto.",
+            "previewText": "[Coordinación Creativa · Nivel 4]: Relato Base revisado con «Críticos Amigos» + Ficha 5 cumplida al 100 %: el texto plantea el misterio y el QR desvela una pista nueva imprescindible que hace crecer todo el universo.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): coordinación creativa donde cada lenguaje aporta algo distinto y el conjunto gana sentido.",
+            "imageSvgId": "transmedia-podcast",
+            "attribution": "Mundo Expandido · 4.º de Primaria · Relato Base + Extensión QR (CC BY 4.0)"
+          },
+          {
+            "id": "s41-4-d",
+            "label": "Coordinar texto y expansión audiovisual para que el QR aporte un dato nuevo y aplicar las mejoras del checklist «Críticos Amigos».",
+            "previewText": "[Coordinación clara]: Texto revisado y expansión que suma un dato nuevo al relato.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): texto y expansión se coordinan aportando información nueva.",
+            "imageSvgId": "transmedia-chroma",
+            "attribution": "Gala Transmedia · Texto + Expansión revisados (CC BY 4.0)"
+          }
+        ]
+      },
+      {
+        "id": "sim41-5",
+        "order": 5,
+        "title": "5 · Atelier audiovisual y Gala Transmedia con QR",
+        "instruction": "Produce y expón tu expansión (Sesiones 8 y 9 · Ficha 6): cuida la prosodia, verifica el código QR y cautiva a la audiencia en la Gala.",
+        "rubricDimensionId": "rub-aud",
+        "criterionId": "3.1-aud",
+        "tip": "Prioriza una voz clara y expresiva sobre los efectos innecesarios, prueba el audio antes y comparte el momento exacto del salto al QR.",
+        "options": [
+          {
+            "id": "s41-5-a",
+            "label": "Entregar una grabación inaudible o improvisada y no presentar el relato en la Gala.",
+            "previewText": "[Sin preparar]: Audio con ruido, QR sin comprobar y sin exposición oral.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): expansión inaudible o sin preparar y no expone."
+          },
+          {
+            "id": "s41-5-b",
+            "label": "Producir la expansión, pero con volumen irregular o leyendo el Relato Base sin expresividad.",
+            "previewText": "[Claridad irregular]: La grabación se entiende a ratos y la presentación sale algo plana.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): producción irregular en voz o claridad; ensaya la prosodia (o lee en pareja)."
+          },
+          {
+            "id": "s41-5-c",
+            "label": "Producir una expansión audiovisual nítida y cuidada con gran prosodia (pausas de suspense y emoción), publicar el QR operativo y ofrecer una exposición expresiva que cautiva a la Gala.",
+            "previewText": "[Gala Transmedia · Nivel 4]: Audio/vídeo limpio con prosodia envolvente, QR verificado en el panel del aula y presentación expresiva sincronizada que atrapa a toda la audiencia.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): expansión cuidada y exposición expresiva que capta a la audiencia."
+          },
+          {
+            "id": "s41-5-d",
+            "label": "Producir la expansión audiovisual con sonido claro y presentarla en la Gala con buena prosodia y QR publicado.",
+            "previewText": "[Buena prosodia y QR]: Expansión clara, prosodia adecuada y publicación con código QR.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): produces y expones la expansión con prosodia adecuada."
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · Diana de Metacognición (Mundo Expandido)",
+      "dianaPrompt": "Evalúa tu integración de texto, imagen y voz aportando mentalmente una evidencia concreta por cada eje (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        {
+          "id": "tiempos-coherentes",
+          "label": "Mantener tiempos verbales coherentes en toda la narración"
+        },
+        {
+          "id": "punto-coma-ritmo",
+          "label": "Usar el punto y coma como pausa intermedia para dar ritmo"
+        },
+        {
+          "id": "concordancia-extensa",
+          "label": "Cuidar la concordancia de género, número y persona en frases largas"
+        },
+        {
+          "id": "coordinacion-transmedia",
+          "label": "Coordinar Relato Base y Extensión Audiovisual (QR) sin repetir"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida (Puente a SA2 · Detectives del saber digital): ¿qué gran descubrimiento te llevas de crear en dos lenguajes?",
+      "exitTicketChoices": [
+        "Que la narrativa transmedia funciona cuando cada lenguaje (texto y audio/vídeo) aporta información nueva en lugar de repetir lo mismo.",
+        "Que mantener el tiempo verbal, usar el punto y coma con ritmo y cuidar la concordancia en frases largas hace que mi historia atrapa mucho más.",
+        "Que la escalera de retroalimentación de «Críticos Amigos» (clarificar, valorar y sugerir una mejora concreta) ayuda a cerrar un texto impecable antes de grabar.",
+        "Que haber creado un relato multimodal tan creíble me prepara para el próximo reto (SA2): ¡verificar con ojo crítico si lo que circula por la red es verdad o un bulo!"
+      ]
+    }
+  }
+}

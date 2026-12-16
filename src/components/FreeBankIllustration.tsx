@@ -40,6 +40,195 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'transmedia-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          REPITE EL TEXTO · SALTOS DE TIEMPO
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta de Mundo Expandido
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: la expansión audiovisual debe aportar información NUEVA sin repetir el texto, con tiempos verbales coherentes y buena prosodia.
+        </p>
+      </div>
+    );
+  }
+
+  const isTransmediaTopic =
+    topicId === 'enigma-faro' ||
+    topicId === 'enigma-reloj' ||
+    topicId === 'enigma-portal' ||
+    imageId === 'transmedia-podcast' ||
+    imageId === 'transmedia-video' ||
+    imageId === 'transmedia-chroma';
+
+  if (isTransmediaTopic) {
+    const tmTheme =
+      topicId === 'enigma-reloj'
+        ? 'video'
+        : topicId === 'enigma-portal'
+        ? 'chroma'
+        : topicId === 'enigma-faro'
+        ? 'podcast'
+        : imageId === 'transmedia-video'
+        ? 'video'
+        : imageId === 'transmedia-chroma'
+        ? 'chroma'
+        : 'podcast';
+
+    if (tmTheme === 'video') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-200 bg-gradient-to-b from-indigo-50 via-parchment-100 to-sky-50"
+          role="img"
+          aria-label="Relato Base coordinado con una extensión de vídeo y código QR para la Gala Transmedia"
+        >
+          {/* Relato Base */}
+          <rect x="24" y="42" width="156" height="114" rx="8" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="2" />
+          <text x="38" y="60" fontSize="8" fontWeight="700" fill="#3730A3">
+            RELATO BASE · TEXTO
+          </text>
+          <line x1="38" y1="73" x2="166" y2="73" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="38" y1="87" x2="158" y2="87" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="38" y1="101" x2="164" y2="101" stroke="#CBD5E1" strokeWidth="1.5" />
+          <rect x="38" y="114" width="128" height="16" rx="6" fill="#E0E7FF" />
+          <text x="102" y="125" fontSize="7" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            TIEMPOS + ; + CONCORDANCIA ✓
+          </text>
+          <text x="102" y="146" fontSize="7" fontWeight="700" textAnchor="middle" fill="#6366F1">
+            REVISADO · CRÍTICOS AMIGOS
+          </text>
+          {/* Flecha de expansión */}
+          <line x1="184" y1="98" x2="204" y2="98" stroke="#0284C7" strokeWidth="2.5" strokeLinecap="round" />
+          <polygon points="202,93 211,98 202,103" fill="#0284C7" />
+          {/* Extensión Vídeo + QR */}
+          <rect x="214" y="42" width="162" height="114" rx="10" fill="#FFFFFF" stroke="#0284C7" strokeWidth="2" />
+          <rect x="228" y="54" width="76" height="52" rx="6" fill="#E0F2FE" stroke="#0284C7" strokeWidth="1.5" />
+          <polygon points="258,69 258,91 278,80" fill="#0369A1" />
+          {/* Mini QR */}
+          <rect x="314" y="54" width="48" height="52" rx="4" fill="#F8FAFC" stroke="#64748B" strokeWidth="1.5" />
+          <rect x="320" y="60" width="10" height="10" fill="#0F172A" />
+          <rect x="346" y="60" width="10" height="10" fill="#0F172A" />
+          <rect x="320" y="88" width="10" height="10" fill="#0F172A" />
+          <rect x="334" y="75" width="9" height="9" fill="#0284C7" />
+          <text x="295" y="122" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0369A1">
+            VÍDEO: PISTA NUEVA EN QR
+          </text>
+          <rect x="228" y="129" width="134" height="18" rx="7" fill="#E0F2FE" />
+          <text x="295" y="141" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#075985">
+            GALA TRANSMEDIA · 4.º ✓
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#3730A3">
+            SA1 · Mundo Expandido: Relato Base + Vídeo con QR
+          </text>
+        </svg>
+      );
+    }
+
+    if (tmTheme === 'chroma') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-emerald-200 bg-gradient-to-b from-emerald-50 via-parchment-100 to-amber-50"
+          role="img"
+          aria-label="Relato Base coordinado con una escena de croma y código QR para la Gala Transmedia"
+        >
+          <rect x="24" y="42" width="156" height="114" rx="8" fill="#FFFFFF" stroke="#059669" strokeWidth="2" />
+          <text x="38" y="60" fontSize="8" fontWeight="700" fill="#065F46">
+            RELATO BASE · TEXTO
+          </text>
+          <line x1="38" y1="73" x2="166" y2="73" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="38" y1="87" x2="158" y2="87" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="38" y1="101" x2="164" y2="101" stroke="#CBD5E1" strokeWidth="1.5" />
+          <rect x="38" y="114" width="128" height="16" rx="6" fill="#DCFCE7" />
+          <text x="102" y="125" fontSize="7" fontWeight="700" textAnchor="middle" fill="#166534">
+            FICHA 5 · SIN REPETIR ✓
+          </text>
+          <text x="102" y="146" fontSize="7" fontWeight="700" textAnchor="middle" fill="#059669">
+            EL ENIGMA SE EXPANDE
+          </text>
+          <line x1="184" y1="98" x2="204" y2="98" stroke="#059669" strokeWidth="2.5" strokeLinecap="round" />
+          <polygon points="202,93 211,98 202,103" fill="#059669" />
+          <rect x="214" y="42" width="162" height="114" rx="10" fill="#FFFFFF" stroke="#10B981" strokeWidth="2" />
+          <rect x="228" y="54" width="76" height="52" rx="6" fill="#BBF7D0" stroke="#059669" strokeWidth="1.5" />
+          <text x="266" y="77" fontSize="14" textAnchor="middle">
+            🎬
+          </text>
+          <text x="266" y="96" fontSize="7" fontWeight="800" textAnchor="middle" fill="#166534">
+            ESCENA CROMA
+          </text>
+          <rect x="314" y="54" width="48" height="52" rx="4" fill="#F8FAFC" stroke="#64748B" strokeWidth="1.5" />
+          <rect x="320" y="60" width="10" height="10" fill="#0F172A" />
+          <rect x="346" y="60" width="10" height="10" fill="#0F172A" />
+          <rect x="320" y="88" width="10" height="10" fill="#0F172A" />
+          <rect x="334" y="75" width="9" height="9" fill="#059669" />
+          <text x="295" y="122" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#065F46">
+            CROMA: ESCENA NUEVA EN QR
+          </text>
+          <rect x="228" y="129" width="134" height="18" rx="7" fill="#DCFCE7" />
+          <text x="295" y="141" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#166534">
+            GALA TRANSMEDIA · 4.º ✓
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#065F46">
+            SA1 · Mundo Expandido: Relato Base + Escena Croma
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-amber-200 bg-gradient-to-b from-amber-50 via-parchment-100 to-indigo-50"
+        role="img"
+        aria-label="Relato Base coordinado con una extensión de podcast y código QR para la Gala Transmedia"
+      >
+        <rect x="24" y="42" width="156" height="114" rx="8" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+        <text x="38" y="60" fontSize="8" fontWeight="700" fill="#92400E">
+          RELATO BASE · TEXTO
+        </text>
+        <line x1="38" y1="73" x2="166" y2="73" stroke="#CBD5E1" strokeWidth="1.5" />
+        <line x1="38" y1="87" x2="158" y2="87" stroke="#CBD5E1" strokeWidth="1.5" />
+        <line x1="38" y1="101" x2="164" y2="101" stroke="#CBD5E1" strokeWidth="1.5" />
+        <rect x="38" y="114" width="128" height="16" rx="6" fill="#FEF3C7" />
+        <text x="102" y="125" fontSize="7" fontWeight="700" textAnchor="middle" fill="#92400E">
+          DOS LENGUAJES · 0 REPETIR ✓
+        </text>
+        <text x="102" y="146" fontSize="7" fontWeight="700" textAnchor="middle" fill="#B45309">
+          CÁPSULA TRANSMEDIA
+        </text>
+        <line x1="184" y1="98" x2="204" y2="98" stroke="#D97706" strokeWidth="2.5" strokeLinecap="round" />
+        <polygon points="202,93 211,98 202,103" fill="#D97706" />
+        <rect x="214" y="42" width="162" height="114" rx="10" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="2" />
+        <rect x="228" y="54" width="76" height="52" rx="6" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="1.5" />
+        <text x="266" y="77" fontSize="14" textAnchor="middle">
+          🎙️
+        </text>
+        <text x="266" y="96" fontSize="7" fontWeight="800" textAnchor="middle" fill="#3730A3">
+          PODCAST PISTA
+        </text>
+        <rect x="314" y="54" width="48" height="52" rx="4" fill="#F8FAFC" stroke="#64748B" strokeWidth="1.5" />
+        <rect x="320" y="60" width="10" height="10" fill="#0F172A" />
+        <rect x="346" y="60" width="10" height="10" fill="#0F172A" />
+        <rect x="320" y="88" width="10" height="10" fill="#0F172A" />
+        <rect x="334" y="75" width="9" height="9" fill="#D97706" />
+        <text x="295" y="122" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#3730A3">
+          AUDIO NUEVO CON PROSODIA
+        </text>
+        <rect x="228" y="129" width="134" height="18" rx="7" fill="#FEF3C7" />
+        <text x="295" y="141" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+          GALA TRANSMEDIA · 4.º ✓
+        </text>
+        <text x="16" y="24" fontSize="11" fontWeight="700" fill="#92400E">
+          SA1 · Mundo Expandido: Relato Base + Podcast con QR
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'verify-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

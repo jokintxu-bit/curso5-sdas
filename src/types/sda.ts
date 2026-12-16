@@ -242,7 +242,11 @@ export type IllustrationSvgId =
   | 'verify-infographic'
   | 'verify-podcast'
   | 'verify-report'
-  | 'verify-alert';
+  | 'verify-alert'
+  | 'transmedia-podcast'
+  | 'transmedia-video'
+  | 'transmedia-chroma'
+  | 'transmedia-alert';
 
 export interface SimulatorDecisionOption {
   id: string;
