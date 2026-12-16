@@ -1,0 +1,2817 @@
+{
+  "id": "4-sa2",
+  "code": "SA2",
+  "title": "Detectives del saber digital",
+  "subtitle": "Desmonta bulos virales con pensamiento crítico: distingue hecho comprobable de opinión, busca con palabras clave, aplica el Fiabilómetro, usa conectores de evidencia y publica tu desmentido con QR.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "4.º de Primaria · Segundo Ciclo",
+  "trimester": "1.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · Contar el mundo con rigor y con voz",
+  "mission": {
+    "badge": "Misión SA2 · Agencia Fake Hunter",
+    "headline": "¡Activa el Fiabilómetro Digital y conviértete en detective que verifica y desmiente!",
+    "contextStory": "Hoy ha circulado por clase una noticia-cebo tan creíble que casi todos nos la creímos. Al descubrir que era un bulo, ha nacido nuestro reto: convertir el aula en una agencia de detectives digitales. Aprenderemos a separar hechos comprobables de opiniones, buscar con 2–3 palabras clave en buscadores seguros, pasar las páginas por los 4 criterios del Fiabilómetro, escribir con conectores de evidencia («según», «está comprobado que») y publicar un Informe de Verificación con su infografía o podcast de desmentido mediante código QR.",
+    "challengeQuestion": "¿Cómo sabemos si algo que circula por la red es verdad? Convertíos en detectives que verifican y desmienten.",
+    "finalProductTitle": "Informe de Verificación + Desmentido Multimodal con QR",
+    "finalProductDescription": "Un Informe de Verificación sobre una noticia viral real contrastada con mínimo dos fuentes fiables y citadas, usando conectores de evidencia y acompañado de una infografía o podcast de desmentido publicado con código QR en la Gala de Detectives.",
+    "emotionalPause": "Casi todos caímos en la noticia-cebo, y no hay nada de ridículo en ello: los bulos se diseñan para engañar. Ser buen ciudadano digital exige humildad para dudar, rigor honesto —nunca llamar falso a algo sin comprobarlo— y responsabilidad para no compartir mentiras.",
+    "campBaseNote": "Supera las 6 estaciones de la Agencia Fake Hunter para desbloquear el Taller de Verificación y Desmentido con QR. Si dudas en algún reto, tu tutor socrático investigará contigo paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Bulo / noticia-cebo",
+      "definition": "Información falsa o manipulada que circula por redes y pantallas diseñada para parecer verdadera, provocar emoción rápida y lograr que la compartamos sin comprobar.",
+      "example": "Un mensaje viral que anuncia «mañana se prohíbe el recreo en todos los colegios» sin citar ninguna fuente oficial.",
+      "supportNote": "EN: Hoax / fake news · VA: Notícia falsa / faula · AR: إشاعة / خبر مزيف"
+    },
+    {
+      "term": "Hecho frente a opinión",
+      "definition": "Un hecho es un dato real que se puede comprobar con pruebas o mediciones; una opinión es un juicio, gusto o valoración personal que puede variar según quien habla.",
+      "example": "Hecho: «El río mide 940 km» · Opinión: «Es el río más bonito del país».",
+      "supportNote": "EN: Fact vs. opinion · VA: Fet enfront d'opinió · AR: الحقيقة مقابل الرأي"
+    },
+    {
+      "term": "Palabras clave de búsqueda",
+      "definition": "Las 2 o 3 palabras esenciales que extraemos de una duda para encontrar resultados rigurosos en un buscador en lugar de escribir una pregunta larguísima.",
+      "example": "En vez de «¿es verdad que los tiburones duermen nadando?», buscar: «tiburones dormir respirar ciencia».",
+      "supportNote": "EN: Search keywords · VA: Paraules clau de cerca · AR: الكلمات المفتاحية للبحث"
+    },
+    {
+      "term": "Fiabilómetro digital (4 criterios)",
+      "definition": "Herramienta para evaluar una fuente web más allá de su diseño bonito: 1) Autor (quién firma), 2) Fecha (cuándo se publicó), 3) Propósito (informar, vender o engañar) y 4) Contraste (si otras fuentes fiables lo confirman).",
+      "example": "Una web muy vistosa pero sin autor ni fecha que intenta vender un producto suspende el Fiabilómetro.",
+      "supportNote": "EN: Reliability meter (4 criteria) · VA: Fiabilòmetre digital · AR: مقياس موثوقية المصادر"
+    },
+    {
+      "term": "Conectores de evidencia",
+      "definition": "Expresiones lingüísticas que indican de dónde sale un dato y separan con precisión lo comprobado de lo opinado.",
+      "example": "«Según la Agencia de Meteorología…», «Está comprobado que…», «Los datos del museo muestran que…».",
+      "supportNote": "EN: Evidence connectors · VA: Connectors d'evidència · AR: روابط الدليل والبرهان"
+    },
+    {
+      "term": "Informe de verificación y desmentido",
+      "definition": "Documento riguroso y producto visual o sonoro (infografía o podcast con QR) que explica con respeto qué afirma el bulo, qué es falso, por qué y en qué fuentes fiables se apoya.",
+      "example": "Infografía clara con dictamen «FALSO», pruebas de dos fuentes citadas y código QR en el pasillo del colegio.",
+      "supportNote": "EN: Fact-check report & debunk · VA: Informe de verificació i desmentiment · AR: تقرير التحقق وتكذيب الإشاعة"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE4",
+      "title": "Análisis crítico de textos, titulares y hechos frente a opiniones",
+      "officialText": "Comprender e interpretar textos escritos y multimodales, reconociendo el sentido global, las ideas principales y la información explícita, realizando reflexiones elementales sobre aspectos formales y de contenido, para adquirir y construir conocimiento y para responder a necesidades e intereses comunicativos diversos."
+    },
+    {
+      "id": "CE6",
+      "title": "Búsqueda, contraste y evaluación de la fiabilidad de fuentes",
+      "officialText": "Buscar, seleccionar y contrastar información procedente de dos o más fuentes, de forma planificada, evaluando su fiabilidad y reconociendo algunos riesgos de manipulación y desinformación, para transformarla en conocimiento y para comunicarla de manera creativa, adoptando un punto de vista personal y respetuoso con la propiedad intelectual."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión lingüística: conectores de evidencia y precisión",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    },
+    {
+      "id": "CE10",
+      "title": "Uso ético, veraz e inclusivo de la lengua y ciudadanía digital",
+      "officialText": "Poner las propias prácticas comunicativas al servicio de la convivencia democrática utilizando un lenguaje no discriminatorio e inclusivo, detectando y rechazando los abusos de poder a través de la palabra para favorecer un uso no solo eficaz sino también ético del lenguaje."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.2-ho",
+      "competencyId": "CE4",
+      "oaId": "OA1",
+      "oaTitle": "Distinguir un hecho comprobable de una opinión (incluyendo opiniones disfrazadas de hecho) y analizar cómo engaña un bulo",
+      "saberBasico": "B · Análisis crítico: distinguir hecho comprobable de opinión; mecanismos del bulo",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL3",
+        "CD1",
+        "CC2"
+      ],
+      "classroomRisk": "Confundir «lo dice la tele o una red social» con un hecho comprobable, o sentirse ridículo al caer en el cebo inicial.",
+      "teacherInterventionTip": "Insistir en que un hecho es comprobable con pruebas, independientemente de quién lo diga, y normalizar el error inicial como motivo para entrenar el pensamiento crítico."
+    },
+    {
+      "id": "6.1-bus",
+      "competencyId": "CE6",
+      "oaId": "OA2",
+      "oaTitle": "Buscar información eficazmente con 2–3 palabras clave y evaluar fuentes con los 4 criterios del Fiabilómetro",
+      "saberBasico": "B · Alfabetización informacional: búsqueda eficaz y Fiabilómetro (autor, fecha, propósito, contraste)",
+      "block": "Bloque B · Comunicación y Alfabetización mediática",
+      "descriptors": [
+        "CCL3",
+        "CD1",
+        "CD2"
+      ],
+      "classroomRisk": "Escribir la pregunta entera en el buscador o caer en el error frecuente «Creer algo por cómo se ve» (fiarse del diseño bonito sin aplicar los 4 criterios).",
+      "teacherInterventionTip": "Modelar cómo extraer 2–3 palabras clave (Ficha 3) y mantener el póster del Fiabilómetro visible; si persiste «Creer algo por cómo se ve», aplicar la ficha de refuerzo de los 4 criterios."
+    },
+    {
+      "id": "9.1-evi",
+      "competencyId": "CE9",
+      "oaId": "OA3",
+      "oaTitle": "Usar conectores de evidencia («según», «está comprobado que») para diferenciar lo comprobado de lo opinado",
+      "saberBasico": "D · Conectores de evidencia para marcar procedencia y rigor lingüístico",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL1",
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Afirmar sin matizar («es verdad que…» o «todo el mundo sabe que…») sin indicar qué fuente respalda el dato.",
+      "teacherInterventionTip": "Mantener visible el banco de conectores de evidencia (Ficha 5) y pedir siempre sustituir «es verdad que…» por «según [fuente]…»."
+    },
+    {
+      "id": "6.1-con",
+      "competencyId": "CE6",
+      "oaId": "OA5",
+      "oaTitle": "Verificar una noticia viral contrastando mínimo dos fuentes fiables y citando la procedencia de cada dato",
+      "saberBasico": "B · Contraste de dos o más fuentes (digitales y enciclopedias) y detección de sesgos",
+      "block": "Bloque B · Comunicación e Investigación",
+      "descriptors": [
+        "CCL3",
+        "CD2",
+        "CC2"
+      ],
+      "classroomRisk": "Quedarse con la primera fuente sin contrastar ni anotar de dónde sale cada dato.",
+      "teacherInterventionTip": "Exigir en la lista de cotejo de Misión Fake Hunter (A6) al menos dos fuentes fiables distintas con la procedencia anotada para cada dato."
+    },
+    {
+      "id": "10.1-inf",
+      "competencyId": "CE10",
+      "oaId": "OA4",
+      "oaTitle": "Redactar el Informe de Verificación y el desmentido con lenguaje preciso, respetuoso e inclusivo y fuentes citadas",
+      "saberBasico": "B · Producción escrita del Informe de Verificación (Ficha 6) con rigor ético",
+      "block": "Bloque B · Comunicación y Ética del lenguaje",
+      "descriptors": [
+        "CCL1",
+        "CCL5",
+        "CC3"
+      ],
+      "classroomRisk": "Entregar un informe sin fuentes citadas o usar un tono agresivo o burlón hacia quien compartió el bulo.",
+      "teacherInterventionTip": "La plantilla del informe (Ficha 6) exige citar de dónde sale el dictamen y utilizar un lenguaje claro, inclusivo y respetuoso al servicio del bien común."
+    },
+    {
+      "id": "10.1-des",
+      "competencyId": "CE10",
+      "oaId": "OA6",
+      "oaTitle": "Comunicar el desmentido en formato multimodal (infografía o podcast con QR) y asumir compromisos de ciudadanía digital",
+      "saberBasico": "B · Comunicación multimodal del desmentido, respeto a recursos libres y ciudadanía digital",
+      "block": "Bloque B/F · Comunicación multimodal y Ciudadanía",
+      "descriptors": [
+        "CCL5",
+        "CD2",
+        "CC3"
+      ],
+      "classroomRisk": "Dejar que el diseño tape el rigor (no explicar qué es falso y por qué), dar feedback vago en la Gala o formular compromisos genéricos.",
+      "teacherInterventionTip": "Comprobar que la infografía/podcast explica qué es falso y por qué con recursos libres, pedir en la Gala valorar si demuestra lo que afirma y exigir en S10 una acción concreta antes de compartir."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-ho",
+      "criterionId": "4.2-ho",
+      "dimension": "Hecho frente a opinión",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "No distingue hecho de opinión."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Los distingue a veces, sin justificar."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Distingue hecho de opinión y lo justifica."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Detecta opiniones disfrazadas de hecho y explica cómo lo sabe."
+        }
+      ]
+    },
+    {
+      "id": "rub-bus",
+      "criterionId": "6.1-bus",
+      "dimension": "Búsqueda y evaluación de fuentes",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Se queda con la primera fuente sin valorarla."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Busca, pero no evalúa bien la fiabilidad."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Busca con palabras clave y evalúa la fuente con los criterios."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Contrasta varias fuentes, detecta sesgos y justifica cuál es más fiable."
+        }
+      ]
+    },
+    {
+      "id": "rub-evi",
+      "criterionId": "9.1-evi",
+      "dimension": "Conectores de evidencia",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Afirma sin marcar la evidencia."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Usa algún conector de forma suelta."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Usa conectores de evidencia para separar lo comprobado de lo opinado."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Emplea la evidencia con precisión; su texto distingue con claridad dato y opinión."
+        }
+      ]
+    },
+    {
+      "id": "rub-inf",
+      "criterionId": "10.1-inf",
+      "dimension": "Informe y desmentido",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "Informe confuso o sin fuentes."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Informe con estructura, pero poco riguroso."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Informe claro con fuentes citadas y desmentido comprensible."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Informe riguroso y desmentido convincente que demuestra lo que afirma."
+        }
+      ]
+    },
+    {
+      "id": "rub-ciu",
+      "criterionId": "10.1-des",
+      "dimension": "Comunicación y ciudadanía digital",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1–4,9",
+          "descriptor": "No expone o comunica de forma confusa."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5–6,4",
+          "descriptor": "Comunica con claridad irregular."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5–8,4",
+          "descriptor": "Comunica el desmentido con claridad y responsabilidad."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5–10",
+          "descriptor": "Comunica de forma convincente y muestra criterio ético en el uso de la información."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-virus-hecho",
+      "order": 1,
+      "title": "El virus de la mentira y ¿Hecho u opinión?",
+      "subtitle": "Descubre cómo engañan los bulos y distingue hechos comprobables de opiniones disfrazadas",
+      "phase": "Activación y Exploración (5E: Enganchar / Explorar)",
+      "sessionsRef": "Sesiones 1–2 · Actividades A1 y A2",
+      "icon": "Scale",
+      "accentColor": "rose",
+      "criterionIds": [
+        "4.2-ho"
+      ],
+      "oaIds": [
+        "OA1"
+      ],
+      "saberBasicoSummary": "Mecanismos de engaño de una noticia-cebo y distinción rigurosa entre hecho comprobable y opinión.",
+      "introStory": "¡Casi toda la clase cayó en la noticia-cebo de la Sesión 1! En lugar de avergonzarnos, sacamos la lupa de detectives: analizamos qué trucos usó el bulo para engañarnos y entrenamos con tarjetas de titulares (Ficha 2) para cazar opiniones disfrazadas de hecho.",
+      "helperPoster": {
+        "title": "Cartel de Agencia · Hecho frente a Opinión",
+        "subtitle": "Hecho = comprobable con pruebas · No depende de si «lo dice la tele» o una red",
+        "items": [
+          {
+            "label": "HECHO COMPROBABLE",
+            "detail": "Dato verificable con mediciones, documentos o testigos contrastados."
+          },
+          {
+            "label": "OPINIÓN PERSONAL",
+            "detail": "Valoración, gusto o juicio («el mejor», «aburrido», «increíble»)."
+          },
+          {
+            "label": "OPINIÓN DISFRAZADA",
+            "detail": "Mezcla un dato real con adjetivos valorativos para parecer un hecho neutral."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c42-1-1",
+          "conceptTag": "como-engana-bulo",
+          "conceptLabel": "Analizar cómo engaña una noticia-cebo con humildad crítica",
+          "type": "case-analysis",
+          "typeLabel": "El virus de la mentira",
+          "criterionId": "4.2-ho",
+          "oaId": "OA1",
+          "saberBasico": "B · Análisis de trucos de una noticia-cebo y Pausa Emocional (A1)",
+          "prompt": "Al revelar que la noticia-cebo de la Sesión 1 era falsa, un alumno dice avergonzado «qué tonto soy por creérmelo». ¿Qué respuesta refleja el verdadero espíritu de la Agencia Fake Hunter?",
+          "contextCard": {
+            "badge": "Sesión 1 · Ficha 1 (El virus de la mentira)",
+            "title": "Trucos de la noticia-cebo",
+            "body": "Titular alarmante en mayúsculas («¡URGENTE! ¡COMPÁRTELO YA!»), foto llamativa sin autor y ninguna fuente verificable.",
+            "highlight": "Pausa Emocional: los cebos engañan a casi todos; reconocer que podemos equivocarnos nos impulsa a verificar."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«No eres tonto: los bulos se fabrican a propósito con urgencia y emoción para engañar a cualquiera. Por eso entrenamos técnicas de verificación antes de creer o reenviar.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«A partir de hoy diremos que absolutamente todo lo que sale en internet es mentira sin comprobar nada.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Llamar falso a algo sin comprobar tampoco es rigor honesto: debemos verificar con pruebas."
+            },
+            {
+              "id": "c",
+              "text": "«Si algo tiene muchos likes y está en mayúsculas es normal compartirlo rápido por si acaso.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Compartir sin comprobar ayuda a propagar el virus de la mentira."
+            }
+          ],
+          "positiveFeedback": "¡Actitud de detective! Humildad para saber que cualquiera puede caer y pensamiento crítico para comprobar antes de compartir.",
+          "missionConnection": "Esta pausa emocional sostiene todo el trabajo ético de SA2.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-1-1-1",
+              "stepTitle": "Paso 1 · Por qué caemos",
+              "question": "¿Por qué una noticia-cebo consigue engañar a casi todo el mundo (niños y adultos)?",
+              "clue": "Fíjate en las prisas («¡URGENTE!») y la emoción fuerte.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Porque usa emoción rápida, urgencia y apariencia creíble para que no nos paremos a comprobar.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Caer una vez no es ser tonto, es descubrir por qué necesitamos verificar."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Porque los bulos siempre avisan en el título «esto es mentira».",
+                  "isRightDirection": false,
+                  "feedback": "Justo al contrario: se disfrazan para parecer noticias serias."
+                }
+              ]
+            },
+            {
+              "id": "s42-1-1-2",
+              "stepTitle": "Paso 2 · Respuesta rigurosa",
+              "question": "¿Cuál es la actitud correcta ante un mensaje llamativo que nos llega?",
+              "clue": "Ni creer a ciegas ni negar sin pruebas.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Frenar, dudar con respeto y verificar en fuentes fiables antes de compartir.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Selecciona ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Reenviarlo corriendo a diez grupos.",
+                  "isRightDirection": false,
+                  "feedback": "Reenviar sin verificar propaga la desinformación."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-1-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Señales de alarma",
+            "prompt": "¿Cuál de estos rasgos suele ser una señal de alarma de una noticia-cebo?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Titular exagerado en mayúsculas que pide «¡COMPÁRTELO ANTES DE QUE LO BORREN!» y no cita fuentes.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Artículo firmado con fecha reciente que enlaza a dos instituciones oficiales comprobables.",
+                "isCorrect": false,
+                "wrongHintBrief": "Firma, fecha y fuentes comprobables son señales de rigor, no de cebo."
+              },
+              {
+                "id": "rc",
+                "text": "Entrada de una enciclopedia escolar contrastada.",
+                "isCorrect": false,
+                "wrongHintBrief": "Las enciclopedias escolares son fuentes de contraste fiables."
+              }
+            ],
+            "positiveFeedback": "¡Radar antibulos encendido!",
+            "socraticMiniHint": "Desconfía de la urgencia exagerada y la ausencia de fuentes."
+          }
+        },
+        {
+          "id": "c42-1-2",
+          "conceptTag": "hecho-vs-opinion-prueba",
+          "conceptLabel": "Distinguir un hecho comprobable de una opinión",
+          "type": "classification",
+          "typeLabel": "Ficha 2 · Titulares",
+          "criterionId": "4.2-ho",
+          "oaId": "OA1",
+          "saberBasico": "B · Hecho = comprobable, no «lo dice la tele» (A2)",
+          "prompt": "En trío clasificamos tarjetas de titulares en la Ficha 2. ¿Cuál de estos tres enunciados es un HECHO comprobable y por qué?",
+          "contextCard": {
+            "badge": "Sesión 2 · Ficha 2 (¿Hecho u opinión?)",
+            "title": "Regla de comprobación",
+            "body": "Un hecho se puede comprobar con pruebas objetivas; una opinión expresa un gusto o juicio personal aunque la diga un famoso en la tele.",
+            "highlight": "Riesgo de aula: confundir «lo dice la tele» con hecho."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«La biblioteca del colegio abrió 120 nuevos préstamos en octubre» — es un hecho porque se puede comprobar en el registro de préstamos.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Un presentador famoso dijo en la tele que los cómics son mucho mejores que las novelas» — es un hecho porque salió en televisión.",
+              "isCorrect": false,
+              "wrongHintBrief": "Que lo diga un presentador en la tele no convierte un gusto personal («son mucho mejores») en un hecho comprobable."
+            },
+            {
+              "id": "c",
+              "text": "«El otoño es la estación más aburrida del año» — es un hecho porque a mucha gente le parece así.",
+              "isCorrect": false,
+              "wrongHintBrief": "«Más aburrida» es una valoración personal; a otras personas el otoño les encanta."
+            }
+          ],
+          "positiveFeedback": "¡Clasificación y justificación impecables! Comprobaste que «120 nuevos préstamos en octubre» se verifica objetivamente en un registro.",
+          "missionConnection": "Separar hechos de opiniones es el primer filtro de tu Informe de Verificación.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-1-2-1",
+              "stepTitle": "Paso 1 · La prueba del dato",
+              "question": "¿Cuál de las tres frases podrías verificar consultando un registro o contando números reales?",
+              "clue": "Busca un dato objetivo que no dependa de los gustos de nadie.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«La biblioteca del colegio abrió 120 nuevos préstamos en octubre.»",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Puedes contar los préstamos y confirmar si fueron 120 o no."
+                },
+                {
+                  "id": "s1b",
+                  "text": "«El otoño es la estación más aburrida del año.»",
+                  "isRightDirection": false,
+                  "feedback": "No existe un aparato para medir si una estación es «aburrida»: eso es una opinión."
+                }
+              ]
+            },
+            {
+              "id": "s42-1-2-2",
+              "stepTitle": "Paso 2 · Trampa de «lo dice la tele»",
+              "question": "Si alguien dice una opinión personal («los cómics son mejores») en la tele, ¿deja de ser opinión?",
+              "clue": "Recuerda la nota docente de la Sesión 2.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "No, sigue siendo una opinión aunque salga en la tele o en redes.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Ahora marca la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Sí, todo lo que sale en la tele es automáticamente un hecho.",
+                  "isRightDirection": false,
+                  "feedback": "En la tele también se expresan opiniones, gustos y publicidad."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-1-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · ¿Hecho u opinión?",
+            "prompt": "Clasifica el titular «El equipo de 4.º recorrió 4 kilómetros en la caminata solidaria del sábado»:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Hecho, porque la distancia (4 km) y el día se pueden comprobar objetivamente.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Opinión, porque cada persona decide cuántos kilómetros tiene un recorrido.",
+                "isCorrect": false,
+                "wrongHintBrief": "Los kilómetros son una medida objetiva y comprobable."
+              },
+              {
+                "id": "rc",
+                "text": "Bulo seguro sin comprobar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Nunca llamamos bulo a un hecho comprobable sin investigarlo antes."
+              }
+            ],
+            "positiveFeedback": "¡Perfecto! Dato medible y comprobable = hecho.",
+            "socraticMiniHint": "¿Se puede medir o verificar con pruebas reales?"
+          }
+        },
+        {
+          "id": "c42-1-3",
+          "conceptTag": "opinion-disfrazada-hecho",
+          "conceptLabel": "Detectar una opinión disfrazada de hecho (Nivel 4)",
+          "type": "case-analysis",
+          "typeLabel": "Caza de disfraces",
+          "criterionId": "4.2-ho",
+          "oaId": "OA1",
+          "saberBasico": "B · Detección de opiniones disfrazadas de hecho y justificación (Nivel 4)",
+          "prompt": "Analiza este titular de la puesta en común de la Sesión 2: «El nuevo horario del patio reduce el ruido en un 20 % y es una idea brillante que hace felices a todos». ¿Por qué es una opinión disfrazada de hecho?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Porque mezcla un dato comprobable («reduce el ruido en un 20 %») con juicios valorativos no demostrados («idea brillante», «hace felices a todos») presentados como si todo fuera un hecho.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Porque llevar un porcentaje (20 %) convierte automáticamente toda la frase entera en hecho puro.",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Justo ese es el disfraz! Poner un número al principio no convierte «idea brillante» en un hecho."
+            },
+            {
+              "id": "c",
+              "text": "Porque no tiene ningún dato ni ninguna valoración.",
+              "isCorrect": false,
+              "wrongHintBrief": "Tiene ambas cosas mezcladas: un porcentaje medible y dos valoraciones subjetivas."
+            }
+          ],
+          "positiveFeedback": "¡Nivel 4 de detector crítico! Has desenmascarado el truco de mezclar un número real con adjetivos valorativos («brillante», «todos felices»).",
+          "missionConnection": "Esta habilidad te protege ante titulares manipulados en redes y medios.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-1-3-1",
+              "stepTitle": "Paso 1 · Separar en dos mitades",
+              "question": "Parte el titular en dos: (1) «reduce el ruido en un 20 %» y (2) «es una idea brillante que hace felices a todos». ¿Cuál es comprobable y cuál es valoración?",
+              "clue": "El ruido se mide con sonómetro; ¿se puede probar que «es brillante» para el 100 %?",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "(1) puede comprobarse con una medición, mientras (2) es una valoración subjetiva.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Has quitado el disfraz separando dato y juicio."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Las dos partes son igual de comprobables con un aparato.",
+                  "isRightDirection": false,
+                  "feedback": "«Brillante» es un adjetivo de opinión personal, no una medición objetiva."
+                }
+              ]
+            },
+            {
+              "id": "s42-1-3-2",
+              "stepTitle": "Paso 2 · Explicar el truco",
+              "question": "¿Por qué llamamos a ese titular «opinión disfrazada de hecho»?",
+              "clue": "Combina un dato numérico para dar apariencia objetiva a una valoración.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Porque usa un dato real junto a juicios personales para hacer pasar todo como una verdad indiscutible.",
+                  "isRightDirection": true,
+                  "feedback": "¡Magistral! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Porque usa letras grandes.",
+                  "isRightDirection": false,
+                  "feedback": "El disfraz está en el lenguaje que mezcla dato y opinión."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-1-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Quitar el disfraz",
+            "prompt": "¿Cómo dejas SOLO el hecho comprobable en «El museo recibió 500 escolares y ofreció el taller más increíble del mundo»?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«El museo recibió 500 escolares en su taller.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Fue el taller más increíble del mundo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso deja solo la opinión y borra el hecho."
+              },
+              {
+                "id": "rc",
+                "text": "«El museo es supergenial.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso sigue siendo una opinión personal."
+              }
+            ],
+            "positiveFeedback": "¡Bisturí de hechos perfecto! Eliminaste la valoración subjetiva.",
+            "socraticMiniHint": "Quédate únicamente con el dato verificable."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 1 · Lupa encendida",
+        "prompt": "¿Qué señal te hace sospechar en 3 segundos que un titular esconde una opinión o un bulo?"
+      }
+    },
+    {
+      "id": "e2-google-fiabilometro",
+      "order": 2,
+      "title": "El laboratorio de Google y El Fiabilómetro digital",
+      "subtitle": "Busca con 2–3 palabras clave eficaces y evalúa fuentes con los 4 criterios, no por su diseño bonito",
+      "phase": "Exploración y Construcción (5E: Explorar / Explicar)",
+      "sessionsRef": "Sesiones 3–4 · Actividades A3 y A4",
+      "icon": "Search",
+      "accentColor": "sky",
+      "criterionIds": [
+        "6.1-bus"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Búsqueda eficaz con palabras clave en buscadores seguros y evaluación de fuentes con el Fiabilómetro (autor, fecha, propósito, contraste).",
+      "introStory": "Con los Chromebooks abrimos un buscador infantil para entrenar la puntería con palabras clave (Ficha 3). Luego sacamos el póster del Fiabilómetro digital (Ficha 4) para desenmascarar el error frecuente de esta unidad: «Creer algo por cómo se ve».",
+      "helperPoster": {
+        "title": "Póster de Cabecera · El Fiabilómetro Digital",
+        "subtitle": "Nunca juzgues una web por su diseño bonito: aplica los 4 criterios",
+        "items": [
+          {
+            "label": "1. AUTOR",
+            "detail": "¿Quién firma el artículo? ¿Es una institución, especialista o anónimo?"
+          },
+          {
+            "label": "2. FECHA",
+            "detail": "¿Cuándo se publicó? ¿Está actualizado o es una noticia vieja reciclada?"
+          },
+          {
+            "label": "3. PROPÓSITO",
+            "detail": "¿Busca informar con rigor, vender algo, hacer broma o engañar?"
+          },
+          {
+            "label": "4. CONTRASTE",
+            "detail": "¿Lo confirman otras dos fuentes independientes y fiables?"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c42-2-1",
+          "conceptTag": "palabras-clave-busqueda",
+          "conceptLabel": "Extraer 2–3 palabras clave en vez de escribir la pregunta entera",
+          "type": "decision",
+          "typeLabel": "Laboratorio de Google",
+          "criterionId": "6.1-bus",
+          "oaId": "OA2",
+          "saberBasico": "B · Búsqueda eficaz extrayendo 2–3 palabras clave (A3)",
+          "prompt": "Circula un bulo que dice «los camaleones cambian de color solo para camuflarse». En la Sesión 3 (Ficha 3) vas a comprobarlo en un buscador infantil. ¿Qué búsqueda es más eficaz?",
+          "contextCard": {
+            "badge": "Sesión 3 · Ficha 3 (El laboratorio de Google)",
+            "title": "Precisión en el buscador",
+            "body": "Duda a verificar: por qué cambian de color los camaleones según la ciencia.",
+            "highlight": "Riesgo de aula: escribir la pregunta entera larguísima. Extrae 2–3 palabras clave."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«camaleón cambio color ciencia» (palabras clave precisas sin relleno).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«hola google me puedes decir por favor si mi primo tiene razón con lo del camaleón que me contó ayer».",
+              "isCorrect": false,
+              "wrongHintBrief": "Escribir una frase larguísima llena de palabras irrelevantes («hola», «primo», «ayer») empeora los resultados."
+            },
+            {
+              "id": "c",
+              "text": "«bicho verde» (demasiado genérico).",
+              "isCorrect": false,
+              "wrongHintBrief": "Con palabras tan vagas saldrán miles de insectos distintos y no información científica sobre camaleones."
+            }
+          ],
+          "positiveFeedback": "¡Puntería láser! Con 3–4 palabras clave precisas («camaleón cambio color ciencia») el buscador va directo a fuentes rigurosas.",
+          "missionConnection": "Esta habilidad te ahorrará tiempo y te dará fuentes de calidad en Misión Fake Hunter (S6).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-2-1-1",
+              "stepTitle": "Paso 1 · Quitar palabras de relleno",
+              "question": "Si escribes «hola me puedes decir por favor si mi primo tiene razón...», ¿entiende el buscador quién es tu primo o solo necesita los conceptos clave?",
+              "clue": "Un buscador funciona mejor con los sustantivos principales del tema.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Solo necesita los conceptos clave del tema (camaleón, cambio, color, ciencia).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Menos relleno = resultados mucho más fiables."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Hay que contarle toda la conversación con tu primo.",
+                  "isRightDirection": false,
+                  "feedback": "Las palabras sobrantes confunden al buscador."
+                }
+              ]
+            },
+            {
+              "id": "s42-2-1-2",
+              "stepTitle": "Paso 2 · Ni demasiado largo ni demasiado vago",
+              "question": "Compara «bicho verde» con «camaleón cambio color ciencia». ¿Cuál apunta directo a verificar el bulo?",
+              "clue": "Nombra al animal exacto y el fenómeno.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«camaleón cambio color ciencia».",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Marca ahora la búsqueda eficaz."
+                },
+                {
+                  "id": "s2b",
+                  "text": "«bicho verde».",
+                  "isRightDirection": false,
+                  "feedback": "«Bicho verde» puede ser un saltamontes, una rana o un escarabajo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-2-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Elegir palabras clave",
+            "prompt": "Quieres verificar si es verdad que la Gran Muralla China se ve a simple vista desde la Luna. ¿Qué búsqueda es mejor?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Gran Muralla China visible Luna NASA».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«pared grande».",
+                "isCorrect": false,
+                "wrongHintBrief": "Demasiado vago: no especifica la Muralla China ni la Luna."
+              },
+              {
+                "id": "rc",
+                "text": "«hola ayer vi un vídeo corto que decía que una pared se ve desde arriba».",
+                "isCorrect": false,
+                "wrongHintBrief": "Tiene demasiado texto de relleno y faltan las palabras clave."
+              }
+            ],
+            "positiveFeedback": "¡Excelente búsqueda! Añadir «NASA» dirige además hacia una fuente científica oficial.",
+            "socraticMiniHint": "Extrae los 3–4 términos exactos del tema."
+          }
+        },
+        {
+          "id": "c42-2-2",
+          "conceptTag": "error-creer-por-apariencia",
+          "conceptLabel": "Vencer el error «Creer algo por cómo se ve» con el Fiabilómetro",
+          "type": "case-analysis",
+          "typeLabel": "Fiabilómetro Digital",
+          "criterionId": "6.1-bus",
+          "oaId": "OA2",
+          "saberBasico": "B · Aplicar los 4 criterios (autor, fecha, propósito, contraste) frente al diseño bonito (A4)",
+          "prompt": "En la Ficha 4 evaluamos dos páginas web sobre alimentación infantil. ¿Qué página aprueba los 4 criterios del Fiabilómetro digital?",
+          "contextCard": {
+            "badge": "Sesión 4 · Ficha 4 (Error frecuente: Creer algo por cómo se ve)",
+            "title": "Duelo de dos páginas web",
+            "body": "• Página A: diseño modernísimo con animaciones 3D, sin nombre de autor ni fecha, y al final vende «gominolas milagrosas para sacar dieces».\n• Página B: diseño sencillo y limpio, firmada por la Asociación de Pediatría (2025), finalidad educativa y coincidente con guías de salud.",
+            "highlight": "Riesgo de aula: fiarse del diseño bonito. Aplica siempre los 4 criterios, no la apariencia."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "La Página B, porque tiene autor experto identificable, fecha reciente, propósito informativo/educativo y sus datos coinciden con otras fuentes fiables.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "La Página A, porque tiene animaciones 3D y un diseño mucho más bonito y moderno.",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Cuidado! Eso es caer en el error «Creer algo por cómo se ve». La Página A oculta autor y fecha y solo quiere vender un producto milagro."
+            },
+            {
+              "id": "c",
+              "text": "Las dos son igual de fiables porque ambas aparecen en internet.",
+              "isCorrect": false,
+              "wrongHintBrief": "Que algo esté publicado en internet no garantiza que sea fiable: para eso usamos el Fiabilómetro."
+            }
+          ],
+          "positiveFeedback": "¡Fiabilómetro superado! No te dejaste engañar por las animaciones 3D y analizaste autor, fecha, propósito y contraste.",
+          "missionConnection": "Esta prueba de 4 criterios será obligatoria para cada fuente de tu informe.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-2-2-1",
+              "stepTitle": "Paso 1 · Pasar el Fiabilómetro a la Página A",
+              "question": "Aplica los 4 criterios a la Página A: no tiene autor, no tiene fecha y su propósito es vender gominolas milagrosas. ¿Aprueba?",
+              "clue": "Recuerda que el diseño bonito NO es un criterio del Fiabilómetro.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, suspende en autor, fecha y propósito comercial sospechoso.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! El diseño llamativo era solo un envoltorio."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, porque las animaciones 3D demuestran que dice la verdad.",
+                  "isRightDirection": false,
+                  "feedback": "Cualquiera puede hacer una web bonita con información falsa."
+                }
+              ]
+            },
+            {
+              "id": "s42-2-2-2",
+              "stepTitle": "Paso 2 · Pasar el Fiabilómetro a la Página B",
+              "question": "¿Por qué aprueba la Página B aunque su diseño sea más sencillo?",
+              "clue": "Comprueba autor, fecha, propósito y contraste.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Porque firma una asociación médica, tiene fecha actual, busca informar y coincide con otras guías de salud.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Solo porque no tiene fotos.",
+                  "isRightDirection": false,
+                  "feedback": "Aprueba porque cumple los 4 criterios rigurosos del Fiabilómetro."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-2-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Los 4 criterios",
+            "prompt": "¿Cuáles son los 4 criterios oficiales del póster del Fiabilómetro digital?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Autor, fecha, propósito y contraste.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Colores, música, número de emojis y likes.",
+                "isCorrect": false,
+                "wrongHintBrief": "Esos son elementos de apariencia o popularidad, no criterios de fiabilidad."
+              },
+              {
+                "id": "rc",
+                "text": "Longitud del título y tamaño de la foto.",
+                "isCorrect": false,
+                "wrongHintBrief": "Revisa el póster del Fiabilómetro en esta estación."
+              }
+            ],
+            "positiveFeedback": "¡Los 4 criterios grabados a fuego: autor, fecha, propósito y contraste!",
+            "socraticMiniHint": "Consulta el póster del Fiabilómetro de esta estación."
+          }
+        },
+        {
+          "id": "c42-2-3",
+          "conceptTag": "criterio-fecha-proposito",
+          "conceptLabel": "Detectar noticias viejas recicladas o páginas de humor",
+          "type": "case-analysis",
+          "typeLabel": "Caso de archivo",
+          "criterionId": "6.1-bus",
+          "oaId": "OA2",
+          "saberBasico": "B · Aplicar los criterios de fecha y propósito del Fiabilómetro (A4)",
+          "prompt": "En clase llega un enlace titulado «Mañana cerrarán los colegios por nevada histórica», pero al abrirlo ves dos pistas: la fecha de publicación es «enero de 2018» y la web se llama «El Diario de Broma (noticias inventadas de humor)». ¿Qué dos criterios del Fiabilómetro destapan el engaño?",
+          "options": [
+            {
+              "id": "a",
+              "text": "FECHA (es de 2018, no de hoy) y PROPÓSITO (es una web de humor/sátira, no información real).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Ninguno: si dice «mañana» en el titular hay que creerlo y no ir al colegio.",
+              "isCorrect": false,
+              "wrongHintBrief": "Muchas noticias viejas o de broma dicen «mañana» y circulan años después para confundir."
+            },
+            {
+              "id": "c",
+              "text": "Solo el tamaño de la letra del titular.",
+              "isCorrect": false,
+              "wrongHintBrief": "Lo decisivo aquí son la fecha antigua (2018) y el propósito humorístico de la web."
+            }
+          ],
+          "positiveFeedback": "¡Doble acierto del Fiabilómetro! Mirar la fecha y el propósito (quién es la web y para qué escribe) desactiva al instante los bulos reciclados y satíricos.",
+          "missionConnection": "Anotarás estos mismos criterios en la Ficha 4 antes de dar por buena cualquier página.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-2-3-1",
+              "stepTitle": "Paso 1 · Revisar la fecha",
+              "question": "Si hoy estamos en 2026 y la noticia lleva fecha de enero de 2018, ¿sirve para anunciar si mañana abre el colegio?",
+              "clue": "Compara el año de publicación con el presente.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, es una publicación antigua reciclada (criterio FECHA).",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Primera pista confirmada."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, una fecha de 2018 vale para mañana.",
+                  "isRightDirection": false,
+                  "feedback": "Las alertas meteorológicas solo valen para el día actual."
+                }
+              ]
+            },
+            {
+              "id": "s42-2-3-2",
+              "stepTitle": "Paso 2 · Revisar el propósito",
+              "question": "La web dice claramente «noticias inventadas de humor». ¿Qué criterio del Fiabilómetro te alerta?",
+              "clue": "¿Informa, vende o hace broma?",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "El criterio PROPÓSITO: busca hacer humor, no dar avisos oficiales reales.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Ningún criterio.",
+                  "isRightDirection": false,
+                  "feedback": "Reconocer si una página informa o bromea es el núcleo del criterio Propósito."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-2-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · ¿Para qué escribe?",
+            "prompt": "Si una página habla maravillas de unas zapatillas y tiene botones gigantes de «COMPRAR AHORA», ¿cuál es su propósito principal?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Vender un producto (propósito comercial/publicitario, posible sesgo).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Informar de forma totalmente neutral sin ningún interés.",
+                "isCorrect": false,
+                "wrongHintBrief": "Cuando alguien gana dinero si compras, puede exagerar las ventajas."
+              },
+              {
+                "id": "rc",
+                "text": "Enseñar ortografía.",
+                "isCorrect": false,
+                "wrongHintBrief": "Los botones de compra revelan un claro objetivo comercial."
+              }
+            ],
+            "positiveFeedback": "¡Gran olfato para detectar sesgos comerciales!",
+            "socraticMiniHint": "Pregúntate qué intenta conseguir el dueño de esa página."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 2 · Más allá del envoltorio",
+        "prompt": "¿Cuál de los 4 criterios del Fiabilómetro (autor, fecha, propósito, contraste) te parece más decisivo para no caer en un engaño?"
+      }
+    },
+    {
+      "id": "e3-mecanicos-evidencia",
+      "order": 3,
+      "title": "Mecánicos de la evidencia",
+      "subtitle": "Usa conectores de evidencia («según», «está comprobado que») para demostrar sin afirmar a ciegas",
+      "phase": "Práctica guiada (5E: Explicar)",
+      "sessionsRef": "Sesión 5 · Actividad A5",
+      "icon": "SlidersHorizontal",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "9.1-evi"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Conectores de evidencia y precisión lingüística para atribuir datos y separar lo comprobado de lo opinado.",
+      "introStory": "Un buen detective nunca dice solo «es verdad porque sí». En la Sesión 5 (Ficha 5 · Mecánicos de la evidencia) abrimos el banco de conectores de evidencia para construir frases rigurosas que muestren exactamente de dónde sale cada prueba.",
+      "helperPoster": {
+        "title": "Banco de Conectores · Mecánicos de la Evidencia",
+        "subtitle": "Sustituye «es verdad que…» por conectores que citan la prueba",
+        "items": [
+          {
+            "label": "ATRIBUIR FUENTE",
+            "detail": "Según [fuente]… · De acuerdo con los datos de… · Tal como informa…"
+          },
+          {
+            "label": "MARCAR PRUEBA",
+            "detail": "Está comprobado que… · Las mediciones demuestran que… · Se ha verificado que…"
+          },
+          {
+            "label": "SEPARAR OPINIÓN",
+            "detail": "Por otro lado, algunas personas opinan que… · Sin embargo, no existe prueba de…"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c42-3-1",
+          "conceptTag": "segun-vs-afirmar-sin-matizar",
+          "conceptLabel": "Sustituir afirmaciones sin fuente por conectores de evidencia",
+          "type": "editing-lab",
+          "typeLabel": "Mecánicos de la evidencia",
+          "criterionId": "9.1-evi",
+          "oaId": "OA3",
+          "saberBasico": "D · Escribir «según X…» en vez de «es verdad que…» (A5)",
+          "prompt": "En la Ficha 5 debemos mejorar esta frase sin matizar: «Es verdad que los murciélagos no son ciegos y punto». ¿Qué reescritura aplica mejor los conectores de evidencia?",
+          "contextCard": {
+            "badge": "Sesión 5 · Ficha 5 (Mecánicos de la evidencia)",
+            "title": "Ajuste de precisión",
+            "body": "Frase original: «Es verdad que los murciélagos no son ciegos y punto.»",
+            "highlight": "Riesgo de aula: afirmar sin matizar. Enseña a escribir «según X…» en vez de «es verdad que…»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Según el Museo de Ciencias Naturales y la enciclopedia de zoología, está comprobado que los murciélagos pueden ver además de orientarse con ecolocalización.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Te juro que es cien por cien verdad que los murciélagos ven.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Te juro» no aporta ninguna prueba ni cita ninguna fuente comprobable."
+            },
+            {
+              "id": "c",
+              "text": "«Dicen por ahí que igual ven un poco.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Dicen por ahí» es vago e impreciso; el informe necesita nombrar la fuente concreta."
+            }
+          ],
+          "positiveFeedback": "¡Mecánica lingüística perfecta! Usaste «Según…» y «está comprobado que…» respaldados por dos fuentes concretas.",
+          "missionConnection": "Estas estructuras darán fuerza y rigor inmediato a tu Informe de Verificación (S7).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-3-1-1",
+              "stepTitle": "Paso 1 · ¿Por qué falla «te juro que es verdad»?",
+              "question": "Si lees en un informe «te juro que es verdad», ¿te dice de dónde ha sacado esa información?",
+              "clue": "Compara «te juro» con «Según el Museo de Ciencias Naturales».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, no cita ninguna fuente ni aporta ninguna evidencia comprobable.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! En un informe de verificación demostramos, no solo afirmamos."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, jurarlo es la mejor prueba científica.",
+                  "isRightDirection": false,
+                  "feedback": "Las promesas no sustituyen a las fuentes contrastadas."
+                }
+              ]
+            },
+            {
+              "id": "s42-3-1-2",
+              "stepTitle": "Paso 2 · Elegir el conector de evidencia",
+              "question": "¿Qué conectores del banco marcan claramente la fuente y la comprobación?",
+              "clue": "Mira el cartel de esta estación.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«Según [fuente]…» y «está comprobado que…».",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Ahora marca la reescritura correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "«Dicen por ahí…».",
+                  "isRightDirection": false,
+                  "feedback": "«Dicen por ahí» oculta el origen del dato."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-3-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Banco de conectores",
+            "prompt": "¿Cuál de estas frases usa correctamente un conector de evidencia?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«De acuerdo con la Agencia Estatal de Meteorología, mañana no hay alerta de nieve.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Me parece a mí que no va a nevar porque no.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso expresa solo una suposición personal sin evidencia."
+              },
+              {
+                "id": "rc",
+                "text": "«Seguro que es mentira todo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Afirma sin matizar ni citar fuente."
+              }
+            ],
+            "positiveFeedback": "¡Excelente uso de «De acuerdo con…» con fuente oficial!",
+            "socraticMiniHint": "Busca la frase que atribuye el dato a un organismo concreto."
+          }
+        },
+        {
+          "id": "c42-3-2",
+          "conceptTag": "separar-comprobado-opinado",
+          "conceptLabel": "Separar en un mismo párrafo lo comprobado de lo opinado",
+          "type": "editing-lab",
+          "typeLabel": "Separador de rigor",
+          "criterionId": "9.1-evi",
+          "oaId": "OA3",
+          "saberBasico": "D · Distinguir dato comprobado y valoración usando conectores (Nivel 4)",
+          "prompt": "Reescribe esta nota separando con claridad el dato comprobado de la opinión que circulaba en redes: «Dicen que beber zumo de limón cura al instante cualquier resfriado y el médico dice que aporta vitamina C pero no cura al instante».",
+          "options": [
+            {
+              "id": "a",
+              "text": "«En redes circula la opinión de que el zumo de limón cura al instante un resfriado; sin embargo, según la Asociación de Pediatría, está comprobado que aporta vitamina C, pero no cura la infección al momento.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«El limón lo cura todo al instante porque lo dicen muchas redes y ya está.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Repite el bulo sin marcar el contraste con la evidencia médica."
+            },
+            {
+              "id": "c",
+              "text": "«El limón es malo y nadie debería tomar vitamina C jamás.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Exagera al extremo contrario y no refleja fielmente el dato verificado."
+            }
+          ],
+          "positiveFeedback": "¡Nivel 4 de precisión! Separaste perfectamente qué circula como creencia («En redes circula…») y qué demuestran las pruebas («sin embargo, según… está comprobado que…»).",
+          "missionConnection": "Esta estructura exacta te servirá para redactar el corazón de tu desmentido.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-3-2-1",
+              "stepTitle": "Paso 1 · Contraste entre bulo y evidencia",
+              "question": "¿Qué conector sirve para oponer la creencia viral frente al dato médico comprobado?",
+              "clue": "Marca el giro entre rumor y prueba.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "«sin embargo» acompañado de «según la Asociación de Pediatría, está comprobado que…».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así el lector distingue al instante rumor frente a hecho verificado."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Aceptar el rumor sin mencionar al médico.",
+                  "isRightDirection": false,
+                  "feedback": "Eso deja el bulo sin desmentir."
+                }
+              ]
+            },
+            {
+              "id": "s42-3-2-2",
+              "stepTitle": "Paso 2 · Matizar con rigor",
+              "question": "¿El médico dice que el limón sea malo, o precisa qué hace (aporta vitamina C) y qué NO hace (no cura al instante)?",
+              "clue": "El rigor honesto matiza sin inventar exageraciones.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Precisa las dos cosas con exactitud: aporta vitamina C, pero no cura al instante.",
+                  "isRightDirection": true,
+                  "feedback": "¡Brillante! Selecciona ahora la frase correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Dice que el limón es veneno.",
+                  "isRightDirection": false,
+                  "feedback": "Inventar eso sería crear otro bulo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-3-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Conector de contraste + evidencia",
+            "prompt": "Completa: «El mensaje viral aseguraba que el satélite caería hoy; ______, ______ la Agencia Espacial Europea, sigue en órbita sin peligro».",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«sin embargo» … «según».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«y además» … «ojalá».",
+                "isCorrect": false,
+                "wrongHintBrief": "No marca ni el contraste ni la fuente oficial."
+              },
+              {
+                "id": "rc",
+                "text": "«porque» … «quizás».",
+                "isCorrect": false,
+                "wrongHintBrief": "«Quizás» no introduce la cita de la Agencia Espacial Europea."
+              }
+            ],
+            "positiveFeedback": "¡Combinación ganadora: «sin embargo, según…»!",
+            "socraticMiniHint": "Necesitas un conector que contraste y otro que cite a la agencia."
+          }
+        },
+        {
+          "id": "c42-3-3",
+          "conceptTag": "prudencia-sin-pruebas",
+          "conceptLabel": "Usar lenguaje prudente cuando falta una prueba",
+          "type": "case-analysis",
+          "typeLabel": "Rigor honesto",
+          "criterionId": "9.1-evi",
+          "oaId": "OA3",
+          "saberBasico": "D · Rigor honesto: no llamar falso ni verdadero a algo sin comprobarlo",
+          "prompt": "Tu equipo investiga un rumor sobre una supuesta excursión nueva del colegio, pero todavía no habéis podido consultarlo ni en la web del centro ni con dirección. ¿Qué frase muestra rigor honesto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Por el momento no existen fuentes oficiales que confirmen esta excursión; antes de darla por verdadera o falsa, debemos consultarla con la dirección del centro.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Está cien por cien demostrado que es una mentira inventada» (sin haber preguntado todavía).",
+              "isCorrect": false,
+              "wrongHintBrief": "Recuerda la Pausa Emocional: rigor honesto es NO llamar falso a algo sin haberlo comprobado."
+            },
+            {
+              "id": "c",
+              "text": "«¡Ya es oficial, preparad las maletas!» (sin ninguna confirmación).",
+              "isCorrect": false,
+              "wrongHintBrief": "Dar por confirmado un rumor sin fuente crea confusión."
+            }
+          ],
+          "positiveFeedback": "¡Rigor honesto de 10! Saber decir «todavía no está confirmado» cuando faltan pruebas es la mayor señal de un verdadero detective.",
+          "missionConnection": "Tu lenguaje riguroso y prudente hará que todos confíen en vuestros dictámenes.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-3-3-1",
+              "stepTitle": "Paso 1 · ¿Tenemos pruebas ya?",
+              "question": "Si todavía no hemos comprobado la información con ninguna fuente oficial, ¿podemos asegurar que es verdadera o que es falsa?",
+              "clue": "Piensa en la regla del rigor honesto.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No: mientras no haya comprobación, debemos indicar que aún no está confirmado.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Sin pruebas, no sentenciamos."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, podemos adivinar al azar.",
+                  "isRightDirection": false,
+                  "feedback": "Adivinar no es verificar."
+                }
+              ]
+            },
+            {
+              "id": "s42-3-3-2",
+              "stepTitle": "Paso 2 · Siguiente paso lógico",
+              "question": "¿Cuál es el paso correcto para salir de dudas?",
+              "clue": "Acudir a la fuente primaria del colegio.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Consultarlo con la web oficial o la dirección del centro antes de emitir dictamen.",
+                  "isRightDirection": true,
+                  "feedback": "¡Muy bien! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Difundirlo por si acaso.",
+                  "isRightDirection": false,
+                  "feedback": "Nunca difundimos información sin confirmar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-3-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo · No apresurarse",
+            "prompt": "¿Cuándo puede un equipo Fake Hunter poner el sello de «VERIFICADO» o «FALSO» en su informe?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Solo después de contrastar los datos con al menos dos fuentes fiables y poder demostrarlo.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nada más leer el titular sin buscar nada.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin investigación y contraste no hay dictamen fiable."
+              },
+              {
+                "id": "rc",
+                "text": "Según si el tema nos gusta o nos aburre.",
+                "isCorrect": false,
+                "wrongHintBrief": "El dictamen depende de las pruebas, nunca de nuestros gustos."
+              }
+            ],
+            "positiveFeedback": "¡Protocolo Fake Hunter impecable!",
+            "socraticMiniHint": "Primero pruebas y contraste; después dictamen."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 3 · Hablar con pruebas",
+        "prompt": "Reescribe mentalmente «Es verdad que la Tierra gira alrededor del Sol» usando un conector de evidencia y una fuente."
+      }
+    },
+    {
+      "id": "e4-fake-hunter",
+      "order": 4,
+      "title": "Misión: Fake Hunter",
+      "subtitle": "Contrasta una noticia viral con al menos dos fuentes fiables, detecta sesgos y anota cada procedencia",
+      "phase": "Producción · Investigación (5E: Elaborar)",
+      "sessionsRef": "Sesión 6 · Actividad A6",
+      "icon": "Compass",
+      "accentColor": "amber",
+      "criterionIds": [
+        "6.1-con"
+      ],
+      "oaIds": [
+        "OA5"
+      ],
+      "saberBasicoSummary": "Contraste real de dos o más fuentes (digitales y enciclopedias de aula), detección de sesgos y registro de procedencias.",
+      "introStory": "¡Empieza la investigación real en tríos! Cada equipo elige una noticia viral en la Sesión 6, consulta Chromebooks y enciclopedias de aula y completa su lista de cotejo exigiendo mínimo dos fuentes fiables y anotando de dónde sale cada dato.",
+      "helperPoster": {
+        "title": "Lista de Cotejo · Misión Fake Hunter",
+        "subtitle": "Una sola fuente nunca basta para cerrar un caso",
+        "items": [
+          {
+            "label": "MÍNIMO 2 FUENTES",
+            "detail": "Contrasta al menos dos fuentes fiables e independientes (web oficial + enciclopedia)."
+          },
+          {
+            "label": "CUIDADO CON COPIAS",
+            "detail": "Dos webs que copian el mismo rumor viral sin autor NO cuentan como contraste fiable."
+          },
+          {
+            "label": "ANOTAR PROCEDENCIA",
+            "detail": "Apunta nombre del medio/enciclopedia, autor y fecha de cada dato antes de redactar."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c42-4-1",
+          "conceptTag": "minimo-dos-fuentes-independientes",
+          "conceptLabel": "Evitar el riesgo de quedarse con una sola fuente",
+          "type": "case-analysis",
+          "typeLabel": "Misión: Fake Hunter",
+          "criterionId": "6.1-con",
+          "oaId": "OA5",
+          "saberBasico": "B · Contraste con al menos dos fuentes fiables e independientes (A6)",
+          "prompt": "Tu trío investiga si es cierto que «un rayo nunca cae dos veces en el mismo sitio». ¿Qué proceso de verificación cumple de verdad la lista de cotejo de la Sesión 6?",
+          "contextCard": {
+            "badge": "Sesión 6 · Misión: Fake Hunter",
+            "title": "Contraste de fuentes en el aula",
+            "body": "Disponemos de Chromebooks (buscador seguro) y enciclopedias científicas de aula.",
+            "highlight": "Riesgo de aula: quedarse con una sola fuente o copiar dos blogs anónimos."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Consultar la enciclopedia de ciencias del aula Y la web de la Agencia de Meteorología (dos fuentes fiables independientes), comprobar que ambos confirman que sí puede caer varias veces en sitios altos como pararrayos y anotar ambas citas.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leer únicamente el primer comentario anónimo de un foro y cerrar ya el dictamen.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un comentario anónimo es una sola fuente sin fiabilidad."
+            },
+            {
+              "id": "c",
+              "text": "Abrir dos páginas distintas que copian exactamente el mismo rumor sin autor ni datos científicos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Que un bulo esté copiado en dos webs no lo vuelve cierto: las fuentes deben pasar el Fiabilómetro."
+            }
+          ],
+          "positiveFeedback": "¡Investigación de nivel 4! Combinaste enciclopedia de aula y organismo oficial de meteorología y registraste las dos fuentes.",
+          "missionConnection": "Con este dictamen contrastado ya tienes cimientos sólidos para el Informe de Verificación (S7).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-4-1-1",
+              "stepTitle": "Paso 1 · Calidad y cantidad",
+              "question": "¿Basta con encontrar dos páginas cualquiera en internet si ninguna tiene autor ni pruebas científicas?",
+              "clue": "Piensa en los bulos que se copian y pegan en diez blogs.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No: deben ser mínimo dos fuentes fiables e independientes que pasen el Fiabilómetro.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Dos fuentes fiables que coinciden multiplican la seguridad."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, cualquier foro anónimo sirve.",
+                  "isRightDirection": false,
+                  "feedback": "Un foro anónimo no tiene verificación ni autoría experta."
+                }
+              ]
+            },
+            {
+              "id": "s42-4-1-2",
+              "stepTitle": "Paso 2 · Combinar digital y papel",
+              "question": "¿Sirve contrastar una web científica oficial con una enciclopedia de aula?",
+              "clue": "Dos soportes independientes y revisados por expertos.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Sí, es un contraste excelente y muy fiable.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Marca ahora la opción ganadora."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No, las enciclopedias de aula no cuentan.",
+                  "isRightDirection": false,
+                  "feedback": "En la Sesión 6 usamos justamente Chromebooks y enciclopedias de aula."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-4-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Anotar de dónde sale",
+            "prompt": "Encuentras un dato clave en una web oficial para desmentir tu bulo. ¿Qué debes hacer al instante en tu cuaderno de detective?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Anotar el dato junto al nombre exacto de la fuente, el autor o institución y la fecha.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Cerrar la pestaña sin apuntar de dónde salió porque «ya me acordaré».",
+                "isCorrect": false,
+                "wrongHintBrief": "Luego olvidarás la procedencia y te quedará un informe sin fuentes."
+              },
+              {
+                "id": "rc",
+                "text": "Copiar el texto haciéndolo pasar por invento tuyo.",
+                "isCorrect": false,
+                "wrongHintBrief": "Debemos citar siempre la procedencia y respetar la propiedad intelectual."
+              }
+            ],
+            "positiveFeedback": "¡Hábito de investigador profesional!",
+            "socraticMiniHint": "Anota siempre fuente + fecha en el momento."
+          }
+        },
+        {
+          "id": "c42-4-2",
+          "conceptTag": "detectar-sesgos-fuentes",
+          "conceptLabel": "Detectar sesgos y justificar qué fuente es más fiable",
+          "type": "case-analysis",
+          "typeLabel": "Detector de sesgos",
+          "criterionId": "6.1-con",
+          "oaId": "OA5",
+          "saberBasico": "B · Detectar sesgos e intereses en las fuentes y justificar cuál es más fiable (Nivel 4)",
+          "prompt": "Al contrastar si una bebida energética es sana para niños de 9 años, encuentras dos fuentes: (1) El blog de la propia marca que fabrica la bebida diciendo que «da superpoderes en el cole» y (2) Un informe de la Organización Mundial de la Salud y pediatras desaconsejándola en menores. ¿Qué fuente es más fiable y por qué?",
+          "options": [
+            {
+              "id": "a",
+              "text": "La fuente (2), porque es independiente y está respaldada por especialistas en salud, mientras que la fuente (1) tiene un claro sesgo comercial al vender el producto.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "La fuente (1), porque quien fabrica la bebida siempre dirá la verdad imparcial sobre sus defectos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Quien vende un producto tiene interés económico (sesgo comercial) y rara vez destaca sus riesgos."
+            },
+            {
+              "id": "c",
+              "text": "Ninguna diferencia: las dos son igual de neutrales.",
+              "isCorrect": false,
+              "wrongHintBrief": "Detectar si hay un interés económico detrás es esencial para evaluar la fiabilidad."
+            }
+          ],
+          "positiveFeedback": "¡Nivel 4 en detección de sesgos! Reconociste el conflicto de intereses comerciales y justificaste por qué prima el informe sanitario independiente.",
+          "missionConnection": "Explicar por qué una fuente es más fiable que otra hará tu desmentido irrefutable.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-4-2-1",
+              "stepTitle": "Paso 1 · Buscar intereses",
+              "question": "¿Qué gana el blog de la marca si tú te crees que su bebida «da superpoderes»?",
+              "clue": "Piensa en el criterio Propósito.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Gana dinero vendiendo más bebidas: tiene un sesgo comercial.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso nos hace desconfiar de su neutralidad."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No tiene ningún interés económico.",
+                  "isRightDirection": false,
+                  "feedback": "Es la propia empresa que fabrica y vende la bebida."
+                }
+              ]
+            },
+            {
+              "id": "s42-4-2-2",
+              "stepTitle": "Paso 2 · Elegir la fuente independiente",
+              "question": "¿Por qué resulta más fiable el informe de pediatras y la OMS?",
+              "clue": "Especialistas independientes sin interés en vender bebidas.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Porque son expertos sanitarios independientes cuyo propósito es proteger la salud.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Elige ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Porque usan menos colores.",
+                  "isRightDirection": false,
+                  "feedback": "Su fiabilidad viene de su independencia científica, no del color."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-4-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Fuente más fiable",
+            "prompt": "Para verificar datos sobre dinosaurios, ¿qué fuente es más fiable?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "La web oficial de un Museo de Historia Natural y una enciclopedia científica.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Un anuncio de juguetes de dinosaurios.",
+                "isCorrect": false,
+                "wrongHintBrief": "Un anuncio busca vender juguetes, no rigor paleontológico."
+              },
+              {
+                "id": "rc",
+                "text": "Un vídeo anónimo sin fuentes que dice haber visto un T-Rex vivo ayer.",
+                "isCorrect": false,
+                "wrongHintBrief": "No supera ninguno de los criterios del Fiabilómetro."
+              }
+            ],
+            "positiveFeedback": "¡Elección científica de 10!",
+            "socraticMiniHint": "Busca instituciones científicas y enciclopedias revisadas."
+          }
+        },
+        {
+          "id": "c42-4-3",
+          "conceptTag": "dictamen-con-fuentes-citadas",
+          "conceptLabel": "Emitir un dictamen de fiabilidad claro y respaldado",
+          "type": "decision",
+          "typeLabel": "Dictamen Fake Hunter",
+          "criterionId": "6.1-con",
+          "oaId": "OA5",
+          "saberBasico": "B · Redacción del dictamen de fiabilidad con evidencias citadas (A6)",
+          "prompt": "Tu trío ha terminado la investigación en la Sesión 6 sobre un bulo que afirmaba «el plástico desaparece del mar en un mes». ¿Qué dictamen está listo para pasar al informe?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Dictamen: FALSO. Motivo: según la ONU Medio Ambiente y la enciclopedia escolar de ecología, una botella de plástico tarda cientos de años en degradarse en el mar, no un mes.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Dictamen: FALSO porque nos parece imposible y ya está.",
+              "isCorrect": false,
+              "wrongHintBrief": "Un dictamen sin datos ni fuentes citadas no demuestra nada."
+            },
+            {
+              "id": "c",
+              "text": "Dictamen: VERDADERO porque sería genial que desapareciera rápido.",
+              "isCorrect": false,
+              "wrongHintBrief": "Desear que algo sea cierto no lo convierte en verdad científica."
+            }
+          ],
+          "positiveFeedback": "¡Dictamen impecable! Claro («FALSO»), preciso, con dato verificado y dos fuentes citadas.",
+          "missionConnection": "Con este dictamen en mano, redactar la Ficha 6 será facilísimo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-4-3-1",
+              "stepTitle": "Paso 1 · Qué debe incluir el dictamen",
+              "question": "¿Basta con escribir la palabra «FALSO» en grande sin explicar el porqué ni citar de dónde sale?",
+              "clue": "Recuerda el reto: el informe tiene que demostrar, no solo afirmar.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No: debe indicar el dictamen, el dato verdadero que lo refuta y las dos fuentes que lo confirman.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Así convences con pruebas a toda la comunidad."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, con poner «FALSO» basta.",
+                  "isRightDirection": false,
+                  "feedback": "Sin pruebas nadie tiene motivos para creer tu desmentido."
+                }
+              ]
+            },
+            {
+              "id": "s42-4-3-2",
+              "stepTitle": "Paso 2 · Evitar el sesgo de deseo",
+              "question": "Aunque nos encantaría que el plástico desapareciera del mar en un mes, ¿qué manda en el dictamen?",
+              "clue": "Deseo personal vs. evidencia científica.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La evidencia comprobada en las fuentes fiables.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Marca ahora el dictamen correcto."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Lo que más nos apetezca creer.",
+                  "isRightDirection": false,
+                  "feedback": "El pensamiento crítico busca la verdad comprobada, no lo más cómodo."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-4-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Piezas del dictamen",
+            "prompt": "¿Qué tres piezas hacen convincente el dictamen de Misión Fake Hunter?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Veredicto claro (falso/engañoso/verdadero) + prueba concreta + mínimo dos fuentes fiables citadas.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Solo signos de exclamación y un dibujo.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sin pruebas ni fuentes no hay verificación."
+              },
+              {
+                "id": "rc",
+                "text": "Un insulto a quien inventó el bulo.",
+                "isCorrect": false,
+                "wrongHintBrief": "Usamos siempre un lenguaje respetuoso, inclusivo y basado en pruebas."
+              }
+            ],
+            "positiveFeedback": "¡Dictamen de agencia profesional!",
+            "socraticMiniHint": "Veredicto + dato comprobado + fuentes."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 4 · Doble contraste",
+        "prompt": "¿Por qué contrastar dos fuentes fiables distintas te protege mucho mejor que fiarte de una sola?"
+      }
+    },
+    {
+      "id": "e5-informe-multimodal",
+      "order": 5,
+      "title": "Arquitectos del informe y Taller multimodal",
+      "subtitle": "Redacta el Informe de Verificación citando fuentes y diseña tu infografía o podcast sin que el diseño tape el rigor",
+      "phase": "Producción Escrita y Multimodal (5E: Elaborar)",
+      "sessionsRef": "Sesiones 7–8 · Actividades A7 y A8",
+      "icon": "FileText",
+      "accentColor": "teal",
+      "criterionIds": [
+        "10.1-inf",
+        "10.1-des"
+      ],
+      "oaIds": [
+        "OA4",
+        "OA6"
+      ],
+      "saberBasicoSummary": "Plantilla del Informe de Verificación (Ficha 6) con lenguaje inclusivo y fuentes citadas, y producción multimodal con banco libre de recursos.",
+      "introStory": "¡A construir el informe y el desmentido! En la Sesión 7 redactamos el borrador del Informe de Verificación (Ficha 6) citando cada fuente con lenguaje respetuoso. En la Sesión 8 creamos la infografía (Canva) o el podcast de desmentido con recursos libres sin que el diseño tape el rigor.",
+      "helperPoster": {
+        "title": "Guía de Producción · Sesiones 7 y 8",
+        "subtitle": "Un gran desmentido une rigor, respeto y diseño claro",
+        "items": [
+          {
+            "label": "PLANTILLA INFORME (S7)",
+            "detail": "1. Bulo investigado · 2. Dictamen · 3. Pruebas con conectores · 4. Fuentes citadas."
+          },
+          {
+            "label": "LENGUAJE RESPETUOSO",
+            "detail": "Desmonta la mentira con pruebas, sin burlarte de quienes la creyeron."
+          },
+          {
+            "label": "DISEÑO AL SERVICIO (S8)",
+            "detail": "La infografía o el podcast debe explicar QUÉ es falso y POR QUÉ."
+          },
+          {
+            "label": "BANCO LIBRE",
+            "detail": "Usa solo imágenes y músicas libres de derechos citando su autoría."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c42-5-1",
+          "conceptTag": "plantilla-informe-fuentes",
+          "conceptLabel": "Redactar el Informe de Verificación completo con fuentes citadas",
+          "type": "case-analysis",
+          "typeLabel": "Arquitectos del informe",
+          "criterionId": "10.1-inf",
+          "oaId": "OA4",
+          "saberBasico": "B · Redacción del Informe de Verificación evitando «informe sin fuentes» (A7)",
+          "prompt": "Al revisar el borrador de la Ficha 6 en los últimos 5 minutos de la Sesión 7, un equipo presenta un texto ordenado que dice «Esta noticia es falsa porque la Luna no se pone verde nunca», pero no cita ninguna fuente ni usa conectores de evidencia. ¿Qué mejora obligatoria necesita?",
+          "contextCard": {
+            "badge": "Sesión 7 · Ficha 6 (Arquitectos del informe)",
+            "title": "Revisión del Informe de Verificación",
+            "body": "La plantilla exige: bulo analizado, veredicto, explicación con conectores de evidencia y fuentes concretas citadas.",
+            "highlight": "Riesgo de aula: informe sin fuentes. La plantilla obliga a citar de dónde sale el dictamen."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Añadir conectores de evidencia («Según el Observatorio Astronómico y la NASA…») y el apartado final de fuentes citadas con autor/institución y fecha para demostrar el dictamen.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Dejarlo sin fuentes pero poner letras rojas más grandes para que parezca más serio.",
+              "isCorrect": false,
+              "wrongHintBrief": "Las letras rojas no sustituyen a las pruebas ni a las citas de fuentes fiables."
+            },
+            {
+              "id": "c",
+              "text": "Inventar el nombre de un científico falso para rellenar el hueco de la plantilla.",
+              "isCorrect": false,
+              "wrongHintBrief": "Inventar fuentes destruye el rigor ético y convierte el informe en otro bulo."
+            }
+          ],
+          "positiveFeedback": "¡Revisión rigurosa! Sin fuentes citadas el informe no demuestra lo que afirma; con dos citas reales y conectores de evidencia queda impecable.",
+          "missionConnection": "Esta corrección te garantiza superar el nivel 3 y apuntar al nivel 4 de «Informe y desmentido».",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-5-1-1",
+              "stepTitle": "Paso 1 · Comprobar la plantilla",
+              "question": "Si el borrador dice «no se pone verde nunca» sin citar nada, ¿qué bloque obligatorio de la Ficha 6 falta?",
+              "clue": "Piensa en cómo sabe el lector que no te lo estás inventando tú.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Faltan los conectores de evidencia y las fuentes fiables citadas.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso respalda el dictamen con pruebas comprobables."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Solo faltan letras rojas.",
+                  "isRightDirection": false,
+                  "feedback": "El color no aporta ninguna prueba verificable."
+                }
+              ]
+            },
+            {
+              "id": "s42-5-1-2",
+              "stepTitle": "Paso 2 · Ética de las citas",
+              "question": "¿Podemos inventar una fuente si nos da pereza buscarla?",
+              "clue": "Recuerda el objetivo ético de CE10.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Nunca: todas las fuentes citadas deben ser reales y consultadas por el equipo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Clavado! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Sí, nadie lo comprobará.",
+                  "isRightDirection": false,
+                  "feedback": "Inventar fuentes sería mentir en un informe sobre la verdad."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-5-1",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Lenguaje inclusivo y respetuoso",
+            "prompt": "¿Cuál de estos dos titulares de informe cumple mejor el lenguaje respetuoso e inclusivo de CE10?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Desmontamos el bulo de la Luna verde: qué dice la astronomía para no caer en la trampa».",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Solo la gente tonta se creyó esta tontería de la Luna verde».",
+                "isCorrect": false,
+                "wrongHintBrief": "Insultar o ridiculizar incumple el uso ético y respetuoso de la lengua."
+              },
+              {
+                "id": "rc",
+                "text": "«Noticia rara sin explicación».",
+                "isCorrect": false,
+                "wrongHintBrief": "Es impreciso y no aclara el propósito del informe."
+              }
+            ],
+            "positiveFeedback": "¡Lenguaje claro, respetuoso y al servicio de ayudar a la comunidad!",
+            "socraticMiniHint": "Desmontamos la mentira con pruebas, cuidando siempre a las personas."
+          }
+        },
+        {
+          "id": "c42-5-2",
+          "conceptTag": "diseno-no-tapa-rigor",
+          "conceptLabel": "Evitar que el diseño tape el rigor en la infografía o podcast",
+          "type": "decision",
+          "typeLabel": "Taller multimodal",
+          "criterionId": "10.1-des",
+          "oaId": "OA6",
+          "saberBasico": "B · Producción de infografía o podcast explicando qué es falso y por qué (A8)",
+          "prompt": "En la Sesión 8 (Taller multimodal) tu equipo diseña una infografía o podcast de desmentido. ¿Qué propuesta cumple mejor el equilibrio entre atractivo visual/sonoro y rigor?",
+          "contextCard": {
+            "badge": "Sesión 8 · Taller multimodal (Canva / Grabadora)",
+            "title": "Claridad + rigor para proteger a otros",
+            "body": "El producto se publicará con código QR en el panel del colegio para que cualquiera entienda el desmentido en un minuto.",
+            "highlight": "Riesgo de aula: que el diseño tape el rigor. El desmentido debe decir qué es falso y por qué."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Un diseño limpio con jerarquía visual (o locución pausada en el podcast) que muestra en 3 bloques: 1) Qué dice el bulo, 2) Por qué es falso con conectores de evidencia y 3) Las 2 fuentes fiables citadas.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Llenar la infografía de 30 stickers parpadeantes y poner solo «¡ES FALSO!» sin explicar por qué ni citar ninguna fuente.",
+              "isCorrect": false,
+              "wrongHintBrief": "Aquí el diseño recargado tapa el rigor y el lector no aprende por qué es falso."
+            },
+            {
+              "id": "c",
+              "text": "Pegar un muro interminable de texto en letra diminuta imposible de leer desde un paso de distancia.",
+              "isCorrect": false,
+              "wrongHintBrief": "Una infografía debe ser clara, sintética y legible."
+            }
+          ],
+          "positiveFeedback": "¡Comunicación multimodal de nivel 4! Atractiva, limpia y con las pruebas a la vista para que nadie vuelva a caer en el bulo.",
+          "missionConnection": "Tu infografía o podcast estará listo para brillar en la Gala de Detectives (S9).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-5-2-1",
+              "stepTitle": "Paso 1 · Qué necesita saber quien escanea el QR",
+              "question": "Si alguien del colegio ve tu infografía o escucha tu podcast, ¿le basta oír «¡ES FALSO!» o necesita saber qué es falso y por qué?",
+              "clue": "Recuerda la nota docente de la Sesión 8.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Necesita saber qué afirmaba el bulo, por qué es falso y qué fuentes lo demuestran.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso es lo que convence y educa."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Le basta ver 30 stickers sin explicación.",
+                  "isRightDirection": false,
+                  "feedback": "Sin pruebas, el diseño recargado no desmiente nada."
+                }
+              ]
+            },
+            {
+              "id": "s42-5-2-2",
+              "stepTitle": "Paso 2 · Claridad visual o sonora",
+              "question": "¿Por qué conviene organizar el desmentido en 3 bloques claros y breves?",
+              "clue": "Facilita la lectura rápida y la comprensión.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Porque el público entiende el desmentido a la primera sin perderse en bloques largos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Marca ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Para esconder las fuentes en letra invisible.",
+                  "isRightDirection": false,
+                  "feedback": "Las fuentes deben verse o escucharse con total claridad."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-5-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Elegir canal (DUA)",
+            "prompt": "En tu trío dos personas destacan hablando con claridad y otra editando audio. ¿Qué formato de desmentido les permite lucir sus fortalezas en A8?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Un podcast de desmentido claro y estructurado (bulo → pruebas con conectores → fuentes) enlazado al código QR.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No entregar ningún producto multimodal.",
+                "isCorrect": false,
+                "wrongHintBrief": "La elección de canal (infografía o podcast) permite que cada equipo brille."
+              },
+              {
+                "id": "rc",
+                "text": "Grabar música sin explicar nada del informe.",
+                "isCorrect": false,
+                "wrongHintBrief": "El podcast debe explicar claramente el desmentido y sus fuentes."
+              }
+            ],
+            "positiveFeedback": "¡Excelente aprovechamiento de la flexibilidad DUA de A8!",
+            "socraticMiniHint": "Aprovecha el canal sonoro que ofrece la Sesión 8."
+          }
+        },
+        {
+          "id": "c42-5-3",
+          "conceptTag": "banco-libre-propiedad-intelectual",
+          "conceptLabel": "Respetar la propiedad intelectual usando el banco libre de recursos",
+          "type": "case-analysis",
+          "typeLabel": "Ética digital · Licencias",
+          "criterionId": "10.1-inf",
+          "oaId": "OA4",
+          "saberBasico": "B · Uso respetuoso de banco libre de recursos y atribución (CE6 / CE10)",
+          "prompt": "Para ilustrar vuestra infografía o poner una sintonía al podcast en la Sesión 8, necesitáis imágenes y música. ¿Qué práctica respeta la propiedad intelectual y la ciudadanía digital?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Elegir imágenes o audios del banco libre de recursos (licencia Creative Commons / dominio público) o crear dibujos propios, citando siempre la autoría.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Descargar cualquier foto con marca de agua de copyright y recortar el nombre del autor para que no se vea.",
+              "isCorrect": false,
+              "wrongHintBrief": "Borrar la autoría de una imagen protegida vulnera los derechos de autor y la ética digital."
+            },
+            {
+              "id": "c",
+              "text": "Copiar el trabajo entero de otro equipo cambiándole solo el título.",
+              "isCorrect": false,
+              "wrongHintBrief": "El plagio falta al respeto y a la honestidad de nuestra agencia."
+            }
+          ],
+          "positiveFeedback": "¡Ciudadanía digital de nivel 4! Usar bancos libres y citar la autoría es coherente con todo lo que defendemos en SA2.",
+          "missionConnection": "Así vuestro producto publicado con QR será 100 % legal, ético y ejemplar.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-5-3-1",
+              "stepTitle": "Paso 1 · ¿Por qué citar también imágenes y música?",
+              "question": "Igual que citamos las fuentes de texto en el informe, ¿debemos respetar a quienes crearon las fotos o músicas que usamos?",
+              "clue": "Lee la competencia específica CE6: «respetuoso con la propiedad intelectual».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sí, usando el banco libre de recursos o creaciones propias e indicando su autoría.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso forma parte de ser un ciudadano digital responsable."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, las fotos de internet no tienen dueño.",
+                  "isRightDirection": false,
+                  "feedback": "Todas las fotos tienen autoría y solo podemos reutilizar las que tienen permiso o licencia libre."
+                }
+              ]
+            },
+            {
+              "id": "s42-5-3-2",
+              "stepTitle": "Paso 2 · Qué hacer ante una marca de agua",
+              "question": "Si una foto tiene un símbolo © o una marca de agua, ¿debemos recortarla o buscar otra en el banco libre?",
+              "clue": "La marca de agua avisa de que no es libre.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Descartarla y elegir una imagen libre del banco de recursos o dibujarla nosotros.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora la opción ética."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Recortar el borde para tapar el símbolo ©.",
+                  "isRightDirection": false,
+                  "feedback": "Tapar la marca de agua no da permiso para usar la imagen."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-5-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Recurso válido",
+            "prompt": "¿Cuál de estos recursos es seguro y respetuoso para incluir en vuestra infografía con QR?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Una ilustración con licencia CC BY del banco libre escolar acompañada del crédito de su autor.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Una foto con marca de agua «© Prohibida su copia».",
+                "isCorrect": false,
+                "wrongHintBrief": "Indica expresamente que no puede copiarse."
+              },
+              {
+                "id": "rc",
+                "text": "Una captura manipulada que inventa algo que nunca pasó.",
+                "isCorrect": false,
+                "wrongHintBrief": "Nunca manipulamos imágenes: defendemos la verdad."
+              }
+            ],
+            "positiveFeedback": "¡Uso ético de recursos digitales de 10!",
+            "socraticMiniHint": "Busca licencia libre + crédito de autoría."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 5 · Rigor que convence",
+        "prompt": "¿Qué elemento de vuestra infografía o podcast hará que alguien se convenza en 30 segundos de que el bulo era falso?"
+      }
+    },
+    {
+      "id": "e6-gala-espejo",
+      "order": 6,
+      "title": "Gala de detectives y El espejo del detective",
+      "subtitle": "Expón tu desmentido con QR, da feedback crítico basado en pruebas y asume un compromiso concreto de ciudadanía digital",
+      "phase": "Socialización y Cierre Metacognitivo (5E: Evaluar)",
+      "sessionsRef": "Sesiones 9–10 · Actividades A9 y A10",
+      "icon": "Megaphone",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "10.1-des",
+        "10.1-inf"
+      ],
+      "oaIds": [
+        "OA6",
+        "OA4"
+      ],
+      "saberBasicoSummary": "Exposición oral convincente con QR, escucha crítica y respetuosa, Diana «El termómetro del detective» y compromiso digital concreto.",
+      "introStory": "¡Llegó la Gala de Detectives (Sesión 9)! Presentamos nuestros informes y desmentidos con código QR y practicamos la escucha crítica valorando si demuestran lo que afirman. En la Sesión 10 cerramos con «El termómetro del detective», un compromiso real de ciudadanía digital y el puente hacia la SA3.",
+      "helperPoster": {
+        "title": "Protocolo de Gala y Compromiso · Sesiones 9 y 10",
+        "subtitle": "Convencer con pruebas, dar feedback riguroso y actuar antes de compartir",
+        "items": [
+          {
+            "label": "EXPOSICIÓN (S9)",
+            "detail": "Claridad, prosodia y tono respetuoso explicando bulo, pruebas y fuentes."
+          },
+          {
+            "label": "FEEDBACK CRÍTICO (S9)",
+            "detail": "Evita «me gustó mucho»: valora si el desmentido demuestra lo que afirma."
+          },
+          {
+            "label": "COMPROMISO CONCRETO (S10)",
+            "detail": "Define una acción real que harás antes de reenviar cualquier mensaje."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c42-6-1",
+          "conceptTag": "feedback-critico-gala",
+          "conceptLabel": "Dar feedback riguroso en la Gala de Detectives",
+          "type": "case-analysis",
+          "typeLabel": "Gala de detectives",
+          "criterionId": "10.1-des",
+          "oaId": "OA6",
+          "saberBasico": "B · Escucha crítica y feedback concreto valorando las pruebas (A9)",
+          "prompt": "En los últimos 5 minutos de la Gala (Sesión 9) debes señalar un desmentido que te haya convencido y explicar por qué. ¿Qué intervención evita el riesgo de «feedback vago»?",
+          "contextCard": {
+            "badge": "Sesión 9 · Gala de detectives",
+            "title": "Escucha crítica y respetuosa",
+            "body": "Todos los equipos exponen sus informes y publican sus códigos QR en el panel del colegio.",
+            "highlight": "Riesgo de aula: feedback vago («estuvo chulo»). Valora si el desmentido demuestra lo que dice."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Me convenció el desmentido del equipo 3 porque explicó con calma qué decía el bulo, usó “según” para citar dos fuentes científicas actuales y mostró claramente por qué la foto era de 2016.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Me gustó porque el fondo era verde y ya está.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es feedback vago fijado solo en la apariencia, sin valorar si demuestra el desmentido."
+            },
+            {
+              "id": "c",
+              "text": "«No me gustó nada porque hablaron muy largo» sin explicar ningún motivo riguroso ni constructivo.",
+              "isCorrect": false,
+              "wrongHintBrief": "La escucha crítica es siempre respetuosa y evalúa el rigor de las pruebas y la claridad."
+            }
+          ],
+          "positiveFeedback": "¡Escucha crítica de nivel 4! Valoraste con respeto el uso de conectores de evidencia, las dos fuentes fiables y la demostración de la fecha.",
+          "missionConnection": "Esta escucha respetuosa y crítica te servirá directamente en todas las galas de 4.º.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-6-1-1",
+              "stepTitle": "Paso 1 · ¿Qué hace convincente un desmentido?",
+              "question": "¿Un desmentido te convence por tener el fondo verde o por aportar pruebas y fuentes contrastadas?",
+              "clue": "Recuerda la nota docente de la Sesión 9.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Por aportar pruebas concretas, conectores de evidencia y fuentes fiables que demuestran lo que afirma.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Eso es lo que debemos señalar en nuestro feedback."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Solo por el color del fondo.",
+                  "isRightDirection": false,
+                  "feedback": "El color por sí solo no demuestra ninguna verdad."
+                }
+              ]
+            },
+            {
+              "id": "s42-6-1-2",
+              "stepTitle": "Paso 2 · Respeto y concreción",
+              "question": "¿Cuál de las opciones argumenta con respeto y criterios concretos por qué le convenció un equipo?",
+              "clue": "Menciona el bulo, el conector «según», las dos fuentes y la fecha.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La valoración sobre el equipo 3 que cita pruebas, fuentes y comprobación de fecha.",
+                  "isRightDirection": true,
+                  "feedback": "¡Estupendo! Elige ahora la opción correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Decir solo «me gustó el fondo verde».",
+                  "isRightDirection": false,
+                  "feedback": "Eso es un comentario demasiado superficial."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-6-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Prosodia en la Gala",
+            "prompt": "Al presentar vuestro desmentido en la Gala de Detectives, ¿cómo ayuda tu voz a convencer al público?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Hablando con volumen claro, ritmo pausado y tono sereno y respetuoso al destacar cada fuente comprobada.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Gritando nervioso como si estuvieras discutiendo.",
+                "isCorrect": false,
+                "wrongHintBrief": "Gritar quita credibilidad; el rigor convence con calma y claridad."
+              },
+              {
+                "id": "rc",
+                "text": "Leyendo tan bajito que la mitad de la clase no oiga las pruebas.",
+                "isCorrect": false,
+                "wrongHintBrief": "El público necesita oír con nitidez el dictamen y las fuentes."
+              }
+            ],
+            "positiveFeedback": "¡Exposición serena, clara y convincente!",
+            "socraticMiniHint": "Calma + claridad + respeto = máxima credibilidad."
+          }
+        },
+        {
+          "id": "c42-6-2",
+          "conceptTag": "compromiso-ciudadania-digital",
+          "conceptLabel": "Formular un compromiso concreto de ciudadanía digital",
+          "type": "decision",
+          "typeLabel": "El espejo del detective",
+          "criterionId": "10.1-des",
+          "oaId": "OA6",
+          "saberBasico": "F · Ticket de salida con acción concreta antes de compartir (A10)",
+          "prompt": "En la Sesión 10 completas el ticket de salida con un compromiso de ciudadanía digital. ¿Qué compromiso evita el riesgo de «compromiso genérico» y define una acción real antes de compartir?",
+          "contextCard": {
+            "badge": "Sesión 10 · Ticket de salida (Ciudadanía digital)",
+            "title": "De la clase a la vida real",
+            "body": "Cada detective decide una acción concreta que aplicará en su móvil, tablet o en casa cuando reciba un mensaje llamativo.",
+            "highlight": "Riesgo de aula: compromiso genérico («seré bueno en internet»). Pide una acción concreta."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Antes de reenviar cualquier noticia o vídeo alarmante a mi familia o amigos, pararé 30 segundos y comprobaré autor, fecha y al menos otra fuente fiable; si no está verificado, no lo comparto.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Me portaré bien en internet siempre.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es demasiado genérico: no especifica qué acción concreta harás cuando te llegue un posible bulo."
+            },
+            {
+              "id": "c",
+              "text": "«Compartiré todo rápido avisando “por si acaso es verdad”.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Reenviar «por si acaso» es justo la forma en que se propagan los bulos."
+            }
+          ],
+          "positiveFeedback": "¡Compromiso real de ciudadano digital! Una regla clara y práctica (parar 30 segundos + comprobar autor, fecha y segunda fuente) que protege a tu entorno.",
+          "missionConnection": "Este compromiso convierte la lengua en una herramienta de cuidado democrático.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-6-2-1",
+              "stepTitle": "Paso 1 · Concreto vs. genérico",
+              "question": "Compara «Me portaré bien» con «Pararé 30 segundos y miraré autor, fecha y otra fuente antes de reenviar». ¿Cuál te dice exactamente qué hacer?",
+              "clue": "Un compromiso concreto describe pasos observables.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "El que marca los pasos exactos antes de pulsar el botón de reenviar.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Lo concreto sí se recuerda y se cumple en la vida real."
+                },
+                {
+                  "id": "s1b",
+                  "text": "«Me portaré bien» es más concreto.",
+                  "isRightDirection": false,
+                  "feedback": "«Portarse bien» es muy general y no indica cómo actuar ante un bulo."
+                }
+              ]
+            },
+            {
+              "id": "s42-6-2-2",
+              "stepTitle": "Paso 2 · Cortar la cadena del bulo",
+              "question": "Si no has podido comprobar si un mensaje alarmante es real, ¿qué hace un buen ciudadano digital?",
+              "clue": "Frenar la cadena de desinformación.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "No lo comparte para no difundir mentiras.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Elige ahora el compromiso concreto."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Lo reenvía «por si acaso».",
+                  "isRightDirection": false,
+                  "feedback": "Reenviar sin verificar alimenta el virus de la mentira."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-6-2",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Responsabilidad al compartir",
+            "prompt": "Un familiar envía al grupo de casa una cadena falsa que genera miedo innecesario. ¿Cómo actúas con ciudadanía digital y respeto?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Le respondes con cariño compartiendo el dato comprobado con dos fuentes fiables para tranquilizar a todos y evitar que siga circulando.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Te burlas de él delante de toda la familia.",
+                "isCorrect": false,
+                "wrongHintBrief": "Cualquiera puede caer en un bulo: desmentimos con respeto y empatía."
+              },
+              {
+                "id": "rc",
+                "text": "Lo reenvías a tus amigos para asustarlos también.",
+                "isCorrect": false,
+                "wrongHintBrief": "Eso multiplica el daño del bulo."
+              }
+            ],
+            "positiveFeedback": "¡Rigor + empatía! Así actúa un verdadero detective digital.",
+            "socraticMiniHint": "Combina pruebas fiables con trato cariñoso y respetuoso."
+          }
+        },
+        {
+          "id": "c42-6-3",
+          "conceptTag": "puente-sa2-sa3",
+          "conceptLabel": "Conectar la verificación crítica (SA2) con escuchar voces cercanas (SA3)",
+          "type": "case-analysis",
+          "typeLabel": "Puente a la SA3",
+          "criterionId": "10.1-inf",
+          "oaId": "OA4",
+          "saberBasico": "F · Reflexión metacognitiva y puente hacia la SA3 («Voces cercanas») (A10)",
+          "prompt": "En los últimos 20 minutos de la Sesión 10 reflexionamos sobre «El termómetro del detective» y tendemos el puente hacia la SA3 («Voces cercanas»). ¿Qué conexión explica mejor lo que nos llevamos de SA2 a SA3?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«En SA2 aprendimos a verificar fuentes con rigor y escucha crítica; en SA3 aplicaremos ese mismo rigor y respeto para escuchar y recoger fielmente la historia de vida de una persona mayor cercana.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Lo aprendido sobre rigor y fuentes solo sirve en internet y ya podemos olvidarlo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "El rigor, la escucha respetuosa y la fidelidad a la fuente son clave tanto en lo digital como en la memoria oral."
+            },
+            {
+              "id": "c",
+              "text": "«En SA3 vamos a inventar bulos sobre nuestros abuelos.»",
+              "isCorrect": false,
+              "wrongHintBrief": "¡Justo lo contrario! En SA3 rescatamos memorias reales respetando su voz."
+            }
+          ],
+          "positiveFeedback": "¡Puente perfecto! Has completado las 6 estaciones de la Agencia Fake Hunter y ya puedes abrir el Taller de Verificación y Desmentido.",
+          "missionConnection": "¡A por el simulador final para emitir tu Informe de Verificación y tu desmentido con QR!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s42-6-3-1",
+              "stepTitle": "Paso 1 · Rigor con fuentes digitales y humanas",
+              "question": "En SA2 nuestra fuente fueron webs y enciclopedias; en SA3 nuestra fuente es una persona mayor. ¿Qué valor comparten ambas misiones?",
+              "clue": "Piensa en el hilo conductor «Contar el mundo con rigor y con voz».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "El respeto a la verdad, la fidelidad a la fuente y la escucha crítica y empática.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Dos caras del mismo compromiso con la palabra veraz."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Ninguno, son temas opuestos.",
+                  "isRightDirection": false,
+                  "feedback": "Ambas forman parte del mismo hilo del 1.º trimestre de 4.º."
+                }
+              ]
+            },
+            {
+              "id": "s42-6-3-2",
+              "stepTitle": "Paso 2 · Cerrar SA2 con nota",
+              "question": "¿Cuál de las opciones resume bien este puente hacia SA3?",
+              "clue": "Une verificación rigurosa con escucha respetuosa de una voz cercana.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La primera opción, que conecta el rigor y la escucha de SA2 con las historias de vida de SA3.",
+                  "isRightDirection": true,
+                  "feedback": "¡Genial! Márcala y desbloquea el simulador final."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Olvidar todo lo aprendido al terminar SA2.",
+                  "isRightDirection": false,
+                  "feedback": "Cada SA construye herramientas que siguen activas todo el curso."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r42-6-3",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Termómetro del detective",
+            "prompt": "¿Para qué sirve completar con sinceridad «El termómetro del detective» en la Sesión 10?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Para comprobar qué habilidades de verificación ya dominas y en cuál quieres seguir mejorando.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Para copiar las respuestas de otro compañero.",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una autoevaluación personal de tus propios logros."
+              },
+              {
+                "id": "rc",
+                "text": "Para no volver a verificar nunca más.",
+                "isCorrect": false,
+                "wrongHintBrief": "Al contrario: consolida tus hábitos de ciudadano digital crítico."
+              }
+            ],
+            "positiveFeedback": "¡Autoevaluación de detective de 10!",
+            "socraticMiniHint": "Piensa en el propósito de cualquier diana metacognitiva."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 6 · Ciudadano digital",
+        "prompt": "¿Cuál es tu compromiso personal más concreto para detener bulos antes de compartirlos?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Agencia Fake Hunter · Taller de Verificación y Desmentido",
+    "subtitle": "Simulador de Informe y Desmentido con QR (5 decisiones alineadas con la rúbrica de SA2)",
+    "intro": "¡Bienvenido al cuartel general de Detectives del Saber Digital! Elige el formato de desmentido y el bulo viral que investigará tu equipo, y toma 5 decisiones paso a paso (hecho vs. opinión, búsqueda y Fiabilómetro, conectores de evidencia, informe con fuentes y desmentido multimodal con QR) para proteger a tu comunidad.",
+    "formats": [
+      {
+        "id": "fmt-infografia-qr",
+        "title": "Infografía de Desmentido + QR",
+        "subtitle": "Diseño visual claro en Canva con dictamen, pruebas, fuentes citadas y banco libre de imágenes.",
+        "icon": "Image",
+        "strengths": "Permite comprender qué es falso y por qué de un solo vistazo en el panel del colegio."
+      },
+      {
+        "id": "fmt-podcast-desmentido",
+        "title": "Podcast Fake Hunter + QR",
+        "subtitle": "Audio breve y riguroso con guion, conectores de evidencia y música libre para escuchar con QR.",
+        "icon": "Mic",
+        "strengths": "Ideal para equipos que brillan en la expresión oral, prosodia y comunicación convincente."
+      },
+      {
+        "id": "fmt-informe-apoyo",
+        "title": "Informe Guiado + Ficha Visual",
+        "subtitle": "Plantilla estructurada paso a paso con Fiabilómetro, banco de conectores y apoyo voz a texto (DUA).",
+        "icon": "FileText",
+        "strengths": "Divide la verificación en metas cortas visibles asegurando rigor y citas completas."
+      }
+    ],
+    "topics": [
+      {
+        "id": "bulo-salud",
+        "title": "Bulo viral de alimentación («gominolas para sacar dieces»)",
+        "globalHook": "Salud y consumo responsable: desmontar promesas milagrosas con sesgo comercial.",
+        "personalHook": "Un anuncio muy bonito en redes promete que unas gominolas mejoran la memoria al instante.",
+        "badge": "Caso 1 · Salud y Consumo",
+        "emoji": "🧪"
+      },
+      {
+        "id": "bulo-ciencia",
+        "title": "Bulo viral de ciencia («la Luna se volverá verde mañana»)",
+        "globalHook": "Cultura científica: contrastar astronomía en museos, enciclopedias y agencias espaciales.",
+        "personalHook": "Una imagen retocada que lleva años circulando afirma que mañana la Luna brillará de color verde.",
+        "badge": "Caso 2 · Ciencia y Espacio",
+        "emoji": "🔭"
+      },
+      {
+        "id": "bulo-colegio",
+        "title": "Rumor viral de alertas («mañana cierran todos los colegios»)",
+        "globalHook": "Ciudadanía digital cotidiana: verificar fecha, propósito y fuentes oficiales antes de reenviar.",
+        "personalHook": "Un enlace reciclado de 2018 en una web de broma circula por chats provocando confusión.",
+        "badge": "Caso 3 · Alertas y Redes",
+        "emoji": "🛡️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim42-1",
+        "order": 1,
+        "title": "1 · Hecho frente a opinión",
+        "instruction": "Analiza el mensaje viral (Sesiones 1 y 2 · Ficha 2): separa lo comprobable de las valoraciones y detecta si hay opiniones disfrazadas de hecho.",
+        "rubricDimensionId": "rub-ho",
+        "criterionId": "4.2-ho",
+        "tip": "Recuerda: hecho = comprobable con pruebas, no depende de si lo dice una red social o la tele.",
+        "options": [
+          {
+            "id": "s42-1-a",
+            "label": "Tratar todo el mensaje viral como un hecho comprobado porque tiene muchos likes.",
+            "previewText": "[Sin distinguir]: «Si tiene 10.000 likes y dice “increíble”, seguro que es un hecho real.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no distingue hecho de opinión ni cuestiona la apariencia viral."
+          },
+          {
+            "id": "s42-1-b",
+            "label": "Señalar que parece una opinión, pero sin justificar qué parte es comprobable y cuál no.",
+            "previewText": "[Sin justificar]: «Creo que es opinión, pero no sé explicar por qué.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): los distingue a veces, pero falta justificarlo con criterios."
+          },
+          {
+            "id": "s42-1-c",
+            "label": "Detectar la opinión disfrazada de hecho separando qué dato se puede verificar objetivamente y qué adjetivos valorativos intentan manipular la emoción, explicando cómo lo sabes.",
+            "previewText": "[Análisis crítico · Nivel 4]: «El titular mezcla una cifra llamativa con juicios como “milagroso” e “increíble” para parecer un hecho objetivo; solo la parte medible puede comprobarse en fuentes oficiales.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): detectas opiniones disfrazadas de hecho y explicas con claridad cómo lo sabes."
+          },
+          {
+            "id": "s42-1-d",
+            "label": "Clasificar correctamente qué afirmación es hecho comprobable y cuál es opinión, dando una justificación clara.",
+            "previewText": "[Clasificación justificada]: «Esto es un hecho porque puede comprobarse en registros, y esto una opinión porque es un juicio personal.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): distingues hecho de opinión y lo justificas."
+          }
+        ]
+      },
+      {
+        "id": "sim42-2",
+        "order": 2,
+        "title": "2 · Búsqueda con palabras clave y Fiabilómetro",
+        "instruction": "Investiga el caso (Sesiones 3, 4 y 6 · Fichas 3 y 4): busca con 2–3 palabras clave, aplica los 4 criterios del Fiabilómetro y contrasta mínimo dos fuentes detectando sesgos.",
+        "rubricDimensionId": "rub-bus",
+        "criterionId": "6.1-bus",
+        "tip": "No te fíes del diseño bonito: revisa autor, fecha, propósito y contraste con al menos dos fuentes independientes.",
+        "options": [
+          {
+            "id": "s42-2-a",
+            "label": "Escribir una frase larguísima y quedarse con la primera página porque tiene un diseño muy bonito.",
+            "previewText": "[Error «Creer por cómo se ve»]: Primera web sin autor ni fecha elegida solo por sus colores llamativos.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): se queda con la primera fuente sin valorar su fiabilidad."
+          },
+          {
+            "id": "s42-2-b",
+            "label": "Buscar en un buscador seguro, pero revisar solo una fuente o pasar por alto la fecha y el propósito.",
+            "previewText": "[Evaluación incompleta]: Una sola web consultada sin comprobar si tiene sesgo comercial o fecha antigua.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): busca, pero no evalúa bien la fiabilidad con los 4 criterios."
+          },
+          {
+            "id": "s42-2-c",
+            "label": "Extraer 2–3 palabras clave precisas, aplicar los 4 criterios del Fiabilómetro a varias fuentes (web oficial + enciclopedia), detectar sesgos comerciales o fechas recicladas y justificar cuál es más fiable.",
+            "previewText": "[Contraste Riguroso · Nivel 4]: Palabras clave exactas + 2 fuentes independientes verificadas (organismo oficial + enciclopedia de aula) + detección de sesgo en la web viral.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): contrastas varias fuentes, detectas sesgos y justificas cuál es más fiable."
+          },
+          {
+            "id": "s42-2-d",
+            "label": "Buscar con 2–3 palabras clave eficaces y evaluar las fuentes con los 4 criterios del Fiabilómetro (autor, fecha, propósito, contraste).",
+            "previewText": "[Fiabilómetro aplicado]: Búsqueda con palabras clave y evaluación completa con los 4 criterios.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): buscas con palabras clave y evalúas con los criterios; detectar sesgos y justificar la fuente más fiable te sube al nivel 4."
+          }
+        ]
+      },
+      {
+        "id": "sim42-3",
+        "order": 3,
+        "title": "3 · Conectores de evidencia",
+        "instruction": "Redacta las pruebas del dictamen (Sesión 5 · Ficha 5): usa conectores de evidencia («según», «está comprobado que», «sin embargo») para diferenciar lo comprobado de lo opinado.",
+        "rubricDimensionId": "rub-evi",
+        "criterionId": "9.1-evi",
+        "tip": "Cambia siempre «es verdad que…» o «te juro que…» por «según [fuente]…».",
+        "options": [
+          {
+            "id": "s42-3-a",
+            "label": "Afirmar «es mentira total y punto» sin marcar ninguna evidencia ni fuente.",
+            "previewText": "[Sin conectores de evidencia]: «Esto es falso cien por cien porque sí y nadie debería creerlo.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): afirma sin marcar la evidencia."
+          },
+          {
+            "id": "s42-3-b",
+            "label": "Poner un «según internet» suelto sin concretar la fuente ni separar bien dato y opinión.",
+            "previewText": "[Conector vago]: «Según internet eso no pasa, aunque a mí me parece raro.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): usa algún conector de forma suelta sin precisión."
+          },
+          {
+            "id": "s42-3-c",
+            "label": "Emplear con precisión conectores de evidencia y contraste («En redes circula…; sin embargo, según [Fuente 1] y tal como confirma [Fuente 2], está comprobado que…») distinguiendo con total claridad dato y opinión.",
+            "previewText": "[Precisión de Evidencia · Nivel 4]: «El mensaje viral sostiene que…; sin embargo, según la fuente oficial (2025) y de acuerdo con la enciclopedia científica, está comprobado que el dato es falso.»",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): empleas la evidencia con precisión; tu texto distingue con claridad dato y opinión."
+          },
+          {
+            "id": "s42-3-d",
+            "label": "Usar conectores de evidencia («según», «está comprobado que») para separar lo verificado de la afirmación viral.",
+            "previewText": "[Conectores claros]: «Según la fuente oficial, está comprobado que la afirmación viral no es correcta.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): usas conectores de evidencia para separar lo comprobado de lo opinado."
+          }
+        ]
+      },
+      {
+        "id": "sim42-4",
+        "order": 4,
+        "title": "4 · Informe de Verificación y desmentido multimodal",
+        "instruction": "Construye el Informe y tu infografía o podcast (Sesiones 7 y 8 · Ficha 6): demuestra qué es falso y por qué citando tus fuentes y usando recursos libres.",
+        "rubricDimensionId": "rub-inf",
+        "criterionId": "10.1-inf",
+        "tip": "Que el diseño nunca tape el rigor: cita todas las fuentes reales y usa solo imágenes/músicas del banco libre.",
+        "options": [
+          {
+            "id": "s42-4-a",
+            "label": "Hacer un cartel lleno de stickers que solo grita «¡FALSO!» sin informe ni fuentes citadas.",
+            "previewText": "[Informe sin fuentes]: Diseño recargado sin pruebas, sin citas y con imágenes sin licencia libre.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): informe confuso o sin fuentes; el diseño tapa el rigor.",
+            "imageSvgId": "verify-alert",
+            "attribution": "Alerta del Fiabilómetro · Falta citar fuentes y demostrar por qué es falso"
+          },
+          {
+            "id": "s42-4-b",
+            "label": "Rellenar la plantilla del informe, pero con explicaciones breves poco rigurosas o citando solo una fuente incompleta.",
+            "previewText": "[Poco riguroso]: Estructura básica presente, pero faltan citas completas y mayor claridad en el desmentido.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): informe con estructura, pero poco riguroso.",
+            "imageSvgId": "verify-report",
+            "attribution": "Borrador de verificación · Conviene completar mínimo 2 fuentes citadas"
+          },
+          {
+            "id": "s42-4-c",
+            "label": "Entregar un Informe de Verificación riguroso con 2+ fuentes citadas y un desmentido multimodal (infografía o podcast con recursos libres) convincente, limpio y respetuoso que demuestra exactamente qué es falso y por qué.",
+            "previewText": "[Informe + Desmentido QR · Nivel 4]: Plantilla Ficha 6 completa con 2+ fuentes oficiales citadas, conectores de evidencia, recursos CC BY acreditados y producto multimodal claro listo para el código QR.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): informe riguroso y desmentido convincente que demuestra lo que afirma.",
+            "imageSvgId": "verify-infographic",
+            "attribution": "Agencia Fake Hunter · 4.º de Primaria · Desmentido verificado con QR (CC BY 4.0)"
+          },
+          {
+            "id": "s42-4-d",
+            "label": "Redactar un informe claro con fuentes citadas y crear una infografía o podcast comprensible.",
+            "previewText": "[Informe y desmentido claros]: Bulo, dictamen, fuentes citadas y explicación visual o sonora comprensible.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): informe claro con fuentes citadas y desmentido comprensible.",
+            "imageSvgId": "verify-podcast",
+            "attribution": "Detectives del saber digital · Desmentido con fuentes citadas (CC BY 4.0)"
+          }
+        ]
+      },
+      {
+        "id": "sim42-5",
+        "order": 5,
+        "title": "5 · Gala de Detectives y ciudadanía digital ética",
+        "instruction": "Comparte tu hallazgo (Sesiones 9 y 10): expón con prosodia clara, publica el QR, da feedback crítico riguroso y asume un compromiso ético concreto.",
+        "rubricDimensionId": "rub-ciu",
+        "criterionId": "10.1-des",
+        "tip": "El lenguaje ético desmiente con pruebas y respeto, nunca burlándose de quien creyó el bulo.",
+        "options": [
+          {
+            "id": "s42-5-a",
+            "label": "No exponer o leer sin claridad, usar tono burlón y no proponer ningún compromiso digital.",
+            "previewText": "[Comunicación confusa]: Exposición desordenada, feedback vago y sin criterio ético al compartir.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio): no expone o comunica de forma confusa."
+          },
+          {
+            "id": "s42-5-b",
+            "label": "Exponer de forma irregular y escribir un compromiso genérico («me portaré bien en internet»).",
+            "previewText": "[Claridad irregular]: Presentación desigual y compromiso poco concreto.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo): comunica con claridad irregular; concreta tu acción antes de compartir."
+          },
+          {
+            "id": "s42-5-c",
+            "label": "Comunicar de forma convincente con voz serena, publicar el QR verificado, valorar con respeto si otros equipos demuestran sus dictámenes y comprometerse a aplicar los 4 criterios antes de reenviar nada.",
+            "previewText": "[Ciudadanía Digital · Nivel 4]: Exposición convincente y respetuosa en la Gala, QR operativo, escucha crítica constructiva y compromiso concreto de verificar antes de compartir.",
+            "score": 4,
+            "feedback": "Nivel 4 (Avanzado): comunicas de forma convincente y muestras criterio ético ejemplar en el uso de la información."
+          },
+          {
+            "id": "s42-5-d",
+            "label": "Comunicar el desmentido con claridad y responsabilidad, escuchar con respeto y anotar un compromiso de verificación.",
+            "previewText": "[Comunicación responsable]: Exposición clara con QR y compromiso responsable en el ticket de salida.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado): comunicas el desmentido con claridad y responsabilidad."
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · El Termómetro del Detective",
+      "dianaPrompt": "Evalúa con sinceridad tu entrenamiento como detective digital (1 = empezando, 4 = muy seguro):",
+      "dianaAxes": [
+        {
+          "id": "hecho-opinion",
+          "label": "Distinguir hechos comprobables de opiniones (y opiniones disfrazadas)"
+        },
+        {
+          "id": "busqueda-fiabilometro",
+          "label": "Buscar con palabras clave y aplicar los 4 criterios del Fiabilómetro"
+        },
+        {
+          "id": "conectores-contraste",
+          "label": "Usar conectores de evidencia y contrastar mínimo dos fuentes"
+        },
+        {
+          "id": "ciudadania-qr",
+          "label": "Comunicar desmentidos con respeto, rigor y ética digital"
+        }
+      ],
+      "exitTicketPrompt": "Ticket de salida (Compromiso concreto de ciudadanía digital · Puente a SA3): ¿qué acción real aplicarás a partir de hoy?",
+      "exitTicketChoices": [
+        "Antes de creer o reenviar un mensaje llamativo, pararé y comprobaré autor, fecha, propósito y al menos una segunda fuente fiable.",
+        "Desconfiaré de los titulares en mayúsculas y del diseño bonito si no aportan pruebas ni fuentes comprobables.",
+        "Usaré conectores de evidencia («según…», «está comprobado que…») para no afirmar nada sin pruebas ni burlarme de quien se equivoca.",
+        "Llevaré este mismo rigor y respeto a la SA3 («Voces cercanas») para escuchar y contar fielmente la memoria de una persona mayor."
+      ]
+    }
+  }
+}

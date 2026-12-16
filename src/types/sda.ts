@@ -238,7 +238,11 @@ export type IllustrationSvgId =
   | 'voices-grandpa'
   | 'voices-neighbor'
   | 'voices-artisan'
-  | 'voices-alert';
+  | 'voices-alert'
+  | 'verify-infographic'
+  | 'verify-podcast'
+  | 'verify-report'
+  | 'verify-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

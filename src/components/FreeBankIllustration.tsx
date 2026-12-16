@@ -40,6 +40,189 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'verify-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          SIN FUENTES · SOLO APARIENCIA
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta del Fiabilómetro Digital
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: nunca creas algo solo por su diseño bonito. Aplica los 4 criterios, contrasta mínimo 2 fuentes y cita de dónde sale tu dictamen.
+        </p>
+      </div>
+    );
+  }
+
+  const isVerifyTopic =
+    topicId === 'bulo-salud' ||
+    topicId === 'bulo-ciencia' ||
+    topicId === 'bulo-colegio' ||
+    imageId === 'verify-infographic' ||
+    imageId === 'verify-podcast' ||
+    imageId === 'verify-report';
+
+  if (isVerifyTopic) {
+    const verifyTheme =
+      topicId === 'bulo-ciencia'
+        ? 'podcast'
+        : topicId === 'bulo-colegio'
+        ? 'report'
+        : topicId === 'bulo-salud'
+        ? 'infographic'
+        : imageId === 'verify-podcast'
+        ? 'podcast'
+        : imageId === 'verify-report'
+        ? 'report'
+        : 'infographic';
+
+    if (verifyTheme === 'podcast') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-indigo-200 bg-gradient-to-b from-indigo-50 via-parchment-100 to-sky-50"
+          role="img"
+          aria-label="Podcast de desmentido científico publicado con código QR y fuentes contrastadas"
+        >
+          {/* Tarjeta Fiabilómetro + Podcast */}
+          <rect x="26" y="42" width="174" height="114" rx="10" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="2" />
+          <rect x="40" y="54" width="146" height="18" rx="5" fill="#FEE2E2" />
+          <text x="113" y="66" fontSize="8" fontWeight="800" textAnchor="middle" fill="#B91C1C">
+            DICTAMEN: BULO DESMENTIDO
+          </text>
+          <text x="40" y="88" fontSize="7.5" fontWeight="700" fill="#312E81">
+            ✓ Autor y fecha comprobados
+          </text>
+          <text x="40" y="103" fontSize="7.5" fontWeight="700" fill="#312E81">
+            ✓ 2+ fuentes científicas citadas
+          </text>
+          <text x="40" y="118" fontSize="7.5" fontWeight="700" fill="#312E81">
+            ✓ Según los datos oficiales...
+          </text>
+          <rect x="40" y="128" width="146" height="17" rx="7" fill="#E0E7FF" />
+          <text x="113" y="139" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#3730A3">
+            PODCAST FAKE HUNTER
+          </text>
+          {/* Panel QR Gala de Detectives */}
+          <rect x="216" y="42" width="158" height="114" rx="10" fill="#FFFFFF" stroke="#0284C7" strokeWidth="2" />
+          <rect x="265" y="54" width="60" height="52" rx="4" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.5" />
+          <rect x="271" y="60" width="13" height="13" fill="#0F172A" />
+          <rect x="306" y="60" width="13" height="13" fill="#0F172A" />
+          <rect x="271" y="87" width="13" height="13" fill="#0F172A" />
+          <rect x="290" y="74" width="10" height="10" fill="#0284C7" />
+          <rect x="307" y="87" width="6" height="6" fill="#0F172A" />
+          <text x="295" y="122" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0369A1">
+            AUDIO DESMENTIDO EN QR
+          </text>
+          <rect x="232" y="129" width="126" height="18" rx="7" fill="#E0F2FE" />
+          <text x="295" y="141" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#075985">
+            GALA DE DETECTIVES ✓
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#3730A3">
+            SA2 · Detectives del saber digital: Desmentido en podcast
+          </text>
+        </svg>
+      );
+    }
+
+    if (verifyTheme === 'report') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-amber-200 bg-gradient-to-b from-amber-50 via-parchment-100 to-teal-50"
+          role="img"
+          aria-label="Informe de verificación riguroso con 4 criterios del Fiabilómetro y fuentes citadas"
+        >
+          <rect x="26" y="42" width="174" height="114" rx="10" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+          <rect x="40" y="54" width="146" height="18" rx="5" fill="#FEF3C7" />
+          <text x="113" y="66" fontSize="8" fontWeight="800" textAnchor="middle" fill="#92400E">
+            INFORME DE VERIFICACIÓN
+          </text>
+          <text x="40" y="88" fontSize="7.5" fontWeight="700" fill="#78350F">
+            ✓ Hecho ≠ Opinión separados
+          </text>
+          <text x="40" y="103" fontSize="7.5" fontWeight="700" fill="#78350F">
+            ✓ 4 criterios del Fiabilómetro
+          </text>
+          <text x="40" y="118" fontSize="7.5" fontWeight="700" fill="#78350F">
+            ✓ Fuentes contrastadas y citadas
+          </text>
+          <rect x="40" y="128" width="146" height="17" rx="7" fill="#CCFBF1" />
+          <text x="113" y="139" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#115E59">
+            CIUDADANÍA DIGITAL ✓
+          </text>
+          {/* Medidor Fiabilómetro */}
+          <rect x="216" y="42" width="158" height="114" rx="10" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+          <path d="M248 98 A48 48 0 0 1 342 98" fill="none" stroke="#E2E8F0" strokeWidth="10" strokeLinecap="round" />
+          <path d="M248 98 A48 48 0 0 1 286 52" fill="none" stroke="#EF4444" strokeWidth="10" strokeLinecap="round" />
+          <path d="M286 52 A48 48 0 0 1 322 60" fill="none" stroke="#F59E0B" strokeWidth="10" strokeLinecap="round" />
+          <path d="M322 60 A48 48 0 0 1 342 98" fill="none" stroke="#10B981" strokeWidth="10" strokeLinecap="round" />
+          <line x1="295" y1="98" x2="328" y2="74" stroke="#0F172A" strokeWidth="3" strokeLinecap="round" />
+          <circle cx="295" cy="98" r="5" fill="#0F172A" />
+          <text x="295" y="121" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#0F766E">
+            FIABILÓMETRO DIGITAL
+          </text>
+          <rect x="232" y="129" width="126" height="18" rx="7" fill="#DCFCE7" />
+          <text x="295" y="141" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#166534">
+            VERIFICADO CON QR ✓
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#92400E">
+            SA2 · Detectives del saber digital: Rigor y contraste
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-emerald-200 bg-gradient-to-b from-emerald-50 via-parchment-100 to-sky-50"
+        role="img"
+        aria-label="Infografía de desmentido publicada con código QR, evidencias y fuentes libres citadas"
+      >
+        {/* Infografía visual clara */}
+        <rect x="26" y="42" width="174" height="114" rx="10" fill="#FFFFFF" stroke="#059669" strokeWidth="2" />
+        <rect x="40" y="54" width="146" height="18" rx="5" fill="#FEE2E2" />
+        <text x="113" y="66" fontSize="8" fontWeight="800" textAnchor="middle" fill="#B91C1C">
+          ¡ALTO AL BULO! · INFOGRAFÍA
+        </text>
+        <text x="40" y="88" fontSize="7.5" fontWeight="700" fill="#065F46">
+          1. Qué afirmaba el bulo viral
+        </text>
+        <text x="40" y="103" fontSize="7.5" fontWeight="700" fill="#065F46">
+          2. Por qué es falso (evidencias)
+        </text>
+        <text x="40" y="118" fontSize="7.5" fontWeight="700" fill="#065F46">
+          3. 2+ fuentes fiables citadas
+        </text>
+        <rect x="40" y="128" width="146" height="17" rx="7" fill="#DCFCE7" />
+        <text x="113" y="139" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#166534">
+          DISEÑO + RIGOR (CC BY) ✓
+        </text>
+        {/* Panel QR Gala */}
+        <rect x="216" y="42" width="158" height="114" rx="10" fill="#FFFFFF" stroke="#059669" strokeWidth="2" />
+        <rect x="265" y="54" width="60" height="52" rx="4" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+        <rect x="271" y="60" width="13" height="13" fill="#0F172A" />
+        <rect x="306" y="60" width="13" height="13" fill="#0F172A" />
+        <rect x="271" y="87" width="13" height="13" fill="#0F172A" />
+        <rect x="290" y="74" width="10" height="10" fill="#059669" />
+        <rect x="307" y="87" width="6" height="6" fill="#0F172A" />
+        <text x="295" y="122" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#065F46">
+          DESMENTIDO CON QR
+        </text>
+        <rect x="232" y="129" width="126" height="18" rx="7" fill="#DCFCE7" />
+        <text x="295" y="141" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#166534">
+          GALA DE DETECTIVES ✓
+        </text>
+        <text x="16" y="24" fontSize="11" fontWeight="700" fill="#065F46">
+          SA2 · Detectives del saber digital: Infografía verificada
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'voices-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
