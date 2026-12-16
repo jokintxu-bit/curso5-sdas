@@ -218,7 +218,11 @@ export type IllustrationSvgId =
   | 'bookclub-dragon'
   | 'bookclub-detective'
   | 'bookclub-turtle'
-  | 'bookclub-nospoiler';
+  | 'bookclub-nospoiler'
+  | 'diary-pride'
+  | 'diary-relief'
+  | 'diary-friendship'
+  | 'diary-checklist';
 
 export interface SimulatorDecisionOption {
   id: string;

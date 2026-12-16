@@ -40,6 +40,164 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'diary-checklist') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          LISTA DE TAREAS · SIN EMOCIÓN
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta del Diario Personal
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Recuerda: un diario cuenta cómo te sentiste y por qué, con fecha, márgenes limpios y letra legible.
+        </p>
+      </div>
+    );
+  }
+
+  const isDiaryTopic =
+    topicId === 'dia-orgullo' ||
+    topicId === 'tarde-nervios' ||
+    topicId === 'recreo-amistad' ||
+    imageId === 'diary-pride' ||
+    imageId === 'diary-relief' ||
+    imageId === 'diary-friendship';
+
+  if (isDiaryTopic) {
+    const diaryTheme =
+      topicId === 'tarde-nervios'
+        ? 'relief'
+        : topicId === 'recreo-amistad'
+        ? 'friendship'
+        : topicId === 'dia-orgullo'
+        ? 'pride'
+        : imageId === 'diary-relief'
+        ? 'relief'
+        : imageId === 'diary-friendship'
+        ? 'friendship'
+        : 'pride';
+
+    if (diaryTheme === 'relief') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-sky-200 bg-gradient-to-b from-sky-50 via-parchment-100 to-teal-50"
+          role="img"
+          aria-label="Página cuidada de diario personal sobre nervios y alivio guardada como Cápsula de Memoria"
+        >
+          {/* Cuaderno abierto */}
+          <rect x="26" y="42" width="170" height="114" rx="8" fill="#FFFFFF" stroke="#0EA5E9" strokeWidth="2" />
+          <line x1="48" y1="42" x2="48" y2="156" stroke="#FCA5A5" strokeWidth="1.5" />
+          <text x="56" y="61" fontSize="8" fontWeight="700" fill="#0369A1">
+            Martes · Querido diario,
+          </text>
+          <line x1="56" y1="74" x2="182" y2="74" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="56" y1="90" x2="176" y2="90" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="56" y1="106" x2="180" y2="106" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="56" y1="122" x2="162" y2="122" stroke="#CBD5E1" strokeWidth="1.5" />
+          <rect x="56" y="132" width="118" height="15" rx="7" fill="#E0F2FE" />
+          <text x="115" y="142" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#075985">
+            PORQUE + ENTONCES ✓
+          </text>
+          {/* Sol saliendo tras nube + Cápsula */}
+          <rect x="218" y="42" width="156" height="114" rx="10" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+          <circle cx="316" cy="76" r="14" fill="#FDE047" />
+          <ellipse cx="292" cy="84" rx="22" ry="11" fill="#E2E8F0" />
+          <text x="296" y="114" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#0F766E">
+            NERVIOS → ALIVIO
+          </text>
+          <rect x="236" y="124" width="120" height="20" rx="8" fill="#CCFBF1" />
+          <text x="296" y="137" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#115E59">
+            CÁPSULA DE MEMORIA
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#075985">
+            SA3 · El diario de mis ideas: Calma, márgenes y alivio
+          </text>
+        </svg>
+      );
+    }
+
+    if (diaryTheme === 'friendship') {
+      return (
+        <svg
+          viewBox="0 0 400 180"
+          className="w-full h-36 rounded-xl border border-rose-200 bg-gradient-to-b from-rose-50 via-amber-50 to-parchment-100"
+          role="img"
+          aria-label="Página cuidada de diario personal sobre gratitud y amistad en el Círculo de Confianza"
+        >
+          {/* Cuaderno abierto */}
+          <rect x="26" y="42" width="170" height="114" rx="8" fill="#FFFFFF" stroke="#F43F5E" strokeWidth="2" />
+          <line x1="48" y1="42" x2="48" y2="156" stroke="#FDA4AF" strokeWidth="1.5" />
+          <text x="56" y="61" fontSize="8" fontWeight="700" fill="#9F1239">
+            Jueves · Querido diario,
+          </text>
+          <line x1="56" y1="74" x2="182" y2="74" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="56" y1="90" x2="174" y2="90" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="56" y1="106" x2="180" y2="106" stroke="#CBD5E1" strokeWidth="1.5" />
+          <line x1="56" y1="122" x2="160" y2="122" stroke="#CBD5E1" strokeWidth="1.5" />
+          <rect x="56" y="132" width="124" height="15" rx="7" fill="#FFE4E6" />
+          <text x="118" y="142" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#9F1239">
+            LETRA LEGIBLE Y LIMPIA ✓
+          </text>
+          {/* Tarjeta Círculo de Confianza */}
+          <rect x="218" y="42" width="156" height="114" rx="10" fill="#FFFFFF" stroke="#F59E0B" strokeWidth="2" />
+          <circle cx="296" cy="78" r="20" fill="#FEF3C7" stroke="#F59E0B" strokeWidth="1.5" />
+          <text x="296" y="84" fontSize="16" textAnchor="middle">
+            💛
+          </text>
+          <text x="296" y="114" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            GRATITUD Y AMISTAD
+          </text>
+          <rect x="234" y="124" width="124" height="20" rx="8" fill="#FEF3C7" />
+          <text x="296" y="137" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+            CÍRCULO DE CONFIANZA
+          </text>
+          <text x="16" y="24" fontSize="11" fontWeight="700" fill="#9F1239">
+            SA3 · El diario de mis ideas: Escucha y respeto en el aula
+          </text>
+        </svg>
+      );
+    }
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-amber-200 bg-gradient-to-b from-amber-50 via-parchment-100 to-emerald-50"
+        role="img"
+        aria-label="Página cuidada de diario personal sobre un reto superado guardada como Cápsula de Memoria"
+      >
+        {/* Cuaderno abierto con margen limpio */}
+        <rect x="26" y="42" width="170" height="114" rx="8" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+        <line x1="48" y1="42" x2="48" y2="156" stroke="#FCA5A5" strokeWidth="1.5" />
+        <text x="56" y="61" fontSize="8" fontWeight="700" fill="#92400E">
+          Lunes · Querido diario,
+        </text>
+        <line x1="56" y1="74" x2="182" y2="74" stroke="#CBD5E1" strokeWidth="1.5" />
+        <line x1="56" y1="90" x2="176" y2="90" stroke="#CBD5E1" strokeWidth="1.5" />
+        <line x1="56" y1="106" x2="180" y2="106" stroke="#CBD5E1" strokeWidth="1.5" />
+        <line x1="56" y1="122" x2="164" y2="122" stroke="#CBD5E1" strokeWidth="1.5" />
+        <rect x="56" y="132" width="122" height="15" rx="7" fill="#FEF3C7" />
+        <text x="117" y="142" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#92400E">
+          MÁRGENES Y CALIGRAFÍA ✓
+        </text>
+        {/* Cápsula de Memoria */}
+        <rect x="218" y="42" width="156" height="114" rx="10" fill="#FFFFFF" stroke="#10B981" strokeWidth="2" />
+        <polygon points="296,56 301,69 315,70 304,79 307,93 296,86 285,93 288,79 277,70 291,69" fill="#FACC15" stroke="#D97706" strokeWidth="1.5" />
+        <text x="296" y="114" fontSize="8.5" fontWeight="700" textAnchor="middle" fill="#065F46">
+          ORGULLO E ILUSIÓN
+        </text>
+        <rect x="234" y="124" width="124" height="20" rx="8" fill="#DCFCE7" />
+        <text x="296" y="137" fontSize="7.5" fontWeight="700" textAnchor="middle" fill="#166534">
+          CÁPSULA DE MEMORIA
+        </text>
+        <text x="16" y="24" fontSize="11" fontWeight="700" fill="#92400E">
+          SA3 · El diario de mis ideas: Entrada final en cuaderno
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'bookclub-nospoiler') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
