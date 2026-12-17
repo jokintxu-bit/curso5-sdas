@@ -1,0 +1,2831 @@
+{
+  "id": "sa1",
+  "code": "SA1",
+  "title": "Retratos con palabras",
+  "subtitle": "Pinta con palabras a alguien que admiras para que quien te lea lo vea y lo sienta.",
+  "subject": "Lengua Castellana y Literatura",
+  "stage": "Educación Primaria",
+  "grade": "5.º de Primaria · Tercer Ciclo",
+  "trimester": "1.º Trimestre · 10 sesiones",
+  "sessionsCount": 10,
+  "thread": "La vuelta al mundo · La palabra que transforma: describir, divulgar y convivir",
+  "mission": {
+    "badge": "Misión SA1 · Taller de Escritores",
+    "headline": "¡Pinta con palabras a alguien que admiras y cuélgalo en la Galería literaria!",
+    "contextStory": "El aula se convierte en un taller de escritores. Leemos retratos literarios de la biblioteca de aula en los que un autor logra que «veamos» a alguien que nunca hemos conocido. ¿Cómo lo consigue? No acumulando rasgos («es alto, tiene el pelo castaño»), sino eligiendo la palabra precisa y usando figuras —personificación, hipérbole— que transmiten una sensación. El secreto no es decir más, sino elegir mejor.",
+    "challengeQuestion": "Pinta con palabras a alguien que admiras para que quien te lea lo vea y lo sienta.",
+    "finalProductTitle": "Retrato literario multimodal (texto + ilustración/collage/blog)",
+    "finalProductDescription": "Retrato literario de una persona admirada, organizado en párrafos (físico, carácter, cierre) con conectores, con personificaciones e hipérboles con intención expresiva y ortografía cuidada (tilde y letras dudosas), revisado en la Mesa de edición con dos mejoras concretas, presentado en formato multimodal (ilustración técnica, collage o blog digital), leído de forma dramatizada y expuesto en la Galería literaria.",
+    "emotionalPause": "El momento emocional está en el objeto mismo del retrato: escribir sobre alguien admirado invita a poner en palabras la admiración, el afecto o la gratitud. La mesa de edición se plantea como ayuda, no como juicio: cada autor recibe dos mejoras concretas, y se trabaja el aceptar la crítica como parte de mejorar la obra.",
+    "campBaseNote": "Supera las 6 estaciones del taller (A1–A10) para desbloquear el Estudio del Retrato Multimodal. Si tropiezas en algún reto, el tutor te guiará con pistas socráticas paso a paso."
+  },
+  "glossary": [
+    {
+      "term": "Retrato literario",
+      "definition": "Descripción de una persona con intención expresiva: no inventaría rasgos, sino que elige los más significativos para que quien lee la vea y la sienta.",
+      "example": "«Mi abuela tiene unas manos que hablan antes que su boca» dice más que «mi abuela tiene las manos arrugadas».",
+      "supportNote": "EN: Literary portrait · VA: Retrat literari · AR: الوصف الأدبي للشخصية"
+    },
+    {
+      "term": "Personificación",
+      "definition": "Figura retórica que atribuye cualidades o acciones humanas a objetos, animales o partes del cuerpo para transmitir una sensación.",
+      "example": "«Sus ojos sonríen aunque su boca esté seria.»",
+      "supportNote": "EN: Personification · VA: Personificació · AR: التشخيص"
+    },
+    {
+      "term": "Hipérbole",
+      "definition": "Figura retórica que exagera un rasgo de forma intencionada para que el lector lo sienta con más fuerza; debe entenderse y tener sentido.",
+      "example": "«Su risa se oye desde el otro lado del pueblo.»",
+      "supportNote": "EN: Hyperbole · VA: Hipèrbole · AR: المبالغة"
+    },
+    {
+      "term": "Párrafo y conector",
+      "definition": "El párrafo agrupa una sola idea (físico, carácter o cierre); el conector de transición enlaza un párrafo con el siguiente.",
+      "example": "«Pero lo que de verdad la define no se ve a simple vista…» abre el párrafo del carácter.",
+      "supportNote": "EN: Paragraph and connector · VA: Paràgraf i connector · AR: الفقرة وأداة الربط"
+    },
+    {
+      "term": "Letras dudosas (b/v, g/j, h)",
+      "definition": "Letras que suenan igual o no suenan y cuya escritura se deduce de regularidades observadas en las palabras.",
+      "example": "Los verbos terminados en -aba se escriben con b: «cantaba, miraba, soñaba».",
+      "supportNote": "EN: Tricky letters (spelling) · VA: Lletres dubtoses · AR: الحروف الملتبسة في الإملاء"
+    },
+    {
+      "term": "Tilde diacrítica",
+      "definition": "Tilde que distingue palabras que se escriben igual pero significan cosas distintas.",
+      "example": "«Tú tienes tu libro»; «Él trajo el pan»; «Quiero más».",
+      "supportNote": "EN: Diacritical accent · VA: Accent diacrític · AR: علامة النبر المميِّزة"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CE5",
+      "title": "Producción de textos escritos y multimodales",
+      "officialText": "Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, redacción, revisión y edición para construir conocimiento y para dar respuesta a demandas comunicativas concretas."
+    },
+    {
+      "id": "CE8",
+      "title": "Educación literaria: leer, interpretar y crear",
+      "officialText": "Leer, interpretar y analizar obras o fragmentos literarios adecuados a su desarrollo, estableciendo relaciones entre ellos e identificando el género literario y sus convenciones fundamentales, para iniciarse en el reconocimiento de la literatura como manifestación artística y fuente de placer, conocimiento e inspiración para crear textos de intención literaria."
+    },
+    {
+      "id": "CE9",
+      "title": "Reflexión sobre el lenguaje y revisión",
+      "officialText": "Reflexionar sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada para iniciarse en el desarrollo de la conciencia lingüística e interlingüística y para mejorar las destrezas de producción y comprensión oral y escrita."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "8.1-lec",
+      "competencyId": "CE8",
+      "oaId": "OA1",
+      "oaTitle": "Analizar retratos literarios de autores identificando figuras retóricas, estructura y tono",
+      "saberBasico": "C · Educación literaria: lectura e interpretación de retratos literarios, recursos y géneros (A1 · Ficha 1)",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL1",
+        "CCL4",
+        "CCEC2"
+      ],
+      "classroomRisk": "Que el análisis se quede en «me gusta / no me gusta» sin fijarse en los recursos que consiguen el efecto.",
+      "teacherInterventionTip": "Da 3 preguntas guía cerradas en la Ficha 1 para forzar el foco en los recursos y el tono."
+    },
+    {
+      "id": "8.2-fig",
+      "competencyId": "CE8",
+      "oaId": "OA2",
+      "oaTitle": "Crear personificaciones e hipérboles para caracterizar a una persona con intención expresiva",
+      "saberBasico": "C · Creación de textos con intención literaria: figuras retóricas (personificación, hipérbole) (A2, A6 · Ficha 2)",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL1",
+        "CCEC3",
+        "CCEC4"
+      ],
+      "classroomRisk": "Hipérboles que no se entienden y error frecuente de la unidad: «describir con una lista de adjetivos».",
+      "teacherInterventionTip": "Modela primero una hipérbole en la pizarra y deja el banco de inicios de frase a la vista. Refuerzo: «Elige un rasgo y desarróllalo con una figura que lo haga sentir»."
+    },
+    {
+      "id": "5.1-par",
+      "competencyId": "CE5",
+      "oaId": "OA3",
+      "oaTitle": "Organizar el retrato en párrafos coherentes (físico, carácter, cierre) usando conectores",
+      "saberBasico": "B · Producción escrita: organización en párrafos (físico, carácter, cierre) con conectores (A4, A6, A8 · Ficha 4)",
+      "block": "Bloque B · Comunicación",
+      "descriptors": [
+        "CCL1",
+        "CD3"
+      ],
+      "classroomRisk": "Que salten al texto sin esquema o se bloqueen ante la página en blanco; en S8, que lo digital robe tiempo al texto.",
+      "teacherInterventionTip": "La Ficha 4 («bisturí de párrafos») es requisito para pasar al borrador de S6; quien se atasque parte del esquema frase a frase."
+    },
+    {
+      "id": "9.1-ort",
+      "competencyId": "CE9",
+      "oaId": "OA4",
+      "oaTitle": "Aplicar la ortografía acentual y de letras dudosas (tilde, b/v, g/j, h) en el texto final",
+      "saberBasico": "D · Reflexión sobre la lengua: ortografía acentual y de letras dudosas en contexto (A3, A5 · Ficha 3)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "STEM2"
+      ],
+      "classroomRisk": "Dar la regla hecha en S3 o trabajar la acentuación como ejercicio aislado en S5.",
+      "teacherInterventionTip": "Deja que deduzcan la regla de los ejemplos (interviene solo para confirmar o dar un contraejemplo) y aplica siempre la tilde a frases del retrato que están escribiendo."
+    },
+    {
+      "id": "9.2-rev",
+      "competencyId": "CE9",
+      "oaId": "OA5",
+      "oaTitle": "Revisar y mejorar textos propios y ajenos mediante coevaluación estructurada",
+      "saberBasico": "D · Revisión y mejora de textos propios y ajenos mediante coevaluación (A7 · Lista de cotejo del editor)",
+      "block": "Bloque D · Reflexión sobre la lengua",
+      "descriptors": [
+        "CCL2",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Correcciones vagas del tipo «queda mejor» que no ayudan al autor a mejorar.",
+      "teacherInterventionTip": "El cotejo del editor obliga a señalar dónde y proponer el cambio exacto: cada autor recibe dos mejoras concretas."
+    },
+    {
+      "id": "8.3-gal",
+      "competencyId": "CE8",
+      "oaId": "OA6",
+      "oaTitle": "Producir y compartir un retrato multimodal y reflexionar sobre la palabra como arte",
+      "saberBasico": "C · La literatura y la expresión de sentimientos; oralidad expresiva (A9 Galería literaria, A10 Círculo de metacognición)",
+      "block": "Bloque C · Educación literaria",
+      "descriptors": [
+        "CCL4",
+        "CPSAA1",
+        "CCEC1"
+      ],
+      "classroomRisk": "Nervios en la lectura dramatizada y diana rellenada a la ligera.",
+      "teacherInterventionTip": "Ofrece leer sentado o en pareja (se evalúa la expresividad, no la valentía) y pide una evidencia concreta que justifique cada casilla de la diana."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-fig",
+      "criterionId": "8.2-fig",
+      "dimension": "Uso de figuras retóricas",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Emplea adjetivos aislados, sin figuras."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Usa alguna figura, a veces poco clara o tópica."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Usa personificación e hipérbole con intención expresiva y sentido."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Integra varias figuras originales que crean una imagen coherente y personal del personaje."
+        }
+      ]
+    },
+    {
+      "id": "rub-par",
+      "criterionId": "5.1-par",
+      "dimension": "Estructura en párrafos",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Texto en un bloque, sin separar ideas."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Separa en párrafos, pero mezcla ideas dentro de alguno."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Organiza en párrafos (físico, carácter, cierre) con conectores adecuados."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Estructura clara y cohesionada, con conectores variados y un cierre que redondea el retrato."
+        }
+      ]
+    },
+    {
+      "id": "rub-ort",
+      "criterionId": "9.1-ort",
+      "dimension": "Ortografía (tilde y letras dudosas)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Errores frecuentes que dificultan la lectura."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Errores ocasionales en tildes o letras dudosas."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Aplica la tilde y las letras dudosas trabajadas con pocos fallos."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Ortografía cuidada; usa la tilde diacrítica con seguridad y autorregula sus dudas."
+        }
+      ]
+    },
+    {
+      "id": "rub-rev",
+      "criterionId": "9.2-rev",
+      "dimension": "Proceso de revisión",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "No incorpora las mejoras propuestas."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Incorpora alguna mejora de forma parcial."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Aplica las dos mejoras acordadas en la mesa de edición."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Aplica las mejoras y añade otras propias fruto de su autorrevisión."
+        }
+      ]
+    },
+    {
+      "id": "rub-ora",
+      "criterionId": "8.3-gal",
+      "dimension": "Oralidad y presentación",
+      "levels": [
+        {
+          "level": 1,
+          "label": "En inicio",
+          "range": "1-4,9",
+          "descriptor": "Lee de corrido, sin expresividad, o no expone."
+        },
+        {
+          "level": 2,
+          "label": "En desarrollo",
+          "range": "5-6,4",
+          "descriptor": "Lee con poca expresividad o volumen bajo."
+        },
+        {
+          "level": 3,
+          "label": "Consolidado",
+          "range": "6,5-8,4",
+          "descriptor": "Lee con entonación y ritmo adecuados y expone su retrato."
+        },
+        {
+          "level": 4,
+          "label": "Avanzado",
+          "range": "8,5-10",
+          "descriptor": "Lee con expresividad que transmite la sensación buscada y capta a la audiencia."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-espejo-palabras",
+      "order": 1,
+      "title": "El espejo de las palabras",
+      "subtitle": "Lee como escritor: descubre qué recursos y qué tono hacen que «veamos» a alguien que nunca hemos conocido",
+      "phase": "Activación y contextualización (5E: Enganchar)",
+      "sessionsRef": "Sesión 1 · Actividad A1 (Ficha 1)",
+      "icon": "Search",
+      "accentColor": "amber",
+      "criterionIds": [
+        "8.1-lec"
+      ],
+      "oaIds": [
+        "OA1"
+      ],
+      "saberBasicoSummary": "Lectura e interpretación de retratos literarios de autor: identificar figuras retóricas, estructura y tono que consiguen el efecto.",
+      "introStory": "En la Sesión 1 escuchamos en voz alta un retrato literario modelo de la biblioteca de aula. En trío, con la Ficha 1, marcamos los recursos y el tono que consiguen que veamos y sintamos al personaje, ponemos en común los «trucos» de escritor y recibimos el reto: pintar con palabras a alguien admirado.",
+      "helperPoster": {
+        "title": "Cartel · Leer como escritor (Ficha 1)",
+        "subtitle": "No basta con «me gusta / no me gusta»: busca el truco",
+        "items": [
+          {
+            "label": "1. ¿QUÉ RASGO ELIGE?",
+            "detail": "El autor no lo cuenta todo: escoge uno o dos rasgos significativos del personaje."
+          },
+          {
+            "label": "2. ¿QUÉ FIGURA USA?",
+            "detail": "Busca personificaciones (cualidades humanas a cosas) e hipérboles (exageraciones con sentido)."
+          },
+          {
+            "label": "3. ¿QUÉ SENSACIÓN DEJA?",
+            "detail": "Nombra el tono: ternura, admiración, humor, misterio… y la palabra que lo provoca."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c51-1-1",
+          "conceptTag": "recursos-retrato",
+          "conceptLabel": "Identificar el recurso literario que consigue el efecto en un retrato de autor",
+          "type": "source-reading",
+          "typeLabel": "El espejo de las palabras (S1)",
+          "criterionId": "8.1-lec",
+          "oaId": "OA1",
+          "saberBasico": "C · Lectura de retratos literarios e identificación de recursos (A1 · Ficha 1)",
+          "prompt": "En la Ficha 1 tu trío lee este fragmento de retrato. ¿Qué recurso consigue que «veamos» y sintamos al personaje?",
+          "contextCard": {
+            "badge": "Sesión 1 · Ficha 1",
+            "title": "Fragmento de retrato literario",
+            "body": "«Don Julián era un hombre callado. Sus cejas, en cambio, no paraban de opinar: se alzaban sorprendidas, se fruncían enfadadas y se dormían cuando la conversación le aburría.»",
+            "highlight": "Pregunta guía: ¿qué hacen las cejas que normalmente hace una persona?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Una personificación: las cejas «opinan», «se enfadan» y «se duermen» como si fueran personas, y así vemos su carácter.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Una lista de adjetivos físicos: alto, moreno, delgado.",
+              "isCorrect": false,
+              "wrongHintBrief": "En el fragmento no aparece ninguna lista de adjetivos: fíjate en lo que hacen las cejas."
+            },
+            {
+              "id": "c",
+              "text": "Una hipérbole: exagera el tamaño de las cejas hasta lo imposible.",
+              "isCorrect": false,
+              "wrongHintBrief": "No se exagera el tamaño: se atribuyen acciones humanas a las cejas."
+            }
+          ],
+          "positiveFeedback": "¡Lectura de escritor! Las cejas actúan como personas y nos muestran el carácter de don Julián sin decirlo directamente.",
+          "missionConnection": "Este truco de escritor lo vas a usar en tu propio retrato para que el lector sienta a tu personaje.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-1-1-1",
+              "stepTitle": "Paso 1 · Mirar las acciones",
+              "question": "¿Qué verbos se usan con las cejas: «opinar», «enfadarse», «dormirse»?",
+              "clue": "Son acciones propias de personas.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Son acciones humanas aplicadas a una parte del cuerpo.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Ahí está la figura."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Son verbos de medida o tamaño.",
+                  "isRightDirection": false,
+                  "feedback": "No miden nada: opinan y se duermen como una persona."
+                }
+              ]
+            },
+            {
+              "id": "s51-1-1-2",
+              "stepTitle": "Paso 2 · Nombrar la figura",
+              "question": "¿Cómo se llama la figura que da cualidades humanas a lo que no es persona?",
+              "clue": "Cartel de figuras retóricas.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Personificación.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Marca ahora la respuesta correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Hipérbole.",
+                  "isRightDirection": false,
+                  "feedback": "La hipérbole exagera; aquí no hay exageración, sino humanización."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-1-1",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo · Detecta la figura",
+            "prompt": "«La sonrisa de mi tía entra en la habitación antes que ella.» ¿Qué recurso aparece?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Personificación: la sonrisa «entra» como si fuera una persona.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Una lista de rasgos físicos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Solo se habla de la sonrisa y de lo que hace."
+              },
+              {
+                "id": "rc",
+                "text": "Ningún recurso: es una descripción objetiva.",
+                "isCorrect": false,
+                "wrongHintBrief": "Una sonrisa no entra en una habitación: es lenguaje figurado."
+              }
+            ],
+            "positiveFeedback": "¡Recurso detectado!",
+            "socraticMiniHint": "Pregúntate si la sonrisa hace algo que solo haría una persona."
+          }
+        },
+        {
+          "id": "c51-1-2",
+          "conceptTag": "foco-recursos",
+          "conceptLabel": "Analizar un retrato centrándose en recursos y tono, no solo en el gusto personal",
+          "type": "case-analysis",
+          "typeLabel": "Puesta en común de trucos (S1)",
+          "criterionId": "8.1-lec",
+          "oaId": "OA1",
+          "saberBasico": "C · Interpretación del tono y los recursos de un retrato (A1 · Ficha 1)",
+          "prompt": "En la puesta en común de la Sesión 1, tres alumnos comentan el retrato modelo. Recordando el riesgo de S1 («que el análisis se quede en me gusta / no me gusta»), ¿qué comentario responde a las preguntas guía de la Ficha 1?",
+          "contextCard": {
+            "badge": "Sesión 1 · Nota docente",
+            "title": "Riesgo de la sesión",
+            "body": "Las 3 preguntas guía cerradas de la Ficha 1 obligan a fijarse en los recursos y el tono.",
+            "highlight": "Comenta el truco del escritor, no solo tu gusto."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«El autor elige un solo rasgo, la voz del abuelo, y la compara con un trueno que se vuelve canción: el tono es de ternura con humor.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Me ha gustado mucho porque es bonito.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una opinión sin análisis: ¿qué recurso lo hace bonito?"
+            },
+            {
+              "id": "c",
+              "text": "«No me ha gustado porque es largo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "La extensión no explica cómo consigue el efecto el autor."
+            }
+          ],
+          "positiveFeedback": "¡Comentario de escritor! Identificas el rasgo elegido, el recurso y el tono que provoca.",
+          "missionConnection": "Saber nombrar el truco te permitirá copiarlo con intención en tu retrato.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-1-2-1",
+              "stepTitle": "Paso 1 · Distinguir gusto y análisis",
+              "question": "¿Decir «me gusta» explica cómo lo ha conseguido el autor?",
+              "clue": "Busca el «cómo», no solo el «qué siento».",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No: hay que señalar el recurso y el tono que provocan el efecto.",
+                  "isRightDirection": true,
+                  "feedback": "¡Eso es! Mira qué comentario lo hace."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, con decir que gusta basta.",
+                  "isRightDirection": false,
+                  "feedback": "Ese es justo el riesgo de la sesión."
+                }
+              ]
+            },
+            {
+              "id": "s51-1-2-2",
+              "stepTitle": "Paso 2 · Buscar rasgo, recurso y tono",
+              "question": "¿Qué comentario nombra a la vez el rasgo elegido, la figura y el tono?",
+              "clue": "Las tres preguntas guía de la Ficha 1.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "El que habla de la voz del abuelo comparada con un trueno que se vuelve canción.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Selecciónalo."
+                },
+                {
+                  "id": "s2b",
+                  "text": "El que dice que es largo.",
+                  "isRightDirection": false,
+                  "feedback": "Ese no nombra ningún recurso ni tono."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-1-2",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Pregunta guía",
+            "prompt": "¿Qué pregunta guía ayuda más a analizar un retrato?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«¿Qué rasgo elige el autor y con qué figura lo hace sentir?»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«¿Te ha gustado: sí o no?»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una pregunta de gusto, no de análisis."
+              },
+              {
+                "id": "rc",
+                "text": "«¿Cuántas páginas tiene?»",
+                "isCorrect": false,
+                "wrongHintBrief": "La extensión no dice nada de los recursos."
+              }
+            ],
+            "positiveFeedback": "¡Pregunta de lector experto!",
+            "socraticMiniHint": "Busca la pregunta que apunta al recurso."
+          }
+        },
+        {
+          "id": "c51-1-3",
+          "conceptTag": "elegir-mejor",
+          "conceptLabel": "Reconocer que el secreto del retrato es elegir mejor, no decir más",
+          "type": "decision",
+          "typeLabel": "El secreto del retrato (S1)",
+          "criterionId": "8.1-lec",
+          "oaId": "OA1",
+          "saberBasico": "C · Convenciones del retrato literario: selección del rasgo significativo (A1 · Ficha 1)",
+          "prompt": "Tras leer el retrato modelo, el trío compara dos descripciones de la misma persona. Según el contexto de la SA («el secreto no es decir más, sino elegir mejor»), ¿cuál se parece más a un retrato de autor?",
+          "contextCard": {
+            "badge": "Sesión 1 · Contexto de partida",
+            "title": "Dos descripciones de Lucía",
+            "body": "A) «Lucía es alta, morena, delgada, simpática, lista, alegre y tiene el pelo largo.» B) «Lucía camina tan deprisa que su coleta siempre llega un segundo tarde a todas partes.»",
+            "highlight": "¿Con cuál la ves y la sientes?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "La B: elige un solo rasgo (su prisa) y lo hace sentir con una imagen; así vemos a Lucía.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "La A, porque dice más cosas de Lucía.",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una lista de adjetivos: el error frecuente de la unidad. Decir más no es elegir mejor."
+            },
+            {
+              "id": "c",
+              "text": "Las dos son iguales de literarias.",
+              "isCorrect": false,
+              "wrongHintBrief": "La A es un inventario de rasgos; la B transmite una sensación."
+            }
+          ],
+          "positiveFeedback": "¡Has descubierto el secreto! Un rasgo bien elegido y una imagen que lo hace sentir valen más que diez adjetivos.",
+          "missionConnection": "Este criterio guiará cada frase de tu retrato literario.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-1-3-1",
+              "stepTitle": "Paso 1 · Contar rasgos",
+              "question": "¿Cuántos rasgos acumula la descripción A?",
+              "clue": "Cuenta los adjetivos.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Siete u ocho adjetivos seguidos, sin ninguna imagen.",
+                  "isRightDirection": true,
+                  "feedback": "¡Eso es una lista, no un retrato!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Solo uno muy bien desarrollado.",
+                  "isRightDirection": false,
+                  "feedback": "Vuelve a leer: la A acumula muchos adjetivos."
+                }
+              ]
+            },
+            {
+              "id": "s51-1-3-2",
+              "stepTitle": "Paso 2 · Buscar la imagen",
+              "question": "¿Qué descripción convierte un rasgo en una imagen que se ve?",
+              "clue": "La coleta que llega tarde…",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La B.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Márcala."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La A.",
+                  "isRightDirection": false,
+                  "feedback": "La A no crea ninguna imagen."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-1-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Elige mejor",
+            "prompt": "¿Qué frase pinta mejor a un abuelo muy tranquilo?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Mi abuelo es tan tranquilo que hasta los relojes bajan el ritmo cuando él entra.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Mi abuelo es tranquilo, mayor, bajito, bueno y simpático.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Lista de adjetivos: elige un rasgo y desarróllalo."
+              },
+              {
+                "id": "rc",
+                "text": "«Mi abuelo es una persona.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No transmite ningún rasgo ni sensación."
+              }
+            ],
+            "positiveFeedback": "¡Rasgo elegido y bien pintado!",
+            "socraticMiniHint": "Elige un rasgo y desarróllalo con una figura que lo haga sentir."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 1 · Leer como escritor",
+        "prompt": "¿Qué «truco» de escritor del retrato modelo te gustaría robar para tu propio retrato? ¿Por qué crees que funciona?"
+      }
+    },
+    {
+      "id": "e2-gigantes-objetos",
+      "order": 2,
+      "title": "Gigantes y objetos vivos",
+      "subtitle": "Crea hipérboles y personificaciones que se entiendan para caracterizar gestos y cualidades",
+      "phase": "Exploración (5E: Explorar)",
+      "sessionsRef": "Sesión 2 · Actividad A2 (Ficha 2)",
+      "icon": "Feather",
+      "accentColor": "rose",
+      "criterionIds": [
+        "8.2-fig"
+      ],
+      "oaIds": [
+        "OA2"
+      ],
+      "saberBasicoSummary": "Creación de textos con intención literaria: hipérboles y personificaciones en cadena para caracterizar a una persona (la mirada del personaje).",
+      "introStory": "En la Sesión 2 repasamos qué es personificar y qué es exagerar con ejemplos del retrato de S1. Con la Ficha 2 creamos cadenas de hipérboles y personificaciones y cerramos con el reto final: inventar una hipérbole y una personificación para la mirada del personaje elegido.",
+      "helperPoster": {
+        "title": "Cartel · Figuras retóricas (Ficha 2)",
+        "subtitle": "Exagera con sentido y da vida a lo que no la tiene",
+        "items": [
+          {
+            "label": "HIPÉRBOLE",
+            "detail": "Exagera un rasgo para que se sienta: «Su risa se oye desde el otro lado del pueblo». Tiene que entenderse."
+          },
+          {
+            "label": "PERSONIFICACIÓN",
+            "detail": "Da acciones humanas a cosas o partes del cuerpo: «Sus ojos sonríen aunque su boca esté seria»."
+          },
+          {
+            "label": "BANCO DE INICIOS",
+            "detail": "«Es tan… que…», «Sus manos…», «Cuando entra, hasta…», «Su mirada…»."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c51-2-1",
+          "conceptTag": "hiperbole-con-sentido",
+          "conceptLabel": "Crear una hipérbole que se entienda y caracterice a la persona",
+          "type": "decision",
+          "typeLabel": "Taller de figuras (S2)",
+          "criterionId": "8.2-fig",
+          "oaId": "OA2",
+          "saberBasico": "C · Creación de hipérboles con intención expresiva (A2 · Ficha 2)",
+          "prompt": "Con el banco de inicios «Es tan… que…», tres alumnos escriben una hipérbole sobre una tía muy generosa. Recordando el riesgo de S2 («hipérboles que no se entienden»), ¿cuál es la mejor?",
+          "contextCard": {
+            "badge": "Sesión 2 · Nota docente",
+            "title": "Riesgo: hipérboles que no se entienden",
+            "body": "Una exageración funciona cuando el lector entiende qué rasgo se exagera y siente su fuerza.",
+            "highlight": "Modelo de pizarra: «Es tan… que…»."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Mi tía es tan generosa que, si le pides un lápiz, te regala el estuche, la mochila y la merienda.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Mi tía es tan generosa que es un planeta azul de agua con montañas.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No se entiende qué tiene que ver el planeta con la generosidad."
+            },
+            {
+              "id": "c",
+              "text": "«Mi tía es generosa.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es un adjetivo llano: no hay exageración ni imagen."
+            }
+          ],
+          "positiveFeedback": "¡Hipérbole de escritor! Se entiende el rasgo (generosidad) y la exageración lo hace sentir con humor.",
+          "missionConnection": "Esta hipérbole puede entrar directamente en el párrafo del carácter de tu retrato.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-2-1-1",
+              "stepTitle": "Paso 1 · Encontrar el rasgo",
+              "question": "¿Qué rasgo hay que exagerar?",
+              "clue": "Lee el enunciado.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "La generosidad de la tía.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Ahora busca qué frase la exagera con sentido."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Su altura.",
+                  "isRightDirection": false,
+                  "feedback": "El enunciado habla de una tía muy generosa."
+                }
+              ]
+            },
+            {
+              "id": "s51-2-1-2",
+              "stepTitle": "Paso 2 · Comprobar que se entiende",
+              "question": "¿Qué frase exagera la generosidad de forma que cualquiera la entienda?",
+              "clue": "Regalar mucho más de lo que te piden.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La del lápiz que se convierte en estuche, mochila y merienda.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Márcala."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La del planeta azul.",
+                  "isRightDirection": false,
+                  "feedback": "Esa imagen no se relaciona con la generosidad."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-2-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Exagera con sentido",
+            "prompt": "¿Qué hipérbole caracteriza mejor a un hermano muy dormilón?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Duerme tanto que el despertador ya ha pedido la jubilación.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Duerme tanto que es una nube de colores.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No se entiende la relación con dormir mucho."
+              },
+              {
+                "id": "rc",
+                "text": "«Duerme bastante.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No hay exageración ni imagen."
+              }
+            ],
+            "positiveFeedback": "¡Exageración que se entiende y hace sonreír!",
+            "socraticMiniHint": "Usa «tanto que…» y una consecuencia exagerada pero comprensible."
+          }
+        },
+        {
+          "id": "c51-2-2",
+          "conceptTag": "personificacion-mirada",
+          "conceptLabel": "Reconocer y crear personificaciones para la mirada del personaje",
+          "type": "classification",
+          "typeLabel": "Cadenas de personificación (S2)",
+          "criterionId": "8.2-fig",
+          "oaId": "OA2",
+          "saberBasico": "C · Personificación para caracterizar gestos (A2 · Ficha 2)",
+          "prompt": "En el reto final de la Sesión 2 hay que inventar una personificación para la mirada del personaje. ¿Cuál de estas frases es una personificación?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Su mirada abraza a quien está triste sin necesidad de mover los brazos.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Su mirada es tan grande que ocupa todo el estadio.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Eso es una hipérbole: exagera el tamaño, no humaniza la mirada."
+            },
+            {
+              "id": "c",
+              "text": "«Tiene los ojos marrones y grandes.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es una descripción con adjetivos, sin figura."
+            }
+          ],
+          "positiveFeedback": "¡Personificación conseguida! La mirada «abraza», una acción humana que transmite cariño.",
+          "missionConnection": "Con esta figura tu retrato hará sentir la ternura de tu personaje.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-2-2-1",
+              "stepTitle": "Paso 1 · Buscar la acción humana",
+              "question": "¿En qué frase la mirada hace algo que haría una persona?",
+              "clue": "Abrazar es una acción humana.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "En la que la mirada «abraza».",
+                  "isRightDirection": true,
+                  "feedback": "¡Eso es personificar!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "En la que la mirada ocupa un estadio.",
+                  "isRightDirection": false,
+                  "feedback": "Ocupar un estadio es exagerar el tamaño."
+                }
+              ]
+            },
+            {
+              "id": "s51-2-2-2",
+              "stepTitle": "Paso 2 · Distinguir figuras",
+              "question": "¿Exagerar el tamaño es personificar o hacer una hipérbole?",
+              "clue": "Cartel de figuras.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Hacer una hipérbole.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Entonces la personificación es la otra."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Personificar.",
+                  "isRightDirection": false,
+                  "feedback": "Personificar es dar cualidades humanas, no exagerar."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-2-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · ¿Qué figura es?",
+            "prompt": "«Sus manos cuentan historias mientras teje.» ¿Qué figura es?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Personificación.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Hipérbole.",
+                "isCorrect": false,
+                "wrongHintBrief": "No hay exageración: las manos «cuentan», como una persona."
+              },
+              {
+                "id": "rc",
+                "text": "Ninguna figura.",
+                "isCorrect": false,
+                "wrongHintBrief": "Unas manos no cuentan historias: es lenguaje figurado."
+              }
+            ],
+            "positiveFeedback": "¡Clasificada!",
+            "socraticMiniHint": "¿Hacen las manos algo propio de una persona?"
+          }
+        },
+        {
+          "id": "c51-2-3",
+          "conceptTag": "lista-adjetivos",
+          "conceptLabel": "Transformar una lista de adjetivos en una figura que haga sentir el rasgo",
+          "type": "editing-lab",
+          "typeLabel": "Banco de figuras (S2)",
+          "criterionId": "8.2-fig",
+          "oaId": "OA2",
+          "saberBasico": "C · Reelaboración de descripciones con figuras retóricas (A2 · Ficha 2)",
+          "prompt": "Un compañero ha escrito: «Mi entrenadora es fuerte, seria, alta, exigente y buena». Es el error frecuente de la unidad. ¿Qué reescritura aplica el refuerzo «Elige un rasgo y desarróllalo con una figura que lo haga sentir»?",
+          "contextCard": {
+            "badge": "Ficha 2 · Error frecuente",
+            "title": "Describir con una lista de adjetivos",
+            "body": "Una lista de adjetivos informa, pero no hace sentir. El retrato necesita elegir y desarrollar.",
+            "highlight": "Refuerzo: un rasgo + una figura."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Cuando mi entrenadora frunce el ceño, hasta el balón se pone firme y deja de botar.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Mi entrenadora es fuerte, seria, alta, exigente, buena, rubia y simpática.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Has añadido más adjetivos: sigue siendo una lista."
+            },
+            {
+              "id": "c",
+              "text": "«Mi entrenadora es muy muy muy exigente.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Repetir «muy» no crea una figura ni una imagen."
+            }
+          ],
+          "positiveFeedback": "¡Reescritura de escritor! Eliges un rasgo (exigencia) y lo haces sentir con una personificación del balón.",
+          "missionConnection": "Así evitarás el error frecuente al redactar tu primer borrador en S6.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-2-3-1",
+              "stepTitle": "Paso 1 · Elegir un rasgo",
+              "question": "¿Conviene desarrollar todos los adjetivos a la vez?",
+              "clue": "Elige uno.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No: es mejor elegir un rasgo, por ejemplo la exigencia.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Ahora hazlo sentir con una figura."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sí, cuantos más mejor.",
+                  "isRightDirection": false,
+                  "feedback": "Eso nos devuelve a la lista de adjetivos."
+                }
+              ]
+            },
+            {
+              "id": "s51-2-3-2",
+              "stepTitle": "Paso 2 · Añadir la figura",
+              "question": "¿Qué opción convierte la exigencia en una imagen con figura?",
+              "clue": "El balón que se pone firme…",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La del balón que se pone firme.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Selecciónala."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La de «muy muy muy».",
+                  "isRightDirection": false,
+                  "feedback": "Repetir intensificadores no es una figura."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-2-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Un rasgo, una figura",
+            "prompt": "Reescribe «Mi vecino es alegre, simpático y hablador». ¿Qué versión aplica el refuerzo?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Mi vecino saluda con tanta alegría que las persianas del edificio se suben solas para verle pasar.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Mi vecino es alegre, simpático, hablador y majo.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sigue siendo una lista."
+              },
+              {
+                "id": "rc",
+                "text": "«Mi vecino es una persona.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Se pierde el rasgo y no hay figura."
+              }
+            ],
+            "positiveFeedback": "¡De lista a retrato!",
+            "socraticMiniHint": "Un rasgo + una figura que lo haga sentir."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 2 · Palabras que dan vida",
+        "prompt": "¿Qué figura has inventado para la mirada de tu personaje? ¿Qué sensación quieres que provoque en quien la lea?"
+      }
+    },
+    {
+      "id": "e3-detectives-tilde",
+      "order": 3,
+      "title": "Detectives de letras y El peso de la tilde",
+      "subtitle": "Deduce las regularidades de b/v, g/j y h en textos reales y domina la tilde diacrítica en las frases de tu retrato",
+      "phase": "Exploración, diagnóstico y práctica guiada (5E: Explorar / Explicar)",
+      "sessionsRef": "Sesiones 3 y 5 · Actividades A3 y A5 (Ficha 3 y cartel de acentuación)",
+      "icon": "Scale",
+      "accentColor": "teal",
+      "criterionIds": [
+        "9.1-ort"
+      ],
+      "oaIds": [
+        "OA4"
+      ],
+      "saberBasicoSummary": "Ortografía de letras dudosas (b/v, g/j, h) deducida de fragmentos literarios y tilde acentual y diacrítica (tú/tu, él/el, más/mas) aplicada a frases propias.",
+      "introStory": "En la Sesión 3 nos convertimos en detectives: buscamos en fragmentos literarios palabras con b/v, g/j y h, las clasificamos en la Ficha 3 y deducimos nuestras propias reglas. En la Sesión 5 descubrimos casos en los que la tilde cambia el sentido y la aplicamos a frases del retrato que estamos escribiendo.",
+      "helperPoster": {
+        "title": "Cartel · Bisturí ortográfico (Ficha 3 y acentuación)",
+        "subtitle": "La regla se deduce de los ejemplos, no se recibe hecha",
+        "items": [
+          {
+            "label": "B/V · G/J · H",
+            "detail": "Observa y compara: -aba en los pretéritos imperfectos (cantaba), hie-/hue- con h (hierba, huella), -ger/-gir con g (proteger, elegir)."
+          },
+          {
+            "label": "TILDE DIACRÍTICA",
+            "detail": "tú (persona) / tu (posesivo) · él (persona) / el (artículo) · más (cantidad) / mas (pero)."
+          },
+          {
+            "label": "EN TU RETRATO",
+            "detail": "Revisa siempre la tilde en tres frases tuyas: el texto se va a leer en público."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c51-3-1",
+          "conceptTag": "deducir-regla-b",
+          "conceptLabel": "Deducir una regularidad ortográfica observando y comparando palabras de un texto",
+          "type": "source-reading",
+          "typeLabel": "Detectives de letras (S3)",
+          "criterionId": "9.1-ort",
+          "oaId": "OA4",
+          "saberBasico": "D · Ortografía de letras dudosas deducida en contexto literario (A3 · Ficha 3)",
+          "prompt": "En el fragmento de la Ficha 3 aparecen estas palabras: «miraba, soñaba, caminaba, cantaba, esperaba». ¿Qué regularidad puede deducir tu trío?",
+          "contextCard": {
+            "badge": "Sesión 3 · Ficha 3",
+            "title": "Riesgo: dar la regla hecha",
+            "body": "La regla la descubrís vosotros comparando ejemplos; el docente solo confirma o da un contraejemplo.",
+            "highlight": "¿Qué tienen en común todas estas palabras?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Las formas verbales terminadas en -aba (pretérito imperfecto) se escriben con b.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Todas las palabras que empiezan por m se escriben con v.",
+              "isCorrect": false,
+              "wrongHintBrief": "No se deduce de los ejemplos: fíjate en la terminación, no en el inicio."
+            },
+            {
+              "id": "c",
+              "text": "La b aparece siempre al principio de la palabra.",
+              "isCorrect": false,
+              "wrongHintBrief": "En los ejemplos la b está en la terminación -aba."
+            }
+          ],
+          "positiveFeedback": "¡Detective ortográfico! Has deducido la regla comparando ejemplos, como hacen los lingüistas.",
+          "missionConnection": "Usarás esta regla al describir lo que tu personaje hacía en el pasado.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-3-1-1",
+              "stepTitle": "Paso 1 · Comparar terminaciones",
+              "question": "¿Qué terminación comparten «miraba, soñaba, caminaba»?",
+              "clue": "Mira el final de cada palabra.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Todas terminan en -aba.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien observado!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Todas empiezan por la misma letra.",
+                  "isRightDirection": false,
+                  "feedback": "No: empiezan por m, s, c… Mira el final."
+                }
+              ]
+            },
+            {
+              "id": "s51-3-1-2",
+              "stepTitle": "Paso 2 · Formular la regla",
+              "question": "Entonces, ¿con qué letra se escriben las formas verbales en -aba?",
+              "clue": "Todas las del fragmento llevan la misma.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Con b.",
+                  "isRightDirection": true,
+                  "feedback": "¡Regla deducida! Márcala."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Con v.",
+                  "isRightDirection": false,
+                  "feedback": "Ninguno de los ejemplos lleva v."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-3-1",
+            "type": "source-reading",
+            "typeLabel": "Refuerzo · Deduce la regla de la h",
+            "prompt": "Observa: «hierba, hielo, huella, hueso, huevo». ¿Qué regla deduces?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Las palabras que empiezan por hie- y hue- se escriben con h.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Las palabras con e llevan siempre h.",
+                "isCorrect": false,
+                "wrongHintBrief": "Hay muchas palabras con e sin h: fíjate en el inicio hie-/hue-."
+              },
+              {
+                "id": "rc",
+                "text": "La h suena fuerte al principio.",
+                "isCorrect": false,
+                "wrongHintBrief": "La h no suena: por eso hay que deducir cuándo se escribe."
+              }
+            ],
+            "positiveFeedback": "¡Otra regla deducida!",
+            "socraticMiniHint": "Compara cómo empiezan todas las palabras."
+          }
+        },
+        {
+          "id": "c51-3-2",
+          "conceptTag": "letras-dudosas-contexto",
+          "conceptLabel": "Aplicar las letras dudosas (b/v, g/j, h) en frases de un retrato",
+          "type": "editing-lab",
+          "typeLabel": "Indagación en trío (S3)",
+          "criterionId": "9.1-ort",
+          "oaId": "OA4",
+          "saberBasico": "D · Ortografía de letras dudosas aplicada en contexto (A3 · Ficha 3)",
+          "prompt": "Revisa esta frase del retrato de un compañero: «Mi abuela *proteje* a todos y *cuidava* el *uerto* cada mañana». ¿Qué versión aplica las reglas deducidas en la Ficha 3?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Mi abuela protege a todos y cuidaba el huerto cada mañana.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Mi abuela proteje a todos y cuidaba el uerto cada mañana.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Los verbos en -ger llevan g (protege) y hue- lleva h (huerto)."
+            },
+            {
+              "id": "c",
+              "text": "«Mi abuela protege a todos y cuidava el huerto cada mañana.»",
+              "isCorrect": false,
+              "wrongHintBrief": "El pretérito imperfecto en -aba se escribe con b: cuidaba."
+            }
+          ],
+          "positiveFeedback": "¡Bisturí ortográfico afinado! Aplicas tres regularidades: -ger con g, -aba con b y hue- con h.",
+          "missionConnection": "Tu retrato se leerá en público: cada letra cuidada es respeto por tu lector.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-3-2-1",
+              "stepTitle": "Paso 1 · Revisar el verbo en -aba",
+              "question": "¿Cómo se escribe «cuidava» según la regla deducida?",
+              "clue": "Pretérito imperfecto en -aba.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Cuidaba, con b.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Ahora revisa «uerto»."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Cuidava, con v.",
+                  "isRightDirection": false,
+                  "feedback": "La regla de la Ficha 3 dice -aba con b."
+                }
+              ]
+            },
+            {
+              "id": "s51-3-2-2",
+              "stepTitle": "Paso 2 · Revisar hue- y -ger",
+              "question": "¿Qué les pasa a «uerto» y «proteje»?",
+              "clue": "hue- con h; -ger con g.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Se escriben «huerto» y «protege».",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Marca la versión correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Están bien escritas.",
+                  "isRightDirection": false,
+                  "feedback": "Recuerda las reglas de hie-/hue- y -ger/-gir."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-3-2",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Corrige una palabra",
+            "prompt": "¿Cuál está bien escrita en el retrato?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Siempre elige la palabra justa.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Siempre elije la palabra justa.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Los verbos en -gir (elegir) mantienen la g ante e/i."
+              },
+              {
+                "id": "rc",
+                "text": "«Siempre helige la palabra justa.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Elegir no lleva h."
+              }
+            ],
+            "positiveFeedback": "¡Correcto!",
+            "socraticMiniHint": "Elegir termina en -gir: piensa en la regla de -ger/-gir."
+          }
+        },
+        {
+          "id": "c51-3-3",
+          "conceptTag": "tilde-diacritica",
+          "conceptLabel": "Usar la tilde diacrítica para precisar el sentido en frases del propio retrato",
+          "type": "classification",
+          "typeLabel": "El peso de la tilde (S5)",
+          "criterionId": "9.1-ort",
+          "oaId": "OA4",
+          "saberBasico": "D · Tilde acentual y diacrítica al servicio de la precisión (A5 · cartel de acentuación)",
+          "prompt": "En la Sesión 5 aplicas el taller de acentuación a una frase de tu retrato. ¿Qué versión usa bien la tilde diacrítica?",
+          "contextCard": {
+            "badge": "Sesión 5 · El peso de la tilde",
+            "title": "Riesgo: acentuación como ejercicio aislado",
+            "body": "La tilde se aplica siempre a frases del retrato que estáis escribiendo.",
+            "highlight": "tú/tu · él/el · más/mas"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«Él siempre dice que tú tienes más paciencia que el mar.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«El siempre dice que tu tienes mas paciencia que él mar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Aquí «él» y «tú» son personas y «más» indica cantidad: llevan tilde; «el mar» es artículo, sin tilde."
+            },
+            {
+              "id": "c",
+              "text": "«Él siempre dice que tu tienes más paciencia que el mar.»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Tú» es la persona que tiene paciencia: necesita tilde."
+            }
+          ],
+          "positiveFeedback": "¡Tilde con peso! Distingues él/el, tú/tu y más/mas según el sentido de la frase.",
+          "missionConnection": "En la Galería tu retrato se leerá en voz alta: la tilde guía la lectura correcta.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-3-3-1",
+              "stepTitle": "Paso 1 · Persona o artículo",
+              "question": "En «Él siempre dice», ¿«él» es una persona o un artículo?",
+              "clue": "¿Puedes sustituirlo por «Juan»?",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Una persona: lleva tilde.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Ahora mira «el mar»."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Un artículo: sin tilde.",
+                  "isRightDirection": false,
+                  "feedback": "Puedes decir «Juan siempre dice»: es una persona."
+                }
+              ]
+            },
+            {
+              "id": "s51-3-3-2",
+              "stepTitle": "Paso 2 · Tú y más",
+              "question": "En «tú tienes más paciencia», ¿llevan tilde «tú» y «más»?",
+              "clue": "«Tú» es persona; «más» es cantidad.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Sí, las dos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Marca la versión correcta."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No, ninguna.",
+                  "isRightDirection": false,
+                  "feedback": "«Tú» es pronombre de persona y «más» indica cantidad: llevan tilde."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-3-3",
+            "type": "classification",
+            "typeLabel": "Refuerzo · ¿Con o sin tilde?",
+            "prompt": "Completa: «___ hermano dice que ___ eres su ejemplo».",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Tu · tú",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Tú · tu",
+                "isCorrect": false,
+                "wrongHintBrief": "El primero es posesivo (tu hermano) y el segundo, persona (tú eres)."
+              },
+              {
+                "id": "rc",
+                "text": "Tu · tu",
+                "isCorrect": false,
+                "wrongHintBrief": "«Tú eres» se refiere a una persona: necesita tilde."
+              }
+            ],
+            "positiveFeedback": "¡Tilde diacrítica dominada!",
+            "socraticMiniHint": "Posesivo sin tilde; persona con tilde."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 3 · La letra que importa",
+        "prompt": "¿Qué regla has descubierto tú mismo en lugar de recibirla hecha? ¿En qué frase de tu retrato la vas a aplicar?"
+      }
+    },
+    {
+      "id": "e4-arquitectos-parrafos",
+      "order": 4,
+      "title": "Arquitectos de párrafos",
+      "subtitle": "Planifica tu retrato con el «bisturí de párrafos»: físico → carácter → cierre, unidos con conectores",
+      "phase": "Construcción (5E: Explicar)",
+      "sessionsRef": "Sesión 4 · Actividad A4 (Ficha 4)",
+      "icon": "GitBranch",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "5.1-par"
+      ],
+      "oaIds": [
+        "OA3"
+      ],
+      "saberBasicoSummary": "Organización del retrato en párrafos coherentes (una idea por párrafo: físico, carácter, cierre) encadenados con conectores de transición.",
+      "introStory": "En la Sesión 4 el docente modela el esquema del retrato: físico → carácter → cierre. Con el organizador «bisturí de párrafos» y la Ficha 4 planificamos nuestro retrato con una idea por párrafo y conectores de transición, y lo revisamos rápidamente por parejas. La Ficha 4 es el pasaporte para escribir el borrador en S6.",
+      "helperPoster": {
+        "title": "Cartel · Bisturí de párrafos y conectores (Ficha 4)",
+        "subtitle": "Una idea por párrafo",
+        "items": [
+          {
+            "label": "PÁRRAFO 1 · FÍSICO",
+            "detail": "Un rasgo físico significativo, desarrollado con una figura."
+          },
+          {
+            "label": "PÁRRAFO 2 · CARÁCTER",
+            "detail": "Cómo es por dentro: gestos, costumbres, lo que no se ve a simple vista."
+          },
+          {
+            "label": "PÁRRAFO 3 · CIERRE",
+            "detail": "Qué significa para ti y por qué lo admiras. Conectores: «pero lo que de verdad…», «además», «por eso», «en definitiva»."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c51-4-1",
+          "conceptTag": "orden-parrafos",
+          "conceptLabel": "Ordenar los párrafos del retrato según el esquema físico → carácter → cierre",
+          "type": "decision",
+          "typeLabel": "Modelado del esquema (S4)",
+          "criterionId": "5.1-par",
+          "oaId": "OA3",
+          "saberBasico": "B · Organización del retrato en párrafos (A4 · Ficha 4)",
+          "prompt": "Tienes tres párrafos de un retrato desordenados. ¿Qué orden sigue el esquema modelado en la Sesión 4?",
+          "contextCard": {
+            "badge": "Sesión 4 · Ficha 4",
+            "title": "Párrafos desordenados",
+            "body": "P1: «Por eso, cuando pienso en valentía, pienso en ella.» P2: «Sus rizos parecen muelles que saltan cada vez que se ríe.» P3: «Pero lo que de verdad la define es que nunca deja a nadie solo en el recreo.»",
+            "highlight": "Físico → carácter → cierre."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "P2 (físico) → P3 (carácter) → P1 (cierre).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "P1 → P2 → P3.",
+              "isCorrect": false,
+              "wrongHintBrief": "P1 empieza con «Por eso»: es un cierre, no un comienzo."
+            },
+            {
+              "id": "c",
+              "text": "P3 → P1 → P2.",
+              "isCorrect": false,
+              "wrongHintBrief": "El retrato empieza por lo que se ve (físico) y termina con el significado para ti."
+            }
+          ],
+          "positiveFeedback": "¡Arquitecto de párrafos! Empiezas por lo que se ve, sigues con lo que no se ve y cierras con lo que significa.",
+          "missionConnection": "Este esquema de la Ficha 4 será el andamio de tu borrador en S6.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-4-1-1",
+              "stepTitle": "Paso 1 · Encontrar el físico",
+              "question": "¿Qué párrafo describe un rasgo que se ve?",
+              "clue": "Rizos como muelles…",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "P2, el de los rizos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Ese va primero."
+                },
+                {
+                  "id": "s1b",
+                  "text": "P1, el de la valentía.",
+                  "isRightDirection": false,
+                  "feedback": "La valentía no se ve: es una conclusión."
+                }
+              ]
+            },
+            {
+              "id": "s51-4-1-2",
+              "stepTitle": "Paso 2 · Encontrar el cierre",
+              "question": "¿Qué conector anuncia que el párrafo es un cierre?",
+              "clue": "Mira cómo empieza P1.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«Por eso».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! P1 va al final. Marca el orden."
+                },
+                {
+                  "id": "s2b",
+                  "text": "«Pero lo que de verdad».",
+                  "isRightDirection": false,
+                  "feedback": "Ese conector abre el párrafo del carácter."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-4-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · ¿Qué va primero?",
+            "prompt": "¿Qué párrafo abre mejor un retrato siguiendo el esquema?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Sus gafas resbalan por la nariz como si quisieran escaparse a leer otro libro.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«En definitiva, es la persona que más admiro.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«En definitiva» anuncia el cierre."
+              },
+              {
+                "id": "rc",
+                "text": "«Además, siempre ayuda a todos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "«Además» añade a algo anterior: no abre el texto."
+              }
+            ],
+            "positiveFeedback": "¡Buen arranque!",
+            "socraticMiniHint": "El primer párrafo describe un rasgo físico."
+          }
+        },
+        {
+          "id": "c51-4-2",
+          "conceptTag": "conector-transicion",
+          "conceptLabel": "Elegir el conector de transición adecuado entre párrafos",
+          "type": "classification",
+          "typeLabel": "Cartel de conectores (S4)",
+          "criterionId": "5.1-par",
+          "oaId": "OA3",
+          "saberBasico": "B · Conectores de transición entre párrafos (A4 · Ficha 4)",
+          "prompt": "Tras el párrafo físico («Sus manos son grandes y ásperas como la corteza de un roble»), ¿qué conector abre mejor el párrafo del carácter, que muestra su ternura?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Sin embargo, esas manos tan duras…»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«En definitiva…»",
+              "isCorrect": false,
+              "wrongHintBrief": "«En definitiva» cierra el texto; aquí todavía abrimos el carácter."
+            },
+            {
+              "id": "c",
+              "text": "«Primero…»",
+              "isCorrect": false,
+              "wrongHintBrief": "«Primero» sirve para empezar, no para contrastar lo físico con lo que hay dentro."
+            }
+          ],
+          "positiveFeedback": "¡Conector certero! «Sin embargo» marca el contraste entre manos ásperas y carácter tierno.",
+          "missionConnection": "Unos conectores variados elevan tu retrato al nivel 4 de la rúbrica.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-4-2-1",
+              "stepTitle": "Paso 1 · Ver la relación",
+              "question": "¿Qué relación hay entre unas manos ásperas y un carácter tierno?",
+              "clue": "Duro por fuera, tierno por dentro.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Contraste u oposición.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Busca un conector de contraste."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Conclusión.",
+                  "isRightDirection": false,
+                  "feedback": "Todavía no estamos cerrando: hay un contraste."
+                }
+              ]
+            },
+            {
+              "id": "s51-4-2-2",
+              "stepTitle": "Paso 2 · Elegir conector",
+              "question": "¿Qué conector expresa contraste?",
+              "clue": "Cartel de conectores.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "«Sin embargo».",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Márcalo."
+                },
+                {
+                  "id": "s2b",
+                  "text": "«En definitiva».",
+                  "isRightDirection": false,
+                  "feedback": "Ese es de cierre."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-4-2",
+            "type": "classification",
+            "typeLabel": "Refuerzo · Conector de cierre",
+            "prompt": "¿Qué conector abre mejor el último párrafo del retrato?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Por eso, cuando la veo…»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Primero…»",
+                "isCorrect": false,
+                "wrongHintBrief": "Sirve para empezar, no para cerrar."
+              },
+              {
+                "id": "rc",
+                "text": "«Además…»",
+                "isCorrect": false,
+                "wrongHintBrief": "Añade información; no redondea el retrato."
+              }
+            ],
+            "positiveFeedback": "¡Cierre bien anunciado!",
+            "socraticMiniHint": "Busca un conector que concluya."
+          }
+        },
+        {
+          "id": "c51-4-3",
+          "conceptTag": "una-idea-parrafo",
+          "conceptLabel": "Detectar un párrafo que mezcla ideas y separarlo",
+          "type": "editing-lab",
+          "typeLabel": "Revisión por parejas del esquema (S4)",
+          "criterionId": "5.1-par",
+          "oaId": "OA3",
+          "saberBasico": "B · Una idea por párrafo con el «bisturí de párrafos» (A4 · Ficha 4)",
+          "prompt": "En la revisión por parejas detectas este párrafo: «Tiene el pelo blanco como la espuma. Es muy paciente y nunca se enfada. Lo admiro porque me enseñó a leer.» Según la rúbrica, ¿qué le pasa y cómo se arregla?",
+          "contextCard": {
+            "badge": "Rúbrica · Estructura en párrafos",
+            "title": "Nivel 2: separa en párrafos, pero mezcla ideas",
+            "body": "El «bisturí de párrafos» corta el texto en una idea por párrafo."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Mezcla físico, carácter y cierre: hay que separarlo en tres párrafos, uno por idea, unidos con conectores.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Está perfecto porque es corto.",
+              "isCorrect": false,
+              "wrongHintBrief": "Ser corto no lo arregla: mezcla tres ideas distintas."
+            },
+            {
+              "id": "c",
+              "text": "Hay que añadir más adjetivos.",
+              "isCorrect": false,
+              "wrongHintBrief": "El problema es de estructura, no de cantidad de adjetivos."
+            }
+          ],
+          "positiveFeedback": "¡Bisturí preciso! Cada idea en su párrafo y conectores entre ellos: estructura de nivel 3–4.",
+          "missionConnection": "Así tu Ficha 4 quedará lista como requisito para el borrador.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-4-3-1",
+              "stepTitle": "Paso 1 · Contar ideas",
+              "question": "¿Cuántas ideas distintas hay en el párrafo?",
+              "clue": "Pelo, paciencia, admiración.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Tres: físico, carácter y cierre.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien visto!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Una sola.",
+                  "isRightDirection": false,
+                  "feedback": "Fíjate: pelo (físico), paciencia (carácter) y admiración (cierre)."
+                }
+              ]
+            },
+            {
+              "id": "s51-4-3-2",
+              "stepTitle": "Paso 2 · Aplicar el bisturí",
+              "question": "¿Qué hacemos con tres ideas en un párrafo?",
+              "clue": "Una idea por párrafo.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Separarlas en tres párrafos con conectores.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Marca esa opción."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Dejarlas juntas.",
+                  "isRightDirection": false,
+                  "feedback": "Eso es nivel 2 en la rúbrica."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-4-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · ¿Dónde cortar?",
+            "prompt": "«Sus ojos brillan como faros. Además, escucha a todo el mundo.» ¿Dónde empieza un párrafo nuevo?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "En «Además, escucha…», porque pasa del físico al carácter.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "En «brillan».",
+                "isCorrect": false,
+                "wrongHintBrief": "Esa palabra está en mitad de la idea física."
+              },
+              {
+                "id": "rc",
+                "text": "No hay que cortar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Hay dos ideas distintas: físico y carácter."
+              }
+            ],
+            "positiveFeedback": "¡Corte exacto!",
+            "socraticMiniHint": "Corta donde cambia la idea."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 4 · El plano antes de construir",
+        "prompt": "¿Cómo te ha ayudado el esquema de la Ficha 4 a saber qué escribir en cada párrafo?"
+      }
+    },
+    {
+      "id": "e5-trazado-edicion",
+      "order": 5,
+      "title": "El primer trazado y Mesa de edición",
+      "subtitle": "Escribe el borrador sin miedo a la página en blanco y mejóralo con dos mejoras concretas en la mesa de edición",
+      "phase": "Producción y revisión (5E: Elaborar)",
+      "sessionsRef": "Sesiones 6 y 7 · Actividades A6 y A7 (Fichas 2 y 4, Lista de cotejo del editor)",
+      "icon": "ClipboardCheck",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "5.1-par",
+        "9.2-rev"
+      ],
+      "oaIds": [
+        "OA3",
+        "OA5"
+      ],
+      "saberBasicoSummary": "Escritura del primer borrador integrando figuras, párrafos y ortografía, y revisión en trío con la lista de cotejo del editor (dos mejoras concretas por autor).",
+      "introStory": "En la Sesión 6 recordamos los tres andamiajes —figuras (S2), párrafos (S4) y ortografía (S3/S5)— y escribimos el primer borrador. En la Sesión 7 nos sentamos en la Mesa de edición: en trío, con la lista de cotejo del editor y el «bisturí ortográfico», cada autor recibe dos mejoras concretas y las anota en su borrador. La crítica es ayuda, no juicio.",
+      "helperPoster": {
+        "title": "Cartel · Lista de cotejo del editor (S7)",
+        "subtitle": "Corregir es señalar dónde y proponer el cambio exacto",
+        "items": [
+          {
+            "label": "¿FIGURAS?",
+            "detail": "¿Hay al menos una personificación y una hipérbole que se entiendan? ¿Queda alguna lista de adjetivos?"
+          },
+          {
+            "label": "¿PÁRRAFOS?",
+            "detail": "¿Físico, carácter y cierre separados y unidos con conectores?"
+          },
+          {
+            "label": "¿ORTOGRAFÍA?",
+            "detail": "¿Tildes y letras dudosas revisadas? Devuelve DOS mejoras concretas: dónde + cambio exacto."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c51-5-1",
+          "conceptTag": "pagina-en-blanco",
+          "conceptLabel": "Superar el bloqueo ante la página en blanco partiendo del esquema",
+          "type": "decision",
+          "typeLabel": "El primer trazado (S6)",
+          "criterionId": "5.1-par",
+          "oaId": "OA3",
+          "saberBasico": "B · Escritura como proceso: del esquema al borrador (A6 · Fichas 2 y 4)",
+          "prompt": "En la Sesión 6, Aitor lleva diez minutos mirando la hoja sin escribir. Según la nota docente de S6, ¿qué es lo mejor que puede hacer?",
+          "contextCard": {
+            "badge": "Sesión 6 · Nota docente",
+            "title": "Riesgo: bloqueo ante la página en blanco",
+            "body": "Quien se atasque parte del esquema de la Ficha 4 frase a frase.",
+            "highlight": "Andamiajes: figuras (S2), párrafos (S4), ortografía (S3/S5)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Abrir su Ficha 4 y convertir la primera línea del esquema (rasgo físico) en una frase con una figura del banco de la Ficha 2.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Esperar a que le llegue la inspiración sin escribir nada.",
+              "isCorrect": false,
+              "wrongHintBrief": "La inspiración llega escribiendo: el esquema existe para eso."
+            },
+            {
+              "id": "c",
+              "text": "Copiar un retrato de internet y cambiar el nombre.",
+              "isCorrect": false,
+              "wrongHintBrief": "El retrato tiene que ser tuyo y de alguien a quien admiras."
+            }
+          ],
+          "positiveFeedback": "¡Desbloqueo inteligente! El esquema y el banco de figuras convierten la página en blanco en una primera frase.",
+          "missionConnection": "Con el borrador terminado ya tienes el hito mínimo del producto final.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-5-1-1",
+              "stepTitle": "Paso 1 · Buscar el andamio",
+              "question": "¿Qué ficha contiene el plan de cada párrafo del retrato?",
+              "clue": "Bisturí de párrafos.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "La Ficha 4.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Úsala como guía."
+                },
+                {
+                  "id": "s1b",
+                  "text": "La Ficha 1.",
+                  "isRightDirection": false,
+                  "feedback": "La Ficha 1 era para analizar el retrato modelo."
+                }
+              ]
+            },
+            {
+              "id": "s51-5-1-2",
+              "stepTitle": "Paso 2 · Empezar por una frase",
+              "question": "¿Por dónde empezar a escribir?",
+              "clue": "Primera línea del esquema.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Por el rasgo físico, con una figura del banco.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Marca esa opción."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Por el final, sin plan.",
+                  "isRightDirection": false,
+                  "feedback": "El esquema empieza por el físico."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-5-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Primera frase",
+            "prompt": "Tu esquema dice: «Físico: manos de pianista». ¿Qué primera frase lo convierte en retrato?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«Sus dedos bailan sobre la mesa como si siempre estuvieran tocando una canción.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Tiene manos.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No desarrolla el rasgo ni usa figura."
+              },
+              {
+                "id": "rc",
+                "text": "«Manos de pianista.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Has copiado el esquema: ahora conviértelo en frase con figura."
+              }
+            ],
+            "positiveFeedback": "¡Del esquema a la frase!",
+            "socraticMiniHint": "Convierte la nota del esquema en una frase con figura."
+          }
+        },
+        {
+          "id": "c51-5-2",
+          "conceptTag": "mejora-concreta",
+          "conceptLabel": "Dar una mejora concreta (dónde + cambio exacto) en la coevaluación",
+          "type": "case-analysis",
+          "typeLabel": "Mesa de edición (S7)",
+          "criterionId": "9.2-rev",
+          "oaId": "OA5",
+          "saberBasico": "D · Revisión de textos ajenos mediante coevaluación estructurada (A7 · Lista de cotejo del editor)",
+          "prompt": "En la Mesa de edición, tres editores devuelven comentarios a Sara. Según el riesgo de S7 («correcciones vagas: queda mejor»), ¿qué comentario cumple la lista de cotejo del editor?",
+          "contextCard": {
+            "badge": "Sesión 7 · Mesa de edición",
+            "title": "Riesgo: correcciones vagas",
+            "body": "El cotejo obliga a señalar dónde y proponer el cambio exacto.",
+            "highlight": "Cada autor recibe DOS mejoras concretas."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«En el párrafo 2, línea 3, cambia “es simpática, alegre y buena” por un solo rasgo con una figura, por ejemplo: “su risa abre las ventanas del aula”.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Queda mejor si lo cambias un poco.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No dice dónde ni qué cambio exacto: es una corrección vaga."
+            },
+            {
+              "id": "c",
+              "text": "«Está fatal, hazlo otra vez.»",
+              "isCorrect": false,
+              "wrongHintBrief": "Es un juicio que hiere y no ayuda: la mesa de edición es ayuda, no juicio."
+            }
+          ],
+          "positiveFeedback": "¡Editor profesional! Señalas dónde, explicas el problema y propones el cambio exacto con respeto.",
+          "missionConnection": "Dos mejoras así harán que el retrato de tu compañero suba de nivel.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-5-2-1",
+              "stepTitle": "Paso 1 · Buscar el dónde",
+              "question": "¿Qué comentario indica el lugar exacto del texto?",
+              "clue": "Párrafo y línea.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "El que dice «párrafo 2, línea 3».",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Ahora comprueba si propone un cambio."
+                },
+                {
+                  "id": "s1b",
+                  "text": "El de «queda mejor».",
+                  "isRightDirection": false,
+                  "feedback": "No indica ningún lugar."
+                }
+              ]
+            },
+            {
+              "id": "s51-5-2-2",
+              "stepTitle": "Paso 2 · Buscar el cambio exacto",
+              "question": "¿Ese comentario propone una alternativa concreta?",
+              "clue": "«Su risa abre las ventanas del aula».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Sí, propone una figura concreta.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Márcalo."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No, solo critica.",
+                  "isRightDirection": false,
+                  "feedback": "Vuelve a leerlo: ofrece una alternativa."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-5-2",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Mejora concreta",
+            "prompt": "¿Qué comentario es una mejora concreta?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«En la última línea falta la tilde de “él” (es la persona). Escribe: “él me enseñó”.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Revisa la ortografía.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No indica dónde ni qué cambiar."
+              },
+              {
+                "id": "rc",
+                "text": "«No me gusta.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es una opinión sin propuesta."
+              }
+            ],
+            "positiveFeedback": "¡Así se edita!",
+            "socraticMiniHint": "Dónde + qué cambiar exactamente."
+          }
+        },
+        {
+          "id": "c51-5-3",
+          "conceptTag": "aplicar-mejoras",
+          "conceptLabel": "Incorporar las mejoras acordadas y añadir otras propias por autorrevisión",
+          "type": "editing-lab",
+          "typeLabel": "Anotación de mejoras (S7)",
+          "criterionId": "9.2-rev",
+          "oaId": "OA5",
+          "saberBasico": "D · Revisión y mejora del texto propio (A7 · borrador anotado)",
+          "prompt": "Sara recibió dos mejoras: (1) cambiar la lista de adjetivos por una figura y (2) poner la tilde en «él». ¿Qué actuación corresponde al NIVEL 4 de la rúbrica de revisión?",
+          "contextCard": {
+            "badge": "Rúbrica · Proceso de revisión",
+            "title": "Nivel 4",
+            "body": "Aplica las mejoras y añade otras propias fruto de su autorrevisión."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Aplica las dos mejoras y, al releer, añade por su cuenta un conector de cierre que faltaba.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Aplica solo la tilde porque la otra mejora le da pereza.",
+              "isCorrect": false,
+              "wrongHintBrief": "Incorporar una mejora parcial es nivel 2."
+            },
+            {
+              "id": "c",
+              "text": "No cambia nada porque su texto ya le gusta.",
+              "isCorrect": false,
+              "wrongHintBrief": "No incorporar las mejoras es nivel 1."
+            }
+          ],
+          "positiveFeedback": "¡Revisión de nivel 4! Aplicas las mejoras acordadas y además te autorrevisas.",
+          "missionConnection": "Con el texto cerrado en S7, en S8 solo tendrás que darle forma multimodal.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-5-3-1",
+              "stepTitle": "Paso 1 · Nivel 3",
+              "question": "¿Qué hace un autor de nivel 3 con las dos mejoras?",
+              "clue": "Rúbrica.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Las aplica las dos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! ¿Y el nivel 4?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Aplica una.",
+                  "isRightDirection": false,
+                  "feedback": "Eso es nivel 2."
+                }
+              ]
+            },
+            {
+              "id": "s51-5-3-2",
+              "stepTitle": "Paso 2 · Nivel 4",
+              "question": "¿Qué añade el nivel 4?",
+              "clue": "Autorrevisión.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Otras mejoras propias tras releer.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Marca esa opción."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Nada más.",
+                  "isRightDirection": false,
+                  "feedback": "El nivel 4 va más allá de lo acordado."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-5-3",
+            "type": "editing-lab",
+            "typeLabel": "Refuerzo · Aceptar la crítica",
+            "prompt": "Te sugieren cambiar una frase que te encantaba. ¿Qué actitud es la de la mesa de edición?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Escuchar, valorar si mejora la obra y probar el cambio: la crítica es parte de mejorar.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Enfadarse y no volver a hablar al editor.",
+                "isCorrect": false,
+                "wrongHintBrief": "La mesa de edición es ayuda, no juicio."
+              },
+              {
+                "id": "rc",
+                "text": "Borrar todo el texto.",
+                "isCorrect": false,
+                "wrongHintBrief": "Basta con aplicar la mejora concreta."
+              }
+            ],
+            "positiveFeedback": "¡Actitud de escritor!",
+            "socraticMiniHint": "Recuerda: la crítica ayuda a mejorar la obra."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 5 · Aceptar la crítica",
+        "prompt": "¿Qué mejora de tus editores te costó aceptar y cómo cambió tu retrato al aplicarla?"
+      }
+    },
+    {
+      "id": "e6-galeria-literaria",
+      "order": 6,
+      "title": "Retrato multimodal, Galería literaria y Círculo de metacognición",
+      "subtitle": "Da forma multimodal a tu retrato, léelo de forma dramatizada en la galería y reflexiona sobre la palabra como arte",
+      "phase": "Producción multimodal, socialización y cierre metacognitivo (5E: Elaborar / Evaluar)",
+      "sessionsRef": "Sesiones 8–10 · Actividades A8–A10 (Retrato multimodal, Galería literaria y Diana del artista)",
+      "icon": "Theater",
+      "accentColor": "sky",
+      "criterionIds": [
+        "5.1-par",
+        "8.3-gal"
+      ],
+      "oaIds": [
+        "OA3",
+        "OA6"
+      ],
+      "saberBasicoSummary": "Producción multimodal (ilustración técnica, collage o blog), lectura dramatizada con oralidad expresiva y reflexión metacognitiva con la Diana del artista textual.",
+      "introStory": "En la Sesión 8 elegimos formato —ilustración técnica, collage o blog digital— y damos forma final al retrato. En la Sesión 9 inauguramos la Galería literaria: leemos de forma dramatizada, el resto adivina al personaje y exponemos las obras. En la Sesión 10, en el Círculo de metacognición, completamos la Diana del artista y conectamos con la SA2 (divulgar con palabras).",
+      "helperPoster": {
+        "title": "Cartel · Galería literaria (S8–S10)",
+        "subtitle": "La palabra tiene público: se ve, se oye y se siente",
+        "items": [
+          {
+            "label": "S8 · PUESTA EN FORMA",
+            "detail": "El texto ya está cerrado en S7: elige formato y dedica la sesión a integrar texto e imagen."
+          },
+          {
+            "label": "S9 · LECTURA DRAMATIZADA",
+            "detail": "Entonación, pausas y ritmo que transmitan la sensación. Puedes leer sentado o en pareja: se evalúa la expresividad."
+          },
+          {
+            "label": "S10 · DIANA DEL ARTISTA",
+            "detail": "Cada casilla marcada necesita una evidencia concreta de tu retrato."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c51-6-1",
+          "conceptTag": "multimodal-texto",
+          "conceptLabel": "Integrar texto e imagen sin que lo digital robe tiempo al texto",
+          "type": "decision",
+          "typeLabel": "Retrato multimodal (S8)",
+          "criterionId": "5.1-par",
+          "oaId": "OA3",
+          "saberBasico": "B · Producción multimodal del retrato (A8 · Chromebooks / materiales plásticos)",
+          "prompt": "En la Sesión 8, Nerea elige el blog digital y quiere cambiar los tres párrafos de su retrato mientras busca fuentes de letra. Según la nota de S8, ¿qué debería hacer?",
+          "contextCard": {
+            "badge": "Sesión 8 · Nota docente",
+            "title": "Riesgo: que lo digital robe tiempo al texto",
+            "body": "El texto ya está cerrado en S7; esta sesión es solo la puesta en forma."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Mantener el texto revisado en S7 y dedicar la sesión a integrarlo con imágenes, respetando los párrafos físico-carácter-cierre.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Reescribir el retrato entero desde cero en el blog.",
+              "isCorrect": false,
+              "wrongHintBrief": "El texto se cerró en la Mesa de edición: ahora toca la puesta en forma."
+            },
+            {
+              "id": "c",
+              "text": "Pasar los 40 minutos probando tipos de letra y efectos.",
+              "isCorrect": false,
+              "wrongHintBrief": "Lo digital entra cuando aporta, no para robar tiempo al retrato."
+            }
+          ],
+          "positiveFeedback": "¡Decisión de autora! Lo multimodal potencia el texto, no lo sustituye.",
+          "missionConnection": "Tu retrato quedará listo para colgarlo en la Galería literaria.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-6-1-1",
+              "stepTitle": "Paso 1 · Recordar el plan",
+              "question": "¿En qué sesión quedó cerrado el texto?",
+              "clue": "Mesa de edición.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "En la Sesión 7.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Entonces S8 es solo para darle forma."
+                },
+                {
+                  "id": "s1b",
+                  "text": "En la Sesión 10.",
+                  "isRightDirection": false,
+                  "feedback": "La S10 es el cierre metacognitivo."
+                }
+              ]
+            },
+            {
+              "id": "s51-6-1-2",
+              "stepTitle": "Paso 2 · Elegir el foco",
+              "question": "¿Qué hacemos en S8?",
+              "clue": "Puesta en forma.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Integrar texto e imagen respetando los párrafos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Márcalo."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Reescribirlo todo.",
+                  "isRightDirection": false,
+                  "feedback": "Eso pondría en riesgo el producto."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-6-1",
+            "type": "decision",
+            "typeLabel": "Refuerzo · ¿Qué formato?",
+            "prompt": "Una alumna dibuja muy bien y no quiere usar el Chromebook. ¿Puede hacer su retrato multimodal?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Sí: puede elegir ilustración técnica o collage; el digital es solo una de las tres opciones.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No: el blog digital es obligatorio.",
+                "isCorrect": false,
+                "wrongHintBrief": "Hay triple opción de formato (DUA)."
+              },
+              {
+                "id": "rc",
+                "text": "Solo si no escribe texto.",
+                "isCorrect": false,
+                "wrongHintBrief": "El producto es siempre texto + imagen."
+              }
+            ],
+            "positiveFeedback": "¡Formato elegido con criterio!",
+            "socraticMiniHint": "Recuerda la triple opción: ilustración, collage o blog."
+          }
+        },
+        {
+          "id": "c51-6-2",
+          "conceptTag": "lectura-dramatizada",
+          "conceptLabel": "Leer el retrato con expresividad que transmita la sensación buscada",
+          "type": "case-analysis",
+          "typeLabel": "Galería literaria (S9)",
+          "criterionId": "8.3-gal",
+          "oaId": "OA6",
+          "saberBasico": "C · Oralidad expresiva y literatura como expresión de sentimientos (A9 · Registro anecdótico de oralidad)",
+          "prompt": "En la Galería literaria, tres alumnos leen sus retratos. ¿Qué lectura corresponde al NIVEL 4 de «Oralidad y presentación»?",
+          "contextCard": {
+            "badge": "Sesión 9 · Nota docente",
+            "title": "Riesgo: nervios en la lectura",
+            "body": "Ofrece leer sentado o en pareja; se evalúa la expresividad, no la valentía."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Leo, sentado y en pareja, con pausas antes de la hipérbole y un tono tierno en el cierre: la clase adivina enseguida al personaje y sonríe.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leo de pie, muy rápido y sin pausas para terminar cuanto antes.",
+              "isCorrect": false,
+              "wrongHintBrief": "Leer de corrido sin expresividad es nivel 1."
+            },
+            {
+              "id": "c",
+              "text": "Leo en voz muy baja mirando la hoja todo el rato.",
+              "isCorrect": false,
+              "wrongHintBrief": "Poca expresividad y volumen bajo es nivel 2."
+            }
+          ],
+          "positiveFeedback": "¡Lectura de nivel 4! La expresividad transmite la sensación y capta a la audiencia, sin importar si lees sentado o de pie.",
+          "missionConnection": "Así tu retrato llegará al corazón de quien lo escucha.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-6-2-1",
+              "stepTitle": "Paso 1 · ¿Qué se evalúa?",
+              "question": "¿Se evalúa la valentía de leer de pie o la expresividad?",
+              "clue": "Nota de S9.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "La expresividad.",
+                  "isRightDirection": true,
+                  "feedback": "¡Exacto! Leer sentado o en pareja vale."
+                },
+                {
+                  "id": "s1b",
+                  "text": "La valentía de estar de pie.",
+                  "isRightDirection": false,
+                  "feedback": "La nota dice lo contrario."
+                }
+              ]
+            },
+            {
+              "id": "s51-6-2-2",
+              "stepTitle": "Paso 2 · Buscar el efecto",
+              "question": "¿Qué lectura consigue que la audiencia sienta al personaje?",
+              "clue": "Pausas, tono y reacción del público.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "La que usa pausas y tono tierno y hace sonreír.",
+                  "isRightDirection": true,
+                  "feedback": "¡Bien! Márcala."
+                },
+                {
+                  "id": "s2b",
+                  "text": "La más rápida.",
+                  "isRightDirection": false,
+                  "feedback": "La velocidad impide transmitir la sensación."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-6-2",
+            "type": "case-analysis",
+            "typeLabel": "Refuerzo · Preparar la voz",
+            "prompt": "Antes de leer, ¿qué marca te ayuda más en tu retrato?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Señalar con «/» una pausa antes de la figura más potente y subrayar la palabra que quiero enfatizar.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No mirar el texto hasta el momento de leer.",
+                "isCorrect": false,
+                "wrongHintBrief": "Preparar la lectura (15') es parte de la sesión."
+              },
+              {
+                "id": "rc",
+                "text": "Leerlo lo más deprisa posible.",
+                "isCorrect": false,
+                "wrongHintBrief": "El ritmo debe dejar sentir la imagen."
+              }
+            ],
+            "positiveFeedback": "¡Voz preparada!",
+            "socraticMiniHint": "Marca pausas y énfasis antes de leer."
+          }
+        },
+        {
+          "id": "c51-6-3",
+          "conceptTag": "diana-evidencia",
+          "conceptLabel": "Autoevaluarse en la Diana del artista justificando con evidencias concretas",
+          "type": "decision",
+          "typeLabel": "Círculo de metacognición (S10)",
+          "criterionId": "8.3-gal",
+          "oaId": "OA6",
+          "saberBasico": "C · Reflexión sobre la palabra como arte y autoevaluación (A10 · Diana del artista)",
+          "prompt": "En la Diana del artista textual, Hugo se marca el máximo en «figuras retóricas». Según la nota de S10 («diana rellenada a la ligera»), ¿qué justificación es válida?",
+          "contextCard": {
+            "badge": "Sesión 10 · Nota docente",
+            "title": "Riesgo: diana a la ligera",
+            "body": "Pide una evidencia concreta que justifique cada casilla marcada.",
+            "highlight": "Conexión con la SA2: divulgar con palabras."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "«En mi segundo párrafo escribí “su paciencia es tan grande que los semáforos se ponen en verde para esperarla”: es una hipérbole original que se entiende.»",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "«Porque sí, creo que lo hice bien.»",
+              "isCorrect": false,
+              "wrongHintBrief": "No aporta ninguna evidencia del retrato."
+            },
+            {
+              "id": "c",
+              "text": "«Porque mi amigo también se puso el máximo.»",
+              "isCorrect": false,
+              "wrongHintBrief": "La diana es personal y se justifica con tu propio texto."
+            }
+          ],
+          "positiveFeedback": "¡Autoevaluación honesta! Cada casilla respaldada por una frase real de tu retrato.",
+          "missionConnection": "Esta reflexión sobre la palabra como arte te acompañará en la SA2, donde la palabra servirá para divulgar.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s51-6-3-1",
+              "stepTitle": "Paso 1 · Buscar la evidencia",
+              "question": "¿Qué justificación cita una frase concreta del retrato?",
+              "clue": "Busca comillas y un párrafo concreto.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "La que cita la hipérbole de los semáforos.",
+                  "isRightDirection": true,
+                  "feedback": "¡Eso es una evidencia!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "La de «porque sí».",
+                  "isRightDirection": false,
+                  "feedback": "No cita nada del texto."
+                }
+              ]
+            },
+            {
+              "id": "s51-6-3-2",
+              "stepTitle": "Paso 2 · Comprobar la figura",
+              "question": "¿La frase citada contiene de verdad una figura retórica?",
+              "clue": "«Tan grande que los semáforos…».",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Sí, una hipérbole que se entiende.",
+                  "isRightDirection": true,
+                  "feedback": "¡Perfecto! Marca esa opción."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No, es una lista de adjetivos.",
+                  "isRightDirection": false,
+                  "feedback": "Es una exageración con sentido: hipérbole."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r51-6-3",
+            "type": "decision",
+            "typeLabel": "Refuerzo · Reflexión final",
+            "prompt": "¿Qué reflexión sobre «la palabra como arte» es más profunda?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "«He aprendido que elegir una palabra precisa puede hacer que alguien vea y sienta a una persona que no conoce.»",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "«Ha estado bien.»",
+                "isCorrect": false,
+                "wrongHintBrief": "Es demasiado general: ¿qué has aprendido de la palabra?"
+              },
+              {
+                "id": "rc",
+                "text": "«Ya he terminado.»",
+                "isCorrect": false,
+                "wrongHintBrief": "No reflexiona sobre lo aprendido."
+              }
+            ],
+            "positiveFeedback": "¡Reflexión de artista!",
+            "socraticMiniHint": "Conecta lo que hiciste con lo que aprendiste sobre la palabra."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Estrella de Estación 6 · La palabra como arte",
+        "prompt": "¿Qué retrato de la galería te llegó más y por qué? ¿Qué sentiste al ver que los demás reconocían a tu personaje?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Estudio del Retrato Multimodal · Galería literaria",
+    "subtitle": "Elige formato y personaje, y toma 5 decisiones de figuras, párrafos, ortografía, revisión y oralidad para colgar tu retrato en la Galería.",
+    "intro": "Bienvenido al taller de escritores de 5.º. Escoge el formato multimodal en el que te sientes más fuerte (ilustración técnica, collage o blog digital) y a la persona que admiras, y toma las 5 decisiones clave alineadas con la rúbrica antes de cerrar con tu Diana del artista textual.",
+    "formats": [
+      {
+        "id": "ilustracion-tecnica",
+        "title": "Retrato + Ilustración técnica",
+        "subtitle": "Texto manuscrito o impreso acompañado de un dibujo del personaje",
+        "icon": "Image",
+        "strengths": "Permite que el rasgo elegido en el texto se vea también en el dibujo, reforzando la imagen literaria."
+      },
+      {
+        "id": "collage",
+        "title": "Retrato + Collage",
+        "subtitle": "Texto integrado con recortes, texturas y objetos que evocan al personaje",
+        "icon": "Sparkles",
+        "strengths": "Opción plástica y accesible que traduce las figuras retóricas en materiales y colores."
+      },
+      {
+        "id": "blog-digital",
+        "title": "Retrato en Blog digital",
+        "subtitle": "Entrada de blog con Chromebook: texto, imagen y diseño cuidado",
+        "icon": "Globe",
+        "strengths": "Uso significativo de lo digital cuando aporta valor comunicativo y amplía el público de la galería."
+      }
+    ],
+    "topics": [
+      {
+        "id": "retrato-familia",
+        "title": "Alguien de mi familia",
+        "globalHook": "En todas las culturas, los retratos de abuelas, madres o hermanos son de los textos más queridos de la literatura.",
+        "personalHook": "Esa persona de casa cuyos gestos reconocerías con los ojos cerrados.",
+        "badge": "Retrato familiar",
+        "emoji": "👵"
+      },
+      {
+        "id": "retrato-referente",
+        "title": "Un referente que admiro",
+        "globalHook": "Deportistas, artistas o científicas inspiran a millones de personas por cómo son, no solo por lo que hacen.",
+        "personalHook": "Alguien cuya forma de ser te gustaría tener y que te ha enseñado algo importante.",
+        "badge": "Retrato de referente",
+        "emoji": "🌟"
+      },
+      {
+        "id": "retrato-barrio",
+        "title": "Alguien de mi barrio o mi cole",
+        "globalHook": "Los grandes autores descubren personajes extraordinarios en la gente corriente de su calle.",
+        "personalHook": "La conserje, el panadero, una entrenadora o un vecino que hace tu día un poco mejor.",
+        "badge": "Retrato de cercanía",
+        "emoji": "🏘️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim51-1",
+        "order": 1,
+        "title": "Uso de figuras retóricas",
+        "instruction": "Decide cómo vas a pintar el rasgo principal de tu personaje (Ficha 2):",
+        "rubricDimensionId": "rub-fig",
+        "criterionId": "8.2-fig",
+        "tip": "Elige un rasgo y desarróllalo con una figura que lo haga sentir: personificación e hipérbole que se entiendan.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Varias figuras originales que crean una imagen coherente",
+            "previewText": "«Su risa se oye desde el otro lado del pueblo y, cuando llega, hasta las persianas se suben para escucharla.»",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Integras hipérbole y personificación originales en una imagen coherente y personal.",
+            "imageSvgId": "portrait-family",
+            "attribution": "Taller de Escritores 5.º · Ilustración propia (CC BY 4.0)"
+          },
+          {
+            "id": "s1-3",
+            "label": "Personificación e hipérbole con intención expresiva",
+            "previewText": "«Sus ojos sonríen aunque su boca esté seria. Es tan paciente que podría esperar un siglo sin quejarse.»",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Usas las dos figuras con sentido; conectarlas en una sola imagen personal te lleva al nivel 4.",
+            "imageSvgId": "portrait-hero",
+            "attribution": "Taller de Escritores 5.º · Ilustración propia (CC BY 4.0)"
+          },
+          {
+            "id": "s1-2",
+            "label": "Alguna figura poco clara o tópica",
+            "previewText": "«Es tan buena como un ángel y tiene ojos como estrellas.»",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Las figuras son tópicas: busca una imagen propia que solo encaje con tu personaje.",
+            "imageSvgId": "portrait-neighbor",
+            "attribution": "Taller de Escritores 5.º · Ilustración propia (CC BY 4.0)"
+          },
+          {
+            "id": "s1-1",
+            "label": "Lista de adjetivos aislados, sin figuras",
+            "previewText": "«Es alta, morena, simpática, lista, alegre y buena.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). Error frecuente de la unidad: describir con una lista de adjetivos.",
+            "imageSvgId": "portrait-alert",
+            "attribution": "Alerta del taller · Revisión de figuras (S2)"
+          }
+        ]
+      },
+      {
+        "id": "sim51-2",
+        "order": 2,
+        "title": "Estructura en párrafos",
+        "instruction": "Organiza tu retrato con el «bisturí de párrafos» (Ficha 4):",
+        "rubricDimensionId": "rub-par",
+        "criterionId": "5.1-par",
+        "tip": "Una idea por párrafo: físico → carácter → cierre, con conectores variados.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Estructura cohesionada, conectores variados y cierre que redondea",
+            "previewText": "Físico (rizos como muelles) → «Sin embargo, lo que de verdad la define…» (carácter) → «Por eso, cada vez que alguien se queda solo, pienso en ella» (cierre).",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Estructura clara y cohesionada con un cierre que redondea el retrato."
+          },
+          {
+            "id": "s2-3",
+            "label": "Párrafos físico, carácter y cierre con conectores adecuados",
+            "previewText": "Tres párrafos separados, unidos con «además» y «en definitiva».",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Buena organización; variar conectores y redondear el cierre te acerca al nivel 4."
+          },
+          {
+            "id": "s2-2",
+            "label": "Separa párrafos pero mezcla ideas",
+            "previewText": "Dos párrafos: el primero mezcla el pelo, la paciencia y por qué la admiro.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Usa el bisturí: una idea por párrafo."
+          },
+          {
+            "id": "s2-1",
+            "label": "Texto en un solo bloque",
+            "previewText": "Todo el retrato seguido, sin separar ideas ni conectores.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). Vuelve al esquema de la Ficha 4 antes de escribir."
+          }
+        ]
+      },
+      {
+        "id": "sim51-3",
+        "order": 3,
+        "title": "Ortografía (tilde y letras dudosas)",
+        "instruction": "Pasa el «bisturí ortográfico» a tu retrato (Ficha 3 y cartel de acentuación):",
+        "rubricDimensionId": "rub-ort",
+        "criterionId": "9.1-ort",
+        "tip": "Revisa -aba con b, hie-/hue- con h, -ger/-gir con g y la tilde diacrítica (tú/tu, él/el, más/mas).",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Ortografía cuidada y tilde diacrítica segura",
+            "previewText": "«Él siempre cuidaba el huerto y protege a quien lo necesita; tú lo sabes mejor que nadie.» Además anotas una duda y la resuelves con el cartel.",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Ortografía cuidada, tilde diacrítica segura y autorregulación de tus dudas."
+          },
+          {
+            "id": "s3-3",
+            "label": "Tilde y letras dudosas trabajadas con pocos fallos",
+            "previewText": "Aplicas las reglas de la Ficha 3 y solo se te escapa una tilde en todo el retrato.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Muy buen control; revisar la tilde en tres frases al final te lleva al nivel 4."
+          },
+          {
+            "id": "s3-2",
+            "label": "Errores ocasionales en tildes o letras dudosas",
+            "previewText": "«El siempre cuidava el huerto» y algún «tu» sin tilde.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Repasa -aba con b y la tilde de él/tú cuando son personas."
+          },
+          {
+            "id": "s3-1",
+            "label": "Errores frecuentes que dificultan la lectura",
+            "previewText": "«El sienpre cuidava el uerto i proteje a todos.»",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). Los errores dificultan la lectura en voz alta en la galería."
+          }
+        ]
+      },
+      {
+        "id": "sim51-4",
+        "order": 4,
+        "title": "Proceso de revisión en la Mesa de edición",
+        "instruction": "Decide qué haces con las dos mejoras recibidas en la Sesión 7:",
+        "rubricDimensionId": "rub-rev",
+        "criterionId": "9.2-rev",
+        "tip": "Lista de cotejo del editor: aplica las dos mejoras concretas y autorrevisa tu texto.",
+        "options": [
+          {
+            "id": "s4-4",
+            "label": "Aplicar las mejoras y añadir otras propias",
+            "previewText": "Cambias la lista de adjetivos por una figura, pones la tilde en «él» y, al releer, añades tú un conector de cierre.",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Aplicas lo acordado y te autorrevisas como un escritor."
+          },
+          {
+            "id": "s4-3",
+            "label": "Aplicar las dos mejoras acordadas",
+            "previewText": "Incorporas exactamente las dos mejoras de tu mesa de edición.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Revisión completa; una relectura propia final lo eleva al nivel 4."
+          },
+          {
+            "id": "s4-2",
+            "label": "Incorporar alguna mejora parcial",
+            "previewText": "Pones la tilde pero dejas la lista de adjetivos como estaba.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Aplica también la segunda mejora: es la que más hace sentir al personaje."
+          },
+          {
+            "id": "s4-1",
+            "label": "No incorporar las mejoras",
+            "previewText": "Entregas el borrador tal cual porque ya te gustaba.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). La crítica es ayuda, no juicio: úsala para mejorar tu obra."
+          }
+        ]
+      },
+      {
+        "id": "sim51-5",
+        "order": 5,
+        "title": "Oralidad y presentación en la Galería literaria",
+        "instruction": "Prepara tu lectura dramatizada para la Sesión 9:",
+        "rubricDimensionId": "rub-ora",
+        "criterionId": "8.3-gal",
+        "tip": "Marca pausas y énfasis; puedes leer sentado o en pareja: se evalúa la expresividad, no la valentía.",
+        "options": [
+          {
+            "id": "s5-4",
+            "label": "Lectura expresiva que transmite la sensación y capta a la audiencia",
+            "previewText": "Pausa antes de la hipérbole, tono tierno en el cierre y mirada al público: la clase adivina al personaje y aplaude.",
+            "score": 4,
+            "feedback": "¡Nivel 4 (Avanzado)! Tu voz transmite la sensación buscada y capta a la audiencia."
+          },
+          {
+            "id": "s5-3",
+            "label": "Entonación y ritmo adecuados y exposición del retrato",
+            "previewText": "Lees con buen ritmo y entonación y cuelgas tu retrato en el panel.",
+            "score": 3,
+            "feedback": "Nivel 3 (Consolidado). Muy buena lectura; jugar con pausas y énfasis en las figuras lo sube al nivel 4."
+          },
+          {
+            "id": "s5-2",
+            "label": "Poca expresividad o volumen bajo",
+            "previewText": "Lees correctamente pero en voz baja y sin levantar la vista.",
+            "score": 2,
+            "feedback": "Nivel 2 (En desarrollo). Prueba a leer en pareja y marca dónde subir la voz."
+          },
+          {
+            "id": "s5-1",
+            "label": "Lectura de corrido sin expresividad o sin exponer",
+            "previewText": "Lees muy deprisa, sin pausas, y no cuelgas el retrato.",
+            "score": 1,
+            "feedback": "Nivel 1 (En inicio). Prepara la lectura con marcas de pausa y énfasis."
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Sesión 10 · Círculo de metacognición y Diana del artista textual",
+      "dianaPrompt": "Sitúate con honestidad en los 5 ejes de la Diana del artista textual y justifica cada casilla con una evidencia concreta de tu retrato:",
+      "dianaAxes": [
+        {
+          "id": "diana-fig",
+          "label": "Figuras retóricas con intención"
+        },
+        {
+          "id": "diana-par",
+          "label": "Párrafos y conectores"
+        },
+        {
+          "id": "diana-ort",
+          "label": "Tilde y letras dudosas"
+        },
+        {
+          "id": "diana-rev",
+          "label": "Revisión y mejoras aplicadas"
+        },
+        {
+          "id": "diana-ora",
+          "label": "Lectura expresiva en la galería"
+        }
+      ],
+      "exitTicketPrompt": "Reflexión final sobre la palabra como arte: ¿qué te llevas de esta SA1 hacia la SA2 (divulgar con palabras)?",
+      "exitTicketChoices": [
+        "Que el secreto no es decir más, sino elegir mejor: un rasgo bien elegido y una figura que lo haga sentir.",
+        "Que planificar en párrafos antes de escribir vence a la página en blanco.",
+        "Que la ortografía cuidada es respeto por quien lee o escucha mi texto.",
+        "Que la crítica concreta y amable me ayuda a mejorar, y que la palabra puede emocionar a un público real."
+      ]
+    }
+  }
+}

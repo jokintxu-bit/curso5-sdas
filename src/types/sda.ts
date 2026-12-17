@@ -254,7 +254,11 @@ export type IllustrationSvgId =
   | 'podcast-ocean'
   | 'podcast-climate'
   | 'podcast-water'
-  | 'podcast-alert';
+  | 'podcast-alert'
+  | 'portrait-family'
+  | 'portrait-hero'
+  | 'portrait-neighbor'
+  | 'portrait-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

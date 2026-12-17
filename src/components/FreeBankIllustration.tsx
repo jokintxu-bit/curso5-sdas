@@ -40,6 +40,139 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'portrait-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          ALTA · MORENA · SIMPÁTICA · LISTA
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Alerta del Taller de Escritores
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Una lista de adjetivos informa, pero no hace sentir. Elige un rasgo y desarróllalo con una figura que lo haga sentir.
+        </p>
+      </div>
+    );
+  }
+
+  const isPortraitTopic =
+    topicId === 'retrato-familia' ||
+    topicId === 'retrato-referente' ||
+    topicId === 'retrato-barrio' ||
+    imageId === 'portrait-family' ||
+    imageId === 'portrait-hero' ||
+    imageId === 'portrait-neighbor';
+
+  if (isPortraitTopic) {
+    const theme =
+      topicId === 'retrato-referente'
+        ? 'hero'
+        : topicId === 'retrato-barrio'
+        ? 'neighbor'
+        : topicId === 'retrato-familia'
+        ? 'family'
+        : imageId === 'portrait-hero'
+        ? 'hero'
+        : imageId === 'portrait-neighbor'
+        ? 'neighbor'
+        : 'family';
+
+    const cfg =
+      theme === 'hero'
+        ? {
+            border: 'border-indigo-200',
+            bg: 'from-indigo-50 via-parchment-100 to-amber-50',
+            frame: '#4F46E5',
+            mat: '#EEF2FF',
+            skin: '#F5D0A9',
+            hair: '#1E293B',
+            shirt: '#6366F1',
+            title: 'GALERÍA LITERARIA · UN REFERENTE QUE ADMIRO',
+            line1: '«Su esfuerzo es tan grande',
+            line2: 'que las metas se apartan a su paso.»',
+            tag: 'HIPÉRBOLE ✓',
+          }
+        : theme === 'neighbor'
+        ? {
+            border: 'border-emerald-200',
+            bg: 'from-emerald-50 via-parchment-100 to-sky-50',
+            frame: '#059669',
+            mat: '#ECFDF5',
+            skin: '#E8B98A',
+            hair: '#78350F',
+            shirt: '#10B981',
+            title: 'GALERÍA LITERARIA · ALGUIEN DE MI BARRIO',
+            line1: '«Cuando saluda, las persianas',
+            line2: 'se suben solas para verle pasar.»',
+            tag: 'PERSONIFICACIÓN ✓',
+          }
+        : {
+            border: 'border-amber-200',
+            bg: 'from-amber-50 via-parchment-100 to-rose-50',
+            frame: '#B45309',
+            mat: '#FFFBEB',
+            skin: '#F3C9A0',
+            hair: '#CBD5E1',
+            shirt: '#F43F5E',
+            title: 'GALERÍA LITERARIA · ALGUIEN DE MI FAMILIA',
+            line1: '«Sus manos cuentan historias',
+            line2: 'mientras teje el invierno.»',
+            tag: 'PERSONIFICACIÓN ✓',
+          };
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className={`w-full h-36 rounded-xl border ${cfg.border} bg-gradient-to-b ${cfg.bg}`}
+        role="img"
+        aria-label={`Retrato literario multimodal: ${cfg.title}`}
+      >
+        <text x="200" y="20" fontSize="9" fontWeight="800" textAnchor="middle" fill={cfg.frame}>
+          {cfg.title}
+        </text>
+        {/* Cordel de la galería */}
+        <line x1="20" y1="30" x2="380" y2="30" stroke="#94A3B8" strokeWidth="1" />
+        <line x1="95" y1="30" x2="95" y2="40" stroke="#94A3B8" strokeWidth="1" />
+        {/* Marco del retrato */}
+        <rect x="40" y="40" width="110" height="128" rx="4" fill={cfg.frame} />
+        <rect x="48" y="48" width="94" height="112" rx="2" fill={cfg.mat} />
+        {/* Personaje */}
+        <path d="M60 160 Q95 112 130 160 Z" fill={cfg.shirt} />
+        <circle cx="95" cy="98" r="24" fill={cfg.skin} />
+        <path d="M71 94 Q72 70 95 70 Q118 70 119 94 Q110 80 95 82 Q80 80 71 94 Z" fill={cfg.hair} />
+        <circle cx="86" cy="98" r="2.4" fill="#1E293B" />
+        <circle cx="104" cy="98" r="2.4" fill="#1E293B" />
+        <path d="M86 109 Q95 116 104 109" fill="none" stroke="#9F1239" strokeWidth="2" strokeLinecap="round" />
+        {/* Destellos de figura retórica */}
+        <path d="M126 70 l4 -8 l4 8 l-8 0 Z" fill="#FBBF24" />
+        <circle cx="62" cy="66" r="3" fill="#FBBF24" />
+        {/* Hoja del texto */}
+        <line x1="235" y1="30" x2="235" y2="44" stroke="#94A3B8" strokeWidth="1" />
+        <rect x="170" y="44" width="200" height="120" rx="6" fill="#FFFFFF" stroke={cfg.frame} strokeWidth="1.5" />
+        <text x="182" y="62" fontSize="7" fontWeight="800" fill={cfg.frame}>
+          FÍSICO → CARÁCTER → CIERRE
+        </text>
+        <text x="182" y="82" fontSize="8.5" fontStyle="italic" fill="#334155">
+          {cfg.line1}
+        </text>
+        <text x="182" y="96" fontSize="8.5" fontStyle="italic" fill="#334155">
+          {cfg.line2}
+        </text>
+        <line x1="182" y1="110" x2="356" y2="110" stroke="#E2E8F0" strokeWidth="3" strokeLinecap="round" />
+        <line x1="182" y1="120" x2="340" y2="120" stroke="#E2E8F0" strokeWidth="3" strokeLinecap="round" />
+        <line x1="182" y1="130" x2="300" y2="130" stroke="#E2E8F0" strokeWidth="3" strokeLinecap="round" />
+        <rect x="182" y="140" width="90" height="16" rx="8" fill={cfg.mat} stroke={cfg.frame} strokeWidth="1" />
+        <text x="227" y="151" fontSize="7" fontWeight="800" textAnchor="middle" fill={cfg.frame}>
+          {cfg.tag}
+        </text>
+        <text x="320" y="151" fontSize="7" fontWeight="700" textAnchor="middle" fill="#64748B">
+          tú · él · más ✓
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'podcast-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

@@ -1,3 +1,4 @@
+import sa1Data from '@data/sa1.json';
 import sa2Data from '@data/sa2.json';
 import sa3Data from '@data/sa3.json';
 import sa4Data from '@data/sa4.json';
@@ -53,6 +54,7 @@ export const SDA_REGISTRY: Record<string, SdaDefinition> = {
   '4-sa7': sa7CuartoData as SdaDefinition,
   '4-sa8': sa8CuartoData as SdaDefinition,
   '4-sa9': sa9CuartoData as SdaDefinition,
+  sa1: sa1Data as SdaDefinition,
   sa2: sa2Data as SdaDefinition,
   sa3: sa3Data as SdaDefinition,
   sa4: sa4Data as SdaDefinition,
