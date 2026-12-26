@@ -286,7 +286,15 @@ export type IllustrationSvgId =
   | 'tour-facts'
   | 'tour-blocks'
   | 'tour-3d'
-  | 'tour-alert';
+  | 'tour-alert'
+  | 'mystery-map'
+  | 'mystery-broadcast'
+  | 'mystery-3d'
+  | 'mystery-alert'
+  | 'odds-scale'
+  | 'odds-list'
+  | 'odds-spinner'
+  | 'odds-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

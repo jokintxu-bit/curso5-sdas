@@ -1,6 +1,8 @@
 import ict4Data from '@data/ict-4.json';
 import ict6Data from '@data/ict-6.json';
 import ict7Data from '@data/ict-7.json';
+import ict8Data from '@data/ict-8.json';
+import ict9Data from '@data/ict-9.json';
 import ict5Data from '@data/ict-5.json';
 import ict2Data from '@data/ict-2.json';
 import ict3Data from '@data/ict-3.json';
@@ -77,6 +79,8 @@ export const SDA_REGISTRY: Record<string, SdaDefinition> = {
   'ict-5': ict5Data as SdaDefinition,
   'ict-6': ict6Data as SdaDefinition,
   'ict-7': ict7Data as SdaDefinition,
+  'ict-8': ict8Data as SdaDefinition,
+  'ict-9': ict9Data as SdaDefinition,
 };
 
 export const DEFAULT_SDA_ID = 'sa4';

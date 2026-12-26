@@ -1,0 +1,2664 @@
+{
+  "id": "ict-9",
+  "code": "ICT-9",
+  "title": "What Are the Odds? (Experience CS 5.3)",
+  "subtitle": "Build a yes/no prediction generator in Scratch using lists & randomness, test 20 trials, and try a LEGO spinner!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "5.º de Primaria · Year 5",
+  "trimester": "Term 3 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Experience CS (Raspberry Pi Foundation) · Data & Probability",
+  "mission": {
+    "badge": "Mission ICT-9 · Experience CS 5.3 Lab",
+    "headline": "Code a Scratch Prediction Generator—and test how fair or biased its odds really are!",
+    "contextStory": "Welcome to Experience CS 5.3 (Raspberry Pi Foundation)! Here ICT teams up with Maths & Science: you will explore probability (impossible, unlikely, even chance, likely, certain), build a Scratch yes/no Prediction Oracle using Lists (`answers`) and Randomness (`pick random`), run 20-trial experiments to compare theoretical vs. experimental data, and optionally build a physical probability spinner with our LEGO Education WeDo 2.0 sets!",
+    "challengeQuestion": "How do Scratch Lists and `pick random` model probability—and how can we test whether a prediction machine is fair or biased?",
+    "finalProductTitle": "Scratch Yes/No Prediction Generator (+ Optional LEGO Spinner)",
+    "finalProductDescription": "A working Scratch prediction oracle powered by a List + `pick random (1) to (length of [answers v])`, automatic trial counters (`yesCount` / `noCount`), a 20-trial data comparison, and an optional LEGO WeDo 2.0 physical spinner.",
+    "emotionalPause": "Randomness surprises us! Even with a 50/50 fair coin or Scratch list, getting 3 'No's in a row is normal—don't think your code is broken until you test 20+ trials!",
+    "campBaseNote": "Complete all 6 stations (Sessions 49–54) to unlock the Scratch Odds & Prediction Studio."
+  },
+  "glossary": [
+    {
+      "term": "Probability",
+      "definition": "How likely an event is to happen, from 0 (impossible) to 1 / 100% (certain).",
+      "example": "Flipping Heads on a fair coin has a 1/2 (50%) even chance.",
+      "supportNote": "ES: Probabilidad (imposible, poco probable, igual, muy probable, seguro)"
+    },
+    {
+      "term": "List (in Scratch)",
+      "definition": "A container variable that stores many items in numbered order (Item 1, Item 2, Item 3...).",
+      "example": "A list called `answers` holding ['Yes!', 'No!', 'Maybe...'].",
+      "supportNote": "ES: Lista en Scratch (colección ordenada de elementos)"
+    },
+    {
+      "term": "Random (`pick random`)",
+      "definition": "A Scratch Operator block that chooses a whole number at random between two limits.",
+      "example": "`pick random (1) to (length of [answers v])` picks any valid slot in the list.",
+      "supportNote": "ES: Número aleatorio (`elegir número al azar entre...`)"
+    },
+    {
+      "term": "Weighted Odds / Bias",
+      "definition": "When one outcome has MORE entries in a list (or a bigger slice on a spinner) than another, making it more likely.",
+      "example": "Putting 3 'Yes' and 1 'No' in a list gives 'Yes' a 3/4 (75%) chance!",
+      "supportNote": "ES: Probabilidad sesgada / ponderada"
+    },
+    {
+      "term": "Theoretical vs. Experimental",
+      "definition": "Theoretical is what maths predicts (e.g. 10/20 Heads); Experimental is what actually happens when you test 20 times.",
+      "example": "In 20 flips you might get 11 Heads and 9 Tails—close to 10/10!",
+      "supportNote": "ES: Probabilidad teórica frente a experimental"
+    },
+    {
+      "term": "Simulation / Trial",
+      "definition": "Running a computer model many times quickly (`repeat (20)`) to collect data and check patterns.",
+      "example": "Testing 20 predictions in 2 seconds using a Scratch `repeat` loop.",
+      "supportNote": "ES: Simulación / ensayo repetido"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "EXP-CS",
+      "code": "EXP-CS",
+      "title": "Experience CS · Lists & Randomness",
+      "description": "Use Scratch Lists, `length of`, and `pick random` to build and simulate probabilistic systems.",
+      "officialText": "Experience CS 5.3 (Raspberry Pi Foundation): Build a prediction generator using Lists, randomness, and repeated trials."
+    },
+    {
+      "id": "LOMLOE-CM",
+      "code": "STEM / Maths",
+      "title": "Mathematical & Scientific Thinking",
+      "description": "Estimate probabilities, run fair trials, and compare theoretical vs. experimental frequencies.",
+      "officialText": "LOMLOE STEM (5.º Primaria): Classify event likelihood, compute simple fractions, and compare theoretical vs. experimental data."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "CD / Maker",
+      "title": "Data Logging & Physical Computing",
+      "description": "Track trial counts with variables, detect bias, and optionally prototype a LEGO WeDo 2.0 spinner.",
+      "officialText": "LOMLOE CD (5.º Primaria): Log simulation data, detect list bias, and prototype a physical LEGO WeDo 2.0 spinner."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "9.1-prob",
+      "competencyId": "LOMLOE-CM",
+      "oaId": "LO 1 · Probability & Fair Testing",
+      "oaTitle": "Classify events and compare theoretical vs. experimental odds",
+      "saberBasico": "Probability scale (0 to 1 / 0% to 100%), fractions, and understanding variation across 20 trials.",
+      "block": "Experience CS 5.3 · S49–50",
+      "descriptors": [
+        "STEM1",
+        "STEM2",
+        "CD3"
+      ],
+      "classroomRisk": "Thinking a coin 'remembers' past flips or expecting exactly 10/10 in 20 trials.",
+      "teacherInterventionTip": "Use 10–20 real coin flips first to normalize natural variation around theoretical odds."
+    },
+    {
+      "id": "9.2-list",
+      "competencyId": "EXP-CS",
+      "oaId": "LO 2 · Scratch Lists & Random Selection",
+      "oaTitle": "Build a prediction generator with Lists and `pick random`",
+      "saberBasico": "`item (pick random 1 to (length of [answers v])) of [answers v]`, clean Green Flag setup, and weighted lists.",
+      "block": "Experience CS 5.3 · S51–52",
+      "descriptors": [
+        "STEM1",
+        "CD3"
+      ],
+      "classroomRisk": "Using `pick random 0 to length` (item 0 is empty) or forgetting `delete all` on Green Flag.",
+      "teacherInterventionTip": "Check that every list setup starts with `delete all of [answers v]` and `pick random 1 to (length of)`."
+    },
+    {
+      "id": "9.3-data",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 3 · Data Counters, Bias & LEGO Spinner",
+      "oaTitle": "Log trial data, spot bias, and connect to LEGO WeDo 2.0",
+      "saberBasico": "Resetting & incrementing `yesCount`/`noCount`, identifying biased lists, and optional LEGO motor spinner.",
+      "block": "Experience CS 5.3 · S53–54",
+      "descriptors": [
+        "CD3",
+        "STEM3",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Forgetting to reset `yesCount`/`noCount` to 0 before a 20-trial test, or fixed motor spin time in WeDo 2.0.",
+      "teacherInterventionTip": "Verify `yesCount + noCount = 20` after each test and use `pick random` duration on WeDo motors."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-prob",
+      "criterionId": "9.1-prob",
+      "dimension": "Probability & Fair Testing (S49–S50)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Confuses impossible, even, and certain events or guesses without reasoning."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Places simple events on the probability scale, though struggles with fractions or trial variation."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Accurately classifies events and compares 20-trial experimental results with theoretical predictions."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains fractions/percentages clearly, predicts 20-trial ranges, and explains why small samples vary."
+        }
+      ]
+    },
+    {
+      "id": "rub-list",
+      "criterionId": "9.2-list",
+      "dimension": "Scratch Lists & Randomness (S51–S52)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Hardcodes a single `say` answer with no List or `pick random`."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Uses `pick random` with a fixed number that breaks when the list grows or shrinks."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Uses `item (pick random 1 to (length of [answers v])) of [answers v]` cleanly in a Yes/No oracle."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Dynamic List + `length of` + intentional weighted/fair odds + clean `ask/wait` and Green Flag reset."
+        }
+      ]
+    },
+    {
+      "id": "rub-data",
+      "criterionId": "9.3-data",
+      "dimension": "Data Logging, Bias & LEGO Spinner (S53–S54)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "No trial counter or cannot tell whether a list/spinner is fair or biased."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Counts trials manually, but variables don't reset or bias explanation is unclear."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Tracks `yesCount`/`noCount` with Green Flag reset, runs 20 trials, and spots list bias."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Automated 20-trial test (`repeat 20`), sharp bias analysis, plus optional LEGO WeDo 2.0 spinner!"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Impossible, Unlikely, Likely, Certain",
+      "subtitle": "Master the probability scale from 0% to 100% before coding your prediction machine.",
+      "accentColor": "amber",
+      "icon": "Scale",
+      "criterionIds": [
+        "9.1-prob"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict9-1-1",
+          "conceptTag": "prob-scale",
+          "conceptLabel": "The Probability Scale",
+          "type": "multiple_choice",
+          "typeLabel": "Maths & Data",
+          "criterionId": "9.1-prob",
+          "oaId": "LO 1",
+          "saberBasico": "Classifying event likelihood",
+          "prompt": "A bag has 9 blue cubes and 1 yellow cube. You pick one without looking. How likely is picking the YELLOW cube?",
+          "contextCard": {
+            "badge": "Cube Bag Experiment",
+            "title": "10 cubes total",
+            "body": "9 are blue, only 1 is yellow."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Unlikely (1/10 or 10%).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Certain (100%).",
+              "isCorrect": false,
+              "wrongHintBrief": "There are 9 blue cubes—yellow is not guaranteed!"
+            },
+            {
+              "id": "c",
+              "text": "Impossible (0%).",
+              "isCorrect": false,
+              "wrongHintBrief": "There IS 1 yellow cube, so it's possible!"
+            }
+          ],
+          "positiveFeedback": "Spot on! 1 out of 10 = 10% = Unlikely.",
+          "missionConnection": "Your Scratch oracle can model any fraction like 1/10 or 1/2!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-1-1-1",
+              "stepTitle": "Step 1 · Fraction check",
+              "question": "Out of 10 cubes, how many are yellow?",
+              "clue": "Count yellow vs. total.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "1 out of 10 (less than half, so Unlikely).",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Less than 50% is Unlikely."
+                },
+                {
+                  "id": "s1b",
+                  "text": "9 out of 10.",
+                  "isRightDirection": false,
+                  "feedback": "9 out of 10 are blue, not yellow."
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The Probability Scale), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which event is **Impossible (0%)**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Rolling an 8 on a standard 6-sided die.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Flipping Tails on a fair coin.",
+                "isCorrect": false,
+                "wrongHintBrief": "That's 50% even chance!"
+              },
+              {
+                "id": "rc",
+                "text": "Rain in Bilbao in April.",
+                "isCorrect": false,
+                "wrongHintBrief": "Definitely possible!"
+              }
+            ],
+            "positiveFeedback": "Right! A 1–6 die has no 8.",
+            "socraticMiniHint": "0% means it can never happen."
+          }
+        },
+        {
+          "id": "c-ict9-1-2",
+          "conceptTag": "even-chance",
+          "conceptLabel": "Even Chance (50/50)",
+          "type": "multiple_choice",
+          "typeLabel": "Maths & Data",
+          "criterionId": "9.1-prob",
+          "oaId": "LO 1",
+          "saberBasico": "50/50 equal odds",
+          "prompt": "You flip a fair coin. It lands on Heads 3 times in a row! What is the probability of getting Heads on the 4th flip?",
+          "contextCard": {
+            "badge": "Coin Flip Myth",
+            "title": "Independent events",
+            "body": "Coins don't have memory! Each flip is brand new."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Still 1/2 (50% even chance)—each flip is independent.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "0% because Heads used up all its luck.",
+              "isCorrect": false,
+              "wrongHintBrief": "Coins don't remember past flips!"
+            },
+            {
+              "id": "c",
+              "text": "100% because it's on a winning streak.",
+              "isCorrect": false,
+              "wrongHintBrief": "Still just 2 sides on the coin!"
+            }
+          ],
+          "positiveFeedback": "Great scientific thinking! Past flips don't change the next fair flip.",
+          "missionConnection": "Remember this when testing your Scratch prediction generator!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-1-2-1",
+              "stepTitle": "Step 1 · Coin memory?",
+              "question": "Does a coin know what happened on flip #3?",
+              "clue": "Think about the physical coin.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—it still has 1 Heads side and 1 Tails side (50/50).",
+                  "isRightDirection": true,
+                  "feedback": "Exactly!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes—it tries to balance itself on flip #4.",
+                  "isRightDirection": false,
+                  "feedback": "Only over many trials does the average approach 50%."
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Even Chance (50/50)), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which spinner has an **Even Chance (50%)** of landing on Green?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A spinner split into 2 equal halves: 1 Green, 1 Red.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A spinner with 3 Green slices and 1 Red slice.",
+                "isCorrect": false,
+                "wrongHintBrief": "That's 3/4 (75%)—Likely!"
+              },
+              {
+                "id": "rc",
+                "text": "A spinner with 4 Red slices and 0 Green.",
+                "isCorrect": false,
+                "wrongHintBrief": "That's 0%—Impossible!"
+              }
+            ],
+            "positiveFeedback": "Spot on! Equal halves = 50/50.",
+            "socraticMiniHint": "Visual fractions make odds clear!"
+          }
+        },
+        {
+          "id": "c-ict9-1-3",
+          "conceptTag": "experimental-var",
+          "conceptLabel": "Short-Run Variation",
+          "type": "multiple_choice",
+          "typeLabel": "Fair Testing",
+          "criterionId": "9.1-prob",
+          "oaId": "LO 1",
+          "saberBasico": "Theoretical vs. experimental",
+          "prompt": "Theoretical probability says 10 flips of a fair coin should give ~5 Heads. You flip 10 times and get 6 Heads, 4 Tails. Is the coin broken?",
+          "contextCard": {
+            "badge": "Lab Results",
+            "title": "10 trials",
+            "body": "6/10 Heads vs. theoretical 5/10."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "No! Real experiments vary around the theoretical average, especially in small tests.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Yes, throw the coin away immediately.",
+              "isCorrect": false,
+              "wrongHintBrief": "6 vs 5 in 10 flips is completely normal!"
+            },
+            {
+              "id": "c",
+              "text": "Only if it lands on its edge.",
+              "isCorrect": false,
+              "wrongHintBrief": "6/10 is totally normal variation."
+            }
+          ],
+          "positiveFeedback": "Exactly! More trials (like 20 or 100) bring the average closer to 50%.",
+          "missionConnection": "In Station 5, you'll run 20+ trials in Scratch to see this in action!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-1-3-1",
+              "stepTitle": "Step 1 · Small sample variation",
+              "question": "Why isn't 10 flips ALWAYS 5 Heads and 5 Tails?",
+              "clue": "Randomness has natural wobble.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Randomness varies in small samples; more trials get closer to 50%.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because computers can't flip coins.",
+                  "isRightDirection": false,
+                  "feedback": "Even real coins vary!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Short-Run Variation), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which test gives a MORE reliable picture of a spinner's true odds?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "50 spins.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "2 spins.",
+                "isCorrect": false,
+                "wrongHintBrief": "2 spins can easily be 2/2 by luck!"
+              },
+              {
+                "id": "rc",
+                "text": "0 spins.",
+                "isCorrect": false,
+                "wrongHintBrief": "You need data!"
+              }
+            ],
+            "positiveFeedback": "Right! Bigger sample = clearer pattern.",
+            "socraticMiniHint": "Data science rule #1!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Odds Radar",
+        "prompt": "Give one real-life example of an Impossible (0%) event and one Even Chance (50%) event."
+      },
+      "sessionsRef": "Session 49 · Weeks 25–27",
+      "phase": "Experience CS 5.3 · Session 49",
+      "introStory": "Before we teach Scratch to predict the future, let's calibrate our own probability radar!",
+      "helperPoster": {
+        "title": "The Probability Scale",
+        "subtitle": "Every event sits somewhere between 0 and 1:",
+        "items": [
+          {
+            "label": "Impossible (0 / 0%)",
+            "detail": "Rolling a 7 on a standard 1–6 die."
+          },
+          {
+            "label": "Unlikely (< 50%)",
+            "detail": "Picking the 1 red marble out of 10 marbles (1/10 = 10%)."
+          },
+          {
+            "label": "Even Chance (1/2 = 50%)",
+            "detail": "Flipping Heads on a fair coin."
+          },
+          {
+            "label": "Likely (> 50%) / Certain (100%)",
+            "detail": "Likely: 4 out of 5 green. Certain: Sun rises tomorrow."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Classifying event likelihood; 50/50 equal odds; Theoretical vs. experimental"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Designing a Yes/No Prediction Machine",
+      "subtitle": "Plan how a Magic 8-Ball / Yes-No Oracle works and why Lists beat long `if/else` chains.",
+      "accentColor": "sky",
+      "icon": "Sparkles",
+      "criterionIds": [
+        "9.1-prob",
+        "9.2-list"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict9-2-1",
+          "conceptTag": "why-lists",
+          "conceptLabel": "Why Use a List?",
+          "type": "multiple_choice",
+          "typeLabel": "Data Structures",
+          "criterionId": "9.2-list",
+          "oaId": "LO 2",
+          "saberBasico": "Lists vs. many variables",
+          "prompt": "Your oracle needs 8 different prediction phrases ('Yes!', 'No way!', 'Ask again...', etc.). Why is a Scratch **List** better than 8 separate `if <(r) = [1]>` blocks?",
+          "contextCard": {
+            "badge": "Code Efficiency",
+            "title": "8 answers vs. 20 answers",
+            "body": "Imagine adding 12 more phrases later!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A List stores all phrases in one place, and `length of [answers v]` updates automatically when you add more!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because Scratch Lists automatically speak out loud without `say`.",
+              "isCorrect": false,
+              "wrongHintBrief": "You still use `say` to display the picked item!"
+            },
+            {
+              "id": "c",
+              "text": "Because `if` blocks don't work with numbers.",
+              "isCorrect": false,
+              "wrongHintBrief": "`if` works with numbers, it's just way longer to maintain."
+            }
+          ],
+          "positiveFeedback": "Clean engineering! Lists scale effortlessly from 2 to 200 answers.",
+          "missionConnection": "Create one List named `answers` in Scratch's Variables palette.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-2-1-1",
+              "stepTitle": "Step 1 · Scaling with lists",
+              "question": "If you add a 9th phrase to `answers`, how many `say` blocks do you need to rewrite if you use a List?",
+              "clue": "Think about `length of [answers v]`.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Zero! The same 1 `say` block reads the whole list.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! That's why programmers love lists."
+                },
+                {
+                  "id": "s1b",
+                  "text": "9 new `if` blocks.",
+                  "isRightDirection": false,
+                  "feedback": "That's what we avoid with a List!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Why Use a List?), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "In Scratch, where do you click **Make a List**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "In the orange **Variables** category.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "In the blue **Motion** category.",
+                "isCorrect": false,
+                "wrongHintBrief": "Motion is for x/y and steps."
+              },
+              {
+                "id": "rc",
+                "text": "In the green **Operators** category.",
+                "isCorrect": false,
+                "wrongHintBrief": "Operators are for math and logic."
+              }
+            ],
+            "positiveFeedback": "Spot on! Variables palette holds both Variables and Lists.",
+            "socraticMiniHint": "Easy to find!"
+          }
+        },
+        {
+          "id": "c-ict9-2-2",
+          "conceptTag": "yes-no-questions",
+          "conceptLabel": "Good Oracle Questions",
+          "type": "multiple_choice",
+          "typeLabel": "User Experience",
+          "criterionId": "9.1-prob",
+          "oaId": "LO 1",
+          "saberBasico": "Designing yes/no prompts",
+          "prompt": "Your oracle only gives Yes / No / Maybe predictions. Which prompt guides the player best?",
+          "contextCard": {
+            "badge": "Oracle Prompt",
+            "title": "Testing with a classmate",
+            "body": "If a player types 'What is my favourite colour?', 'Yes!' makes no sense!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`Ask me a YES or NO question (e.g. Will it rain tomorrow?)`",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`Type anything you want!`",
+              "isCorrect": false,
+              "wrongHintBrief": "Open questions like 'Who?' don't fit Yes/No answers."
+            },
+            {
+              "id": "c",
+              "text": "`Type a 4-digit PIN.`",
+              "isCorrect": false,
+              "wrongHintBrief": "That's not a prediction question!"
+            }
+          ],
+          "positiveFeedback": "Clear UX! Guiding the user makes the oracle feel smart and fun.",
+          "missionConnection": "Write a helpful prompt inside `ask [...] and wait`.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-2-2-1",
+              "stepTitle": "Step 1 · Prompt clarity",
+              "question": "Why should the prompt specify a YES or NO question?",
+              "clue": "Match the question type to the answers in the list.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "So the random Yes/No/Maybe answer always makes sense.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because Scratch rejects questions with '?'",
+                  "isRightDirection": false,
+                  "feedback": "Scratch accepts any text."
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Good Oracle Questions), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If your `answers` list has 2 'Yes' items and 2 'No' items, what is the chance of getting 'Yes'?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "2 out of 4 = 1/2 = 50% (Even Chance).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "100%.",
+                "isCorrect": false,
+                "wrongHintBrief": "There are 2 'No' items too!"
+              },
+              {
+                "id": "rc",
+                "text": "25%.",
+                "isCorrect": false,
+                "wrongHintBrief": "2 out of 4 is 50%, not 25%."
+              }
+            ],
+            "positiveFeedback": "Spot on! 2/4 = 50%.",
+            "socraticMiniHint": "Equal items = fair 50/50 odds!"
+          }
+        },
+        {
+          "id": "c-ict9-2-3",
+          "conceptTag": "list-index",
+          "conceptLabel": "Numbered Slots (Index)",
+          "type": "multiple_choice",
+          "typeLabel": "Data Structures",
+          "criterionId": "9.2-list",
+          "oaId": "LO 2",
+          "saberBasico": "1-based list indexing in Scratch",
+          "prompt": "Your `answers` list has: Item 1 = `Yes!`, Item 2 = `No!`, Item 3 = `Maybe...`. What does `item (2) of [answers v]` return?",
+          "contextCard": {
+            "badge": "Scratch List Inspector",
+            "title": "1: Yes! | 2: No! | 3: Maybe...",
+            "body": "Scratch numbers list items starting at 1."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`No!`",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`Yes!`",
+              "isCorrect": false,
+              "wrongHintBrief": "`Yes!` is Item 1."
+            },
+            {
+              "id": "c",
+              "text": "`2`",
+              "isCorrect": false,
+              "wrongHintBrief": "It returns the text stored at slot 2, not the number 2."
+            }
+          ],
+          "positiveFeedback": "Exact! Scratch lists are 1-indexed (Item 1, Item 2, Item 3...).",
+          "missionConnection": "Knowing item numbers lets us combine Lists with `pick random` next!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-2-3-1",
+              "stepTitle": "Step 1 · Reading slot 2",
+              "question": "Look at `1: Yes! | 2: No! | 3: Maybe...`. Which text sits in slot 2?",
+              "clue": "Count from 1.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "`No!`",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "`Maybe...`",
+                  "isRightDirection": false,
+                  "feedback": "That's slot 3."
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Numbered Slots (Index)), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What does `length of [answers v]` report for `1: Yes! | 2: No! | 3: Maybe...`?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`3`",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`1`",
+                "isCorrect": false,
+                "wrongHintBrief": "There are 3 items total."
+              },
+              {
+                "id": "rc",
+                "text": "`Yes!`",
+                "isCorrect": false,
+                "wrongHintBrief": "`length of` reports a number (count of items)."
+              }
+            ],
+            "positiveFeedback": "Spot on! `length of` = 3.",
+            "socraticMiniHint": "Ready for `pick random`!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Oracle Plan",
+        "prompt": "What theme did you pick for your Prediction Oracle, and what 4–6 answers will go in your `answers` list?"
+      },
+      "sessionsRef": "Session 50 · Weeks 25–27",
+      "phase": "Experience CS 5.3 · Session 50",
+      "introStory": "Have you ever shaken a Magic 8-Ball? Today we design our own digital oracle in Scratch!",
+      "helperPoster": {
+        "title": "Oracle Design Plan",
+        "subtitle": "How our Yes/No Prediction Machine works:",
+        "items": [
+          {
+            "label": "1. Input",
+            "detail": "`ask [Ask a yes/no question!] and wait`"
+          },
+          {
+            "label": "2. Storage",
+            "detail": "A Scratch **List** called `answers` (Yes, No, Maybe, Definitely...)"
+          },
+          {
+            "label": "3. Random Pick",
+            "detail": "`pick random (1) to (length of [answers v])`"
+          },
+          {
+            "label": "4. Output",
+            "detail": "Sprite says the picked item + updates trial counter!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Lists vs. many variables; Designing yes/no prompts; 1-based list indexing in Scratch"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Scratch Lists & `pick random`",
+      "subtitle": "Combine `item (...) of [answers v]` with `pick random (1) to (length of [answers v])`.",
+      "accentColor": "emerald",
+      "icon": "Code2",
+      "criterionIds": [
+        "9.2-list"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict9-3-1",
+          "conceptTag": "nested-block",
+          "conceptLabel": "Building the Random Picker",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Blocks",
+          "criterionId": "9.2-list",
+          "oaId": "LO 2",
+          "saberBasico": "Nested list + random block",
+          "prompt": "Which Scratch expression picks a random item from `answers` AND still works if you add or remove items later?",
+          "contextCard": {
+            "badge": "Block Nesting",
+            "title": "Check the limits",
+            "body": "We want every item from 1 to the end to have an equal chance."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`item (pick random (1) to (length of [answers v])) of [answers v]`",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`item (pick random (1) to (3)) of [answers v]`",
+              "isCorrect": false,
+              "wrongHintBrief": "If you add a 4th item, it will NEVER be picked!"
+            },
+            {
+              "id": "c",
+              "text": "`pick random (1) to (length of [answers v])`",
+              "isCorrect": false,
+              "wrongHintBrief": "That just says a number like `2`, not the answer text!"
+            }
+          ],
+          "positiveFeedback": "Perfection! Using `length of` makes your code future-proof.",
+          "missionConnection": "Build this exact nested block in your Scratch oracle.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-3-1-1",
+              "stepTitle": "Step 1 · Why `length of`?",
+              "question": "What happens with `pick random (1) to (3)` if your list grows to 6 items?",
+              "clue": "Items 4, 5, 6 are above 3!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Items 4–6 can never be chosen; `length of` fixes that automatically.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Scratch crashes.",
+                  "isRightDirection": false,
+                  "feedback": "It doesn't crash, it just ignores items 4–6."
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Building the Random Picker), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What happens if you accidentally type `pick random (0) to (length of [answers v])` and Scratch rolls `0`?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "There is no Item 0 in Scratch, so it returns nothing (blank speech bubble)!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "It picks Item 1 instead.",
+                "isCorrect": false,
+                "wrongHintBrief": "Item 0 is empty in Scratch!"
+              },
+              {
+                "id": "rc",
+                "text": "It picks all items at once.",
+                "isCorrect": false,
+                "wrongHintBrief": "It returns empty text."
+              }
+            ],
+            "positiveFeedback": "Sharp eye! Always start at `1`, never `0`.",
+            "socraticMiniHint": "1 to `length of` is the golden range!"
+          }
+        },
+        {
+          "id": "c-ict9-3-2",
+          "conceptTag": "list-reset",
+          "conceptLabel": "Populating Lists Cleanly",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch State",
+          "criterionId": "9.2-list",
+          "oaId": "LO 2",
+          "saberBasico": "Initializing lists on Green Flag",
+          "prompt": "You put `add [Yes!] to [answers v]` under `when green flag clicked`, WITHOUT `delete all of [answers v]` first. After clicking Green Flag 5 times, how many items are in `answers`?",
+          "contextCard": {
+            "badge": "List Growth Bug",
+            "title": "Testing Green Flag",
+            "body": "Every click adds another copy of `Yes!` to the existing list!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It keeps growing 5× bigger with duplicate items, unless you run `delete all of [answers v]` first!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Scratch automatically deletes duplicates.",
+              "isCorrect": false,
+              "wrongHintBrief": "Scratch lists allow duplicates!"
+            },
+            {
+              "id": "c",
+              "text": "The list shrinks to 0.",
+              "isCorrect": false,
+              "wrongHintBrief": "It grows, not shrinks."
+            }
+          ],
+          "positiveFeedback": "Huge bug avoided! Always `delete all of [answers v]` before adding items on Green Flag.",
+          "missionConnection": "Put `delete all of [answers v]` right at the top of your setup script.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-3-2-1",
+              "stepTitle": "Step 1 · Preventing duplicates",
+              "question": "Which block clears old items before refilling a list on Green Flag?",
+              "clue": "Check the Variables/List palette.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "`delete all of [answers v]`",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "`hide list [answers v]`",
+                  "isRightDirection": false,
+                  "feedback": "Hiding only hides it visually; items stay inside!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Populating Lists Cleanly), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Should players see the giant `answers` list box covering the Stage during the game?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—uncheck the box (or use `hide list [answers v]`) so the Stage looks clean!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, cover the whole character with it.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep the Stage clean for gameplay!"
+              }
+            ],
+            "positiveFeedback": "Clean UI! Hide the list during play, show it only when debugging.",
+            "socraticMiniHint": "Looks like a real app!"
+          }
+        },
+        {
+          "id": "c-ict9-3-3",
+          "conceptTag": "store-choice",
+          "conceptLabel": "Saving the Picked Answer",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Logic",
+          "criterionId": "9.2-list",
+          "oaId": "LO 2",
+          "saberBasico": "Storing random result in a variable",
+          "prompt": "You want your sprite to `say` the random answer AND also add +1 to `yesCount` if it picked `'Yes!'`. Why should you store the random pick in a variable `chosenAnswer` first?",
+          "contextCard": {
+            "badge": "Double-Random Bug",
+            "title": "Compare two scripts",
+            "body": "If you call `pick random` twice—once in `say` and once in `if`—Scratch rolls TWO different random numbers!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Calling `pick random` twice can say 'Yes!' while counting 'No!'; saving `set [chosenAnswer v] to (...)` uses the SAME pick for both!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because `say` cannot hold `item of` blocks.",
+              "isCorrect": false,
+              "wrongHintBrief": "`say` can hold it, you just can't reuse the same random roll without a variable."
+            },
+            {
+              "id": "c",
+              "text": "To make the game slower.",
+              "isCorrect": false,
+              "wrongHintBrief": "It runs instantly and prevents a nasty bug!"
+            }
+          ],
+          "positiveFeedback": "Pro CS insight! Roll once → save in `chosenAnswer` → use everywhere.",
+          "missionConnection": "Use `set [chosenAnswer v] to (item (pick random ...) of [answers v])`.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-3-3-1",
+              "stepTitle": "Step 1 · Why two rolls fail",
+              "question": "If `say` rolls `Yes!` and `if` rolls again and gets `No!`, what goes wrong?",
+              "clue": "Display vs. counter!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The sprite says `Yes!` but the counter doesn't match!",
+                  "isRightDirection": true,
+                  "feedback": "Exactly!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Both always roll the same number.",
+                  "isRightDirection": false,
+                  "feedback": "Random rolls are independent every time the block runs."
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Saving the Picked Answer), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "After `set [chosenAnswer v] to (item ...)`, what do you put inside `say (...)`?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "The variable `(chosenAnswer)`.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Another `pick random` block.",
+                "isCorrect": false,
+                "wrongHintBrief": "No—reuse `chosenAnswer`!"
+              },
+              {
+                "id": "rc",
+                "text": "`delete all of [answers v]`.",
+                "isCorrect": false,
+                "wrongHintBrief": "That would wipe your list!"
+              }
+            ],
+            "positiveFeedback": "Spot on! Reuse `chosenAnswer` for `say` and `if`.",
+            "socraticMiniHint": "Clean, bug-free logic!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · List Coder",
+        "prompt": "Why does `set [chosenAnswer v] to (item (pick random 1 to (length of [answers v])) of [answers v])` prevent bugs?"
+      },
+      "sessionsRef": "Session 51 · Weeks 25–27",
+      "phase": "Experience CS 5.3 · Session 51",
+      "introStory": "Time to wire the brain of our Prediction Generator! One magic nested block picks any answer fairly.",
+      "helperPoster": {
+        "title": "The Magic Nested Block",
+        "subtitle": "Plug these 3 blocks together in Scratch:",
+        "items": [
+          {
+            "label": "1. Length",
+            "detail": "`length of [answers v]` → counts how many items exist."
+          },
+          {
+            "label": "2. Random",
+            "detail": "`pick random (1) to (length of [answers v])` → picks a valid slot."
+          },
+          {
+            "label": "3. Item",
+            "detail": "`item (pick random (1) to (length of [answers v])) of [answers v]`"
+          },
+          {
+            "label": "4. Speak",
+            "detail": "Put it inside `say (...) for (2) seconds`!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Nested list + random block; Initializing lists on Green Flag; Storing random result in a variable"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "Weighted Odds & Bias Detective",
+      "subtitle": "Discover how repeating items in a List changes the odds—and how to spot hidden bias!",
+      "accentColor": "indigo",
+      "icon": "SearchCheck",
+      "criterionIds": [
+        "9.2-list",
+        "9.3-data",
+        "9.1-prob"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict9-4-1",
+          "conceptTag": "weighted-list",
+          "conceptLabel": "Calculating List Odds",
+          "type": "multiple_choice",
+          "typeLabel": "Probability & Lists",
+          "criterionId": "9.2-list",
+          "oaId": "LO 2",
+          "saberBasico": "Weighted list probability",
+          "prompt": "A Scratch list `answers` contains: `['Yes', 'Yes', 'Yes', 'No', 'Maybe']`. What is the probability of getting `'Yes'`?",
+          "contextCard": {
+            "badge": "Inspect `answers`",
+            "title": "Count total items and 'Yes' items",
+            "body": "Total = 5 items. How many are 'Yes'?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "3 out of 5 (3/5 = 60%) — it is weighted toward 'Yes'!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "1 out of 3 (33%) because there are 3 different words.",
+              "isCorrect": false,
+              "wrongHintBrief": "`pick random 1 to 5` picks by SLOT, not by unique word!"
+            },
+            {
+              "id": "c",
+              "text": "100%.",
+              "isCorrect": false,
+              "wrongHintBrief": "There are still 'No' and 'Maybe' slots."
+            }
+          ],
+          "positiveFeedback": "Exact! Scratch picks a random slot (1–5), so 3 'Yes' slots = 60%!",
+          "missionConnection": "You can intentionally weight odds in games (like rare vs. common loot)!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-4-1-1",
+              "stepTitle": "Step 1 · Slot-based picking",
+              "question": "Out of 5 slots in `answers`, how many hold `'Yes'`?",
+              "clue": "Count 1, 2, 3...",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "3 out of 5 slots (60%).",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "1 out of 5.",
+                  "isRightDirection": false,
+                  "feedback": "There are 3 copies of `'Yes'`!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Calculating List Odds), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you want `'Rare Jackpot!'` to appear only 1 out of 10 times (10%), how many items should your list have?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "10 items total, with `'Rare Jackpot!'` in 1 slot and other answers in the other 9 slots.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "2 items total.",
+                "isCorrect": false,
+                "wrongHintBrief": "1 out of 2 is 50%, not 10%!"
+              },
+              {
+                "id": "rc",
+                "text": "1 item total.",
+                "isCorrect": false,
+                "wrongHintBrief": "1 out of 1 is 100%!"
+              }
+            ],
+            "positiveFeedback": "Spot on! 1/10 = 10%.",
+            "socraticMiniHint": "That's how video games design rare drops!"
+          }
+        },
+        {
+          "id": "c-ict9-4-2",
+          "conceptTag": "bias-detective",
+          "conceptLabel": "Spotting Hidden Bias",
+          "type": "multiple_choice",
+          "typeLabel": "Data Ethics",
+          "criterionId": "9.3-data",
+          "oaId": "LO 3",
+          "saberBasico": "Detecting biased randomness",
+          "prompt": "A classmate claims their Scratch coin-flipper is 'completely fair 50/50', yet in 20 flips it lands on `Heads` 16 times. You peek at their list: `['Heads', 'Heads', 'Heads', 'Tails']`. What did you discover?",
+          "contextCard": {
+            "badge": "Bias Investigation",
+            "title": "16/20 Heads in test",
+            "body": "Look inside the hidden `answers` list."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "The code is biased (75% Heads, 25% Tails) because `Heads` appears 3 times and `Tails` only once.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The Chromebook screen is tilted.",
+              "isCorrect": false,
+              "wrongHintBrief": "Tilted screens don't change Scratch lists!"
+            },
+            {
+              "id": "c",
+              "text": "50/50 always gives 16 out of 20.",
+              "isCorrect": false,
+              "wrongHintBrief": "75% odds explain why 16/20 happened!"
+            }
+          ],
+          "positiveFeedback": "Ace data detective! Always inspect the data/list behind a 'random' claim.",
+          "missionConnection": "Make sure your own fair oracle has equal counts—or be honest if it's weighted!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-4-2-1",
+              "stepTitle": "Step 1 · Reading the bias",
+              "question": "In `['Heads', 'Heads', 'Heads', 'Tails']`, what is the true theoretical chance of `Heads`?",
+              "clue": "3 out of 4...",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "3/4 = 75%, not 50%.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "50%.",
+                  "isRightDirection": false,
+                  "feedback": "Count the 4 items!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Spotting Hidden Bias), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "How do you fix `['Heads', 'Heads', 'Heads', 'Tails']` to be a truly fair 50/50 coin?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Keep just `['Heads', 'Tails']` (1 of each).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Add 2 more `'Heads'`.",
+                "isCorrect": false,
+                "wrongHintBrief": "That makes it even more biased!"
+              },
+              {
+                "id": "rc",
+                "text": "Delete `'Tails'`.",
+                "isCorrect": false,
+                "wrongHintBrief": "Then it's 100% Heads!"
+              }
+            ],
+            "positiveFeedback": "Yes! Equal representation = fair 50/50.",
+            "socraticMiniHint": "Fairness verified!"
+          }
+        },
+        {
+          "id": "c-ict9-4-3",
+          "conceptTag": "real-world-odds",
+          "conceptLabel": "Where Are Odds Used?",
+          "type": "multiple_choice",
+          "typeLabel": "Real-World CS",
+          "criterionId": "9.1-prob",
+          "oaId": "LO 1",
+          "saberBasico": "Probability in games and science",
+          "prompt": "Besides a Magic 8-Ball, where do computer scientists use `pick random` and probability?",
+          "contextCard": {
+            "badge": "Real-World CS",
+            "title": "Beyond the classroom",
+            "body": "Think about weather, games, and science."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Weather forecasts ('70% chance of rain'), shuffling music playlists, and board/video game dice.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Only in 100-year-old paper books.",
+              "isCorrect": false,
+              "wrongHintBrief": "Computers run millions of probability models daily!"
+            },
+            {
+              "id": "c",
+              "text": "Calculating `2 + 2`.",
+              "isCorrect": false,
+              "wrongHintBrief": "`2 + 2` is deterministic, not random."
+            }
+          ],
+          "positiveFeedback": "Yes! Probability powers games, weather models, and simulations.",
+          "missionConnection": "Think about how your theme (Weather, Sports, or Science) uses real odds.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-4-3-1",
+              "stepTitle": "Step 1 · Randomness in life",
+              "question": "Which app feature relies on `pick random`?",
+              "clue": "Think about music or games.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Shuffling songs in a playlist.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Saving a file name.",
+                  "isRightDirection": false,
+                  "feedback": "File names shouldn't be random!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Where Are Odds Used?), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If a weather app says '20% chance of rain', does that mean it is IMPOSSIBLE to rain?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No! 20% (1 in 5) means unlikely, not impossible (0%).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, 20% means 0%.",
+                "isCorrect": false,
+                "wrongHintBrief": "0% is impossible; 20% can still happen!"
+              }
+            ],
+            "positiveFeedback": "Right! 20% means carry an umbrella just in case.",
+            "socraticMiniHint": "Smart probability reading!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Bias Detective",
+        "prompt": "Is your oracle fair (equal items) or weighted (different odds)? Write the exact fraction for 'Yes'!"
+      },
+      "sessionsRef": "Session 52 · Weeks 25–27",
+      "phase": "Experience CS 5.3 · Session 52",
+      "introStory": "Wait... why does this oracle say 'Yes!' almost every time?! Let's inspect its `answers` list like a data detective.",
+      "helperPoster": {
+        "title": "Fair vs. Weighted (Biased) Lists",
+        "subtitle": "Count the items in `answers` to find the true odds:",
+        "items": [
+          {
+            "label": "Fair 50/50",
+            "detail": "['Yes', 'No'] → 1/2 Yes (50%), 1/2 No (50%)."
+          },
+          {
+            "label": "Weighted 75/25",
+            "detail": "['Yes', 'Yes', 'Yes', 'No'] → 3/4 Yes (75%), 1/4 No (25%)."
+          },
+          {
+            "label": "3-Way Fair",
+            "detail": "['Yes', 'No', 'Maybe'] → 1/3 each (~33%)."
+          },
+          {
+            "label": "Rule",
+            "detail": "Duplicates in a list change the probability!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 2",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Weighted list probability; Detecting biased randomness; Probability in games and science"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "Testing 20 Trials & Counting Data",
+      "subtitle": "Add `yesCount` and `noCount` variables and use `repeat (20)` to collect experimental data.",
+      "accentColor": "teal",
+      "icon": "BarChart3",
+      "criterionIds": [
+        "9.3-data",
+        "9.1-prob"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict9-5-1",
+          "conceptTag": "counter-reset",
+          "conceptLabel": "Resetting Trial Counters",
+          "type": "multiple_choice",
+          "typeLabel": "Data Logging",
+          "criterionId": "9.3-data",
+          "oaId": "LO 3",
+          "saberBasico": "Resetting counter variables",
+          "prompt": "You run 20 trials and get `yesCount = 11`, `noCount = 9`. You run 20 MORE trials and suddenly `yesCount = 21`, `noCount = 19`! What happened?",
+          "contextCard": {
+            "badge": "Counter Bug",
+            "title": "Expected total = 20, got 40!",
+            "body": "Why did the second run add onto the first run's numbers?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "You forgot `set [yesCount v] to (0)` and `set [noCount v] to (0)` before starting the new 20-trial test!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`repeat (20)` actually means repeat 40 times.",
+              "isCorrect": false,
+              "wrongHintBrief": "`repeat (20)` runs 20 times—the old counts weren't cleared!"
+            },
+            {
+              "id": "c",
+              "text": "Scratch multiplied your variables by 2.",
+              "isCorrect": false,
+              "wrongHintBrief": "It just kept adding to 11 and 9."
+            }
+          ],
+          "positiveFeedback": "Clean data hygiene! Always reset counters to 0 before a new experiment.",
+          "missionConnection": "Put both `set ... to 0` blocks right above your `repeat (20)` loop.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-5-1-1",
+              "stepTitle": "Step 1 · Fixing the 40 total",
+              "question": "If `yesCount + noCount = 40` after a 20-trial run, what was still inside the variables from before?",
+              "clue": "Think about run #1.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The 20 results from run #1 because they weren't reset to 0.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing—Scratch invented 20 extra trials.",
+                  "isRightDirection": false,
+                  "feedback": "Variables keep their values until reset."
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Resetting Trial Counters), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "With a fair 50/50 Yes/No list, after 20 trials, what MUST `yesCount + noCount` equal?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`20` (every trial is either Yes or No).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`10`.",
+                "isCorrect": false,
+                "wrongHintBrief": "Total trials = 20!"
+              },
+              {
+                "id": "rc",
+                "text": "`2`.",
+                "isCorrect": false,
+                "wrongHintBrief": "That's the number of options, not trials."
+              }
+            ],
+            "positiveFeedback": "Spot on! `yesCount + noCount = 20` is a great sanity check.",
+            "socraticMiniHint": "Data scientists always check totals!"
+          }
+        },
+        {
+          "id": "c-ict9-5-2",
+          "conceptTag": "repeat-loop",
+          "conceptLabel": "Automating 20 Trials",
+          "type": "multiple_choice",
+          "typeLabel": "Simulation",
+          "criterionId": "9.3-data",
+          "oaId": "LO 3",
+          "saberBasico": "Using repeat(20) for fast trials",
+          "prompt": "Why is `repeat (20)` (without `ask and wait` inside the test loop) so useful for testing probability?",
+          "contextCard": {
+            "badge": "Simulation Speed",
+            "title": "Manual vs. Automated",
+            "body": "Humans get tired after 20 clicks; computers don't!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Scratch runs 20 random trials in under a second so you can immediately check if your odds work as planned!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because `repeat (20)` forces every result to be 'Yes'.",
+              "isCorrect": false,
+              "wrongHintBrief": "It still picks randomly each time."
+            },
+            {
+              "id": "c",
+              "text": "Because `repeat (20)` deletes your variables.",
+              "isCorrect": false,
+              "wrongHintBrief": "It just repeats the inner blocks 20 times."
+            }
+          ],
+          "positiveFeedback": "Simulation superpower! Loops let us test probability models fast.",
+          "missionConnection": "Try a `repeat (20)` test script on a separate key (like `when [t v] key pressed`)!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-5-2-1",
+              "stepTitle": "Step 1 · Fast testing",
+              "question": "What is the main advantage of a `repeat (20)` test loop?",
+              "clue": "Compare 20 manual clicks vs. 1 key press.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Speed and accuracy—you collect 20 trials in 1 second.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It removes randomness.",
+                  "isRightDirection": false,
+                  "feedback": "Randomness stays; data collection gets fast!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Automating 20 Trials), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you run `repeat (20)` on a fair 50/50 list and get 10 Yes / 10 No, then run it again and get 8 Yes / 12 No, is that normal?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Experimental results naturally wobble around 10/10.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, it's broken unless it's 10/10 every time.",
+                "isCorrect": false,
+                "wrongHintBrief": "10/10 every time wouldn't be random!"
+              }
+            ],
+            "positiveFeedback": "Spot on! Real randomness wobbles around the theoretical middle.",
+            "socraticMiniHint": "True data literacy!"
+          }
+        },
+        {
+          "id": "c-ict9-5-3",
+          "conceptTag": "compare-data",
+          "conceptLabel": "Reading Your Data Table",
+          "type": "multiple_choice",
+          "typeLabel": "Maths & Data",
+          "criterionId": "9.1-prob",
+          "oaId": "LO 1",
+          "saberBasico": "Interpreting 20-trial results",
+          "prompt": "Your oracle has 3 'Yes' and 1 'No' (75% Yes). In 20 trials, which experimental result is MOST likely?",
+          "contextCard": {
+            "badge": "Prediction Check",
+            "title": "75% of 20 = 15",
+            "body": "Expect something close to 15 Yes and 5 No."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "14 Yes, 6 No.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "2 Yes, 18 No.",
+              "isCorrect": false,
+              "wrongHintBrief": "With 75% Yes, getting only 2 Yes is super unlikely!"
+            },
+            {
+              "id": "c",
+              "text": "20 No, 0 Yes.",
+              "isCorrect": false,
+              "wrongHintBrief": "Almost impossible with 3/4 Yes!"
+            }
+          ],
+          "positiveFeedback": "Great estimation! 75% of 20 = 15, so 14/6 fits right in.",
+          "missionConnection": "Record your own 20-trial result in your lab notes!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-5-3-1",
+              "stepTitle": "Step 1 · Calculating 75% of 20",
+              "question": "What is 3/4 (75%) of 20 trials?",
+              "clue": "20 ÷ 4 = 5, times 3 = ...",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "15 Yes (so 14 Yes, 6 No is very close).",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "5 Yes.",
+                  "isRightDirection": false,
+                  "feedback": "5 is 25% (1/4), which is the 'No' side."
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Reading Your Data Table), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If your 20-trial test gave 15 Yes and 5 No, what percentage of trials were Yes?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "15/20 = 75%.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "50%.",
+                "isCorrect": false,
+                "wrongHintBrief": "10/20 is 50%."
+              },
+              {
+                "id": "rc",
+                "text": "25%.",
+                "isCorrect": false,
+                "wrongHintBrief": "5/20 is 25%."
+              }
+            ],
+            "positiveFeedback": "Spot on! 15/20 = 75%.",
+            "socraticMiniHint": "Maths + ICT working together!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · 20-Trial Lab",
+        "prompt": "What were your 20-trial numbers (`yesCount` vs. `noCount`), and how close were they to your theoretical prediction?"
+      },
+      "sessionsRef": "Session 53 · Weeks 25–27",
+      "phase": "Experience CS 5.3 · Session 53",
+      "introStory": "Clicking 20 times by hand is tiring—let's make Scratch run 20 trials automatically and count the results!",
+      "helperPoster": {
+        "title": "20-Trial Data Logger",
+        "subtitle": "How to test your oracle automatically:",
+        "items": [
+          {
+            "label": "Reset",
+            "detail": "`set [yesCount v] to (0)` and `set [noCount v] to (0)`"
+          },
+          {
+            "label": "Loop",
+            "detail": "`repeat (20)` → pick `chosenAnswer`"
+          },
+          {
+            "label": "Count",
+            "detail": "`if <(chosenAnswer) = [Yes!]> then change [yesCount v] by (1)`"
+          },
+          {
+            "label": "Compare",
+            "detail": "Does your 20-trial count match your theoretical prediction?"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Resetting counter variables; Using repeat(20) for fast trials; Interpreting 20-trial results"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "Odds Showcase & Optional LEGO Spinner",
+      "subtitle": "Present your Scratch Prediction Generator, compare data, and optionally build a LEGO WeDo 2.0 spinner!",
+      "accentColor": "rose",
+      "icon": "Trophy",
+      "criterionIds": [
+        "9.3-data"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict9-6-1",
+          "conceptTag": "lego-spinner",
+          "conceptLabel": "LEGO WeDo 2.0 Spinner",
+          "type": "multiple_choice",
+          "typeLabel": "Maker Extension",
+          "criterionId": "9.3-data",
+          "oaId": "LO 3",
+          "saberBasico": "Physical probability spinner",
+          "prompt": "To build a physical Yes/No spinner using our classroom **LEGO Education WeDo 2.0** kit, how do you make the motor stop at a random spot?",
+          "contextCard": {
+            "badge": "WeDo 2.0 + Probability",
+            "title": "6 LEGO sets in class",
+            "body": "If the motor always runs for exactly 2.0 seconds at the same power, it stops in the same place!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Spin the motor for a random time (e.g. `pick random (1.0) to (3.5) secs`) before `Motor Stop`, over a paper Yes/No circle.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Never turn the motor on.",
+              "isCorrect": false,
+              "wrongHintBrief": "Then it never spins!"
+            },
+            {
+              "id": "c",
+              "text": "Set the motor power to 0.",
+              "isCorrect": false,
+              "wrongHintBrief": "Power 0 doesn't move the axle."
+            }
+          ],
+          "positiveFeedback": "Brilliant maker connection! Random motor duration = real physical spinner!",
+          "missionConnection": "Remember we have 6 WeDo 2.0 sets—take turns and share carefully (and get ready for ICT-10 Robots!).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-6-1-1",
+              "stepTitle": "Step 1 · Why vary spin time?",
+              "question": "Why would spinning for the exact same 2.0 seconds every time be predictable?",
+              "clue": "Think about rotation speed.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Same speed × same time = same angle every time; random time makes it unpredictable.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because LEGO motors hate the number 2.",
+                  "isRightDirection": false,
+                  "feedback": "It's physics, not preferences!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (LEGO WeDo 2.0 Spinner), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you draw a paper circle for the LEGO spinner with 3/4 Yes and 1/4 No, is it fair 50/50?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—just like a weighted Scratch list, it is biased 75% toward Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, all circles are 50/50.",
+                "isCorrect": false,
+                "wrongHintBrief": "Slice size determines probability!"
+              }
+            ],
+            "positiveFeedback": "Spot on! Slice area = list proportion.",
+            "socraticMiniHint": "Digital and physical odds match!"
+          }
+        },
+        {
+          "id": "c-ict9-6-2",
+          "conceptTag": "peer-review-odds",
+          "conceptLabel": "Reviewing a Classmate's Oracle",
+          "type": "multiple_choice",
+          "typeLabel": "Data Critique",
+          "criterionId": "9.3-data",
+          "oaId": "LO 3",
+          "saberBasico": "Evaluating peer prediction projects",
+          "prompt": "You test a classmate's Scratch Prediction Generator. What 2 things should you check to give helpful feedback?",
+          "contextCard": {
+            "badge": "Peer Feedback",
+            "title": "Two-part check",
+            "body": "Think about both user experience and probability accuracy."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "1) Does it guide the player to ask a Yes/No question and reset cleanly? 2) Does the list match the claimed odds?",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "1) Is the sprite purple? 2) Does it have 500 sounds?",
+              "isCorrect": false,
+              "wrongHintBrief": "Focus on functionality, clarity, and accurate odds!"
+            },
+            {
+              "id": "c",
+              "text": "Just say 'Cool' without testing.",
+              "isCorrect": false,
+              "wrongHintBrief": "Specific feedback helps classmates improve!"
+            }
+          ],
+          "positiveFeedback": "Kind, specific, helpful feedback—true collaborative spirit!",
+          "missionConnection": "Test a partner's oracle and share one praise + one tip.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-6-2-1",
+              "stepTitle": "Step 1 · Helpful feedback",
+              "question": "Which feedback helps a classmate fix a real bug?",
+              "clue": "Be specific.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "'Your `yesCount` didn't reset to 0 when I clicked Green Flag the second time!'",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Actionable and kind."
+                },
+                {
+                  "id": "s1b",
+                  "text": "'I don't like the font.'",
+                  "isRightDirection": false,
+                  "feedback": "Always check logic and resets first."
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Reviewing a Classmate's Oracle), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Before sharing your Scratch project link, what should you check in **Notes and Credits**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Instructions on how to play + credit for any remixed ideas or sounds.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Your home address.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never share private info (ICT-1/ICT-2)!"
+              },
+              {
+                "id": "rc",
+                "text": "Leave it blank.",
+                "isCorrect": false,
+                "wrongHintBrief": "Instructions + credits help players!"
+              }
+            ],
+            "positiveFeedback": "Digital citizenship + Experience CS combined!",
+            "socraticMiniHint": "Great habit!"
+          }
+        },
+        {
+          "id": "c-ict9-6-3",
+          "conceptTag": "exp-cs-complete",
+          "conceptLabel": "Experience CS Trio Complete!",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio Prep",
+          "criterionId": "9.3-data",
+          "oaId": "LO 3",
+          "saberBasico": "Completing Experience CS 5.1–5.3",
+          "prompt": "With ICT-7 (Tour), ICT-8 (Mystery), and ICT-9 (Odds) finished, what comes next in Term 3?",
+          "contextCard": {
+            "badge": "Year 5 Roadmap",
+            "title": "Looking ahead",
+            "body": "Check our final two ICT units!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "ICT-10 (Robots & 3D Makers with WeDo 2.0 + Tinkercad) and ICT-11 (Digital Portfolio & Final Showcase)!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Repeating Session 1 forever.",
+              "isCorrect": false,
+              "wrongHintBrief": "We're moving forward to Maker Lab!"
+            },
+            {
+              "id": "c",
+              "text": "Deleting all our Scratch projects.",
+              "isCorrect": false,
+              "wrongHintBrief": "We showcase them in ICT-11!"
+            }
+          ],
+          "positiveFeedback": "Woohoo! You've mastered all 3 Experience CS Scratch units!",
+          "missionConnection": "Head into the Scratch Odds & Prediction Studio to finalize ICT-9.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict9-6-3-1",
+              "stepTitle": "Step 1 · Next up",
+              "question": "Which classroom hardware stars in ICT-10?",
+              "clue": "Think about our 6 kits and printer.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "LEGO Education WeDo 2.0 robots + Tinkercad 3D printer!",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Maker time is next."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Typewriters.",
+                  "isRightDirection": false,
+                  "feedback": "WeDo 2.0 + 3D printer!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict9-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Experience CS Trio Complete!), which answer above fits best?",
+              "clue": "Re-read the probability rule and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact probability/Scratch rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict9-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to unlock the **Scratch Odds & Prediction Studio**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Let's review our list, 20-trial data, and self-assess.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, skip the data.",
+                "isCorrect": false,
+                "wrongHintBrief": "Data is the heart of ICT-9!"
+              }
+            ],
+            "positiveFeedback": "Let's go to the Studio!",
+            "socraticMiniHint": "You've got this!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Data Scientist",
+        "prompt": "What surprised you most about probability or Scratch Lists in ICT-9?"
+      },
+      "sessionsRef": "Session 54 · Weeks 25–27",
+      "phase": "Experience CS 5.3 · Session 54",
+      "introStory": "Final station of Experience CS! Share your oracle, and if you want a physical maker challenge, spin a paper arrow with our LEGO Education WeDo 2.0 motor!",
+      "helperPoster": {
+        "title": "Showcase & LEGO Spinner",
+        "subtitle": "Bring digital & physical probability together:",
+        "items": [
+          {
+            "label": "Scratch Oracle",
+            "detail": "List + `pick random (1) to (length of)` + `yesCount`/`noCount`."
+          },
+          {
+            "label": "20-Trial Evidence",
+            "detail": "Share your theoretical vs. experimental numbers."
+          },
+          {
+            "label": "Optional LEGO Spinner",
+            "detail": "WeDo 2.0 motor + random duration (`pick random 1 to 3 secs`) + paper wheel!"
+          },
+          {
+            "label": "ICT-11 Portfolio",
+            "detail": "Save your Scratch URL—all 3 Experience CS projects are complete!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Physical probability spinner; Evaluating peer prediction projects; Completing Experience CS 5.1–5.3"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Scratch Odds & Prediction Studio",
+    "subtitle": "Choose your oracle format and theme, and make 3 decisions on probability, Scratch lists, and 20-trial data/LEGO spinner.",
+    "intro": "Welcome to the Experience CS 5.3 Studio! Review your Prediction Generator across the 3 rubric dimensions (Probability & Fair Testing, Scratch Lists & Randomness, Data Logging & LEGO Spinner) before saving it for ICT-11.",
+    "formats": [
+      {
+        "id": "scratch-oracle",
+        "title": "Scratch Prediction Generator",
+        "subtitle": "Full Scratch Yes/No oracle with dynamic List, `pick random`, and trial counters",
+        "icon": "Sparkles",
+        "strengths": "Instant 20-trial testing and interactive Q&A gameplay."
+      },
+      {
+        "id": "scratch-lego-spinner",
+        "title": "Scratch + LEGO WeDo Spinner",
+        "subtitle": "Scratch oracle paired with a physical LEGO WeDo 2.0 random-duration spinner",
+        "icon": "SlidersHorizontal",
+        "strengths": "Connects digital probability with physical robotics!"
+      },
+      {
+        "id": "odds-lab-sheet",
+        "title": "Probability & List Blueprint",
+        "subtitle": "List table, theoretical fractions, and 20-trial data log",
+        "icon": "FileText",
+        "strengths": "UDL-friendly maths + CS view and solid Plan B backup."
+      }
+    ],
+    "topics": [
+      {
+        "id": "odds-weather",
+        "title": "School Trip Weather Oracle",
+        "globalHook": "Meteorologists use probability models every day to forecast rain or sunshine.",
+        "personalHook": "Test a fair 50/50 vs. weighted 75% sunny forecast for our class trip!",
+        "badge": "Science & Weather",
+        "emoji": "🌦️"
+      },
+      {
+        "id": "odds-sports",
+        "title": "Playground Tournament Odds",
+        "globalHook": "Sports analysts use data and odds to predict match outcomes fairly.",
+        "personalHook": "Build a fun match predictor and check if your list has hidden team bias.",
+        "badge": "Sports Data",
+        "emoji": "⚽"
+      },
+      {
+        "id": "odds-science",
+        "title": "Science Fair Coin & Spinner Lab",
+        "globalHook": "Experiments need repeated trials so random wobble doesn't fool us.",
+        "personalHook": "Compare 20 automated Scratch trials against a LEGO WeDo 2.0 spinner.",
+        "badge": "Maths & Lab",
+        "emoji": "🎲"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-ict9-1",
+        "order": 1,
+        "title": "Probability & fair testing (S49–S50)",
+        "instruction": "Check how well your oracle models probability and guides the player:",
+        "rubricDimensionId": "rub-prob",
+        "criterionId": "9.1-prob",
+        "tip": "Level 4: clear Yes/No prompt, exact theoretical fraction/percentage, and understands 20-trial variation.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Clear Yes/No prompt + exact odds + understands trial variation",
+            "previewText": "My oracle prompts for a Yes/No question, states the exact theoretical odds (e.g. 50% or 75%), and explains why 20 real trials vary around that number.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Strong mathematical and UX reasoning.",
+            "imageSvgId": "odds-scale",
+            "attribution": "ICT-9 Studio · Probability Scale & Fair Test"
+          },
+          {
+            "id": "s1-3",
+            "label": "Accurate odds and working 20-trial comparison",
+            "previewText": "Classifies events accurately and compares 20 experimental trials to theoretical odds.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great maths-CS link; explain small-sample variation for Level 4.",
+            "imageSvgId": "odds-scale",
+            "attribution": "ICT-9 Studio · Fair Test"
+          },
+          {
+            "id": "s1-2",
+            "label": "Basic events, unclear prompt or fraction",
+            "previewText": "Classifies simple events but forgets the Yes/No prompt or fraction.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add a clear Yes/No prompt and calculate the list fraction!",
+            "imageSvgId": "odds-list",
+            "attribution": "ICT-9 Studio · Clarify odds"
+          },
+          {
+            "id": "s1-1",
+            "label": "Confuses impossible/certain or guesses blindly",
+            "previewText": "Cannot explain why an event is 0%, 50%, or 100%.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Review the 0%–100% probability scale first.",
+            "imageSvgId": "odds-alert",
+            "attribution": "Studio Alert · Review probability"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict9-2",
+        "order": 2,
+        "title": "Scratch lists & randomness (S51–S52)",
+        "instruction": "Verify your Scratch List and `pick random` implementation:",
+        "rubricDimensionId": "rub-list",
+        "criterionId": "9.2-list",
+        "tip": "Level 4: `delete all` on Green Flag, `item (pick random 1 to (length of [answers v]))`, saved in `chosenAnswer`, intentional odds.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Dynamic List + length of + chosenAnswer + clean Green Flag reset",
+            "previewText": "Green Flag runs `delete all of [answers v]` before refilling; picks once with `item (pick random 1 to (length of [answers v]))` into `chosenAnswer`; intentionally fair or weighted.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Scalable, bug-free Scratch List architecture.",
+            "imageSvgId": "odds-list",
+            "attribution": "ICT-9 Studio · Dynamic Scratch List"
+          },
+          {
+            "id": "s2-3",
+            "label": "Working List + length of + pick random",
+            "previewText": "Uses `item (pick random 1 to (length of [answers v])) of [answers v]` cleanly.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Solid list code; add `delete all` reset and `chosenAnswer` variable for Level 4.",
+            "imageSvgId": "odds-list",
+            "attribution": "ICT-9 Studio · Scratch List"
+          },
+          {
+            "id": "s2-2",
+            "label": "Fixed `pick random (1) to (3)` or duplicate items on replay",
+            "previewText": "Hardcodes `3` instead of `length of`, or list grows every Green Flag click.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Use `length of [answers v]` and `delete all`!",
+            "imageSvgId": "odds-scale",
+            "attribution": "ICT-9 Studio · List bug"
+          },
+          {
+            "id": "s2-1",
+            "label": "Hardcoded single answer (no List or randomness)",
+            "previewText": "Sprite always says the exact same phrase.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Create the `answers` list and add `pick random`.",
+            "imageSvgId": "odds-alert",
+            "attribution": "Studio Alert · Missing List"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict9-3",
+        "order": 3,
+        "title": "Data logging, bias & LEGO spinner (S53–S54)",
+        "instruction": "Review your 20-trial counter, bias check, and optional LEGO WeDo 2.0 spinner:",
+        "rubricDimensionId": "rub-data",
+        "criterionId": "9.3-data",
+        "tip": "Level 4: automated `repeat (20)` test with reset counters, sharp bias check, plus optional LEGO WeDo 2.0 spinner.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Automated 20-trial loop + bias check (+ LEGO WeDo spinner)",
+            "previewText": "Variables `yesCount`/`noCount` reset to 0 before `repeat (20)`, totals equal 20, hidden bias is explained, and optionally tested a random-duration LEGO WeDo 2.0 spinner!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Complete data science + maker prototype.",
+            "imageSvgId": "odds-spinner",
+            "attribution": "ICT-9 Studio · 20-Trial Data & LEGO Spinner"
+          },
+          {
+            "id": "s3-3",
+            "label": "Working counters, Green Flag reset & bias check",
+            "previewText": "Tracks `yesCount`/`noCount` across 20 trials, resets cleanly, and spots list bias.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great data logging; automate with `repeat (20)` or try the LEGO spinner for Level 4.",
+            "imageSvgId": "odds-spinner",
+            "attribution": "ICT-9 Studio · Data Logger"
+          },
+          {
+            "id": "s3-2",
+            "label": "Counters don't reset or bias missed",
+            "previewText": "Second test adds onto the first test's numbers instead of resetting to 0.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add `set [yesCount v] to (0)` before testing!",
+            "imageSvgId": "odds-list",
+            "attribution": "ICT-9 Studio · Counter bug"
+          },
+          {
+            "id": "s3-1",
+            "label": "No data tracking or bias awareness",
+            "previewText": "No counters and cannot tell if a list is fair or biased.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Add `yesCount`/`noCount` and count slots in `answers`.",
+            "imageSvgId": "odds-alert",
+            "attribution": "Studio Alert · Missing data log"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 54 · Experience CS 5.3 Self-Assessment",
+      "dianaPrompt": "Rate yourself honestly on the 3 areas of What Are the Odds? and pick your takeaway:",
+      "dianaAxes": [
+        {
+          "id": "diana-prob",
+          "label": "Probability & fair testing"
+        },
+        {
+          "id": "diana-list",
+          "label": "Scratch Lists & pick random"
+        },
+        {
+          "id": "diana-data",
+          "label": "20-trial data & bias check"
+        }
+      ],
+      "exitTicketPrompt": "Final Coder Takeaway: Which data/probability habit will you carry into ICT-10 (Robots & 3D Makers)?",
+      "exitTicketChoices": [
+        "Use `length of [list v]` with `pick random (1) to (...)` so code never breaks when lists grow.",
+        "Always `delete all` and reset counters to 0 before running a new test or game.",
+        "Run 20+ trials before judging whether a random system is fair or biased.",
+        "Save the random pick in a variable (`chosenAnswer`) before displaying and counting it."
+      ]
+    }
+  }
+}

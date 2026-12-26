@@ -40,6 +40,104 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'mystery-alert') {
+    return (
+      <div className="my-2 overflow-hidden rounded-2xl border-2 border-indigo-300 bg-indigo-50 p-4 shadow-sm">
+        <div className="flex items-start gap-3">
+          <span className="text-2xl" aria-hidden="true">🕵️</span>
+          <div className="space-y-1 text-sm text-indigo-950">
+            <p className="font-bold uppercase tracking-wide text-indigo-800">
+              Mystery Debug · Check Broadcasts &amp; Replay Reset
+            </p>
+            <p>
+              Verify every <code className="rounded bg-indigo-100 px-1">broadcast</code> name matches letter-for-letter and click the Green Flag twice to test your reset!
+            </p>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (
+    imageId === 'mystery-map' ||
+    imageId === 'mystery-broadcast' ||
+    imageId === 'mystery-3d'
+  ) {
+    return (
+      <div className="my-2 flex justify-center">
+        <svg
+          viewBox="0 0 320 120"
+          className="h-28 w-full max-w-sm rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 via-white to-purple-50 p-2 shadow-sm"
+          role="img"
+          aria-label="Branching mystery story and Scratch broadcast illustration"
+        >
+          <rect x="16" y="42" width="70" height="36" rx="10" fill="#6366F1" />
+          <text x="51" y="64" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#FFFFFF">CLUE HUNT</text>
+          <line x1="86" y1="54" x2="124" y2="34" stroke="#6366F1" strokeWidth="2.5" />
+          <line x1="86" y1="66" x2="124" y2="86" stroke="#6366F1" strokeWidth="2.5" />
+          <rect x="124" y="18" width="84" height="32" rx="8" fill="#10B981" />
+          <text x="166" y="38" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#FFFFFF">if WIN</text>
+          <rect x="124" y="70" width="84" height="32" rx="8" fill="#F59E0B" />
+          <text x="166" y="90" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#FFFFFF">else TWIST</text>
+          <circle cx="262" cy="54" r="22" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="2.5" />
+          <line x1="278" y1="70" x2="294" y2="86" stroke="#4F46E5" strokeWidth="4" strokeLinecap="round" />
+          <text x="262" y="58" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#312E81">3D</text>
+        </svg>
+      </div>
+    );
+  }
+
+  if (imageId === 'odds-alert') {
+    return (
+      <div className="my-2 overflow-hidden rounded-2xl border-2 border-amber-300 bg-amber-50 p-4 shadow-sm">
+        <div className="flex items-start gap-3">
+          <span className="text-2xl" aria-hidden="true">🎲</span>
+          <div className="space-y-1 text-sm text-amber-950">
+            <p className="font-bold uppercase tracking-wide text-amber-800">
+              Odds Check · Lists, Randomness &amp; Reset
+            </p>
+            <p>
+              Use <code className="rounded bg-amber-100 px-1">length of [answers]</code>, run <code className="rounded bg-amber-100 px-1">delete all</code> on Green Flag, and test 20+ trials before judging fairness!
+            </p>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (
+    imageId === 'odds-scale' ||
+    imageId === 'odds-list' ||
+    imageId === 'odds-spinner'
+  ) {
+    return (
+      <div className="my-2 flex justify-center">
+        <svg
+          viewBox="0 0 320 120"
+          className="h-28 w-full max-w-sm rounded-2xl border border-amber-200 bg-gradient-to-br from-amber-50 via-white to-sky-50 p-2 shadow-sm"
+          role="img"
+          aria-label="Probability scale, Scratch list, and LEGO spinner illustration"
+        >
+          <rect x="16" y="20" width="92" height="80" rx="10" fill="#FEF3C7" stroke="#D97706" strokeWidth="2" />
+          <text x="62" y="38" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#92400E">LIST: answers</text>
+          <rect x="26" y="46" width="72" height="14" rx="4" fill="#FDE68A" />
+          <text x="62" y="56" textAnchor="middle" fontSize="9" fill="#78350F">1: Yes!</text>
+          <rect x="26" y="64" width="72" height="14" rx="4" fill="#FDE68A" />
+          <text x="62" y="74" textAnchor="middle" fontSize="9" fill="#78350F">2: No!</text>
+          <rect x="26" y="82" width="72" height="12" rx="4" fill="#FCD34D" />
+          <text x="62" y="91" textAnchor="middle" fontSize="8" fill="#78350F">pick random 1..n</text>
+          <circle cx="170" cy="60" r="30" fill="#E0F2FE" stroke="#0284C7" strokeWidth="2.5" />
+          <path d="M170 60 L170 30 A30 30 0 0 1 200 60 Z" fill="#10B981" />
+          <line x1="170" y1="60" x2="188" y2="42" stroke="#0F172A" strokeWidth="3" strokeLinecap="round" />
+          <rect x="220" y="24" width="84" height="72" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="2" />
+          <text x="262" y="48" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#065F46">20 TRIALS</text>
+          <text x="262" y="66" textAnchor="middle" fontSize="10" fill="#047857">yesCount +</text>
+          <text x="262" y="82" textAnchor="middle" fontSize="10" fill="#047857">LEGO Spinner</text>
+        </svg>
+      </div>
+    );
+  }
+
   if (imageId === 'media-alert') {
     return (
       <div className="my-2 overflow-hidden rounded-2xl border-2 border-amber-300 bg-amber-50 p-4 shadow-sm">

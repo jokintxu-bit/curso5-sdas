@@ -1,0 +1,2686 @@
+{
+  "id": "ict-8",
+  "code": "ICT-8",
+  "title": "How to Program a Mystery (Experience CS 5.2)",
+  "subtitle": "Plan scenes, suspects, and plot twists to code a branching mystery story in Scratch with careful debugging.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "5.º de Primaria · Year 5",
+  "trimester": "Term 3 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Experience CS (Raspberry Pi Foundation) · Branching Stories",
+  "mission": {
+    "badge": "Mission ICT-8 · Experience CS 5.2 Lab",
+    "headline": "Program a branching Scratch Mystery Story—where players follow clues to solve the case!",
+    "contextStory": "Welcome back to Experience CS (Raspberry Pi Foundation)! This time ICT teams up with Language Arts: you are a mystery writer and Scratch programmer. You will design a setting, 2–3 suspects, hidden clues, and a branching plot twist using Scratch broadcasts (`broadcast` / `when I receive`), sprite visibility (`show` / `hide`), and `if / else` choices—plus an optional 3D clue prop in Tinkercad!",
+    "challengeQuestion": "How do we plan a branching mystery plot and use Scratch broadcasts, visibility blocks, and debugging so every player choice works smoothly?",
+    "finalProductTitle": "Interactive Scratch Branching Mystery (+ Optional 3D Clue Prop)",
+    "finalProductDescription": "A playable Scratch mystery game with a clear setting, 2+ suspects, synchronized dialogue, broadcast-driven scene changes, at least two different endings based on player choice, bug-free reset on Green Flag, and an optional 3D clue prop in Tinkercad.",
+    "emotionalPause": "Branching stories have many moving parts! When two sprites talk at the same time or a clue disappears too early, pause, breathe, and trace one broadcast message at a time.",
+    "campBaseNote": "Complete all 6 stations (Sessions 43–48) to unlock the Scratch Mystery Story Studio."
+  },
+  "glossary": [
+    {
+      "term": "Branching Story",
+      "definition": "An interactive story where the player makes choices that lead to different scenes or endings.",
+      "example": "Choosing 'Inspect the Muddy Footprint' vs. 'Question the Librarian' reveals different clues.",
+      "supportNote": "ES: Historia ramificada / elige tu propia aventura"
+    },
+    {
+      "term": "Broadcast Message",
+      "definition": "A Scratch event block (`broadcast [...]`) that sends a silent signal from one sprite to other sprites or the Stage.",
+      "example": "When the detective clicks the key, it sends `broadcast [open_safe v]`.",
+      "supportNote": "ES: Enviar mensaje / evento en Scratch"
+    },
+    {
+      "term": "Synchronisation (Timing)",
+      "definition": "Making sure characters take turns speaking and acting instead of overlapping on screen.",
+      "example": "Detective says 'Look!' for 2 seconds, then broadcasts `[suspect_reply v]`.",
+      "supportNote": "ES: Sincronización de diálogos y escenas"
+    },
+    {
+      "term": "Show / Hide & Reset",
+      "definition": "Blocks that make a sprite appear or disappear, which must be reset under `when green flag clicked` so the game replays cleanly.",
+      "example": "Hide the secret key at the start, then `show` it when Scene 2 begins.",
+      "supportNote": "ES: Mostrar / Ocultar y reiniciar al pulsar bandera verde"
+    },
+    {
+      "term": "Plot Twist & Red Herring",
+      "definition": "A surprising turn in the story, or a false clue meant to trick the detective before finding the real answer.",
+      "example": "A chocolate wrapper looks suspicious, but it belongs to the janitor's lunch!",
+      "supportNote": "ES: Giro de trama y pista falsa"
+    },
+    {
+      "term": "Debug",
+      "definition": "Finding and fixing errors (bugs) in your code by testing one script or broadcast at a time.",
+      "example": "Fixing a typo where `broadcast [clue1]` didn't match `when I receive [Clue 1]`.",
+      "supportNote": "ES: Depurar errores en el código"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "EXP-CS",
+      "code": "EXP-CS",
+      "title": "Experience CS · Algorithms & Branching",
+      "description": "Design branching narratives and implement event-driven selection and broadcast communication in Scratch.",
+      "officialText": "Experience CS 5.2 (Raspberry Pi Foundation): Plan and program branching stories using broadcasts, selection, and systematic debugging."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Communication & Thinking Skills",
+      "description": "Plan narrative structure with clues, suspects, and logical deductions; debug systematically.",
+      "officialText": "IB PYP ATL: Organise ideas logically with branching flowcharts and evaluate clues critically."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "CD / CCL",
+      "title": "Digital & Linguistic Competence",
+      "description": "Write clear English dialogue and debug interactive digital stories collaboratively.",
+      "officialText": "LOMLOE CD / CCL (5.º Primaria): Create, debug, and share interactive digital narratives with clear communication."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "8.1-plan",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · Narrative & Branching Design",
+      "oaTitle": "Plan setting, suspects, clues, and branching endings",
+      "saberBasico": "Story map with 2+ suspects, real clues vs. red herrings, and 2+ player-driven endings.",
+      "block": "Experience CS 5.2 · S43–44",
+      "descriptors": [
+        "CCL1",
+        "CPSAA5",
+        "CD3"
+      ],
+      "classroomRisk": "Opening Scratch before planning suspects, clues, and endings, leading to dead ends.",
+      "teacherInterventionTip": "Check each pair's 2-branch flowchart before letting them open Scratch."
+    },
+    {
+      "id": "8.2-code",
+      "competencyId": "EXP-CS",
+      "oaId": "LO 2 · Broadcasts, Timing & Selection",
+      "oaTitle": "Synchronise sprites with broadcasts and if/else choices",
+      "saberBasico": "Clean turn-taking (`say for secs` + `broadcast`), backdrop switches, and `if/else` suspect accusation.",
+      "block": "Experience CS 5.2 · S45–46",
+      "descriptors": [
+        "STEM1",
+        "CD3"
+      ],
+      "classroomRisk": "Sprites talking over each other with guessed `wait` blocks instead of `broadcast`.",
+      "teacherInterventionTip": "Model `broadcast [...] and wait` on the board and enforce exact choice hints in `ask`."
+    },
+    {
+      "id": "8.3-dbg",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 3 · Reset, Debugging & 3D Prop",
+      "oaTitle": "Test, debug, reset state, and design optional 3D clue",
+      "saberBasico": "Green Flag resets sprites/backdrops, broadcasts match exactly, playtested + optional Tinkercad 3D clue.",
+      "block": "Experience CS 5.2 · S47–48",
+      "descriptors": [
+        "CD3",
+        "CPSAA4",
+        "CCEC3"
+      ],
+      "classroomRisk": "Game works once then breaks on second Green Flag click due to missing `show/hide` or backdrop reset.",
+      "teacherInterventionTip": "Require every student to click Green Flag twice during silent peer playtesting."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-plan",
+      "criterionId": "8.1-plan",
+      "dimension": "Mystery Blueprint & Branching (S43–S44)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Story has no clear mystery, suspects, or player choices."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Has a setting and 1 suspect, but the ending is linear with no real player choice."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Clear setting, 2 suspects, logical clues, and 2 working endings based on player choice."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Rich mystery map with 2–3 suspects, clever clues + a red herring, and 2+ distinct, logical endings."
+        }
+      ]
+    },
+    {
+      "id": "rub-code",
+      "criterionId": "8.2-code",
+      "dimension": "Scratch Broadcasts & Synchronisation (S45–S46)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Sprites talk over each other or choices do not trigger new scenes."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Some dialogue works, but broadcasts or backdrop switches are missing or out of order."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Sprites take turns cleanly using `say for secs`, `broadcast`, and `if/else` accusation logic."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Seamless event-driven flow: exact `broadcast` signals, smooth backdrop/costume changes, and clear choice branches."
+        }
+      ]
+    },
+    {
+      "id": "rub-dbg",
+      "criterionId": "8.3-dbg",
+      "dimension": "Reset, Debugging & 3D Prop (S47–S48)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Game breaks on replay (missing sprites/wrong backdrop) and bugs remain unfixed."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Plays once, but needs manual fixing to replay or has unfixed timing bugs."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Green Flag resets all sprites/backdrops cleanly; playtested and debugged with a classmate."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Zero replay bugs, documented debug fixes after 2 playtests, plus optional Tinkercad 3D clue prop!"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Mystery Blueprint & Suspects",
+      "subtitle": "Plan your crime scene, suspects, and real clues before opening Scratch!",
+      "accentColor": "indigo",
+      "icon": "Search",
+      "criterionIds": [
+        "8.1-plan"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict8-1-1",
+          "conceptTag": "story-plan",
+          "conceptLabel": "Planning First",
+          "type": "multiple_choice",
+          "typeLabel": "Story Design",
+          "criterionId": "8.1-plan",
+          "oaId": "LO 1",
+          "saberBasico": "Storyboard before coding",
+          "prompt": "Why should you plan your mystery suspects and clues BEFORE coding in Scratch?",
+          "contextCard": {
+            "badge": "Planning Rule",
+            "title": "Experience CS 5.2 · Step 1",
+            "body": "Jumping straight into Scratch often leaves characters wandering with no ending."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "So your scenes, clues, and endings connect logically without getting lost in messy code.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because Scratch blocks stop working if you don't draw a picture first.",
+              "isCorrect": false,
+              "wrongHintBrief": "Scratch runs either way, but your plot gets messy!"
+            },
+            {
+              "id": "c",
+              "text": "So you never have to use `if / else` blocks.",
+              "isCorrect": false,
+              "wrongHintBrief": "Branching mysteries still need `if / else`!"
+            }
+          ],
+          "positiveFeedback": "Spot on! A clear blueprint saves hours of debugging later.",
+          "missionConnection": "Your Mystery Blueprint guides every sprite and backdrop you build.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-1-1-1",
+              "stepTitle": "Step 1 · Goal of planning",
+              "question": "What happens when programmers skip planning a branching story?",
+              "clue": "Think about sprites and endings.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Scenes and clues don't connect, and endings break.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Planning prevents dead ends."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Scratch automatically writes the plot for you.",
+                  "isRightDirection": false,
+                  "feedback": "Scratch only runs what you design."
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Planning First), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which mystery problem fits Year 5 best?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "The golden robotics trophy vanished before the Science Fair!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A story with no clues and no ending.",
+                "isCorrect": false,
+                "wrongHintBrief": "A mystery needs clues and a resolution!"
+              },
+              {
+                "id": "rc",
+                "text": "Random sprites bouncing with no text.",
+                "isCorrect": false,
+                "wrongHintBrief": "That's not a mystery story."
+              }
+            ],
+            "positiveFeedback": "Great! Fun, school-friendly, and full of clue possibilities.",
+            "socraticMiniHint": "Keep it engaging and clear!"
+          }
+        },
+        {
+          "id": "c-ict8-1-2",
+          "conceptTag": "red-herring",
+          "conceptLabel": "Clues vs. Red Herrings",
+          "type": "multiple_choice",
+          "typeLabel": "Mystery Craft",
+          "criterionId": "8.1-plan",
+          "oaId": "LO 1",
+          "saberBasico": "Real clues vs. red herrings",
+          "prompt": "In your mystery, muddy footprints lead to the garden, AND a wrapper lies near the bin (which turns out to be the caretaker's snack). What is the wrapper?",
+          "contextCard": {
+            "badge": "Detective Clue",
+            "title": "Two items on the floor",
+            "body": "One points to the real culprit; the other is an innocent distraction."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A red herring — a harmless false clue that makes the player think carefully.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A Scratch syntax error.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's a story technique, not a code bug!"
+            },
+            {
+              "id": "c",
+              "text": "The final ending of the game.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's a clue along the way."
+            }
+          ],
+          "positiveFeedback": "Exactly! Red herrings make mysteries fun without making them unfair.",
+          "missionConnection": "Use 2 real clues and 1 red herring in your blueprint.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-1-2-1",
+              "stepTitle": "Step 1 · Purpose of a red herring",
+              "question": "Why do mystery writers include a red herring?",
+              "clue": "Think about the player's detective work.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "To challenge the player to check evidence instead of guessing.",
+                  "isRightDirection": true,
+                  "feedback": "Right! It rewards careful reading."
+                },
+                {
+                  "id": "s1b",
+                  "text": "To make the mystery impossible to solve.",
+                  "isRightDirection": false,
+                  "feedback": "Real clues must still lead to the true culprit."
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Clues vs. Red Herrings), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "To keep a mystery fair, what must ALWAYS be true?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "The real clues actually point to the true culprit.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nobody in the story has a motive.",
+                "isCorrect": false,
+                "wrongHintBrief": "Motives help players deduce the culprit!"
+              },
+              {
+                "id": "rc",
+                "text": "The culprit changes randomly every time without clues.",
+                "isCorrect": false,
+                "wrongHintBrief": "Deduction requires real clues."
+              }
+            ],
+            "positiveFeedback": "Yes! Fair clues = satisfied players.",
+            "socraticMiniHint": "Fairness makes the deduction rewarding!"
+          }
+        },
+        {
+          "id": "c-ict8-1-3",
+          "conceptTag": "suspects",
+          "conceptLabel": "Suspect Profiles",
+          "type": "multiple_choice",
+          "typeLabel": "Story Design",
+          "criterionId": "8.1-plan",
+          "oaId": "LO 1",
+          "saberBasico": "Suspect motives and alibis",
+          "prompt": "You have 2 suspects: Leo (says he was in the gym) and Mia (says she was reading). Which detail makes your Scratch dialogue most useful to the player?",
+          "contextCard": {
+            "badge": "Suspect Dialogue",
+            "title": "Questioning time",
+            "body": "Players need facts they can compare against the clues!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Each suspect shares a specific time/place alibi that can be checked against a clue.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Both suspects just say 'Hello!' and walk away.",
+              "isCorrect": false,
+              "wrongHintBrief": "Players need real clues from dialogue!"
+            },
+            {
+              "id": "c",
+              "text": "Only one suspect has any dialogue at all.",
+              "isCorrect": false,
+              "wrongHintBrief": "Give every suspect useful lines."
+            }
+          ],
+          "positiveFeedback": "Awesome! Specific alibis let players catch contradictions.",
+          "missionConnection": "Write 1–2 short, clue-filled lines for each suspect.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-1-3-1",
+              "stepTitle": "Step 1 · Comparing alibis",
+              "question": "What helps a player decide who is lying?",
+              "clue": "Think about time, place, and evidence.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Checking a suspect's alibi against physical clues.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! That's classic detective logic."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Picking whichever sprite has a cooler hat.",
+                  "isRightDirection": false,
+                  "feedback": "Style doesn't solve mysteries—evidence does!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Suspect Profiles), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "How many suspects work best for a 6-session Year 5 Scratch mystery?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "2 to 3 distinct suspects with clear alibis.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "25 suspects all talking at once.",
+                "isCorrect": false,
+                "wrongHintBrief": "Way too many to code and read cleanly!"
+              },
+              {
+                "id": "rc",
+                "text": "0 suspects.",
+                "isCorrect": false,
+                "wrongHintBrief": "A mystery needs suspects!"
+              }
+            ],
+            "positiveFeedback": "Spot on! 2–3 suspects keep your code clean and fun.",
+            "socraticMiniHint": "2–3 suspects is the sweet spot!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Case File",
+        "prompt": "Who are your 2–3 suspects and what is the #1 real clue in your mystery?"
+      },
+      "sessionsRef": "Session 43 · Weeks 22–24",
+      "phase": "Experience CS 5.2 · Session 43",
+      "introStory": "Great mysteries start on paper or a digital storyboard, not by dragging random blocks. Let's design a case that makes total sense!",
+      "helperPoster": {
+        "title": "Mystery Blueprint Checklist",
+        "subtitle": "Every great Experience CS 5.2 mystery needs 4 ingredients:",
+        "items": [
+          {
+            "label": "1. Setting",
+            "detail": "Where did it happen? (e.g. School Library, Science Lab, Museum)."
+          },
+          {
+            "label": "2. Problem",
+            "detail": "What went missing or broke? Keep it school-friendly and fun!"
+          },
+          {
+            "label": "3. Suspects",
+            "detail": "2 or 3 characters with clear motives and alibis."
+          },
+          {
+            "label": "4. Clues",
+            "detail": "Real clues that point to the culprit + 1 harmless red herring."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Storyboard before coding; Real clues vs. red herrings; Suspect motives and alibis"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Branching Plot Twists & Choices",
+      "subtitle": "Map out decision points so player choices create different branches and endings.",
+      "accentColor": "sky",
+      "icon": "GitBranch",
+      "criterionIds": [
+        "8.1-plan"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict8-2-1",
+          "conceptTag": "branching",
+          "conceptLabel": "What Is Branching?",
+          "type": "multiple_choice",
+          "typeLabel": "Flowchart Logic",
+          "criterionId": "8.1-plan",
+          "oaId": "LO 1",
+          "saberBasico": "Branching narrative structure",
+          "prompt": "What makes a Scratch mystery a 'branching story' instead of a simple animation?",
+          "contextCard": {
+            "badge": "Animation vs. Interactive Story",
+            "title": "Compare two projects",
+            "body": "Project A plays from start to finish with zero input. Project B lets the player choose who to accuse."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "The player makes a choice that sends the story down different paths or endings.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "It uses more than 10 costumes on one sprite.",
+              "isCorrect": false,
+              "wrongHintBrief": "Costumes alone don't create story branches!"
+            },
+            {
+              "id": "c",
+              "text": "It plays background music.",
+              "isCorrect": false,
+              "wrongHintBrief": "Music adds mood, not branching."
+            }
+          ],
+          "positiveFeedback": "Yes! Player choices create branches in the plot.",
+          "missionConnection": "Your flowchart needs at least one real decision point with 2+ outcomes.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-2-1-1",
+              "stepTitle": "Step 1 · Branching definition",
+              "question": "In a branching story, what decides which scene comes next?",
+              "clue": "Think about the player's role.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A choice or condition from the player.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Player input steers the path."
+                },
+                {
+                  "id": "s1b",
+                  "text": "The computer always plays the exact same movie.",
+                  "isRightDirection": false,
+                  "feedback": "That would be a linear animation."
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (What Is Branching?), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which Scratch block lets your story branch into two different endings?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`if <...> then ... else ...`",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`wait (1) seconds`",
+                "isCorrect": false,
+                "wrongHintBrief": "Wait pauses time; it doesn't branch."
+              },
+              {
+                "id": "rc",
+                "text": "`next costume`",
+                "isCorrect": false,
+                "wrongHintBrief": "That just changes appearance."
+              }
+            ],
+            "positiveFeedback": "Right! `if / else` is the core branching block.",
+            "socraticMiniHint": "Selection (`if/else`) powers branching!"
+          }
+        },
+        {
+          "id": "c-ict8-2-2",
+          "conceptTag": "dead-ends",
+          "conceptLabel": "Avoiding Dead Ends",
+          "type": "multiple_choice",
+          "typeLabel": "Flowchart Logic",
+          "criterionId": "8.1-plan",
+          "oaId": "LO 1",
+          "saberBasico": "Every branch needs an ending",
+          "prompt": "You draw a flowchart where Branch A ends with 'Case Solved!', but Branch B stops abruptly in the middle of a sentence. What should you fix?",
+          "contextCard": {
+            "badge": "Flowchart Check",
+            "title": "Testing your paper map",
+            "body": "Every path a player can take needs a clear conclusion."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Give Branch B its own proper ending (e.g. 'Wrong suspect! Try another clue' or a twist ending).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Delete Branch B so there are no choices.",
+              "isCorrect": false,
+              "wrongHintBrief": "Keep the branch, just finish it!"
+            },
+            {
+              "id": "c",
+              "text": "Hide all sprites forever without any message.",
+              "isCorrect": false,
+              "wrongHintBrief": "Players will think the game crashed!"
+            }
+          ],
+          "positiveFeedback": "Great catch! Every branch deserves a satisfying ending.",
+          "missionConnection": "Check every arrow on your mystery map before coding.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-2-2-1",
+              "stepTitle": "Step 1 · Completing branches",
+              "question": "Why should every branch have an ending message?",
+              "clue": "Imagine playing and suddenly nothing happens.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "So the player knows the outcome of their choice.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Clear feedback makes choices meaningful."
+                },
+                {
+                  "id": "s1b",
+                  "text": "So the game crashes faster.",
+                  "isRightDirection": false,
+                  "feedback": "We want clear outcomes, not crashes!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Avoiding Dead Ends), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What happens if a player accuses the wrong suspect in a well-designed mystery?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A funny/surprising 'Plot Twist' ending explains why they were innocent and invites a replay.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "The screen goes blank with no text.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always give feedback!"
+              },
+              {
+                "id": "rc",
+                "text": "The browser closes automatically.",
+                "isCorrect": false,
+                "wrongHintBrief": "Scratch can't and shouldn't do that."
+              }
+            ],
+            "positiveFeedback": "Awesome! Plot twists make wrong guesses fun too.",
+            "socraticMiniHint": "Even wrong branches should be rewarding!"
+          }
+        },
+        {
+          "id": "c-ict8-2-3",
+          "conceptTag": "choice-design",
+          "conceptLabel": "Meaningful Choices",
+          "type": "multiple_choice",
+          "typeLabel": "Story Design",
+          "criterionId": "8.1-plan",
+          "oaId": "LO 1",
+          "saberBasico": "Designing meaningful choices",
+          "prompt": "Which player choice is MOST meaningful in a detective game?",
+          "contextCard": {
+            "badge": "Two Choice Designs",
+            "title": "Compare Option 1 vs. Option 2",
+            "body": "Option 1: 'Pick Red or Blue hat'. Option 2: 'Inspect the broken lock or Question the art teacher'."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Inspect the broken lock or Question the art teacher — it changes which clue you discover!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Pick Red or Blue hat — it changes nothing in the case.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cosmetic choices don't affect the mystery!"
+            },
+            {
+              "id": "c",
+              "text": "Press spacebar 10 times to continue.",
+              "isCorrect": false,
+              "wrongHintBrief": "That's just waiting, not a real choice."
+            }
+          ],
+          "positiveFeedback": "Spot on! Meaningful choices affect clues, scenes, or endings.",
+          "missionConnection": "Make sure your choices matter to the investigation!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-2-3-1",
+              "stepTitle": "Step 1 · Meaningful vs. cosmetic",
+              "question": "What makes a choice meaningful in a mystery?",
+              "clue": "Does it affect the case?",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It reveals different information or leads to a different outcome.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! That's real interactivity."
+                },
+                {
+                  "id": "s1b",
+                  "text": "It only changes the font color.",
+                  "isRightDirection": false,
+                  "feedback": "Visual tweaks don't change the plot."
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Meaningful Choices), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "In Scratch, how can a player choose between inspecting two clues?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Clicking one of two clue sprites (`when this sprite clicked`) or typing A/B in `ask [...] and wait`.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Shaking the Chromebook.",
+                "isCorrect": false,
+                "wrongHintBrief": "Chromebooks don't use shaking for Scratch clicks."
+              },
+              {
+                "id": "rc",
+                "text": "Renaming the Scratch project.",
+                "isCorrect": false,
+                "wrongHintBrief": "That doesn't control gameplay."
+              }
+            ],
+            "positiveFeedback": "Yes! Both clickable sprites and `ask/wait` work great!",
+            "socraticMiniHint": "Pick whichever fits your scene best!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Plot Twist",
+        "prompt": "What are the two possible endings in your branching mystery flowchart?"
+      },
+      "sessionsRef": "Session 44 · Weeks 22–24",
+      "phase": "Experience CS 5.2 · Session 44",
+      "introStory": "In a book, everyone reads the same ending. In Scratch, YOUR player decides who to accuse—and the story branches!",
+      "helperPoster": {
+        "title": "Branching Flowchart",
+        "subtitle": "How a branching mystery flows:",
+        "items": [
+          {
+            "label": "Start Scene",
+            "detail": "Introduce the mystery and show the crime scene."
+          },
+          {
+            "label": "Clue Hunt",
+            "detail": "Player inspects 2 clues or questions 2 suspects."
+          },
+          {
+            "label": "Decision Point",
+            "detail": "Player chooses who to accuse (or which door to open)."
+          },
+          {
+            "label": "Branch A / Branch B",
+            "detail": "Correct culprit → Case Solved! Wrong suspect → Plot Twist / Try Again!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Branching narrative structure; Every branch needs an ending; Designing meaningful choices"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Synchronising Sprites & Broadcasts",
+      "subtitle": "Use `broadcast` and `when I receive` so characters take turns and scenes switch smoothly.",
+      "accentColor": "emerald",
+      "icon": "Radio",
+      "criterionIds": [
+        "8.2-code"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict8-3-1",
+          "conceptTag": "broadcast-vs-wait",
+          "conceptLabel": "Why Use Broadcasts?",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Events",
+          "criterionId": "8.2-code",
+          "oaId": "LO 2",
+          "saberBasico": "Event-driven broadcasts",
+          "prompt": "Detective says a line for 2 seconds, then Suspect should reply. Why is `broadcast [suspect_turn v]` better than guessing `wait (2) seconds` on the Suspect?",
+          "contextCard": {
+            "badge": "Timing Bug",
+            "title": "Two sprites talking",
+            "body": "If you later change the Detective's line to 4 seconds, a fixed `wait (2)` on the Suspect will overlap!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A broadcast triggers the Suspect right when the Detective finishes, even if you edit the dialogue length later.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because `wait` blocks are deleted in Scratch 3.0.",
+              "isCorrect": false,
+              "wrongHintBrief": "`wait` still exists, it's just harder to sync across sprites."
+            },
+            {
+              "id": "c",
+              "text": "Because broadcasts automatically translate English to Spanish.",
+              "isCorrect": false,
+              "wrongHintBrief": "Broadcasts send signals, not translations."
+            }
+          ],
+          "positiveFeedback": "Exactly! Broadcasts keep multiple sprites and backdrops in sync.",
+          "missionConnection": "Use `broadcast` whenever the scene or speaker changes.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-3-1-1",
+              "stepTitle": "Step 1 · Sync advantage",
+              "question": "What happens if you edit Sprite 1's `say` time when using `broadcast` right after it?",
+              "clue": "Think about when the broadcast runs.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The broadcast still fires right after Sprite 1 finishes speaking.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Zero timing drift."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sprite 2 talks before Sprite 1.",
+                  "isRightDirection": false,
+                  "feedback": "Broadcast runs sequentially after `say for secs`."
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Why Use Broadcasts?), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which pair of Scratch blocks works together like a walkie-talkie?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`broadcast [clue v]` and `when I receive [clue v]`",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`move (10) steps` and `turn (15) degrees`",
+                "isCorrect": false,
+                "wrongHintBrief": "Those are motion blocks."
+              },
+              {
+                "id": "rc",
+                "text": "`change [score v] by (1)` and `hide`",
+                "isCorrect": false,
+                "wrongHintBrief": "Those don't send messages between sprites."
+              }
+            ],
+            "positiveFeedback": "Yes! Walkie-talkie blocks = `broadcast` + `when I receive`!",
+            "socraticMiniHint": "Great mental model!"
+          }
+        },
+        {
+          "id": "c-ict8-3-2",
+          "conceptTag": "scene-switch",
+          "conceptLabel": "Switching Backdrops",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Stage",
+          "criterionId": "8.2-code",
+          "oaId": "LO 2",
+          "saberBasico": "Backdrop switching via broadcast",
+          "prompt": "When the player finds the library key, the Stage should switch to `Secret_Room`, and the Detective should move to the door. How should you code this?",
+          "contextCard": {
+            "badge": "Multi-Sprite Reaction",
+            "title": "Stage + Detective",
+            "body": "Both the Stage and the Detective need to react to the same event!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Key sprite sends `broadcast [enter_secret v]`; Stage has `when I receive [enter_secret v] -> switch backdrop`; Detective has `when I receive [enter_secret v] -> go to x: y:`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Put `switch backdrop` inside a `forever` loop with no broadcast.",
+              "isCorrect": false,
+              "wrongHintBrief": "That would freeze the backdrop forever!"
+            },
+            {
+              "id": "c",
+              "text": "Ask the user to manually click the Stage tab in Scratch.",
+              "isCorrect": false,
+              "wrongHintBrief": "Players should stay in game view!"
+            }
+          ],
+          "positiveFeedback": "Clean architecture! One broadcast can wake up both the Stage and multiple sprites.",
+          "missionConnection": "Let one broadcast coordinate the Stage and all sprites in that scene.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-3-2-1",
+              "stepTitle": "Step 1 · One-to-many signal",
+              "question": "Can more than one sprite (or the Stage) listen to the same `broadcast`?",
+              "clue": "Think of a school bell.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Yes! Any sprite with `when I receive [same_message v]` will react.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Like a school bell."
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, only one sprite can ever receive a broadcast.",
+                  "isRightDirection": false,
+                  "feedback": "Multiple listeners are one of Scratch's best features!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Switching Backdrops), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What happens if a sprite is supposed to appear ONLY in Scene 2?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`hide` it under `when green flag clicked`, and `show` it under `when I receive [scene2 v]`.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Leave it visible in Scene 1 too.",
+                "isCorrect": false,
+                "wrongHintBrief": "That spoils Scene 2!"
+              },
+              {
+                "id": "rc",
+                "text": "Delete the sprite after testing.",
+                "isCorrect": false,
+                "wrongHintBrief": "Then it won't exist at all!"
+              }
+            ],
+            "positiveFeedback": "Spot on! `hide` at start, `show` on broadcast.",
+            "socraticMiniHint": "Visibility discipline keeps scenes clean!"
+          }
+        },
+        {
+          "id": "c-ict8-3-3",
+          "conceptTag": "broadcast-wait",
+          "conceptLabel": "Broadcast and Wait",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Events",
+          "criterionId": "8.2-code",
+          "oaId": "LO 2",
+          "saberBasico": "Understanding broadcast and wait",
+          "prompt": "Look at these two blocks: `broadcast [intro v]` vs. `broadcast [intro v] and wait`. When should you use `broadcast [intro v] and wait`?",
+          "contextCard": {
+            "badge": "Block Comparison",
+            "title": "Events palette",
+            "body": "Sometimes the sender needs to pause until every receiver finishes its script."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "When the sender must wait until all `when I receive [intro v]` scripts finish before continuing.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "When you want the game to pause forever.",
+              "isCorrect": false,
+              "wrongHintBrief": "It resumes as soon as receivers finish!"
+            },
+            {
+              "id": "c",
+              "text": "When you want to delete the message.",
+              "isCorrect": false,
+              "wrongHintBrief": "It still sends the message."
+            }
+          ],
+          "positiveFeedback": "Pro coder move! `broadcast and wait` prevents scripts from racing ahead.",
+          "missionConnection": "Use `broadcast and wait` for smooth multi-character scenes.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-3-3-1",
+              "stepTitle": "Step 1 · Waiting for receivers",
+              "question": "What does `and wait` wait for?",
+              "clue": "Think about the sprites listening.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "All scripts triggered by `when I receive [intro v]` to finish.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Clean sequential flow."
+                },
+                {
+                  "id": "s1b",
+                  "text": "The user to unplug the Chromebook.",
+                  "isRightDirection": false,
+                  "feedback": "No! Just the receiving Scratch scripts."
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Broadcast and Wait), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Why did the Detective say 'Case Solved!' BEFORE the Suspect finished speaking?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Used `broadcast [suspect_speak v]` instead of `broadcast [suspect_speak v] and wait`.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Used too many costumes.",
+                "isCorrect": false,
+                "wrongHintBrief": "Costumes don't skip speech."
+              },
+              {
+                "id": "rc",
+                "text": "Forgot to save the project.",
+                "isCorrect": false,
+                "wrongHintBrief": "Saving doesn't change runtime order."
+              }
+            ],
+            "positiveFeedback": "Bingo! `broadcast and wait` fixes that race condition.",
+            "socraticMiniHint": "You're thinking like a real CS engineer!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Broadcasts",
+        "prompt": "Write down the exact broadcast message names you are using in your mystery (e.g. `scene2`, `accuse`)."
+      },
+      "sessionsRef": "Session 45 · Weeks 22–24",
+      "phase": "Experience CS 5.2 · Session 45",
+      "introStory": "If two sprites both use `when green flag clicked` → `say [Hello]`, they talk over each other! Broadcasts are the secret to perfect timing.",
+      "helperPoster": {
+        "title": "Broadcast & Turn-Taking",
+        "subtitle": "How sprites coordinate in Scratch:",
+        "items": [
+          {
+            "label": "Sprite 1 speaks",
+            "detail": "`say [Someone took the trophy!] for (2) secs`"
+          },
+          {
+            "label": "Send signal",
+            "detail": "`broadcast [scene2_clues v]` (or `broadcast [...] and wait`)"
+          },
+          {
+            "label": "Stage & Sprite 2 react",
+            "detail": "`when I receive [scene2_clues v]` → `switch backdrop to [Library v]` / `show`"
+          },
+          {
+            "label": "Rule",
+            "detail": "Never guess with `wait (4.5) secs` everywhere—use `broadcast`!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Event-driven broadcasts; Backdrop switching via broadcast; Understanding broadcast and wait"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "Interactive Clues & Ending Branches",
+      "subtitle": "Code clickable clues and the final `if / else` accusation branch.",
+      "accentColor": "amber",
+      "icon": "KeyRound",
+      "criterionIds": [
+        "8.2-code",
+        "8.3-dbg"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict8-4-1",
+          "conceptTag": "clue-click",
+          "conceptLabel": "Clickable Clue Sprite",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Interaction",
+          "criterionId": "8.2-code",
+          "oaId": "LO 2",
+          "saberBasico": "Clickable sprite clues",
+          "prompt": "You want players to click a magnifying glass or footprint sprite to read a clue. Which hat block starts that script?",
+          "contextCard": {
+            "badge": "Events Palette",
+            "title": "Choosing the right hat block",
+            "body": "The player clicks directly on the clue object on the Stage."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`when this sprite clicked`",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`when [space v] key pressed`",
+              "isCorrect": false,
+              "wrongHintBrief": "That waits for a keyboard key, not a mouse click on the sprite."
+            },
+            {
+              "id": "c",
+              "text": "`when backdrop switches to [Start v]`",
+              "isCorrect": false,
+              "wrongHintBrief": "That runs automatically on scene change, not on click."
+            }
+          ],
+          "positiveFeedback": "Spot on! `when this sprite clicked` makes any object interactive.",
+          "missionConnection": "Make 2–3 clues clickable in your investigation scene.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-4-1-1",
+              "stepTitle": "Step 1 · Hat block for clicks",
+              "question": "Which block listens for a mouse click on a specific sprite?",
+              "clue": "Check the Events category.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "`when this sprite clicked`",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Direct, intuitive interaction."
+                },
+                {
+                  "id": "s1b",
+                  "text": "`when green flag clicked`",
+                  "isRightDirection": false,
+                  "feedback": "Green flag only starts the whole project."
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Clickable Clue Sprite), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If a clue sprite should only be clickable in Scene 2, what should it do in Scene 1?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Stay `hide`n in Scene 1, because hidden sprites cannot be clicked!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Stay visible in Scene 1 with a giant arrow.",
+                "isCorrect": false,
+                "wrongHintBrief": "Then players can click it too early!"
+              },
+              {
+                "id": "rc",
+                "text": "Move off the screen forever.",
+                "isCorrect": false,
+                "wrongHintBrief": "`hide` is much cleaner!"
+              }
+            ],
+            "positiveFeedback": "Nice! Hidden sprites stay out of the way until needed.",
+            "socraticMiniHint": "Clean scene management!"
+          }
+        },
+        {
+          "id": "c-ict8-4-2",
+          "conceptTag": "accusation-branch",
+          "conceptLabel": "Coding the Accusation",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Logic",
+          "criterionId": "8.2-code",
+          "oaId": "LO 2",
+          "saberBasico": "if/else branching ending",
+          "prompt": "Look at this script: `ask [Who is the culprit? (Leo or Mia)] and wait` → `if <(answer) = [Mia]> then broadcast [win v] else broadcast [twist v]`. What happens if the player types `Leo`?",
+          "contextCard": {
+            "badge": "Trace the Branch",
+            "title": "Read the `if / else` block",
+            "body": "`answer` is `Leo`, so `<(answer) = [Mia]>` is FALSE."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "The `else` branch runs, sending `broadcast [twist v]`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The `then` branch runs, sending `broadcast [win v]`.",
+              "isCorrect": false,
+              "wrongHintBrief": "`Leo` does not equal `Mia`!"
+            },
+            {
+              "id": "c",
+              "text": "Both `win` and `twist` run at the same time.",
+              "isCorrect": false,
+              "wrongHintBrief": "`if / else` runs only ONE branch."
+            }
+          ],
+          "positiveFeedback": "Exact trace! `if / else` guarantees two distinct endings.",
+          "missionConnection": "Use `if / else` for your final accusation scene.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-4-2-1",
+              "stepTitle": "Step 1 · True vs. False",
+              "question": "When `answer` is `Leo`, is `<(answer) = [Mia]>` true or false?",
+              "clue": "Compare the two words.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "False, so Scratch jumps to `else`.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "True, because both are names.",
+                  "isRightDirection": false,
+                  "feedback": "Scratch checks exact text equality."
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Coding the Accusation), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Why is it smart to write `(Leo or Mia)` inside the `ask` prompt?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "So the player knows the exact spelling to type, preventing unfair mismatches.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because Scratch crashes if you don't use parentheses.",
+                "isCorrect": false,
+                "wrongHintBrief": "Parentheses are just for the player!"
+              },
+              {
+                "id": "rc",
+                "text": "To make the question longer.",
+                "isCorrect": false,
+                "wrongHintBrief": "Clarity helps players succeed."
+              }
+            ],
+            "positiveFeedback": "Yes! Clear prompts prevent frustrated players.",
+            "socraticMiniHint": "Great UX thinking!"
+          }
+        },
+        {
+          "id": "c-ict8-4-3",
+          "conceptTag": "variable-clue",
+          "conceptLabel": "Optional Clue Counter",
+          "type": "multiple_choice",
+          "typeLabel": "Variables & State",
+          "criterionId": "8.3-dbg",
+          "oaId": "LO 3",
+          "saberBasico": "Tracking clues found",
+          "prompt": "Suppose you add a `cluesFound` variable so the Detective says 'You have enough clues!' when `cluesFound = 2`. What bug happens if a player clicks the SAME footprint 2 times?",
+          "contextCard": {
+            "badge": "Double-Click Bug",
+            "title": "Testing edge cases",
+            "body": "Every click runs `change [cluesFound v] by (1)` unless you stop it!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`cluesFound` reaches 2 from a single clue! Fix it by hiding or using a `footprintChecked` variable.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Scratch automatically knows you already clicked it.",
+              "isCorrect": false,
+              "wrongHintBrief": "Scratch runs `when this sprite clicked` every time!"
+            },
+            {
+              "id": "c",
+              "text": "The variable resets to -1.",
+              "isCorrect": false,
+              "wrongHintBrief": "It keeps adding +1."
+            }
+          ],
+          "positiveFeedback": "Sharp bug-spotting! Preventing double-counting makes your game rock-solid.",
+          "missionConnection": "Think about edge cases like double-clicks when playtesting.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-4-3-1",
+              "stepTitle": "Step 1 · Preventing repeat clicks",
+              "question": "How can you stop a player from counting the same clue twice?",
+              "clue": "What happens if you `hide` it or disable it after 1 click?",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Hide the clue (or track a `checked` variable) after the first click.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Clean and bug-free."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Tell the player 'please don't click twice'.",
+                  "isRightDirection": false,
+                  "feedback": "Code should enforce rules, not just hope!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Optional Clue Counter), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you use `cluesFound`, what must you put under `when green flag clicked`?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`set [cluesFound v] to (0)`",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`change [cluesFound v] by (1)`",
+                "isCorrect": false,
+                "wrongHintBrief": "That starts at 1 instead of 0!"
+              },
+              {
+                "id": "rc",
+                "text": "Nothing—it resets itself.",
+                "isCorrect": false,
+                "wrongHintBrief": "Variables keep their old value until reset!"
+              }
+            ],
+            "positiveFeedback": "Spot on! Always reset variables at Green Flag.",
+            "socraticMiniHint": "Golden Scratch rule!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Branching Code",
+        "prompt": "Which block triggers your final accusation, and what are your two broadcast ending names?"
+      },
+      "sessionsRef": "Session 46 · Weeks 22–24",
+      "phase": "Experience CS 5.2 · Session 46",
+      "introStory": "Now your player investigates clues and makes the big accusation. Let's make sure the logic chooses the right ending every time!",
+      "helperPoster": {
+        "title": "Accusation Branch Pattern",
+        "subtitle": "How to code the final accusation:",
+        "items": [
+          {
+            "label": "Ask",
+            "detail": "`ask [Who took the trophy? Type LEO or MIA] and wait`"
+          },
+          {
+            "label": "Check",
+            "detail": "`if <(answer) = [MIA]> then` → `broadcast [ending_win v]`"
+          },
+          {
+            "label": "Else",
+            "detail": "`else` → `broadcast [ending_twist v]`"
+          },
+          {
+            "label": "Tip",
+            "detail": "Tell the player the exact words to type (LEO or MIA)!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Clickable sprite clues; if/else branching ending; Tracking clues found"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "Mystery Bug Hunt & Playtesting",
+      "subtitle": "Diagnose common Scratch mystery bugs: typos in broadcasts, missing resets, and overlapping sprites.",
+      "accentColor": "rose",
+      "icon": "Bug",
+      "criterionIds": [
+        "8.3-dbg"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict8-5-1",
+          "conceptTag": "replay-bug",
+          "conceptLabel": "The Replay Reset Bug",
+          "type": "multiple_choice",
+          "typeLabel": "Debugging",
+          "criterionId": "8.3-dbg",
+          "oaId": "LO 3",
+          "saberBasico": "Resetting state on Green Flag",
+          "prompt": "Your mystery works great the FIRST time. When you click the Green Flag to play AGAIN, the game starts in the `Secret_Room` backdrop and the Detective is missing! Why?",
+          "contextCard": {
+            "badge": "Bug Report #1",
+            "title": "Replay test failed",
+            "body": "It worked on run #1 because you left it on the Start backdrop before saving."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "You forgot `switch backdrop to [Start v]` and `show` under `when green flag clicked`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Scratch only allows each project to be played once.",
+              "isCorrect": false,
+              "wrongHintBrief": "Scratch projects can be replayed endlessly!"
+            },
+            {
+              "id": "c",
+              "text": "The Detective sprite ran away from the Chromebook.",
+              "isCorrect": false,
+              "wrongHintBrief": "It just stayed hidden from the end of run #1!"
+            }
+          ],
+          "positiveFeedback": "Classic replay bug squashed! Always test clicking Green Flag twice in a row.",
+          "missionConnection": "Make sure every sprite and the Stage have a clean Green Flag reset script.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-5-1-1",
+              "stepTitle": "Step 1 · Why run #2 failed",
+              "question": "Why did the game start in `Secret_Room` on the second play?",
+              "clue": "Where was the backdrop at the end of run #1?",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Run #1 ended on `Secret_Room`, and nothing switched it back at Green Flag.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Scratch remembers the last state."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because `Secret_Room` is alphabetical.",
+                  "isRightDirection": false,
+                  "feedback": "Order of backdrops doesn't auto-reset."
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The Replay Reset Bug), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What is the best test to prove your Green Flag reset works?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Play all the way to an ending, then click Green Flag and check that everything starts fresh.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Only test the first 2 seconds.",
+                "isCorrect": false,
+                "wrongHintBrief": "Later scenes change backdrops and visibility!"
+              },
+              {
+                "id": "rc",
+                "text": "Never click Green Flag twice.",
+                "isCorrect": false,
+                "wrongHintBrief": "Players always replay!"
+              }
+            ],
+            "positiveFeedback": "Exactly! Full-run + replay test.",
+            "socraticMiniHint": "Great QA habit!"
+          }
+        },
+        {
+          "id": "c-ict8-5-2",
+          "conceptTag": "typo-bug",
+          "conceptLabel": "The Silent Broadcast Bug",
+          "type": "multiple_choice",
+          "typeLabel": "Debugging",
+          "criterionId": "8.3-dbg",
+          "oaId": "LO 3",
+          "saberBasico": "Matching broadcast names",
+          "prompt": "The Detective sends `broadcast [case_solved v]`, but the Celebration sprite has `when I receive [case solved v]` (with a space instead of `_`). What happens?",
+          "contextCard": {
+            "badge": "Bug Report #2",
+            "title": "Nothing happens at the ending",
+            "body": "Look closely at the two message names!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Nothing happens! Scratch treats `case_solved` and `case solved` as two completely different messages.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Scratch guesses what you meant and runs it anyway.",
+              "isCorrect": false,
+              "wrongHintBrief": "Computers require exact matches!"
+            },
+            {
+              "id": "c",
+              "text": "The computer deletes both sprites.",
+              "isCorrect": false,
+              "wrongHintBrief": "It just silently ignores the mismatch."
+            }
+          ],
+          "positiveFeedback": "Hawk-eyed debugging! One space or typo breaks a broadcast.",
+          "missionConnection": "Check every `broadcast` dropdown and `when I receive` dropdown in your project.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-5-2-1",
+              "stepTitle": "Step 1 · Exact matching",
+              "question": "Why didn't `when I receive [case solved]` trigger?",
+              "clue": "Compare `case_solved` vs `case solved`.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The names don't match character-for-character.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because underscores aren't allowed in Scratch.",
+                  "isRightDirection": false,
+                  "feedback": "Underscores work fine—both blocks just have to match."
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The Silent Broadcast Bug), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "How can you avoid broadcast typos in Scratch?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Create the message once and pick it from the dropdown menu in every other block.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Type a slightly different name each time.",
+                "isCorrect": false,
+                "wrongHintBrief": "That causes bugs!"
+              },
+              {
+                "id": "rc",
+                "text": "Never use broadcasts.",
+                "isCorrect": false,
+                "wrongHintBrief": "Broadcasts are essential for multi-sprite scenes."
+              }
+            ],
+            "positiveFeedback": "Smart! Use the dropdown instead of retyping.",
+            "socraticMiniHint": "Pro Scratch habit!"
+          }
+        },
+        {
+          "id": "c-ict8-5-3",
+          "conceptTag": "layer-bug",
+          "conceptLabel": "Hidden Behind a Sprite",
+          "type": "multiple_choice",
+          "typeLabel": "Debugging",
+          "criterionId": "8.3-dbg",
+          "oaId": "LO 3",
+          "saberBasico": "Sprite layering and playtesting",
+          "prompt": "During playtesting, your classmate says: 'I clicked the key, but nothing happened!' You check and see the big Sofa sprite is sitting right on top of the Key. What fixes this?",
+          "contextCard": {
+            "badge": "Bug Report #3",
+            "title": "Layering / Clickability",
+            "body": "Two sprites overlap on the Stage."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Use `go to [front v] layer` on the Key (or move it beside the Sofa) so players can actually click it!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Tell the classmate to click harder on the Chromebook.",
+              "isCorrect": false,
+              "wrongHintBrief": "Click force doesn't pass through front sprites!"
+            },
+            {
+              "id": "c",
+              "text": "Delete the Key sprite.",
+              "isCorrect": false,
+              "wrongHintBrief": "Then the player can't find the clue!"
+            }
+          ],
+          "positiveFeedback": "Great UI debugging! Playtesters spot things the author overlooks.",
+          "missionConnection": "Always watch a classmate playtest your mystery without giving hints!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-5-3-1",
+              "stepTitle": "Step 1 · Layering fix",
+              "question": "If Sprite A covers Sprite B, which block brings Sprite B on top?",
+              "clue": "Check the Looks palette.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "`go to [front v] layer`",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Front layer receives the click."
+                },
+                {
+                  "id": "s1b",
+                  "text": "`set size to (100)%`",
+                  "isRightDirection": false,
+                  "feedback": "Size doesn't change layer order."
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Hidden Behind a Sprite), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "When a classmate playtests your game and gets stuck, what should you do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Watch silently, note where they got confused, and improve your clues/code.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Grab their mouse and play it for them.",
+                "isCorrect": false,
+                "wrongHintBrief": "You won't learn where the game is confusing!"
+              },
+              {
+                "id": "rc",
+                "text": "Blame them for not knowing your secret.",
+                "isCorrect": false,
+                "wrongHintBrief": "Good design makes it clear for any player."
+              }
+            ],
+            "positiveFeedback": "Gold-standard playtesting mindset!",
+            "socraticMiniHint": "Empathy makes better games!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Bug Squasher",
+        "prompt": "What bug did you (or your playtester) catch, and how did you fix it?"
+      },
+      "sessionsRef": "Session 47 · Weeks 22–24",
+      "phase": "Experience CS 5.2 · Session 47",
+      "introStory": "Playtesting with a classmate reveals bugs you never noticed! Let's practice squashing the top 3 mystery bugs.",
+      "helperPoster": {
+        "title": "Top 3 Mystery Bugs",
+        "subtitle": "Check these 3 things during playtesting:",
+        "items": [
+          {
+            "label": "1. Replay Reset",
+            "detail": "Does Green Flag reset backdrop to Start, `show`/`hide` every sprite, and reset variables?"
+          },
+          {
+            "label": "2. Exact Names",
+            "detail": "Does `broadcast [ending1]` match `when I receive [ending1]` letter-for-letter?"
+          },
+          {
+            "label": "3. Overlap",
+            "detail": "Do any sprites talk at the exact same second or block a clickable clue?"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Resetting state on Green Flag; Matching broadcast names; Sprite layering and playtesting"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "Mystery Showcase & Optional 3D Clue Prop",
+      "subtitle": "Polish credits, present your branching mystery, and optionally model a 3D clue prop in Tinkercad!",
+      "accentColor": "teal",
+      "icon": "Trophy",
+      "criterionIds": [
+        "8.3-dbg",
+        "8.1-plan"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict8-6-1",
+          "conceptTag": "showcase-check",
+          "conceptLabel": "Showcase Readiness",
+          "type": "multiple_choice",
+          "typeLabel": "Quality Check",
+          "criterionId": "8.1-plan",
+          "oaId": "LO 1",
+          "saberBasico": "Verifying both endings",
+          "prompt": "Before presenting your mystery to the class, what is the minimum you must verify?",
+          "contextCard": {
+            "badge": "Pre-Showcase Check",
+            "title": "Final test run",
+            "body": "Don't just test the winning path!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Test Green Flag reset, EVERY clue, AND both endings (win + plot twist) so no branch breaks live.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Only test the title screen.",
+              "isCorrect": false,
+              "wrongHintBrief": "The rest of the game could still crash!"
+            },
+            {
+              "id": "c",
+              "text": "Delete the `else` branch right before presenting.",
+              "isCorrect": false,
+              "wrongHintBrief": "Then it's no longer a branching story!"
+            }
+          ],
+          "positiveFeedback": "Ready for the spotlight! Testing all branches prevents live surprises.",
+          "missionConnection": "Run through both endings one last time before showcase.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-6-1-1",
+              "stepTitle": "Step 1 · Branch coverage",
+              "question": "Why test both the win AND twist endings?",
+              "clue": "Remember how `if/else` works.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "To prove both paths work without bugs.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Full branch coverage."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only the win ending matters.",
+                  "isRightDirection": false,
+                  "feedback": "Players will test all choices!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Showcase Readiness), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Where should you credit a classmate who voiced a character or a CC sound effect?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "In Scratch's **Notes and Credits** box.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nowhere—keep it secret.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always give credit!"
+              },
+              {
+                "id": "rc",
+                "text": "Inside the `score` variable.",
+                "isCorrect": false,
+                "wrongHintBrief": "Variables hold data, not credits."
+              }
+            ],
+            "positiveFeedback": "Right! Notes & Credits builds an ethical creator community.",
+            "socraticMiniHint": "Responsible creators always credit!"
+          }
+        },
+        {
+          "id": "c-ict8-6-2",
+          "conceptTag": "3d-clue-prop",
+          "conceptLabel": "Optional 3D Clue Prop",
+          "type": "multiple_choice",
+          "typeLabel": "3D Maker Extension",
+          "criterionId": "8.3-dbg",
+          "oaId": "LO 3",
+          "saberBasico": "Tinkercad 3D clue design",
+          "prompt": "You finished early and want to design a miniature 3D Magnifying Glass or Secret Key prop in Tinkercad for our 3D printer. What makes it print cleanly?",
+          "contextCard": {
+            "badge": "3D Print Rules",
+            "title": "Classroom 3D Printer",
+            "body": "Remember our 3D printing basics: flat base, grouped shapes, reasonable size."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Group all parts (`Ctrl+G`), keep a flat bottom on the workplane, and size around 50–70 mm.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leave the handle floating 10 mm in the air.",
+              "isCorrect": false,
+              "wrongHintBrief": "Floating parts fail on the 3D printer!"
+            },
+            {
+              "id": "c",
+              "text": "Make it 500 mm wide.",
+              "isCorrect": false,
+              "wrongHintBrief": "Way too big for a classroom print!"
+            }
+          ],
+          "positiveFeedback": "Maker pro! Flat base + grouped + 50–70 mm = clean classroom print.",
+          "missionConnection": "Export `.stl` if your teacher selects your prop for printing!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-6-2-1",
+              "stepTitle": "Step 1 · Avoiding print failure",
+              "question": "Why must every part touch the workplane or another solid part?",
+              "clue": "Think about gravity and melted plastic.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The printer cannot print plastic in mid-air without support.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Grounded geometry prints cleanly."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because Tinkercad only works in 2D.",
+                  "isRightDirection": false,
+                  "feedback": "Tinkercad is 3D, just needs grounded bases."
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Optional 3D Clue Prop), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which Tinkercad action fuses the ring and handle of a magnifying glass into one solid object?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Select both shapes and click **Group (`Ctrl+G`)**.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Paint them the same color without grouping.",
+                "isCorrect": false,
+                "wrongHintBrief": "Color doesn't fuse 3D meshes!"
+              },
+              {
+                "id": "rc",
+                "text": "Click Delete.",
+                "isCorrect": false,
+                "wrongHintBrief": "That removes the shapes!"
+              }
+            ],
+            "positiveFeedback": "Spot on! Group (`Ctrl+G`) merges the 3D mesh.",
+            "socraticMiniHint": "Great Tinkercad skill!"
+          }
+        },
+        {
+          "id": "c-ict8-6-3",
+          "conceptTag": "portfolio-save",
+          "conceptLabel": "Saving for ICT-11",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio Prep",
+          "criterionId": "8.3-dbg",
+          "oaId": "LO 3",
+          "saberBasico": "Curating Experience CS 5.2",
+          "prompt": "Why should you save your Scratch Mystery link and a screenshot of your debug fix right now?",
+          "contextCard": {
+            "badge": "Year 5 Portfolio",
+            "title": "Looking ahead to ICT-11",
+            "body": "In Term 3's final unit (ICT-11), you will showcase your best projects."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Because ICT-8 is one of your 3 Experience CS Scratch projects for the ICT-11 Digital Portfolio!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "So you can delete it tomorrow.",
+              "isCorrect": false,
+              "wrongHintBrief": "Keep it for the showcase!"
+            },
+            {
+              "id": "c",
+              "text": "Because Scratch deletes projects after 1 hour.",
+              "isCorrect": false,
+              "wrongHintBrief": "Saved projects stay in your account, but keeping the link organized helps!"
+            }
+          ],
+          "positiveFeedback": "Organized and showcase-ready! ICT-8 is in the bag.",
+          "missionConnection": "Head to the Scratch Mystery Story Studio to review your final blueprint.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict8-6-3-1",
+              "stepTitle": "Step 1 · Portfolio link",
+              "question": "Which units feed your ICT-11 showcase?",
+              "clue": "Remember our Experience CS trio.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "ICT-7 (Tour), ICT-8 (Mystery), and ICT-9 (Odds), plus pledges and robot!",
+                  "isRightDirection": true,
+                  "feedback": "Yes! All part of your Year 5 story."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only ICT-1.",
+                  "isRightDirection": false,
+                  "feedback": "All blocks come together in ICT-11!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict8-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Saving for ICT-11), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and story logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/story rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict8-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to unlock the **Scratch Mystery Story Studio**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Let's review our mystery design and self-assess.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, let's skip debugging.",
+                "isCorrect": false,
+                "wrongHintBrief": "Debugging is part of being a coder!"
+              },
+              {
+                "id": "rc",
+                "text": "Only if there are no choices.",
+                "isCorrect": false,
+                "wrongHintBrief": "Branching choices are the heart of ICT-8!"
+              }
+            ],
+            "positiveFeedback": "Let's go to the Studio!",
+            "socraticMiniHint": "Time to shine!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Case Closed",
+        "prompt": "What part of your Scratch Mystery are you proudest of (plot twist, broadcasts, debugging, or 3D prop)?"
+      },
+      "sessionsRef": "Session 48 · Weeks 22–24",
+      "phase": "Experience CS 5.2 · Session 48",
+      "introStory": "Case closed! Let's credit any remixed assets, present our mysteries, and—if you finished early—design a 3D clue prop (like a magnifying glass or secret key) in Tinkercad!",
+      "helperPoster": {
+        "title": "Showcase & 3D Prop Ready",
+        "subtitle": "Final checklist before saving to your ICT-11 portfolio:",
+        "items": [
+          {
+            "label": "Playtested 2×",
+            "detail": "Both endings tested + Green Flag replays cleanly."
+          },
+          {
+            "label": "Notes & Credits",
+            "detail": "Credit classmates, Scratch assets, or CC sounds used."
+          },
+          {
+            "label": "Optional 3D Prop",
+            "detail": "Tinkercad magnifying glass / key (~50 mm, flat base, grouped)."
+          },
+          {
+            "label": "Portfolio Link",
+            "detail": "Save your Scratch URL for ICT-11 Digital Portfolio!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Verifying both endings; Tinkercad 3D clue design; Curating Experience CS 5.2"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Scratch Mystery Story Studio",
+    "subtitle": "Choose your mystery format and case theme, and make 3 decisions on branching design, Scratch broadcasts, and debugging/3D prop.",
+    "intro": "Welcome to the Experience CS 5.2 Studio! Review your Branching Mystery across the 3 rubric dimensions (Mystery Blueprint, Broadcasts & Selection, Debugging & 3D Prop) before saving it for ICT-11.",
+    "formats": [
+      {
+        "id": "scratch-mystery",
+        "title": "Branching Scratch Mystery",
+        "subtitle": "Full Scratch project with suspects, clickable clues, broadcasts, and 2+ endings",
+        "icon": "GitBranch",
+        "strengths": "Interactive detective gameplay ready for classmates to playtest."
+      },
+      {
+        "id": "scratch-clue-3d",
+        "title": "Scratch Mystery + 3D Clue Prop",
+        "subtitle": "Scratch mystery paired with a Tinkercad 3D magnifying glass or secret key",
+        "icon": "Sparkles",
+        "strengths": "Connects Language Arts, Scratch coding, and our 3D printer!"
+      },
+      {
+        "id": "mystery-flowchart",
+        "title": "Story Map & Broadcast Script",
+        "subtitle": "Complete branching flowchart, suspect alibis, and broadcast table",
+        "icon": "FileText",
+        "strengths": "UDL-friendly planning view and solid Plan B backup."
+      }
+    ],
+    "topics": [
+      {
+        "id": "mystery-library",
+        "title": "The Missing Library Book",
+        "globalHook": "Libraries preserve shared knowledge—and every clue hides between the shelves.",
+        "personalHook": "2–3 school suspects, a bookmark clue, and a funny red herring.",
+        "badge": "School Case",
+        "emoji": "📚"
+      },
+      {
+        "id": "mystery-museum",
+        "title": "The Midnight Museum Clue",
+        "globalHook": "Museums protect cultural treasures using security logs and careful evidence.",
+        "personalHook": "Follow footprints and a secret key broadcast to unlock the gallery.",
+        "badge": "Museum Case",
+        "emoji": "🏛️"
+      },
+      {
+        "id": "mystery-robot",
+        "title": "The Vanished WeDo Sensor",
+        "globalHook": "Even maker labs need teamwork and honesty to keep shared robotics kits safe.",
+        "personalHook": "Solve who borrowed the motion sensor before the robotics showcase!",
+        "badge": "Maker Case",
+        "emoji": "🤖"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-ict8-1",
+        "order": 1,
+        "title": "Mystery blueprint & branching (S43–S44)",
+        "instruction": "Ensure your suspects, clues, and branching endings are clearly planned:",
+        "rubricDimensionId": "rub-plan",
+        "criterionId": "8.1-plan",
+        "tip": "Level 4: 2–3 suspects with specific alibis, real clues + 1 red herring, and 2+ logical endings.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "2–3 suspects + real clues + red herring + 2+ endings",
+            "previewText": "My mystery has 3 suspects with checkable alibis, 2 real clues, 1 harmless red herring, and 2 distinct endings (Case Solved + Plot Twist) mapped in a flowchart.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Rich, fair, and logically branched mystery.",
+            "imageSvgId": "mystery-map",
+            "attribution": "ICT-8 Studio · Branching Mystery Blueprint"
+          },
+          {
+            "id": "s1-3",
+            "label": "2 suspects, logical clues, and 2 endings",
+            "previewText": "Clear setting, 2 suspects, real clues, and 2 working endings.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Solid blueprint; add a clever red herring for Level 4.",
+            "imageSvgId": "mystery-map",
+            "attribution": "ICT-8 Studio · Mystery Blueprint"
+          },
+          {
+            "id": "s1-2",
+            "label": "1 suspect with no real player choice",
+            "previewText": "Story plays linearly from start to end without a decision point.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add a second suspect and an `if/else` choice!",
+            "imageSvgId": "mystery-broadcast",
+            "attribution": "ICT-8 Studio · Add branching"
+          },
+          {
+            "id": "s1-1",
+            "label": "No clear mystery, clues, or ending",
+            "previewText": "Random sprites talking with no plot or resolution.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Plan setting, suspects, and clues first.",
+            "imageSvgId": "mystery-alert",
+            "attribution": "Studio Alert · Missing blueprint"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict8-2",
+        "order": 2,
+        "title": "Scratch broadcasts & timing (S45–S46)",
+        "instruction": "Configure your Scratch events and `if/else` accusation logic:",
+        "rubricDimensionId": "rub-code",
+        "criterionId": "8.2-code",
+        "tip": "Level 4: exact `broadcast` / `broadcast and wait` signals, clean turn-taking, and clear `if/else` accusation.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Exact broadcasts + clean turn-taking + clear if/else accusation",
+            "previewText": "Sprites take turns via `say for secs` + `broadcast and wait`, hidden clues `show` only in Scene 2, and `ask (Leo or Mia) and wait` feeds `if/else` into two ending broadcasts.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Seamless event-driven Scratch storytelling.",
+            "imageSvgId": "mystery-broadcast",
+            "attribution": "ICT-8 Studio · Broadcast Flow"
+          },
+          {
+            "id": "s2-3",
+            "label": "Working broadcasts, turn-taking, and if/else ending",
+            "previewText": "Characters take turns cleanly and `if/else` triggers the right ending.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great coding; polish `broadcast and wait` and prompt hints for Level 4.",
+            "imageSvgId": "mystery-broadcast",
+            "attribution": "ICT-8 Studio · Broadcast Flow"
+          },
+          {
+            "id": "s2-2",
+            "label": "Overlapping dialogue or missing scene switch",
+            "previewText": "Characters talk at the same time because `wait` was guessed instead of using broadcasts.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Replace guessed `wait` blocks with `broadcast`!",
+            "imageSvgId": "mystery-map",
+            "attribution": "ICT-8 Studio · Sync bug"
+          },
+          {
+            "id": "s2-1",
+            "label": "No broadcasts or broken choice",
+            "previewText": "Player choices don't trigger new scenes or endings.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Connect `ask/wait` and `if/else` to ending broadcasts.",
+            "imageSvgId": "mystery-alert",
+            "attribution": "Studio Alert · Broken branching"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict8-3",
+        "order": 3,
+        "title": "Reset, debugging & 3D clue prop (S47–S48)",
+        "instruction": "Verify replayability, playtest debugging, and optional 3D prop:",
+        "rubricDimensionId": "rub-dbg",
+        "criterionId": "8.3-dbg",
+        "tip": "Level 4: Green Flag resets all sprites/backdrops, 2 playtests debugged, Notes & Credits complete (+ optional 3D prop).",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Zero replay bugs + 2× playtested + credits (+ 3D clue prop)",
+            "previewText": "Green Flag resets Start backdrop, sprite `show/hide`, and variables; I fixed every bug from 2 classmate playtests, wrote Notes & Credits, and optionally modeled a 50 mm Tinkercad 3D clue prop!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Showcase-ready, bug-free, and creative!",
+            "imageSvgId": "mystery-3d",
+            "attribution": "ICT-8 Studio · Debugged & 3D Prop"
+          },
+          {
+            "id": "s3-3",
+            "label": "Clean Green Flag reset + playtest debugging + credits",
+            "previewText": "Replays cleanly on Green Flag, playtested with a peer, and credited sources.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Very solid; test both endings twice or try the 3D prop for Level 4.",
+            "imageSvgId": "mystery-3d",
+            "attribution": "ICT-8 Studio · Showcase Ready"
+          },
+          {
+            "id": "s3-2",
+            "label": "Works once, breaks on second Green Flag click",
+            "previewText": "Starts on the wrong backdrop or missing sprite when replayed.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add `switch backdrop` and `show/hide` under Green Flag!",
+            "imageSvgId": "mystery-broadcast",
+            "attribution": "ICT-8 Studio · Replay bug"
+          },
+          {
+            "id": "s3-1",
+            "label": "Unfixed bugs or typo in broadcast names",
+            "previewText": "Broadcast names don't match and sprites cover clickable clues.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Check broadcast dropdowns and `go to front layer`.",
+            "imageSvgId": "mystery-alert",
+            "attribution": "Studio Alert · Unfixed bugs"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 48 · Experience CS 5.2 Self-Assessment",
+      "dianaPrompt": "Rate yourself honestly on the 3 areas of How to Program a Mystery and pick your takeaway:",
+      "dianaAxes": [
+        {
+          "id": "diana-plan",
+          "label": "Mystery blueprint & branching"
+        },
+        {
+          "id": "diana-code",
+          "label": "Broadcasts & turn-taking"
+        },
+        {
+          "id": "diana-dbg",
+          "label": "Replay reset & debugging"
+        }
+      ],
+      "exitTicketPrompt": "Final Coder Takeaway: Which branching-story habit will you carry into ICT-9 (What Are the Odds?)?",
+      "exitTicketChoices": [
+        "Always plan a flowchart with suspects, clues, and endings before coding in Scratch.",
+        "Use `broadcast` and `broadcast and wait` so sprites and backdrops stay in sync.",
+        "Test clicking Green Flag twice in a row to catch missing `show`/`hide` or backdrop resets.",
+        "Watch a classmate playtest silently to spot confusing prompts or hidden clues."
+      ]
+    }
+  }
+}
