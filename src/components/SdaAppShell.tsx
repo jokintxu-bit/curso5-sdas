@@ -13,7 +13,12 @@ import {
   progressRepository,
 } from '@/lib/storage';
 import { getSdaById } from '@/lib/sda-registry';
-import { normalizeCourseParam } from '@/lib/course';
+import {
+  getSdaLang,
+  normalizeCourseParam,
+  normalizeSubjectParam,
+  SubjectFilter,
+} from '@/lib/course';
 import { Header } from './Header';
 import { GlossaryModal } from './GlossaryModal';
 import { SdaCatalogView } from './SdaCatalogView';
@@ -31,6 +36,7 @@ type AppView = 'catalog' | 'home' | 'station' | 'simulator' | 'teacher';
 export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
   const [selectedSdaId, setSelectedSdaId] = useState<string | null>(null);
   const [selectedCourse, setSelectedCourse] = useState<string>('all');
+  const [selectedSubject, setSelectedSubject] = useState<SubjectFilter>('all');
   const [classroomMode, setClassroomMode] = useState<boolean>(false);
   const [progressBySda, setProgressBySda] = useState<Record<string, StudentSdaProgress>>({});
   const [hydrated, setHydrated] = useState(false);
@@ -40,7 +46,7 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
   const [glossaryOpen, setGlossaryOpen] = useState(false);
 
   // Hidrata progreso de todas las SdA activas y respeta enlaces de Classroom:
-  // /?curso=4, /?curso=5, /?sda=<id> y /?sda=<id>&modo=aula
+  // /?curso=4, /?curso=5, /?materia=ict&curso=5, /?sda=<id> y /?sda=<id>&modo=aula
   useEffect(() => {
     const map: Record<string, StudentSdaProgress> = {};
     for (const entry of catalogEntries) {
@@ -53,9 +59,11 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
     const params = new URLSearchParams(window.location.search);
     const sdaParam = params.get('sda');
     const courseParam = normalizeCourseParam(params.get('curso'));
+    const subjectParam = normalizeSubjectParam(params.get('materia') ?? params.get('subject'));
     const modoAula = params.get('modo')?.trim().toLowerCase() === 'aula';
 
     setSelectedCourse(courseParam ?? 'all');
+    setSelectedSubject(subjectParam);
     setClassroomMode(modoAula);
 
     if (sdaParam && getSdaById(sdaParam)) {
@@ -72,12 +80,16 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
   function syncUrl(options: {
     sdaId: string | null;
     course: string;
+    subject: SubjectFilter;
     modoAula: boolean;
   }) {
     if (typeof window === 'undefined') return;
     const params = new URLSearchParams();
     if (options.sdaId) {
       params.set('sda', options.sdaId);
+    }
+    if (options.subject && options.subject !== 'all') {
+      params.set('materia', options.subject);
     }
     if (options.course && options.course !== 'all') {
       params.set('curso', options.course);
@@ -91,7 +103,12 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
 
   function handleSelectCourse(course: string) {
     setSelectedCourse(course);
-    syncUrl({ sdaId: selectedSdaId, course, modoAula: classroomMode });
+    syncUrl({ sdaId: selectedSdaId, course, subject: selectedSubject, modoAula: classroomMode });
+  }
+
+  function handleSelectSubject(subject: SubjectFilter) {
+    setSelectedSubject(subject);
+    syncUrl({ sdaId: selectedSdaId, course: selectedCourse, subject, modoAula: classroomMode });
   }
 
   function handleSelectSda(sdaId: string) {
@@ -104,7 +121,7 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
     }));
     setActiveStationId(null);
     setActiveView('home');
-    syncUrl({ sdaId, course: selectedCourse, modoAula: classroomMode });
+    syncUrl({ sdaId, course: selectedCourse, subject: selectedSubject, modoAula: classroomMode });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -113,11 +130,12 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
     setSelectedSdaId(null);
     setActiveStationId(null);
     setActiveView('catalog');
-    syncUrl({ sdaId: null, course: selectedCourse, modoAula: false });
+    syncUrl({ sdaId: null, course: selectedCourse, subject: selectedSubject, modoAula: false });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   const activeSda = selectedSdaId ? getSdaById(selectedSdaId) : null;
+  const activeLang = activeSda ? getSdaLang(activeSda) : selectedSubject === 'ict' ? 'en' : 'es';
   const activeProgress =
     activeSda && progressBySda[activeSda.id]
       ? progressBySda[activeSda.id]
@@ -212,6 +230,7 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
         easyRead={easyRead}
         classroomMode={classroomMode}
         activeCourse={selectedCourse !== 'all' ? selectedCourse : null}
+        lang={activeLang}
         onToggleEasyRead={() => setEasyRead((v) => !v)}
         onOpenGlossary={() => setGlossaryOpen(true)}
         onGoCatalog={handleGoCatalog}
@@ -225,20 +244,25 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
       <main className="mx-auto max-w-6xl px-4 sm:px-6 pt-6">
         {!hydrated ? (
           <div className="py-20 text-center text-sm font-semibold text-slate-500">
-            Cargando Biblioteca de Situaciones de Aprendizaje...
+            {activeLang === 'en'
+              ? 'Loading Learning Situations Library...'
+              : 'Cargando Biblioteca de Situaciones de Aprendizaje...'}
           </div>
         ) : activeView === 'catalog' || !activeSda || !activeProgress ? (
           <SdaCatalogView
             entries={catalogEntries}
             progressBySda={progressBySda}
             selectedCourse={selectedCourse}
+            selectedSubject={selectedSubject}
             onSelectCourse={handleSelectCourse}
+            onSelectSubject={handleSelectSubject}
             onSelectSda={handleSelectSda}
           />
         ) : activeView === 'home' ? (
           <MissionHome
             sda={activeSda}
             progress={activeProgress}
+            lang={activeLang}
             onUpdateAlias={handleUpdateAlias}
             onSelectStation={(stId) => {
               setActiveStationId(stId);
@@ -254,9 +278,10 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
           <StationWorkspace
             key={`${activeSda.id}-${activeStation.id}`}
             station={activeStation}
+            lang={activeLang}
             nextStationTitle={
               nextStation
-                ? `Estación ${nextStation.order}: ${nextStation.title}`
+                ? `${activeLang === 'en' ? 'Station' : 'Estación'} ${nextStation.order}: ${nextStation.title}`
                 : activeSda.finalSimulator.title
             }
             onRecordAttempt={handleRecordAttempt}
@@ -280,6 +305,7 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
           <FinalSimulator
             key={activeSda.id}
             sda={activeSda}
+            lang={activeLang}
             studentAlias={activeProgress.studentAlias}
             initialResult={activeProgress.simulatorResult}
             onSaveResult={handleSaveSimulator}
@@ -293,6 +319,7 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
             key={activeSda.id}
             sda={activeSda}
             progress={activeProgress}
+            lang={activeLang}
             onLoadDemo={handleLoadDemo}
             onResetProgress={handleResetProgress}
             onBackToMap={() => {
@@ -311,7 +338,12 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
                 <strong>
                   {activeSda.code} · {activeSda.title}
                 </strong>{' '}
-                — {activeSda.subject} ({activeSda.grade}) · Marco LOMLOE
+                — {activeSda.subject} ({activeSda.grade}) ·{' '}
+                {activeLang === 'en' ? 'IB PYP / LOMLOE' : 'Marco LOMLOE'}
+              </>
+            ) : activeLang === 'en' ? (
+              <>
+                <strong>Learning Situations Platform · IB PYP / LOMLOE</strong> — Primary Education
               </>
             ) : (
               <>
@@ -321,8 +353,9 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
             )}
           </p>
           <p>
-            Motor Socrático Determinista · 100% libre de IA generativa en tiempo real · Datos
-            locales
+            {activeLang === 'en'
+              ? 'Deterministic Socratic Engine · 100% free of live generative AI · Local data'
+              : 'Motor Socrático Determinista · 100% libre de IA generativa en tiempo real · Datos locales'}
           </p>
         </div>
       </footer>
@@ -331,6 +364,7 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
         <GlossaryModal
           open={glossaryOpen}
           items={activeSda.glossary}
+          lang={activeLang}
           onClose={() => setGlossaryOpen(false)}
         />
       )}

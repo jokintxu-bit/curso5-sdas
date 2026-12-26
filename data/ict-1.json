@@ -1,0 +1,2845 @@
+{
+  "id": "ict-1",
+  "code": "ICT-1",
+  "title": "Healthy Habits",
+  "subtitle": "Discover how apps and games are designed to grab your attention, and create a Family Device-Free Moments Plan.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "5.º de Primaria · Year 5",
+  "trimester": "Term 1 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Common Sense Digital Citizenship · Who We Are",
+  "mission": {
+    "badge": "Mission ICT-1 · Digital Well-Being Lab",
+    "headline": "Spot design tricks and build your Family Device-Free Moments Plan!",
+    "contextStory": "Have you ever opened a tablet for five minutes and looked up thirty minutes later? That is not an accident! Apps, videos, and games use clever design tricks—like autoplay, red badges, and streaks—to keep us tapping. In this 6-session unit, you will become a Digital Attention Detective, play the Tricky Tech Game, and talk with your family (Carpool Conversations) to build a real Device-Free Moments Plan.",
+    "challengeQuestion": "How does recognizing attention-grabbing design tricks help us make healthier choices and protect device-free time?",
+    "finalProductTitle": "Family Device-Free Moments Plan",
+    "finalProductDescription": "A realistic family agreement created from your Carpool Conversations at home, naming clear device-free times and spaces, the design tricks you want to resist, and practical rules everyone in the family can follow—and review at the end of Year 5.",
+    "emotionalPause": "Carpool Conversations at home: talking about screens is not about blaming anyone (adults get hooked by design tricks too!). Listen to each other with respect and choose realistic rules everyone agrees to test.",
+    "campBaseNote": "Complete all 6 stations (Sessions 1–6) to unlock the Final Studio and build your Family Device-Free Moments Plan. If you miss a question, the Socratic Tutor will guide you step by step."
+  },
+  "glossary": [
+    {
+      "term": "Device-Free Moment",
+      "definition": "A planned time or place where everyone puts phones, tablets, and consoles away so we can focus on people, rest, or play.",
+      "example": "Dinner time, homework time, or 30 minutes before sleeping—no screens on the table or next to the bed.",
+      "supportNote": "ES: Momento sin pantallas · Carpool Talk: Device-free time at home"
+    },
+    {
+      "term": "Design Trick",
+      "definition": "A feature built into an app, video platform, or game on purpose to keep your eyes and fingers on the screen longer.",
+      "example": "Autoplay starting the next video in 5 seconds, or a bright red badge with a number.",
+      "supportNote": "ES: Truco de diseño digital · ATL: Critical Thinking"
+    },
+    {
+      "term": "Autoplay & Infinite Scroll",
+      "definition": "Design tricks that remove natural stopping points so videos or posts never end unless you decide to close the app.",
+      "example": "Finishing one short video and immediately seeing the next one start without tapping anything.",
+      "supportNote": "ES: Reproducción automática y desplazamiento infinito"
+    },
+    {
+      "term": "Red Flag Feeling",
+      "definition": "An inner signal—like feeling annoyed, tired, worried, or finding it hard to stop—that tells you a screen habit is not feeling healthy.",
+      "example": "Feeling grumpy when someone asks you to pause a game because you might lose a daily streak.",
+      "supportNote": "ES: Señal de alerta emocional (cómo te hace sentir la pantalla)"
+    },
+    {
+      "term": "Resist Strategy",
+      "definition": "A concrete action or setting you use to beat a design trick and stay in control of your time.",
+      "example": "Turning off autoplay, using a 15-minute timer, or charging tablets outside the bedroom.",
+      "supportNote": "ES: Estrategia para resistir trucos · ATL: Self-Management"
+    },
+    {
+      "term": "Carpool Conversation",
+      "definition": "A short, friendly question to discuss with your family on the way to school or at home so everyone helps build the plan.",
+      "example": "Asking your parents: 'What design tricks catch your attention on your phone?'",
+      "supportNote": "ES: Conversación en familia (tarea de conexión casa-colegio)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CD-LOMLOE",
+      "title": "Digital Competence & Healthy Digital Habits (LOMLOE)",
+      "officialText": "Use digital devices safely, healthily, and responsibly, recognizing how persuasive interface design influences attention and applying self-regulation strategies to protect physical and emotional well-being."
+    },
+    {
+      "id": "ATL-SM",
+      "title": "IB PYP ATL · Self-Management & Organization",
+      "officialText": "Manage time, attention, and personal habits effectively; reflect on screen-free routines and organize realistic family agreements."
+    },
+    {
+      "id": "ATL-CT",
+      "title": "IB PYP ATL · Critical Thinking & Creativity",
+      "officialText": "Analyze persuasive design tricks in digital media, evaluate their effect on behavior, and design creative strategies or mockups to resist distraction."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "1.1-dfm",
+      "competencyId": "ATL-SM",
+      "oaId": "LO1",
+      "oaTitle": "Reflect on screen time and identify meaningful device-free moments at home and school",
+      "saberBasico": "S1 · Self-management: spotting Red Flag Feelings and choosing healthy screen-free moments (Carpool: Device-free time at home)",
+      "block": "IB PYP · Who We Are (S1)",
+      "descriptors": [
+        "CPSAA1",
+        "CD4",
+        "ATL-Self-Management"
+      ],
+      "classroomRisk": "Students only say 'screens are bad' without noticing when screens are actually useful vs. when we need device-free moments.",
+      "teacherInterventionTip": "Use concrete daily moments (meals, bedtime, homework, outdoor play) and distinguish active creation on Chromebooks from passive endless scrolling."
+    },
+    {
+      "id": "1.2-plan",
+      "competencyId": "ATL-SM",
+      "oaId": "LO2",
+      "oaTitle": "Organize a realistic Family Device-Free Moments Plan from Carpool Conversations",
+      "saberBasico": "S2 · Organization: defining clear times, places, and shared rules with family (Carpool: Family screen plan)",
+      "block": "IB PYP · Who We Are (S2)",
+      "descriptors": [
+        "CCL1",
+        "CPSAA4",
+        "ATL-Organization"
+      ],
+      "classroomRisk": "Writing impossible rules ('0 minutes of screens forever') that the family will break in two days.",
+      "teacherInterventionTip": "Require specific 'when + where + who' rules agreed with family, so the plan can actually be reviewed at the end of the year."
+    },
+    {
+      "id": "1.3-spot",
+      "competencyId": "ATL-CT",
+      "oaId": "LO3",
+      "oaTitle": "Identify digital design tricks (autoplay, infinite scroll, streaks, red badges, pop-up rewards)",
+      "saberBasico": "S3 · Critical thinking: analyzing how apps capture attention (Carpool: Spotting design tricks)",
+      "block": "Digital Citizenship · Design Tricks (S3)",
+      "descriptors": [
+        "CD4",
+        "STEM4",
+        "ATL-Critical-Thinking"
+      ],
+      "classroomRisk": "Thinking apps get us hooked 'just because they are fun' without naming the exact design mechanism.",
+      "teacherInterventionTip": "Project real UI examples on the board (autoplay countdown, red notification dot, streak flame) and ask: 'What does this button want you to do?'"
+    },
+    {
+      "id": "1.4-create",
+      "competencyId": "ATL-CT",
+      "oaId": "LO4",
+      "oaTitle": "Design or explain examples of distractors to understand how persuasive UI works",
+      "saberBasico": "S4 · Creativity: creating mockups of design tricks and explaining their target behavior (Carpool: What tricks catch my attention?)",
+      "block": "Digital Citizenship · Design Tricks (S4)",
+      "descriptors": [
+        "CCEC3",
+        "CD3",
+        "ATL-Creativity"
+      ],
+      "classroomRisk": "Drawing a pretty app screen without showing the actual attention hook (no timer, no reward loop, no nudge).",
+      "teacherInterventionTip": "Ask each pair to label the exact 'hook' on their mockup ('This countdown forces you not to stop') before sharing."
+    },
+    {
+      "id": "1.5-game",
+      "competencyId": "CD-LOMLOE",
+      "oaId": "LO5",
+      "oaTitle": "Recognize distraction dynamics collaboratively in the Tricky Tech Game",
+      "saberBasico": "S5 · Collaboration: testing how notifications, FOMO, and rewards compete for attention (Carpool: Tech games at home)",
+      "block": "Digital Well-Being · Tricky Tech Game (S5)",
+      "descriptors": [
+        "CCL5",
+        "CPSAA3",
+        "CD4"
+      ],
+      "classroomRisk": "Treating the game only as a race without pausing to notice which trick distracted the team.",
+      "teacherInterventionTip": "Pause after each round of Tricky Tech Game for 60 seconds: 'Which trick made your team lose focus?'"
+    },
+    {
+      "id": "1.6-resist",
+      "competencyId": "CD-LOMLOE",
+      "oaId": "LO6",
+      "oaTitle": "Apply concrete strategies to resist design tricks and stay in control",
+      "saberBasico": "S6 · Reflection: practical resistance strategies (turn off autoplay, focus timers, device parking) (Carpool: How to resist tricks)",
+      "block": "Digital Well-Being · Resistance & Reflection (S6)",
+      "descriptors": [
+        "CD4",
+        "CPSAA5",
+        "CC1"
+      ],
+      "classroomRisk": "Giving vague advice ('just have willpower') instead of changing the environment or app settings.",
+      "teacherInterventionTip": "Push for environment/settings fixes: turning off autoplay, muting non-human notifications, and parking devices outside bedrooms."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-dfm",
+      "criterionId": "1.1-dfm",
+      "dimension": "Awareness of screen habits",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Lists 'no screens' without noticing feelings or daily moments."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Names one screen-free moment but gives a general reason."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Identifies Red Flag Feelings and concrete device-free moments."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Distinguishes healthy creative screen use from mindless scrolling using Red Flag Feelings."
+        }
+      ]
+    },
+    {
+      "id": "rub-spot",
+      "criterionId": "1.3-spot",
+      "dimension": "Spotting design tricks",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Cannot name specific app features that grab attention."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Names one trick (like notifications) without explaining how it works."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Correctly identifies autoplay, infinite scroll, streaks, and badges."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains clearly how each design trick removes stopping points or triggers urgency."
+        }
+      ]
+    },
+    {
+      "id": "rub-create",
+      "criterionId": "1.4-create",
+      "dimension": "Analyzing & modeling distractors",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Draws an app screen with no attention hook."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Includes a distractor but cannot explain why it hooks users."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Models a clear design trick and labels the hook."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Models a realistic design trick and pairs it with a counter-design that helps users pause."
+        }
+      ]
+    },
+    {
+      "id": "rub-resist",
+      "criterionId": "1.6-resist",
+      "dimension": "Strategies to resist tricks",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Relies only on vague 'willpower' ('I will try harder')."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Suggests one simple action without connecting it to a trick."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Proposes concrete settings or environment changes to beat specific tricks."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Matches each design trick to a realistic, testable habit or setting change."
+        }
+      ]
+    },
+    {
+      "id": "rub-plan",
+      "criterionId": "1.2-plan",
+      "dimension": "Family Device-Free Plan",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Plan is missing or has unrealistic rules ('0 screens ever')."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Plan has general wishes without clear times, places, or family input."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Realistic plan built from Carpool Conversations with clear times and spaces."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Specific, shared family agreement (when, where, who, and how to check at year-end)."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-device-free-s1",
+      "order": 1,
+      "title": "Creating Device-Free Moments (Part 1)",
+      "subtitle": "Notice Red Flag Feelings and reflect on when putting screens away helps us feel better",
+      "phase": "Self-Management (Session 1 · ATL)",
+      "sessionsRef": "Session 1 · Carpool: Device-free time at home",
+      "icon": "Compass",
+      "accentColor": "amber",
+      "criterionIds": [
+        "1.1-dfm"
+      ],
+      "oaIds": [
+        "LO1"
+      ],
+      "saberBasicoSummary": "Self-management: recognizing Red Flag Feelings and choosing healthy screen-free moments at home and school.",
+      "introStory": "In Session 1 we ask a big question: are all screen moments the same? Using our Chromebooks to code or research is active and helpful, but sometimes a screen gives us a 'Red Flag Feeling'—we feel tired, grumpy, or stuck. Let's learn to spot those moments!",
+      "helperPoster": {
+        "title": "Classroom Poster · Red Flag Feelings (S1)",
+        "subtitle": "Check how your body and mood feel with screens",
+        "items": [
+          {
+            "label": "ACTIVE VS. PASSIVE",
+            "detail": "Using a Chromebook to create or learn is different from watching endless clips without thinking."
+          },
+          {
+            "label": "RED FLAG FEELING",
+            "detail": "Feeling annoyed, tired, left out, or finding it hard to stop when someone calls you."
+          },
+          {
+            "label": "CARPOOL TALK (HOME)",
+            "detail": "Ask your family: 'When is our best device-free time at home?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict1-1-1",
+          "conceptTag": "red-flag-feeling",
+          "conceptLabel": "Recognize a Red Flag Feeling during screen use",
+          "type": "case-analysis",
+          "typeLabel": "Session 1 · Self-Management",
+          "criterionId": "1.1-dfm",
+          "oaId": "LO1",
+          "saberBasico": "S1 · Self-management: spotting Red Flag Feelings (Creating Device-Free Moments Part 1)",
+          "prompt": "Leo plays a tablet game before dinner. When his dad says 'Time to eat!', Leo feels angry and shouts 'Just five more minutes!' even though he has already played for 40 minutes. What is Leo experiencing?",
+          "contextCard": {
+            "badge": "Session 1 · Common Sense Case",
+            "title": "Dinner Time Check-In",
+            "body": "Our feelings give us clues about whether our screen habit is healthy right now.",
+            "highlight": "Listen to your mood!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A Red Flag Feeling: feeling grumpy and unable to stop is a signal to pause and switch to a device-free moment.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Nothing important: shouting at dinner just means he loves games.",
+              "isCorrect": false,
+              "wrongHintBrief": "Feeling angry when asked to stop is a classic clue that a screen is pulling too hard."
+            },
+            {
+              "id": "c",
+              "text": "He needs to play 40 more minutes to feel calm.",
+              "isCorrect": false,
+              "wrongHintBrief": "More screen time usually makes it even harder to stop."
+            }
+          ],
+          "positiveFeedback": "Spot on! Noticing a Red Flag Feeling early helps you take back control before an argument starts.",
+          "missionConnection": "In your Family Plan, dinner can be a clear device-free moment for everyone.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-1-1-1",
+              "stepTitle": "Step 1 · Notice the clue",
+              "question": "How did Leo feel when his dad called him to dinner?",
+              "clue": "Look at his reaction.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Angry and unable to stop.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly—that uncomfortable feeling is a clue."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Relaxed and ready to eat.",
+                  "isRightDirection": false,
+                  "feedback": "Read again: he shouted 'Just five more minutes!'."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-1-1-2",
+              "stepTitle": "Step 2 · Name the signal",
+              "question": "What do we call that inner clue that a screen habit isn't feeling healthy?",
+              "clue": "Check the classroom poster.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "A Red Flag Feeling.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Now pick the right answer."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An infinite scroll.",
+                  "isRightDirection": false,
+                  "feedback": "Infinite scroll is an app feature, not a feeling."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-1-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Spot the signal",
+            "prompt": "Which situation shows a Red Flag Feeling?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Maya feels tired and her eyes hurt, yet she keeps watching videos late at night.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Maya uses her Chromebook for 15 minutes to make a science slide and closes it.",
+                "isCorrect": false,
+                "wrongHintBrief": "That is active, balanced use."
+              },
+              {
+                "id": "rc",
+                "text": "Maya plays football outside with friends without her phone.",
+                "isCorrect": false,
+                "wrongHintBrief": "That is a healthy device-free moment."
+              }
+            ],
+            "positiveFeedback": "Great catch! Tired eyes and not being able to stop are clear Red Flag Feelings.",
+            "socraticMiniHint": "Look for the situation where someone feels bad or stuck."
+          }
+        },
+        {
+          "id": "c-ict1-1-2",
+          "conceptTag": "active-vs-passive",
+          "conceptLabel": "Distinguish healthy/active tech use from moments that need a screen-free boundary",
+          "type": "classification",
+          "typeLabel": "Screen Check (S1)",
+          "criterionId": "1.1-dfm",
+          "oaId": "LO1",
+          "saberBasico": "S1 · Balanced tech use vs. device-free moments",
+          "prompt": "Your class sorts daily moments on Chromebooks and tablets. Which moment is the BEST candidate to turn into a Device-Free Moment?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Having tablets on the table during family meals while everyone stares at different screens.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Using a Chromebook in class to program a Scratch quiz with your partner.",
+              "isCorrect": false,
+              "wrongHintBrief": "That is active, creative learning during ICT."
+            },
+            {
+              "id": "c",
+              "text": "Video-calling your grandparents who live in another city for 15 minutes.",
+              "isCorrect": false,
+              "wrongHintBrief": "Connecting with family far away is purposeful use."
+            }
+          ],
+          "positiveFeedback": "Great choice! Mealtime is one of the best device-free moments because everyone can actually talk and connect.",
+          "missionConnection": "You will bring this idea to your Carpool Conversation: 'Device-free time at home'.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-1-2-1",
+              "stepTitle": "Step 1 · Compare purpose",
+              "question": "In which option are people together in the same room ignoring each other?",
+              "clue": "Look at the table.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "At family meals with tablets on the table.",
+                  "isRightDirection": true,
+                  "feedback": "Right! That hurts real-life connection."
+                },
+                {
+                  "id": "s1b",
+                  "text": "In ICT class with Scratch.",
+                  "isRightDirection": false,
+                  "feedback": "In ICT class you are collaborating on a project."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-1-2-2",
+              "stepTitle": "Step 2 · Choose the boundary",
+              "question": "So which moment should become a Device-Free Moment?",
+              "clue": "Protect mealtime!",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Family meals without tablets on the table.",
+                  "isRightDirection": true,
+                  "feedback": "Perfect! Select that option."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Programming in Scratch.",
+                  "isRightDirection": false,
+                  "feedback": "Scratch in ICT is purposeful learning."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-1-2",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Pick the device-free time",
+            "prompt": "Which time of day is MOST important to keep device-free for good sleep?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "The 30 minutes right before going to sleep.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "During ICT robotics lab.",
+                "isCorrect": false,
+                "wrongHintBrief": "We need tablets/Chromebooks to program our LEGO WeDo 2.0 robots."
+              },
+              {
+                "id": "rc",
+                "text": "While checking the school bus schedule with a parent.",
+                "isCorrect": false,
+                "wrongHintBrief": "That is a quick, useful task."
+              }
+            ],
+            "positiveFeedback": "Smart! Bright screens before bed make it harder for your brain to fall asleep.",
+            "socraticMiniHint": "Think about when your brain needs to rest."
+          }
+        },
+        {
+          "id": "c-ict1-1-3",
+          "conceptTag": "carpool-s1",
+          "conceptLabel": "Prepare a respectful Carpool Conversation at home",
+          "type": "decision",
+          "typeLabel": "Carpool Conversation (S1)",
+          "criterionId": "1.1-dfm",
+          "oaId": "LO1",
+          "saberBasico": "S1 · Home-school connection: Device-free time at home",
+          "prompt": "Your homework is a Carpool Conversation: 'Device-free time at home'. Which question opens the best conversation with your parents?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S1",
+            "title": "Talking at home",
+            "body": "Remember: adults also check phones too much sometimes! The goal is teamwork, not blaming.",
+            "highlight": "Question: Device-free time at home"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'When do you think we all enjoy talking most as a family, and could we make that a device-free time for everyone?'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'You are always on your phone! Give me my tablet now!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Blaming starts an argument instead of a team plan."
+            },
+            {
+              "id": "c",
+              "text": "'I don't want to talk about screens at all.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Skipping the conversation means your plan won't match your real home."
+            }
+          ],
+          "positiveFeedback": "Awesome teamwork! Asking respectfully invites the whole family—kids and adults—to join the plan.",
+          "missionConnection": "Your family's answers will shape Step 1 of your Family Plan in the Final Studio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-1-3-1",
+              "stepTitle": "Step 1 · Check the tone",
+              "question": "Does blaming parents help build a family agreement?",
+              "clue": "Think about teamwork.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, a respectful question works much better.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Look for the question that includes everyone."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, shouting works best.",
+                  "isRightDirection": false,
+                  "feedback": "Shouting usually makes people defensive."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-1-3-2",
+              "stepTitle": "Step 2 · Include everyone",
+              "question": "Which option invites the whole family to pick a screen-free moment together?",
+              "clue": "Look at the first question.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The one asking when everyone enjoys talking most.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Select it."
+                },
+                {
+                  "id": "s2b",
+                  "text": "The one refusing to talk.",
+                  "isRightDirection": false,
+                  "feedback": "That skips the Carpool Conversation."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-1-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Family teamwork",
+            "prompt": "Why should parents ALSO follow the device-free moment at dinner?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Because device-free moments work best when everyone in the family shares the same habit.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because only adults use phones.",
+                "isCorrect": false,
+                "wrongHintBrief": "Kids and adults both use screens."
+              },
+              {
+                "id": "rc",
+                "text": "Because rules are only for grown-ups.",
+                "isCorrect": false,
+                "wrongHintBrief": "Rules are for the whole family team."
+              }
+            ],
+            "positiveFeedback": "Teamwork! When everyone puts devices away, nobody feels left out.",
+            "socraticMiniHint": "Think about fairness and modeling good habits."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Carpool Talk",
+        "prompt": "Tonight, ask your family: 'What is one device-free moment we already enjoy, and what is one new moment we could try this week?'"
+      }
+    },
+    {
+      "id": "e2-family-plan-s2",
+      "order": 2,
+      "title": "Creating Device-Free Moments (Part 2)",
+      "subtitle": "Organize a realistic Family Screen Plan with clear times, places, and shared rules",
+      "phase": "Organization (Session 2 · ATL)",
+      "sessionsRef": "Session 2 · Carpool: Family screen plan",
+      "icon": "Users",
+      "accentColor": "teal",
+      "criterionIds": [
+        "1.2-plan"
+      ],
+      "oaIds": [
+        "LO2"
+      ],
+      "saberBasicoSummary": "Organization: turning reflections into a specific, realistic Family Device-Free Moments Plan (when, where, who).",
+      "introStory": "In Session 2 we bring our Carpool Conversation ideas back to class and organize them into a real Family Screen Plan. A good plan is not 'zero screens forever'—it has clear times, clear spaces, and rules that everyone can actually keep!",
+      "helperPoster": {
+        "title": "Classroom Poster · A Good Family Plan (S2)",
+        "subtitle": "Specific + Realistic = A plan that works",
+        "items": [
+          {
+            "label": "1. CLEAR TIME",
+            "detail": "Say exact moments: 'During dinner' or 'After 20:30 on school nights'."
+          },
+          {
+            "label": "2. CLEAR PLACE",
+            "detail": "Choose a 'Device Parking Spot' outside the bedroom (like the kitchen shelf)."
+          },
+          {
+            "label": "3. REALISTIC FOR ALL",
+            "detail": "Avoid impossible rules ('never touch a screen'). Agree on rules kids and adults can keep."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict1-2-1",
+          "conceptTag": "realistic-rule",
+          "conceptLabel": "Distinguish a realistic family rule from an impossible one",
+          "type": "decision",
+          "typeLabel": "Family Screen Plan (S2)",
+          "criterionId": "1.2-plan",
+          "oaId": "LO2",
+          "saberBasico": "S2 · Organization: writing realistic device-free rules (Creating Device-Free Moments Part 2)",
+          "prompt": "Three students draft a rule for their Family Device-Free Moments Plan. Remembering our classroom tip ('avoid impossible rules'), which rule is Level 4?",
+          "contextCard": {
+            "badge": "Session 2 · Organization",
+            "title": "Testing your plan",
+            "body": "Your plan will be reviewed at the end of Year 5 to see if your family actually kept it!",
+            "highlight": "Make it specific and realistic."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'All phones and tablets stay on the hallway charging shelf during dinner and from 20:30 until morning—for kids and parents.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Nobody in my house will ever use any screen for the rest of the year.'",
+              "isCorrect": false,
+              "wrongHintBrief": "That is impossible—you even need Chromebooks for school homework!"
+            },
+            {
+              "id": "c",
+              "text": "'We will try to be better with screens sometimes.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Too vague! It doesn't say when, where, or what to do."
+            }
+          ],
+          "positiveFeedback": "Level 4 rule! It names the exact time, the exact place (hallway shelf), and includes the whole family.",
+          "missionConnection": "This exact structure will make your final Family Plan strong and testable.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-2-1-1",
+              "stepTitle": "Step 1 · Check if possible",
+              "question": "Can a family really have '0 screens for the whole year' when you need Chromebooks for school?",
+              "clue": "Think about homework.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, that rule is unrealistic.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Now check the other two."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, easily.",
+                  "isRightDirection": false,
+                  "feedback": "You use Chromebooks every week in Year 5!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-2-1-2",
+              "stepTitle": "Step 2 · Check if specific",
+              "question": "Which remaining rule names a clear place and clear times?",
+              "clue": "Hallway shelf + dinner + 20:30.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The first one.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select it."
+                },
+                {
+                  "id": "s2b",
+                  "text": "The 'try to be better sometimes' one.",
+                  "isRightDirection": false,
+                  "feedback": "'Sometimes' is too vague to check at the end of the year."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-2-1",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Make it specific",
+            "prompt": "Improve this vague rule: 'Less tablet on weekends.' Which version is specific?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'No tablets before 10:00 on Saturday and Sunday so we can have breakfast together.'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'Be good with the tablet.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Still vague—no time or action."
+              },
+              {
+                "id": "rc",
+                "text": "'Throw the tablet in the bin.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Unrealistic!"
+              }
+            ],
+            "positiveFeedback": "Clear, kind, and easy to follow!",
+            "socraticMiniHint": "Include a specific time and a positive reason."
+          }
+        },
+        {
+          "id": "c-ict1-2-2",
+          "conceptTag": "device-parking",
+          "conceptLabel": "Use environment design (Device Parking Spot) to support the plan",
+          "type": "case-analysis",
+          "typeLabel": "Environment Design (S2)",
+          "criterionId": "1.2-plan",
+          "oaId": "LO2",
+          "saberBasico": "S2 · Organizing spaces to protect device-free moments",
+          "prompt": "Nora's family agreed on 'no screens in bed', but Nora still checks her tablet at night because it charges right next to her pillow. What organizational fix solves this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Move the charger to a shared 'Device Parking Spot' in the living room or kitchen before bedtime.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Hide the tablet under the pillow so she can't see it.",
+              "isCorrect": false,
+              "wrongHintBrief": "If it is under the pillow, notifications will still wake her up."
+            },
+            {
+              "id": "c",
+              "text": "Ask her little brother to guard her bedroom door.",
+              "isCorrect": false,
+              "wrongHintBrief": "Moving the charger is simpler and builds independence."
+            }
+          ],
+          "positiveFeedback": "Smart environment design! When the charger lives outside the bedroom, resisting late-night scrolling is effortless.",
+          "missionConnection": "Adding a Device Parking Spot is one of the best pieces of any Family Plan.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-2-2-1",
+              "stepTitle": "Step 1 · Find the problem",
+              "question": "Why does Nora still check the tablet in bed?",
+              "clue": "Where is the charger?",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Because the charger is right next to her pillow.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! How do we fix the space?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because the tablet is broken.",
+                  "isRightDirection": false,
+                  "feedback": "No, it's about where the tablet sleeps."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-2-2-2",
+              "stepTitle": "Step 2 · Fix the space",
+              "question": "Where should the tablet charge at night?",
+              "clue": "Outside the bedroom.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "In a shared Device Parking Spot in the living room or kitchen.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Pick that answer."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Under her pillow.",
+                  "isRightDirection": false,
+                  "feedback": "That keeps it right next to her."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-2-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Bedroom rule",
+            "prompt": "What is the best place to charge Chromebooks and phones overnight?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A shared charging station in the kitchen or hallway.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "On your nightstand next to your bed.",
+                "isCorrect": false,
+                "wrongHintBrief": "Nightstands tempt you to check alerts at night."
+              },
+              {
+                "id": "rc",
+                "text": "Inside your school backpack while zipped.",
+                "isCorrect": false,
+                "wrongHintBrief": "Devices shouldn't charge inside closed bags (and it's unsafe/gets hot)."
+              }
+            ],
+            "positiveFeedback": "Safe and healthy!",
+            "socraticMiniHint": "Keep screens sleeping outside the bedroom."
+          }
+        },
+        {
+          "id": "c-ict1-2-3",
+          "conceptTag": "year-end-check",
+          "conceptLabel": "Plan how to review the Family Plan at the end of the year",
+          "type": "decision",
+          "typeLabel": "Year-End Review (S2)",
+          "criterionId": "1.2-plan",
+          "oaId": "LO2",
+          "saberBasico": "S2 · Self-management: checking follow-through over time",
+          "prompt": "Remember our program: your Family Plan will be reviewed at the end of Year 5 (ICT-11). Which habit helps your family check if the plan is really working?",
+          "contextCard": {
+            "badge": "ICT-1 → ICT-11 Bridge",
+            "title": "Long-term check",
+            "body": "A plan only works if you look at it again together."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Put the signed plan on the fridge and do a quick 5-minute family check-in every Sunday.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Fold the paper inside a drawer and forget it until June.",
+              "isCorrect": false,
+              "wrongHintBrief": "Out of sight, out of mind!"
+            },
+            {
+              "id": "c",
+              "text": "Never change the plan even if a rule doesn't fit.",
+              "isCorrect": false,
+              "wrongHintBrief": "Good plans can be adjusted together if something is too hard."
+            }
+          ],
+          "positiveFeedback": "Great planning! Keeping the plan visible and doing a weekly check-in makes it a real habit.",
+          "missionConnection": "You will bring this evidence into your Digital Portfolio in ICT-11.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-2-3-1",
+              "stepTitle": "Step 1 · Keep it visible",
+              "question": "Where should the Family Plan live so everyone remembers it?",
+              "clue": "Somewhere everyone sees daily.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "On the fridge or a family board.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Hidden in a drawer.",
+                  "isRightDirection": false,
+                  "feedback": "If nobody sees it, nobody remembers the rules."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-2-3-2",
+              "stepTitle": "Step 2 · Check progress",
+              "question": "How often should the family check if the plan is working?",
+              "clue": "A short weekly habit.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "A quick 5-minute check-in every Sunday.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Pick that answer."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Never look at it until June.",
+                  "isRightDirection": false,
+                  "feedback": "Waiting until June means forgetting the plan."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-2-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Adjusting the plan",
+            "prompt": "What if after two weeks a rule doesn't fit your family's schedule?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Talk together at your Sunday check-in and adjust the time so it stays realistic.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Quit the whole plan forever.",
+                "isCorrect": false,
+                "wrongHintBrief": "Adjusting a rule is much smarter than quitting."
+              },
+              {
+                "id": "rc",
+                "text": "Blame each other.",
+                "isCorrect": false,
+                "wrongHintBrief": "Plans are about teamwork."
+              }
+            ],
+            "positiveFeedback": "Flexible and realistic!",
+            "socraticMiniHint": "Review and adjust together."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Your Family Draft",
+        "prompt": "Write down one time and one place your family will keep device-free this week. Where will you hang your plan?"
+      }
+    },
+    {
+      "id": "e3-design-tricks-s3",
+      "order": 3,
+      "title": "Understanding Design Tricks (Part 1)",
+      "subtitle": "Become an Attention Detective: spot autoplay, infinite scroll, streaks, and red badges",
+      "phase": "Critical Thinking (Session 3 · ATL)",
+      "sessionsRef": "Session 3 · Carpool: Spotting design tricks",
+      "icon": "Search",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "1.3-spot"
+      ],
+      "oaIds": [
+        "LO3"
+      ],
+      "saberBasicoSummary": "Critical thinking: identifying persuasive UI design tricks (autoplay, infinite scroll, streaks, red badges, pop-up rewards).",
+      "introStory": "In Session 3 we put on our detective glasses! Apps and games are built by teams of engineers whose job is to keep us tapping. Let's inspect real screen tricks and ask: 'What does this button want my brain to do?'",
+      "helperPoster": {
+        "title": "Classroom Poster · 4 Big Design Tricks (S3)",
+        "subtitle": "Ask: What does this feature want me to do?",
+        "items": [
+          {
+            "label": "AUTOPLAY & INFINITE SCROLL",
+            "detail": "Removes stopping points: the next video or post loads before you even decide."
+          },
+          {
+            "label": "RED BADGES & ALERTS",
+            "detail": "Bright red dots and '9+' numbers make your brain feel urgency to tap right now."
+          },
+          {
+            "label": "STREAKS & POP-UP REWARDS",
+            "detail": "Daily fire icons or mystery chests make you fear losing progress (FOMO) if you take a day off."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict1-3-1",
+          "conceptTag": "spot-autoplay-scroll",
+          "conceptLabel": "Identify autoplay and infinite scroll as tricks that remove stopping points",
+          "type": "source-reading",
+          "typeLabel": "Spot the Trick (S3)",
+          "criterionId": "1.3-spot",
+          "oaId": "LO3",
+          "saberBasico": "S3 · Critical thinking: how autoplay and infinite scroll remove stopping points",
+          "prompt": "You finish watching a 3-minute science video. Before you can put the tablet down, a countdown says 'Next video in 3... 2... 1...' and starts playing automatically. What trick is this, and why is it used?",
+          "contextCard": {
+            "badge": "Session 3 · UI Inspection",
+            "title": "No Stopping Point",
+            "body": "In a book, the page ends and you decide whether to turn it. Many apps remove that pause.",
+            "highlight": "Look at the countdown."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Autoplay: it removes the natural stopping point so you keep watching without making a conscious choice.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A broken tablet button that needs repair.",
+              "isCorrect": false,
+              "wrongHintBrief": "It is not a bug—the app was programmed that way on purpose!"
+            },
+            {
+              "id": "c",
+              "text": "A healthy reminder to take a break.",
+              "isCorrect": false,
+              "wrongHintBrief": "Actually, it does the opposite: it skips the break."
+            }
+          ],
+          "positiveFeedback": "Detective work! Autoplay removes the moment where you would normally stop and ask, 'Do I want to keep watching?'",
+          "missionConnection": "In your Family Plan, turning off autoplay is a quick, powerful win.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-3-1-1",
+              "stepTitle": "Step 1 · Bug or feature?",
+              "question": "Is the 'Next video in 3... 2... 1...' countdown an accident or programmed on purpose?",
+              "clue": "Think about app designers.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Programmed on purpose to keep you watching.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Now what is it called?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "A bug.",
+                  "isRightDirection": false,
+                  "feedback": "It's a famous design trick."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-3-1-2",
+              "stepTitle": "Step 2 · Name the trick",
+              "question": "What is this trick called when videos play one after another automatically?",
+              "clue": "Auto + play.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Autoplay.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Pick the full explanation."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Red badge.",
+                  "isRightDirection": false,
+                  "feedback": "A red badge is a notification dot, not a video countdown."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-3-1",
+            "type": "source-reading",
+            "typeLabel": "Reinforcement · Infinite scroll",
+            "prompt": "You swipe down a feed of funny clips and the page NEVER reaches a bottom. What trick is this?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Infinite scroll: there is no bottom of the page, so your brain never gets a 'finished' signal.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A streak flame.",
+                "isCorrect": false,
+                "wrongHintBrief": "Streaks count days in a row, not endless scrolling."
+              },
+              {
+                "id": "rc",
+                "text": "Device parking.",
+                "isCorrect": false,
+                "wrongHintBrief": "Device parking is a healthy habit, not an app trick."
+              }
+            ],
+            "positiveFeedback": "Exact match! Without a 'Page 1 / Page 2' end, it's easy to lose track of time.",
+            "socraticMiniHint": "Notice how the page never ends."
+          }
+        },
+        {
+          "id": "c-ict1-3-2",
+          "conceptTag": "spot-streaks-badges",
+          "conceptLabel": "Explain how streaks and red badges trigger urgency or FOMO",
+          "type": "classification",
+          "typeLabel": "Urgency & FOMO (S3)",
+          "criterionId": "1.3-spot",
+          "oaId": "LO3",
+          "saberBasico": "S3 · Critical thinking: streaks, red badges, and fear of missing out",
+          "prompt": "Your game shows a bright red '12!' badge and a message: 'Play in the next 10 minutes or lose your 15-day streak!' What is this design trick doing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Using red badges and streak pressure (FOMO) to create fake urgency so you play right now instead of resting.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Helping you organize your school homework.",
+              "isCorrect": false,
+              "wrongHintBrief": "Games use streaks to pull you back even when you had planned to stop."
+            },
+            {
+              "id": "c",
+              "text": "Saving your tablet battery.",
+              "isCorrect": false,
+              "wrongHintBrief": "Playing more uses more battery, not less."
+            }
+          ],
+          "positiveFeedback": "Sharp thinking! Red badges and streak countdowns create fake urgency so you act fast without thinking.",
+          "missionConnection": "Spotting fake urgency helps you stay calm during the Tricky Tech Game in Session 5.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-3-2-1",
+              "stepTitle": "Step 1 · Check the feeling",
+              "question": "When an app says 'Play now or lose your 15-day streak!', what feeling does it push?",
+              "clue": "Fear of losing out.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Urgency and fear of missing out (FOMO).",
+                  "isRightDirection": true,
+                  "feedback": "Exactly!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Calmness and patience.",
+                  "isRightDirection": false,
+                  "feedback": "It tries to rush you!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-3-2-2",
+              "stepTitle": "Step 2 · Choose the match",
+              "question": "Which answer explains red badges and streak pressure?",
+              "clue": "Look at the first option.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The one about fake urgency and streak pressure.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Select it."
+                },
+                {
+                  "id": "s2b",
+                  "text": "The one about battery.",
+                  "isRightDirection": false,
+                  "feedback": "Battery has nothing to do with streaks."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-3-2",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Why red?",
+            "prompt": "Why do most notification dots use bright RED instead of soft gray?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Because red catches our eye immediately and signals 'urgent! tap me!'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because gray doesn't work on screens.",
+                "isCorrect": false,
+                "wrongHintBrief": "Screens show any color; red is chosen for psychology."
+              },
+              {
+                "id": "rc",
+                "text": "Because red means 'device-free time'.",
+                "isCorrect": false,
+                "wrongHintBrief": "Red dots pull you IN, not away."
+              }
+            ],
+            "positiveFeedback": "Correct! Designers pick bright red because human brains react fast to it.",
+            "socraticMiniHint": "Think about traffic lights and emergency signs."
+          }
+        },
+        {
+          "id": "c-ict1-3-3",
+          "conceptTag": "carpool-s3",
+          "conceptLabel": "Connect design tricks to everyday family use",
+          "type": "case-analysis",
+          "typeLabel": "Carpool: Spotting Design Tricks (S3)",
+          "criterionId": "1.3-spot",
+          "oaId": "LO3",
+          "saberBasico": "S3 · Carpool Conversation: Spotting design tricks with family",
+          "prompt": "In your Carpool Conversation, your mom says: 'I only picked up my phone to check the weather, and 20 minutes later I was still reading news headlines!' Which design trick most likely kept her scrolling?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S3",
+            "title": "Spotting design tricks",
+            "body": "Even adults get caught by design tricks on phones and news apps."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Infinite scroll and recommended 'You might also like...' links at the bottom of the weather page.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The phone's calculator app.",
+              "isCorrect": false,
+              "wrongHintBrief": "A calculator has no endless feed."
+            },
+            {
+              "id": "c",
+              "text": "A device-free dinner rule.",
+              "isCorrect": false,
+              "wrongHintBrief": "That would help her stop, not keep scrolling."
+            }
+          ],
+          "positiveFeedback": "Great connection! News and social apps place recommended links and infinite scroll right next to simple tools like weather.",
+          "missionConnection": "Sharing this with your family makes everyone a team of Attention Detectives.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-3-3-1",
+              "stepTitle": "Step 1 · Trace what happened",
+              "question": "She opened the phone for one quick task (weather), then kept reading for 20 minutes. What pulled her in?",
+              "clue": "Endless links and feeds.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Infinite scroll and 'You might also like' recommendations.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The phone charger.",
+                  "isRightDirection": false,
+                  "feedback": "A charger doesn't show news headlines."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-3-3-2",
+              "stepTitle": "Step 2 · Confirm the match",
+              "question": "Which option names those exact two design tricks?",
+              "clue": "Look at the first choice.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The one about infinite scroll and recommended links.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select it."
+                },
+                {
+                  "id": "s2b",
+                  "text": "The calculator app.",
+                  "isRightDirection": false,
+                  "feedback": "A calculator has no news feed."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-3-3",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Mystery chest",
+            "prompt": "A game gives you a free 'daily mystery box' every time you log in, even if you don't feel like playing. What trick is that?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A variable/pop-up reward designed to build a daily check-in habit.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A device-free moment.",
+                "isCorrect": false,
+                "wrongHintBrief": "It pulls you back onto the device."
+              },
+              {
+                "id": "rc",
+                "text": "A homework reminder.",
+                "isCorrect": false,
+                "wrongHintBrief": "Mystery boxes are game rewards, not schoolwork."
+              }
+            ],
+            "positiveFeedback": "You spotted the reward loop!",
+            "socraticMiniHint": "Think about why games give daily login prizes."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Attention Detective",
+        "prompt": "Ask at home tonight: 'What design trick caught someone in our family this week?'"
+      }
+    },
+    {
+      "id": "e4-design-tricks-s4",
+      "order": 4,
+      "title": "Understanding Design Tricks (Part 2)",
+      "subtitle": "Think like a designer: model a distractor and design a healthy 'pause button' counter-trick",
+      "phase": "Creativity (Session 4 · ATL)",
+      "sessionsRef": "Session 4 · Carpool: What tricks catch my attention?",
+      "icon": "Sparkles",
+      "accentColor": "rose",
+      "criterionIds": [
+        "1.4-create"
+      ],
+      "oaIds": [
+        "LO4"
+      ],
+      "saberBasicoSummary": "Creativity: modeling a design trick (the hook) and designing a healthy counter-design that helps users pause.",
+      "introStory": "In Session 4 we flip the tables! In pairs, we sketch our own 'distractor card' or app mockup to see from the inside how designers hook attention—and then we invent a 'healthy UI' fix that gives power back to the user.",
+      "helperPoster": {
+        "title": "Classroom Poster · Inside the Designer's Mind (S4)",
+        "subtitle": "To beat a trick, understand how it is built",
+        "items": [
+          {
+            "label": "THE HOOK",
+            "detail": "Every distractor has a trigger (red dot, sound, timer) + a reward (new clip, points, surprise)."
+          },
+          {
+            "label": "LABEL THE TRICK",
+            "detail": "When you sketch a distractor, clearly label what it makes the user do (tap, stay, hurry)."
+          },
+          {
+            "label": "HEALTHY COUNTER-UI",
+            "detail": "Good design can also help us stop: 'You've watched 3 videos—time for a stretch?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict1-4-1",
+          "conceptTag": "label-the-hook",
+          "conceptLabel": "Identify the exact attention hook in a student-created app mockup",
+          "type": "case-analysis",
+          "typeLabel": "Design Lab (S4)",
+          "criterionId": "1.4-create",
+          "oaId": "LO4",
+          "saberBasico": "S4 · Creativity: labeling the hook in a distractor mockup (Understanding Design Tricks Part 2)",
+          "prompt": "In Session 4, two teams sketch a fake app screen to show how distractors work. Remembering our classroom tip ('label the exact hook'), which mockup reaches Level 3–4?",
+          "contextCard": {
+            "badge": "Session 4 · Teacher Note",
+            "title": "Classroom Risk",
+            "body": "Drawing a pretty app without explaining the attention hook stays at Level 1–2.",
+            "highlight": "Show the hook + how it works!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Team A draws a bright red '99+' bell, an autoplay countdown, and labels them: 'This forces urgency and removes the stopping point.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Team B draws a nice blue mountain wallpaper with no buttons or labels.",
+              "isCorrect": false,
+              "wrongHintBrief": "A plain wallpaper has no attention hook."
+            },
+            {
+              "id": "c",
+              "text": "Team C writes 'Apps are cool' on a blank page.",
+              "isCorrect": false,
+              "wrongHintBrief": "That doesn't model any design trick."
+            }
+          ],
+          "positiveFeedback": "Designer-level work! Team A shows the exact UI triggers and explains what behavior they push.",
+          "missionConnection": "Knowing how hooks are built helps you recognize them instantly in real life.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-4-1-1",
+              "stepTitle": "Step 1 · Check for a hook",
+              "question": "Which team actually put persuasive UI features (like badges or countdowns) in their sketch?",
+              "clue": "Compare Team A and Team B.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Team A, with the red '99+' bell and autoplay countdown.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Did they also label it?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Team B, with the mountain wallpaper.",
+                  "isRightDirection": false,
+                  "feedback": "A mountain wallpaper doesn't hook anyone."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-4-1-2",
+              "stepTitle": "Step 2 · Check the label",
+              "question": "Did Team A explain WHY those features hook the user?",
+              "clue": "Look at their note.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Yes: urgency + removing the stopping point.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select Team A."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No, they didn't write anything.",
+                  "isRightDirection": false,
+                  "feedback": "Read again: they labeled both!"
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-4-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Explain the hook",
+            "prompt": "A student adds a 'Limited Time! 00:59 left!' banner to their mockup. What label explains this hook?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'Countdown timer: creates fake urgency so you tap without thinking.'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'Wallpaper: makes the screen look pretty.'",
+                "isCorrect": false,
+                "wrongHintBrief": "A countdown timer is about urgency, not decoration."
+              },
+              {
+                "id": "rc",
+                "text": "'Pause button: helps you rest.'",
+                "isCorrect": false,
+                "wrongHintBrief": "A countdown rushes you instead of helping you rest."
+              }
+            ],
+            "positiveFeedback": "Clear, accurate designer label!",
+            "socraticMiniHint": "Ask: what does a 59-second timer make you feel?"
+          }
+        },
+        {
+          "id": "c-ict1-4-2",
+          "conceptTag": "counter-design",
+          "conceptLabel": "Design a healthy 'counter-UI' feature that helps users pause",
+          "type": "editing-lab",
+          "typeLabel": "Healthy Counter-UI (S4)",
+          "criterionId": "1.4-create",
+          "oaId": "LO4",
+          "saberBasico": "S4 · Creativity: turning a manipulative UI into a respectful, healthy design",
+          "prompt": "How could a video app redesign its 'Next video in 3... 2... 1...' screen so it respects your attention (Level 4 counter-design)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Stop automatically after each video and show a calm button: 'Video finished. Take a 2-minute stretch or tap Play Next if you choose.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Make the countdown faster: 'Next video in 0.5 seconds!'",
+              "isCorrect": false,
+              "wrongHintBrief": "That makes the trap even stronger."
+            },
+            {
+              "id": "c",
+              "text": "Hide the Back button so you can't leave.",
+              "isCorrect": false,
+              "wrongHintBrief": "Trapping the user is the opposite of healthy design."
+            }
+          ],
+          "positiveFeedback": "Level 4 counter-design! Giving the user a clear pause and a conscious choice puts humans back in charge.",
+          "missionConnection": "You can look for settings like 'Turn off Autoplay' in your real apps at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-4-2-1",
+              "stepTitle": "Step 1 · Goal of healthy UI",
+              "question": "Should healthy design rush you or give you a calm pause to choose?",
+              "clue": "Humans in charge.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Give a calm pause to choose.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Which option does that?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Rush you in 0.5 seconds.",
+                  "isRightDirection": false,
+                  "feedback": "Rushing takes away your choice."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-4-2-2",
+              "stepTitle": "Step 2 · Pick the redesign",
+              "question": "Which option gives a calm pause and an honest choice?",
+              "clue": "Check the first option.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Stopping automatically and asking if you want to play next.",
+                  "isRightDirection": true,
+                  "feedback": "Perfect! Select it."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Hiding the Back button.",
+                  "isRightDirection": false,
+                  "feedback": "Hiding the Back button traps the user."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-4-2",
+            "type": "editing-lab",
+            "typeLabel": "Reinforcement · Calm notification",
+            "prompt": "How could a game redesign its notifications to be respectful?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Send one quiet summary per day at a time you choose, with no red emergency dots.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Buzz every 5 minutes with loud sounds.",
+                "isCorrect": false,
+                "wrongHintBrief": "That interrupts homework and sleep."
+              },
+              {
+                "id": "rc",
+                "text": "Send fake messages saying your friends are mad at you.",
+                "isCorrect": false,
+                "wrongHintBrief": "That is manipulative and unkind."
+              }
+            ],
+            "positiveFeedback": "Respectful design!",
+            "socraticMiniHint": "Healthy tech waits for YOU, not the other way around."
+          }
+        },
+        {
+          "id": "c-ict1-4-3",
+          "conceptTag": "carpool-s4",
+          "conceptLabel": "Reflect on which personal tricks catch your attention most",
+          "type": "decision",
+          "typeLabel": "Carpool: What Catches My Attention? (S4)",
+          "criterionId": "1.4-create",
+          "oaId": "LO4",
+          "saberBasico": "S4 · Self-awareness: identifying personal attention triggers",
+          "prompt": "For the Carpool Conversation 'What tricks catch my attention?', which reflection shows real self-awareness?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S4",
+            "title": "What tricks catch my attention?",
+            "body": "Different people get hooked by different tricks: sounds, streaks, funny thumbnails, or pop-ups."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Thumbnail pictures with shocked faces and big arrows always make me tap, even when I was about to close the tablet.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Nothing ever catches my attention because I have superpowers.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Design tricks are tested on millions of people—everyone notices them sometimes!"
+            },
+            {
+              "id": "c",
+              "text": "'I don't know, I never look at screens.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Even in school we use Chromebooks—be honest about what tempts you."
+            }
+          ],
+          "positiveFeedback": "Honest self-awareness! Naming the exact trick that tempts you (like clickbait thumbnails) makes it much easier to resist.",
+          "missionConnection": "Knowing your own weak spot helps you pick the best strategy in the Final Studio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-4-3-1",
+              "stepTitle": "Step 1 · Be honest & specific",
+              "question": "Which student names a real, specific trigger they noticed?",
+              "clue": "Shocked-face thumbnails + big arrows.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first student.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Naming your trigger is step 1 to beating it."
+                },
+                {
+                  "id": "s1b",
+                  "text": "The 'superpowers' student.",
+                  "isRightDirection": false,
+                  "feedback": "Nobody is immune to persuasive design without noticing it first."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-4-3-2",
+              "stepTitle": "Step 2 · Why it helps",
+              "question": "Why is naming your personal trigger useful?",
+              "clue": "You know what to watch out for.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "It makes it easier to pause before tapping.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Pick the first answer."
+                },
+                {
+                  "id": "s2b",
+                  "text": "So you can tap faster.",
+                  "isRightDirection": false,
+                  "feedback": "We want to pause, not tap blindly."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-4-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Personal trigger",
+            "prompt": "Which is an honest answer to 'What tricks catch my attention?'",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'When a new message pops up at the top of the screen while I'm reading, I always tap it right away.'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'No trick works on me ever.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Honesty helps you grow; pop-ups are designed to interrupt."
+              },
+              {
+                "id": "rc",
+                "text": "'I like pizza.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Not about digital design tricks!"
+              }
+            ],
+            "positiveFeedback": "Honest and clear!",
+            "socraticMiniHint": "Pick a real screen moment that interrupts you."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Healthy App Idea",
+        "prompt": "If you could add one 'Pause & Breathe' button to your favorite app or game, where would you put it and what would it say?"
+      }
+    },
+    {
+      "id": "e5-tricky-tech-s5",
+      "order": 5,
+      "title": "Tricky Tech Game (Part 1)",
+      "subtitle": "Play collaboratively, spot distraction dynamics, and notice how tech competes for focus",
+      "phase": "Collaborative Play (Session 5 · ATL)",
+      "sessionsRef": "Session 5 · Carpool: Tech games at home",
+      "icon": "Users",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "1.5-game"
+      ],
+      "oaIds": [
+        "LO5"
+      ],
+      "saberBasicoSummary": "Collaborative play: experiencing how notifications, pop-ups, and multi-tasking pull focus away from real goals.",
+      "introStory": "In Session 5 we play the Tricky Tech Game in teams! Just like in real life, while your team tries to finish a task, 'Tricky Tech' cards throw notifications, autoplay traps, and FOMO pop-ups at you. Can your team spot the distraction before losing focus?",
+      "helperPoster": {
+        "title": "Classroom Poster · Tricky Tech Game Rules (S5)",
+        "subtitle": "Don't just race—notice what steals your focus!",
+        "items": [
+          {
+            "label": "THE FOCUS GOAL",
+            "detail": "Your team has a real-life goal (finishing homework, talking with a friend, sleeping on time)."
+          },
+          {
+            "label": "DISTRACTION CARDS",
+            "detail": "Pop-ups, streaks, and 'one more video' try to steal your turns or time."
+          },
+          {
+            "label": "60-SECOND PAUSE",
+            "detail": "After each round, ask: 'Which trick distracted our team, and how did it feel?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict1-5-1",
+          "conceptTag": "multitasking-myth",
+          "conceptLabel": "Understand why notification pop-ups hurt focus on homework or team tasks",
+          "type": "case-analysis",
+          "typeLabel": "Tricky Tech Game (S5)",
+          "criterionId": "1.5-game",
+          "oaId": "LO5",
+          "saberBasico": "S5 · Collaboration: noticing how distractions break focus during tasks",
+          "prompt": "During the Tricky Tech Game, Team Blue tries to solve a puzzle while a 'notification bell' rings every 20 seconds. Each time, they look up for 5 seconds. What happens to their focus?",
+          "contextCard": {
+            "badge": "Session 5 · Tricky Tech Game",
+            "title": "Focus Cost",
+            "body": "Every tiny interruption makes your brain restart what it was thinking about.",
+            "highlight": "Notice the hidden cost!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Even short notifications break concentration and make the task take much longer with more mistakes.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Their brains get faster every time the bell rings.",
+              "isCorrect": false,
+              "wrongHintBrief": "Interruptions slow the brain down, they don't speed it up."
+            },
+            {
+              "id": "c",
+              "text": "Looking at a pop-up for 5 seconds has zero effect.",
+              "isCorrect": false,
+              "wrongHintBrief": "It takes much longer than 5 seconds to get your deep focus back."
+            }
+          ],
+          "positiveFeedback": "Game insight! Small notifications have a big hidden cost on focus.",
+          "missionConnection": "This is why muting notifications during homework belongs in your Family Plan.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-5-1-1",
+              "stepTitle": "Step 1 · Check the effect",
+              "question": "When a bell interrupts you every 20 seconds while solving a puzzle, is it easier or harder to think?",
+              "clue": "Think about restarting your thought.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Harder—it breaks concentration and causes mistakes.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Easier—it helps you focus.",
+                  "isRightDirection": false,
+                  "feedback": "Interruptions break focus instead of helping it."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-5-1-2",
+              "stepTitle": "Step 2 · Apply to homework",
+              "question": "What happens to the time needed to finish the task?",
+              "clue": "Restarting takes extra time.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "It takes much longer to finish.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Select the right answer."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Zero effect.",
+                  "isRightDirection": false,
+                  "feedback": "Every interruption has a focus cost."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-5-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Homework focus",
+            "prompt": "You are writing a story on your Chromebook and a chat window keeps popping up. What happens?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "You lose your train of thought and take twice as long to finish.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "You finish twice as fast.",
+                "isCorrect": false,
+                "wrongHintBrief": "Switching between chat and writing slows you down."
+              },
+              {
+                "id": "rc",
+                "text": "Your Chromebook types the story by itself.",
+                "isCorrect": false,
+                "wrongHintBrief": "Chat pop-ups distract you from typing."
+              }
+            ],
+            "positiveFeedback": "Right! Close or mute chat tabs when doing focused work.",
+            "socraticMiniHint": "Think about switching attention back and forth."
+          }
+        },
+        {
+          "id": "c-ict1-5-2",
+          "conceptTag": "team-pause-reflection",
+          "conceptLabel": "Pause after a round to name the distraction dynamic instead of just racing",
+          "type": "decision",
+          "typeLabel": "Team Debrief (S5)",
+          "criterionId": "1.5-game",
+          "oaId": "LO5",
+          "saberBasico": "S5 · Collaborative reflection during the Tricky Tech Game",
+          "prompt": "Remember our classroom tip for Session 5 ('pause after each round to notice which trick distracted the team'). Which team is doing the Tricky Tech Game properly?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Team Green pauses for 60 seconds after Round 1: 'The FOMO card tricked us because we didn't want to miss bonus points!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Team Yellow rushes through 5 rounds as fast as possible without talking about any trick.",
+              "isCorrect": false,
+              "wrongHintBrief": "Rushing misses the whole point of the game: spotting how tricks work."
+            },
+            {
+              "id": "c",
+              "text": "Team Red argues about who rolled the dice wrong and ignores the cards.",
+              "isCorrect": false,
+              "wrongHintBrief": "The focus is on the tech tricks, not blaming teammates."
+            }
+          ],
+          "positiveFeedback": "Great team debrief! Naming the trick that caught you turns a game into real-life wisdom.",
+          "missionConnection": "You will use these exact insights in Session 6 to pick resistance strategies.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-5-2-1",
+              "stepTitle": "Step 1 · Remember the rule",
+              "question": "What is the goal of the Tricky Tech Game: rushing fast or noticing how tricks distract us?",
+              "clue": "Check the poster.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Noticing how tricks distract us.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Which team did that?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Rushing fast.",
+                  "isRightDirection": false,
+                  "feedback": "Rushing skips the learning."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-5-2-2",
+              "stepTitle": "Step 2 · Pick the team",
+              "question": "Which team paused for 60 seconds to name the FOMO card?",
+              "clue": "Look at Team Green.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Team Green.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select Team Green."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Team Yellow.",
+                  "isRightDirection": false,
+                  "feedback": "Team Yellow rushed without talking."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-5-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Name the dynamic",
+            "prompt": "In the game, your team gave up 10 minutes of sleep for a 'double points' pop-up. What dynamic is that?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Trading real rest for a fake digital reward.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Using a Device Parking Spot.",
+                "isCorrect": false,
+                "wrongHintBrief": "Parking your device protects sleep."
+              },
+              {
+                "id": "rc",
+                "text": "Having a Carpool Conversation.",
+                "isCorrect": false,
+                "wrongHintBrief": "That's a family talk."
+              }
+            ],
+            "positiveFeedback": "You nailed the trade-off!",
+            "socraticMiniHint": "Compare what you lost (sleep) with what you got (fake points)."
+          }
+        },
+        {
+          "id": "c-ict1-5-3",
+          "conceptTag": "carpool-s5",
+          "conceptLabel": "Compare healthy vs. tricky games at home",
+          "type": "classification",
+          "typeLabel": "Carpool: Tech Games at Home (S5)",
+          "criterionId": "1.5-game",
+          "oaId": "LO5",
+          "saberBasico": "S5 · Carpool Conversation: Tech games at home",
+          "prompt": "At home, you compare two games for your Carpool Conversation. Which game is designed with FEWER manipulative traps?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S5",
+            "title": "Tech games at home",
+            "body": "Not all games are the same! Some respect your time; others push constant timers and loot boxes."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A puzzle or creative building game that saves automatically whenever you want to stop and has no countdown timers.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A game that deletes your progress unless you log in every 4 hours and watch ads for extra lives.",
+              "isCorrect": false,
+              "wrongHintBrief": "Countdown timers and forced logins are heavy manipulation tricks."
+            },
+            {
+              "id": "c",
+              "text": "A game that pops up 'Buy gems now!' every 30 seconds.",
+              "isCorrect": false,
+              "wrongHintBrief": "Constant pop-up pressure is a major tricky design."
+            }
+          ],
+          "positiveFeedback": "Smart comparison! Games that let you save and stop peacefully respect your time.",
+          "missionConnection": "Knowing which games are respectful helps your family choose better options.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-5-3-1",
+              "stepTitle": "Step 1 · Spot the respectful game",
+              "question": "Which game lets you stop peacefully whenever dinner is ready?",
+              "clue": "Saves automatically + no countdown.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The puzzle/creative game with auto-save.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The 4-hour countdown game.",
+                  "isRightDirection": false,
+                  "feedback": "That punishes you for taking a break."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-5-3-2",
+              "stepTitle": "Step 2 · Spot the traps",
+              "question": "Which features are manipulative traps?",
+              "clue": "Timers and pop-up shop offers.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "4-hour countdowns and 'Buy gems now!' pop-ups.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Pick the respectful game."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Auto-save.",
+                  "isRightDirection": false,
+                  "feedback": "Auto-save helps you stop calmly."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-5-3",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Spot the fair game",
+            "prompt": "Which feature shows a game respects your time?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A clear 'Save & Quit' button at any moment.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A timer punishing you for closing the app.",
+                "isCorrect": false,
+                "wrongHintBrief": "Punishing timers trap you."
+              },
+              {
+                "id": "rc",
+                "text": "A fake 'Your friends are waiting!' alert every hour.",
+                "isCorrect": false,
+                "wrongHintBrief": "Fake alerts pull you back."
+              }
+            ],
+            "positiveFeedback": "Fair and respectful!",
+            "socraticMiniHint": "Look for freedom to stop anytime."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Game Check",
+        "prompt": "Think of a game or app you play at home: does it have a clean stopping point, or does it push you to keep going?"
+      }
+    },
+    {
+      "id": "e6-resist-tricks-s6",
+      "order": 6,
+      "title": "Tricky Tech Game (Part 2) · Resisting Tricks",
+      "subtitle": "Match every design trick with a concrete, realistic strategy so you stay in charge",
+      "phase": "Reflection & Action (Session 6 · ATL)",
+      "sessionsRef": "Session 6 · Carpool: How to resist tricks",
+      "icon": "ClipboardCheck",
+      "accentColor": "sky",
+      "criterionIds": [
+        "1.6-resist",
+        "1.2-plan"
+      ],
+      "oaIds": [
+        "LO6",
+        "LO2"
+      ],
+      "saberBasicoSummary": "Reflection: replacing vague 'willpower' with concrete settings, timers, and environment strategies to resist design tricks.",
+      "introStory": "In Session 6 we finish the Tricky Tech Game by building our Resistance Toolkit! Relying only on willpower ('I'll just try harder') rarely works against billion-dollar design tricks. Instead, we change our settings and our environment—and put those strategies into our Family Device-Free Moments Plan.",
+      "helperPoster": {
+        "title": "Classroom Poster · Resistance Toolkit (S6)",
+        "subtitle": "Change settings & space, don't rely only on willpower!",
+        "items": [
+          {
+            "label": "BEAT AUTOPLAY",
+            "detail": "Go to Settings → Turn OFF Autoplay so every video has a real stopping point."
+          },
+          {
+            "label": "BEAT RED BADGES",
+            "detail": "Mute non-human app notifications (keep only real calls/family messages)."
+          },
+          {
+            "label": "BEAT LATE SCROLLING",
+            "detail": "Use a 15-minute kitchen timer + park devices outside bedrooms at night."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict1-6-1",
+          "conceptTag": "willpower-vs-settings",
+          "conceptLabel": "Replace vague willpower with concrete settings or environment changes",
+          "type": "decision",
+          "typeLabel": "Resistance Toolkit (S6)",
+          "criterionId": "1.6-resist",
+          "oaId": "LO6",
+          "saberBasico": "S6 · Reflection: concrete settings/environment strategies vs. vague willpower",
+          "prompt": "Remember our rubric for 'Strategies to resist tricks'. Two students say how they will beat Autoplay. Which student gives a Level 3–4 strategy?",
+          "contextCard": {
+            "badge": "Session 6 · Teacher Note",
+            "title": "Classroom Risk",
+            "body": "Saying 'I will just have willpower' fails when you are tired. Settings and timers do the heavy lifting!",
+            "highlight": "Match trick → concrete fix."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Sofia: 'I will turn off Autoplay in my video settings and set a 15-minute timer before I start watching.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Marco: 'I will just use willpower and hope I remember to stop.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Relying only on willpower is Level 1—design tricks are built to beat willpower when we're tired."
+            },
+            {
+              "id": "c",
+              "text": "Lucas: 'I will watch even faster so it finishes sooner.'",
+              "isCorrect": false,
+              "wrongHintBrief": "With autoplay or infinite scroll, watching faster just loads more videos."
+            }
+          ],
+          "positiveFeedback": "Level 4 strategy! Turning off Autoplay + setting a timer changes the rules before you even start watching.",
+          "missionConnection": "You will add this exact strategy to Step 4 of your Family Plan in the Final Studio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-6-1-1",
+              "stepTitle": "Step 1 · Compare strategies",
+              "question": "Which student changed the app settings and used a tool (timer) instead of just hoping?",
+              "clue": "Look at Sofia vs. Marco.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sofia: turn off Autoplay + 15-minute timer.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! That's a concrete, reliable fix."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Marco: just hope and willpower.",
+                  "isRightDirection": false,
+                  "feedback": "Willpower alone is Level 1 in the rubric."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-6-1-2",
+              "stepTitle": "Step 2 · Check the rubric",
+              "question": "What level is relying only on willpower?",
+              "clue": "Check the rubric.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Level 1 (Beginning).",
+                  "isRightDirection": true,
+                  "feedback": "Right! Select Sofia's strategy."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Level 4 (Advanced).",
+                  "isRightDirection": false,
+                  "feedback": "Level 4 uses concrete settings and habits."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-6-1",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Beat red badges",
+            "prompt": "What is the best concrete strategy to stop red notification badges from interrupting homework?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Turn off non-essential notifications in Settings and put the tablet in Do Not Disturb during homework.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Promise yourself you won't look even when it beeps 20 times.",
+                "isCorrect": false,
+                "wrongHintBrief": "Beeps break focus even if you try not to look."
+              },
+              {
+                "id": "rc",
+                "text": "Turn the screen brightness to 100%.",
+                "isCorrect": false,
+                "wrongHintBrief": "Brightness doesn't stop notifications."
+              }
+            ],
+            "positiveFeedback": "Smart settings fix!",
+            "socraticMiniHint": "Stop the interruption at the source."
+          }
+        },
+        {
+          "id": "c-ict1-6-2",
+          "conceptTag": "match-trick-strategy",
+          "conceptLabel": "Match each design trick to the strategy that neutralizes it",
+          "type": "classification",
+          "typeLabel": "Match Trick → Fix (S6)",
+          "criterionId": "1.6-resist",
+          "oaId": "LO6",
+          "saberBasico": "S6 · Matching specific design tricks to effective counter-strategies",
+          "prompt": "Which pair matches the design trick with the strategy that ACTUALLY beats it?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Trick: 'Play now or lose your streak!' → Strategy: Decide in advance that real-life rest matters more than a digital fire icon, and ask a parent to hold the tablet at bedtime.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Trick: Infinite scroll → Strategy: Charge the tablet in your bed.",
+              "isCorrect": false,
+              "wrongHintBrief": "Charging in bed makes infinite scroll worse at night!"
+            },
+            {
+              "id": "c",
+              "text": "Trick: Autoplay → Strategy: Turn up the volume.",
+              "isCorrect": false,
+              "wrongHintBrief": "Volume doesn't stop the next video from playing."
+            }
+          ],
+          "positiveFeedback": "Perfect match! Recognizing that streaks are fake pressure + parking the tablet with a parent breaks the trap.",
+          "missionConnection": "Matching tricks to fixes makes your Family Plan super practical.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-6-2-1",
+              "stepTitle": "Step 1 · Test each pair",
+              "question": "Does charging a tablet in bed beat infinite scroll?",
+              "clue": "No—it makes late scrolling easier!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, that makes it worse.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Check the streak pair."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Bedside chargers tempt late-night scrolling."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-6-2-2",
+              "stepTitle": "Step 2 · Check the streak fix",
+              "question": "Does valuing real rest and handing the tablet to a parent at bedtime beat streak pressure?",
+              "clue": "Yes!",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Yes, that's the right match.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select it."
+                },
+                {
+                  "id": "s2b",
+                  "text": "No.",
+                  "isRightDirection": false,
+                  "feedback": "Putting the device away removes the temptation."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-6-2",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Beat infinite scroll",
+            "prompt": "Which strategy beats infinite scroll best?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Set a 15-minute timer on a clock across the room so you have to stand up to turn it off.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Swipe faster to reach the bottom.",
+                "isCorrect": false,
+                "wrongHintBrief": "Infinite scroll has no bottom!"
+              },
+              {
+                "id": "rc",
+                "text": "Turn off the lights.",
+                "isCorrect": false,
+                "wrongHintBrief": "Darkness doesn't stop scrolling."
+              }
+            ],
+            "positiveFeedback": "Clever! Standing up to turn off a timer breaks the scroll trance.",
+            "socraticMiniHint": "Use a physical timer away from your seat."
+          }
+        },
+        {
+          "id": "c-ict1-6-3",
+          "conceptTag": "lego-3d-healthy-maker",
+          "conceptLabel": "Connect ICT-1 healthy habits to our classroom Chromebook & Maker rules",
+          "type": "decision",
+          "typeLabel": "Classroom & Home Transfer (S6)",
+          "criterionId": "1.2-plan",
+          "oaId": "LO2",
+          "saberBasico": "S6 · Transferring healthy habits to ICT class (Chromebooks, LEGO WeDo 2.0, 3D printer) and home",
+          "prompt": "We have 1:1 Chromebooks, 6 LEGO WeDo 2.0 sets, and a 3D printer in ICT. How does our 'Healthy Habits' mindset help in the classroom too?",
+          "contextCard": {
+            "badge": "Asunción / ASB ICT Lab",
+            "title": "Chromebooks · LEGO · 3D",
+            "body": "Healthy habits are not just for home—they help us stay focused when building and coding in class!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Closing extra game/video tabs on our Chromebook so we focus on our team's Scratch code, LEGO robot, or 3D design—and taking eye breaks.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Opening 10 video tabs in the background while teammates build the LEGO robot alone.",
+              "isCorrect": false,
+              "wrongHintBrief": "Background tabs distract you and leave your team doing all the work."
+            },
+            {
+              "id": "c",
+              "text": "Never using the Chromebooks at all in ICT.",
+              "isCorrect": false,
+              "wrongHintBrief": "We use Chromebooks purposefully for coding, Tinkercad 3D, and research."
+            }
+          ],
+          "positiveFeedback": "True digital citizenship! Purposeful tech use means closing distractors so you can create with your team.",
+          "missionConnection": "Now you are ready to unlock the Final Studio and build your Family Device-Free Moments Plan!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict1-6-3-1",
+              "stepTitle": "Step 1 · Purposeful tech",
+              "question": "In ICT lab, should we close distracting tabs or keep 10 videos open?",
+              "clue": "Focus on creating.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Close distracting tabs so we focus on coding, LEGO, and 3D design.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Select that answer."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Keep 10 videos open.",
+                  "isRightDirection": false,
+                  "feedback": "Extra tabs pull your attention away from your team."
+                }
+              ]
+            },
+            {
+              "id": "s-ict1-6-3-2",
+              "stepTitle": "Step 2 · Teamwork check",
+              "question": "Why does closing extra tabs help your LEGO or Scratch team?",
+              "clue": "Everyone contributes.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "So you stay present and build together with your partner.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Pick the right answer."
+                },
+                {
+                  "id": "s2b",
+                  "text": "So your partner works alone.",
+                  "isRightDirection": false,
+                  "feedback": "ICT is about collaborating together."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict1-6-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Eye break",
+            "prompt": "After 25 minutes looking closely at a Chromebook screen, what is a healthy habit?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Look away at something far across the room (or out the window) for 20 seconds to rest your eyes.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Move your face closer to the screen.",
+                "isCorrect": false,
+                "wrongHintBrief": "That tires your eyes even more."
+              },
+              {
+                "id": "rc",
+                "text": "Open a new video.",
+                "isCorrect": false,
+                "wrongHintBrief": "Your eyes need a break from the screen."
+              }
+            ],
+            "positiveFeedback": "20-20-20 eye care! Healthy bodies and healthy digital habits go together.",
+            "socraticMiniHint": "Give your eyes a brief break looking far away."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Ready for the Final Plan",
+        "prompt": "Which 1 design trick will you beat this week, and what exact setting or habit will you use?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Family Device-Free Moments Studio",
+    "subtitle": "Choose your plan format and family focus, and make 5 key decisions to build your Family Device-Free Moments Plan.",
+    "intro": "Welcome to the Digital Well-Being Studio! Using what you discovered in Stations 1–6 and your Carpool Conversations at home, choose how you want to present your Family Device-Free Moments Plan, pick your family's top priority, and make 5 decisions aligned with the ICT-1 rubric.",
+    "formats": [
+      {
+        "id": "fridge-poster",
+        "title": "Printable Fridge Plan",
+        "subtitle": "A clear one-page poster to hang on the fridge and sign together at home",
+        "icon": "FileText",
+        "strengths": "Visible to the whole family every day and easy to check every Sunday."
+      },
+      {
+        "id": "chromebook-card",
+        "title": "Digital Family Agreement",
+        "subtitle": "Created on your Chromebook with icons, times, and a weekly check-in table",
+        "icon": "Globe",
+        "strengths": "Clean, editable format you can save in your Year 5 Digital Portfolio for ICT-11."
+      },
+      {
+        "id": "carpool-deck",
+        "title": "Carpool Check-In Cards",
+        "subtitle": "Pocket cards for family dinner and car rides with rules & weekly reflection prompts",
+        "icon": "Users",
+        "strengths": "Turns the plan into fun weekly conversations instead of a boring lecture."
+      }
+    ],
+    "topics": [
+      {
+        "id": "family-meals-sleep",
+        "title": "Dinner & Bedtime Protection",
+        "globalHook": "Around the world, families sleep better and talk more when screens stay off at meals and out of bedrooms.",
+        "personalHook": "Protecting our family dinner table and charging devices outside bedrooms at night.",
+        "badge": "Meals & Sleep",
+        "emoji": "🍽️"
+      },
+      {
+        "id": "homework-focus",
+        "title": "Homework & Creative Focus",
+        "globalHook": "Students finish homework faster and feel less stressed when notifications are muted.",
+        "personalHook": "Keeping only school tabs open on our Chromebook and muting chat/game alerts until work is done.",
+        "badge": "Focus Zone",
+        "emoji": "📚"
+      },
+      {
+        "id": "weekend-balance",
+        "title": "Weekend Play & Screen Balance",
+        "globalHook": "Outdoor play, sports, and board games recharge our energy better than endless scrolling.",
+        "personalHook": "Setting a clear morning or afternoon device-free block on weekends for everyone.",
+        "badge": "Weekend Balance",
+        "emoji": "⚽"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-ict1-1",
+        "order": 1,
+        "title": "Awareness of screen habits (S1)",
+        "instruction": "Decide how your plan distinguishes healthy screen use from Red Flag moments:",
+        "rubricDimensionId": "rub-dfm",
+        "criterionId": "1.1-dfm",
+        "tip": "Level 4: distinguish active/creative tech use from mindless scrolling, and name Red Flag Feelings.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Distinguish active vs. passive use + Red Flag Feelings",
+            "previewText": "We keep Chromebooks for creative learning and family video calls, and use Red Flag Feelings (grumpy, tired eyes, hard to stop) as our signal to pause passive scrolling.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Balanced, self-aware view of technology and feelings.",
+            "imageSvgId": "healthy-family-plan",
+            "attribution": "ICT-1 Studio · Family Device-Free Plan (CC BY 4.0)"
+          },
+          {
+            "id": "s1-3",
+            "label": "Name Red Flag Feelings and concrete moments",
+            "previewText": "When anyone feels grumpy or stuck on a screen, we switch to a device-free moment at dinner or before bed.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Clear awareness of feelings and screen-free moments.",
+            "imageSvgId": "healthy-family-plan",
+            "attribution": "ICT-1 Studio · Family Device-Free Plan (CC BY 4.0)"
+          },
+          {
+            "id": "s1-2",
+            "label": "Name one moment with a general reason",
+            "previewText": "We should have less screen time because too much is bad.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Name a specific Red Flag Feeling and exact daily moment.",
+            "imageSvgId": "healthy-design-tricks",
+            "attribution": "ICT-1 Studio · Awareness Check"
+          },
+          {
+            "id": "s1-1",
+            "label": "Say 'screens are bad' without noticing habits",
+            "previewText": "All screens are bad and nobody should ever use technology.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Remember: creative tech use (like coding or 3D design) is helpful when balanced.",
+            "imageSvgId": "healthy-alert",
+            "attribution": "Studio Alert · Unrealistic rule"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict1-2",
+        "order": 2,
+        "title": "Spotting design tricks (S3)",
+        "instruction": "Choose which design tricks your family will watch out for together:",
+        "rubricDimensionId": "rub-spot",
+        "criterionId": "1.3-spot",
+        "tip": "Level 4: name specific tricks AND explain how they remove stopping points or trigger urgency.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Name tricks + explain how they hook our brain",
+            "previewText": "We watch out for Autoplay & Infinite Scroll (which remove stopping points) and Red Badges & Streaks (which trigger fake urgency and FOMO).",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Clear explanation of both the UI tricks and how they affect attention.",
+            "imageSvgId": "healthy-design-tricks",
+            "attribution": "ICT-1 Studio · Attention Detective Poster"
+          },
+          {
+            "id": "s2-3",
+            "label": "Correctly identify the main design tricks",
+            "previewText": "Our family watches out for autoplay countdowns, infinite scroll, red notification badges, and daily streaks.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great list of tricks; explaining WHY they hook us raises this to Level 4.",
+            "imageSvgId": "healthy-design-tricks",
+            "attribution": "ICT-1 Studio · Attention Detective Poster"
+          },
+          {
+            "id": "s2-2",
+            "label": "Name one trick without explaining it",
+            "previewText": "We need to watch out for notifications.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add autoplay, infinite scroll, or streaks and explain how they work.",
+            "imageSvgId": "healthy-resist-shield",
+            "attribution": "ICT-1 Studio · Needs more detail"
+          },
+          {
+            "id": "s2-1",
+            "label": "No specific design tricks named",
+            "previewText": "Apps just keep us playing because they are fun.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Revisit Station 3 to spot the built-in tricks.",
+            "imageSvgId": "healthy-alert",
+            "attribution": "Studio Alert · Missing design tricks"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict1-3",
+        "order": 3,
+        "title": "Analyzing & countering distractors (S4–S5)",
+        "instruction": "Include a healthy design principle from your Design Lab & Tricky Tech Game:",
+        "rubricDimensionId": "rub-create",
+        "criterionId": "1.4-create",
+        "tip": "Level 4: pair the distractor hook with a healthy counter-design or focus pause.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Model the hook + add a healthy counter-design pause",
+            "previewText": "When an app uses a 'Play next in 3s' hook, we replace it with our own Pause Rule: finish one episode, stand up, and decide calmly before starting another.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! You pair the persuasive hook with a smart counter-design.",
+            "imageSvgId": "healthy-resist-shield",
+            "attribution": "ICT-1 Studio · Resistance Toolkit"
+          },
+          {
+            "id": "s3-3",
+            "label": "Identify the distractor hook clearly",
+            "previewText": "We know that countdown timers and pop-ups during games are designed to break focus and pull us back.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Clear model of the hook; adding a counter-pause takes it to Level 4.",
+            "imageSvgId": "healthy-resist-shield",
+            "attribution": "ICT-1 Studio · Resistance Toolkit"
+          },
+          {
+            "id": "s3-2",
+            "label": "Mention a distractor without explaining why",
+            "previewText": "Games have buttons and colors.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Explain what the button tries to make the user do.",
+            "imageSvgId": "healthy-design-tricks",
+            "attribution": "ICT-1 Studio · Needs hook label"
+          },
+          {
+            "id": "s3-1",
+            "label": "Ignore how distractors work",
+            "previewText": "We won't think about how apps are designed.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Understanding the hook helps the whole family resist it.",
+            "imageSvgId": "healthy-alert",
+            "attribution": "Studio Alert · Missing hook analysis"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict1-4",
+        "order": 4,
+        "title": "Strategies to resist tricks (S6)",
+        "instruction": "Pick the resistance strategies your family will actually use:",
+        "rubricDimensionId": "rub-resist",
+        "criterionId": "1.6-resist",
+        "tip": "Level 4: match each trick to a concrete settings change, timer, or environment fix.",
+        "options": [
+          {
+            "id": "s4-4",
+            "label": "Match each trick to a concrete setting or space fix",
+            "previewText": "1) Turn OFF Autoplay in video settings. 2) Mute non-human red badge alerts. 3) Use a 15-min physical timer for feeds. 4) Park all devices in the kitchen charger at 20:30.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Every trick has a practical setting or environment fix.",
+            "imageSvgId": "healthy-resist-shield",
+            "attribution": "ICT-1 Studio · Settings & Space Fixes"
+          },
+          {
+            "id": "s4-3",
+            "label": "Use concrete settings and environment changes",
+            "previewText": "We turn off autoplay, mute game alerts during homework, and charge tablets outside bedrooms.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Strong practical strategies; matching each to its trick hits Level 4.",
+            "imageSvgId": "healthy-resist-shield",
+            "attribution": "ICT-1 Studio · Settings & Space Fixes"
+          },
+          {
+            "id": "s4-2",
+            "label": "Suggest one simple action",
+            "previewText": "We will use a timer sometimes.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add settings changes (autoplay off, mute alerts) and a parking spot.",
+            "imageSvgId": "healthy-design-tricks",
+            "attribution": "ICT-1 Studio · Needs concrete settings"
+          },
+          {
+            "id": "s4-1",
+            "label": "Rely only on willpower",
+            "previewText": "I will just try harder to stop when I feel like it.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Willpower gets tired—settings and Device Parking Spots protect you!",
+            "imageSvgId": "healthy-alert",
+            "attribution": "Studio Alert · Willpower trap"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict1-5",
+        "order": 5,
+        "title": "Family Device-Free Moments Plan (S2 + Year-End Check)",
+        "instruction": "Finalize the shared family agreement from your Carpool Conversations:",
+        "rubricDimensionId": "rub-plan",
+        "criterionId": "1.2-plan",
+        "tip": "Level 4: specific when + where + who (kids & adults) + Sunday check-in for the end-of-year review.",
+        "options": [
+          {
+            "id": "s5-4",
+            "label": "Specific, shared agreement + Sunday & year-end review",
+            "previewText": "Kids & parents agree: devices stay on the hallway shelf during dinner and from 20:30 to 07:30. Signed by all, hung on the fridge, checked every Sunday, and reviewed in ICT-11!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Specific, realistic, shared by everyone, and ready for your Year 5 portfolio.",
+            "imageSvgId": "healthy-family-plan",
+            "attribution": "ICT-1 Studio · Signed Family Agreement"
+          },
+          {
+            "id": "s5-3",
+            "label": "Realistic plan with clear times and spaces",
+            "previewText": "Our family keeps dinner and bedtime device-free, charging phones and tablets in the living room.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great plan! Adding a weekly check-in and signatures brings it to Level 4.",
+            "imageSvgId": "healthy-family-plan",
+            "attribution": "ICT-1 Studio · Signed Family Agreement"
+          },
+          {
+            "id": "s5-2",
+            "label": "General wishes without clear times/places",
+            "previewText": "We will all try to talk more and use phones less at home.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Write exact times (dinner, 20:30) and an exact parking spot.",
+            "imageSvgId": "healthy-design-tricks",
+            "attribution": "ICT-1 Studio · Too vague"
+          },
+          {
+            "id": "s5-1",
+            "label": "Impossible rule ('0 screens ever')",
+            "previewText": "Nobody in our family will touch any screen for the rest of the year.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Impossible rules break in two days—choose realistic moments!",
+            "imageSvgId": "healthy-alert",
+            "attribution": "Studio Alert · Impossible rule"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 6 · Self-Assessment Target & Carpool Pledge",
+      "dianaPrompt": "Rate yourself honestly on the 5 axes of ICT-1 and pick the Carpool commitment you will test at home this week:",
+      "dianaAxes": [
+        {
+          "id": "diana-dfm",
+          "label": "Spotting Red Flag Feelings"
+        },
+        {
+          "id": "diana-spot",
+          "label": "Identifying design tricks"
+        },
+        {
+          "id": "diana-create",
+          "label": "Understanding how hooks work"
+        },
+        {
+          "id": "diana-resist",
+          "label": "Using settings & timers to resist"
+        },
+        {
+          "id": "diana-plan",
+          "label": "Shared Family Device-Free Plan"
+        }
+      ],
+      "exitTicketPrompt": "Final Carpool Pledge: Which action will you start TONIGHT with your family?",
+      "exitTicketChoices": [
+        "Turn off Autoplay on our family tablet/TV and test one device-free dinner together.",
+        "Create a shared Device Parking Spot outside bedrooms before sleep.",
+        "Mute non-essential red notification badges on our devices during homework.",
+        "Hang our signed Family Plan on the fridge and check it together every Sunday until ICT-11."
+      ]
+    }
+  }
+}

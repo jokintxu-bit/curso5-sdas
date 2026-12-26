@@ -24,11 +24,13 @@ import {
 } from '@/types/sda';
 import { DynamicIcon } from './Icons';
 import { SocraticDialogCard } from './SocraticDialogCard';
-import { speakSpanish, stopSpeaking } from '@/lib/speech';
+import { UiLang } from '@/lib/course';
+import { speakText, stopSpeaking } from '@/lib/speech';
 
 interface StationWorkspaceProps {
   station: StationDefinition;
   nextStationTitle?: string;
+  lang?: UiLang;
   onRecordAttempt: (attempt: ChallengeAttemptRecord) => void;
   onCompleteStation: (stationId: string) => void;
   onBackToMap: () => void;
@@ -40,11 +42,13 @@ type StageMode = 'main' | 'reinforcement' | 'summary';
 export function StationWorkspace({
   station,
   nextStationTitle,
+  lang = 'es',
   onRecordAttempt,
   onCompleteStation,
   onBackToMap,
   onGoNext,
 }: StationWorkspaceProps) {
+  const isEn = lang === 'en';
   const [stageMode, setStageMode] = useState<StageMode>('main');
   const [challengeIdx, setChallengeIdx] = useState(0);
   const [showPoster, setShowPoster] = useState(true);
@@ -234,12 +238,12 @@ export function StationWorkspace({
             className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-600 hover:text-amber-800 transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
-            Volver al mapa de la misión
+            {isEn ? 'Back to mission map' : 'Volver al mapa de la misión'}
           </button>
 
           <div className="flex items-center gap-2 flex-wrap">
             <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-100 text-amber-900">
-              Estación {station.order} · {station.phase}
+              {isEn ? 'Station' : 'Estación'} {station.order} · {station.phase}
             </span>
             <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">
               {station.sessionsRef}
@@ -247,7 +251,7 @@ export function StationWorkspace({
             {reinforcementQueue.length > 0 && stageMode !== 'summary' && (
               <span className="inline-flex items-center gap-1 text-xs font-bold px-2.5 py-1 rounded-full bg-orange-100 text-orange-900 border border-orange-300">
                 <RefreshCw className="w-3.5 h-3.5" />
-                Cola de refuerzo: {reinforcementQueue.length}
+                {isEn ? 'Reinforcement queue' : 'Cola de refuerzo'}: {reinforcementQueue.length}
               </span>
             )}
           </div>
@@ -270,13 +274,20 @@ export function StationWorkspace({
           <div className="flex items-center justify-between text-xs font-bold text-slate-600 mb-1.5">
             <span>
               {stageMode === 'main'
-                ? `Reto ${challengeIdx + 1} de ${station.challenges.length}`
+                ? isEn
+                  ? `Challenge ${challengeIdx + 1} of ${station.challenges.length}`
+                  : `Reto ${challengeIdx + 1} de ${station.challenges.length}`
                 : stageMode === 'reinforcement'
-                ? `Misión de Refuerzo ${reinforcementIdx + 1} de ${reinforcementQueue.length}`
+                ? isEn
+                  ? `Reinforcement Mission ${reinforcementIdx + 1} of ${reinforcementQueue.length}`
+                  : `Misión de Refuerzo ${reinforcementIdx + 1} de ${reinforcementQueue.length}`
+                : isEn
+                ? 'Station completed!'
                 : '¡Estación completada!'}
             </span>
             <span>
-              {completedStepsCount}/{totalStepsCount} pasos superados
+              {completedStepsCount}/{totalStepsCount}{' '}
+              {isEn ? 'steps completed' : 'pasos superados'}
             </span>
           </div>
           <div className="h-2.5 w-full rounded-full bg-slate-100 overflow-hidden">
@@ -339,21 +350,23 @@ export function StationWorkspace({
                 {currentChallenge.typeLabel}
               </span>
               <span className="text-xs font-semibold text-slate-500">
-                {currentChallenge.oaId} · Criterio {currentChallenge.criterionId.split('-')[0]}
+                {currentChallenge.oaId} · {isEn ? 'Criterion' : 'Criterio'}{' '}
+                {currentChallenge.criterionId.split('-')[0]}
               </span>
             </div>
             <button
               type="button"
               onClick={() =>
-                speakSpanish(
-                  `${currentChallenge.prompt} ${currentChallenge.contextCard?.body ?? ''}`
+                speakText(
+                  `${currentChallenge.prompt} ${currentChallenge.contextCard?.body ?? ''}`,
+                  lang
                 )
               }
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-amber-100 text-slate-700 hover:text-amber-950 text-xs font-bold transition-colors"
-              title="Escuchar el reto en voz alta"
+              title={isEn ? 'Listen to challenge' : 'Escuchar el reto en voz alta'}
             >
               <Volume2 className="w-4 h-4" />
-              Escuchar reto
+              {isEn ? 'Listen' : 'Escuchar reto'}
             </button>
           </div>
 
@@ -381,8 +394,9 @@ export function StationWorkspace({
             <div className="mt-4 rounded-xl bg-emerald-50 border border-emerald-300 px-4 py-3 text-sm text-emerald-950 flex items-center gap-2.5 font-medium">
               <Sparkles className="w-5 h-5 text-emerald-600 shrink-0" />
               <span>
-                ¡Genial investigación! Ahora aplica lo que acabas de deducir y selecciona la
-                respuesta correcta.
+                {isEn
+                  ? 'Great detective work! Now apply what you discovered and select the right answer.'
+                  : '¡Genial investigación! Ahora aplica lo que acabas de deducir y selecciona la respuesta correcta.'}
               </span>
             </div>
           )}
@@ -434,6 +448,7 @@ export function StationWorkspace({
               key={`${currentChallenge.id}-${socraticCompletedCount}`}
               steps={currentChallenge.socraticTree}
               wrongHintBrief={wrongHintBrief}
+              lang={lang}
               onComplete={handleSocraticComplete}
             />
           )}
@@ -445,12 +460,16 @@ export function StationWorkspace({
                 <div className="flex items-center gap-2 text-emerald-900 font-display font-extrabold text-lg">
                   <CheckCircle2 className="w-6 h-6 text-emerald-600" />
                   {!hasFailedCurrent
-                    ? '¡Acertaste a la primera!'
+                    ? isEn
+                      ? 'First-try success!'
+                      : '¡Acertaste a la primera!'
+                    : isEn
+                    ? 'You figured it out with the clues!'
                     : '¡Lo dedujiste tú mismo con las pistas!'}
                 </div>
                 <span className="text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-600 text-white">
-                  +{!hasFailedCurrent ? currentChallenge.points : Math.round(currentChallenge.points * 0.75)} pts · Criterio{' '}
-                  {currentChallenge.criterionId.split('-')[0]}
+                  +{!hasFailedCurrent ? currentChallenge.points : Math.round(currentChallenge.points * 0.75)} pts ·{' '}
+                  {isEn ? 'Criterion' : 'Criterio'} {currentChallenge.criterionId.split('-')[0]}
                 </span>
               </div>
 
@@ -461,15 +480,19 @@ export function StationWorkspace({
               <div className="rounded-xl bg-white/90 border border-emerald-200 px-4 py-3 text-xs sm:text-sm text-teal-950 flex items-start gap-2">
                 <Compass className="w-4 h-4 text-teal-600 shrink-0 mt-0.5" />
                 <p>
-                  <strong>Conexión con tu producto final:</strong> {currentChallenge.missionConnection}
+                  <strong>
+                    {isEn ? 'Connection to your final product:' : 'Conexión con tu producto final:'}
+                  </strong>{' '}
+                  {currentChallenge.missionConnection}
                 </p>
               </div>
 
               {hasFailedCurrent && (
                 <p className="text-xs font-semibold text-orange-900 bg-orange-50 border border-orange-200 rounded-xl px-3.5 py-2 flex items-center gap-2">
                   <RefreshCw className="w-3.5 h-3.5 shrink-0" />
-                  Hemos guardado este concepto en tu cola de refuerzo para practicarlo con un caso
-                  nuevo al final de la estación.
+                  {isEn
+                    ? 'We saved this concept in your reinforcement queue to practice with a new case at the end of the station.'
+                    : 'Hemos guardado este concepto en tu cola de refuerzo para practicarlo con un caso nuevo al final de la estación.'}
                 </p>
               )}
 
@@ -481,9 +504,15 @@ export function StationWorkspace({
                 >
                   <span>
                     {challengeIdx < station.challenges.length - 1
-                      ? 'Siguiente reto'
+                      ? isEn
+                        ? 'Next challenge'
+                        : 'Siguiente reto'
                       : reinforcementQueue.length > 0
-                      ? 'Ir a la Misión de Refuerzo'
+                      ? isEn
+                        ? 'Go to Reinforcement Mission'
+                        : 'Ir a la Misión de Refuerzo'
+                      : isEn
+                      ? 'Complete station'
                       : 'Completar estación'}
                   </span>
                   <ArrowRight className="w-4 h-4" />
@@ -500,20 +529,23 @@ export function StationWorkspace({
           <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
             <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-orange-100 text-orange-950 border border-orange-300">
               <RefreshCw className="w-3.5 h-3.5" />
-              Cola de Refuerzo · Caso nuevo ({reinforcementIdx + 1}/{reinforcementQueue.length})
+              {isEn ? 'Reinforcement Queue · New case' : 'Cola de Refuerzo · Caso nuevo'} (
+              {reinforcementIdx + 1}/{reinforcementQueue.length})
             </span>
             <button
               type="button"
-              onClick={() => speakSpanish(currentRefChallenge.reinforcementChallenge.prompt)}
+              onClick={() => speakText(currentRefChallenge.reinforcementChallenge.prompt, lang)}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-orange-100 text-slate-700 text-xs font-bold"
             >
               <Volume2 className="w-4 h-4" />
-              Escuchar
+              {isEn ? 'Listen' : 'Escuchar'}
             </button>
           </div>
 
           <p className="text-xs font-semibold text-orange-800 mb-1">
-            Comprobamos con una situación diferente lo aprendido sobre:{' '}
+            {isEn
+              ? 'Let’s check what you learned with a different case:'
+              : 'Comprobamos con una situación diferente lo aprendido sobre:'}{' '}
             <strong>{currentRefChallenge.conceptLabel}</strong>
           </p>
 
@@ -553,7 +585,9 @@ export function StationWorkspace({
             <div className="mt-4 rounded-2xl bg-amber-50 border-2 border-amber-300 p-4 text-sm text-amber-950 flex items-start gap-2.5">
               <HelpCircle className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
               <div>
-                <p className="font-bold">¡Vamos a mirar más de cerca!</p>
+                <p className="font-bold">
+                  {isEn ? "Let's look closer!" : '¡Vamos a mirar más de cerca!'}
+                </p>
                 <p className="mt-1">{currentRefChallenge.reinforcementChallenge.socraticMiniHint}</p>
               </div>
             </div>
@@ -563,7 +597,7 @@ export function StationWorkspace({
             <div className="mt-5 rounded-2xl border-2 border-emerald-300 bg-emerald-50 p-5 space-y-3">
               <div className="flex items-center gap-2 font-display font-extrabold text-emerald-900 text-lg">
                 <CheckCircle2 className="w-6 h-6 text-emerald-600" />
-                ¡Refuerzo superado!
+                {isEn ? 'Reinforcement passed!' : '¡Refuerzo superado!'}
               </div>
               <p className="text-sm sm:text-base text-slate-800">
                 {currentRefChallenge.reinforcementChallenge.positiveFeedback}
@@ -576,7 +610,11 @@ export function StationWorkspace({
                 >
                   <span>
                     {reinforcementIdx < reinforcementQueue.length - 1
-                      ? 'Siguiente caso de refuerzo'
+                      ? isEn
+                        ? 'Next reinforcement case'
+                        : 'Siguiente caso de refuerzo'
+                      : isEn
+                      ? 'Finish station'
                       : 'Cerrar estación con éxito'}
                   </span>
                   <ArrowRight className="w-4 h-4" />
@@ -595,14 +633,15 @@ export function StationWorkspace({
               <Trophy className="w-8 h-8" />
             </div>
             <span className="inline-block text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-100 text-emerald-900">
-              Estación {station.order} completada
+              {isEn ? `Station ${station.order} completed` : `Estación ${station.order} completada`}
             </span>
             <h3 className="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">
-              ¡Gran trabajo en {station.title}!
+              {isEn ? `Great work in ${station.title}!` : `¡Gran trabajo en ${station.title}!`}
             </h3>
             <p className="text-sm text-slate-700 max-w-xl mx-auto">
-              Has sumado herramientas clave para tu producto final y ya has desbloqueado la
-              siguiente etapa de la misión.
+              {isEn
+                ? 'You added key tools for your final product and unlocked the next stage of the mission.'
+                : 'Has sumado herramientas clave para tu producto final y ya has desbloqueado la siguiente etapa de la misión.'}
             </p>
           </div>
 
@@ -611,21 +650,29 @@ export function StationWorkspace({
               <p className="text-2xl font-display font-extrabold text-emerald-700">
                 {firstTrySummaryCount}
               </p>
-              <p className="text-xs font-bold text-slate-600 mt-1">Logrados a la primera</p>
+              <p className="text-xs font-bold text-slate-600 mt-1">
+                {isEn ? 'Solved on first try' : 'Logrados a la primera'}
+              </p>
             </div>
             <div className="rounded-2xl bg-white border border-amber-200 p-4 text-center">
               <p className="text-2xl font-display font-extrabold text-amber-700">
                 {scaffoldSummaryCount}
               </p>
-              <p className="text-xs font-bold text-slate-600 mt-1">Resueltos con pistas socráticas</p>
+              <p className="text-xs font-bold text-slate-600 mt-1">
+                {isEn ? 'Solved with Socratic clues' : 'Resueltos con pistas socráticas'}
+              </p>
             </div>
             <div className="rounded-2xl bg-white border border-sky-200 p-4 text-center">
               <p className="text-2xl font-display font-extrabold text-sky-700">
                 {reinforcementQueue.length}
               </p>
               <p className="text-xs font-bold text-slate-600 mt-1">
-                Casos de refuerzo superados
-                {supportSummaryCount > 0 ? ' (seguir practicando en clase)' : ''}
+                {isEn ? 'Reinforcement cases passed' : 'Casos de refuerzo superados'}
+                {supportSummaryCount > 0
+                  ? isEn
+                    ? ' (keep practicing in class)'
+                    : ' (seguir practicando en clase)'
+                  : ''}
               </p>
             </div>
           </div>
@@ -636,7 +683,10 @@ export function StationWorkspace({
               <Star className="w-5 h-5 text-indigo-600 fill-amber-300 shrink-0 mt-0.5" />
               <div>
                 <p className="text-xs font-extrabold uppercase tracking-wider text-indigo-800">
-                  {station.starReflection.title} (Reto abierto para seguir pensando)
+                  {station.starReflection.title}{' '}
+                  {isEn
+                    ? '(Open reflection / Family Carpool Talk)'
+                    : '(Reto abierto para seguir pensando)'}
                 </p>
                 <p className="text-sm text-indigo-950 mt-1">{station.starReflection.prompt}</p>
               </div>
@@ -649,7 +699,7 @@ export function StationWorkspace({
               onClick={onBackToMap}
               className="px-5 py-2.5 rounded-xl bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-bold text-sm transition-colors"
             >
-              Volver al mapa
+              {isEn ? 'Back to map' : 'Volver al mapa'}
             </button>
             {onGoNext && (
               <button
@@ -657,7 +707,10 @@ export function StationWorkspace({
                 onClick={onGoNext}
                 className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700 text-white font-display font-bold text-sm shadow-md"
               >
-                <span>Ir a: {nextStationTitle ?? 'Siguiente etapa'}</span>
+                <span>
+                  {isEn ? 'Go to:' : 'Ir a:'}{' '}
+                  {nextStationTitle ?? (isEn ? 'Next stage' : 'Siguiente etapa')}
+                </span>
                 <ArrowRight className="w-4 h-4" />
               </button>
             )}

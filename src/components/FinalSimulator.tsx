@@ -13,12 +13,13 @@ import {
   Target,
 } from 'lucide-react';
 import { SdaDefinition, SimulatorResultRecord } from '@/types/sda';
-import { formatShortGrade } from '@/lib/course';
+import { formatShortGrade, UiLang } from '@/lib/course';
 import { DynamicIcon } from './Icons';
 import { FreeBankIllustration } from './FreeBankIllustration';
 
 interface FinalSimulatorProps {
   sda: SdaDefinition;
+  lang?: UiLang;
   studentAlias: string;
   initialResult: SimulatorResultRecord | null;
   onSaveResult: (result: SimulatorResultRecord) => void;
@@ -29,11 +30,13 @@ type SimPhase = 'setup' | 'decisions' | 'metacognition' | 'report';
 
 export function FinalSimulator({
   sda,
+  lang = 'es',
   studentAlias,
   initialResult,
   onSaveResult,
   onBackToMap,
 }: FinalSimulatorProps) {
+  const isEn = lang === 'en';
   const sim = sda.finalSimulator;
 
   const [phase, setPhase] = useState<SimPhase>(
@@ -143,10 +146,28 @@ export function FinalSimulator({
   const isDigitalFormat = selectedFormatIdx === 1;
 
   function getOverallBadge(avg: number) {
-    if (avg >= 3.6) return { label: 'Nivel 4 · Producto Avanzado', color: 'bg-emerald-600 text-white' };
-    if (avg >= 2.8) return { label: 'Nivel 3 · Producto Consolidado', color: 'bg-teal-600 text-white' };
-    if (avg >= 2.0) return { label: 'Nivel 2 · En Desarrollo', color: 'bg-amber-600 text-white' };
-    return { label: 'Nivel 1 · En Inicio (¡Sigue puliendo!)', color: 'bg-orange-600 text-white' };
+    if (avg >= 3.6) {
+      return {
+        label: isEn ? 'Level 4 · Advanced Product' : 'Nivel 4 · Producto Avanzado',
+        color: 'bg-emerald-600 text-white',
+      };
+    }
+    if (avg >= 2.8) {
+      return {
+        label: isEn ? 'Level 3 · Consolidated Product' : 'Nivel 3 · Producto Consolidado',
+        color: 'bg-teal-600 text-white',
+      };
+    }
+    if (avg >= 2.0) {
+      return {
+        label: isEn ? 'Level 2 · Developing' : 'Nivel 2 · En Desarrollo',
+        color: 'bg-amber-600 text-white',
+      };
+    }
+    return {
+      label: isEn ? 'Level 1 · Beginning (Keep polishing!)' : 'Nivel 1 · En Inicio (¡Sigue puliendo!)',
+      color: 'bg-orange-600 text-white',
+    };
   }
 
   return (
@@ -160,10 +181,10 @@ export function FinalSimulator({
             className="inline-flex items-center gap-1.5 text-xs font-bold text-teal-900 hover:text-emerald-700"
           >
             <ArrowLeft className="w-4 h-4" />
-            Volver al mapa de la misión
+            {isEn ? 'Back to mission map' : 'Volver al mapa de la misión'}
           </button>
           <span className="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 border border-emerald-300">
-            Producto Final · {sda.code}
+            {isEn ? `Final Product · ${sda.code}` : `Producto Final · ${sda.code}`}
           </span>
         </div>
 
@@ -181,10 +202,14 @@ export function FinalSimulator({
             <div className="rounded-3xl bg-white border-2 border-slate-200 p-5 sm:p-6 shadow-card space-y-6">
               <div>
                 <h3 className="font-display font-bold text-lg text-slate-900">
-                  Paso A · Elige el formato multimodal de tu producto (DUA)
+                  {isEn
+                    ? 'Step A · Choose your multimodal product format (UDL)'
+                    : 'Paso A · Elige el formato multimodal de tu producto (DUA)'}
                 </h3>
                 <p className="text-xs text-slate-600 mt-0.5">
-                  Como en la guía de aula, tú decides el soporte en el que tu voz brilla mejor.
+                  {isEn
+                    ? 'Just like in our class guide, you choose the medium where your ideas shine best.'
+                    : 'Como en la guía de aula, tú decides el soporte en el que tu voz brilla mejor.'}
                 </p>
                 <div className="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-3">
                   {sim.formats.map((fmt) => {
@@ -213,7 +238,9 @@ export function FinalSimulator({
 
               <div>
                 <h3 className="font-display font-bold text-lg text-slate-900">
-                  Paso B · Selecciona el tema o causa que vas a trabajar
+                  {isEn
+                    ? 'Step B · Select your focus or scenario'
+                    : 'Paso B · Selecciona el tema o causa que vas a trabajar'}
                 </h3>
                 <div className="mt-3 space-y-2.5">
                   {sim.topics.map((topic) => {
@@ -256,7 +283,9 @@ export function FinalSimulator({
                   onClick={() => setPhase('decisions')}
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-display font-bold text-sm shadow-md"
                 >
-                  <span>Empezar a construir el producto final</span>
+                  <span>
+                    {isEn ? 'Start building final product' : 'Empezar a construir el producto final'}
+                  </span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
               </div>
@@ -267,7 +296,9 @@ export function FinalSimulator({
             <div className="rounded-3xl bg-white border-2 border-slate-200 p-5 sm:p-6 shadow-card space-y-4">
               <div className="flex items-center justify-between gap-2">
                 <span className="text-xs font-extrabold uppercase tracking-wider text-teal-800 bg-teal-50 px-2.5 py-1 rounded-full border border-teal-200">
-                  Decisión {stepIdx + 1} de {sim.steps.length}
+                  {isEn
+                    ? `Decision ${stepIdx + 1} of ${sim.steps.length}`
+                    : `Decisión ${stepIdx + 1} de ${sim.steps.length}`}
                 </span>
                 <div className="flex items-center gap-1">
                   {sim.steps.map((st, idx) => (
@@ -328,7 +359,7 @@ export function FinalSimulator({
                   }}
                   className="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-sm font-bold hover:bg-slate-50"
                 >
-                  Anterior
+                  {isEn ? 'Previous' : 'Anterior'}
                 </button>
                 <button
                   type="button"
@@ -342,8 +373,10 @@ export function FinalSimulator({
                 >
                   <span>
                     {stepIdx < sim.steps.length - 1
-                      ? 'Guardar y seguir'
-                      : `Ir a ${sim.metacognition.title}`}
+                      ? isEn
+                        ? 'Save & continue'
+                        : 'Guardar y seguir'
+                      : `${isEn ? 'Go to' : 'Ir a'} ${sim.metacognition.title}`}
                   </span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
@@ -428,7 +461,11 @@ export function FinalSimulator({
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-display font-bold text-sm shadow-md"
                 >
                   <Award className="w-4 h-4" />
-                  <span>Finalizar y ver Valoración Formativa</span>
+                  <span>
+                    {isEn
+                      ? 'Finish & view Formative Assessment'
+                      : 'Finalizar y ver Valoración Formativa'}
+                  </span>
                 </button>
               </div>
             </div>
@@ -443,10 +480,14 @@ export function FinalSimulator({
                   </div>
                   <div>
                     <h3 className="font-display font-extrabold text-xl text-slate-900">
-                      Valoración Formativa · Rúbrica {sda.code}
+                      {isEn
+                        ? `Formative Assessment · Rubric ${sda.code}`
+                        : `Valoración Formativa · Rúbrica ${sda.code}`}
                     </h3>
                     <p className="text-xs text-slate-600">
-                      Valoración descriptiva en 4 niveles basada en tus {sim.steps.length} decisiones clave
+                      {isEn
+                        ? `4-level descriptive feedback based on your ${sim.steps.length} key decisions`
+                        : `Valoración descriptiva en 4 niveles basada en tus ${sim.steps.length} decisiones clave`}
                     </p>
                   </div>
                 </div>
@@ -486,7 +527,7 @@ export function FinalSimulator({
                               : 'bg-orange-100 text-orange-900'
                           }`}
                         >
-                          Nivel {score} · {levelObj?.label}
+                          {isEn ? 'Level' : 'Nivel'} {score} · {levelObj?.label}
                         </span>
                       </div>
                       <p className="text-xs sm:text-sm text-slate-700 mt-1.5">
@@ -499,7 +540,7 @@ export function FinalSimulator({
 
               <div className="rounded-2xl bg-indigo-50 border border-indigo-200 p-4 text-sm text-indigo-950">
                 <p className="text-xs font-extrabold uppercase tracking-wider text-indigo-700">
-                  Tu ticket de salida (Sesión 10)
+                  {isEn ? 'Your Exit Ticket' : 'Tu ticket de salida (Sesión 10)'}
                 </p>
                 <p className="mt-1 italic">“{exitTicketChoice}”</p>
               </div>
@@ -511,7 +552,7 @@ export function FinalSimulator({
                   className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 text-xs font-bold"
                 >
                   <RotateCcw className="w-4 h-4" />
-                  Mejorar mis decisiones
+                  {isEn ? 'Improve my decisions' : 'Mejorar mis decisiones'}
                 </button>
                 <button
                   type="button"
@@ -519,7 +560,7 @@ export function FinalSimulator({
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold text-sm"
                 >
                   <CheckCircle2 className="w-4 h-4" />
-                  Volver al mapa de {sda.code}
+                  {isEn ? `Back to ${sda.code} map` : `Volver al mapa de ${sda.code}`}
                 </button>
               </div>
             </div>
@@ -545,7 +586,7 @@ export function FinalSimulator({
                   }`}
                 />
                 <span className="text-xs font-extrabold uppercase tracking-wider opacity-80">
-                  Vista previa · {selectedFormat.title}
+                  {isEn ? 'Live preview' : 'Vista previa'} · {selectedFormat.title}
                 </span>
               </div>
               {isDigitalFormat && (
@@ -564,7 +605,8 @@ export function FinalSimulator({
                     {selectedTopic.title}
                   </h4>
                   <p className="text-xs opacity-75">
-                    Por {studentAlias || 'Estudiante'} · {formatShortGrade(sda.grade)} · {selectedTopic.badge}
+                    {isEn ? 'By' : 'Por'} {studentAlias || (isEn ? 'Student' : 'Estudiante')} ·{' '}
+                    {formatShortGrade(sda.grade)} · {selectedTopic.badge}
                   </p>
                 </div>
               </div>
@@ -600,7 +642,7 @@ export function FinalSimulator({
                         <p>{chosen.previewText}</p>
                       ) : (
                         <p className="italic opacity-50">
-                          Pendiente de tu decisión...
+                          {isEn ? 'Pending your decision...' : 'Pendiente de tu decisión...'}
                         </p>
                       )}
                     </div>

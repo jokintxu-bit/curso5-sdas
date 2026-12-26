@@ -39,9 +39,39 @@ export function formatShortGrade(grade: string): string {
 /**
  * Formatea una etiqueta legible a partir de un código de curso ("4" -> "4.º de Primaria").
  */
-export function formatCourseLabel(courseCode: string): string {
+export function formatCourseLabel(courseCode: string, lang: 'es' | 'en' = 'es'): string {
   if (/^\d+$/.test(courseCode)) {
+    if (lang === 'en') {
+      return `Grade ${courseCode}`;
+    }
     return `${courseCode}.º de Primaria`;
   }
   return courseCode;
+}
+
+export type SubjectFilter = 'all' | 'lengua' | 'ict';
+export type UiLang = 'es' | 'en';
+
+export function isIctSubject(subject?: string | null): boolean {
+  if (!subject) return false;
+  return subject.toLowerCase().includes('ict');
+}
+
+export function getSdaLang(sda?: { subject?: string | null } | null): UiLang {
+  return isIctSubject(sda?.subject) ? 'en' : 'es';
+}
+
+export function normalizeSubjectParam(raw: string | null): SubjectFilter {
+  if (!raw) return 'all';
+  const t = raw.trim().toLowerCase();
+  if (t === 'ict' || t === 'digital' || t === 'tech') return 'ict';
+  if (t === 'lengua' || t === 'es') return 'lengua';
+  return 'all';
+}
+
+export function matchesSubjectFilter(entrySubject: string, filter: string): boolean {
+  if (!filter || filter === 'all') return true;
+  if (filter === 'ict') return isIctSubject(entrySubject);
+  if (filter === 'lengua') return !isIctSubject(entrySubject);
+  return entrySubject === filter;
 }

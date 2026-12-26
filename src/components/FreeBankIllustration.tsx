@@ -40,6 +40,93 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'healthy-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          AUTOPLAY · STREAK TRAP · NO PLAN
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Digital Well-Being Alert
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Relying only on willpower or impossible rules won&apos;t work. Spot the design trick and use settings, timers, and a Device Parking Spot!
+        </p>
+      </div>
+    );
+  }
+
+  const isHealthyTopic =
+    topicId === 'family-meals-sleep' ||
+    topicId === 'homework-focus' ||
+    topicId === 'weekend-balance' ||
+    imageId === 'healthy-family-plan' ||
+    imageId === 'healthy-design-tricks' ||
+    imageId === 'healthy-resist-shield';
+
+  if (isHealthyTopic) {
+    const mode =
+      imageId === 'healthy-design-tricks'
+        ? 'tricks'
+        : imageId === 'healthy-resist-shield'
+        ? 'shield'
+        : 'plan';
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-teal-200 bg-gradient-to-b from-teal-50 via-parchment-50 to-amber-50"
+        role="img"
+        aria-label="Healthy Habits · Digital Well-Being Lab Illustration"
+      >
+        <rect x="20" y="16" width="360" height="148" rx="12" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2" />
+        <rect x="20" y="16" width="360" height="26" rx="12" fill="#CCFBF1" />
+        <text x="200" y="33" fontSize="9" fontWeight="800" textAnchor="middle" fill="#115E59">
+          {mode === 'tricks'
+            ? 'ATTENTION DETECTIVE · SPOTTING DESIGN TRICKS'
+            : mode === 'shield'
+            ? 'RESISTANCE TOOLKIT · SETTINGS & HABITS'
+            : 'FAMILY DEVICE-FREE MOMENTS PLAN ✓'}
+        </text>
+        {/* Left tablet mockup */}
+        <rect x="38" y="54" width="110" height="96" rx="10" fill="#0F172A" />
+        <rect x="44" y="60" width="98" height="84" rx="6" fill="#F8FAFC" />
+        {mode === 'tricks' ? (
+          <>
+            <circle cx="132" cy="64" r="9" fill="#EF4444" />
+            <text x="132" y="67" fontSize="7" fontWeight="800" textAnchor="middle" fill="#FFFFFF">99+</text>
+            <rect x="52" y="72" width="82" height="24" rx="4" fill="#FEF3C7" stroke="#F59E0B" strokeWidth="1" />
+            <text x="93" y="87" fontSize="7.5" fontWeight="800" textAnchor="middle" fill="#92400E">NEXT IN 3...2...1</text>
+            <rect x="52" y="104" width="82" height="24" rx="4" fill="#FEE2E2" stroke="#EF4444" strokeWidth="1" />
+            <text x="93" y="119" fontSize="7.5" fontWeight="800" textAnchor="middle" fill="#991B1B">STREAK EXPIRING!</text>
+          </>
+        ) : (
+          <>
+            <circle cx="93" cy="92" r="20" fill="#D1FAE5" stroke="#059669" strokeWidth="2" />
+            <path d="M84 92 L90 98 L103 85" fill="none" stroke="#059669" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+            <text x="93" y="128" fontSize="7.5" fontWeight="800" textAnchor="middle" fill="#065F46">
+              {mode === 'shield' ? 'AUTOPLAY: OFF' : 'PARKED AT 20:30'}
+            </text>
+          </>
+        )}
+        {/* Right summary card */}
+        <rect x="166" y="54" width="196" height="96" rx="8" fill="#F0FDFA" stroke="#99F6E4" strokeWidth="1.5" />
+        <text x="178" y="74" fontSize="8" fontWeight="800" fill="#0F766E">
+          {mode === 'tricks' ? 'HOW HOOKS WORK:' : mode === 'shield' ? 'OUR 3 COUNTER-MOVES:' : 'OUR FAMILY AGREEMENT:'}
+        </text>
+        <text x="178" y="94" fontSize="8" fill="#334155">
+          {mode === 'tricks' ? '• Autoplay removes stopping points' : mode === 'shield' ? '1. Turn OFF Autoplay' : '• Dinner table: 0 screens'}
+        </text>
+        <text x="178" y="112" fontSize="8" fill="#334155">
+          {mode === 'tricks' ? '• Red badges trigger fake urgency' : mode === 'shield' ? '2. Mute non-human alerts' : '• Bedtime shelf: 20:30 – 07:30'}
+        </text>
+        <text x="178" y="130" fontSize="8" fill="#334155">
+          {mode === 'tricks' ? '• Streaks create FOMO pressure' : mode === 'shield' ? '3. 15-min timer + Parking Spot' : '• Sunday check-in + ICT-11 review'}
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'portrait-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

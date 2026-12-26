@@ -10,11 +10,13 @@ import {
   Volume2,
 } from 'lucide-react';
 import { SocraticStep, SocraticStepOption } from '@/types/sda';
-import { speakSpanish } from '@/lib/speech';
+import { UiLang } from '@/lib/course';
+import { speakText } from '@/lib/speech';
 
 interface SocraticDialogCardProps {
   steps: SocraticStep[];
   wrongHintBrief: string;
+  lang?: UiLang;
   onComplete: (stepsCompleted: number) => void;
 }
 
@@ -26,8 +28,10 @@ interface SocraticDialogCardProps {
 export function SocraticDialogCard({
   steps,
   wrongHintBrief,
+  lang = 'es',
   onComplete,
 }: SocraticDialogCardProps) {
+  const isEn = lang === 'en';
   const [currentStepIdx, setCurrentStepIdx] = useState(0);
   const [selectedOptionId, setSelectedOptionId] = useState<string | null>(null);
   const [stepFeedback, setStepFeedback] = useState<{
@@ -67,7 +71,7 @@ export function SocraticDialogCard({
     <div
       className="mt-5 rounded-2xl border-2 border-amber-300 bg-gradient-to-br from-amber-50 via-orange-50/70 to-yellow-50/60 p-5 sm:p-6 shadow-journal animate-fadeIn"
       role="region"
-      aria-label="Tutor socrático: Investiguemos juntos"
+      aria-label={isEn ? "Socratic Tutor: Let's investigate together" : 'Tutor socrático: Investiguemos juntos'}
     >
       {/* Cabecera cálida */}
       <div className="flex flex-wrap items-start justify-between gap-3">
@@ -78,14 +82,16 @@ export function SocraticDialogCard({
           <div>
             <div className="flex items-center gap-2">
               <span className="text-xs font-extrabold uppercase tracking-wider text-orange-800 bg-orange-100 px-2.5 py-0.5 rounded-full border border-orange-200">
-                Tutor Socrático
+                {isEn ? 'Socratic Tutor' : 'Tutor Socrático'}
               </span>
               <span className="text-xs font-semibold text-amber-900">
-                Pista {currentStepIdx + 1} de {steps.length}
+                {isEn
+                  ? `Clue ${currentStepIdx + 1} of ${steps.length}`
+                  : `Pista ${currentStepIdx + 1} de ${steps.length}`}
               </span>
             </div>
             <h3 className="font-display font-extrabold text-lg sm:text-xl text-amber-950 mt-0.5">
-              ¡Investiguemos juntos!
+              {isEn ? "Let's investigate together!" : '¡Investiguemos juntos!'}
             </h3>
           </div>
         </div>
@@ -112,8 +118,13 @@ export function SocraticDialogCard({
         <div className="mt-4 rounded-xl bg-white/85 border border-amber-200 px-4 py-3 text-sm text-slate-700 flex items-start gap-2.5">
           <HelpCircle className="w-4 h-4 text-orange-600 shrink-0 mt-0.5" />
           <p>
-            <strong className="text-orange-900">Primera observación:</strong> {wrongHintBrief} Vamos a
-            descartar pistas poco a poco para que lo descubras tú mismo.
+            <strong className="text-orange-900">
+              {isEn ? 'First observation:' : 'Primera observación:'}
+            </strong>{' '}
+            {wrongHintBrief}{' '}
+            {isEn
+              ? "Let's check clues step by step so you discover it yourself."
+              : 'Vamos a descartar pistas poco a poco para que lo descubras tú mismo.'}
           </p>
         </div>
       )}
@@ -131,12 +142,12 @@ export function SocraticDialogCard({
           </div>
           <button
             type="button"
-            onClick={() => speakSpanish(currentStep.question)}
+            onClick={() => speakText(currentStep.question, lang)}
             className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-900 text-xs font-semibold border border-amber-200 shrink-0"
-            title="Escuchar pregunta guía"
+            title={isEn ? 'Listen to guiding question' : 'Escuchar pregunta guía'}
           >
             <Volume2 className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">Escuchar</span>
+            <span className="hidden sm:inline">{isEn ? 'Listen' : 'Escuchar'}</span>
           </button>
         </div>
 
@@ -194,7 +205,9 @@ export function SocraticDialogCard({
               <p>{stepFeedback.text}</p>
               {!stepFeedback.isRight && (
                 <p className="text-xs text-orange-800 mt-1">
-                  Prueba con otra pista aquí arriba para seguir avanzando.
+                  {isEn
+                    ? 'Try another clue above to keep moving forward.'
+                    : 'Prueba con otra pista aquí arriba para seguir avanzando.'}
                 </p>
               )}
             </div>
@@ -211,12 +224,14 @@ export function SocraticDialogCard({
             >
               {isLastStep ? (
                 <>
-                  <span>¡Ya tengo la clave! Volver al reto</span>
+                  <span>
+                    {isEn ? "I've got it! Back to challenge" : '¡Ya tengo la clave! Volver al reto'}
+                  </span>
                   <ArrowRight className="w-4 h-4" />
                 </>
               ) : (
                 <>
-                  <span>Siguiente pista</span>
+                  <span>{isEn ? 'Next clue' : 'Siguiente pista'}</span>
                   <ArrowRight className="w-4 h-4" />
                 </>
               )}

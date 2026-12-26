@@ -16,11 +16,13 @@ import {
   Unlock,
 } from 'lucide-react';
 import { SdaDefinition, StudentSdaProgress } from '@/types/sda';
+import { UiLang } from '@/lib/course';
 import { computeCriteriaAnalytics, CriterionStatus } from '@/lib/storage';
 
 interface TeacherPanelProps {
   sda: SdaDefinition;
   progress: StudentSdaProgress;
+  lang?: UiLang;
   onLoadDemo: () => void;
   onResetProgress: () => void;
   onBackToMap: () => void;
@@ -28,33 +30,34 @@ interface TeacherPanelProps {
 
 const TEACHER_PIN = '2026';
 
-function StatusBadge({ status }: { status: CriterionStatus }) {
+function StatusBadge({ status, lang = 'es' }: { status: CriterionStatus; lang?: UiLang }) {
+  const isEn = lang === 'en';
   switch (status) {
     case 'consolidado':
       return (
         <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-900 border border-emerald-300">
           <CheckCircle2 className="w-3.5 h-3.5" />
-          Consolidado
+          {isEn ? 'Consolidated' : 'Consolidado'}
         </span>
       );
     case 'con_andamiaje':
       return (
         <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-900 border border-amber-300">
           <Sparkles className="w-3.5 h-3.5" />
-          Logro con andamiaje
+          {isEn ? 'With scaffolding' : 'Logro con andamiaje'}
         </span>
       );
     case 'intervencion':
       return (
         <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-900 border border-rose-300">
           <AlertTriangle className="w-3.5 h-3.5" />
-          Intervención en aula
+          {isEn ? 'Needs intervention' : 'Intervención en aula'}
         </span>
       );
     default:
       return (
         <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-600 border border-slate-200">
-          Sin evidencias aún
+          {isEn ? 'No evidence yet' : 'Sin evidencias aún'}
         </span>
       );
   }
@@ -63,10 +66,12 @@ function StatusBadge({ status }: { status: CriterionStatus }) {
 export function TeacherPanel({
   sda,
   progress,
+  lang = 'es',
   onLoadDemo,
   onResetProgress,
   onBackToMap,
 }: TeacherPanelProps) {
+  const isEn = lang === 'en';
   const [unlocked, setUnlocked] = useState(false);
   const [pinInput, setPinInput] = useState('');
   const [pinError, setPinError] = useState(false);
@@ -129,10 +134,10 @@ export function TeacherPanel({
             className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-600 hover:text-slate-900"
           >
             <ArrowLeft className="w-4 h-4" />
-            Volver al aula
+            {isEn ? 'Back to classroom' : 'Volver al aula'}
           </button>
           <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">
-            Vista protegida
+            {isEn ? 'Protected view' : 'Vista protegida'}
           </span>
         </div>
 
@@ -141,17 +146,20 @@ export function TeacherPanel({
             <Lock className="w-6 h-6" />
           </div>
           <h2 className="font-display font-extrabold text-xl text-slate-900">
-            Panel Docente · Seguimiento LOMLOE
+            {isEn ? 'Teacher Panel · LOMLOE & ATL Tracking' : 'Panel Docente · Seguimiento LOMLOE'}
           </h2>
           <p className="text-sm text-slate-600">
-            Introduce el código docente para consultar las evidencias por criterios de evaluación y
-            saberes básicos.
+            {isEn
+              ? 'Enter the teacher access code to review evidence by assessment criteria and key concepts.'
+              : 'Introduce el código docente para consultar las evidencias por criterios de evaluación y saberes básicos.'}
           </p>
         </div>
 
         <form onSubmit={handleUnlock} className="space-y-3">
           <label className="block">
-            <span className="text-xs font-bold text-slate-700">Código de acceso docente</span>
+            <span className="text-xs font-bold text-slate-700">
+              {isEn ? 'Teacher access code' : 'Código de acceso docente'}
+            </span>
             <input
               type="password"
               value={pinInput}
@@ -159,13 +167,15 @@ export function TeacherPanel({
                 setPinInput(e.target.value);
                 setPinError(false);
               }}
-              placeholder="Introduce el código"
+              placeholder={isEn ? 'Enter code' : 'Introduce el código'}
               className="mt-1.5 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-bold tracking-widest text-slate-900 focus:border-slate-800 focus:ring-2 focus:ring-slate-200 focus:outline-none"
             />
           </label>
           {pinError && (
             <p className="text-xs font-semibold text-rose-700">
-              Código incorrecto. Prueba con el código de demostración indicado abajo.
+              {isEn
+                ? 'Incorrect code. Try the demo code shown below.'
+                : 'Código incorrecto. Prueba con el código de demostración indicado abajo.'}
             </p>
           )}
           <button
@@ -173,12 +183,13 @@ export function TeacherPanel({
             className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm transition-colors"
           >
             <Unlock className="w-4 h-4" />
-            Entrar al Panel Docente
+            {isEn ? 'Enter Teacher Panel' : 'Entrar al Panel Docente'}
           </button>
         </form>
 
         <p className="text-[11px] text-center text-slate-500 bg-slate-50 rounded-xl px-3 py-2 border border-slate-200">
-          Código de acceso para evaluación/demo: <strong className="text-slate-800">2026</strong>
+          {isEn ? 'Demo access code:' : 'Código de acceso para evaluación/demo:'}{' '}
+          <strong className="text-slate-800">2026</strong>
         </p>
       </div>
     );
@@ -195,12 +206,12 @@ export function TeacherPanel({
             className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-300 hover:text-white"
           >
             <ArrowLeft className="w-4 h-4" />
-            Salir del panel docente
+            {isEn ? 'Exit teacher panel' : 'Salir del panel docente'}
           </button>
           <div className="flex items-center gap-2 flex-wrap">
             <span className="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-200 border border-emerald-400/30">
               <ShieldCheck className="w-3.5 h-3.5" />
-              Motor Determinista · Sin IA externa
+              {isEn ? 'Deterministic Engine · No external AI' : 'Motor Determinista · Sin IA externa'}
             </span>
             <span className="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-sky-500/20 text-sky-200 border border-sky-400/30">
               <Database className="w-3.5 h-3.5" />
@@ -216,10 +227,13 @@ export function TeacherPanel({
             </div>
             <div>
               <h2 className="font-display font-extrabold text-xl sm:text-2xl">
-                Cuaderno de Seguimiento LOMLOE · {sda.code}
+                {isEn
+                  ? `LOMLOE & ATL Tracking Notebook · ${sda.code}`
+                  : `Cuaderno de Seguimiento LOMLOE · ${sda.code}`}
               </h2>
               <p className="text-xs sm:text-sm text-slate-300 mt-0.5">
-                Alumnado actual: <strong className="text-white">{progress.studentAlias}</strong> ·{' '}
+                {isEn ? 'Current student:' : 'Alumnado actual:'}{' '}
+                <strong className="text-white">{progress.studentAlias}</strong> ·{' '}
                 {sda.subject} ({sda.grade})
               </p>
             </div>
@@ -232,7 +246,7 @@ export function TeacherPanel({
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold transition-colors"
             >
               <FlaskConical className="w-3.5 h-3.5" />
-              Cargar perfil demo
+              {isEn ? 'Load demo profile' : 'Cargar perfil demo'}
             </button>
             <button
               type="button"
@@ -240,7 +254,7 @@ export function TeacherPanel({
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 text-xs font-bold transition-colors"
             >
               <Download className="w-3.5 h-3.5" />
-              Exportar JSON
+              {isEn ? 'Export JSON' : 'Exportar JSON'}
             </button>
             <button
               type="button"
@@ -248,7 +262,7 @@ export function TeacherPanel({
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-rose-950/70 hover:bg-rose-900 text-rose-200 border border-rose-800 text-xs font-bold transition-colors"
             >
               <RotateCcw className="w-3.5 h-3.5" />
-              Reiniciar
+              {isEn ? 'Reset' : 'Reiniciar'}
             </button>
           </div>
         </div>
@@ -257,34 +271,49 @@ export function TeacherPanel({
       {/* KPIs */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-sm">
-          <p className="text-xs font-bold text-slate-500 uppercase">Evidencias recogidas</p>
+          <p className="text-xs font-bold text-slate-500 uppercase">
+            {isEn ? 'Collected evidence' : 'Evidencias recogidas'}
+          </p>
           <p className="font-display font-extrabold text-2xl text-slate-900 mt-1">
             {totalAttempts} / {totalChallenges}
           </p>
           <p className="text-xs text-slate-500 mt-0.5">
-            {progress.completedStationIds.length}/{sda.stations.length} estaciones completas
+            {progress.completedStationIds.length}/{sda.stations.length}{' '}
+            {isEn ? 'stations complete' : 'estaciones completas'}
           </p>
         </div>
         <div className="rounded-2xl bg-emerald-50 border border-emerald-200 p-4 shadow-sm">
-          <p className="text-xs font-bold text-emerald-800 uppercase">Criterios consolidados</p>
+          <p className="text-xs font-bold text-emerald-800 uppercase">
+            {isEn ? 'Consolidated criteria' : 'Criterios consolidados'}
+          </p>
           <p className="font-display font-extrabold text-2xl text-emerald-900 mt-1">
             {consolidatedCount} / {sda.criteria.length}
           </p>
-          <p className="text-xs text-emerald-700 mt-0.5">Logro directo destacado</p>
+          <p className="text-xs text-emerald-700 mt-0.5">
+            {isEn ? 'Strong first-try achievement' : 'Logro directo destacado'}
+          </p>
         </div>
         <div className="rounded-2xl bg-amber-50 border border-amber-200 p-4 shadow-sm">
-          <p className="text-xs font-bold text-amber-800 uppercase">Logro con andamiaje</p>
+          <p className="text-xs font-bold text-amber-800 uppercase">
+            {isEn ? 'With scaffolding' : 'Logro con andamiaje'}
+          </p>
           <p className="font-display font-extrabold text-2xl text-amber-900 mt-1">
             {scaffoldingCount}
           </p>
-          <p className="text-xs text-amber-700 mt-0.5">Resueltos tras diálogo socrático</p>
+          <p className="text-xs text-amber-700 mt-0.5">
+            {isEn ? 'Solved after Socratic clues' : 'Resueltos tras diálogo socrático'}
+          </p>
         </div>
         <div className="rounded-2xl bg-rose-50 border border-rose-200 p-4 shadow-sm">
-          <p className="text-xs font-bold text-rose-800 uppercase">Requieren intervención</p>
+          <p className="text-xs font-bold text-rose-800 uppercase">
+            {isEn ? 'Needs intervention' : 'Requieren intervención'}
+          </p>
           <p className="font-display font-extrabold text-2xl text-rose-900 mt-1">
             {interventionCount}
           </p>
-          <p className="text-xs text-rose-700 mt-0.5">Prioridad de apoyo en el aula</p>
+          <p className="text-xs text-rose-700 mt-0.5">
+            {isEn ? 'Priority classroom support' : 'Prioridad de apoyo en el aula'}
+          </p>
         </div>
       </div>
 
@@ -293,11 +322,14 @@ export function TeacherPanel({
         <div className="px-5 py-4 border-b border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-2">
           <div>
             <h3 className="font-display font-extrabold text-lg text-slate-900">
-              Seguimiento por Criterios de Evaluación LOMLOE y Saberes Básicos
+              {isEn
+                ? 'Tracking by Assessment Criteria & Core Knowledge'
+                : 'Seguimiento por Criterios de Evaluación LOMLOE y Saberes Básicos'}
             </h3>
             <p className="text-xs text-slate-600">
-              Desglose directo entre logro inicial (sin ayuda), logro con andamiaje socrático y
-              criterios que requieren intervención docente.
+              {isEn
+                ? 'Breakdown between first-try success, Socratic scaffolding, and criteria needing teacher intervention.'
+                : 'Desglose directo entre logro inicial (sin ayuda), logro con andamiaje socrático y criterios que requieren intervención docente.'}
             </p>
           </div>
         </div>
@@ -306,12 +338,20 @@ export function TeacherPanel({
           <table className="w-full text-left border-collapse min-w-[820px]">
             <thead>
               <tr className="bg-slate-100 text-[11px] font-extrabold uppercase tracking-wider text-slate-600 border-b border-slate-200">
-                <th className="p-3.5">OA · CE · Criterio</th>
-                <th className="p-3.5">Saber básico ({sda.code})</th>
-                <th className="p-3.5 text-center">Logro inicial (1.ª)</th>
-                <th className="p-3.5 text-center">Con andamiaje socrático</th>
-                <th className="p-3.5 text-center">Cola refuerzo</th>
-                <th className="p-3.5">Estado</th>
+                <th className="p-3.5">{isEn ? 'LO · SC · Criterion' : 'OA · CE · Criterio'}</th>
+                <th className="p-3.5">
+                  {isEn ? `Core knowledge (${sda.code})` : `Saber básico (${sda.code})`}
+                </th>
+                <th className="p-3.5 text-center">
+                  {isEn ? 'First try' : 'Logro inicial (1.ª)'}
+                </th>
+                <th className="p-3.5 text-center">
+                  {isEn ? 'Socratic clues' : 'Con andamiaje socrático'}
+                </th>
+                <th className="p-3.5 text-center">
+                  {isEn ? 'Reinforcement' : 'Cola refuerzo'}
+                </th>
+                <th className="p-3.5">{isEn ? 'Status' : 'Estado'}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200 text-sm">
@@ -345,13 +385,16 @@ export function TeacherPanel({
                     <p className="text-xs text-slate-500 mt-1">{row.criterion.oaTitle}</p>
                     {row.status === 'intervencion' && (
                       <div className="mt-2 rounded-lg bg-rose-50 border border-rose-200 p-2.5 text-xs text-rose-950">
-                        <strong>Recomendación guía de aula:</strong>{' '}
+                        <strong>
+                          {isEn ? 'Classroom guide tip:' : 'Recomendación guía de aula:'}
+                        </strong>{' '}
                         {row.criterion.teacherInterventionTip}
                       </div>
                     )}
                     {row.status === 'con_andamiaje' && (
                       <div className="mt-2 rounded-lg bg-amber-50 border border-amber-200 p-2 text-xs text-amber-950">
-                        <strong>Apoyo sugerido:</strong> {row.criterion.teacherInterventionTip}
+                        <strong>{isEn ? 'Suggested support:' : 'Apoyo sugerido:'}</strong>{' '}
+                        {row.criterion.teacherInterventionTip}
                       </div>
                     )}
                   </td>
@@ -361,7 +404,9 @@ export function TeacherPanel({
                       {row.firstTryCount} / {row.totalChallenges}
                     </p>
                     <p className="text-[11px] text-slate-500">
-                      {row.attemptedCount > 0 ? `${row.initialRate}% directos` : '—'}
+                      {row.attemptedCount > 0
+                        ? `${row.initialRate}% ${isEn ? 'direct' : 'directos'}`
+                        : '—'}
                     </p>
                   </td>
 
@@ -371,7 +416,11 @@ export function TeacherPanel({
                     </p>
                     <p className="text-[11px] text-slate-500">
                       {row.needsSupportCount > 0
-                        ? `${row.needsSupportCount} con dificultad persistente`
+                        ? `${row.needsSupportCount} ${
+                            isEn ? 'persistent difficulty' : 'con dificultad persistente'
+                          }`
+                        : isEn
+                        ? 'After guided clues'
                         : 'Tras pistas guiadas'}
                     </p>
                   </td>
@@ -379,13 +428,17 @@ export function TeacherPanel({
                   <td className="p-3.5 text-center">
                     <p className="font-bold text-xs text-slate-800">
                       {row.reinforcementsTriggered > 0
-                        ? `${row.reinforcementsPassed}/${row.reinforcementsTriggered} superados`
+                        ? `${row.reinforcementsPassed}/${row.reinforcementsTriggered} ${
+                            isEn ? 'passed' : 'superados'
+                          }`
+                        : isEn
+                        ? 'Not needed'
                         : 'No requerida'}
                     </p>
                   </td>
 
                   <td className="p-3.5">
-                    <StatusBadge status={row.status} />
+                    <StatusBadge status={row.status} lang={lang} />
                   </td>
                 </tr>
               ))}
@@ -397,13 +450,15 @@ export function TeacherPanel({
       {/* RESULTADO DEL PRODUCTO FINAL (SIMULADOR + DIANA) */}
       <section className="rounded-3xl bg-white border-2 border-slate-200 p-5 sm:p-6 shadow-card space-y-4">
         <h3 className="font-display font-extrabold text-lg text-slate-900">
-          Evidencia del Producto Final (Simulador Multimodal y Metacognición)
+          {isEn
+            ? 'Final Product Evidence (Multimodal Studio & Metacognition)'
+            : 'Evidencia del Producto Final (Simulador Multimodal y Metacognición)'}
         </h3>
         {progress.simulatorResult?.completed ? (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             <div className="space-y-2">
               <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
-                Puntuación por Rúbrica Analítica (1–4)
+                {isEn ? 'Analytic Rubric Score (1–4)' : 'Puntuación por Rúbrica Analítica (1–4)'}
               </p>
               {sda.rubric.map((rub) => {
                 const sc = progress.simulatorResult?.dimensionScores[rub.id] ?? 0;
@@ -413,7 +468,9 @@ export function TeacherPanel({
                     className="flex items-center justify-between rounded-xl bg-slate-50 border border-slate-200 px-3.5 py-2.5 text-sm"
                   >
                     <span className="font-semibold text-slate-800">{rub.dimension}</span>
-                    <span className="font-extrabold text-teal-800">Nivel {sc} / 4</span>
+                    <span className="font-extrabold text-teal-800">
+                      {isEn ? 'Level' : 'Nivel'} {sc} / 4
+                    </span>
                   </div>
                 );
               })}
@@ -421,7 +478,9 @@ export function TeacherPanel({
 
             <div className="space-y-3">
               <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
-                Diana de Autoevaluación y Ticket de Salida (Sesión 10)
+                {isEn
+                  ? 'Self-Assessment Target & Exit Ticket'
+                  : 'Diana de Autoevaluación y Ticket de Salida (Sesión 10)'}
               </p>
               <div className="grid grid-cols-2 gap-2">
                 {sda.finalSimulator.metacognition.dianaAxes.map((ax) => (
@@ -437,13 +496,16 @@ export function TeacherPanel({
                 ))}
               </div>
               <div className="rounded-xl bg-parchment-100 border border-amber-200 p-3 text-xs text-slate-800">
-                <strong>Ticket de salida:</strong> “{progress.simulatorResult.exitTicketChoice}”
+                <strong>{isEn ? 'Exit ticket:' : 'Ticket de salida:'}</strong> “
+                {progress.simulatorResult.exitTicketChoice}”
               </div>
             </div>
           </div>
         ) : (
           <p className="text-sm text-slate-600">
-            El alumno aún no ha completado {sda.finalSimulator.title}.
+            {isEn
+              ? `The student has not completed ${sda.finalSimulator.title} yet.`
+              : `El alumno aún no ha completado ${sda.finalSimulator.title}.`}
           </p>
         )}
       </section>

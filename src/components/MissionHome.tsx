@@ -16,11 +16,13 @@ import {
   User,
 } from 'lucide-react';
 import { SdaDefinition, StudentSdaProgress } from '@/types/sda';
+import { UiLang } from '@/lib/course';
 import { DynamicIcon } from './Icons';
 
 interface MissionHomeProps {
   sda: SdaDefinition;
   progress: StudentSdaProgress;
+  lang?: UiLang;
   onUpdateAlias: (alias: string) => void;
   onSelectStation: (stationId: string) => void;
   onOpenSimulator: () => void;
@@ -68,11 +70,13 @@ const ACCENT_MAP = {
 export function MissionHome({
   sda,
   progress,
+  lang = 'es',
   onUpdateAlias,
   onSelectStation,
   onOpenSimulator,
 }: MissionHomeProps) {
   const [showRubric, setShowRubric] = useState(false);
+  const isEn = lang === 'en';
 
   const allStationsDone = sda.stations.every((s) =>
     progress.completedStationIds.includes(s.id)
@@ -108,13 +112,15 @@ export function MissionHome({
             <div className="rounded-2xl bg-white/95 border-2 border-orange-300 p-4 sm:p-5 shadow-sm">
               <p className="text-xs font-extrabold uppercase tracking-wider text-orange-700 flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5" />
-                Tu gran reto · {sda.code}
+                {isEn ? `Your Big Challenge · ${sda.code}` : `Tu gran reto · ${sda.code}`}
               </p>
               <p className="font-display font-bold text-slate-900 text-lg mt-1">
                 {sda.mission.challengeQuestion}
               </p>
               <div className="mt-3 pt-3 border-t border-amber-100 flex flex-col sm:flex-row sm:items-center gap-2 text-sm text-slate-700">
-                <span className="font-bold text-amber-900 shrink-0">Producto final:</span>
+                <span className="font-bold text-amber-900 shrink-0">
+                  {isEn ? 'Final product:' : 'Producto final:'}
+                </span>
                 <span>{sda.mission.finalProductDescription}</span>
               </div>
             </div>
@@ -125,18 +131,20 @@ export function MissionHome({
             <div className="rounded-2xl bg-white border border-amber-200 p-4 shadow-sm space-y-3">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-500">
                 <User className="w-4 h-4 text-amber-600" />
-                Credencial de la Misión
+                {isEn ? 'Mission Badge' : 'Credencial de la Misión'}
               </div>
               <label className="block">
                 <span className="text-xs font-semibold text-slate-600">
-                  Tu nombre o apodo (se guarda solo en este dispositivo):
+                  {isEn
+                    ? 'Your name or nickname (saved only on this device):'
+                    : 'Tu nombre o apodo (se guarda solo en este dispositivo):'}
                 </span>
                 <input
                   type="text"
                   value={progress.studentAlias}
                   onChange={(e) => onUpdateAlias(e.target.value)}
                   maxLength={32}
-                  placeholder="Ej. Alex, Nora..."
+                  placeholder={isEn ? 'e.g. Alex, Nora...' : 'Ej. Alex, Nora...'}
                   className="mt-1.5 w-full rounded-xl border border-slate-300 bg-parchment-50 px-3 py-2 text-sm font-semibold text-slate-900 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 focus:outline-none"
                 />
               </label>
@@ -144,7 +152,7 @@ export function MissionHome({
               {/* Barra de progreso total */}
               <div className="pt-1">
                 <div className="flex items-center justify-between text-xs font-bold text-slate-700 mb-1.5">
-                  <span>Progreso de la misión</span>
+                  <span>{isEn ? 'Mission progress' : 'Progreso de la misión'}</span>
                   <span className="text-amber-700">{percentComplete}%</span>
                 </div>
                 <div className="h-3 w-full rounded-full bg-amber-100 overflow-hidden border border-amber-200">
@@ -160,7 +168,7 @@ export function MissionHome({
             <div className="rounded-2xl bg-rose-50/90 border border-rose-200 p-4 text-sm text-rose-950">
               <div className="flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-rose-700 mb-1">
                 <Heart className="w-3.5 h-3.5" />
-                Pausa emocional · {sda.code}
+                {isEn ? `Well-being & Family Note · ${sda.code}` : `Pausa emocional · ${sda.code}`}
               </div>
               <p className="text-xs sm:text-sm leading-relaxed">{sda.mission.emotionalPause}</p>
             </div>
@@ -174,10 +182,12 @@ export function MissionHome({
           <div>
             <p className="text-xs font-extrabold uppercase tracking-wider text-amber-700 flex items-center gap-1.5">
               <MapPin className="w-4 h-4" />
-              Ruta de {sda.stations.length} Estaciones + Taller Final
+              {isEn
+                ? `Route of ${sda.stations.length} Stations + Final Studio`
+                : `Ruta de ${sda.stations.length} Estaciones + Taller Final`}
             </p>
             <h2 id="map-heading" className="font-display font-extrabold text-2xl text-slate-900">
-              Mapa de Estaciones · {sda.code}
+              {isEn ? `Station Map · ${sda.code}` : `Mapa de Estaciones · ${sda.code}`}
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-slate-600 max-w-md">
@@ -230,7 +240,7 @@ export function MissionHome({
                       </div>
                       <div>
                         <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">
-                          Estación {station.order} · {station.phase}
+                          {isEn ? 'Station' : 'Estación'} {station.order} · {station.phase}
                         </span>
                         <h3 className="font-display font-bold text-slate-900 text-base leading-snug">
                           {station.title}
@@ -273,16 +283,20 @@ export function MissionHome({
                     <div className="flex items-center gap-1 text-xs font-bold text-emerald-700">
                       <Star className="w-4 h-4 fill-amber-400 text-amber-500" />
                       <span>
-                        {firstTryCount}/{station.challenges.length} a la primera
+                        {firstTryCount}/{station.challenges.length}{' '}
+                        {isEn ? 'first try' : 'a la primera'}
                       </span>
                     </div>
                   ) : isCurrent ? (
                     <span className="text-xs font-bold text-amber-700">
-                      {station.challenges.length} retos interactivos
+                      {station.challenges.length}{' '}
+                      {isEn ? 'interactive challenges' : 'retos interactivos'}
                     </span>
                   ) : (
                     <span className="text-xs font-semibold text-slate-500">
-                      Completa la estación {station.order - 1}
+                      {isEn
+                        ? `Complete Station ${station.order - 1}`
+                        : `Completa la estación ${station.order - 1}`}
                     </span>
                   )}
 
@@ -297,12 +311,18 @@ export function MissionHome({
                       }`}
                     >
                       <Play className="w-3.5 h-3.5" />
-                      {isCompleted ? 'Repasar' : 'Explorar'}
+                      {isCompleted
+                        ? isEn
+                          ? 'Review'
+                          : 'Repasar'
+                        : isEn
+                        ? 'Explore'
+                        : 'Explorar'}
                     </button>
                   ) : (
                     <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-400">
                       <Lock className="w-3.5 h-3.5" />
-                      Bloqueada
+                      {isEn ? 'Locked' : 'Bloqueada'}
                     </span>
                   )}
                 </div>
@@ -337,7 +357,9 @@ export function MissionHome({
                     : 'bg-slate-200 text-slate-600'
                 }`}
               >
-                Estación Final · Producto de la SdA ({sda.code})
+                {isEn
+                  ? `Final Station · Unit Product (${sda.code})`
+                  : `Estación Final · Producto de la SdA (${sda.code})`}
               </span>
               <h3 className="font-display font-extrabold text-xl text-slate-900 mt-1">
                 {sda.finalSimulator.title}
@@ -345,6 +367,8 @@ export function MissionHome({
               <p className="text-sm text-slate-700 mt-1 max-w-2xl">
                 {allStationsDone
                   ? sda.finalSimulator.subtitle
+                  : isEn
+                  ? `Unlock this studio by completing all ${sda.stations.length} stations to gather every tool for your final product.`
                   : `Desbloquea este taller completando las ${sda.stations.length} estaciones para reunir todas las herramientas de tu producto final.`}
               </p>
             </div>
@@ -361,9 +385,15 @@ export function MissionHome({
             }`}
           >
             {progress.simulatorResult?.completed
-              ? 'Ver o mejorar mi producto'
+              ? isEn
+                ? 'View or improve my product'
+                : 'Ver o mejorar mi producto'
               : allStationsDone
-              ? 'Abrir Taller Final'
+              ? isEn
+                ? 'Open Final Studio'
+                : 'Abrir Taller Final'
+              : isEn
+              ? `${sda.stations.length - completedCount} stations left`
               : `Faltan ${sda.stations.length - completedCount} estaciones`}
           </button>
         </div>
@@ -378,10 +408,14 @@ export function MissionHome({
         >
           <div>
             <span className="text-xs font-extrabold uppercase tracking-wider text-amber-700">
-              Transparencia desde el primer día · Rúbrica oficial {sda.code}
+              {isEn
+                ? `Transparency from Day 1 · Official Rubric ${sda.code}`
+                : `Transparencia desde el primer día · Rúbrica oficial ${sda.code}`}
             </span>
             <h3 className="font-display font-bold text-slate-900 text-base">
-              ¿Qué hace que «{sda.mission.finalProductTitle}» alcance el nivel Avanzado?
+              {isEn
+                ? `What makes "${sda.mission.finalProductTitle}" reach the Advanced level?`
+                : `¿Qué hace que «${sda.mission.finalProductTitle}» alcance el nivel Avanzado?`}
             </h3>
           </div>
           {showRubric ? (
@@ -396,11 +430,21 @@ export function MissionHome({
             <table className="w-full text-left border-collapse mt-4 min-w-[680px]">
               <thead>
                 <tr className="text-xs uppercase tracking-wider text-slate-600 bg-parchment-100">
-                  <th className="p-2.5 rounded-tl-lg font-bold">Dimensión</th>
-                  <th className="p-2.5 font-bold">1 · En inicio</th>
-                  <th className="p-2.5 font-bold">2 · En desarrollo</th>
-                  <th className="p-2.5 font-bold">3 · Consolidado</th>
-                  <th className="p-2.5 rounded-tr-lg font-bold text-emerald-800">4 · Avanzado</th>
+                  <th className="p-2.5 rounded-tl-lg font-bold">
+                    {isEn ? 'Dimension' : 'Dimensión'}
+                  </th>
+                  <th className="p-2.5 font-bold">
+                    {isEn ? '1 · Beginning' : '1 · En inicio'}
+                  </th>
+                  <th className="p-2.5 font-bold">
+                    {isEn ? '2 · Developing' : '2 · En desarrollo'}
+                  </th>
+                  <th className="p-2.5 font-bold">
+                    {isEn ? '3 · Consolidated' : '3 · Consolidado'}
+                  </th>
+                  <th className="p-2.5 rounded-tr-lg font-bold text-emerald-800">
+                    {isEn ? '4 · Advanced' : '4 · Avanzado'}
+                  </th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100 text-xs text-slate-700">

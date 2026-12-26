@@ -258,7 +258,11 @@ export type IllustrationSvgId =
   | 'portrait-family'
   | 'portrait-hero'
   | 'portrait-neighbor'
-  | 'portrait-alert';
+  | 'portrait-alert'
+  | 'healthy-family-plan'
+  | 'healthy-design-tricks'
+  | 'healthy-resist-shield'
+  | 'healthy-alert';
 
 export interface SimulatorDecisionOption {
   id: string;
