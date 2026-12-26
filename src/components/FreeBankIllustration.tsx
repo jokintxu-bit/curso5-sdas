@@ -40,6 +40,154 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'identity-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          OVERSHARING · NO CONSENT · PUBLIC
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Digital Footprint Alert
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Remember: check consent, hide school/street details, and think of your Invisible Audience before posting!
+        </p>
+      </div>
+    );
+  }
+
+  const isIdentityTopic =
+    topicId === 'identity-projects' ||
+    topicId === 'identity-photos' ||
+    topicId === 'identity-chats' ||
+    imageId === 'identity-footprint' ||
+    imageId === 'identity-diverse' ||
+    imageId === 'identity-audience';
+
+  if (isIdentityTopic) {
+    const mode =
+      imageId === 'identity-diverse'
+        ? 'diverse'
+        : imageId === 'identity-audience'
+        ? 'audience'
+        : 'footprint';
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-indigo-200 bg-gradient-to-b from-indigo-50 via-parchment-50 to-amber-50"
+        role="img"
+        aria-label="ICT-2 Digital Footprint & Identity Illustration"
+      >
+        <rect x="20" y="16" width="360" height="148" rx="12" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="2" />
+        <rect x="20" y="16" width="360" height="26" rx="12" fill="#E0E7FF" />
+        <text x="200" y="33" fontSize="9" fontWeight="800" textAnchor="middle" fill="#3730A3">
+          {mode === 'diverse'
+            ? 'BREAKING STEREOTYPES · AUTHENTIC IDENTITY'
+            : mode === 'audience'
+            ? 'INVISIBLE AUDIENCE MAP · CONSENT & PRIVACY'
+            : 'MY DIGITAL FOOTPRINT · SHARE VS. KEEP PRIVATE ✓'}
+        </text>
+        {/* Left badge */}
+        <circle cx="88" cy="100" r="38" fill="#EEF2FF" stroke="#6366F1" strokeWidth="2" />
+        <circle cx="88" cy="92" r="14" fill="#FDE68A" stroke="#4F46E5" strokeWidth="1.5" />
+        <path d="M64 128 Q88 106 112 128" fill="#6366F1" />
+        <text x="88" y="152" fontSize="7" fontWeight="800" textAnchor="middle" fill="#3730A3">
+          {mode === 'diverse' ? 'UNIQUE TALENTS' : mode === 'audience' ? 'CONSENT FIRST' : 'FUTURE SELF ✓'}
+        </text>
+        {/* Right panel */}
+        <rect x="148" y="54" width="214" height="96" rx="8" fill="#F8FAFC" stroke="#C7D2FE" strokeWidth="1.5" />
+        <text x="160" y="74" fontSize="8" fontWeight="800" fill="#059669">
+          {mode === 'diverse' ? 'AUTHENTIC TRAITS:' : mode === 'audience' ? 'WHO MIGHT SEE IT?' : 'SAFE TO SHARE:'}
+        </text>
+        <text x="160" y="92" fontSize="8" fill="#334155">
+          {mode === 'diverse' ? '• Real hobbies & strengths' : mode === 'audience' ? '• Friends of friends & forwards' : '• Scratch & 3D projects (no address)'}
+        </text>
+        <text x="160" y="112" fontSize="8" fontWeight="800" fill="#E11D48">
+          {mode === 'diverse' ? 'NO CLICHÉS:' : mode === 'audience' ? 'MY RULE:' : 'KEEP PRIVATE:'}
+        </text>
+        <text x="160" y="130" fontSize="8" fill="#334155">
+          {mode === 'diverse' ? '• Everyone belongs in ICT' : mode === 'audience' ? '• Ask YES + hide school/street' : '• Street, school badge, passwords'}
+        </text>
+      </svg>
+    );
+  }
+
+  if (imageId === 'stand-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          JUST A JOKE · RETALIATE · EXCUSES
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Kindness &amp; Upstander Alert
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Never retaliate or make excuses. Use S.T.A.N.D. to support safely and M.E.N.D. to repair harm!
+        </p>
+      </div>
+    );
+  }
+
+  const isStandTopic =
+    topicId === 'stand-group-chats' ||
+    topicId === 'stand-gaming' ||
+    topicId === 'stand-mend-trust' ||
+    imageId === 'stand-campaign' ||
+    imageId === 'stand-help' ||
+    imageId === 'stand-mend';
+
+  if (isStandTopic) {
+    const mode =
+      imageId === 'stand-help'
+        ? 'help'
+        : imageId === 'stand-mend'
+        ? 'mend'
+        : 'campaign';
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-rose-200 bg-gradient-to-b from-rose-50 via-parchment-50 to-emerald-50"
+        role="img"
+        aria-label="ICT-3 S.T.A.N.D. Digital Support Campaign Illustration"
+      >
+        <rect x="20" y="16" width="360" height="148" rx="12" fill="#FFFFFF" stroke="#E11D48" strokeWidth="2" />
+        <rect x="20" y="16" width="360" height="26" rx="12" fill="#FFE4E6" />
+        <text x="200" y="33" fontSize="9" fontWeight="800" textAnchor="middle" fill="#9F1239">
+          {mode === 'help'
+            ? '4 SAFE STEPS · STOP · SAVE · BLOCK · TELL'
+            : mode === 'mend'
+            ? 'M.E.N.D. · REBUILDING TRUST WITHOUT EXCUSES'
+            : 'CLASS S.T.A.N.D. DIGITAL SUPPORT CAMPAIGN ✓'}
+        </text>
+        {/* Megaphone / Heart badge */}
+        <rect x="38" y="54" width="102" height="96" rx="10" fill="#FFF1F2" stroke="#FDA4AF" strokeWidth="1.5" />
+        <circle cx="89" cy="92" r="24" fill="#E11D48" />
+        <text x="89" y="96" fontSize="14" fontWeight="800" textAnchor="middle" fill="#FFFFFF">
+          {mode === 'help' ? '4×' : mode === 'mend' ? '🤝' : '★'}
+        </text>
+        <text x="89" y="134" fontSize="7.5" fontWeight="800" textAnchor="middle" fill="#9F1239">
+          {mode === 'help' ? 'GET HELP SAFELY' : mode === 'mend' ? 'NO EXCUSES' : 'YOU ARE NOT ALONE'}
+        </text>
+        {/* Action steps */}
+        <rect x="154" y="54" width="208" height="96" rx="8" fill="#F0FDF4" stroke="#86EFAC" strokeWidth="1.5" />
+        <text x="166" y="74" fontSize="8" fontWeight="800" fill="#166534">
+          {mode === 'help' ? 'SAFE RESPONSE:' : mode === 'mend' ? 'M.E.N.D. REPAIR:' : 'UPSTANDER ACTIONS:'}
+        </text>
+        <text x="166" y="93" fontSize="8" fill="#334155">
+          {mode === 'help' ? '1. Stop (never retaliate)' : mode === 'mend' ? '• Make a real apology' : '• Support with a kind DM'}
+        </text>
+        <text x="166" y="111" fontSize="8" fill="#334155">
+          {mode === 'help' ? '2. Save screenshot proof' : mode === 'mend' ? '• Explain without "but..."' : '• Never forward mean posts'}
+        </text>
+        <text x="166" y="129" fontSize="8" fill="#334155">
+          {mode === 'help' ? '3. Block & Tell trusted adult' : mode === 'mend' ? '• Notice feelings & Do repair' : '• Tell a trusted adult'}
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'healthy-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

@@ -1,0 +1,2725 @@
+{
+  "id": "ict-3",
+  "code": "ICT-3",
+  "title": "Cyberbullying & Online Harms",
+  "subtitle": "Recognize cyberbullying, act as an active upstander with S.T.A.N.D., and rebuild trust with M.E.N.D.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "5.º de Primaria · Year 5",
+  "trimester": "Term 1 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Common Sense Digital Citizenship · How We Organize Ourselves",
+  "mission": {
+    "badge": "Mission ICT-3 · Kindness & Upstander Lab",
+    "headline": "Be an Upstander (S.T.A.N.D.), repair harm (M.E.N.D.), and launch our Class Kindness Campaign!",
+    "contextStory": "Online communities—from class chats to multiplayer games—work best when everyone feels safe. When someone is repeatedly hurt online (cyberbullying), bystanders who stay silent can make the target feel even more alone. In this 6-session unit, you will learn how to spot cyberbullying, react safely and get help, act as an upstander using S.T.A.N.D., practice repairing harm using M.E.N.D., and build our class Digital Support Campaign.",
+    "challengeQuestion": "How do digital communities become safer and kinder when we act as active upstanders (S.T.A.N.D.) and repair harm caused (M.E.N.D.)?",
+    "finalProductTitle": "Class S.T.A.N.D. Digital Support Campaign",
+    "finalProductDescription": "A clear, empathetic digital kindness campaign created by the class (posters, digital slides, or kindness cards) with practical upstander actions and real help steps to share across school.",
+    "emotionalPause": "We never use real names of classmates in cyberbullying examples or role-plays. If anyone is experiencing unkindness online right now, remember you are never alone—talk to a trusted adult or teacher right away.",
+    "campBaseNote": "Complete all 6 stations (Sessions 13–18) to unlock the S.T.A.N.D. Campaign Studio and design your kindness campaign message."
+  },
+  "glossary": [
+    {
+      "term": "Cyberbullying",
+      "definition": "Using digital devices, apps, or games to repeatedly hurt, embarrass, or exclude someone on purpose.",
+      "example": "Leaving mean comments every day or kicking someone out of a game chat to make them feel bad.",
+      "supportNote": "ES: Ciberacoso · ATL: Social"
+    },
+    {
+      "term": "Bystander vs. Upstander",
+      "definition": "A bystander sees cyberbullying and does nothing; an upstander acts safely to support the target or get help.",
+      "example": "Sending a kind private message to the target and telling a trusted adult.",
+      "supportNote": "ES: Espectador pasivo vs. testigo activo"
+    },
+    {
+      "term": "S.T.A.N.D. Up",
+      "definition": "Common Sense steps to support others: Support the target, Tell a trusted adult, Ask others to stop (when safe), Never forward mean posts, Document/save evidence.",
+      "example": "Refusing to forward a mean meme and checking in on your classmate.",
+      "supportNote": "ES: Protocolo S.T.A.N.D. de apoyo activo"
+    },
+    {
+      "term": "M.E.N.D. to Rebuild Trust",
+      "definition": "Steps to repair harm after an online mistake: Make a real apology, Explain without excuses, Notice how the other person feels, Do something to make it right.",
+      "example": "'I'm sorry I posted that joke without asking—I deleted it and won't do it again.'",
+      "supportNote": "ES: Reparar el daño y reconstruir la confianza"
+    },
+    {
+      "term": "Document (Save Evidence)",
+      "definition": "Taking a screenshot of mean messages before blocking or reporting so a trusted adult can help.",
+      "example": "Taking a screenshot and showing it to a parent or teacher instead of replying in anger.",
+      "supportNote": "ES: Guardar pruebas (captura de pantalla)"
+    },
+    {
+      "term": "Empathy",
+      "definition": "Trying to understand how another person feels in a situation—even through a screen.",
+      "example": "Noticing that 'it was just a joke' doesn't stop someone from feeling hurt.",
+      "supportNote": "ES: Empatía · Key campaign criterion"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CD-LOMLOE",
+      "title": "Safe Digital Coexistence & Reporting (LOMLOE)",
+      "officialText": "Recognize cyberbullying and online harms, preserve evidence safely, use blocking/reporting tools, and seek help from trusted adults."
+    },
+    {
+      "id": "ATL-SOC",
+      "title": "IB PYP ATL · Social, Empathy & Support Strategies",
+      "officialText": "Develop empathy in digital spaces, act as an active upstander (S.T.A.N.D.), and design clear kindness messages for the school community."
+    },
+    {
+      "id": "ATL-EC",
+      "title": "IB PYP ATL · Ethics & Restorative Communication",
+      "officialText": "Practice accountability and restorative communication (M.E.N.D.) through role-play to rebuild trust after online harm."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.1-spot",
+      "competencyId": "CD-LOMLOE",
+      "oaId": "LO1",
+      "oaTitle": "Recognize signs of cyberbullying vs. one-off misunderstandings",
+      "saberBasico": "S13 · Social: spotting repeated intentional harm, exclusion, and mean posts (Carpool: Talking about bullying)",
+      "block": "Digital Coexistence · S13",
+      "descriptors": [
+        "CD4",
+        "CC1",
+        "ATL-Social"
+      ],
+      "classroomRisk": "Dismissing repeated online exclusion or mean memes as 'just joking'.",
+      "teacherInterventionTip": "Use the 3-question check: Is it on purpose? Is it repeated? Is someone hurt?"
+    },
+    {
+      "id": "3.2-help",
+      "competencyId": "CD-LOMLOE",
+      "oaId": "LO2",
+      "oaTitle": "Respond safely to cyberbullying (don't retaliate, save evidence, block, tell an adult)",
+      "saberBasico": "S14 · Support strategies: safe steps to get help without escalating (Carpool: How to get help)",
+      "block": "Digital Coexistence · S14",
+      "descriptors": [
+        "CPSAA1",
+        "CD4"
+      ],
+      "classroomRisk": "Thinking the best answer is 'fight back with meaner messages' or 'keep it secret'.",
+      "teacherInterventionTip": "Teach the 4-step safety sequence: Stop, Save (screenshot), Block/Report, Tell a trusted adult."
+    },
+    {
+      "id": "3.3-stand",
+      "competencyId": "ATL-SOC",
+      "oaId": "LO3",
+      "oaTitle": "Act as an active upstander using S.T.A.N.D. strategies",
+      "saberBasico": "S15–16 · Empathy & Creativity: upstander actions and Class Digital Support Campaign (Carpool: Supporting classmates / Kindness online)",
+      "block": "Digital Coexistence · S15–16",
+      "descriptors": [
+        "CCL5",
+        "CCEC3",
+        "ATL-Empathy"
+      ],
+      "classroomRisk": "Writing vague campaign posters ('Be nice!') with no concrete upstander action.",
+      "teacherInterventionTip": "Evaluate clarity and empathy: every campaign message needs a clear, helpful action."
+    },
+    {
+      "id": "3.4-mend",
+      "competencyId": "ATL-EC",
+      "oaId": "LO4",
+      "oaTitle": "Apply M.E.N.D. steps to apologize sincerely and repair online harm",
+      "saberBasico": "S17–18 · Ethics & Communication: M.E.N.D. role-play to rebuild trust (Carpool: How to make amends / Apologizing online)",
+      "block": "Digital Coexistence · S17–18",
+      "descriptors": [
+        "CCL1",
+        "CC2",
+        "ATL-Ethics"
+      ],
+      "classroomRisk": "Giving fake apologies ('Sorry you got mad, it was just a joke!') that blame the hurt person.",
+      "teacherInterventionTip": "In S17–18 role-plays, check that the apology has NO 'but...' excuses and names a concrete repair action."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-spot",
+      "criterionId": "3.1-spot",
+      "dimension": "Spotting cyberbullying",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Cannot distinguish cyberbullying from normal disagreement."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Spots obvious insults but misses exclusion or 'just a joke' harm."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Recognizes signs of cyberbullying (intentional, repeated, hurtful)."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains clearly why repeated digital exclusion or mocking causes real harm."
+        }
+      ]
+    },
+    {
+      "id": "rub-help",
+      "criterionId": "3.2-help",
+      "dimension": "Getting help safely",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Suggests fighting back or keeping it secret."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Suggests telling someone but forgets saving evidence or blocking."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Applies Stop, Save evidence, Block/Report, and Tell a trusted adult."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains each safety step clearly and knows multiple trusted adults to ask."
+        }
+      ]
+    },
+    {
+      "id": "rub-stand",
+      "criterionId": "3.3-stand",
+      "dimension": "S.T.A.N.D. Upstander Campaign",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Stays passive or writes an unclear slogan."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Writes a general kindness slogan without a concrete action."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Creates a clear, empathetic message showing how to be an upstander."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Creates an inspiring, crystal-clear campaign message with concrete S.T.A.N.D. actions and high empathy."
+        }
+      ]
+    },
+    {
+      "id": "rub-mend",
+      "criterionId": "3.4-mend",
+      "dimension": "M.E.N.D. Repair & Role-Play (S17–18)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Blames the other person or makes excuses ('just a joke')."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Says 'sorry' briefly without noticing feelings or repairing harm."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Applies M.E.N.D. without excuses and offers a clear way to make amends."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Delivers a sincere, empathetic M.E.N.D. repair that rebuilds trust respectfully."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-cyberbullying-s13",
+      "order": 1,
+      "title": "Dealing with Cyberbullying (Part 1)",
+      "subtitle": "Recognize the signs of cyberbullying—even when it's disguised as 'just a joke'",
+      "phase": "Social Awareness (Session 13 · ATL)",
+      "sessionsRef": "Session 13 · Carpool: Talking about bullying",
+      "icon": "Search",
+      "accentColor": "rose",
+      "criterionIds": [
+        "3.1-spot"
+      ],
+      "oaIds": [
+        "LO1"
+      ],
+      "saberBasicoSummary": "Social: recognizing signs of cyberbullying (on purpose, repeated, hurtful) in chats and games.",
+      "introStory": "In Session 13 we learn to spot cyberbullying early. Sometimes people say 'it was just a joke!', but if someone is excluded, mocked, or targeted repeatedly online, it is not a joke—it's cyberbullying.",
+      "helperPoster": {
+        "title": "Classroom Poster · Spotting Cyberbullying (S13)",
+        "subtitle": "Ask 3 questions: On purpose? Repeated? Hurtful?",
+        "items": [
+          {
+            "label": "SIGNS OF CYBERBULLYING",
+            "detail": "Mean comments, spreading rumors, leaving someone out of a group chat on purpose, or sharing embarrassing photos."
+          },
+          {
+            "label": "NOT 'JUST A JOKE'",
+            "detail": "A joke makes everyone laugh. If one person is the target and feels hurt, it is not funny."
+          },
+          {
+            "label": "CARPOOL TALK (HOME)",
+            "detail": "Ask at home: 'How can we tell when online teasing crosses the line into bullying?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict3-1-1",
+          "conceptTag": "spot-cyberbullying",
+          "conceptLabel": "Recognize cyberbullying vs. a single accidental mistake",
+          "type": "classification",
+          "typeLabel": "Sign Check (S13)",
+          "criterionId": "3.1-spot",
+          "oaId": "LO1",
+          "saberBasico": "S13 · Social: recognizing signs of cyberbullying",
+          "prompt": "Which situation is clearly CYBERBULLYING?",
+          "contextCard": {
+            "badge": "Session 13 · Case Sort",
+            "title": "3-Question Check",
+            "body": "On purpose + repeated + hurts someone = cyberbullying."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Every day after school, three players kick Sara out of their online game lobby, call her names in chat, and post a mocking sticker of her.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Two friends disagree on which Scratch background looks better, then compromise.",
+              "isCorrect": false,
+              "wrongHintBrief": "Respectful disagreement is normal, not cyberbullying."
+            },
+            {
+              "id": "c",
+              "text": "Leo accidentally sends a math question to the wrong chat and says 'Oops, sorry!'",
+              "isCorrect": false,
+              "wrongHintBrief": "An honest accident with an apology is not bullying."
+            }
+          ],
+          "positiveFeedback": "Clear catch! Repeated, intentional exclusion and name-calling are textbook signs of cyberbullying.",
+          "missionConnection": "Knowing the signs helps your S.T.A.N.D. campaign teach others what to look out for.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-1-1-1",
+              "stepTitle": "Step 1 · Check 'on purpose'",
+              "question": "In which option are players hurting someone on purpose every day?",
+              "clue": "Look at Sara's game lobby.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Kicking Sara out every day and calling her names.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Pick that option."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Disagreeing on a background.",
+                  "isRightDirection": false,
+                  "feedback": "Disagreeing respectfully is normal."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Recognize cyberbullying vs. a single accidental mistake), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-1-1",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Exclusion online",
+            "prompt": "Creating a second secret class chat just to talk badly about one classmate is...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Cyberbullying (intentional exclusion and rumor-spreading).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A healthy Device-Free Moment.",
+                "isCorrect": false,
+                "wrongHintBrief": "That uses a chat to hurt someone."
+              },
+              {
+                "id": "rc",
+                "text": "A Scratch debugging strategy.",
+                "isCorrect": false,
+                "wrongHintBrief": "Nothing to do with coding!"
+              }
+            ],
+            "positiveFeedback": "Exact match! Exclusion on purpose is a form of cyberbullying.",
+            "socraticMiniHint": "Check if it hurts someone on purpose."
+          }
+        },
+        {
+          "id": "c-ict3-1-2",
+          "conceptTag": "not-just-a-joke",
+          "conceptLabel": "See past the 'it was just a joke' excuse",
+          "type": "case-analysis",
+          "typeLabel": "Joke vs. Harm (S13)",
+          "criterionId": "3.1-spot",
+          "oaId": "LO1",
+          "saberBasico": "S13 · Empathy: why 'just a joke' does not erase online harm",
+          "prompt": "Someone edits a funny, unflattering photo of a classmate and posts it in the group chat. The classmate writes 'Please stop, I don't like this,' and the sender replies 'Calm down, it's just a joke!' Who is right?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The classmate: when the target says it hurts and asks to stop, continuing to laugh is harmful, not a harmless joke.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The sender: if the sender thinks it's funny, nobody can feel hurt.",
+              "isCorrect": false,
+              "wrongHintBrief": "Impact matters more than 'I meant it as a joke'."
+            },
+            {
+              "id": "c",
+              "text": "Neither: emojis fix everything.",
+              "isCorrect": false,
+              "wrongHintBrief": "Adding laughing emojis doesn't undo embarrassment."
+            }
+          ],
+          "positiveFeedback": "Great empathy! A real joke stops the moment someone asks you to stop.",
+          "missionConnection": "You'll also use this insight in M.E.N.D. (Session 17) when learning not to make excuses.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-1-2-1",
+              "stepTitle": "Step 1 · Check how it feels",
+              "question": "Did the classmate laugh or ask for it to stop?",
+              "clue": "Look at their message.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "They asked for it to stop.",
+                  "isRightDirection": true,
+                  "feedback": "Right! So is it still a harmless joke?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "They laughed.",
+                  "isRightDirection": false,
+                  "feedback": "Read again: 'Please stop, I don't like this.'"
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-1-2-2",
+              "stepTitle": "Step 2 · Choose respect",
+              "question": "So whose feelings should guide what happens next?",
+              "clue": "Empathy.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The hurt classmate's feelings.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "Only the sender's.",
+                  "isRightDirection": false,
+                  "feedback": "Respect means listening when someone says stop."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-1-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Online tone",
+            "prompt": "Why is it extra easy to hurt someone with a 'joke' in text chat?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Because in text, people can't see your smiling face or hear your friendly tone of voice.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because keyboards have no spacebar.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keyboards work fine—tone is what's missing!"
+              },
+              {
+                "id": "rc",
+                "text": "Because screens turn jokes into math.",
+                "isCorrect": false,
+                "wrongHintBrief": "Text simply hides facial expressions."
+              }
+            ],
+            "positiveFeedback": "Smart observation! Without voice or face, text can sting harder.",
+            "socraticMiniHint": "Think about missing voice and facial expressions."
+          }
+        },
+        {
+          "id": "c-ict3-1-3",
+          "conceptTag": "carpool-s13",
+          "conceptLabel": "Start a supportive Carpool Conversation about bullying",
+          "type": "decision",
+          "typeLabel": "Carpool: Talking About Bullying (S13)",
+          "criterionId": "3.1-spot",
+          "oaId": "LO1",
+          "saberBasico": "S13 · Carpool Conversation: Talking about bullying",
+          "prompt": "Which Carpool Conversation helps kids and parents talk openly about cyberbullying?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S13",
+            "title": "Talking about bullying",
+            "body": "Open talks at home make it much easier to ask for help if something ever happens."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'If someone was being mean to me in a game or chat, how would we handle it together without me getting in trouble for speaking up?'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'I would never tell any adult if something happened online.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Keeping cyberbullying secret lets it continue."
+            },
+            {
+              "id": "c",
+              "text": "'Bullying only happens in person, never on screens.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Online harms are real too."
+            }
+          ],
+          "positiveFeedback": "Strong home-school bridge! Knowing you won't be blamed for asking for help makes speaking up much easier.",
+          "missionConnection": "Next in Session 14, we practice the exact 4 safety steps to get help.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-1-3-1",
+              "stepTitle": "Step 1 · Check trust",
+              "question": "Why do some kids stay quiet about cyberbullying?",
+              "clue": "Fear of losing their tablet or getting in trouble.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "They worry they'll get in trouble or lose their device.",
+                  "isRightDirection": true,
+                  "feedback": "Right! So talking ahead of time with parents helps."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because they love mean messages.",
+                  "isRightDirection": false,
+                  "feedback": "Nobody enjoys being bullied."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Start a supportive Carpool Conversation about bullying), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-1-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Trusted adults",
+            "prompt": "Who can you talk to if you see or experience cyberbullying?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A parent, teacher, school counselor, or another trusted adult.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nobody—handle it all alone.",
+                "isCorrect": false,
+                "wrongHintBrief": "Adults are here to help you stay safe."
+              },
+              {
+                "id": "rc",
+                "text": "Only strangers on the internet.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ask trusted adults you know in real life."
+              }
+            ],
+            "positiveFeedback": "You are never alone!",
+            "socraticMiniHint": "Pick real-life trusted adults."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Kindness Check",
+        "prompt": "What is the difference between a joke everyone enjoys and teasing that hurts someone?"
+      }
+    },
+    {
+      "id": "e2-get-help-s14",
+      "order": 2,
+      "title": "Dealing with Cyberbullying (Part 2)",
+      "subtitle": "Follow the 4 safe steps: Stop, Save evidence, Block/Report, and Tell a trusted adult",
+      "phase": "Support Strategies (Session 14 · ATL)",
+      "sessionsRef": "Session 14 · Carpool: How to get help",
+      "icon": "Compass",
+      "accentColor": "amber",
+      "criterionIds": [
+        "3.2-help"
+      ],
+      "oaIds": [
+        "LO2"
+      ],
+      "saberBasicoSummary": "Support strategies: responding safely to cyberbullying without retaliating (Stop, Save, Block/Report, Tell).",
+      "introStory": "In Session 14 we learn what to DO when cyberbullying happens. Replying with anger usually starts a bigger fight! Instead, we follow 4 calm, smart steps: Stop (don't reply), Save (screenshot), Block/Report, and Tell a trusted adult.",
+      "helperPoster": {
+        "title": "Classroom Poster · 4 Safe Steps (S14)",
+        "subtitle": "Stop · Save · Block/Report · Tell",
+        "items": [
+          {
+            "label": "1. STOP",
+            "detail": "Do NOT reply with angry messages—retaliating pours fuel on the fire."
+          },
+          {
+            "label": "2. SAVE",
+            "detail": "Take a screenshot of the mean messages as evidence before deleting or blocking."
+          },
+          {
+            "label": "3. BLOCK & TELL",
+            "detail": "Use the Block/Report button and show the screenshot to a parent or teacher."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict3-2-1",
+          "conceptTag": "four-safe-steps",
+          "conceptLabel": "Choose the safe 4-step response instead of retaliating",
+          "type": "decision",
+          "typeLabel": "Safety Steps (S14)",
+          "criterionId": "3.2-help",
+          "oaId": "LO2",
+          "saberBasico": "S14 · Support strategies: how to react safely to cyberbullying",
+          "prompt": "Someone sends Maya three mean messages in a row in a game chat. What should Maya do?",
+          "contextCard": {
+            "badge": "Session 14 · Safety Action",
+            "title": "Don't Escalate",
+            "body": "Fighting back with insults makes things worse and hides who started it."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Stop (don't reply in anger), Save a screenshot as evidence, Block/Report the user, and Tell a trusted adult.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Send 10 meaner messages back to win the fight.",
+              "isCorrect": false,
+              "wrongHintBrief": "Retaliating escalates the conflict and puts you in trouble too."
+            },
+            {
+              "id": "c",
+              "text": "Delete the app immediately without saving any proof or telling anyone.",
+              "isCorrect": false,
+              "wrongHintBrief": "Saving a screenshot helps adults step in and stop it."
+            }
+          ],
+          "positiveFeedback": "4-step pro! Stopping, saving proof, blocking, and telling an adult keeps Maya safe and in control.",
+          "missionConnection": "Your S.T.A.N.D. campaign can include these 4 clear steps so classmates know what to do.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-2-1-1",
+              "stepTitle": "Step 1 · Check retaliation",
+              "question": "Does sending 10 meaner messages back solve cyberbullying?",
+              "clue": "Think of pouring fuel on fire.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, it makes the fight bigger.",
+                  "isRightDirection": true,
+                  "feedback": "Right! What should Maya do instead?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Fighting back escalates harm."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-2-1-2",
+              "stepTitle": "Step 2 · Check evidence",
+              "question": "Before blocking, why take a screenshot?",
+              "clue": "Proof for a trusted adult.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "So a trusted adult has evidence to help.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Pick the first option."
+                },
+                {
+                  "id": "s2b",
+                  "text": "To post it publicly.",
+                  "isRightDirection": false,
+                  "feedback": "Never post it publicly—show it to a trusted adult."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-2-1",
+            "type": "decision",
+            "typeLabel": "Reinforcement · First step",
+            "prompt": "If a mean message pops up, why is 'Wait & Don't Reply' step 1?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Because replying while angry gives the bully the reaction they want and escalates the fight.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because your keyboard breaks.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's a smart self-control choice."
+              },
+              {
+                "id": "rc",
+                "text": "Because you should memorize insults.",
+                "isCorrect": false,
+                "wrongHintBrief": "Save a screenshot calmly instead."
+              }
+            ],
+            "positiveFeedback": "Calm and smart!",
+            "socraticMiniHint": "Think about not giving a bully an angry reaction."
+          }
+        },
+        {
+          "id": "c-ict3-2-2",
+          "conceptTag": "save-evidence",
+          "conceptLabel": "Know why saving a screenshot before blocking is important",
+          "type": "case-analysis",
+          "typeLabel": "Save Evidence (S14)",
+          "criterionId": "3.2-help",
+          "oaId": "LO2",
+          "saberBasico": "S14 · Documenting evidence safely",
+          "prompt": "Why do we teach 'Save a screenshot' in Session 14 before blocking a bully?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Because once you block or they delete the chat, the messages might disappear—and adults need proof to help.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "So you can forward the mean messages to 50 friends.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never forward mean messages! Keep evidence only for trusted adults."
+            },
+            {
+              "id": "c",
+              "text": "To print it as a birthday card.",
+              "isCorrect": false,
+              "wrongHintBrief": "Evidence is for safety and reporting."
+            }
+          ],
+          "positiveFeedback": "Exactly! Screenshots are for trusted adults and reporting—never for forwarding to classmates.",
+          "missionConnection": "Remember the 'N' in S.T.A.N.D.: Never forward mean posts!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-2-2-1",
+              "stepTitle": "Step 1 · Where does the screenshot go?",
+              "question": "Who should you show the screenshot to: 50 classmates or a trusted adult?",
+              "clue": "Safety first.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A trusted adult (parent or teacher).",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Select the first option."
+                },
+                {
+                  "id": "s1b",
+                  "text": "50 classmates.",
+                  "isRightDirection": false,
+                  "feedback": "Forwarding to classmates spreads the harm."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Know why saving a screenshot before blocking is important), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-2-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Block & Report",
+            "prompt": "What does the 'Report' button inside a game or app do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "It alerts the platform moderators that someone broke the safety rules.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "It gives the bully bonus points.",
+                "isCorrect": false,
+                "wrongHintBrief": "Reporting flags bad behavior."
+              },
+              {
+                "id": "rc",
+                "text": "It deletes your own account.",
+                "isCorrect": false,
+                "wrongHintBrief": "Reporting flags the other user's behavior."
+              }
+            ],
+            "positiveFeedback": "Good tool knowledge!",
+            "socraticMiniHint": "Use Block + Report together."
+          }
+        },
+        {
+          "id": "c-ict3-2-3",
+          "conceptTag": "carpool-s14",
+          "conceptLabel": "Identify trusted adults in your 'How to get help' circle",
+          "type": "decision",
+          "typeLabel": "Carpool: How to Get Help (S14)",
+          "criterionId": "3.2-help",
+          "oaId": "LO2",
+          "saberBasico": "S14 · Carpool Conversation: How to get help",
+          "prompt": "For 'How to get help', a student maps their Help Circle. Which list shows a strong Help Circle?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S14",
+            "title": "How to get help",
+            "body": "Having more than one trusted adult means you always have someone to turn to."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'My parents at home, my ICT/class teacher at school, and our school counselor.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Only a random user in my online game.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Online strangers are not trusted real-life adults."
+            },
+            {
+              "id": "c",
+              "text": "'Nobody—I'll just deal with it myself.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Asking for help is a strength, not a weakness."
+            }
+          ],
+          "positiveFeedback": "Strong Help Circle! At home and at school, adults are ready to back you up.",
+          "missionConnection": "In Session 15, we see how YOU can also be an upstander for others!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-2-3-1",
+              "stepTitle": "Step 1 · Check real-life adults",
+              "question": "Which Help Circle includes trusted adults at both home and school?",
+              "clue": "Parents + teachers + counselor.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first list.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The random online user.",
+                  "isRightDirection": false,
+                  "feedback": "Always turn to real-life trusted adults."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Identify trusted adults in your 'How to get help' circle), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-2-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Helping a friend",
+            "prompt": "Your friend shows you a mean message someone sent them and looks scared. What do you suggest?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Offer to go with them right now to show a teacher or parent.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Tell them to keep it secret forever.",
+                "isCorrect": false,
+                "wrongHintBrief": "Secrets help bullies, not targets."
+              },
+              {
+                "id": "rc",
+                "text": "Laugh and walk away.",
+                "isCorrect": false,
+                "wrongHintBrief": "Friends stand together."
+              }
+            ],
+            "positiveFeedback": "True friend and upstander!",
+            "socraticMiniHint": "Going with a friend to tell an adult makes it much easier."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · My Help Circle",
+        "prompt": "Name two trusted adults (one at home, one at school) you can go to if you ever see cyberbullying."
+      }
+    },
+    {
+      "id": "e3-stand-upstander-s15",
+      "order": 3,
+      "title": "S.T.A.N.D. Up to Support Others (Part 1)",
+      "subtitle": "Move from passive bystander to active upstander using empathy and S.T.A.N.D.",
+      "phase": "Empathy (Session 15 · ATL)",
+      "sessionsRef": "Session 15 · Carpool: Supporting classmates",
+      "icon": "Users",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "3.3-stand"
+      ],
+      "oaIds": [
+        "LO3"
+      ],
+      "saberBasicoSummary": "Empathy: understanding the difference between bystander and upstander and taking safe S.T.A.N.D. actions.",
+      "introStory": "In Session 15 we meet S.T.A.N.D.! Most kids don't bully—but many watch quietly as bystanders. When just ONE person acts as an upstander (supporting the target, refusing to forward, or telling an adult), everything changes.",
+      "helperPoster": {
+        "title": "Classroom Poster · S.T.A.N.D. Upstander (S15)",
+        "subtitle": "One upstander changes the whole group",
+        "items": [
+          {
+            "label": "S · SUPPORT",
+            "detail": "Send a kind message to the target: 'Are you okay? I'm on your side.'"
+          },
+          {
+            "label": "T · TELL",
+            "detail": "Tell a trusted adult if someone is being hurt repeatedly."
+          },
+          {
+            "label": "A · N · D",
+            "detail": "Ask others to stop (if safe) · Never forward mean posts · Document evidence."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict3-3-1",
+          "conceptTag": "bystander-vs-upstander",
+          "conceptLabel": "Distinguish an active upstander from a passive bystander",
+          "type": "classification",
+          "typeLabel": "Upstander Lab (S15)",
+          "criterionId": "3.3-stand",
+          "oaId": "LO3",
+          "saberBasico": "S15 · Empathy: active upstander role vs. passive bystander",
+          "prompt": "Someone posts a mean comment about Sam's drawing on the class board. Three kids see it. Who is acting as an UPSTANDER?",
+          "contextCard": {
+            "badge": "Session 15 · S.T.A.N.D.",
+            "title": "Bystander vs. Upstander",
+            "body": "Upstanders don't have to fight—even quiet support makes a huge difference."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Nora writes a kind comment ('I love how creative your drawing is, Sam!'), refuses to share the mean post, and lets the teacher know.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Tom sees the mean comment, feels bad, and scrolls past without doing anything.",
+              "isCorrect": false,
+              "wrongHintBrief": "Tom is a passive bystander—he didn't bully, but he didn't help either."
+            },
+            {
+              "id": "c",
+              "text": "Alex forwards the mean comment to another chat so everyone can see.",
+              "isCorrect": false,
+              "wrongHintBrief": "Forwarding spreads the harm!"
+            }
+          ],
+          "positiveFeedback": "True S.T.A.N.D. upstander! Supporting Sam privately/publicly, not forwarding, and telling an adult changes the whole mood.",
+          "missionConnection": "Your class campaign will inspire others to choose Nora's path.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-3-1-1",
+              "stepTitle": "Step 1 · Compare roles",
+              "question": "Who only watched and scrolled past?",
+              "clue": "Passive bystander.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Tom.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Who actively supported Sam and told the teacher?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nora.",
+                  "isRightDirection": false,
+                  "feedback": "Yes! Pick Nora."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Distinguish an active upstander from a passive bystander), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-3-1",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Quiet support",
+            "prompt": "If you feel nervous speaking up in a big group chat, what is a SAFE upstander action?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Message the target privately ('I'm sorry they said that, want to sit together at break?') and tell a teacher.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Forward the mean post to 10 more people.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never forward mean posts."
+              },
+              {
+                "id": "rc",
+                "text": "Join in with a laughing emoji.",
+                "isCorrect": false,
+                "wrongHintBrief": "Laughing encourages the bully."
+              }
+            ],
+            "positiveFeedback": "Safe and kind!",
+            "socraticMiniHint": "Private support + telling an adult is powerful."
+          }
+        },
+        {
+          "id": "c-ict3-3-2",
+          "conceptTag": "never-forward",
+          "conceptLabel": "Apply 'Never forward mean posts' from S.T.A.N.D.",
+          "type": "case-analysis",
+          "typeLabel": "Stop the Chain (S15)",
+          "criterionId": "3.3-stand",
+          "oaId": "LO3",
+          "saberBasico": "S15 · Breaking the forwarding chain",
+          "prompt": "A classmate sends you a mean edited video of another student and writes: 'Pass it on!!' What happens if you refuse to forward it?",
+          "options": [
+            {
+              "id": "a",
+              "text": "You break the chain of harm and protect the student's dignity—if nobody forwards it, it stops right there.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The video spreads twice as fast.",
+              "isCorrect": false,
+              "wrongHintBrief": "Refusing to forward stops the spread."
+            },
+            {
+              "id": "c",
+              "text": "You become a bully.",
+              "isCorrect": false,
+              "wrongHintBrief": "Refusing to spread harm makes you an upstander!"
+            }
+          ],
+          "positiveFeedback": "Chain breaker! Every mean post needs people to forward it—when it hits you, it stops.",
+          "missionConnection": "Include 'Stop the Chain: Never Forward' in your S.T.A.N.D. campaign.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-3-2-1",
+              "stepTitle": "Step 1 · Trace the chain",
+              "question": "If 20 people receive a mean meme and everyone refuses to forward it, how far does it go?",
+              "clue": "It stops!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It stops right there.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Pick the first answer."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Across the whole school.",
+                  "isRightDirection": false,
+                  "feedback": "Only forwarding makes it spread."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Apply 'Never forward mean posts' from S.T.A.N.D.), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-3-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · S.T.A.N.D. letter",
+            "prompt": "In S.T.A.N.D., what does the 'S' stand for?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Support the target with kindness.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Share the mean post.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never share mean posts!"
+              },
+              {
+                "id": "rc",
+                "text": "Shout in the chat.",
+                "isCorrect": false,
+                "wrongHintBrief": "Support calmly and kindly."
+              }
+            ],
+            "positiveFeedback": "S = Support!",
+            "socraticMiniHint": "Check the classroom poster."
+          }
+        },
+        {
+          "id": "c-ict3-3-3",
+          "conceptTag": "carpool-s15",
+          "conceptLabel": "Connect upstander kindness to supporting classmates",
+          "type": "decision",
+          "typeLabel": "Carpool: Supporting Classmates (S15)",
+          "criterionId": "3.3-stand",
+          "oaId": "LO3",
+          "saberBasico": "S15 · Carpool Conversation: Supporting classmates",
+          "prompt": "At home, your family asks: 'How can a 5th grader support a classmate who was left out online?' Which idea is best?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S15",
+            "title": "Supporting classmates",
+            "body": "Offline kindness heals online hurt!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Invite them to join our LEGO or football group at break and tell them we're glad they're in our class.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Ignore them at break too so we don't get involved.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Ignoring makes someone feel even lonelier."
+            },
+            {
+              "id": "c",
+              "text": "'Make a meaner group chat against the other kids.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Fighting exclusion with more exclusion doesn't build community."
+            }
+          ],
+          "positiveFeedback": "Offline kindness is one of the strongest upstander superpowers!",
+          "missionConnection": "Now you're ready to design the Class S.T.A.N.D. Campaign in Session 16.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-3-3-1",
+              "stepTitle": "Step 1 · Real-life connection",
+              "question": "How can you help someone who was excluded online during school break?",
+              "clue": "Invite them in!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Invite them to join your game or LEGO group.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Ignore them.",
+                  "isRightDirection": false,
+                  "feedback": "Inclusion heals exclusion."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Connect upstander kindness to supporting classmates), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-3-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Why it helps",
+            "prompt": "Why does even ONE kind message mean so much to someone being bullied online?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "It reminds them they are not alone and someone cares.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "It erases their homework.",
+                "isCorrect": false,
+                "wrongHintBrief": "It helps their heart and confidence."
+              },
+              {
+                "id": "rc",
+                "text": "It gives them a streak.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's about real friendship."
+              }
+            ],
+            "positiveFeedback": "Empathy in action!",
+            "socraticMiniHint": "One kind voice breaks loneliness."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Upstander Move",
+        "prompt": "Which letter of S.T.A.N.D. do you feel most ready to use this week, and why?"
+      }
+    },
+    {
+      "id": "e4-campaign-s16",
+      "order": 4,
+      "title": "S.T.A.N.D. Up to Support Others (Part 2)",
+      "subtitle": "Create clear, empathetic messages for our Class Digital Support Campaign",
+      "phase": "Creativity (Session 16 · ATL)",
+      "sessionsRef": "Session 16 · Carpool: How to show kindness online",
+      "icon": "Megaphone",
+      "accentColor": "teal",
+      "criterionIds": [
+        "3.3-stand"
+      ],
+      "oaIds": [
+        "LO3"
+      ],
+      "saberBasicoSummary": "Creativity: designing clear, empathetic digital support campaign messages (summative product focus).",
+      "introStory": "In Session 16 we build our Class S.T.A.N.D. Digital Support Campaign! Remember the rubric: our campaign messages are evaluated on CLARITY (what exact action to take) and EMPATHY (warm, supportive tone—never preachy or angry).",
+      "helperPoster": {
+        "title": "Classroom Poster · Campaign Design Rules (S16)",
+        "subtitle": "Clarity + Empathy = A campaign that works",
+        "items": [
+          {
+            "label": "1. CLEAR ACTION",
+            "detail": "Don't just say 'Be nice.' Say WHAT to do: 'See a mean post? Don't forward it—check in on your friend!'"
+          },
+          {
+            "label": "2. EMPATHETIC TONE",
+            "detail": "Speak with warmth and respect, never shaming or lecturing."
+          },
+          {
+            "label": "3. SHAREABLE FORMAT",
+            "detail": "Make it readable in 5 seconds (poster, Chromebook slide, or kindness card)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict3-4-1",
+          "conceptTag": "campaign-clarity-empathy",
+          "conceptLabel": "Choose a campaign message with high clarity and empathy",
+          "type": "decision",
+          "typeLabel": "Campaign Studio (S16)",
+          "criterionId": "3.3-stand",
+          "oaId": "LO3",
+          "saberBasico": "S16 · Creativity: clarity and empathy in the S.T.A.N.D. campaign",
+          "prompt": "Three teams draft a poster for the Class Digital Support Campaign. Which slogan reaches Level 4 on Clarity + Empathy?",
+          "contextCard": {
+            "badge": "Session 16 · Summative Criteria",
+            "title": "Clarity & Empathy",
+            "body": "A great campaign message tells people HOW to help and makes targets feel supported."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'You Are Not Alone: If you see someone left out online, send a kind DM, never forward mean posts, and invite them in at break!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Don't be bad on the internet.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Too vague—doesn't show any concrete S.T.A.N.D. action."
+            },
+            {
+              "id": "c",
+              "text": "'Anyone who bullies is awful and should be banned from school!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Angry tone instead of empathetic support."
+            }
+          ],
+          "positiveFeedback": "Level 4 campaign message! Warm, empathetic, and gives three concrete upstander actions.",
+          "missionConnection": "You will build your full campaign piece in the Final Studio!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-4-1-1",
+              "stepTitle": "Step 1 · Check clarity",
+              "question": "Which poster gives concrete actions someone can actually do today?",
+              "clue": "Kind DM + don't forward + invite in.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first poster.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Does it also sound warm and empathetic?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The 'Don't be bad' poster.",
+                  "isRightDirection": false,
+                  "feedback": "Too vague!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-4-1-2",
+              "stepTitle": "Step 2 · Check empathy",
+              "question": "Yes—'You Are Not Alone' centers the person who needs support.",
+              "clue": "Pick the first poster.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Select the first poster.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "Select the angry one.",
+                  "isRightDirection": false,
+                  "feedback": "Angry slogans don't build kindness."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-4-1",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Improve a vague slogan",
+            "prompt": "Improve 'Be kind online.' Which version adds a clear action?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'Think Before You Tap: Ask yourself, would I say this to their face? If not, keep it kind or hit Delete.'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'Be kind.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Still too vague."
+              },
+              {
+                "id": "rc",
+                "text": "'Log off forever.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Not helpful."
+              }
+            ],
+            "positiveFeedback": "Clear, memorable, and actionable!",
+            "socraticMiniHint": "Give people a specific step to follow."
+          }
+        },
+        {
+          "id": "c-ict3-4-2",
+          "conceptTag": "kindness-online",
+          "conceptLabel": "Practice concrete ways to show kindness online",
+          "type": "classification",
+          "typeLabel": "Kindness Actions (S16)",
+          "criterionId": "3.3-stand",
+          "oaId": "LO3",
+          "saberBasico": "S16 · Carpool: How to show kindness online",
+          "prompt": "Which digital action is a genuine way to show kindness in our school community?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S16",
+            "title": "How to show kindness online",
+            "body": "Small positive comments build a welcoming community."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Leaving specific, encouraging feedback on a classmate's Scratch game ('I loved your mystery twist in Scene 2!').",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Spamming 50 random emojis so nobody can read the chat.",
+              "isCorrect": false,
+              "wrongHintBrief": "Spamming annoys everyone."
+            },
+            {
+              "id": "c",
+              "text": "Only liking posts from your 2 best friends and ignoring everyone else's hard work.",
+              "isCorrect": false,
+              "wrongHintBrief": "Encouraging classmates you don't usually talk to builds community."
+            }
+          ],
+          "positiveFeedback": "Specific kindness! Naming what you liked about someone's work makes their day.",
+          "missionConnection": "We'll use this same positive feedback spirit in Scratch showcases (ICT-7 & ICT-8).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-4-2-1",
+              "stepTitle": "Step 1 · Check specificity",
+              "question": "Which comment shows you actually noticed your classmate's hard work?",
+              "clue": "Mystery twist in Scene 2.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Commenting on the mystery twist in Scene 2.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "50 random emojis.",
+                  "isRightDirection": false,
+                  "feedback": "Spam doesn't feel thoughtful."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Practice concrete ways to show kindness online), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-4-2",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Inclusive gaming",
+            "prompt": "In an online multiplayer game with classmates, how do you show kindness?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Pass the ball/item to newer players and say 'Good try!' when someone makes a mistake.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yell at teammates who miss a jump.",
+                "isCorrect": false,
+                "wrongHintBrief": "Yelling ruins the fun."
+              },
+              {
+                "id": "rc",
+                "text": "Kick out anyone who isn't an expert.",
+                "isCorrect": false,
+                "wrongHintBrief": "Everyone starts as a beginner."
+              }
+            ],
+            "positiveFeedback": "Great teammate!",
+            "socraticMiniHint": "Encourage beginners."
+          }
+        },
+        {
+          "id": "c-ict3-4-3",
+          "conceptTag": "campaign-accessibility",
+          "conceptLabel": "Make the campaign readable and inclusive for everyone",
+          "type": "editing-lab",
+          "typeLabel": "Poster Polish (S16)",
+          "criterionId": "3.3-stand",
+          "oaId": "LO3",
+          "saberBasico": "S16 · Designing clear multimodal campaign visuals",
+          "prompt": "Your team's digital campaign slide has 120 words in tiny gray text on a bright yellow background. How should you fix it?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cut it down to one strong headline, 3 short S.T.A.N.D. bullet steps, high-contrast dark text, and a clear icon.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Add 100 more words in smaller font.",
+              "isCorrect": false,
+              "wrongHintBrief": "Nobody stops to read a wall of tiny text."
+            },
+            {
+              "id": "c",
+              "text": "Remove the text completely.",
+              "isCorrect": false,
+              "wrongHintBrief": "We need a clear message and action."
+            }
+          ],
+          "positiveFeedback": "Designer polish! Short, high-contrast messages get read and remembered.",
+          "missionConnection": "Apply this exact visual rule in the Campaign Studio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-4-3-1",
+              "stepTitle": "Step 1 · Check readability",
+              "question": "Does tiny gray text on yellow pass an Easy Read check?",
+              "clue": "High contrast wins.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—high-contrast text and 3 short bullets are much clearer.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Select the first option."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, tiny text is great.",
+                  "isRightDirection": false,
+                  "feedback": "Always aim for clear, readable design."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Make the campaign readable and inclusive for everyone), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-4-3",
+            "type": "editing-lab",
+            "typeLabel": "Reinforcement · Visual focus",
+            "prompt": "What makes a digital support card easy to remember?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "One clear slogan + 2–3 concrete steps + warm icon.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Five paragraphs of tiny rules.",
+                "isCorrect": false,
+                "wrongHintBrief": "Too long to remember."
+              },
+              {
+                "id": "rc",
+                "text": "Flashing neon colors everywhere.",
+                "isCorrect": false,
+                "wrongHintBrief": "Distracting and hard to read."
+              }
+            ],
+            "positiveFeedback": "Clean and memorable!",
+            "socraticMiniHint": "Keep it clear and high-contrast."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Your Campaign Line",
+        "prompt": "Write the 1-sentence slogan you want on our Class S.T.A.N.D. Digital Support Campaign."
+      }
+    },
+    {
+      "id": "e5-mend-part1-s17",
+      "order": 5,
+      "title": "M.E.N.D. to Rebuild Trust (Part 1)",
+      "subtitle": "Learn how to repair trust after an online mistake—without excuses",
+      "phase": "Ethics (Session 17 · ATL)",
+      "sessionsRef": "Session 17 · Carpool: How to make amends",
+      "icon": "Feather",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "3.4-mend"
+      ],
+      "oaIds": [
+        "LO4"
+      ],
+      "saberBasicoSummary": "Ethics: restoring trust after online harm using M.E.N.D. (Make an apology, Explain without excuses, Notice feelings, Do something to fix it).",
+      "introStory": "In Session 17 we ask a brave question: what if WE made a mistake online—forwarded a mean meme, left someone out, or posted without asking? Everyone messes up sometimes, but M.E.N.D. shows us how to take responsibility and rebuild trust.",
+      "helperPoster": {
+        "title": "Classroom Poster · M.E.N.D. Repair Steps (S17)",
+        "subtitle": "Real apologies have NO 'but...' excuses",
+        "items": [
+          {
+            "label": "M · MAKE A REAL APOLOGY",
+            "detail": "Say 'I'm sorry for what I did'—not 'I'm sorry you got upset.'"
+          },
+          {
+            "label": "E · EXPLAIN WITHOUT EXCUSES",
+            "detail": "Own your choice without saying 'it was just a joke' or 'everyone else did it.'"
+          },
+          {
+            "label": "N · NOTICE & D · DO",
+            "detail": "Notice how the other person feels + Do something concrete to make it right (delete, clarify)."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict3-5-1",
+          "conceptTag": "real-vs-fake-apology",
+          "conceptLabel": "Distinguish a sincere M.E.N.D. apology from a blame-shifting excuse",
+          "type": "case-analysis",
+          "typeLabel": "Apology Check (S17)",
+          "criterionId": "3.4-mend",
+          "oaId": "LO4",
+          "saberBasico": "S17 · Ethics: M.E.N.D. to rebuild trust without excuses",
+          "prompt": "Leo posted an embarrassing photo of Hugo without asking. Now Leo wants to apologize. Which message follows M.E.N.D.?",
+          "contextCard": {
+            "badge": "Session 17 · M.E.N.D.",
+            "title": "No 'But...' Excuses",
+            "body": "Saying 'Sorry, BUT it was just a joke!' puts the blame back on the hurt person."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Hugo, I'm really sorry I posted that photo without asking. It wasn't funny and I see why it embarrassed you. I deleted it right away and won't post photos of you without your yes.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Sorry you got so mad over a harmless joke, chill out.'",
+              "isCorrect": false,
+              "wrongHintBrief": "That blames Hugo ('sorry you got mad') and makes an excuse ('harmless joke')."
+            },
+            {
+              "id": "c",
+              "text": "'Well, Marco told me to post it, so it's his fault.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Blaming someone else avoids taking responsibility."
+            }
+          ],
+          "positiveFeedback": "Sincere M.E.N.D. repair! No excuses, notices Hugo's feelings, and takes concrete action (deleted it + promise).",
+          "missionConnection": "You will practice this in the M.E.N.D. role-play in Session 18.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-5-1-1",
+              "stepTitle": "Step 1 · Spot the excuse",
+              "question": "What is wrong with 'Sorry you got mad over a harmless joke'?",
+              "clue": "Look at who it blames.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It blames Hugo and calls it a harmless joke.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Does the first message make any excuses?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing wrong.",
+                  "isRightDirection": false,
+                  "feedback": "Real apologies own the mistake."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-5-1-2",
+              "stepTitle": "Step 2 · Check the 'D' in M.E.N.D.",
+              "question": "What concrete action did Leo do to make it right?",
+              "clue": "Deleted it + promised consent.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "He deleted the photo and promised to ask next time.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Pick the first message."
+                },
+                {
+                  "id": "s2b",
+                  "text": "He blamed Marco.",
+                  "isRightDirection": false,
+                  "feedback": "Blaming isn't M.E.N.D."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-5-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Fix the apology",
+            "prompt": "Fix this excuse: 'I'm sorry I kicked you from the game, but you were playing slowly.'",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'I'm sorry I kicked you out of the game. That wasn't fair and must have felt awful. Want to team up again?'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'Sorry, but you really were slow.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Still blaming the other player."
+              },
+              {
+                "id": "rc",
+                "text": "'Whatever, bye.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Not an apology."
+              }
+            ],
+            "positiveFeedback": "Much better! Ownership without 'but'.",
+            "socraticMiniHint": "Remove the 'but' excuse and notice their feelings."
+          }
+        },
+        {
+          "id": "c-ict3-5-2",
+          "conceptTag": "concrete-amends",
+          "conceptLabel": "Choose a concrete action ('Do') to repair online harm",
+          "type": "decision",
+          "typeLabel": "Making Amends (S17)",
+          "criterionId": "3.4-mend",
+          "oaId": "LO4",
+          "saberBasico": "S17 · Carpool: How to make amends",
+          "prompt": "You accidentally spread a false rumor about a classmate in a chat. Saying 'sorry' privately is step 1. What is the 'Do' step in M.E.N.D. to truly make amends?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S17",
+            "title": "How to make amends",
+            "body": "Actions prove an apology is real."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Post a clear message in the same chat: 'Earlier I shared something that wasn't true—I was wrong and I'm sorry.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Pretend it never happened and never mention it.",
+              "isCorrect": false,
+              "wrongHintBrief": "The false rumor stays in the chat unless you correct it."
+            },
+            {
+              "id": "c",
+              "text": "Blame the person who told you the rumor.",
+              "isCorrect": false,
+              "wrongHintBrief": "Own your own tap on Send."
+            }
+          ],
+          "positiveFeedback": "Brave and honest! Fixing a public mistake in the same space restores trust.",
+          "missionConnection": "Making amends takes courage—and builds huge respect.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-5-2-1",
+              "stepTitle": "Step 1 · Repair where harm happened",
+              "question": "If a false rumor was shared in the group chat, where does it need to be corrected?",
+              "clue": "In the same chat.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "In the same group chat.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nowhere.",
+                  "isRightDirection": false,
+                  "feedback": "Silence leaves the false rumor standing."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Choose a concrete action ('Do') to repair online harm), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-5-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Delete & check",
+            "prompt": "You shared a photo without consent. What is your immediate 'Do' action?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Delete the photo right away and check in with the person.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Leave it up for one more week.",
+                "isCorrect": false,
+                "wrongHintBrief": "Every hour it stays up continues the harm."
+              },
+              {
+                "id": "rc",
+                "text": "Tag more people.",
+                "isCorrect": false,
+                "wrongHintBrief": "That makes it worse."
+              }
+            ],
+            "positiveFeedback": "Fast, respectful repair!",
+            "socraticMiniHint": "Delete it right away."
+          }
+        },
+        {
+          "id": "c-ict3-5-3",
+          "conceptTag": "rebuilding-patience",
+          "conceptLabel": "Understand that rebuilding trust takes patience",
+          "type": "case-analysis",
+          "typeLabel": "Rebuilding Trust (S17)",
+          "criterionId": "3.4-mend",
+          "oaId": "LO4",
+          "saberBasico": "S17 · Understanding the other person's timeline",
+          "prompt": "You gave a sincere M.E.N.D. apology, and your classmate says 'Thanks, I need a little space today.' How should you respond?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Respect their space calmly and show through your kind actions over the next days that you mean it.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Get angry and say 'I apologized, so you HAVE to forgive me right now!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Forcing forgiveness shows you only cared about yourself, not their feelings."
+            },
+            {
+              "id": "c",
+              "text": "Post the screenshot again.",
+              "isCorrect": false,
+              "wrongHintBrief": "That breaks trust completely."
+            }
+          ],
+          "positiveFeedback": "True maturity! Trust is rebuilt over time through consistent kindness.",
+          "missionConnection": "Bring this patience into your Session 18 role-play.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-5-3-1",
+              "stepTitle": "Step 1 · Respect feelings",
+              "question": "Can we force someone to feel better immediately after we apologize?",
+              "clue": "Give space.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—we respect their space and prove our apology with kind actions.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, right away.",
+                  "isRightDirection": false,
+                  "feedback": "Real trust takes time."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Understand that rebuilding trust takes patience), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-5-3",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Trust check",
+            "prompt": "What rebuilds trust fastest after an online mistake?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Consistent respectful behavior day after day.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Demanding instant forgiveness.",
+                "isCorrect": false,
+                "wrongHintBrief": "Patience shows genuine care."
+              },
+              {
+                "id": "rc",
+                "text": "Making excuses.",
+                "isCorrect": false,
+                "wrongHintBrief": "Excuses break trust."
+              }
+            ],
+            "positiveFeedback": "Actions speak loudest!",
+            "socraticMiniHint": "Show care consistently."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Courage to Mend",
+        "prompt": "Why is saying 'I was wrong, no excuses' harder—but much stronger—than saying 'It was just a joke'?"
+      }
+    },
+    {
+      "id": "e6-mend-roleplay-s18",
+      "order": 6,
+      "title": "M.E.N.D. to Rebuild Trust (Part 2)",
+      "subtitle": "Practice M.E.N.D. resolution role-plays and finalize our Class Kindness Campaign",
+      "phase": "Communication (Session 18 · ATL)",
+      "sessionsRef": "Session 18 · Carpool: Apologizing online",
+      "icon": "Theater",
+      "accentColor": "sky",
+      "criterionIds": [
+        "3.4-mend",
+        "3.3-stand"
+      ],
+      "oaIds": [
+        "LO4",
+        "LO3"
+      ],
+      "saberBasicoSummary": "Communication: M.E.N.D. resolution role-play (formative check) and launching the Class Digital Support Campaign.",
+      "introStory": "In Session 18 we perform short M.E.N.D. resolution role-plays in pairs or small groups (using fictional characters, never real classmates!) and put the finishing touches on our Class S.T.A.N.D. Digital Support Campaign.",
+      "helperPoster": {
+        "title": "Classroom Poster · Role-Play & Campaign Launch (S18)",
+        "subtitle": "Fictional names · Real empathy",
+        "items": [
+          {
+            "label": "ROLE-PLAY RULE",
+            "detail": "Always use fictional character names—never re-enact real classmate drama."
+          },
+          {
+            "label": "M.E.N.D. CHECKLIST",
+            "detail": "Apology + No excuses + Notice feelings + Concrete repair action."
+          },
+          {
+            "label": "CAMPAIGN READY",
+            "detail": "Clear action + empathetic tone + easy to share with our school community."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict3-6-1",
+          "conceptTag": "mend-roleplay-eval",
+          "conceptLabel": "Deliver a Level 4 M.E.N.D. resolution in role-play",
+          "type": "case-analysis",
+          "typeLabel": "M.E.N.D. Role-Play (S18)",
+          "criterionId": "3.4-mend",
+          "oaId": "LO4",
+          "saberBasico": "S18 · Communication: M.E.N.D. role-play (formative assessment S17–18)",
+          "prompt": "In the Session 18 role-play, Character A left Character B out of a project chat. Which role-play response reaches Level 4?",
+          "contextCard": {
+            "badge": "Session 18 · Formative Check",
+            "title": "M.E.N.D. Role-Play",
+            "body": "Checked for: sincere apology, zero excuses, noticing feelings, and concrete repair."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Sam, I'm sorry I didn't add you to the project chat yesterday. I see how left out that made you feel. I've added you now and shared all our notes so you're up to date.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Sorry, but you weren't online at 5 PM so whatever.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Makes an excuse and sounds dismissive ('whatever')."
+            },
+            {
+              "id": "c",
+              "text": "'We didn't need you in the chat anyway.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Continues the exclusion."
+            }
+          ],
+          "positiveFeedback": "Level 4 role-play! Sincere, empathetic, and repairs the harm immediately by sharing the notes.",
+          "missionConnection": "Pair this restorative attitude with your S.T.A.N.D. campaign in the Final Studio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-6-1-1",
+              "stepTitle": "Step 1 · Check all 4 M.E.N.D. parts",
+              "question": "Does the first response apologize, avoid excuses, notice feelings, and fix the problem?",
+              "clue": "Added to chat + shared notes.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Yes—all four parts are there!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, it makes excuses.",
+                  "isRightDirection": false,
+                  "feedback": "The second response makes excuses; the first owns it."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Deliver a Level 4 M.E.N.D. resolution in role-play), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-6-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Role-play safety",
+            "prompt": "Why do we use fictional character names in Session 18 role-plays?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "So nobody feels singled out or embarrassed in front of the class.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because we forgot our classmates' names.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's to keep everyone emotionally safe."
+              },
+              {
+                "id": "rc",
+                "text": "To make it harder.",
+                "isCorrect": false,
+                "wrongHintBrief": "It keeps the classroom safe and respectful."
+              }
+            ],
+            "positiveFeedback": "Emotional safety first!",
+            "socraticMiniHint": "Fictional names keep role-plays safe."
+          }
+        },
+        {
+          "id": "c-ict3-6-2",
+          "conceptTag": "apologize-in-person",
+          "conceptLabel": "Know when apologizing in person beats texting",
+          "type": "decision",
+          "typeLabel": "Carpool: Apologizing Online (S18)",
+          "criterionId": "3.4-mend",
+          "oaId": "LO4",
+          "saberBasico": "S18 · Carpool Conversation: Apologizing online vs. in person",
+          "prompt": "For 'Apologizing online', your family discusses whether to apologize by text or in person after hurting a friend's feelings. What is the wisest choice?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S18",
+            "title": "Apologizing online",
+            "body": "Face-to-face shows real care when possible."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "If you see them at school, apologize in person (or voice/call if far away) so they can hear your sincere tone—and still delete any hurtful post right away.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Send a single thumbs-up emoji and nothing else.",
+              "isCorrect": false,
+              "wrongHintBrief": "A thumbs-up isn't a sincere apology."
+            },
+            {
+              "id": "c",
+              "text": "Wait six months and never say anything.",
+              "isCorrect": false,
+              "wrongHintBrief": "Repair harm promptly."
+            }
+          ],
+          "positiveFeedback": "Wise communication! Hearing a sincere voice or talking face-to-face rebuilds trust much better than a cold text.",
+          "missionConnection": "Great insight to share in your final campaign.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-6-2-1",
+              "stepTitle": "Step 1 · Why voice or face-to-face?",
+              "question": "What does talking in person show that a quick text hides?",
+              "clue": "Sincere tone and care.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Your sincere tone of voice and facial expression.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Tone matters hugely in apologies."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Know when apologizing in person beats texting), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-6-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Quick repair",
+            "prompt": "If you said something unkind to a friend far away in another city, how can you apologize sincerely?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Call them or send a thoughtful voice/text M.E.N.D. message with no excuses.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Send 'k'.",
+                "isCorrect": false,
+                "wrongHintBrief": "'k' feels cold and uncaring."
+              },
+              {
+                "id": "rc",
+                "text": "Block them.",
+                "isCorrect": false,
+                "wrongHintBrief": "You made the mistake—own it kindly."
+              }
+            ],
+            "positiveFeedback": "Sincere across any distance!",
+            "socraticMiniHint": "Use voice or a clear M.E.N.D. message."
+          }
+        },
+        {
+          "id": "c-ict3-6-3",
+          "conceptTag": "launch-stand-campaign",
+          "conceptLabel": "Connect S.T.A.N.D. + M.E.N.D. to launch the Class Campaign",
+          "type": "decision",
+          "typeLabel": "Campaign Launch (S18)",
+          "criterionId": "3.3-stand",
+          "oaId": "LO3",
+          "saberBasico": "S18 · Launching the Class Digital Support Campaign",
+          "prompt": "As we launch our Class S.T.A.N.D. Digital Support Campaign for the school, what makes our campaign truly effective?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Clear upstander steps (S.T.A.N.D.), kind & empathetic messages, how to get adult help, and how to repair mistakes (M.E.N.D.).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A list of scary punishments with zero help steps.",
+              "isCorrect": false,
+              "wrongHintBrief": "Support campaigns empower kids with clear, kind actions."
+            },
+            {
+              "id": "c",
+              "text": "Keeping the posters hidden in a folder.",
+              "isCorrect": false,
+              "wrongHintBrief": "Campaigns are meant to be shared with the school community!"
+            }
+          ],
+          "positiveFeedback": "Campaign ready for launch! You have every piece to build a clear, empathetic S.T.A.N.D. campaign.",
+          "missionConnection": "Unlock the Final Studio now to design your S.T.A.N.D. Digital Support Campaign piece!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict3-6-3-1",
+              "stepTitle": "Step 1 · Check campaign ingredients",
+              "question": "What two criteria does our rubric check on the campaign?",
+              "clue": "Clarity and empathy.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Clarity of message and empathy.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Fear and secrecy.",
+                  "isRightDirection": false,
+                  "feedback": "We want clarity and empathy."
+                }
+              ]
+            },
+            {
+              "id": "s-ict3-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Connect S.T.A.N.D. + M.E.N.D. to launch the Class Campaign), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict3-6-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Community impact",
+            "prompt": "Where can our Class S.T.A.N.D. campaign be shared?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "On classroom/hallway boards, digital school slides, and in our Year 5 Portfolio (ICT-11).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "In the trash bin.",
+                "isCorrect": false,
+                "wrongHintBrief": "Share it proudly!"
+              },
+              {
+                "id": "rc",
+                "text": "Nowhere.",
+                "isCorrect": false,
+                "wrongHintBrief": "Campaigns help the whole school."
+              }
+            ],
+            "positiveFeedback": "Ready to inspire the school!",
+            "socraticMiniHint": "Share it with our school community."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Community Builder",
+        "prompt": "How can our class keep the S.T.A.N.D. and M.E.N.D. spirit alive all year in our chats, games, and Scratch showcases?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "S.T.A.N.D. Digital Support Campaign Studio",
+    "subtitle": "Choose your campaign format and scenario, and make 4 key decisions of clarity, empathy, safety, and repair.",
+    "intro": "Welcome to the S.T.A.N.D. Campaign Studio! Using everything you learned in Stations 1–6, choose your campaign format and focus scenario, and make 4 decisions aligned with the ICT-3 rubric.",
+    "formats": [
+      {
+        "id": "stand-poster",
+        "title": "Hallway Kindness Poster",
+        "subtitle": "High-contrast A3 poster for our classroom and school corridors",
+        "icon": "Image",
+        "strengths": "Seen every day by Year 5 and younger students across the school."
+      },
+      {
+        "id": "digital-slide",
+        "title": "Digital Support Slide",
+        "subtitle": "Shareable Chromebook slide for assemblies and Google Classroom",
+        "icon": "Globe",
+        "strengths": "Easy to present in class and save in your ICT-11 Digital Portfolio."
+      },
+      {
+        "id": "kindness-cards",
+        "title": "Upstander Kindness Cards",
+        "subtitle": "Pocket cards with S.T.A.N.D. & M.E.N.D. scripts for tricky moments",
+        "icon": "FileText",
+        "strengths": "Gives classmates exact kind sentences they can actually say or type."
+      }
+    ],
+    "topics": [
+      {
+        "id": "stand-group-chats",
+        "title": "Kindness in Group Chats",
+        "globalHook": "Class and friend group chats are where most exclusion and screenshot drama starts.",
+        "personalHook": "Speaking up kindly, refusing to forward mean memes, and inviting everyone in.",
+        "badge": "Group Chats",
+        "emoji": "💬"
+      },
+      {
+        "id": "stand-gaming",
+        "title": "Fair Play in Online Games",
+        "globalHook": "Multiplayer games are way more fun when players encourage teammates instead of kicking them out.",
+        "personalHook": "Stopping name-calling, blocking/reporting bullies, and welcoming new players.",
+        "badge": "Online Games",
+        "emoji": "🎮"
+      },
+      {
+        "id": "stand-mend-trust",
+        "title": "Repairing Harm with M.E.N.D.",
+        "globalHook": "Everyone makes mistakes online—knowing how to apologize without excuses heals communities.",
+        "personalHook": "Deleting hurtful posts, saying sorry sincerely, and rebuilding trust.",
+        "badge": "M.E.N.D. Repair",
+        "emoji": "🤝"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-ict3-1",
+        "order": 1,
+        "title": "Spotting cyberbullying (S13)",
+        "instruction": "Help your audience recognize cyberbullying vs. 'just a joke':",
+        "rubricDimensionId": "rub-spot",
+        "criterionId": "3.1-spot",
+        "tip": "Level 4: explain why repeated digital exclusion or mocking causes real harm (not 'just a joke').",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Explain repeated harm & debunk 'just a joke'",
+            "previewText": "Cyberbullying is repeated, intentional harm or exclusion online—and if someone feels hurt and asks to stop, it is never 'just a joke'.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Crystal-clear explanation that debunks the 'just a joke' excuse.",
+            "imageSvgId": "stand-campaign",
+            "attribution": "ICT-3 Studio · S.T.A.N.D. Campaign (CC BY 4.0)"
+          },
+          {
+            "id": "s1-3",
+            "label": "Name signs of cyberbullying clearly",
+            "previewText": "Watch out for mean messages, exclusion from chats, and mocking stickers repeated on purpose.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Clear signs; debunking 'just a joke' elevates it to Level 4.",
+            "imageSvgId": "stand-campaign",
+            "attribution": "ICT-3 Studio · S.T.A.N.D. Campaign"
+          },
+          {
+            "id": "s1-2",
+            "label": "Spot insults but miss exclusion",
+            "previewText": "Cyberbullying is only typing bad words.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Remember exclusion and rumors count too.",
+            "imageSvgId": "stand-mend",
+            "attribution": "ICT-3 Studio · Add exclusion"
+          },
+          {
+            "id": "s1-1",
+            "label": "Dismiss online harm as jokes",
+            "previewText": "Online comments are always just jokes.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Revisit Station 1 to spot real harm.",
+            "imageSvgId": "stand-alert",
+            "attribution": "Studio Alert · Harm dismissed"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict3-2",
+        "order": 2,
+        "title": "Getting help safely (S14)",
+        "instruction": "Include the 4 safe steps when someone is targeted:",
+        "rubricDimensionId": "rub-help",
+        "criterionId": "3.2-help",
+        "tip": "Level 4: Stop (don't retaliate), Save screenshot, Block/Report, Tell trusted adults.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Full 4-step safety plan + multiple trusted adults",
+            "previewText": "1) Stop—don't reply in anger. 2) Save a screenshot as proof. 3) Block & Report the user. 4) Tell a parent, teacher, or school counselor right away.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Complete, calm safety sequence with trusted adults at home and school.",
+            "imageSvgId": "stand-help",
+            "attribution": "ICT-3 Studio · 4 Safe Steps"
+          },
+          {
+            "id": "s2-3",
+            "label": "Apply Stop, Save, Block/Report, and Tell",
+            "previewText": "Don't fight back; take a screenshot, block the account, and tell an adult.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Strong sequence; naming home and school adults hits Level 4.",
+            "imageSvgId": "stand-help",
+            "attribution": "ICT-3 Studio · 4 Safe Steps"
+          },
+          {
+            "id": "s2-2",
+            "label": "Tell an adult without saving proof",
+            "previewText": "Tell someone, though delete everything first.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Save a screenshot before deleting/blocking!",
+            "imageSvgId": "stand-campaign",
+            "attribution": "ICT-3 Studio · Save evidence"
+          },
+          {
+            "id": "s2-1",
+            "label": "Fight back or stay silent",
+            "previewText": "Send meaner messages back or keep it secret.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Retaliating or staying silent makes it worse.",
+            "imageSvgId": "stand-alert",
+            "attribution": "Studio Alert · Unsafe response"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict3-3",
+        "order": 3,
+        "title": "S.T.A.N.D. Campaign Clarity & Empathy (S15–S16)",
+        "instruction": "Write the main slogan and upstander actions for your campaign:",
+        "rubricDimensionId": "rub-stand",
+        "criterionId": "3.3-stand",
+        "tip": "Level 4: inspiring, crystal-clear message with concrete S.T.A.N.D. actions and high empathy.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Inspiring, clear S.T.A.N.D. message + high empathy",
+            "previewText": "'You Are Not Alone!' Support the target with a kind message, Never forward mean posts, Tell a trusted adult, and invite classmates in at break.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! High clarity, concrete actions, and genuine empathy.",
+            "imageSvgId": "stand-campaign",
+            "attribution": "ICT-3 Studio · S.T.A.N.D. Poster"
+          },
+          {
+            "id": "s3-3",
+            "label": "Clear, empathetic upstander message",
+            "previewText": "Be an upstander: don't forward mean memes and check in kindly on your classmate.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Clear and kind; add the full S.T.A.N.D. steps for Level 4.",
+            "imageSvgId": "stand-campaign",
+            "attribution": "ICT-3 Studio · S.T.A.N.D. Poster"
+          },
+          {
+            "id": "s3-2",
+            "label": "General slogan without concrete action",
+            "previewText": "Be nice on the internet!",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Tell people WHAT exact upstander action to take.",
+            "imageSvgId": "stand-help",
+            "attribution": "ICT-3 Studio · Needs concrete action"
+          },
+          {
+            "id": "s3-1",
+            "label": "Passive or angry slogan",
+            "previewText": "Bad people should be banned forever!",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Focus on empathetic support and clear actions.",
+            "imageSvgId": "stand-alert",
+            "attribution": "Studio Alert · Lacks empathy"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict3-4",
+        "order": 4,
+        "title": "M.E.N.D. Repair & Rebuilding Trust (S17–S18)",
+        "instruction": "Add a restorative M.E.N.D. script for repairing mistakes:",
+        "rubricDimensionId": "rub-mend",
+        "criterionId": "3.4-mend",
+        "tip": "Level 4: sincere apology, zero 'but' excuses, notices feelings, concrete repair action.",
+        "options": [
+          {
+            "id": "s4-4",
+            "label": "Sincere, empathetic M.E.N.D. repair without excuses",
+            "previewText": "'I'm sorry I posted/excluded you—no excuses. I see how hurtful that felt. I deleted it right away and will always ask first from now on.'",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Sincere restorative repair that rebuilds trust.",
+            "imageSvgId": "stand-mend",
+            "attribution": "ICT-3 Studio · M.E.N.D. Repair"
+          },
+          {
+            "id": "s4-3",
+            "label": "M.E.N.D. apology without excuses + repair action",
+            "previewText": "I'm sorry for my mistake, I won't make excuses, and I will delete the post to fix it.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Strong repair; naming how the other person felt makes it Level 4.",
+            "imageSvgId": "stand-mend",
+            "attribution": "ICT-3 Studio · M.E.N.D. Repair"
+          },
+          {
+            "id": "s4-2",
+            "label": "Brief 'sorry' without noticing feelings or repair",
+            "previewText": "Sorry about that.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add how they felt and what you will do to fix it.",
+            "imageSvgId": "stand-help",
+            "attribution": "ICT-3 Studio · Incomplete repair"
+          },
+          {
+            "id": "s4-1",
+            "label": "Blame-shifting or 'just a joke' excuse",
+            "previewText": "Sorry you got mad, it was just a joke!",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Excuses break trust instead of rebuilding it.",
+            "imageSvgId": "stand-alert",
+            "attribution": "Studio Alert · Excuse trap"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 18 · Upstander Self-Assessment & Kindness Pledge",
+      "dianaPrompt": "Rate yourself honestly on the 4 axes of ICT-3 and choose your Upstander commitment:",
+      "dianaAxes": [
+        {
+          "id": "diana-spot",
+          "label": "Spotting cyberbullying"
+        },
+        {
+          "id": "diana-help",
+          "label": "4 Safe Steps to get help"
+        },
+        {
+          "id": "diana-stand",
+          "label": "Acting as a S.T.A.N.D. upstander"
+        },
+        {
+          "id": "diana-mend",
+          "label": "Repairing harm with M.E.N.D."
+        }
+      ],
+      "exitTicketPrompt": "Final Kindness Pledge: Which upstander habit will you practice in our digital community?",
+      "exitTicketChoices": [
+        "Never forward mean posts or memes—let the chain of harm stop with me.",
+        "Send a kind message to anyone left out and invite them in at break.",
+        "Follow Stop · Save · Block/Report · Tell a trusted adult if I ever see cyberbullying.",
+        "If I make a mistake online, use M.E.N.D. to apologize without excuses and repair trust."
+      ]
+    }
+  }
+}

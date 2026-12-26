@@ -262,7 +262,15 @@ export type IllustrationSvgId =
   | 'healthy-family-plan'
   | 'healthy-design-tricks'
   | 'healthy-resist-shield'
-  | 'healthy-alert';
+  | 'healthy-alert'
+  | 'identity-footprint'
+  | 'identity-diverse'
+  | 'identity-audience'
+  | 'identity-alert'
+  | 'stand-campaign'
+  | 'stand-help'
+  | 'stand-mend'
+  | 'stand-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

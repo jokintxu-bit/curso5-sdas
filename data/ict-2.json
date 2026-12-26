@@ -1,0 +1,2825 @@
+{
+  "id": "ict-2",
+  "code": "ICT-2",
+  "title": "Digital Footprint & Identity",
+  "subtitle": "Challenge stereotypes in media, protect your digital identity from oversharing, and reflect on invisible audiences.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "5.º de Primaria · Year 5",
+  "trimester": "Term 1 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Common Sense Digital Citizenship · Who We Are",
+  "mission": {
+    "badge": "Mission ICT-2 · Digital Identity Studio",
+    "headline": "Protect your digital footprint and map your Invisible Audiences!",
+    "contextStory": "Every photo, comment, or video you share online leaves a trail called a digital footprint—and people you never expected (invisible audiences!) can see, copy, or misunderstand it. Meanwhile, media images often repeat unfair stereotypes about who people are. In this 6-session unit, you will break stereotypes by designing diverse characters, debate 'sharenting' with empathy, and write an honest reflection on what you would share—and what you would keep private.",
+    "challengeQuestion": "How can we build an honest, respectful digital identity while protecting ourselves and others from stereotypes, oversharing, and invisible audiences?",
+    "finalProductTitle": "Personal Reflection on Invisible Audiences",
+    "finalProductDescription": "An honest, thoughtful personal reflection on 'invisible audiences': what I would share online, what I would keep private, who might see my posts without me knowing, and why—connected to my Carpool Conversations at home.",
+    "emotionalPause": "Identity is personal: we never mock classmates' families when discussing 'sharenting' (parents posting photos of kids) or stereotypes. We practice respectful debate and honest self-reflection.",
+    "campBaseNote": "Complete all 6 stations (Sessions 7–12) to unlock the Digital Identity Studio and build your Invisible Audiences Reflection."
+  },
+  "glossary": [
+    {
+      "term": "Digital Footprint",
+      "definition": "All the information about you online—photos, comments, likes, and posts—that can stay for a long time.",
+      "example": "A comment you post on a public video today can still be seen years later.",
+      "supportNote": "ES: Huella digital · ATL: Self-Awareness"
+    },
+    {
+      "term": "Stereotype",
+      "definition": "An oversimplified, unfair idea about a whole group of people (like assuming only boys like robotics or only girls like art).",
+      "example": "A game showing every scientist as an old man with crazy hair.",
+      "supportNote": "ES: Estereotipo · Carpool: Stereotypes in media"
+    },
+    {
+      "term": "Sharenting",
+      "definition": "When parents or adults share photos, stories, or personal details about their children online.",
+      "example": "Posting a child's first-day-of-school photo showing their school uniform badge.",
+      "supportNote": "ES: Publicación de fotos de menores por adultos"
+    },
+    {
+      "term": "Oversharing",
+      "definition": "Sharing too much personal or private information online without thinking about who might see it.",
+      "example": "Posting your home address, full birthdate, or an embarrassing photo of a friend.",
+      "supportNote": "ES: Compartir en exceso · ATL: Ethics"
+    },
+    {
+      "term": "Invisible Audience",
+      "definition": "Anyone who can see a post or photo online even though you didn't expect them to—such as strangers, future teachers, or friends of friends.",
+      "example": "A friend screenshots your group chat joke and sends it to someone you don't know.",
+      "supportNote": "ES: Audiencia invisible · Product focus"
+    },
+    {
+      "term": "Consent",
+      "definition": "Asking permission clearly and respecting 'no' before posting someone else's photo or story.",
+      "example": "'Hey, can I post this team photo from our LEGO lab, or would you rather I didn't?'",
+      "supportNote": "ES: Consentimiento · Pedir permiso antes de publicar"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CD-LOMLOE",
+      "title": "Digital Identity, Privacy & Respect (LOMLOE)",
+      "officialText": "Build and protect a positive digital identity, manage privacy and consent before sharing, and understand the persistence and reach of online content."
+    },
+    {
+      "id": "ATL-CT",
+      "title": "IB PYP ATL · Critical Thinking & Creativity",
+      "officialText": "Analyze how media stereotypes shape our view of others and create diverse, authentic characters that break clichés."
+    },
+    {
+      "id": "ATL-SE",
+      "title": "IB PYP ATL · Ethics, Research & Self-Awareness",
+      "officialText": "Debate ethical dilemmas around sharenting, investigate invisible audiences, and reflect honestly on personal sharing choices."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "2.1-ste",
+      "competencyId": "ATL-CT",
+      "oaId": "LO1",
+      "oaTitle": "Recognize how media stereotypes influence expectations about people",
+      "saberBasico": "S7 · Critical thinking: spotting gender, age, and cultural stereotypes in media (Carpool: Stereotypes in media)",
+      "block": "Digital Identity · S7",
+      "descriptors": [
+        "CCL1",
+        "CC1",
+        "ATL-Critical-Thinking"
+      ],
+      "classroomRisk": "Thinking stereotypes are 'just normal jokes' without noticing how they limit people.",
+      "teacherInterventionTip": "Ask: 'Who is missing or always shown the same way in this game or ad?'"
+    },
+    {
+      "id": "2.2-div",
+      "competencyId": "ATL-CT",
+      "oaId": "LO2",
+      "oaTitle": "Create a diverse, realistic character that breaks common media stereotypes",
+      "saberBasico": "S8 · Creativity: designing characters with varied traits, interests, and skills (Carpool: Breaking stereotypes)",
+      "block": "Digital Identity · S8",
+      "descriptors": [
+        "CCEC3",
+        "CPSAA1",
+        "ATL-Creativity"
+      ],
+      "classroomRisk": "Replacing one stereotype with another exaggerated cliché instead of a realistic person.",
+      "teacherInterventionTip": "Encourage mixing everyday realistic traits (e.g. a quiet goalkeeper who loves 3D printing)."
+    },
+    {
+      "id": "2.3-sha",
+      "competencyId": "ATL-SE",
+      "oaId": "LO3",
+      "oaTitle": "Evaluate the risks of sharenting and oversharing and practice asking for consent",
+      "saberBasico": "S9–10 · Ethics & Debate: protecting digital identity and agreeing on safe sharing rules (Carpool: Parents posting online / Sharing safely)",
+      "block": "Digital Identity · S9–10",
+      "descriptors": [
+        "CD4",
+        "CC2",
+        "ATL-Ethics"
+      ],
+      "classroomRisk": "Blaming parents angrily instead of practicing respectful family conversations about consent.",
+      "teacherInterventionTip": "Frame S9–10 as a respectful debate: 'How can kids and parents agree on what is okay to post?'"
+    },
+    {
+      "id": "2.4-aud",
+      "competencyId": "CD-LOMLOE",
+      "oaId": "LO4",
+      "oaTitle": "Investigate who forms an invisible audience and how posts travel beyond our circle",
+      "saberBasico": "S11 · Research: screenshots, forwards, and public settings (Carpool: Who sees my posts?)",
+      "block": "Digital Identity · S11",
+      "descriptors": [
+        "CD4",
+        "CCL3",
+        "ATL-Research"
+      ],
+      "classroomRisk": "Assuming 'only my 5 friends will see this' even when screenshots or public profiles exist.",
+      "teacherInterventionTip": "Demonstrate how a 1-tap screenshot can turn a private message into a public post."
+    },
+    {
+      "id": "2.5-ref",
+      "competencyId": "ATL-SE",
+      "oaId": "LO5",
+      "oaTitle": "Reflect honestly and deeply on what to share, what to keep private, and why",
+      "saberBasico": "S12 · Self-awareness: Personal Reflection on Invisible Audiences (Carpool: What would I share?)",
+      "block": "Digital Identity · S12",
+      "descriptors": [
+        "CPSAA5",
+        "CD4",
+        "ATL-Self-Awareness"
+      ],
+      "classroomRisk": "Superficial answers ('I will never post anything') instead of honest, nuanced criteria.",
+      "teacherInterventionTip": "Assess honesty and depth: ask students to give 1 real example of what they'd share vs. keep private and WHY."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-ste",
+      "criterionId": "2.1-ste",
+      "dimension": "Spotting stereotypes",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Does not recognize stereotypes in media examples."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Spots an obvious cliché but cannot explain its effect."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Identifies stereotypes in games/ads and explains who they leave out."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Analyzes subtle stereotypes and explains how they shape real-life expectations."
+        }
+      ]
+    },
+    {
+      "id": "rub-div",
+      "criterionId": "2.2-div",
+      "dimension": "Creating diverse characters (S7–8)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Character repeats common media clichés."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Changes one surface detail without depth."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Creates a realistic, diverse character that breaks a stereotype."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Creates an original, authentic character with balanced strengths and interests."
+        }
+      ]
+    },
+    {
+      "id": "rub-sha",
+      "criterionId": "2.3-sha",
+      "dimension": "Sharenting & consent debate (S9–10)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Ignores privacy risks or blames others disrespectfully."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Notices a risk but gives no solution."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Explains oversharing risks and proposes asking for consent."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Argues respectfully with balanced pros/cons and clear family sharing rules."
+        }
+      ]
+    },
+    {
+      "id": "rub-aud",
+      "criterionId": "2.4-aud",
+      "dimension": "Understanding invisible audiences",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Assumes only intended friends ever see a post."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Knows strangers exist online but underestimates forwards/screenshots."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Identifies invisible audiences (strangers, future adults, forwards)."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Traces how digital footprints travel and stay permanent across audiences."
+        }
+      ]
+    },
+    {
+      "id": "rub-ref",
+      "criterionId": "2.5-ref",
+      "dimension": "Reflection quality (honesty & depth)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Vague or copy-paste answer with no personal reasons."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Lists do's and don'ts without explaining why."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Honest reflection naming what to share, what not to share, and why."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Deep, honest reflection connecting invisible audiences, consent, and future identity."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-stereotypes-s7",
+      "order": 1,
+      "title": "Challenging Stereotypes (Part 1)",
+      "subtitle": "Spot unfair stereotypes in games, ads, and videos—and see who gets left out",
+      "phase": "Critical Thinking (Session 7 · ATL)",
+      "sessionsRef": "Session 7 · Carpool: Stereotypes in media",
+      "icon": "Search",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "2.1-ste"
+      ],
+      "oaIds": [
+        "LO1"
+      ],
+      "saberBasicoSummary": "Critical thinking: recognizing stereotypes in media and understanding how they affect people.",
+      "introStory": "In Session 7 we look closely at ads, video games, and thumbnails. Why do some ads only show boys holding robots and only show girls holding dolls? That's a stereotype—an unfair shortcut about a whole group of people.",
+      "helperPoster": {
+        "title": "Classroom Poster · Spotting Stereotypes (S7)",
+        "subtitle": "Ask: Who is missing from this picture?",
+        "items": [
+          {
+            "label": "WHAT IS A STEREOTYPE?",
+            "detail": "An oversimplified idea about a whole group ('all boys like X', 'all older people can't use tech')."
+          },
+          {
+            "label": "HOW MEDIA USES THEM",
+            "detail": "Ads and games repeat clichés to sell fast, but it makes real kids feel left out."
+          },
+          {
+            "label": "CARPOOL TALK (HOME)",
+            "detail": "Ask at home: 'What stereotypes did we spot in a commercial or movie this week?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict2-1-1",
+          "conceptTag": "spot-stereotype",
+          "conceptLabel": "Identify a stereotype in a media example",
+          "type": "source-reading",
+          "typeLabel": "Media Detective (S7)",
+          "criterionId": "2.1-ste",
+          "oaId": "LO1",
+          "saberBasico": "S7 · Critical thinking: how stereotypes influence media",
+          "prompt": "An online toy catalog puts all LEGO robotics kits on a page titled 'For Future Boy Engineers' and all art kits on a page titled 'For Sweet Girls'. What is the problem here?",
+          "contextCard": {
+            "badge": "Session 7 · Media Case",
+            "title": "Toy Catalog",
+            "body": "Many girls love robotics and coding, and many boys love drawing and painting.",
+            "highlight": "Look at who gets left out."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It uses a gender stereotype that tells kids what they are 'supposed' to like instead of letting everyone explore.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "There is no problem—boys never like art.",
+              "isCorrect": false,
+              "wrongHintBrief": "Many famous artists and designers are men, and many engineers are women!"
+            },
+            {
+              "id": "c",
+              "text": "It is a design trick like autoplay.",
+              "isCorrect": false,
+              "wrongHintBrief": "Autoplay is an attention timer; this is a stereotype about people."
+            }
+          ],
+          "positiveFeedback": "Sharp eyes! Labeling interests as 'for boys' or 'for girls' limits everyone's curiosity.",
+          "missionConnection": "In our ICT lab, everyone builds LEGO robots and designs 3D art together.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-1-1-1",
+              "stepTitle": "Step 1 · Check reality",
+              "question": "Do only boys like robotics and only girls like art?",
+              "clue": "Think of our ICT class.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—anyone can enjoy robotics or art.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! So what is that catalog doing?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, always.",
+                  "isRightDirection": false,
+                  "feedback": "Look around our own classroom!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-1-1-2",
+              "stepTitle": "Step 2 · Name the concept",
+              "question": "What do we call an unfair idea about a whole group of people?",
+              "clue": "Check the poster.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "A stereotype.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Pick the first answer."
+                },
+                {
+                  "id": "s2b",
+                  "text": "A streak.",
+                  "isRightDirection": false,
+                  "feedback": "A streak is a daily game counter."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-1-1",
+            "type": "source-reading",
+            "typeLabel": "Reinforcement · Age stereotype",
+            "prompt": "A tech ad shows a grandparent confused by a tablet and says 'Too old for tech!' Why is that a stereotype?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Because many older adults use computers, tablets, and phones very well.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because tablets don't work for adults.",
+                "isCorrect": false,
+                "wrongHintBrief": "Tablets work for any age!"
+              },
+              {
+                "id": "rc",
+                "text": "Because it is a Carpool Conversation.",
+                "isCorrect": false,
+                "wrongHintBrief": "Carpool Conversations are family talks."
+              }
+            ],
+            "positiveFeedback": "Great catch! Age stereotypes are unfair too.",
+            "socraticMiniHint": "Check if the ad assumes everyone of one age is the same."
+          }
+        },
+        {
+          "id": "c-ict2-1-2",
+          "conceptTag": "impact-of-stereotypes",
+          "conceptLabel": "Explain why stereotypes matter in digital spaces",
+          "type": "case-analysis",
+          "typeLabel": "Impact Check (S7)",
+          "criterionId": "2.1-ste",
+          "oaId": "LO1",
+          "saberBasico": "S7 · Understanding how media stereotypes affect real people",
+          "prompt": "Why do media stereotypes matter when kids watch videos or play games every day?",
+          "options": [
+            {
+              "id": "a",
+              "text": "When you only see one type of person in a role, you might start thinking 'people like me don't belong there.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "They make the Wi-Fi slower.",
+              "isCorrect": false,
+              "wrongHintBrief": "Stereotypes affect how people feel and think, not Wi-Fi speed."
+            },
+            {
+              "id": "c",
+              "text": "They help everyone make more friends.",
+              "isCorrect": false,
+              "wrongHintBrief": "Stereotypes put people in boxes instead of welcoming diversity."
+            }
+          ],
+          "positiveFeedback": "Deep insight! Representation matters—seeing diverse people helps everyone feel they belong.",
+          "missionConnection": "Next in Session 8, you will create a character that breaks a stereotype.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-1-2-1",
+              "stepTitle": "Step 1 · Think of the feeling",
+              "question": "If every coding hero in games looks the exact same, how might other kids feel?",
+              "clue": "Belonging.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "They might feel they don't belong in coding.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Pick the right answer."
+                },
+                {
+                  "id": "s1b",
+                  "text": "They will get faster Wi-Fi.",
+                  "isRightDirection": false,
+                  "feedback": "Wi-Fi has nothing to do with it."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-1-2-2",
+              "stepTitle": "Step 2 · Confirm impact",
+              "question": "So why do we challenge stereotypes?",
+              "clue": "To open doors for everyone.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "So everyone feels welcome and free to explore.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "To make games harder.",
+                  "isRightDirection": false,
+                  "feedback": "It's about fairness and inclusion."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-1-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Gaming avatars",
+            "prompt": "A game only gives girl avatars pink dresses and boy avatars armor. What is missing?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Freedom for any player to choose armor, casual clothes, or any style they like.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "More red notification dots.",
+                "isCorrect": false,
+                "wrongHintBrief": "Red dots are a distraction trick."
+              },
+              {
+                "id": "rc",
+                "text": "Higher prices.",
+                "isCorrect": false,
+                "wrongHintBrief": "This is about fair representation."
+              }
+            ],
+            "positiveFeedback": "Yes! Choice lets players express their real identity.",
+            "socraticMiniHint": "Think about giving every player fair options."
+          }
+        },
+        {
+          "id": "c-ict2-1-3",
+          "conceptTag": "carpool-s7",
+          "conceptLabel": "Discuss stereotypes in media at home",
+          "type": "decision",
+          "typeLabel": "Carpool: Stereotypes in Media (S7)",
+          "criterionId": "2.1-ste",
+          "oaId": "LO1",
+          "saberBasico": "S7 · Carpool Conversation: Stereotypes in media",
+          "prompt": "Which observation is the BEST example to bring from your Carpool Conversation 'Stereotypes in media'?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S7",
+            "title": "Media at home",
+            "body": "Look at commercials, cartoons, or sports news with your family."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'We noticed in a cleaning ad that the mom did all the cleaning while the dad sat on the sofa—real families share chores!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'We watched a cartoon and didn't notice anything.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Look closer: who is the leader, who is funny, who is brave?"
+            },
+            {
+              "id": "c",
+              "text": "'We turned off the TV so we don't have to think.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Device-free time is great, AND when we watch media we still use critical thinking!"
+            }
+          ],
+          "positiveFeedback": "Awesome media detective work with your family!",
+          "missionConnection": "Your observation will inspire your diverse character in Session 8.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-1-3-1",
+              "stepTitle": "Step 1 · Find the real example",
+              "question": "Which family noticed a real stereotype in an ad and explained why it's unfair?",
+              "clue": "Look at the cleaning ad.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first family.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The second family.",
+                  "isRightDirection": false,
+                  "feedback": "They didn't analyze anything."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-1-3-2",
+              "stepTitle": "Step 2 · Check why it's unfair",
+              "question": "Why is that cleaning ad a stereotype?",
+              "clue": "Chores belong to everyone.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Because real families share chores.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Select the first option."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Because sofas are comfortable.",
+                  "isRightDirection": false,
+                  "feedback": "Focus on the roles shown."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-1-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Spot it in sports",
+            "prompt": "A sports channel only shows boys playing football and never mentions the girls' team that won the cup. What did you spot?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A media stereotype that hides girls' achievements in sports.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "An autoplay countdown.",
+                "isCorrect": false,
+                "wrongHintBrief": "That's a video trick."
+              },
+              {
+                "id": "rc",
+                "text": "A Device Parking Spot.",
+                "isCorrect": false,
+                "wrongHintBrief": "That's a healthy habit."
+              }
+            ],
+            "positiveFeedback": "Great media awareness!",
+            "socraticMiniHint": "Notice who is being left out of the story."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Media Check",
+        "prompt": "What stereotype have you seen in a game, movie, or YouTube thumbnail, and how would you fix it?"
+      }
+    },
+    {
+      "id": "e2-diverse-characters-s8",
+      "order": 2,
+      "title": "Challenging Stereotypes (Part 2)",
+      "subtitle": "Create authentic, diverse characters that break media clichés",
+      "phase": "Creativity (Session 8 · ATL)",
+      "sessionsRef": "Session 8 · Carpool: Breaking stereotypes",
+      "icon": "Sparkles",
+      "accentColor": "rose",
+      "criterionIds": [
+        "2.2-div"
+      ],
+      "oaIds": [
+        "LO2"
+      ],
+      "saberBasicoSummary": "Creativity: designing diverse characters with authentic interests and strengths (evaluated formatively in S7–8).",
+      "introStory": "In Session 8 we become character designers! Instead of copying flat clichés from media, we create diverse, realistic characters for a game or story—mixing unexpected talents, cultures, and personalities.",
+      "helperPoster": {
+        "title": "Classroom Poster · Authentic Character Design (S8)",
+        "subtitle": "Break clichés without creating new ones",
+        "items": [
+          {
+            "label": "MIX REALISTIC TRAITS",
+            "detail": "Combine strengths and hobbies that don't fit a rigid box (e.g., a quiet skater who codes robots)."
+          },
+          {
+            "label": "AVOID NEW CLICHÉS",
+            "detail": "Don't make a character 'perfect at everything' or a joke—give them real feelings and challenges."
+          },
+          {
+            "label": "CARPOOL TALK (HOME)",
+            "detail": "Share your character at home: 'How does this character break a stereotype?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict2-2-1",
+          "conceptTag": "authentic-character",
+          "conceptLabel": "Create a diverse character that breaks a stereotype realistically",
+          "type": "decision",
+          "typeLabel": "Character Studio (S8)",
+          "criterionId": "2.2-div",
+          "oaId": "LO2",
+          "saberBasico": "S8 · Creativity: designing diverse characters (Challenging Stereotypes Part 2)",
+          "prompt": "In Session 8, three students design a hero for a class Scratch game. Which character reaches Level 4 (authentic, diverse, breaks a cliché)?",
+          "contextCard": {
+            "badge": "Session 8 · Formative Check",
+            "title": "Diverse Character",
+            "body": "A great character feels like a real person you could meet in Year 5."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Amina, a 10-year-old girl who uses a wheelchair, loves designing 3D bridges in Tinkercad, gets nervous before speeches, and cracks great jokes with her team.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Super-Max, a muscle guy who never feels scared and beats every level in 1 second.",
+              "isCorrect": false,
+              "wrongHintBrief": "That repeats the classic 'invincible action hero' cliché."
+            },
+            {
+              "id": "c",
+              "text": "Professor Weird, an old man with crazy hair who only yells 'EUREKA!'",
+              "isCorrect": false,
+              "wrongHintBrief": "That repeats the 'mad scientist' stereotype."
+            }
+          ],
+          "positiveFeedback": "Level 4 character! Amina has real talents, real feelings (nervous before speeches), and breaks stereotypes naturally.",
+          "missionConnection": "You can even use a diverse character like Amina in your Scratch Mystery game (ICT-8)!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-2-1-1",
+              "stepTitle": "Step 1 · Spot the clichés",
+              "question": "Which two characters repeat old movie stereotypes ('invincible hero' and 'mad scientist')?",
+              "clue": "Look at Super-Max and Professor Weird.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Super-Max and Professor Weird.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Now look at Amina."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Amina.",
+                  "isRightDirection": false,
+                  "feedback": "Amina feels like a real, unique person."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-2-1-2",
+              "stepTitle": "Step 2 · Check authenticity",
+              "question": "Why does Amina feel authentic?",
+              "clue": "Talents + real feelings.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "She has specific interests (3D bridges), humor, and normal nerves.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Pick Amina."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Because she beats levels in 1 second.",
+                  "isRightDirection": false,
+                  "feedback": "That was Super-Max."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-2-1",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Break a cliché",
+            "prompt": "Which character breaks the 'athletes don't like reading' stereotype?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Mateo, the school basketball captain who runs a book club and writes mystery stories.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Leo, who only plays basketball and hates books.",
+                "isCorrect": false,
+                "wrongHintBrief": "That repeats the stereotype."
+              },
+              {
+                "id": "rc",
+                "text": "A robot with no hobbies.",
+                "isCorrect": false,
+                "wrongHintBrief": "Not a realistic human character."
+              }
+            ],
+            "positiveFeedback": "Awesome character!",
+            "socraticMiniHint": "Combine two interests people don't usually put together."
+          }
+        },
+        {
+          "id": "c-ict2-2-2",
+          "conceptTag": "avoid-exaggeration",
+          "conceptLabel": "Avoid replacing one stereotype with an unrealistic caricature",
+          "type": "editing-lab",
+          "typeLabel": "Character Check (S8)",
+          "criterionId": "2.2-div",
+          "oaId": "LO2",
+          "saberBasico": "S8 · Revising character drafts to stay respectful and realistic",
+          "prompt": "Sam wants to break a stereotype about shy kids, so he writes: 'Shy kids are secretly ninja spies with laser eyes.' How should his partner help him revise it?",
+          "options": [
+            {
+              "id": "a",
+              "text": "'Make your character realistic—for example, a quiet student who notices every clue and solves the team's Scratch bug.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Add even more laser beams!'",
+              "isCorrect": false,
+              "wrongHintBrief": "That turns the character into a cartoon joke instead of breaking a real stereotype."
+            },
+            {
+              "id": "c",
+              "text": "'Delete the character and copy a famous superhero.'",
+              "isCorrect": false,
+              "wrongHintBrief": "We want original, diverse characters."
+            }
+          ],
+          "positiveFeedback": "Great peer feedback! Quiet observation and problem-solving are real strengths.",
+          "missionConnection": "Respectful character design builds empathy for real people online and offline.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-2-2-1",
+              "stepTitle": "Step 1 · Real vs. cartoon",
+              "question": "Does 'laser eyes' help break a real-life stereotype about quiet classmates?",
+              "clue": "Think of real strengths.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—real strengths like careful observation work much better.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Pick the realistic revision."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, laser eyes are realistic.",
+                  "isRightDirection": false,
+                  "feedback": "Quiet kids don't actually have laser eyes!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Avoid replacing one stereotype with an unrealistic caricature), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-2-2",
+            "type": "editing-lab",
+            "typeLabel": "Reinforcement · Respectful trait",
+            "prompt": "How do you show an older character breaking tech stereotypes realistically?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Grandma Rosa video-calls her family and teaches her grandson how to edit digital photos.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Grandma Rosa flies a spaceship to Mars.",
+                "isCorrect": false,
+                "wrongHintBrief": "Fun for sci-fi, but not a realistic everyday role model."
+              },
+              {
+                "id": "rc",
+                "text": "Grandma Rosa is scared of turning on a TV.",
+                "isCorrect": false,
+                "wrongHintBrief": "That repeats the stereotype."
+              }
+            ],
+            "positiveFeedback": "Realistic and inspiring!",
+            "socraticMiniHint": "Pick an everyday tech skill."
+          }
+        },
+        {
+          "id": "c-ict2-2-3",
+          "conceptTag": "carpool-s8",
+          "conceptLabel": "Share diverse characters at home (Breaking stereotypes)",
+          "type": "case-analysis",
+          "typeLabel": "Carpool: Breaking Stereotypes (S8)",
+          "criterionId": "2.2-div",
+          "oaId": "LO2",
+          "saberBasico": "S8 · Carpool Conversation: Breaking stereotypes",
+          "prompt": "When you share your diverse character at home, your family asks: 'Why does breaking stereotypes in games and stories matter?' What is the best answer?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S8",
+            "title": "Breaking stereotypes",
+            "body": "Stories shape what we believe is possible."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Because when everyone sees different kinds of heroes, kids realize they don't have to fit in one narrow box.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Because my teacher told me to draw it.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Explain the deeper reason!"
+            },
+            {
+              "id": "c",
+              "text": "'Because all characters should be identical.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Diversity means celebrating differences, not making everyone identical."
+            }
+          ],
+          "positiveFeedback": "Thoughtful answer! Diversity in media opens possibilities for everyone.",
+          "missionConnection": "Every post and story we create contributes to a fairer digital world.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-2-3-1",
+              "stepTitle": "Step 1 · Find the 'why'",
+              "question": "Does breaking stereotypes make everyone identical or let people be themselves?",
+              "clue": "Freedom to be yourself.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It lets people be themselves without narrow boxes.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer."
+                },
+                {
+                  "id": "s1b",
+                  "text": "It makes everyone identical.",
+                  "isRightDirection": false,
+                  "feedback": "No, diversity celebrates variety."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Share diverse characters at home (Breaking stereotypes)), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-2-3",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Digital identity link",
+            "prompt": "How do stereotypes connect to your own digital identity?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Your digital identity can show your real, unique mix of interests—not just what's trendy.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "You should copy everyone else's profile.",
+                "isCorrect": false,
+                "wrongHintBrief": "Copying hides your real identity."
+              },
+              {
+                "id": "rc",
+                "text": "They don't connect at all.",
+                "isCorrect": false,
+                "wrongHintBrief": "Media influences how we present ourselves online."
+              }
+            ],
+            "positiveFeedback": "True! Be authentically you.",
+            "socraticMiniHint": "Think about showing your real interests."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Character Spotlight",
+        "prompt": "Describe your diverse character in two sentences: what talent do they have, and what stereotype do they break?"
+      }
+    },
+    {
+      "id": "e3-sharenting-s9",
+      "order": 3,
+      "title": "Sharenting Slip-Ups (Part 1)",
+      "subtitle": "Spot the risks of oversharing and understand why consent matters when posting photos",
+      "phase": "Ethics (Session 9 · ATL)",
+      "sessionsRef": "Session 9 · Carpool: Parents posting online",
+      "icon": "Feather",
+      "accentColor": "amber",
+      "criterionIds": [
+        "2.3-sha"
+      ],
+      "oaIds": [
+        "LO3"
+      ],
+      "saberBasicoSummary": "Ethics: identifying privacy risks in sharenting (school badges, locations, embarrassing moments) and respecting consent.",
+      "introStory": "In Session 9 we explore 'sharenting'—when adults or older family members share photos of kids online. Usually they do it out of pride and love! But sometimes a cute photo accidentally reveals private details or embarrasses someone.",
+      "helperPoster": {
+        "title": "Classroom Poster · Sharenting & Consent (S9)",
+        "subtitle": "Pride is great—privacy & consent come first",
+        "items": [
+          {
+            "label": "PRIVATE DETAILS",
+            "detail": "Watch out for school logos, street signs, full names, or birthdates in photos."
+          },
+          {
+            "label": "PERMANENCE",
+            "detail": "Once posted publicly, photos can be saved or shared by others even if deleted later."
+          },
+          {
+            "label": "ASK CONSENT",
+            "detail": "Always ask the person in the photo: 'Is it okay if I post this?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict2-3-1",
+          "conceptTag": "spot-sharenting-risk",
+          "conceptLabel": "Identify hidden privacy risks in a family photo",
+          "type": "case-analysis",
+          "typeLabel": "Photo Check (S9)",
+          "criterionId": "2.3-sha",
+          "oaId": "LO3",
+          "saberBasico": "S9 · Ethics: spotting oversharing risks in sharenting",
+          "prompt": "On the first day of school, a parent posts a public photo of their 10-year-old standing in front of their house number, wearing a sweatshirt with the school logo, and writes: 'Happy 10th birthday Leo! Have fun at ASB!' What is the privacy risk?",
+          "contextCard": {
+            "badge": "Session 9 · Sharenting Slip-Up",
+            "title": "Check the Clues",
+            "body": "Look at every detail inside the photo and caption.",
+            "highlight": "Public post = anyone can read it."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "The public post reveals Leo's full first name, exact age, birthdate, home street number, and school—all in one place.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "There is zero risk because Leo is smiling.",
+              "isCorrect": false,
+              "wrongHintBrief": "Even happy photos can leak private location and identity details."
+            },
+            {
+              "id": "c",
+              "text": "The sweatshirt color is not fashionable.",
+              "isCorrect": false,
+              "wrongHintBrief": "The issue is the school logo + address + birthdate, not fashion."
+            }
+          ],
+          "positiveFeedback": "Great privacy radar! Putting name + age + home number + school on a public post gives strangers too much personal info.",
+          "missionConnection": "You'll use this checklist when deciding what you would share in the Final Studio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-3-1-1",
+              "stepTitle": "Step 1 · Scan the photo",
+              "question": "What private details appear in the photo and caption?",
+              "clue": "Name, age, house number, school.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "His name, age, birthdate, house number, and school.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Why is that risky on a PUBLIC post?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only his smile.",
+                  "isRightDirection": false,
+                  "feedback": "Look at the background and caption!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-3-1-2",
+              "stepTitle": "Step 2 · Assess the risk",
+              "question": "Should strangers on the internet know your house number and school?",
+              "clue": "Keep location private.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "No—those are private details.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Pick the first answer."
+                },
+                {
+                  "id": "s2b",
+                  "text": "Yes, everyone should know.",
+                  "isRightDirection": false,
+                  "feedback": "Never share home addresses publicly."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-3-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Safe crop",
+            "prompt": "How could the parent share that proud moment safely?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Take the photo against a plain wall (no house number or school logo) and share it only in a private family album.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Add their phone number to the caption too.",
+                "isCorrect": false,
+                "wrongHintBrief": "That leaks even more private data."
+              },
+              {
+                "id": "rc",
+                "text": "Post it publicly with a hashtag.",
+                "isCorrect": false,
+                "wrongHintBrief": "Public hashtags reach strangers."
+              }
+            ],
+            "positiveFeedback": "Safe and proud!",
+            "socraticMiniHint": "Remove location clues and limit who can see it."
+          }
+        },
+        {
+          "id": "c-ict2-3-2",
+          "conceptTag": "consent-before-posting",
+          "conceptLabel": "Respect consent before posting someone else's photo",
+          "type": "decision",
+          "typeLabel": "Ask Permission (S9)",
+          "criterionId": "2.3-sha",
+          "oaId": "LO3",
+          "saberBasico": "S9 · Ethics: asking for consent before posting",
+          "prompt": "Your friend falls asleep with a funny face on the bus during a school trip. You snap a photo. What is the ethical choice?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do not post it! Delete it or only keep it if your friend sees it and laughs—and if they say 'no', delete it right away.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Post it to the class group right away because it's funny.",
+              "isCorrect": false,
+              "wrongHintBrief": "Posting an embarrassing photo without consent hurts trust and stays online."
+            },
+            {
+              "id": "c",
+              "text": "Post it and tag them so everyone sees.",
+              "isCorrect": false,
+              "wrongHintBrief": "That embarrasses your friend in front of an invisible audience."
+            }
+          ],
+          "positiveFeedback": "True digital friendship! Respecting someone's 'no' protects their digital footprint.",
+          "missionConnection": "Consent works both ways: kids ask friends, and kids can respectfully ask parents too.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-3-2-1",
+              "stepTitle": "Step 1 · Check consent",
+              "question": "Did your sleeping friend give permission for that photo to go online?",
+              "clue": "They are asleep!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—they didn't even know you took it.",
+                  "isRightDirection": true,
+                  "feedback": "Right! How would you feel if someone posted a funny sleeping photo of you?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Being asleep means you can't say yes or no."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-3-2-2",
+              "stepTitle": "Step 2 · Choose respect",
+              "question": "What should you do if a friend says 'Please don't post that'?",
+              "clue": "Respect 'no'.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Respect their choice and don't post it.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "Post it anyway.",
+                  "isRightDirection": false,
+                  "feedback": "That breaks trust."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-3-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Team photo",
+            "prompt": "You want to post a photo of your 4-person LEGO WeDo 2.0 team. Three say 'yes' and one says 'I'd rather not be online.' What do you do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Take a photo of just the LEGO robot, or crop/cover the teammate who said no.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Post it anyway because 3 out of 4 said yes.",
+                "isCorrect": false,
+                "wrongHintBrief": "Every single person in a photo has a right to say no."
+              },
+              {
+                "id": "rc",
+                "text": "Get mad at the teammate.",
+                "isCorrect": false,
+                "wrongHintBrief": "Everyone has different privacy comfort levels."
+              }
+            ],
+            "positiveFeedback": "Respectful teamwork!",
+            "socraticMiniHint": "Only post faces of people who say yes."
+          }
+        },
+        {
+          "id": "c-ict2-3-3",
+          "conceptTag": "carpool-s9",
+          "conceptLabel": "Talk respectfully with parents about sharenting",
+          "type": "case-analysis",
+          "typeLabel": "Carpool: Parents Posting Online (S9)",
+          "criterionId": "2.3-sha",
+          "oaId": "LO3",
+          "saberBasico": "S9 · Carpool Conversation: Parents posting online",
+          "prompt": "Remember: parents usually post photos because they are proud of you! Which Carpool Conversation opens a respectful talk about sharenting?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S9",
+            "title": "Parents posting online",
+            "body": "Empathy works both ways: understand their pride AND share your feelings about privacy."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I love that you're proud of me! Could we check together before posting my photos so I feel comfortable too?'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'You ruined my life by posting my baby photo!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Dramatic blaming shuts down the conversation."
+            },
+            {
+              "id": "c",
+              "text": "'Never take any photos of me even for our family album.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Private family memories are wonderful—the issue is posting publicly without asking."
+            }
+          ],
+          "positiveFeedback": "Respectful and mature! Acknowledging their pride while asking to be included builds real trust.",
+          "missionConnection": "This sets you up for the Sharenting Debate in Session 10.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-3-3-1",
+              "stepTitle": "Step 1 · Check empathy",
+              "question": "Why do parents usually post photos of their kids?",
+              "clue": "Think of their intention.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Because they love you and feel proud.",
+                  "isRightDirection": true,
+                  "feedback": "Right! So how should we start the conversation?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To embarrass you.",
+                  "isRightDirection": false,
+                  "feedback": "Most parents do it out of pride without realizing the privacy risk."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-3-3-2",
+              "stepTitle": "Step 2 · Pick the respectful opener",
+              "question": "Which sentence shows both respect and a clear boundary?",
+              "clue": "Look at the first choice.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The one thanking them for being proud and asking to check together.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "The 'you ruined my life' one.",
+                  "isRightDirection": false,
+                  "feedback": "Blaming starts a fight."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-3-3",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Private album",
+            "prompt": "Is there a difference between saving photos in a private family folder and posting them publicly?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! A private folder stays with family, while public posts can be seen and copied by strangers.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, they are identical.",
+                "isCorrect": false,
+                "wrongHintBrief": "Audience size is totally different."
+              },
+              {
+                "id": "rc",
+                "text": "Private folders are public.",
+                "isCorrect": false,
+                "wrongHintBrief": "Private means restricted to trusted people."
+              }
+            ],
+            "positiveFeedback": "Clear difference!",
+            "socraticMiniHint": "Check who can see the photo."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Consent Check",
+        "prompt": "Ask at home tonight: 'What are our family's rules before posting a photo of someone online?'"
+      }
+    },
+    {
+      "id": "e4-sharenting-debate-s10",
+      "order": 4,
+      "title": "Sharenting Slip-Ups (Part 2)",
+      "subtitle": "Debate respectfully and build balanced rules to protect digital identity",
+      "phase": "Debate (Session 10 · ATL)",
+      "sessionsRef": "Session 10 · Carpool: Sharing safely",
+      "icon": "Scale",
+      "accentColor": "teal",
+      "criterionIds": [
+        "2.3-sha"
+      ],
+      "oaIds": [
+        "LO3"
+      ],
+      "saberBasicoSummary": "Debate: weighing pros and cons of sharing online and agreeing on safe sharing rules (evaluated formatively in S9–10).",
+      "introStory": "In Session 10 we hold a structured class debate on sharenting and safe sharing! Good debaters listen to both sides—why families enjoy sharing memories AND why kids deserve privacy and a say in their digital footprint.",
+      "helperPoster": {
+        "title": "Classroom Poster · Safe Sharing Debate (S10)",
+        "subtitle": "Listen to both sides, then agree on smart rules",
+        "items": [
+          {
+            "label": "SIDE A · WHY SHARE?",
+            "detail": "Staying close to grandparents far away, celebrating milestones, sharing team pride."
+          },
+          {
+            "label": "SIDE B · WHY BE CAREFUL?",
+            "detail": "Digital footprints last, kids grow up and may feel embarrassed, location clues."
+          },
+          {
+            "label": "THE WIN-WIN RULE",
+            "detail": "Ask consent + hide location/school logos + use private family groups."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict2-4-1",
+          "conceptTag": "balanced-debate",
+          "conceptLabel": "Present a balanced argument in the sharenting debate",
+          "type": "decision",
+          "typeLabel": "Class Debate (S10)",
+          "criterionId": "2.3-sha",
+          "oaId": "LO3",
+          "saberBasico": "S10 · Debate: protecting digital identity with balanced arguments",
+          "prompt": "During the Session 10 debate, which student gives a Level 4 argument (weighs both sides and proposes a practical rule)?",
+          "contextCard": {
+            "badge": "Session 10 · Formative Check",
+            "title": "Debate Quality",
+            "body": "Level 4 debaters listen to the other side and offer a realistic solution."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I understand parents want to share proud moments with relatives far away, so a fair rule is: ask the child first and share only in a private family chat.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Parents should go to jail if they ever take a photo.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Extreme and disrespectful—not a helpful debate argument."
+            },
+            {
+              "id": "c",
+              "text": "'Share everything publicly, privacy doesn't matter.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Ignores real digital footprint and safety risks."
+            }
+          ],
+          "positiveFeedback": "Level 4 debater! You respect family connections AND protect digital identity with a concrete rule.",
+          "missionConnection": "Balanced thinking will shine in your final Invisible Audiences reflection.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-4-1-1",
+              "stepTitle": "Step 1 · Check both sides",
+              "question": "Which student understands WHY parents want to share AND protects privacy?",
+              "clue": "Look at the first student.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first student.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! What rule did they propose?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The 'jail' student.",
+                  "isRightDirection": false,
+                  "feedback": "That's extreme and unhelpful."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-4-1-2",
+              "stepTitle": "Step 2 · Check the rule",
+              "question": "What win-win rule did they propose?",
+              "clue": "Consent + private chat.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Ask the child first + private family chat.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "Post publicly.",
+                  "isRightDirection": false,
+                  "feedback": "Public posts don't protect privacy."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-4-1",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Win-win rule",
+            "prompt": "Grandparents live in another country and love seeing your artwork. What is the safest way to share it?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Send a photo of the artwork itself (without your address or uniform) in a private family message.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Post it on a public website with your full name and address.",
+                "isCorrect": false,
+                "wrongHintBrief": "Too much personal info for strangers."
+              },
+              {
+                "id": "rc",
+                "text": "Never show your grandparents anything.",
+                "isCorrect": false,
+                "wrongHintBrief": "Private sharing keeps family close safely!"
+              }
+            ],
+            "positiveFeedback": "Win-win solution!",
+            "socraticMiniHint": "Share the art privately without personal data."
+          }
+        },
+        {
+          "id": "c-ict2-4-2",
+          "conceptTag": "future-self-check",
+          "conceptLabel": "Think about how your future self will feel about a post",
+          "type": "case-analysis",
+          "typeLabel": "Future Self Test (S10)",
+          "criterionId": "2.3-sha",
+          "oaId": "LO3",
+          "saberBasico": "S10 · Digital footprint permanence: the 5-year test",
+          "prompt": "Before posting a silly video of a classmate making a mistake in PE, you try the 'Future Self Test': how might they feel seeing this 5 years from now?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They might feel embarrassed if a future teacher, coach, or new friend finds it—so I shouldn't post it.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Videos disappear completely after 10 minutes on the internet.",
+              "isCorrect": false,
+              "wrongHintBrief": "People can screenshot or screen-record anything."
+            },
+            {
+              "id": "c",
+              "text": "Nobody cares about embarrassment.",
+              "isCorrect": false,
+              "wrongHintBrief": "Empathy means caring about how others feel now and later."
+            }
+          ],
+          "positiveFeedback": "Great empathy! The Future Self Test protects both your footprint and your friends'.",
+          "missionConnection": "You'll use this exact test in your Invisible Audiences reflection.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-4-2-1",
+              "stepTitle": "Step 1 · Test permanence",
+              "question": "Once a video is online, can someone save or screen-record it even if you delete it later?",
+              "clue": "Think about screenshots.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Yes, they can.",
+                  "isRightDirection": true,
+                  "feedback": "Right! So if it could embarrass someone in 5 years, what should you do?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, never.",
+                  "isRightDirection": false,
+                  "feedback": "Screenshots happen in one tap!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-4-2-2",
+              "stepTitle": "Step 2 · Apply empathy",
+              "question": "So what is the right choice?",
+              "clue": "Don't post it.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Don't post embarrassing videos of others.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "Post it anyway.",
+                  "isRightDirection": false,
+                  "feedback": "That hurts your friend."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-4-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Own footprint",
+            "prompt": "Before posting a rude comment in anger, what does the Future Self Test tell you?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Pause and cool down—an angry comment stays in your digital footprint and hurts your reputation.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Type it in ALL CAPS.",
+                "isCorrect": false,
+                "wrongHintBrief": "ALL CAPS makes it even worse."
+              },
+              {
+                "id": "rc",
+                "text": "Use a fake name so it's okay.",
+                "isCorrect": false,
+                "wrongHintBrief": "Being unkind online is still harmful."
+              }
+            ],
+            "positiveFeedback": "Smart pause!",
+            "socraticMiniHint": "Don't let 10 seconds of anger stain your footprint."
+          }
+        },
+        {
+          "id": "c-ict2-4-3",
+          "conceptTag": "carpool-s10",
+          "conceptLabel": "Agree on a 'Sharing Safely' family rule",
+          "type": "decision",
+          "typeLabel": "Carpool: Sharing Safely (S10)",
+          "criterionId": "2.3-sha",
+          "oaId": "LO3",
+          "saberBasico": "S10 · Carpool Conversation: Sharing safely at home",
+          "prompt": "Which rule from a Carpool Conversation is clearest for 'Sharing safely'?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S10",
+            "title": "Sharing safely",
+            "body": "Simple rules everyone remembers work best."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Before anyone posts a family photo online, everyone in the photo says YES, and we never tag our school or street.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Only post photos on Tuesdays.'",
+              "isCorrect": false,
+              "wrongHintBrief": "The day of the week doesn't protect privacy."
+            },
+            {
+              "id": "c",
+              "text": "'Ask nobody and hope for the best.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Hoping isn't a safety rule."
+            }
+          ],
+          "positiveFeedback": "Crystal clear rule! Consent + no location tags protects the whole family.",
+          "missionConnection": "Pair this with your ICT-1 Family Plan for total digital well-being.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-4-3-1",
+              "stepTitle": "Step 1 · Check safety",
+              "question": "Does 'post only on Tuesdays' protect your address or consent?",
+              "clue": "No!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, the day doesn't matter.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Which rule protects consent and location?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Tuesday is just a day."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-4-3-2",
+              "stepTitle": "Step 2 · Pick the rule",
+              "question": "Which rule checks consent and hides location?",
+              "clue": "First option.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Everyone says YES + never tag school or street.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "Ask nobody.",
+                  "isRightDirection": false,
+                  "feedback": "Always ask!"
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-4-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Birthday party photo",
+            "prompt": "You take a great photo with 5 friends at your birthday party. Before posting it, what do you check?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Do all 5 friends (and their parents if needed) agree, and does the photo hide our house number?",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Only check if I look good in it.",
+                "isCorrect": false,
+                "wrongHintBrief": "Think about everyone in the photo, not just yourself."
+              },
+              {
+                "id": "rc",
+                "text": "Post it immediately.",
+                "isCorrect": false,
+                "wrongHintBrief": "Pause and check consent first."
+              }
+            ],
+            "positiveFeedback": "Thoughtful host!",
+            "socraticMiniHint": "Respect everyone in the frame."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Safe Sharing Rule",
+        "prompt": "Write one 'Sharing Safely' rule your family agreed on during your Carpool Conversations."
+      }
+    },
+    {
+      "id": "e5-invisible-audiences-s11",
+      "order": 5,
+      "title": "Invisible Audiences (Part 1)",
+      "subtitle": "Investigate who really sees online posts—and how one share travels far",
+      "phase": "Research (Session 11 · ATL)",
+      "sessionsRef": "Session 11 · Carpool: Who sees my posts?",
+      "icon": "Globe",
+      "accentColor": "sky",
+      "criterionIds": [
+        "2.4-aud"
+      ],
+      "oaIds": [
+        "LO4"
+      ],
+      "saberBasicoSummary": "Research: understanding invisible audiences (friends of friends, strangers, screenshots, future teachers/employers).",
+      "introStory": "In Session 11 we investigate 'Invisible Audiences'. When you speak in our classroom, you can see everyone listening. Online, you might think only 4 friends are watching—but screenshots, forwards, and public settings create an invisible audience you cannot see!",
+      "helperPoster": {
+        "title": "Classroom Poster · Who Is in Your Invisible Audience? (S11)",
+        "subtitle": "Online, your audience is bigger than your screen",
+        "items": [
+          {
+            "label": "1. FRIENDS OF FRIENDS",
+            "detail": "If a friend shares, likes, or comments, their contacts may see your post too."
+          },
+          {
+            "label": "2. SCREENSHOTS & FORWARDS",
+            "detail": "Even a 'private' chat message can be screenshotted in 1 second and sent anywhere."
+          },
+          {
+            "label": "3. FUTURE AUDIENCES",
+            "detail": "Future teachers, coaches, or schools years from now may still find public footprints."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict2-5-1",
+          "conceptTag": "trace-invisible-audience",
+          "conceptLabel": "Trace how a 'private' post reaches an invisible audience",
+          "type": "case-analysis",
+          "typeLabel": "Audience Map (S11)",
+          "criterionId": "2.4-aud",
+          "oaId": "LO4",
+          "saberBasico": "S11 · Research: impact of invisible audiences (Invisible Audiences Part 1)",
+          "prompt": "Alex sends a mean joke about a classmate in a 5-person group chat, thinking 'It's private, nobody else will see.' One person screenshots it and forwards it to another group. What did Alex forget?",
+          "contextCard": {
+            "badge": "Session 11 · Invisible Audience",
+            "title": "The Screenshot Effect",
+            "body": "Online, 'private' only stays private if every single person keeps it private."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "The invisible audience: anyone in the chat can screenshot and forward it to people Alex never intended.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "That jokes are always invisible.",
+              "isCorrect": false,
+              "wrongHintBrief": "Screenshots make private jokes very visible."
+            },
+            {
+              "id": "c",
+              "text": "That group chats delete screenshots.",
+              "isCorrect": false,
+              "wrongHintBrief": "Phones save screenshots permanently."
+            }
+          ],
+          "positiveFeedback": "Important lesson! Once you hit Send, you no longer control who else sees it.",
+          "missionConnection": "This is the heart of your Invisible Audiences Reflection in Session 12.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-5-1-1",
+              "stepTitle": "Step 1 · Trace the path",
+              "question": "Did the message stay inside the 5-person chat?",
+              "clue": "Someone screenshotted it.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—it was forwarded to another group.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Who saw it that Alex didn't expect?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, it stayed private.",
+                  "isRightDirection": false,
+                  "feedback": "Read again: it was forwarded."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-5-1-2",
+              "stepTitle": "Step 2 · Name the concept",
+              "question": "What do we call the unexpected people who end up seeing a post?",
+              "clue": "Check the poster.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "An invisible audience.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "A design trick.",
+                  "isRightDirection": false,
+                  "feedback": "Design tricks are app features like autoplay."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-5-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Public gaming profile",
+            "prompt": "You post a comment on a public Scratch project or YouTube video. Who is your audience?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Potentially anyone in the world—including strangers and future teachers.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Only your best friend.",
+                "isCorrect": false,
+                "wrongHintBrief": "Public comments are visible to everyone."
+              },
+              {
+                "id": "rc",
+                "text": "Nobody at all.",
+                "isCorrect": false,
+                "wrongHintBrief": "Public means open to all visitors."
+              }
+            ],
+            "positiveFeedback": "Right! Public = worldwide audience.",
+            "socraticMiniHint": "Think about what 'public' means."
+          }
+        },
+        {
+          "id": "c-ict2-5-2",
+          "conceptTag": "privacy-settings-limit",
+          "conceptLabel": "Recognize what privacy settings can and cannot do",
+          "type": "classification",
+          "typeLabel": "Privacy Check (S11)",
+          "criterionId": "2.4-aud",
+          "oaId": "LO4",
+          "saberBasico": "S11 · Understanding privacy settings vs. screenshots",
+          "prompt": "Setting an account to 'Private (Friends Only)' is a smart step. What is the ONE thing 'Private' settings still CANNOT stop?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A friend taking a screenshot or photo of your post and sharing it with others.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Stopping random strangers from browsing your profile directly.",
+              "isCorrect": false,
+              "wrongHintBrief": "Private settings DO help block random strangers from browsing directly."
+            },
+            {
+              "id": "c",
+              "text": "Choosing who can follow you.",
+              "isCorrect": false,
+              "wrongHintBrief": "Private settings DO let you approve followers."
+            }
+          ],
+          "positiveFeedback": "Smart distinction! Privacy settings block strangers, but you still need good judgment because friends can screenshot.",
+          "missionConnection": "Combining privacy settings + thoughtful posting keeps your digital identity safe.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-5-2-1",
+              "stepTitle": "Step 1 · What settings DO",
+              "question": "Do 'Private' settings block random strangers from browsing your profile?",
+              "clue": "Yes, they help with that.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Yes, they block random strangers.",
+                  "isRightDirection": true,
+                  "feedback": "Right! So what can't they stop?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No.",
+                  "isRightDirection": false,
+                  "feedback": "Private accounts do require approval."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-5-2-2",
+              "stepTitle": "Step 2 · What settings CANNOT stop",
+              "question": "Can a setting stop a friend from taking a screenshot?",
+              "clue": "Screenshots happen on their own device.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "No—anyone who can see it can screenshot it.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "Yes, easily.",
+                  "isRightDirection": false,
+                  "feedback": "You can't control another person's camera or screenshot button."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-5-2",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Double protection",
+            "prompt": "What is the best double protection for your digital identity?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Use Private settings AND only post things you wouldn't mind an invisible audience seeing.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Use Public settings and post everything.",
+                "isCorrect": false,
+                "wrongHintBrief": "That leaves you wide open."
+              },
+              {
+                "id": "rc",
+                "text": "Share your password with friends.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never share passwords!"
+              }
+            ],
+            "positiveFeedback": "Double protection!",
+            "socraticMiniHint": "Settings + smart choices work together."
+          }
+        },
+        {
+          "id": "c-ict2-5-3",
+          "conceptTag": "carpool-s11",
+          "conceptLabel": "Ask at home: Who sees my posts?",
+          "type": "decision",
+          "typeLabel": "Carpool: Who Sees My Posts? (S11)",
+          "criterionId": "2.4-aud",
+          "oaId": "LO4",
+          "saberBasico": "S11 · Carpool Conversation: Who sees my posts?",
+          "prompt": "In your Carpool Conversation 'Who sees my posts?', which question helps your family check their invisible audience?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S11",
+            "title": "Who sees my posts?",
+            "body": "Check privacy settings together at home!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Let's check who can see our posts on our family apps—is it set to Public, Friends Only, or Just Family?'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Let's set every app to Public so strangers know everything.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Public exposes personal life to invisible audiences."
+            },
+            {
+              "id": "c",
+              "text": "'Invisible audiences aren't real.'",
+              "isCorrect": false,
+              "wrongHintBrief": "They are very real online."
+            }
+          ],
+          "positiveFeedback": "Practical family check! Reviewing privacy settings together protects everyone.",
+          "missionConnection": "Bring what you noticed into Session 12's final reflection.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-5-3-1",
+              "stepTitle": "Step 1 · Pick the smart check",
+              "question": "What setting should families check on their apps?",
+              "clue": "Public vs. Friends/Family.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Whether posts are Public, Friends Only, or Just Family.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Screen brightness.",
+                  "isRightDirection": false,
+                  "feedback": "Brightness doesn't change who sees your posts."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Ask at home: Who sees my posts?), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-5-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · App audience",
+            "prompt": "If a parent posts a photo on a 'Public' setting instead of 'Friends Only', who can see it?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Anyone on the internet, even people they have never met.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Only people in the same house.",
+                "isCorrect": false,
+                "wrongHintBrief": "Public means everyone online."
+              },
+              {
+                "id": "rc",
+                "text": "Only teachers.",
+                "isCorrect": false,
+                "wrongHintBrief": "Strangers worldwide can view public posts."
+              }
+            ],
+            "positiveFeedback": "Right! Always check the audience icon.",
+            "socraticMiniHint": "Public = the whole internet."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Audience Check",
+        "prompt": "Name two people in your 'invisible audience' you might not think about before hitting Send."
+      }
+    },
+    {
+      "id": "e6-reflection-s12",
+      "order": 6,
+      "title": "Invisible Audiences (Part 2) · My Reflection",
+      "subtitle": "Reflect honestly on what you would share, what you would keep private, and why",
+      "phase": "Self-Awareness (Session 12 · ATL)",
+      "sessionsRef": "Session 12 · Carpool: What would I share?",
+      "icon": "ClipboardCheck",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "2.5-ref",
+        "2.4-aud"
+      ],
+      "oaIds": [
+        "LO5",
+        "LO4"
+      ],
+      "saberBasicoSummary": "Self-awareness: honest, deep personal reflection on what to share vs. keep private and why (summative product).",
+      "introStory": "In Session 12 we put everything together for our summative reflection on Invisible Audiences! Remember our rubric: we are looking for honesty and depth—not fake 'I will never use the internet' answers, but real reasons for what you would share and what you would protect.",
+      "helperPoster": {
+        "title": "Classroom Poster · Honest & Deep Reflection (S12)",
+        "subtitle": "Show WHAT + WHY + INVISIBLE AUDIENCE",
+        "items": [
+          {
+            "label": "WHAT I WOULD SHARE",
+            "detail": "Creative projects (Scratch games, 3D prints, art) without private data, with consent."
+          },
+          {
+            "label": "WHAT I WOULD NOT SHARE",
+            "detail": "Home address, school badge, passwords, embarrassing moments, or others' photos without 'yes'."
+          },
+          {
+            "label": "WHY (DEPTH)",
+            "detail": "Explain who the invisible audience could be and how it affects your digital footprint."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict2-6-1",
+          "conceptTag": "honest-deep-reflection",
+          "conceptLabel": "Distinguish an honest, deep reflection from a superficial answer",
+          "type": "case-analysis",
+          "typeLabel": "Reflection Quality (S12)",
+          "criterionId": "2.5-ref",
+          "oaId": "LO5",
+          "saberBasico": "S12 · Self-awareness: honesty and depth in the summative reflection",
+          "prompt": "Three students write their Invisible Audiences reflection. Remembering the rubric criteria ('honesty and depth'), which student reaches Level 4?",
+          "contextCard": {
+            "badge": "Session 12 · Summative Criteria",
+            "title": "Honesty & Depth",
+            "body": "Explain WHAT you would share, WHAT you would keep private, and WHY."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I would share a screenshot of my Scratch quiz (without my full name) because I'm proud of my code and even a future teacher could see it. I would NOT share my street, school logo, or friends' photos without consent because invisible audiences can screenshot and keep them.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'I will never touch a computer or post anything in my whole life.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Not realistic or honest—you already share projects in class!"
+            },
+            {
+              "id": "c",
+              "text": "'I would share cool stuff and not share bad stuff.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Too vague: no examples and no 'why' about invisible audiences."
+            }
+          ],
+          "positiveFeedback": "Level 4 reflection! Specific, honest, and explains WHY using digital footprint and invisible audiences.",
+          "missionConnection": "Use this exact structure in the Digital Identity Studio right after this station!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-6-1-1",
+              "stepTitle": "Step 1 · Check honesty",
+              "question": "Is 'I will never touch a computer in my life' realistic?",
+              "clue": "You use Chromebooks every week.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, that's unrealistic.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Look at the other two."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "We use digital tools in school and life."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-6-1-2",
+              "stepTitle": "Step 2 · Check depth",
+              "question": "Which remaining answer gives specific examples AND explains WHY with invisible audiences?",
+              "clue": "Scratch quiz vs. street/consent.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The first answer.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select it."
+                },
+                {
+                  "id": "s2b",
+                  "text": "The 'cool stuff / bad stuff' answer.",
+                  "isRightDirection": false,
+                  "feedback": "That's too vague."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-6-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Add the 'why'",
+            "prompt": "Improve this sentence: 'I won't post my home address.' Which version adds depth?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'I won't post my home address because invisible audiences—including strangers—can see public or forwarded posts.'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'I won't post my home address because.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Missing the reason."
+              },
+              {
+                "id": "rc",
+                "text": "'I will post my address.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Unsafe!"
+              }
+            ],
+            "positiveFeedback": "Clear 'why'!",
+            "socraticMiniHint": "Connect your rule to invisible audiences."
+          }
+        },
+        {
+          "id": "c-ict2-6-2",
+          "conceptTag": "share-with-pride",
+          "conceptLabel": "Choose safe, positive things to share in a digital footprint",
+          "type": "decision",
+          "typeLabel": "Positive Footprint (S12)",
+          "criterionId": "2.5-ref",
+          "oaId": "LO5",
+          "saberBasico": "S12 · Building a positive digital identity",
+          "prompt": "A digital footprint isn't only about fear—it can also show what you are proud of! Which post builds a positive, safe digital identity?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sharing a photo of your finished 3D-printed bridge or LEGO WeDo 2.0 robot (no faces without consent, no school address) with a caption about how your team solved a bug.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Posting a photo of your passport and home keys.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never post ID documents or keys."
+            },
+            {
+              "id": "c",
+              "text": "Posting a mean meme about a classmate.",
+              "isCorrect": false,
+              "wrongHintBrief": "Mean posts damage your digital identity and hurt others."
+            }
+          ],
+          "positiveFeedback": "Positive digital identity! Sharing your creativity and teamwork safely builds a footprint you can be proud of.",
+          "missionConnection": "You'll showcase safe projects like this in your Year 5 Digital Portfolio (ICT-11).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-6-2-1",
+              "stepTitle": "Step 1 · Pick positive & safe",
+              "question": "Which post shows your creativity while keeping private data and consent safe?",
+              "clue": "3D bridge / LEGO robot.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The photo of the 3D bridge or LEGO robot explaining how you solved a bug.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Select it."
+                },
+                {
+                  "id": "s1b",
+                  "text": "The passport photo.",
+                  "isRightDirection": false,
+                  "feedback": "Never post ID documents!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Choose safe, positive things to share in a digital footprint), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-6-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Safe caption",
+            "prompt": "You share a Scratch game you coded. What information is safe to include?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Your first name or nickname and how the game works.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Your full home address and phone number.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep contact details private."
+              },
+              {
+                "id": "rc",
+                "text": "Your Chromebook password.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never share passwords!"
+              }
+            ],
+            "positiveFeedback": "Safe and proud!",
+            "socraticMiniHint": "Share the project, not your private data."
+          }
+        },
+        {
+          "id": "c-ict2-6-3",
+          "conceptTag": "carpool-s12",
+          "conceptLabel": "Connect personal reflection to Carpool Conversation: What would I share?",
+          "type": "decision",
+          "typeLabel": "Carpool: What Would I Share? (S12)",
+          "criterionId": "2.4-aud",
+          "oaId": "LO4",
+          "saberBasico": "S12 · Carpool Conversation: What would I share?",
+          "prompt": "For your final Carpool Conversation in ICT-2, you ask your family: 'What would we share vs. keep private?' Which family decision shows the clearest thinking?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S12",
+            "title": "What would I share?",
+            "body": "Compare your answers with your family!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'We're happy to share creative projects and nature photos with family, and we keep locations, school uniforms, and private feelings offline.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'We'll share our passwords so everyone can log in.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Passwords are always private."
+            },
+            {
+              "id": "c",
+              "text": "'We don't care who sees our photos.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Caring about invisible audiences protects everyone."
+            }
+          ],
+          "positiveFeedback": "Balanced, thoughtful family agreement! You're ready for the Digital Identity Studio.",
+          "missionConnection": "Unlock the Final Studio now to write and preview your Personal Reflection on Invisible Audiences!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict2-6-3-1",
+              "stepTitle": "Step 1 · Check the balance",
+              "question": "Which family keeps creative/nature sharing while protecting locations, uniforms, and private feelings?",
+              "clue": "First option.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first family.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The password-sharing family.",
+                  "isRightDirection": false,
+                  "feedback": "Passwords must stay secret."
+                }
+              ]
+            },
+            {
+              "id": "s-ict2-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you know what to look for (Connect personal reflection to Carpool Conversation: What would I share?), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact idea.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict2-6-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Final check",
+            "prompt": "My digital identity deserves the same care and respect as...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "My offline, real-life identity.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A disposable paper napkin.",
+                "isCorrect": false,
+                "wrongHintBrief": "Digital footprints last a long time."
+              },
+              {
+                "id": "rc",
+                "text": "Nothing at all.",
+                "isCorrect": false,
+                "wrongHintBrief": "Your digital identity matters!"
+              }
+            ],
+            "positiveFeedback": "Central idea mastered!",
+            "socraticMiniHint": "Online and offline identity both matter."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Your Identity Pledge",
+        "prompt": "What is ONE creative thing you'd be proud to show in your digital footprint, and ONE private thing you will always protect?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Digital Identity Studio · Invisible Audiences Reflection",
+    "subtitle": "Choose your reflection format and scenario, and make 5 decisions to build your Personal Reflection on Invisible Audiences.",
+    "intro": "Welcome to the Digital Identity Studio! Using your work from Stations 1–6 and your Carpool Conversations, choose how to present your Invisible Audiences reflection and make 5 rubric-aligned decisions.",
+    "formats": [
+      {
+        "id": "reflection-card",
+        "title": "Illustrated Reflection Card",
+        "subtitle": "A clean two-column card: Safe to Share vs. Keep Private + Why",
+        "icon": "FileText",
+        "strengths": "Clear, visual, and ready to save in your Year 5 Digital Portfolio."
+      },
+      {
+        "id": "digital-shield",
+        "title": "Digital Identity Shield",
+        "subtitle": "A personal digital identity charter with consent and audience rules",
+        "icon": "Globe",
+        "strengths": "Highlights your values, diverse voice, and privacy boundaries."
+      },
+      {
+        "id": "family-pact",
+        "title": "Family Sharing Guide",
+        "subtitle": "A bilingual-friendly guide built from your Carpool Conversations",
+        "icon": "Users",
+        "strengths": "Helps kids and parents agree on sharenting and safe sharing together."
+      }
+    ],
+    "topics": [
+      {
+        "id": "identity-projects",
+        "title": "Sharing My Creative Projects",
+        "globalHook": "Students around the world share Scratch games, 3D prints, and art online.",
+        "personalHook": "Showing what I build in ICT proudly while hiding personal data and getting team consent.",
+        "badge": "Creative Footprint",
+        "emoji": "🎨"
+      },
+      {
+        "id": "identity-photos",
+        "title": "Family & Friends Photos (Consent)",
+        "globalHook": "Millions of family photos are posted every day—often without checking who is in the background.",
+        "personalHook": "Making sure everyone says YES and no school logos or street numbers appear.",
+        "badge": "Consent & Sharenting",
+        "emoji": "📸"
+      },
+      {
+        "id": "identity-chats",
+        "title": "Group Chats & Invisible Audiences",
+        "globalHook": "A single screenshot can carry a 'private' message far beyond a small group.",
+        "personalHook": "Thinking of my Future Self and invisible audiences before I hit Send.",
+        "badge": "Invisible Audiences",
+        "emoji": "💬"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-ict2-1",
+        "order": 1,
+        "title": "Spotting stereotypes (S7)",
+        "instruction": "Explain how you spot and challenge stereotypes in media:",
+        "rubricDimensionId": "rub-ste",
+        "criterionId": "2.1-ste",
+        "tip": "Level 4: spot subtle stereotypes and explain how they shape real-life expectations.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Analyze stereotypes and who they leave out",
+            "previewText": "I notice when ads or games put boys, girls, or older adults in narrow boxes, because that makes real people feel like they don't belong.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Deep awareness of how stereotypes shape expectations.",
+            "imageSvgId": "identity-diverse",
+            "attribution": "ICT-2 Studio · Breaking Stereotypes (CC BY 4.0)"
+          },
+          {
+            "id": "s1-3",
+            "label": "Identify stereotypes in games and ads",
+            "previewText": "I spot gender and age stereotypes in media and ask who is missing from the picture.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great awareness; explaining their effect on expectations raises it to Level 4.",
+            "imageSvgId": "identity-diverse",
+            "attribution": "ICT-2 Studio · Breaking Stereotypes"
+          },
+          {
+            "id": "s1-2",
+            "label": "Spot an obvious cliché without explaining",
+            "previewText": "Some ads have stereotypes.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Explain who is left out and why it matters.",
+            "imageSvgId": "identity-footprint",
+            "attribution": "ICT-2 Studio · Needs explanation"
+          },
+          {
+            "id": "s1-1",
+            "label": "Ignore stereotypes",
+            "previewText": "Stereotypes in media don't matter.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Revisit Station 1 to see how media shapes expectations.",
+            "imageSvgId": "identity-alert",
+            "attribution": "Studio Alert · Missed stereotype check"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict2-2",
+        "order": 2,
+        "title": "Authentic, diverse identity (S8)",
+        "instruction": "Describe how you represent diverse characters—and your own unique identity:",
+        "rubricDimensionId": "rub-div",
+        "criterionId": "2.2-div",
+        "tip": "Level 4: authentic mix of real interests, strengths, and feelings without clichés.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Authentic, diverse representation without clichés",
+            "previewText": "Just like my diverse character Amina, my digital identity shows my real mix of interests (robotics, art, sports) without copying narrow trends.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Authentic, cliché-free identity.",
+            "imageSvgId": "identity-diverse",
+            "attribution": "ICT-2 Studio · Authentic Character"
+          },
+          {
+            "id": "s2-3",
+            "label": "Create a realistic character breaking a stereotype",
+            "previewText": "My character breaks a media cliché with realistic hobbies and strengths.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great character; connect it to your own authentic identity for Level 4.",
+            "imageSvgId": "identity-diverse",
+            "attribution": "ICT-2 Studio · Diverse Character"
+          },
+          {
+            "id": "s2-2",
+            "label": "Change one surface detail only",
+            "previewText": "My character has a different hair color.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Go deeper into interests, feelings, and strengths.",
+            "imageSvgId": "identity-footprint",
+            "attribution": "ICT-2 Studio · Surface change"
+          },
+          {
+            "id": "s2-1",
+            "label": "Repeat common clichés",
+            "previewText": "My character is an invincible superhero who never has feelings.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Replace clichés with realistic human traits.",
+            "imageSvgId": "identity-alert",
+            "attribution": "Studio Alert · Cliché alert"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict2-3",
+        "order": 3,
+        "title": "Sharenting & consent (S9–S10)",
+        "instruction": "State your family rule for sharenting and asking consent:",
+        "rubricDimensionId": "rub-sha",
+        "criterionId": "2.3-sha",
+        "tip": "Level 4: balanced respect for family pride + consent + hiding location/school clues.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Balanced rule: consent + private album + no location clues",
+            "previewText": "We respect why family wants to share proud moments, so we ask everyone in the photo first, hide school logos/addresses, and share in private family chats.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Balanced, empathetic, and safe.",
+            "imageSvgId": "identity-audience",
+            "attribution": "ICT-2 Studio · Safe Sharing Pact"
+          },
+          {
+            "id": "s3-3",
+            "label": "Propose asking consent and hiding private details",
+            "previewText": "We always ask permission before posting photos and never include our home address.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Strong rule; acknowledging family pride makes it Level 4.",
+            "imageSvgId": "identity-audience",
+            "attribution": "ICT-2 Studio · Consent Rule"
+          },
+          {
+            "id": "s3-2",
+            "label": "Notice a risk without a solution",
+            "previewText": "Parents shouldn't post photos.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Propose a respectful win-win rule.",
+            "imageSvgId": "identity-footprint",
+            "attribution": "ICT-2 Studio · Needs win-win rule"
+          },
+          {
+            "id": "s3-1",
+            "label": "Ignore consent and privacy",
+            "previewText": "Anyone can post any photo of me publicly.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Consent and privacy protect everyone's footprint.",
+            "imageSvgId": "identity-alert",
+            "attribution": "Studio Alert · Consent missing"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict2-4",
+        "order": 4,
+        "title": "Understanding invisible audiences (S11)",
+        "instruction": "Explain who can see your posts even when you don't expect them:",
+        "rubricDimensionId": "rub-aud",
+        "criterionId": "2.4-aud",
+        "tip": "Level 4: trace friends of friends, screenshots/forwards, and future audiences.",
+        "options": [
+          {
+            "id": "s4-4",
+            "label": "Trace screenshots, forwards, and future audiences",
+            "previewText": "Even in a 'Private' chat, anyone can screenshot in 1 second and forward it to friends of friends, strangers, or even future teachers years later.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Complete understanding of invisible audiences and permanence.",
+            "imageSvgId": "identity-audience",
+            "attribution": "ICT-2 Studio · Invisible Audience Map"
+          },
+          {
+            "id": "s4-3",
+            "label": "Identify invisible audiences (strangers, future adults, forwards)",
+            "previewText": "Invisible audiences include friends of friends, people who get screenshots, and adults in the future.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great awareness; explain how one screenshot breaks 'private' for Level 4.",
+            "imageSvgId": "identity-audience",
+            "attribution": "ICT-2 Studio · Audience Map"
+          },
+          {
+            "id": "s4-2",
+            "label": "Know strangers exist but underestimate screenshots",
+            "previewText": "Strangers are online, though my group chat is totally safe.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Remember: group chat members can screenshot.",
+            "imageSvgId": "identity-footprint",
+            "attribution": "ICT-2 Studio · Screenshot risk"
+          },
+          {
+            "id": "s4-1",
+            "label": "Assume only intended friends see posts",
+            "previewText": "Only my 4 friends will ever see what I send.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Revisit Station 5 on invisible audiences.",
+            "imageSvgId": "identity-alert",
+            "attribution": "Studio Alert · Audience blindspot"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict2-5",
+        "order": 5,
+        "title": "Honest & deep reflection: Share vs. Keep Private (S12)",
+        "instruction": "Write your final reflection on what you would share, what you would keep private, and why:",
+        "rubricDimensionId": "rub-ref",
+        "criterionId": "2.5-ref",
+        "tip": "Level 4: honest examples + clear 'why' connecting invisible audiences, consent, and future identity.",
+        "options": [
+          {
+            "id": "s5-4",
+            "label": "Deep, honest reflection with concrete examples and WHY",
+            "previewText": "I would proudly share my Scratch projects and 3D prints (no full name or school badge, and with team consent) because they show my creativity to future audiences. I would keep my street, passwords, and private feelings offline because invisible audiences can save and forward anything.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Honest, nuanced, and deeply reasoned reflection.",
+            "imageSvgId": "identity-footprint",
+            "attribution": "ICT-2 Studio · Personal Reflection (CC BY 4.0)"
+          },
+          {
+            "id": "s5-3",
+            "label": "Honest reflection naming what to share, what not, and why",
+            "previewText": "I would share my hobbies and art safely, and keep my address and friends' unapproved photos private so strangers can't see them.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Honest and clear; connect it to your future identity for Level 4.",
+            "imageSvgId": "identity-footprint",
+            "attribution": "ICT-2 Studio · Personal Reflection"
+          },
+          {
+            "id": "s5-2",
+            "label": "List do's and don'ts without explaining why",
+            "previewText": "Share games. Don't share address.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Explain WHY using invisible audiences.",
+            "imageSvgId": "identity-audience",
+            "attribution": "ICT-2 Studio · Needs 'why'"
+          },
+          {
+            "id": "s5-1",
+            "label": "Vague or unrealistic answer",
+            "previewText": "I will never use the internet ever again.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Be honest and realistic about what you share.",
+            "imageSvgId": "identity-alert",
+            "attribution": "Studio Alert · Unrealistic reflection"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 12 · Digital Identity Self-Assessment & Pledge",
+      "dianaPrompt": "Rate yourself honestly on the 5 axes of ICT-2 and choose your Digital Identity pledge:",
+      "dianaAxes": [
+        {
+          "id": "diana-ste",
+          "label": "Spotting media stereotypes"
+        },
+        {
+          "id": "diana-div",
+          "label": "Creating diverse characters"
+        },
+        {
+          "id": "diana-sha",
+          "label": "Sharenting & consent"
+        },
+        {
+          "id": "diana-aud",
+          "label": "Understanding invisible audiences"
+        },
+        {
+          "id": "diana-ref",
+          "label": "Honest, deep sharing reflection"
+        }
+      ],
+      "exitTicketPrompt": "Final Pledge: What will you remember every time before you or your family post?",
+      "exitTicketChoices": [
+        "Ask consent from everyone in the photo and hide school logos or street numbers.",
+        "Remember my Invisible Audience—a screenshot can travel anywhere, even from a 'private' chat.",
+        "Pass the Future Self Test: would I be proud of this post 5 years from now?",
+        "Show my real, diverse interests online instead of copying media stereotypes."
+      ]
+    }
+  }
+}
