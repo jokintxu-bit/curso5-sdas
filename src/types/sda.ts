@@ -294,7 +294,15 @@ export type IllustrationSvgId =
   | 'odds-scale'
   | 'odds-list'
   | 'odds-spinner'
-  | 'odds-alert';
+  | 'odds-alert'
+  | 'maker-wedo'
+  | 'maker-sensors'
+  | 'maker-3d'
+  | 'maker-alert'
+  | 'port-curate'
+  | 'port-audit'
+  | 'port-stage'
+  | 'port-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

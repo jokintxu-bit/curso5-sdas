@@ -40,6 +40,102 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'maker-alert') {
+    return (
+      <div className="my-2 overflow-hidden rounded-2xl border-2 border-teal-300 bg-teal-50 p-4 shadow-sm">
+        <div className="flex items-start gap-3">
+          <span className="text-2xl" aria-hidden="true">🤖</span>
+          <div className="space-y-1 text-sm text-teal-950">
+            <p className="font-bold uppercase tracking-wide text-teal-800">
+              Maker Check · Sensors, Tolerance &amp; Kit Care
+            </p>
+            <p>
+              Check solid blue Bluetooth, start motors at Power 4–6 with <code className="rounded bg-teal-100 px-1">Wait Until</code>, and verify Z=0 + <code className="rounded bg-teal-100 px-1">Ctrl+G</code> in Tinkercad!
+            </p>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (
+    imageId === 'maker-wedo' ||
+    imageId === 'maker-sensors' ||
+    imageId === 'maker-3d'
+  ) {
+    return (
+      <div className="my-2 flex justify-center">
+        <svg
+          viewBox="0 0 320 120"
+          className="h-28 w-full max-w-sm rounded-2xl border border-teal-200 bg-gradient-to-br from-teal-50 via-white to-sky-50 p-2 shadow-sm"
+          role="img"
+          aria-label="LEGO WeDo 2.0 robot and Tinkercad 3D part illustration"
+        >
+          <rect x="18" y="24" width="84" height="72" rx="12" fill="#CCFBF1" stroke="#0D9488" strokeWidth="2" />
+          <circle cx="44" cy="48" r="8" fill="#0EA5E9" />
+          <circle cx="76" cy="48" r="8" fill="#0EA5E9" />
+          <rect x="34" y="68" width="52" height="14" rx="5" fill="#14B8A6" />
+          <text x="60" y="78" textAnchor="middle" fontSize="8" fontWeight="bold" fill="#FFFFFF">WeDo 2.0</text>
+          <path d="M114 60 L146 60" stroke="#0D9488" strokeWidth="3" strokeDasharray="4 3" />
+          <rect x="154" y="26" width="66" height="68" rx="10" fill="#E0F2FE" stroke="#0284C7" strokeWidth="2" />
+          <text x="187" y="54" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#0369A1">Wait Until</text>
+          <text x="187" y="70" textAnchor="middle" fontSize="9" fill="#0284C7">Motion/Tilt</text>
+          <rect x="234" y="26" width="68" height="68" rx="10" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="2" />
+          <text x="268" y="54" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#312E81">3D .STL</text>
+          <text x="268" y="70" textAnchor="middle" fontSize="9" fill="#4338CA">Z=0 · Ctrl+G</text>
+        </svg>
+      </div>
+    );
+  }
+
+  if (imageId === 'port-alert') {
+    return (
+      <div className="my-2 overflow-hidden rounded-2xl border-2 border-rose-300 bg-rose-50 p-4 shadow-sm">
+        <div className="flex items-start gap-3">
+          <span className="text-2xl" aria-hidden="true">🛡️</span>
+          <div className="space-y-1 text-sm text-rose-950">
+            <p className="font-bold uppercase tracking-wide text-rose-800">
+              Pre-Launch Audit · Privacy, Credits &amp; Shared Links
+            </p>
+            <p>
+              Remove any personal info (surname, email, address) from screenshots, complete <code className="rounded bg-rose-100 px-1">Notes &amp; Credits</code>, and verify Scratch projects are Shared!
+            </p>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (
+    imageId === 'port-curate' ||
+    imageId === 'port-audit' ||
+    imageId === 'port-stage'
+  ) {
+    return (
+      <div className="my-2 flex justify-center">
+        <svg
+          viewBox="0 0 320 120"
+          className="h-28 w-full max-w-sm rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50 via-white to-amber-50 p-2 shadow-sm"
+          role="img"
+          aria-label="Year 5 Digital Portfolio and Showcase illustration"
+        >
+          <rect x="16" y="20" width="84" height="80" rx="10" fill="#E0F2FE" stroke="#0284C7" strokeWidth="2" />
+          <text x="58" y="42" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#0369A1">CURATE</text>
+          <text x="58" y="58" textAnchor="middle" fontSize="8.5" fill="#0C4A6E">ICT-1..10</text>
+          <text x="58" y="74" textAnchor="middle" fontSize="8.5" fill="#0C4A6E">Bug Story</text>
+          <rect x="116" y="20" width="88" height="80" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="2" />
+          <text x="160" y="42" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#065F46">AUDIT</text>
+          <text x="160" y="58" textAnchor="middle" fontSize="8.5" fill="#047857">Zero PII</text>
+          <text x="160" y="74" textAnchor="middle" fontSize="8.5" fill="#047857">Full Credits</text>
+          <rect x="220" y="20" width="84" height="80" rx="10" fill="#FEF3C7" stroke="#D97706" strokeWidth="2" />
+          <text x="262" y="42" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#92400E">PITCH 90s</text>
+          <text x="262" y="58" textAnchor="middle" fontSize="8.5" fill="#78350F">Hook + Demo</text>
+          <text x="262" y="74" textAnchor="middle" fontSize="8.5" fill="#78350F">Year 6 Ready</text>
+        </svg>
+      </div>
+    );
+  }
+
   if (imageId === 'mystery-alert') {
     return (
       <div className="my-2 overflow-hidden rounded-2xl border-2 border-indigo-300 bg-indigo-50 p-4 shadow-sm">

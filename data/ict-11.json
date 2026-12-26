@@ -1,0 +1,2568 @@
+{
+  "id": "ict-11",
+  "code": "ICT-11",
+  "title": "Digital Portfolio & Final Showcase",
+  "subtitle": "Curate your digital citizenship pledges, Scratch projects, and robot prototype to present to the school community.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "5.º de Primaria · Year 5",
+  "trimester": "Term 3 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Year 5 Synthesis · Portfolio & Community Showcase",
+  "mission": {
+    "badge": "Mission ICT-11 · Grand Finale",
+    "headline": "Curate your Year 5 Digital Portfolio—and host the School ICT Showcase!",
+    "contextStory": "Congratulations—you have reached the final unit of Year 5 ICT! Across 32 weeks, you learned to protect passwords and privacy (ICT-1 & ICT-2), build healthy online friendships (ICT-4), spot ads and remix responsibly (ICT-6), code 3 Scratch Experience CS projects (ICT-7 Tour, ICT-8 Mystery, ICT-9 Odds), and engineer LEGO WeDo 2.0 + 3D Maker robots (ICT-10). Now it is time to curate your best evidence, audit privacy & credits, and present proudly to classmates and families!",
+    "challengeQuestion": "How do we select, audit for safety and attribution, and communicate our Year 5 ICT growth in a clear Digital Portfolio?",
+    "finalProductTitle": "Year 5 Digital Portfolio & Community Showcase Booth",
+    "finalProductDescription": "A curated portfolio (Google Slides / Site / QR Showcase Card) uniting your digital citizenship pledges, 3 Scratch Experience CS links, and LEGO WeDo + 3D Maker evidence—audited for zero personal data, full Notes & Credits, and presented with a 90-second English pitch.",
+    "emotionalPause": "Public speaking can feel nerve-wracking! Remember: you are not trying to look perfect—you are sharing real projects, real bugs you fixed, and how much you grew since Session 1.",
+    "campBaseNote": "Complete all 6 stations (Sessions 59–64) to unlock the Year 5 Digital Portfolio Studio."
+  },
+  "glossary": [
+    {
+      "term": "Curation",
+      "definition": "Thoughtfully choosing your best AND most meaningful work (including a bug you solved), rather than dumping every file into a folder.",
+      "example": "Picking your ICT-8 Mystery + a screenshot of the broadcast bug you fixed.",
+      "supportNote": "ES: Curación de contenidos / selección comentada"
+    },
+    {
+      "term": "Digital Citizenship Pledge",
+      "definition": "A personal commitment from ICT-1, ICT-2, and ICT-4 about passwords, privacy, kindness, and screen balance.",
+      "example": "Never sharing my surname or home address in public Scratch projects.",
+      "supportNote": "ES: Compromiso de ciudadanía digital"
+    },
+    {
+      "term": "Privacy & Safety Audit",
+      "definition": "Checking every slide, screenshot, and Scratch project BEFORE publishing to remove personal info (PII) and passwords.",
+      "example": "Blurring or cropping out an email address or full name from a screenshot.",
+      "supportNote": "ES: Auditoría de privacidad antes de publicar"
+    },
+    {
+      "term": "Attribution (Notes & Credits)",
+      "definition": "Giving clear credit to classmates, CC images, sounds, and remixed code used in your portfolio.",
+      "example": "'3D key modeled by Team 2; sound effect from Scratch Library (CC0).'",
+      "supportNote": "ES: Atribución / cita de fuentes"
+    },
+    {
+      "term": "90-Second Showcase Pitch",
+      "definition": "A short, structured presentation: 1) Hook, 2) Live Demo, 3) Bug Fixed, 4) Citizenship Takeaway.",
+      "example": "Showing how `if/else` works in your Tour Quiz in under 90 seconds.",
+      "supportNote": "ES: Presentación breve estructurada (90 segundos)"
+    },
+    {
+      "term": "Growth Mindset & Reflection",
+      "definition": "Looking back at what felt hard at the start of Year 5 and how practice helped you improve.",
+      "example": "'At first `broadcast` confused me, now I can debug multi-sprite scenes!'",
+      "supportNote": "ES: Mentalidad de crecimiento y reflexión"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "LOMLOE-CD",
+      "code": "CD / Portfolio",
+      "title": "Curation, Privacy & Attribution",
+      "description": "Curate Year 5 digital artefacts, audit for personal data, and credit all sources.",
+      "officialText": "LOMLOE CD (5.º Primaria): Curate a personal digital portfolio safely, respecting privacy and intellectual property."
+    },
+    {
+      "id": "LOMLOE-CCL",
+      "code": "CCL / English",
+      "title": "Multimodal & Oral Communication",
+      "description": "Explain coding logic, debugging stories, and citizenship pledges clearly in English.",
+      "officialText": "LOMLOE CCL (5.º Primaria): Present digital projects clearly using structured oral and visual communication."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Reflection & Community Citizenship",
+      "description": "Reflect on Year 5 growth, give constructive peer feedback, and prepare for Year 6.",
+      "officialText": "IB PYP ATL: Reflect on learning growth and contribute respectfully to a learning community."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "11.1-cur",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · Portfolio Curation & Reflection",
+      "oaTitle": "Select representative artefacts from ICT-1 to ICT-10 and reflect on growth",
+      "saberBasico": "Curated evidence (Citizenship + 3 Scratch projects + Maker Robot) with clear 'bug solved' reflection.",
+      "block": "Year 5 Synthesis · S59 & S61",
+      "descriptors": [
+        "CPSAA5",
+        "CD3"
+      ],
+      "classroomRisk": "Dumping unlabelled links with no explanation of what the project does or what was learned.",
+      "teacherInterventionTip": "Require a 2-sentence caption per artefact: 'What it does' + 'One bug/challenge I solved'."
+    },
+    {
+      "id": "11.2-cit",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 2 · Citizenship, Privacy & Credit Audit",
+      "oaTitle": "Review digital pledges and audit portfolio for zero PII and full credits",
+      "saberBasico": "Applying ICT-1/2/4/6 rules before public showcase: no full names/addresses/passwords, full Notes & Credits.",
+      "block": "Year 5 Synthesis · S60 & S62",
+      "descriptors": [
+        "CD4",
+        "CC1",
+        "CPSAA2"
+      ],
+      "classroomRisk": "Accidentally showing full names, school passwords, or uncredited photos on a public slide.",
+      "teacherInterventionTip": "Run a 5-minute 'Partner Privacy Audit' before any showcase link is shared."
+    },
+    {
+      "id": "11.3-pre",
+      "competencyId": "LOMLOE-CCL",
+      "oaId": "LO 3 · Showcase Presentation & Peer Feedback",
+      "oaTitle": "Deliver a clear 90-second English pitch and give kind, specific feedback",
+      "saberBasico": "Structured pitch (Hook → Demo → Bug Fixed → Takeaway) and respectful peer appreciation.",
+      "block": "Year 5 Synthesis · S63–S64",
+      "descriptors": [
+        "CCL1",
+        "CCL5",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Reading slides word-for-word at 100 mph or forgetting to let visitors play the demo.",
+      "teacherInterventionTip": "Use 3-bullet speaker cards and a 90-second sand/screen timer during rehearsals."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-cur",
+      "criterionId": "11.1-cur",
+      "dimension": "Portfolio Curation & Growth Reflection (S59 & S61)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Missing key projects or unlabelled links with no reflection."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Includes 1–2 projects, though reflections are vague ('it was fun')."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Curates citizenship pledges, Scratch projects, and Maker robot with clear explanations."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Thoughtful portfolio uniting all Year 5 blocks + specific debugging and growth reflections!"
+        }
+      ]
+    },
+    {
+      "id": "rub-cit",
+      "criterionId": "11.2-cit",
+      "dimension": "Privacy & Attribution Audit (S60 & S62)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Portfolio leaks personal info (surname/address/password) or lacks source credits."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Mostly safe, though missing Notes & Credits on 1–2 items."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Passes Privacy Audit (zero PII) and includes clear attribution across projects."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "100% privacy-audited, full CC/peer credits, and articulates a personal Year 6 digital pledge."
+        }
+      ]
+    },
+    {
+      "id": "rub-pre",
+      "criterionId": "11.3-pre",
+      "dimension": "Showcase Pitch & Peer Feedback (S63–S64)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Cannot explain how the project works or ignores visitors/peers."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Reads notes quietly without demonstrating the interactive project."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Delivers a clear English pitch with a live demo and gives polite peer feedback."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Engaging 90-second pitch (Hook → Demo → Bug Fixed → Takeaway) + kind, specific peer feedback!"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Curating Your Best Work",
+      "subtitle": "Learn what 'curation' means: select projects from across Year 5 that show real learning and growth.",
+      "accentColor": "sky",
+      "icon": "FolderHeart",
+      "criterionIds": [
+        "11.1-cur"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict11-1-1",
+          "conceptTag": "curation-meaning",
+          "conceptLabel": "What Is Curation?",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio Skills",
+          "criterionId": "11.1-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Thoughtful curation vs. dumping",
+          "prompt": "You have 25 test files in Scratch and Google Drive (`Untitled 1`, `test`, `broken copy`, plus your finished Tour Quiz & Mystery). What should go in your Digital Portfolio?",
+          "contextCard": {
+            "badge": "Portfolio Strategy",
+            "title": "Quality over clutter",
+            "body": "Visitors only have 2 minutes at your showcase booth!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Only your polished, working projects (plus 1 screenshot showing a cool bug you fixed) with clear titles and captions.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "All 25 files including `Untitled 1` and blank tests.",
+              "isCorrect": false,
+              "wrongHintBrief": "Unlabelled drafts confuse visitors!"
+            },
+            {
+              "id": "c",
+              "text": "Only a blank slide with your name.",
+              "isCorrect": false,
+              "wrongHintBrief": "Show your awesome work!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Curators choose meaningful work and give each piece a clear label.",
+          "missionConnection": "Pick your top artefacts from Citizenship, Experience CS, and Maker Lab.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-1-1-1",
+              "stepTitle": "Step 1 · Curator mindset",
+              "question": "Why leave out `Untitled 1`?",
+              "clue": "Think about your audience.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Visitors want to see finished work and clear stories of what you learned.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because Scratch deletes `Untitled 1`.",
+                  "isRightDirection": false,
+                  "feedback": "It's about clarity for your audience!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (What Is Curation?), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which caption is BEST under your ICT-8 Scratch Mystery link?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'A 2-ending detective game using `broadcast`. Bug fixed: I added `show` under Green Flag!'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'Click here.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Give visitors context!"
+              }
+            ],
+            "positiveFeedback": "Awesome caption! Clear, informative, and proud.",
+            "socraticMiniHint": "Short + specific = winning caption!"
+          }
+        },
+        {
+          "id": "c-ict11-1-2",
+          "conceptTag": "growth-evidence",
+          "conceptLabel": "Showing Progress Over Time",
+          "type": "multiple_choice",
+          "typeLabel": "Reflection",
+          "criterionId": "11.1-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Reflecting on learning growth",
+          "prompt": "Why is it valuable to include a **before & after** (or a bug you fixed) in your portfolio?",
+          "contextCard": {
+            "badge": "Learning Story",
+            "title": "Not just perfection",
+            "body": "Teachers and families love seeing HOW you became a better coder."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It proves you used persistence and debugging skills—not magic—to make your project work!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "It proves you never made any mistakes.",
+              "isCorrect": false,
+              "wrongHintBrief": "Every real programmer makes and fixes bugs!"
+            },
+            {
+              "id": "c",
+              "text": "To make your portfolio look broken.",
+              "isCorrect": false,
+              "wrongHintBrief": "Showing the fix proves mastery!"
+            }
+          ],
+          "positiveFeedback": "Growth mindset at its finest! Bugs solved = real engineering proof.",
+          "missionConnection": "Choose one bug from ICT-7, 8, 9, or 10 to highlight.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-1-2-1",
+              "stepTitle": "Step 1 · Value of a debug story",
+              "question": "What does a 'Bug I Fixed' card show about you?",
+              "clue": "Think about ATL skills.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Persistence, problem-solving, and understanding how the code works.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "That you copied someone else's code.",
+                  "isRightDirection": false,
+                  "feedback": "Only someone who understands code can debug it!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Showing Progress Over Time), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which Year 5 units make up our **Experience CS** coding trio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "ICT-7 (Taking a Tour), ICT-8 (Mystery), and ICT-9 (What Are the Odds?).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Only ICT-1.",
+                "isCorrect": false,
+                "wrongHintBrief": "ICT-1 was Passwords & Identity."
+              }
+            ],
+            "positiveFeedback": "Spot on! Tour, Mystery, and Odds!",
+            "socraticMiniHint": "All 3 ready to showcase!"
+          }
+        },
+        {
+          "id": "c-ict11-1-3",
+          "conceptTag": "broken-links",
+          "conceptLabel": "Checking Shared Links",
+          "type": "multiple_choice",
+          "typeLabel": "Tech Check",
+          "criterionId": "11.1-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Testing Scratch share permissions",
+          "prompt": "You paste your Scratch project URL into your portfolio, and it works on YOUR Chromebook—but when a classmate clicks it, Scratch says **'Whoops! Our server is Scratch'ing its head'** (404). Why?",
+          "contextCard": {
+            "badge": "Link Bug",
+            "title": "Works for me, fails for others",
+            "body": "Think about Scratch's orange **Share** button!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "You forgot to click the orange **Share** button in Scratch, so only your account can see it!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Scratch only works on Tuesdays.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's a sharing permission issue!"
+            },
+            {
+              "id": "c",
+              "text": "Your Chromebook battery was at 50%.",
+              "isCorrect": false,
+              "wrongHintBrief": "Battery doesn't affect Scratch URLs."
+            }
+          ],
+          "positiveFeedback": "Classic showcase saver! Always test links in an incognito window or on a partner's Chromebook.",
+          "missionConnection": "Verify every Scratch project you showcase is **Shared** (with teacher permission).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-1-3-1",
+              "stepTitle": "Step 1 · Why 404 for others?",
+              "question": "If a Scratch project is unshared, who can open its URL?",
+              "clue": "Check permissions.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Only the creator while logged in—everyone else sees a 404 page.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Everyone in the world.",
+                  "isRightDirection": false,
+                  "feedback": "Unshared projects are private drafts."
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Checking Shared Links), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "How do you test that a Google Slides or Scratch link works for visitors?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Open it on a partner's Chromebook before showcase day!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Never click it yourself.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always test links!"
+              }
+            ],
+            "positiveFeedback": "Smart QA habit!",
+            "socraticMiniHint": "Zero broken links on Showcase Day!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Curator",
+        "prompt": "Which 3 artefacts from Year 5 are definitely going into your Digital Portfolio?"
+      },
+      "sessionsRef": "Session 59 · Weeks 30–32",
+      "phase": "Portfolio & Showcase · Session 59",
+      "introStory": "A museum doesn't put every painting in the basement on the wall—a curator chooses the pieces that tell the best story!",
+      "helperPoster": {
+        "title": "Year 5 Portfolio Map",
+        "subtitle": "Include 1 artefact from each big Year 5 pillar:",
+        "items": [
+          {
+            "label": "1. Citizenship",
+            "detail": "Your best pledge/poster from ICT-1, ICT-2, ICT-4, or ICT-6."
+          },
+          {
+            "label": "2. Experience CS",
+            "detail": "Your 3 Scratch links: ICT-7 Tour, ICT-8 Mystery, ICT-9 Odds."
+          },
+          {
+            "label": "3. Maker Lab",
+            "detail": "Photo/code of your ICT-10 LEGO WeDo 2.0 + 3D part."
+          },
+          {
+            "label": "4. Reflection",
+            "detail": "2 sentences per item: What it does + What I learned."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Thoughtful curation vs. dumping; Reflecting on learning growth; Testing Scratch share permissions"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Digital Citizenship Pledge Review",
+      "subtitle": "Revisit your commitments from ICT-1, ICT-2, ICT-4, and ICT-6 as you step up toward Year 6.",
+      "accentColor": "indigo",
+      "icon": "ShieldCheck",
+      "criterionIds": [
+        "11.2-cit"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict11-2-1",
+          "conceptTag": "cit-recap-1",
+          "conceptLabel": "Passwords & Privacy Recap",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "11.2-cit",
+          "oaId": "LO 2",
+          "saberBasico": "Reviewing ICT-1 and ICT-2",
+          "prompt": "Your younger cousin gets their first tablet and asks: 'Should I use my birthday `2016` as my password and put my real full name + school in my gaming profile?' What advice from ICT-1 & ICT-2 do you give?",
+          "contextCard": {
+            "badge": "Year 5 Mentor",
+            "title": "Teaching what you learned",
+            "body": "Combine password strength (ICT-1) + PII protection (ICT-2)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Use a long, unique 3-word passphrase (not birthdays!) and pick a fun nickname with zero personal info (no surname or school).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Yes, birthdays are super secure and everyone should know your school.",
+              "isCorrect": false,
+              "wrongHintBrief": "Both are unsafe!"
+            },
+            {
+              "id": "c",
+              "text": "Use `123456` so it's easy to type.",
+              "isCorrect": false,
+              "wrongHintBrief": "`123456` is the #1 most hacked password!"
+            }
+          ],
+          "positiveFeedback": "True Year 5 Digital Leader! You remembered ICT-1 and ICT-2 perfectly.",
+          "missionConnection": "Include your favourite citizenship rule in your portfolio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-2-1-1",
+              "stepTitle": "Step 1 · Why no birthday + surname?",
+              "question": "What risks come from `2016` passwords and real school names?",
+              "clue": "Think security + privacy.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Weak passwords are guessed in seconds, and PII reveals where you live/study.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing—strangers online are always safe.",
+                  "isRightDirection": false,
+                  "feedback": "Always protect PII online!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Passwords & Privacy Recap), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "In ICT-2 we learned about **Digital Footprint**. Every comment, photo, or remix you post...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Leaves a lasting trail, so pause and ask if it's kind, true, and safe first.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Disappears permanently after 5 seconds.",
+                "isCorrect": false,
+                "wrongHintBrief": "Screenshots and caches last!"
+              }
+            ],
+            "positiveFeedback": "Spot on! Pause before posting.",
+            "socraticMiniHint": "Wise digital footprint!"
+          }
+        },
+        {
+          "id": "c-ict11-2-2",
+          "conceptTag": "cit-recap-2",
+          "conceptLabel": "Upstander & Screen Balance",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "11.2-cit",
+          "oaId": "LO 2",
+          "saberBasico": "Reviewing ICT-4",
+          "prompt": "During a class Scratch showcase online, someone leaves a mean comment on a classmate's game. Using ICT-4, what is the **Upstander** response?",
+          "contextCard": {
+            "badge": "Community Care",
+            "title": "ICT-4 Healthy Relationships",
+            "body": "Do not join in or stay silent if someone is being put down."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Post a kind, encouraging comment for your classmate, don't feed the troll, and report/tell a trusted adult.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Write an even meaner insult back.",
+              "isCorrect": false,
+              "wrongHintBrief": "Fighting back with insults escalates drama!"
+            },
+            {
+              "id": "c",
+              "text": "Share the mean comment everywhere to laugh at it.",
+              "isCorrect": false,
+              "wrongHintBrief": "That spreads hurt further."
+            }
+          ],
+          "positiveFeedback": "Upstander gold! Kindness + reporting keeps online spaces welcoming.",
+          "missionConnection": "Model upstander feedback during our own showcase!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-2-2-1",
+              "stepTitle": "Step 1 · Upstander vs. Bystander",
+              "question": "What makes someone an Upstander?",
+              "clue": "Action + care.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Supporting the target kindly and alerting a trusted adult when needed.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Ignoring it or piling on.",
+                  "isRightDirection": false,
+                  "feedback": "Upstanders take positive action."
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Upstander & Screen Balance), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which ICT-4 habit helps keep screen time healthy over the summer holidays?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Balancing screens with outdoor play, sleep (devices outside the bedroom), and family time.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Playing on a tablet until 2:00 AM.",
+                "isCorrect": false,
+                "wrongHintBrief": "Late screens hurt sleep and mood!"
+              }
+            ],
+            "positiveFeedback": "Healthy balance!",
+            "socraticMiniHint": "Great summer habit!"
+          }
+        },
+        {
+          "id": "c-ict11-2-3",
+          "conceptTag": "cit-recap-3",
+          "conceptLabel": "Media & Remix Ethics",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "11.2-cit",
+          "oaId": "LO 2",
+          "saberBasico": "Reviewing ICT-6",
+          "prompt": "You see a shocking headline on social media: 'ALL VIDEO GAMES BANNED TOMORROW!!' Before panicking or sharing, what ICT-6 rule do you apply?",
+          "contextCard": {
+            "badge": "Media Check",
+            "title": "ICT-6 Media Frames",
+            "body": "Remember headlines are framed to grab clicks."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Read beyond the headline (paragraphs 2–3), check the real source, and verify before sharing!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Share it immediately to 10 friends with 'OMG!!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Sharing unverified clickbait spreads panic!"
+            },
+            {
+              "id": "c",
+              "text": "Only look at the ALL CAPS words.",
+              "isCorrect": false,
+              "wrongHintBrief": "ALL CAPS is often a clickbait trick!"
+            }
+          ],
+          "positiveFeedback": "Media-literate pro! Pause, read past the headline, verify.",
+          "missionConnection": "Bring that same critical eye into Year 6!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-2-3-1",
+              "stepTitle": "Step 1 · Beating clickbait",
+              "question": "Why do sensational headlines use ALL CAPS and exclamation marks?",
+              "clue": "Think about attention.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "To trigger strong emotion so you click/share before reading the facts.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because the keyboard broke.",
+                  "isRightDirection": false,
+                  "feedback": "It's deliberate framing."
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Media & Remix Ethics), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "When remixing a classmate's Scratch sprite or a CC BY photo in your portfolio, you must...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Add a creative change AND credit the original creator clearly.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Erase their name and claim you made it from scratch.",
+                "isCorrect": false,
+                "wrongHintBrief": "That's plagiarism, not remixing!"
+              }
+            ],
+            "positiveFeedback": "Respectful creator!",
+            "socraticMiniHint": "Attribution matters!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Year 6 Pledge",
+        "prompt": "Write one Digital Citizenship pledge you promise to keep next year in Year 6!"
+      },
+      "sessionsRef": "Session 60 · Weeks 30–32",
+      "phase": "Portfolio & Showcase · Session 60",
+      "introStory": "Coding skills are awesome, AND being a safe, kind, media-smart digital citizen is what makes you a true leader!",
+      "helperPoster": {
+        "title": "Year 5 Citizenship Recap",
+        "subtitle": "4 pillars we practiced all year:",
+        "items": [
+          {
+            "label": "ICT-1 · Passwords",
+            "detail": "Long passphrases + 2FA + never share logins."
+          },
+          {
+            "label": "ICT-2 · Privacy",
+            "detail": "Zero PII (full name, address, school) + think before posting."
+          },
+          {
+            "label": "ICT-4 · Relationships",
+            "detail": "Upstander kindness + screen-life balance."
+          },
+          {
+            "label": "ICT-6 · Media & Remix",
+            "detail": "Spot #ads, read beyond headlines, credit creators!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Reviewing ICT-1 and ICT-2; Reviewing ICT-4; Reviewing ICT-6"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Explaining Code & Debugging Stories",
+      "subtitle": "Translate your Scratch blocks and WeDo 2.0 logic into clear, friendly English for families and visitors.",
+      "accentColor": "emerald",
+      "icon": "MessageSquareCode",
+      "criterionIds": [
+        "11.1-cur"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict11-3-1",
+          "conceptTag": "plain-english-code",
+          "conceptLabel": "Explaining Without Jargon",
+          "type": "multiple_choice",
+          "typeLabel": "Communication",
+          "criterionId": "11.1-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Translating code for non-coders",
+          "prompt": "A visiting parent asks: 'How does your Scratch Tour Quiz keep score?' Which explanation is clearest?",
+          "contextCard": {
+            "badge": "Booth Conversation",
+            "title": "Visitor = non-programmer",
+            "body": "Keep it short, visual, and accurate."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I created a `score` variable that resets to 0 at the Green Flag and adds +1 each time `if/else` sees a right answer!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'I just clicked random green and orange blocks until it worked.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Show that you understand your own logic!"
+            },
+            {
+              "id": "c",
+              "text": "'It's secret quantum computing.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Be honest and clear!"
+            }
+          ],
+          "positiveFeedback": "Crystal clear! Parents love hearing how variables and `if/else` actually work.",
+          "missionConnection": "Practice a 1-sentence explanation for each of your Scratch projects.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-3-1-1",
+              "stepTitle": "Step 1 · Audience-friendly tech talk",
+              "question": "What makes that `score` explanation great for a parent?",
+              "clue": "Check what it covers.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It names the start (`0`), the condition (`if/else`), and the effect (`+1`) simply.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It uses 50 complicated words.",
+                  "isRightDirection": false,
+                  "feedback": "Simple + accurate wins!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Explaining Without Jargon), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "How can you explain a Scratch **List** in ICT-9 using an everyday example?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'It's like a numbered shopping list of answers where Scratch picks one item at random!'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'It's a broken sprite.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Lists store ordered items!"
+              }
+            ],
+            "positiveFeedback": "Great analogy!",
+            "socraticMiniHint": "Analogies make code easy to understand!"
+          }
+        },
+        {
+          "id": "c-ict11-3-2",
+          "conceptTag": "bug-story",
+          "conceptLabel": "Telling Your Debugging Story",
+          "type": "multiple_choice",
+          "typeLabel": "Reflection",
+          "criterionId": "11.1-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Structuring a debugging story",
+          "prompt": "Which 3-step structure makes the best 'Bug I Solved' story for your portfolio?",
+          "contextCard": {
+            "badge": "Storytelling",
+            "title": "Show your thinking",
+            "body": "Visitors love a mini-detective story about your code!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "1) What went wrong (Symptom), 2) How I tested/found it (Cause), 3) What block fixed it (Solution)!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "1) I got mad, 2) I closed the tab, 3) I never opened it again.",
+              "isCorrect": false,
+              "wrongHintBrief": "That's giving up, not debugging!"
+            },
+            {
+              "id": "c",
+              "text": "1) Everything worked perfectly on try #1 with zero effort.",
+              "isCorrect": false,
+              "wrongHintBrief": "Even pro engineers debug!"
+            }
+          ],
+          "positiveFeedback": "3-step debug story: Symptom → Cause → Fix. Pure engineering!",
+          "missionConnection": "Write one Symptom → Cause → Fix card for your portfolio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-3-2-1",
+              "stepTitle": "Step 1 · Why include the Cause?",
+              "question": "Why not just say 'it broke, then it worked'?",
+              "clue": "Show understanding.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Explaining the cause proves you actually understood why the fix worked.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because teachers like long essays.",
+                  "isRightDirection": false,
+                  "feedback": "3 short sentences are plenty!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Telling Your Debugging Story), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Example: 'Symptom: Score stayed at 5 on replay. Cause: No reset. Fix: Added `set [score v] to (0)` under Green Flag.' Is that a strong debug story?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Short, honest, and crystal clear.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, it needs 5 pages.",
+                "isCorrect": false,
+                "wrongHintBrief": "Concise 3-line stories are best for a showcase!"
+              }
+            ],
+            "positiveFeedback": "Concise and powerful!",
+            "socraticMiniHint": "Put one in your portfolio!"
+          }
+        },
+        {
+          "id": "c-ict11-3-3",
+          "conceptTag": "lego-explain",
+          "conceptLabel": "Explaining Maker Integration",
+          "type": "multiple_choice",
+          "typeLabel": "Maker Communication",
+          "criterionId": "11.1-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Explaining WeDo 2.0 + 3D",
+          "prompt": "At the showcase table, how do you explain the connection between Tinkercad and LEGO WeDo 2.0 in ICT-10?",
+          "contextCard": {
+            "badge": "Maker Booth",
+            "title": "Hardware + CAD",
+            "body": "Help visitors see why you used BOTH tools."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'We programmed the LEGO Motion Sensor and motor in WeDo 2.0, and 3D-printed a custom Tinkercad part to solve our classroom task!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'We just threw plastic on top of LEGO bricks for decoration.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Show the functional purpose of your 3D part!"
+            }
+          ],
+          "positiveFeedback": "Awesome! Highlighting how 3D CAD + robotics work together impresses everyone.",
+          "missionConnection": "Point to your 3D part during your live robot demo.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-3-3-1",
+              "stepTitle": "Step 1 · Connecting CAD & Robotics",
+              "question": "Why mention both Tinkercad and WeDo 2.0?",
+              "clue": "Show the full Maker workflow.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It shows how digital 3D design and physical sensors/motors solved one problem together.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because they are the exact same app.",
+                  "isRightDirection": false,
+                  "feedback": "They are two different tools combined!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Explaining Maker Integration), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What visual beside your robot helps visitors understand your 3D design?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A screenshot of your Tinkercad model showing its mm size and flat base.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A blank black screen.",
+                "isCorrect": false,
+                "wrongHintBrief": "Show your CAD screenshot!"
+              }
+            ],
+            "positiveFeedback": "Great visual evidence!",
+            "socraticMiniHint": "Visitors will love it!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Code Storyteller",
+        "prompt": "Write your 3-line 'Bug I Solved' story (Symptom → Cause → Fix) for one of your projects!"
+      },
+      "sessionsRef": "Session 61 · Weeks 30–32",
+      "phase": "Portfolio & Showcase · Session 61",
+      "introStory": "Many parents and younger students don't know what `if/else` or `broadcast` means! Can you explain your code clearly without jargon?",
+      "helperPoster": {
+        "title": "Explaining Code Simply",
+        "subtitle": "Turn coder words into plain English:",
+        "items": [
+          {
+            "label": "`if / else`",
+            "detail": "'The computer checks the player's answer and chooses 1 of 2 paths.'"
+          },
+          {
+            "label": "`broadcast`",
+            "detail": "'One character sends a silent signal so the next scene starts on time.'"
+          },
+          {
+            "label": "`List + pick random`",
+            "detail": "'All possible answers live in a list, and the computer picks one slot at random.'"
+          },
+          {
+            "label": "`Wait Until [Sensor]`",
+            "detail": "'The robot pauses until it sees a hand, then spins the motor.'"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Translating code for non-coders; Structuring a debugging story; Explaining WeDo 2.0 + 3D"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "Privacy & Attribution Check Before Publishing",
+      "subtitle": "Run a strict Partner Privacy Audit (zero PII) and Attribution Audit before anyone views your portfolio.",
+      "accentColor": "rose",
+      "icon": "Lock",
+      "criterionIds": [
+        "11.2-cit"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict11-4-1",
+          "conceptTag": "privacy-audit-slide",
+          "conceptLabel": "Spotting PII in Screenshots",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy Audit",
+          "criterionId": "11.2-cit",
+          "oaId": "LO 2",
+          "saberBasico": "Auditing screenshots for PII",
+          "prompt": "You took a screenshot of your Scratch project for your portfolio slide. In the corner, your browser bookmark bar shows your full name and personal email address! What do you do?",
+          "contextCard": {
+            "badge": "Partner Audit Catch",
+            "title": "Screenshot review",
+            "body": "Always inspect the edges of screenshots!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Crop or blur out the browser bar (or retake in Scratch Full Screen) before putting it in the portfolio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leave it there—nobody reads corners anyway.",
+              "isCorrect": false,
+              "wrongHintBrief": "Anyone can read corners on a big projector or slide!"
+            },
+            {
+              "id": "c",
+              "text": "Zoom in on your email address.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never expose personal emails!"
+            }
+          ],
+          "positiveFeedback": "Eagle-eyed privacy audit! Scratch Full Screen screenshots look cleaner AND stay safer.",
+          "missionConnection": "Check every screenshot edge during your Partner Privacy Audit.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-4-1-1",
+              "stepTitle": "Step 1 · Why crop/retake?",
+              "question": "What risk comes from leaving a personal email in a shared slide?",
+              "clue": "Think ICT-2.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It exposes personal contact info (PII) to anyone viewing the portfolio.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It makes the slide load slower.",
+                  "isRightDirection": false,
+                  "feedback": "It's a privacy risk!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Spotting PII in Screenshots), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "On your portfolio title slide, which name format is safest if the showcase is shared beyond your classroom?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "First name + class (e.g. `Alex · Year 5B`) or your Scratch nickname.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Full name + street address + birth date.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never publish full PII!"
+              }
+            ],
+            "positiveFeedback": "Smart privacy!",
+            "socraticMiniHint": "Safe and proud!"
+          }
+        },
+        {
+          "id": "c-ict11-4-2",
+          "conceptTag": "credit-audit",
+          "conceptLabel": "Final Attribution Audit",
+          "type": "multiple_choice",
+          "typeLabel": "Attribution Audit",
+          "criterionId": "11.2-cit",
+          "oaId": "LO 2",
+          "saberBasico": "Checking Notes & Credits",
+          "prompt": "During the audit, your partner notices your Tour Quiz uses a guitar loop from a CC BY website and a sprite background a classmate drew, but Notes & Credits is empty. What do you do?",
+          "contextCard": {
+            "badge": "Credit Check",
+            "title": "ICT-6 meets ICT-11",
+            "body": "Give credit before showcase day!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Add clear credits right now in Scratch Notes & Credits AND on your portfolio slide.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Delete the credits section so nobody notices.",
+              "isCorrect": false,
+              "wrongHintBrief": "Always credit creators!"
+            },
+            {
+              "id": "c",
+              "text": "Write 'Found on Google'.",
+              "isCorrect": false,
+              "wrongHintBrief": "'Google' is a search engine, not the creator!"
+            }
+          ],
+          "positiveFeedback": "Ethical creator! Proper attribution honours everyone's work.",
+          "missionConnection": "Check all 3 Scratch projects for complete Notes & Credits.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-4-2-1",
+              "stepTitle": "Step 1 · Why not 'Found on Google'?",
+              "question": "Why is 'Found on Google' not a valid credit?",
+              "clue": "Think about who made it.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Google only searches—you must name the actual creator/site and license.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because Google is spelled wrong.",
+                  "isRightDirection": false,
+                  "feedback": "Credit the real author!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Final Attribution Audit), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If your ICT-10 robot was a team of 4, how should you credit it in your individual portfolio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Credit all teammates by first name and explain which parts you built/coded!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Say you built the entire robot all by yourself.",
+                "isCorrect": false,
+                "wrongHintBrief": "Honesty and teamwork go together!"
+              }
+            ],
+            "positiveFeedback": "Respectful teammate!",
+            "socraticMiniHint": "True IB/LOMLOE collaboration!"
+          }
+        },
+        {
+          "id": "c-ict11-4-3",
+          "conceptTag": "consent-photo",
+          "conceptLabel": "Photo Consent Check",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy Ethics",
+          "criterionId": "11.2-cit",
+          "oaId": "LO 2",
+          "saberBasico": "Asking before including classmates' faces",
+          "prompt": "You want to put a photo of your LEGO robot in your portfolio, and your classmate's face is right behind it. Before using that photo, what should you do?",
+          "contextCard": {
+            "badge": "Photo Etiquette",
+            "title": "Respecting others' privacy",
+            "body": "Remember ICT-2: we protect our friends' privacy too!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Ask your classmate first (or crop/angle the photo to focus on the robot) and follow school photo rules.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Post it without asking because it's your portfolio.",
+              "isCorrect": false,
+              "wrongHintBrief": "Always respect classmates' consent!"
+            },
+            {
+              "id": "c",
+              "text": "Tag their full name and phone number.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never share others' PII!"
+            }
+          ],
+          "positiveFeedback": "Thoughtful digital citizen! Respecting others' image is key.",
+          "missionConnection": "Aim the camera at the robot/screen for clean, privacy-safe photos.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-4-3-1",
+              "stepTitle": "Step 1 · Consent rule",
+              "question": "What is the easiest way to avoid privacy issues in robot photos?",
+              "clue": "Think framing.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Frame the shot closely on the LEGO robot and 3D part, or ask consent first.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Take photos in the dark.",
+                  "isRightDirection": false,
+                  "feedback": "Close framing on the robot looks great AND stays private!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Photo Consent Check), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Passed all 4 checks on the Pre-Launch Audit?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—Zero PII, Safe Screenshots, Full Credits, Working Links!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip the audit to save 5 minutes.",
+                "isCorrect": false,
+                "wrongHintBrief": "5 minutes of auditing prevents big mistakes!"
+              }
+            ],
+            "positiveFeedback": "Cleared for launch!",
+            "socraticMiniHint": "On to Showcase design!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Audit Passed",
+        "prompt": "What did your Partner Privacy & Credit Audit catch or confirm in your portfolio?"
+      },
+      "sessionsRef": "Session 62 · Weeks 30–32",
+      "phase": "Portfolio & Showcase · Session 62",
+      "introStory": "Just like real web developers run a security check before launch, we audit every slide and Scratch link for safety and credits!",
+      "helperPoster": {
+        "title": "Pre-Launch Audit Checklist",
+        "subtitle": "Partner checks these 4 items BEFORE Showcase:",
+        "items": [
+          {
+            "label": "1. Zero PII",
+            "detail": "No surnames, home addresses, phone numbers, or emails on slides."
+          },
+          {
+            "label": "2. Safe Screenshots",
+            "detail": "No browser tabs showing passwords or private chats."
+          },
+          {
+            "label": "3. Full Credits",
+            "detail": "Scratch Notes & Credits + Slide credits list every helper/CC source."
+          },
+          {
+            "label": "4. Working Links",
+            "detail": "Every Scratch link is Shared and opens cleanly."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Auditing screenshots for PII; Checking Notes & Credits; Asking before including classmates' faces"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "Designing the Showcase Booth & Presentation",
+      "subtitle": "Structure a crisp 90-second English pitch and make your slides/booth clean and accessible.",
+      "accentColor": "amber",
+      "icon": "Presentation",
+      "criterionIds": [
+        "11.3-pre"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict11-5-1",
+          "conceptTag": "slide-design",
+          "conceptLabel": "Clean, Accessible Slides",
+          "type": "multiple_choice",
+          "typeLabel": "Presentation Design",
+          "criterionId": "11.3-pre",
+          "oaId": "LO 3",
+          "saberBasico": "Readable slide layout and contrast",
+          "prompt": "Which portfolio slide layout is easiest for visitors to read from across the table?",
+          "contextCard": {
+            "badge": "Slide Makeover",
+            "title": "Compare Slide A vs. Slide B",
+            "body": "Slide A: 180 tiny yellow words on a bright white background. Slide B: 1 big title, 3 short bullets, dark text on light background, 1 clear screenshot."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Slide B — high contrast, large font, 3 short bullets, and 1 clear visual!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Slide A — tiny yellow text so you can fit an essay.",
+              "isCorrect": false,
+              "wrongHintBrief": "Low contrast and walls of text are unreadable!"
+            },
+            {
+              "id": "c",
+              "text": "A slide with 12 flashing GIFs covering the text.",
+              "isCorrect": false,
+              "wrongHintBrief": "Too distracting!"
+            }
+          ],
+          "positiveFeedback": "Designer eye! Clean layout + high contrast = accessible for everyone (UDL!).",
+          "missionConnection": "Keep each portfolio slide to ≤3 short bullets + 1 visual.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-5-1-1",
+              "stepTitle": "Step 1 · Why high contrast?",
+              "question": "Why avoid yellow text on a white slide?",
+              "clue": "Think of visibility.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Low contrast strains eyes and disappears on classroom projectors.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because yellow is forbidden in Google Slides.",
+                  "isRightDirection": false,
+                  "feedback": "It's about readability for all visitors!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Clean, Accessible Slides), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you embed a Scratch project or robot photo on a slide, what should you avoid?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Reading a long paragraph off the screen instead of looking at your audience.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Speaking clearly and smiling.",
+                "isCorrect": false,
+                "wrongHintBrief": "Speaking clearly and smiling are great!"
+              }
+            ],
+            "positiveFeedback": "Right! Slides support you—YOU tell the story!",
+            "socraticMiniHint": "Great presenter habit!"
+          }
+        },
+        {
+          "id": "c-ict11-5-2",
+          "conceptTag": "pitch-structure",
+          "conceptLabel": "The 90-Second Pitch",
+          "type": "multiple_choice",
+          "typeLabel": "Oral Communication",
+          "criterionId": "11.3-pre",
+          "oaId": "LO 3",
+          "saberBasico": "Hook, Demo, Bug, Takeaway",
+          "prompt": "You have 90 seconds to present your favourite project to a visitor. What is the most engaging order?",
+          "contextCard": {
+            "badge": "Pitch Timing",
+            "title": "Rehearsal in pairs",
+            "body": "Remember visitors love trying interactive things!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Hook (15s) → Live Interactive Demo (35s) → Bug Fixed (25s) → Citizenship Takeaway (15s).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Read every single Scratch block name out loud for 90 seconds.",
+              "isCorrect": false,
+              "wrongHintBrief": "Visitors will zone out!"
+            },
+            {
+              "id": "c",
+              "text": "Say 'Here is my laptop' and walk away.",
+              "isCorrect": false,
+              "wrongHintBrief": "Guide them through your story!"
+            }
+          ],
+          "positiveFeedback": "Pro pitch structure! Interactive demo right after the hook keeps visitors hooked.",
+          "missionConnection": "Rehearse your 90-second pitch once with a partner and a timer.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-5-2-1",
+              "stepTitle": "Step 1 · Why demo early?",
+              "question": "Why let the visitor try the demo within the first 20–30 seconds?",
+              "clue": "Think engagement.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Hands-on interaction grabs attention and makes your explanation meaningful.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To waste time.",
+                  "isRightDirection": false,
+                  "feedback": "Interactive demos are the highlight of an ICT showcase!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The 90-Second Pitch), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What should you have open on your Chromebook BEFORE visitors arrive at your booth?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Your portfolio deck + your Shared Scratch tab (reset at Green Flag!) ready to play.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "15 random games and a logged-out screen.",
+                "isCorrect": false,
+                "wrongHintBrief": "Prep your booth cleanly!"
+              }
+            ],
+            "positiveFeedback": "Booth ready!",
+            "socraticMiniHint": "Smooth, stress-free showcase!"
+          }
+        },
+        {
+          "id": "c-ict11-5-3",
+          "conceptTag": "nerves-plan",
+          "conceptLabel": "Handling Showcase Nerves",
+          "type": "multiple_choice",
+          "typeLabel": "Self-Management",
+          "criterionId": "11.3-pre",
+          "oaId": "LO 3",
+          "saberBasico": "Managing presentation nerves and tech glitches",
+          "prompt": "What if your Scratch game or Wi-Fi glitches for 5 seconds right in the middle of your presentation?",
+          "contextCard": {
+            "badge": "Plan B Mindset",
+            "title": "Tech happens!",
+            "body": "Even pro tech CEOs hit live demo glitches."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Stay calm, smile, show your backup screenshot/flowchart while reloading, and explain how it works!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Panic and close the Chromebook forever.",
+              "isCorrect": false,
+              "wrongHintBrief": "A quick reload or backup screenshot saves the day!"
+            },
+            {
+              "id": "c",
+              "text": "Blame the visitor for clicking wrong.",
+              "isCorrect": false,
+              "wrongHintBrief": "Stay gracious and calm!"
+            }
+          ],
+          "positiveFeedback": "Unshakeable presenter! Having a screenshot Plan B keeps you confident.",
+          "missionConnection": "Keep 1 screenshot of your working project on the slide just in case.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-5-3-1",
+              "stepTitle": "Step 1 · Tech Plan B",
+              "question": "Why keep a screenshot on your slide even if you plan a live demo?",
+              "clue": "Think resilience.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "If Wi-Fi drops, you can still explain your project clearly using the screenshot.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To hide your live project.",
+                  "isRightDirection": false,
+                  "feedback": "It's your safety net!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Handling Showcase Nerves), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "When a visitor finishes trying your project, what is a great closing question to ask them?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'Which part did you like best, or do you have any questions about how I coded it?'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'Leave now.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Be welcoming and curious!"
+              }
+            ],
+            "positiveFeedback": "Warm, confident host!",
+            "socraticMiniHint": "You're ready for Station 6!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Pitch Ready",
+        "prompt": "Write your 1-sentence opening Hook for your 90-second Showcase pitch!"
+      },
+      "sessionsRef": "Session 63 · Weeks 30–32",
+      "phase": "Portfolio & Showcase · Session 63",
+      "introStory": "Great presenters don't cram 200 words onto one slide! Let's design a clean booth and rehearse a 90-second pitch.",
+      "helperPoster": {
+        "title": "90-Second Showcase Pitch",
+        "subtitle": "4 simple beats for your presentation:",
+        "items": [
+          {
+            "label": "1. Hook (15s)",
+            "detail": "'Hi! Have you ever wondered...? I built a...'"
+          },
+          {
+            "label": "2. Live Demo (35s)",
+            "detail": "Let the visitor click/test your Scratch game or robot!"
+          },
+          {
+            "label": "3. Bug Fixed (25s)",
+            "detail": "'One challenge I solved was...'"
+          },
+          {
+            "label": "4. Takeaway (15s)",
+            "detail": "'My top Year 5 ICT lesson is...'"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Readable slide layout and contrast; Hook, Demo, Bug, Takeaway; Managing presentation nerves and tech glitches"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "Final Showcase & Next Steps to Year 6",
+      "subtitle": "Celebrate your Year 5 ICT journey, give kind peer feedback, and unlock the Digital Portfolio Studio!",
+      "accentColor": "teal",
+      "icon": "Award",
+      "criterionIds": [
+        "11.3-pre",
+        "11.1-cur"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict11-6-1",
+          "conceptTag": "peer-feedback-showcase",
+          "conceptLabel": "Kind, Specific Peer Feedback",
+          "type": "multiple_choice",
+          "typeLabel": "Community",
+          "criterionId": "11.3-pre",
+          "oaId": "LO 3",
+          "saberBasico": "Giving constructive showcase feedback",
+          "prompt": "You visit a classmate's showcase booth and play their Scratch Mystery. Which feedback note is **Kind, Specific, and Helpful**?",
+          "contextCard": {
+            "badge": "Feedback Sticky Note",
+            "title": "Showcase Gallery Walk",
+            "body": "Great feedback celebrates a specific detail and offers one gentle idea."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I loved how your `broadcast` switched the library backdrop smoothly! Maybe add a hint on Clue 2 so players know what to type.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Boring.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Unkind and unhelpful!"
+            },
+            {
+              "id": "c",
+              "text": "'Stuff.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Be specific so they know what worked!"
+            }
+          ],
+          "positiveFeedback": "Gold-standard peer feedback! Specific praise + one helpful tip.",
+          "missionConnection": "Leave 2 thoughtful feedback notes at classmates' booths today.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-6-1-1",
+              "stepTitle": "Step 1 · 3 parts of great feedback",
+              "question": "What makes that feedback note helpful?",
+              "clue": "Check tone + detail.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It names a specific coding detail it liked and gives one clear, kind suggestion.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It only criticizes.",
+                  "isRightDirection": false,
+                  "feedback": "Start with genuine appreciation!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Kind, Specific Peer Feedback), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "When someone gives YOU a helpful suggestion at your booth, how should you respond?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Say thank you and note it down as a future improvement!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Argue that your game is 100% perfect.",
+                "isCorrect": false,
+                "wrongHintBrief": "Feedback helps every creator grow!"
+              }
+            ],
+            "positiveFeedback": "Open, growth-minded creator!",
+            "socraticMiniHint": "Awesome attitude!"
+          }
+        },
+        {
+          "id": "c-ict11-6-2",
+          "conceptTag": "year5-synthesis",
+          "conceptLabel": "Connecting the Whole Year",
+          "type": "multiple_choice",
+          "typeLabel": "Synthesis",
+          "criterionId": "11.1-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Connecting citizenship, coding, and making",
+          "prompt": "Looking back at all 11 ICT units, how do **Digital Citizenship**, **Scratch Coding**, and **Maker Robotics** fit together?",
+          "contextCard": {
+            "badge": "Big Picture",
+            "title": "32 Weeks of ICT",
+            "body": "Think of the kind of digital creator you have become."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Citizenship keeps us safe & ethical, Coding lets us create interactive ideas, and Maker Lab brings them into the physical world!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "They have nothing to do with each other.",
+              "isCorrect": false,
+              "wrongHintBrief": "They all support responsible, creative problem-solving!"
+            },
+            {
+              "id": "c",
+              "text": "Only coding matters; safety doesn't.",
+              "isCorrect": false,
+              "wrongHintBrief": "Safety and ethics guide everything we build!"
+            }
+          ],
+          "positiveFeedback": "What a synthesis! Responsible + creative + hands-on.",
+          "missionConnection": "You're officially ready for Year 6 ICT!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-6-2-1",
+              "stepTitle": "Step 1 · Why all three?",
+              "question": "Why learn citizenship AND coding AND robotics?",
+              "clue": "Think of a complete creator.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "To build awesome digital and physical projects safely, ethically, and collaboratively.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Just to fill 64 sessions.",
+                  "isRightDirection": false,
+                  "feedback": "Every skill builds on the others!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Connecting the Whole Year), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which habit will help you MOST in Year 6 ICT (and beyond)?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Pause to plan, protect privacy & credit sources, and debug one step at a time when stuck!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Never test your work.",
+                "isCorrect": false,
+                "wrongHintBrief": "Testing and debugging are superpowers!"
+              }
+            ],
+            "positiveFeedback": "Spot on! Carry those habits into Year 6!",
+            "socraticMiniHint": "So proud of your Year 5 progress!"
+          }
+        },
+        {
+          "id": "c-ict11-6-3",
+          "conceptTag": "grand-finale",
+          "conceptLabel": "Unlocking the Portfolio Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Grand Finale",
+          "criterionId": "11.3-pre",
+          "oaId": "LO 3",
+          "saberBasico": "Completing Year 5 ICT",
+          "prompt": "Ready to enter the final **Year 5 Digital Portfolio Studio** to assemble your showcase plan and complete your Year 5 self-assessment?",
+          "contextCard": {
+            "badge": "Final Step",
+            "title": "ICT-11 Studio",
+            "body": "Celebrate everything you built across all 11 ICT units!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's review our curated artefacts, privacy/credit audit, and 90-second pitch!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No, delete the whole portfolio.",
+              "isCorrect": false,
+              "wrongHintBrief": "Celebrate your hard work!"
+            }
+          ],
+          "positiveFeedback": "Let's go! Year 5 ICT complete!",
+          "missionConnection": "Open the Year 5 Digital Portfolio Studio below.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict11-6-3-1",
+              "stepTitle": "Step 1 · Final check",
+              "question": "What 3 pillars will you check in the Studio?",
+              "clue": "Curation, Audit, Pitch.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Portfolio Curation, Privacy/Credit Audit, and 90-Second Showcase Pitch!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only font colors.",
+                  "isRightDirection": false,
+                  "feedback": "Content, safety, and communication!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict11-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking the Portfolio Studio), which answer above fits best?",
+              "clue": "Re-read the portfolio, privacy, and presentation guidelines carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict11-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "How do you feel about your ICT growth in Year 5?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Proud of the projects I built, the bugs I fixed, and the digital citizen I've become!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Ready to forget everything.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep building in Year 6!"
+              }
+            ],
+            "positiveFeedback": "Congratulations, Year 5 ICT Graduate!",
+            "socraticMiniHint": "Time for the Studio!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Year 5 Graduate",
+        "prompt": "What are you proudest of across all of Year 5 ICT (ICT-1 to ICT-11)?"
+      },
+      "sessionsRef": "Session 64 · Weeks 30–32",
+      "phase": "Portfolio & Showcase · Session 64",
+      "introStory": "You made it to Session 64—the grand finale of Year 5 ICT! Let's celebrate, appreciate classmates, and look ahead to Year 6.",
+      "helperPoster": {
+        "title": "Year 5 ICT · Mission Accomplished!",
+        "subtitle": "Look how far you've come across 32 weeks:",
+        "items": [
+          {
+            "label": "Citizenship",
+            "detail": "ICT-1, 2, 4, 6: Safe, kind, media-literate online."
+          },
+          {
+            "label": "Coding",
+            "detail": "ICT-7, 8, 9: Quizzes, branching mysteries, lists & odds in Scratch."
+          },
+          {
+            "label": "Maker Lab",
+            "detail": "ICT-10: LEGO WeDo 2.0 sensors + Tinkercad 3D printing."
+          },
+          {
+            "label": "Year 6 Ready",
+            "detail": "Curiosity, debugging persistence, and teamwork!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Giving constructive showcase feedback; Connecting citizenship, coding, and making; Completing Year 5 ICT"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Year 5 Digital Portfolio Studio",
+    "subtitle": "Choose your portfolio format and showcase story, and make 3 decisions on curation, privacy/credit audit, and your 90-second pitch.",
+    "intro": "Welcome to the ICT-11 Grand Finale Studio! Review your Digital Portfolio across the 3 rubric dimensions (Curation & Reflection, Privacy & Credit Audit, Showcase Pitch & Feedback) to complete Year 5 ICT.",
+    "formats": [
+      {
+        "id": "portfolio-slides",
+        "title": "Portfolio Slide Deck",
+        "subtitle": "Clean Google Slides / deck with 3 bullets + screenshot + links per project",
+        "icon": "Presentation",
+        "strengths": "Easy to present in 90 seconds with built-in Plan B screenshots."
+      },
+      {
+        "id": "portfolio-site",
+        "title": "Interactive Showcase Booth",
+        "subtitle": "Live Chromebook station with Shared Scratch tabs + LEGO robot demo",
+        "icon": "Globe",
+        "strengths": "Hands-on visitor experience for families and classmates."
+      },
+      {
+        "id": "portfolio-card",
+        "title": "Printed QR & Reflection Card",
+        "subtitle": "One-page printed table card with QR links, bug story, and pledge",
+        "icon": "FileText",
+        "strengths": "UDL-friendly offline/gallery-walk format for busy showcase halls."
+      }
+    ],
+    "topics": [
+      {
+        "id": "port-coder",
+        "title": "My Scratch & Debugging Journey",
+        "globalHook": "Every software engineer grows by building projects and debugging step by step.",
+        "personalHook": "Spotlight ICT-7 Tour, ICT-8 Mystery, and ICT-9 Odds + bugs you conquered!",
+        "badge": "Experience CS",
+        "emoji": "💻"
+      },
+      {
+        "id": "port-citizen",
+        "title": "My Digital Citizenship Growth",
+        "globalHook": "Tech only helps communities when creators protect privacy, truth, and kindness.",
+        "personalHook": "Highlight ICT-1/2/4/6 pledges, media checks, and your Year 6 promise.",
+        "badge": "Citizenship",
+        "emoji": "🛡️"
+      },
+      {
+        "id": "port-maker",
+        "title": "My Robotics & 3D Maker Story",
+        "globalHook": "Combining sensors, motors, and 3D printing solves real-world problems.",
+        "personalHook": "Feature your ICT-10 LEGO WeDo 2.0 helper robot and Tinkercad `.stl` part!",
+        "badge": "Maker Lab",
+        "emoji": "🤖"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-ict11-1",
+        "order": 1,
+        "title": "Portfolio curation & reflection (S59 & S61)",
+        "instruction": "Ensure your portfolio curates all Year 5 pillars with clear debugging stories:",
+        "rubricDimensionId": "rub-cur",
+        "criterionId": "11.1-cur",
+        "tip": "Level 4: curated Citizenship + 3 Scratch projects + Maker Robot, plus Symptom→Cause→Fix bug story.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "All Year 5 pillars + plain-English explanations + bug story",
+            "previewText": "Curated my Citizenship pledge, 3 Shared Scratch projects (Tour, Mystery, Odds), and WeDo+3D robot, each with a clear caption and a 3-step Symptom→Cause→Fix debug story!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Thoughtful, complete Year 5 curation.",
+            "imageSvgId": "port-curate",
+            "attribution": "ICT-11 Studio · Year 5 Curated Portfolio"
+          },
+          {
+            "id": "s1-3",
+            "label": "Curated main projects with clear captions",
+            "previewText": "Included citizenship, Scratch projects, and Maker robot with clear descriptions.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great curation; add a Symptom→Cause→Fix debug story for Level 4.",
+            "imageSvgId": "port-curate",
+            "attribution": "ICT-11 Studio · Portfolio Curation"
+          },
+          {
+            "id": "s1-2",
+            "label": "1–2 projects with vague captions",
+            "previewText": "Only included 1 project or wrote 'it was fun' without explaining how it works.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add all pillars and explain one bug you fixed!",
+            "imageSvgId": "port-audit",
+            "attribution": "ICT-11 Studio · Add depth"
+          },
+          {
+            "id": "s1-1",
+            "label": "Unlabelled drafts or broken links",
+            "previewText": "Dumped `Untitled` files or unshared Scratch 404 links.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Curate polished work and click Share in Scratch!",
+            "imageSvgId": "port-alert",
+            "attribution": "Studio Alert · Fix links & curation"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict11-2",
+        "order": 2,
+        "title": "Privacy & attribution audit (S60 & S62)",
+        "instruction": "Run the Pre-Launch Audit before sharing your portfolio:",
+        "rubricDimensionId": "rub-cit",
+        "criterionId": "11.2-cit",
+        "tip": "Level 4: zero PII (cropped screenshots, first name only), full Notes & Credits, and a Year 6 pledge.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Zero PII + cropped screenshots + full credits + Year 6 pledge",
+            "previewText": "Passed Partner Privacy Audit (first name/class only, cropped browser bars, robot-only photos), full Notes & Credits on every Scratch/3D item, and wrote my Year 6 digital pledge!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Exemplary digital citizenship in action.",
+            "imageSvgId": "port-audit",
+            "attribution": "ICT-11 Studio · Privacy & Credit Audit"
+          },
+          {
+            "id": "s2-3",
+            "label": "Zero PII and clear credits across projects",
+            "previewText": "Checked for personal info and credited external sounds/images and teammates.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Safe and respectful; add your Year 6 pledge for Level 4.",
+            "imageSvgId": "port-audit",
+            "attribution": "ICT-11 Studio · Audit Passed"
+          },
+          {
+            "id": "s2-2",
+            "label": "Mostly safe, missing credits on 1–2 items",
+            "previewText": "No passwords shown, though forgot Notes & Credits on a remixed sound or teammate.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add missing Notes & Credits before showcase!",
+            "imageSvgId": "port-curate",
+            "attribution": "ICT-11 Studio · Add credits"
+          },
+          {
+            "id": "s2-1",
+            "label": "Leaks PII (email/surname/address) or zero credits",
+            "previewText": "Full name/email visible in screenshot corner and no attribution.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Crop/blur PII immediately and add credits!",
+            "imageSvgId": "port-alert",
+            "attribution": "Studio Alert · Privacy risk"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict11-3",
+        "order": 3,
+        "title": "Showcase pitch & peer feedback (S63–S64)",
+        "instruction": "Prepare your 90-second English pitch and gallery-walk feedback:",
+        "rubricDimensionId": "rub-pre",
+        "criterionId": "11.3-pre",
+        "tip": "Level 4: clean ≤3-bullet slides, 90s Hook→Demo→Bug→Takeaway pitch + Plan B screenshot, kind specific feedback.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "90s Hook→Demo→Bug→Takeaway + clean slides + kind feedback",
+            "previewText": "Clean high-contrast slides (≤3 bullets), rehearsed 90s pitch with live demo + screenshot Plan B, and left kind, specific feedback at classmates' booths!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Confident, generous Year 5 ICT communicator!",
+            "imageSvgId": "port-stage",
+            "attribution": "ICT-11 Studio · Showcase Ready"
+          },
+          {
+            "id": "s3-3",
+            "label": "Clear English pitch, live demo & polite feedback",
+            "previewText": "Presented project clearly with a working demo and gave polite peer feedback.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great showcase; polish 90s pacing and Plan B screenshot for Level 4.",
+            "imageSvgId": "port-stage",
+            "attribution": "ICT-11 Studio · Showcase Pitch"
+          },
+          {
+            "id": "s3-2",
+            "label": "Reads notes quietly without live demo",
+            "previewText": "Read text off the slide without letting visitors try the project.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Let visitors try your demo right after your 15s Hook!",
+            "imageSvgId": "port-curate",
+            "attribution": "ICT-11 Studio · Engage visitors"
+          },
+          {
+            "id": "s3-1",
+            "label": "Unprepared booth or unkind/empty feedback",
+            "previewText": "Tiny unreadable text, broken tab, or unhelpful one-word peer notes.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Simplify slides, prep tabs, and write kind, specific notes.",
+            "imageSvgId": "port-alert",
+            "attribution": "Studio Alert · Prep booth"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 64 · Year 5 ICT Final Self-Assessment",
+      "dianaPrompt": "Rate yourself honestly on the 3 areas of your Digital Portfolio & Showcase and pick your Year 6 takeaway:",
+      "dianaAxes": [
+        {
+          "id": "diana-cur",
+          "label": "Portfolio curation & reflection"
+        },
+        {
+          "id": "diana-cit",
+          "label": "Privacy & attribution audit"
+        },
+        {
+          "id": "diana-pre",
+          "label": "90-second pitch & peer care"
+        }
+      ],
+      "exitTicketPrompt": "Year 5 Graduation Takeaway: What is the #1 ICT superpower you are taking into Year 6?",
+      "exitTicketChoices": [
+        "Protecting my privacy, passwords, and digital footprint—and being an Upstander online.",
+        "Planning first (flowcharts/storyboards) and debugging one block at a time with patience.",
+        "Designing responsibly: crediting creators, checking headlines, and auditing before sharing.",
+        "Combining coding (Scratch) and physical making (LEGO WeDo 2.0 + 3D printing) in teams."
+      ]
+    }
+  }
+}

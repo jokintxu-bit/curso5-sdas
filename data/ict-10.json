@@ -1,0 +1,1869 @@
+{
+  "id": "ict-10",
+  "code": "ICT-10",
+  "title": "Robots & 3D Makers",
+  "subtitle": "Design a helper robot for our school using LEGO Education WeDo 2.0 sensors/motors and a 3D-printed Tinkercad part.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "5.º de Primaria · Year 5",
+  "trimester": "Term 3 · 4 sessions",
+  "sessionsCount": 4,
+  "thread": "Maker Lab · LEGO WeDo 2.0 & 3D Printing",
+  "mission": {
+    "badge": "Mission ICT-10 · Maker Lab",
+    "headline": "Build a classroom Helper Robot—combining LEGO WeDo 2.0 robotics with a 3D-printed Tinkercad part!",
+    "contextStory": "Welcome to the Year 5 Maker Lab! We have 6 LEGO Education WeDo 2.0 sets, Chromebooks 1:1, and our classroom 3D printer. Working in small teams of 3–4, you will design a Helper Robot for our school, program its motor and Motion/Tilt sensors, model a custom 3D attachment in Tinkercad (like a badge, ramp, or holder), and debug your prototype for a live class demo!",
+    "challengeQuestion": "How can we combine LEGO WeDo 2.0 sensors and motors with a 3D-printed Tinkercad part to solve a real classroom need?",
+    "finalProductTitle": "Classroom Helper Robot (LEGO WeDo 2.0 + 3D-Printed Part)",
+    "finalProductDescription": "A working LEGO WeDo 2.0 robot programmed to react to Motion or Tilt sensors, paired with a flat-based, grouped 3D-printed Tinkercad part sized in millimetres, ready to demonstrate in ICT-11.",
+    "emotionalPause": "Sharing 6 robotics kits and a 3D printer takes patience and teamwork! If a Bluetooth hub disconnects or a 3D piece is 2 mm too tight, stay calm, swap roles fairly, and iterate.",
+    "campBaseNote": "Complete all 4 stations (Sessions 55–58) to unlock the Maker Lab Studio."
+  },
+  "glossary": [
+    {
+      "term": "Smart Hub (WeDo 2.0)",
+      "definition": "The Bluetooth brick with a power button and 2 ports that connects your LEGO motor and sensors to your Chromebook.",
+      "example": "Connecting Motor to Port A and Motion Sensor to Port B.",
+      "supportNote": "ES: Hub inteligente WeDo 2.0 (conexión Bluetooth)"
+    },
+    {
+      "term": "Motion & Tilt Sensors",
+      "definition": "Input devices: the Motion Sensor detects objects nearby; the Tilt Sensor detects which way the robot leans.",
+      "example": "Wait until Motion Sensor sees a hand, then turn the motor on!",
+      "supportNote": "ES: Sensor de movimiento y sensor de inclinación"
+    },
+    {
+      "term": "Motor & Power/Time",
+      "definition": "An output device that spins axles or wheels; you control its direction, power (1–10), and duration.",
+      "example": "Motor Power 6 → Wait 2 secs → Motor Stop.",
+      "supportNote": "ES: Motor, potencia y duración"
+    },
+    {
+      "term": "Workplane & Grouping (Ctrl+G)",
+      "definition": "In Tinkercad, the blue grid is the floor (Workplane); Grouping (`Ctrl+G`) fuses shapes into one solid 3D object.",
+      "example": "Grouping a base plate + text sign before exporting `.stl`.",
+      "supportNote": "ES: Plano de trabajo y Agrupar en Tinkercad"
+    },
+    {
+      "term": "Tolerance (mm)",
+      "definition": "Leaving a tiny extra gap (e.g. +0.5 mm) so a 3D-printed part slides onto LEGO or holds a pencil without jamming.",
+      "example": "Making a 9 mm hole for an 8 mm marker.",
+      "supportNote": "ES: Tolerancia de ajuste en milímetros"
+    },
+    {
+      "term": "Iteration & Prototype",
+      "definition": "Building a first test version, testing what fails, and improving the design step by step.",
+      "example": "Strengthening the robot's arm after it wobbled on test #1.",
+      "supportNote": "ES: Iteración y prototipo"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "LOMLOE-CD",
+      "code": "CD / Maker",
+      "title": "Physical Computing & 3D Design",
+      "description": "Program motors and sensors with LEGO WeDo 2.0 and design printable 3D parts in Tinkercad.",
+      "officialText": "LOMLOE CD (5.º Primaria): Prototype physical computing systems and 3D-printed solutions responsibly."
+    },
+    {
+      "id": "LOMLOE-STEM",
+      "code": "STEM",
+      "title": "Engineering Design & Testing",
+      "description": "Define a classroom problem, measure in millimetres, test sensor thresholds, and iterate.",
+      "officialText": "LOMLOE STEM (5.º Primaria): Apply engineering design, measurement, and iterative debugging."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Collaboration & Shared Resource Care",
+      "description": "Rotate team roles fairly across 6 shared WeDo 2.0 kits and respect safety rules.",
+      "officialText": "IB PYP ATL: Collaborate equitably in small teams and care for shared classroom hardware."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "10.1-plan",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · Mission & Team Care",
+      "oaTitle": "Define a helper robot mission and rotate roles on 6 shared kits",
+      "saberBasico": "Clear problem, team roles (Builder, Coder, 3D Designer, Tester), and careful LEGO piece inventory.",
+      "block": "Maker Lab · S55",
+      "descriptors": [
+        "CPSAA3",
+        "STEM3"
+      ],
+      "classroomRisk": "One student hogging the kit while others watch, or losing small LEGO axles.",
+      "teacherInterventionTip": "Use 10-minute role rotation timers and a tray lid for all loose LEGO pieces."
+    },
+    {
+      "id": "10.2-wedo",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 2 · WeDo 2.0 Sensors & Motors",
+      "oaTitle": "Program reactive behaviour using Motion/Tilt sensors and loops",
+      "saberBasico": "Event-driven `Wait Until [Sensor]` + motor power/direction + safe stop logic.",
+      "block": "Maker Lab · S56 & S58",
+      "descriptors": [
+        "STEM1",
+        "CD3"
+      ],
+      "classroomRisk": "Running motors at power 10 forever so gears pop off, or forgetting Motor Stop.",
+      "teacherInterventionTip": "Cap test power at 5–7 and require a clear stop condition."
+    },
+    {
+      "id": "10.3-3d",
+      "competencyId": "LOMLOE-STEM",
+      "oaId": "LO 3 · Tinkercad 3D Part & Integration",
+      "oaTitle": "Design a printable 3D part in mm and integrate with the robot",
+      "saberBasico": "Flat base on workplane, `Ctrl+G` grouping, realistic mm size + tolerance, and iterative testing.",
+      "block": "Maker Lab · S57–S58",
+      "descriptors": [
+        "STEM3",
+        "CD3",
+        "CCEC3"
+      ],
+      "classroomRisk": "Floating shapes in Tinkercad or 300 mm models that take 12 hours to print.",
+      "teacherInterventionTip": "Enforce max 60×60×40 mm per team part and inspect bottom view before `.stl` export."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-plan",
+      "criterionId": "10.1-plan",
+      "dimension": "Robot Mission & Teamwork (S55)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Unclear robot goal and unequal teamwork or careless kit handling."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Basic robot idea, though team roles or kit organisation need reminders."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Clear school helper mission, fair role rotation, and tidy WeDo 2.0 kit care."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Creative, practical helper mission with seamless 4-role rotation and zero lost parts."
+        }
+      ]
+    },
+    {
+      "id": "rub-wedo",
+      "criterionId": "10.2-wedo",
+      "dimension": "WeDo 2.0 Sensors & Motor Code (S56 & S58)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Motor does not run or runs uncontrollably without sensor input."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Motor spins on start, but sensor (`Wait Until`) reaction is missing or buggy."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Robot reacts reliably to Motion or Tilt sensor and stops cleanly."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Smooth sensor-driven loop with tuned motor power (4–7), sound/light feedback, and clean stop."
+        }
+      ]
+    },
+    {
+      "id": "rub-3d",
+      "criterionId": "10.3-3d",
+      "dimension": "Tinkercad 3D Part & Iteration (S57–S58)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "3D model has floating pieces, ungrouped parts, or impossible dimensions."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "3D part is grouped, though misses flat base or realistic mm tolerance."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Printable 3D part (≤60 mm, flat base, `Ctrl+G`) that supports the robot mission."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Precision-measured 3D part with smart tolerance, tested and refined after prototype feedback."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Robot Mission & LEGO WeDo 2.0 Kit Care",
+      "subtitle": "Plan a school helper robot and organise fair teamwork across our 6 shared LEGO WeDo 2.0 sets.",
+      "accentColor": "teal",
+      "icon": "Bot",
+      "criterionIds": [
+        "10.1-plan"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict10-1-1",
+          "conceptTag": "team-roles",
+          "conceptLabel": "Sharing 6 Kits Fairly",
+          "type": "multiple_choice",
+          "typeLabel": "Teamwork",
+          "criterionId": "10.1-plan",
+          "oaId": "LO 1",
+          "saberBasico": "Fair team role rotation",
+          "prompt": "Your group of 4 shares one LEGO WeDo 2.0 kit. One person builds the whole time while two others do nothing. What is the best fix?",
+          "contextCard": {
+            "badge": "Classroom Reality",
+            "title": "6 kits for the class",
+            "body": "Everyone deserves hands-on time with LEGO, code, and 3D design!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Rotate the 4 roles (Builder, Coder, 3D Designer, Tester) every 10–15 minutes so everyone contributes.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Take the kit apart and fight over pieces.",
+              "isCorrect": false,
+              "wrongHintBrief": "Breaking the kit stops all progress!"
+            },
+            {
+              "id": "c",
+              "text": "Only let the fastest builder touch anything.",
+              "isCorrect": false,
+              "wrongHintBrief": "Maker Lab is for everyone to learn."
+            }
+          ],
+          "positiveFeedback": "Awesome teamwork! Rotating roles keeps everyone engaged and learning.",
+          "missionConnection": "Set a 10-minute timer on your Chromebook to swap roles fairly.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict10-1-1-1",
+              "stepTitle": "Step 1 · Fair rotation",
+              "question": "Why rotate Builder, Coder, 3D Designer, and Tester?",
+              "clue": "Think about learning opportunities.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "So every student practices building, coding, 3D design, and testing.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "So the robot never gets finished.",
+                  "isRightDirection": false,
+                  "feedback": "Clear roles actually make teams faster!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict10-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Sharing 6 Kits Fairly), which answer above fits best?",
+              "clue": "Re-read the robotics and 3D design rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact maker rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict10-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Where should loose LEGO axles and gears sit while building?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Inside the sorting tray or tray lid—never loose on the edge of the desk.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "On the floor.",
+                "isCorrect": false,
+                "wrongHintBrief": "Floor pieces get stepped on or lost!"
+              }
+            ],
+            "positiveFeedback": "Spot on! Tray lid = zero lost pieces.",
+            "socraticMiniHint": "Great lab habit!"
+          }
+        },
+        {
+          "id": "c-ict10-1-2",
+          "conceptTag": "helper-mission",
+          "conceptLabel": "Choosing a Useful Mission",
+          "type": "multiple_choice",
+          "typeLabel": "Engineering Design",
+          "criterionId": "10.1-plan",
+          "oaId": "LO 1",
+          "saberBasico": "Defining a helper robot problem",
+          "prompt": "Which Helper Robot mission is realistic, useful, and fits LEGO WeDo 2.0 in 4 sessions?",
+          "contextCard": {
+            "badge": "Mission Scope",
+            "title": "4 sessions (S55–S58)",
+            "body": "We have 1 motor, 1 Motion Sensor, 1 Tilt Sensor, and 1 3D-printed part."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A Classroom Pencil/Recycling Helper that waves or opens a gate when the Motion Sensor detects a hand!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A 2-metre flying drone that carries desks upstairs.",
+              "isCorrect": false,
+              "wrongHintBrief": "WeDo 2.0 doesn't fly or lift heavy furniture!"
+            },
+            {
+              "id": "c",
+              "text": "A robot that does nothing when you press Start.",
+              "isCorrect": false,
+              "wrongHintBrief": "A helper robot should perform a useful action."
+            }
+          ],
+          "positiveFeedback": "Great engineering scope! Realistic, fun, and doable in 4 sessions.",
+          "missionConnection": "Pick a mission where a sensor triggers a motor + your 3D part.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict10-1-2-1",
+              "stepTitle": "Step 1 · Right-sized scope",
+              "question": "Why is a sensor-activated gate or dispenser a great WeDo 2.0 project?",
+              "clue": "Match the hardware we have.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It uses the Motion/Tilt sensor, 1 motor, and a custom 3D part cleanly.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because it needs 15 motors.",
+                  "isRightDirection": false,
+                  "feedback": "Our kits have 1 motor—design smartly around it!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict10-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Choosing a Useful Mission), which answer above fits best?",
+              "clue": "Re-read the robotics and 3D design rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact maker rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict10-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What are the 2 sensors inside each WeDo 2.0 kit?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Motion Sensor (distance) and Tilt Sensor (angle).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Temperature and GPS sensors.",
+                "isCorrect": false,
+                "wrongHintBrief": "WeDo 2.0 has Motion and Tilt sensors."
+              }
+            ],
+            "positiveFeedback": "Spot on! Motion + Tilt.",
+            "socraticMiniHint": "Know your hardware!"
+          }
+        },
+        {
+          "id": "c-ict10-1-3",
+          "conceptTag": "hub-connect",
+          "conceptLabel": "Connecting the Smart Hub",
+          "type": "multiple_choice",
+          "typeLabel": "Hardware Setup",
+          "criterionId": "10.1-plan",
+          "oaId": "LO 1",
+          "saberBasico": "Bluetooth pairing etiquette",
+          "prompt": "Six teams are all turning on their WeDo 2.0 Smart Hubs at the same time via Bluetooth. How do you make sure you connect to YOUR team's hub, not another table's?",
+          "contextCard": {
+            "badge": "Bluetooth Lab Tip",
+            "title": "6 hubs in one room",
+            "body": "If all hubs are named 'LPF2 Smart Hub', chaos happens!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Check your kit's numbered sticker/hub name in the WeDo 2.0 connection window before clicking Connect.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Click the first hub that pops up and hope for the best.",
+              "isCorrect": false,
+              "wrongHintBrief": "You might spin the robot across the room!"
+            },
+            {
+              "id": "c",
+              "text": "Turn off Bluetooth on the Chromebook.",
+              "isCorrect": false,
+              "wrongHintBrief": "WeDo 2.0 needs Bluetooth to talk to the hub."
+            }
+          ],
+          "positiveFeedback": "Smart lab etiquette! Always check your hub number/sticker.",
+          "missionConnection": "Write your team's Hub # on your planning sheet.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict10-1-3-1",
+              "stepTitle": "Step 1 · Pairing safely",
+              "question": "What happens if you connect to another team's Smart Hub?",
+              "clue": "Think about whose motor spins!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Your code will run on their desk instead of yours!",
+                  "isRightDirection": true,
+                  "feedback": "Yes—funny, but confusing!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing, Bluetooth only reaches 1 cm.",
+                  "isRightDirection": false,
+                  "feedback": "Bluetooth reaches across the classroom!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict10-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Connecting the Smart Hub), which answer above fits best?",
+              "clue": "Re-read the robotics and 3D design rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact maker rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict10-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What color is the light on a WeDo 2.0 Smart Hub when it is successfully connected?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Solid blue.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Flashing white forever.",
+                "isCorrect": false,
+                "wrongHintBrief": "Flashing white means it's still searching for a Chromebook."
+              }
+            ],
+            "positiveFeedback": "Right! Solid blue = connected.",
+            "socraticMiniHint": "Ready to code in Station 2!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Team Plan",
+        "prompt": "What is your Helper Robot's mission, and which role are you starting in today?"
+      },
+      "sessionsRef": "Session 55 · Weeks 28–29",
+      "phase": "Maker Lab · Session 55",
+      "introStory": "We have 6 LEGO Education WeDo 2.0 kits for the whole class! That means smart teamwork and piece care are superpower #1.",
+      "helperPoster": {
+        "title": "Maker Team Rules (6 Kits)",
+        "subtitle": "Every team of 3–4 rotates these 4 roles:",
+        "items": [
+          {
+            "label": "1. Builder",
+            "detail": "Assembles LEGO structure carefully on the tray lid."
+          },
+          {
+            "label": "2. WeDo Coder",
+            "detail": "Connects Smart Hub via Bluetooth and codes on Chromebook."
+          },
+          {
+            "label": "3. 3D Designer",
+            "detail": "Models the custom helper part in Tinkercad."
+          },
+          {
+            "label": "4. Tester & Care",
+            "detail": "Tests sensors, logs bugs, and checks zero pieces on the floor."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Fair team role rotation; Defining a helper robot problem; Bluetooth pairing etiquette"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Sensors, Motors & WeDo Coding",
+      "subtitle": "Program reactive behaviour with `Wait Until [Motion/Tilt]`, safe motor power, and `Motor Stop`.",
+      "accentColor": "sky",
+      "icon": "Cpu",
+      "criterionIds": [
+        "10.2-wedo"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict10-2-1",
+          "conceptTag": "wait-until-sensor",
+          "conceptLabel": "Reactive Sensor Logic",
+          "type": "multiple_choice",
+          "typeLabel": "WeDo Coding",
+          "criterionId": "10.2-wedo",
+          "oaId": "LO 2",
+          "saberBasico": "Wait Until sensor block",
+          "prompt": "You want your Helper Robot's arm to stay STILL until someone waves a hand in front of the Motion Sensor. Which block order works?",
+          "contextCard": {
+            "badge": "Sensor Logic",
+            "title": "Input → Process → Output",
+            "body": "Don't spin the motor before checking the sensor!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`Start` → `Wait Until [Motion Sensor]` → `Motor Power (5)` → `Motor On for (2) secs` → `Motor Stop`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`Start` → `Motor On` → `Forever`.",
+              "isCorrect": false,
+              "wrongHintBrief": "That ignores the Motion Sensor completely!"
+            },
+            {
+              "id": "c",
+              "text": "`Start` → `Motor Stop` (and nothing else).",
+              "isCorrect": false,
+              "wrongHintBrief": "Then it never moves!"
+            }
+          ],
+          "positiveFeedback": "Exact Input → Output robotics logic!",
+          "missionConnection": "Test your Motion Sensor distance (about 5–15 cm works best).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict10-2-1-1",
+              "stepTitle": "Step 1 · Why `Wait Until`?",
+              "question": "What does `Wait Until [Motion Sensor]` do before the motor turns on?",
+              "clue": "Think of a pause gate.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It pauses the script until an object is detected in front of the sensor.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It turns off the Smart Hub.",
+                  "isRightDirection": false,
+                  "feedback": "It just waits for the sensor trigger."
+                }
+              ]
+            },
+            {
+              "id": "s-ict10-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Reactive Sensor Logic), which answer above fits best?",
+              "clue": "Re-read the robotics and 3D design rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact maker rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict10-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you want the robot to stay ready for the NEXT classmate automatically, what should wrap your `Wait Until` → `Motor` sequence?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A `Forever` (repeat) loop.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nothing—make the teacher click Play every time.",
+                "isCorrect": false,
+                "wrongHintBrief": "A `Forever` loop keeps it ready automatically!"
+              }
+            ],
+            "positiveFeedback": "Spot on! `Forever` + `Wait Until` = automatic helper.",
+            "socraticMiniHint": "Clean robotics loop!"
+          }
+        },
+        {
+          "id": "c-ict10-2-2",
+          "conceptTag": "motor-power",
+          "conceptLabel": "Safe Motor Power",
+          "type": "multiple_choice",
+          "typeLabel": "Hardware Safety",
+          "criterionId": "10.2-wedo",
+          "oaId": "LO 2",
+          "saberBasico": "Tuning motor power 4-7",
+          "prompt": "On your first test, you set `Motor Power` to `10` and `Motor On for 5 secs`. The LEGO arm flies off across the table! What should you change first?",
+          "contextCard": {
+            "badge": "Debug Report",
+            "title": "Too fast, too long!",
+            "body": "Always test mechanisms gently first."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Lower `Motor Power` to `4` or `5` and shorten the time (e.g. `0.5–1.5 secs`), then test again.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Glue the LEGO bricks together permanently.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never glue school LEGO kits!"
+            },
+            {
+              "id": "c",
+              "text": "Increase power to `100`.",
+              "isCorrect": false,
+              "wrongHintBrief": "That would be even worse!"
+            }
+          ],
+          "positiveFeedback": "Smart engineering! Gentle power (4–6) protects gears and shows bugs clearly.",
+          "missionConnection": "Tune power and seconds in small steps (0.5 s at a time).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict10-2-2-1",
+              "stepTitle": "Step 1 · Tuning power",
+              "question": "Why test at Power 4–5 before going faster?",
+              "clue": "Think about gears and safety.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Lower speed prevents gears from popping and lets you observe the motion.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because Power 4 uses no battery.",
+                  "isRightDirection": false,
+                  "feedback": "It uses less force, making testing safer."
+                }
+              ]
+            },
+            {
+              "id": "s-ict10-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Safe Motor Power), which answer above fits best?",
+              "clue": "Re-read the robotics and 3D design rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact maker rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict10-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which block reverses a LEGO motor's direction (e.g. to close a gate after opening it)?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`Motor That Way` / `Motor This Way` (direction arrow block).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`Hub LED Color`.",
+                "isCorrect": false,
+                "wrongHintBrief": "That only changes the hub light."
+              }
+            ],
+            "positiveFeedback": "Right! Direction blocks open and close mechanisms.",
+            "socraticMiniHint": "Great control!"
+          }
+        },
+        {
+          "id": "c-ict10-2-3",
+          "conceptTag": "tilt-sensor",
+          "conceptLabel": "Using the Tilt Sensor",
+          "type": "multiple_choice",
+          "typeLabel": "Sensors",
+          "criterionId": "10.2-wedo",
+          "oaId": "LO 2",
+          "saberBasico": "Tilt Sensor directions",
+          "prompt": "How can a team use the **Tilt Sensor** in a Helper Robot?",
+          "contextCard": {
+            "badge": "Tilt Input",
+            "title": "Up, Down, Left, Right, Any",
+            "body": "Tilt works great as a physical joystick or lever!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Tip a LEGO lever left/right to choose mode (e.g. Tilt Left = spin clockwise; Tilt Right = stop/reverse).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Measure how loud the classroom is.",
+              "isCorrect": false,
+              "wrongHintBrief": "Tilt measures angle, not sound!"
+            },
+            {
+              "id": "c",
+              "text": "Print a 3D object directly from the Tilt Sensor.",
+              "isCorrect": false,
+              "wrongHintBrief": "3D printing happens on the 3D printer from Tinkercad `.stl`."
+            }
+          ],
+          "positiveFeedback": "Creative input! Tilt sensors make awesome physical switches.",
+          "missionConnection": "Choose Motion OR Tilt (or both!) for your robot.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict10-2-3-1",
+              "stepTitle": "Step 1 · What Tilt detects",
+              "question": "What physical change triggers the WeDo 2.0 Tilt Sensor?",
+              "clue": "Think of its name.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Tilting/leaning the sensor brick forward, back, left, or right.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Shining a flashlight on it.",
+                  "isRightDirection": false,
+                  "feedback": "Tilt senses gravity/angle, not light."
+                }
+              ]
+            },
+            {
+              "id": "s-ict10-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Using the Tilt Sensor), which answer above fits best?",
+              "clue": "Re-read the robotics and 3D design rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact maker rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict10-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If `Wait Until [Motion Sensor]` never triggers even when you wave your hand, what should you check?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Is the Motion Sensor plugged firmly into the Smart Hub, and is the hub solid blue?",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Throw the sensor away.",
+                "isCorrect": false,
+                "wrongHintBrief": "Check the plug and Bluetooth first!"
+              }
+            ],
+            "positiveFeedback": "Classic hardware debug check: plug + solid blue hub!",
+            "socraticMiniHint": "Troubleshooting pro!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Sensor Coder",
+        "prompt": "Which sensor (Motion or Tilt) does your robot use, and what motor power/time worked best?"
+      },
+      "sessionsRef": "Session 56 · Weeks 28–29",
+      "phase": "Maker Lab · Session 56",
+      "introStory": "A robot that just spins forever isn't smart—a REAL robot senses the world and reacts!",
+      "helperPoster": {
+        "title": "WeDo 2.0 Sensor Pattern",
+        "subtitle": "Code a smart reactive robot:",
+        "items": [
+          {
+            "label": "1. Wait for Input",
+            "detail": "`Wait Until [Motion Sensor sees object]` (or Tilt)."
+          },
+          {
+            "label": "2. Act Safely",
+            "detail": "`Motor Power (5)` → `Motor On for (1.5) secs`."
+          },
+          {
+            "label": "3. Stop / Reset",
+            "detail": "`Motor Stop` + optional Hub Light / Sound!"
+          },
+          {
+            "label": "Safety Tip",
+            "detail": "Start testing at Power 4–5, never Power 10!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Wait Until sensor block; Tuning motor power 4-7; Tilt Sensor directions"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Tinkercad 3D Custom Part & Printing",
+      "subtitle": "Model a custom 3D part in Tinkercad (mm scale, flat base, `Ctrl+G`) to upgrade your robot.",
+      "accentColor": "indigo",
+      "icon": "Box",
+      "criterionIds": [
+        "10.3-3d"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict10-3-1",
+          "conceptTag": "3d-size-mm",
+          "conceptLabel": "Measuring in Millimetres",
+          "type": "multiple_choice",
+          "typeLabel": "3D CAD",
+          "criterionId": "10.3-3d",
+          "oaId": "LO 3",
+          "saberBasico": "Millimetre scale and print time",
+          "prompt": "Tinkercad measures in millimetres (mm). You want a small sign or pencil scoop for your LEGO robot. Which size is realistic for our classroom 3D printer?",
+          "contextCard": {
+            "badge": "Scale Check",
+            "title": "10 mm = 1 cm",
+            "body": "A standard 2×4 LEGO brick is about 32 mm × 16 mm."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "45 mm × 25 mm × 15 mm (prints fast and fits LEGO scale!).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "450 mm × 250 mm × 150 mm.",
+              "isCorrect": false,
+              "wrongHintBrief": "That's 45 cm—bigger than the print bed!"
+            },
+            {
+              "id": "c",
+              "text": "1 mm × 1 mm × 1 mm.",
+              "isCorrect": false,
+              "wrongHintBrief": "Smaller than a grain of rice!"
+            }
+          ],
+          "positiveFeedback": "Spot on! 10 mm = 1 cm, so 45 mm is 4.5 cm—perfect LEGO companion scale.",
+          "missionConnection": "Always check the corner white-square dimensions in Tinkercad.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict10-3-1-1",
+              "stepTitle": "Step 1 · Converting mm to cm",
+              "question": "How many centimetres wide is a 50 mm 3D part?",
+              "clue": "Divide by 10.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "5 cm (50 mm ÷ 10) — great size for a LEGO attachment!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "50 cm.",
+                  "isRightDirection": false,
+                  "feedback": "500 mm is 50 cm!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict10-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Measuring in Millimetres), which answer above fits best?",
+              "clue": "Re-read the robotics and 3D design rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact maker rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict10-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If a marker is 10 mm thick and you design a 3D holder hole for it, what diameter should the hole be?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "10.5 mm or 11 mm (adding ~0.5–1 mm tolerance so it slides in!).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "9 mm.",
+                "isCorrect": false,
+                "wrongHintBrief": "9 mm is smaller than 10 mm—it won't fit!"
+              }
+            ],
+            "positiveFeedback": "Engineering tolerance unlocked!",
+            "socraticMiniHint": "Real CAD designers always add tolerance!"
+          }
+        },
+        {
+          "id": "c-ict10-3-2",
+          "conceptTag": "3d-flat-group",
+          "conceptLabel": "Flat Base & Grouping",
+          "type": "multiple_choice",
+          "typeLabel": "3D Printing Rules",
+          "criterionId": "10.3-3d",
+          "oaId": "LO 3",
+          "saberBasico": "Workplane grounding and Ctrl+G",
+          "prompt": "You placed a star on top of a nameplate in Tinkercad, but when you orbit under the Workplane, the nameplate is 3 mm in the air (`Z = 3`). What happens on the 3D printer?",
+          "contextCard": {
+            "badge": "Pre-Print Inspection",
+            "title": "Always orbit below the blue grid",
+            "body": "3D printers build layer-by-layer from Z = 0 up."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "The print fails into plastic spaghetti because it starts in mid-air! Drop it to `0` and `Ctrl+G` Group.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The printer floats plastic magically in the air.",
+              "isCorrect": false,
+              "wrongHintBrief": "Gravity pulls melted filament down!"
+            },
+            {
+              "id": "c",
+              "text": "Tinkercad fixes floating objects automatically when you close the tab.",
+              "isCorrect": false,
+              "wrongHintBrief": "You must set Z = 0 and Group (`Ctrl+G`) yourself!"
+            }
+          ],
+          "positiveFeedback": "Print-saver! Always press `D` (Drop to Workplane) and `Ctrl+G` before exporting.",
+          "missionConnection": "Inspect your model from the bottom and side views before `.stl` export.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict10-3-2-1",
+              "stepTitle": "Step 1 · Keyboard shortcut",
+              "question": "In Tinkercad, what does pressing `D` on a selected shape do?",
+              "clue": "Think 'Drop'.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Drops the shape cleanly onto the Workplane (Z = 0).",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Super handy shortcut."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Deletes the shape.",
+                  "isRightDirection": false,
+                  "feedback": "`Delete` deletes; `D` drops to the Workplane!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict10-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Flat Base & Grouping), which answer above fits best?",
+              "clue": "Re-read the robotics and 3D design rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact maker rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict10-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What does **Hole** + **Group (`Ctrl+G`)** do in Tinkercad?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Cuts an empty space/slot out of a solid shape!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Turns the whole screen black.",
+                "isCorrect": false,
+                "wrongHintBrief": "Hole shapes subtract material when grouped."
+              }
+            ],
+            "positiveFeedback": "Spot on! Solid + Hole + Group = custom cutouts!",
+            "socraticMiniHint": "Essential Tinkercad trick!"
+          }
+        },
+        {
+          "id": "c-ict10-3-3",
+          "conceptTag": "stl-export",
+          "conceptLabel": "Exporting for the Printer",
+          "type": "multiple_choice",
+          "typeLabel": "3D Workflow",
+          "criterionId": "10.3-3d",
+          "oaId": "LO 3",
+          "saberBasico": "Exporting .stl for slicing",
+          "prompt": "Your 3D part is flat on Z = 0, grouped, and sized at 50×30×12 mm. Which file format do you export from Tinkercad for the 3D printer slicer?",
+          "contextCard": {
+            "badge": "Export Button",
+            "title": "Top-right of Tinkercad",
+            "body": "Slicers turn 3D meshes into printer layers."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`.stl`",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`.mp3`",
+              "isCorrect": false,
+              "wrongHintBrief": "`.mp3` is audio!"
+            },
+            {
+              "id": "c",
+              "text": "`.sb3`",
+              "isCorrect": false,
+              "wrongHintBrief": "`.sb3` is a Scratch project!"
+            }
+          ],
+          "positiveFeedback": "Exactly! `.stl` is the universal 3D printing mesh format.",
+          "missionConnection": "Name your file clearly (e.g. `team3_pencil_scoop.stl`).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict10-3-3-1",
+              "stepTitle": "Step 1 · File formats",
+              "question": "Which file holds 3D geometry for a 3D printer?",
+              "clue": "Check Tinkercad's Export menu.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "`.stl` (or `.obj`).",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "`.docx`.",
+                  "isRightDirection": false,
+                  "feedback": "`.docx` is a Word document!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict10-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Exporting for the Printer), which answer above fits best?",
+              "clue": "Re-read the robotics and 3D design rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact maker rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict10-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Why should your `.stl` filename include your team name and part name (e.g. `team2_sign.stl`)?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "So the teacher knows whose part is on the 3D printer bed!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because `untitled.stl` prints faster.",
+                "isCorrect": false,
+                "wrongHintBrief": "Filenames don't change print speed, just organisation!"
+              }
+            ],
+            "positiveFeedback": "Clean lab organisation!",
+            "socraticMiniHint": "Teachers love clear filenames!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · 3D Designer",
+        "prompt": "What custom 3D part did you design in Tinkercad, and what are its exact mm dimensions?"
+      },
+      "sessionsRef": "Session 57 · Weeks 28–29",
+      "phase": "Maker Lab · Session 57",
+      "introStory": "Now let's combine LEGO robotics with our classroom 3D printer! Design a custom sign, tray, hook, or scoop in Tinkercad.",
+      "helperPoster": {
+        "title": "3D Print Checklist (Tinkercad)",
+        "subtitle": "Before exporting `.stl` for our 3D printer:",
+        "items": [
+          {
+            "label": "1. Flat Base",
+            "detail": "Orbit underneath—every bottom face sits on Z = 0 (Workplane)."
+          },
+          {
+            "label": "2. Realistic mm",
+            "detail": "Keep within ~60 × 60 × 40 mm so it prints in time!"
+          },
+          {
+            "label": "3. Tolerance",
+            "detail": "Add +0.5 mm gap for slots/holes that hold pencils or LEGO."
+          },
+          {
+            "label": "4. Group (Ctrl+G)",
+            "detail": "Select all shapes and Group into 1 solid colour/mesh."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Millimetre scale and print time; Workplane grounding and Ctrl+G; Exporting .stl for slicing"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "Maker Integration, Debug & Demo",
+      "subtitle": "Combine your LEGO WeDo 2.0 robot + 3D part, iterate on bugs, and prep for ICT-11!",
+      "accentColor": "emerald",
+      "icon": "Wrench",
+      "criterionIds": [
+        "10.2-wedo",
+        "10.3-3d"
+      ],
+      "challenges": [
+        {
+          "id": "c-ict10-4-1",
+          "conceptTag": "integration-debug",
+          "conceptLabel": "Fixing Mechanical Jamming",
+          "type": "multiple_choice",
+          "typeLabel": "Iterative Testing",
+          "criterionId": "10.3-3d",
+          "oaId": "LO 3",
+          "saberBasico": "Debugging physical + 3D fit",
+          "prompt": "You attach your 3D-printed sign to the LEGO motor arm, and now the arm hits the table and stalls! What is the smartest engineering iteration?",
+          "contextCard": {
+            "badge": "Integration Test",
+            "title": "Motor stalls when weighted",
+            "body": "Look at clearance and torque."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Raise the motor mount by 2 LEGO bricks (or trim/lighten the 3D arm) so it clears the table freely.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Force it with your hand while the motor grinds.",
+              "isCorrect": false,
+              "wrongHintBrief": "Grinding damages LEGO gears!"
+            },
+            {
+              "id": "c",
+              "text": "Delete the Motion Sensor.",
+              "isCorrect": false,
+              "wrongHintBrief": "The issue is physical clearance, not the sensor!"
+            }
+          ],
+          "positiveFeedback": "True engineering iteration! Adjusting clearance fixes mechanical stalls.",
+          "missionConnection": "Always test full motion slowly after adding a 3D part.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict10-4-1-1",
+              "stepTitle": "Step 1 · Clearance fix",
+              "question": "Why did the motor stall when hitting the table?",
+              "clue": "Think about blocked movement.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The desk blocked the arm's path; raising the mount gives clearance.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because Bluetooth ran out.",
+                  "isRightDirection": false,
+                  "feedback": "It's a physical obstacle."
+                }
+              ]
+            },
+            {
+              "id": "s-ict10-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Fixing Mechanical Jamming), which answer above fits best?",
+              "clue": "Re-read the robotics and 3D design rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact maker rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict10-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If a 3D-printed part is 0.5 mm too tight to slide onto a LEGO beam, what is the best fix?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Widen the slot by +0.5 mm in Tinkercad (tolerance) for the next iteration.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Hit it with a hammer.",
+                "isCorrect": false,
+                "wrongHintBrief": "Don't break the LEGO or the print!"
+              }
+            ],
+            "positiveFeedback": "Spot on! Tune tolerance in CAD.",
+            "socraticMiniHint": "Pro maker mindset!"
+          }
+        },
+        {
+          "id": "c-ict10-4-2",
+          "conceptTag": "wedo-demo",
+          "conceptLabel": "Reliable Live Demo",
+          "type": "multiple_choice",
+          "typeLabel": "Testing & QA",
+          "criterionId": "10.2-wedo",
+          "oaId": "LO 2",
+          "saberBasico": "3-in-a-row reliability test",
+          "prompt": "Before inviting classmates to see your Helper Robot, how do you prove it is truly demo-ready?",
+          "contextCard": {
+            "badge": "Reliability Standard",
+            "title": "No 'it worked once!'",
+            "body": "Live demos need repeatable reliability."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Run it 3 times in a row from start to finish (sensor trigger → action → clean reset) with zero manual nudging.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Test it once while holding it together with tape.",
+              "isCorrect": false,
+              "wrongHintBrief": "If it needs holding, reinforce the LEGO bricks!"
+            },
+            {
+              "id": "c",
+              "text": "Only show a drawing and keep the hub turned off.",
+              "isCorrect": false,
+              "wrongHintBrief": "Show the working prototype!"
+            }
+          ],
+          "positiveFeedback": "3-in-a-row rule! Reliable engineering shines in live demos.",
+          "missionConnection": "Take a quick photo or short clip of your working robot for your ICT-11 portfolio!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict10-4-2-1",
+              "stepTitle": "Step 1 · Why 3× test?",
+              "question": "Why test 3 times in a row instead of 1?",
+              "clue": "Catch hidden bugs.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "To confirm sensors, reset, and LEGO connections hold up repeatedly.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because WeDo 2.0 deletes code after 2 runs.",
+                  "isRightDirection": false,
+                  "feedback": "It catches loose bricks and logic bugs."
+                }
+              ]
+            },
+            {
+              "id": "s-ict10-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Reliable Live Demo), which answer above fits best?",
+              "clue": "Re-read the robotics and 3D design rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact maker rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict10-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Before returning your shared WeDo 2.0 kit, what MUST your team check?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Smart Hub, Motor, Motion Sensor, Tilt Sensor, and small parts are all cleanly back in the sorted tray.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Leave the hub turned on with batteries draining.",
+                "isCorrect": false,
+                "wrongHintBrief": "Disconnect and turn off the hub!"
+              }
+            ],
+            "positiveFeedback": "Responsible maker team!",
+            "socraticMiniHint": "All 6 kits stay ready for the next class!"
+          }
+        },
+        {
+          "id": "c-ict10-4-3",
+          "conceptTag": "ready-ict11",
+          "conceptLabel": "Onward to ICT-11!",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio Prep",
+          "criterionId": "10.3-3d",
+          "oaId": "LO 3",
+          "saberBasico": "Preparing Maker evidence for ICT-11",
+          "prompt": "In our final unit (ICT-11), you will build your Year 5 Digital Portfolio. What Maker evidence from ICT-10 belongs in it?",
+          "contextCard": {
+            "badge": "Portfolio Evidence",
+            "title": "Term 3 Showcase",
+            "body": "Families and teachers love seeing the design process!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A photo/video of your WeDo 2.0 robot, a screenshot of your sensor code + Tinkercad `.stl`, and 1 bug you solved!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Only an empty folder.",
+              "isCorrect": false,
+              "wrongHintBrief": "Show your work and your process!"
+            },
+            {
+              "id": "c",
+              "text": "Your Chromebook password.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never share passwords (ICT-1)!"
+            }
+          ],
+          "positiveFeedback": "Showcase-ready! Let's head to the Maker Lab Studio.",
+          "missionConnection": "Review your robot & 3D design in the Maker Lab Studio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict10-4-3-1",
+              "stepTitle": "Step 1 · What makes a great portfolio slide?",
+              "question": "Besides the final photo, what shows real learning?",
+              "clue": "Think about iteration.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Showing one bug or fit problem you solved!",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Process = real engineering."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Hiding all mistakes.",
+                  "isRightDirection": false,
+                  "feedback": "Mistakes fixed are proof of learning!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict10-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Onward to ICT-11!), which answer above fits best?",
+              "clue": "Re-read the robotics and 3D design rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact maker rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict10-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to unlock the **Maker Lab · WeDo 2.0 & 3D Studio**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Let's review our robot mission, sensor code, and 3D part.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, skip the 3D check.",
+                "isCorrect": false,
+                "wrongHintBrief": "Both WeDo and 3D make ICT-10 awesome!"
+              }
+            ],
+            "positiveFeedback": "Let's enter the Maker Lab Studio!",
+            "socraticMiniHint": "Great work, Makers!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Maker Pride",
+        "prompt": "What did your Helper Robot do best, and what was your favourite part of combining LEGO WeDo 2.0 with Tinkercad 3D?"
+      },
+      "sessionsRef": "Session 58 · Weeks 28–29",
+      "phase": "Maker Lab · Session 58",
+      "introStory": "Time to put the pieces together! Test your robot with the 3D attachment, fix any wobble or sensor bugs, and record a demo!",
+      "helperPoster": {
+        "title": "Maker Demo Checklist",
+        "subtitle": "Before packing up your kit for ICT-11:",
+        "items": [
+          {
+            "label": "1. Sensor Test",
+            "detail": "Motion/Tilt triggers motor reliably 3 times in a row."
+          },
+          {
+            "label": "2. 3D Fit Check",
+            "detail": "3D part attaches/works without jamming the LEGO motor."
+          },
+          {
+            "label": "3. Evidence",
+            "detail": "Take 1 photo/short video + save WeDo code for ICT-11 Showcase!"
+          },
+          {
+            "label": "4. Kit Check",
+            "detail": "Count key parts (Hub, Motor, 2 Sensors) back into tray."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Debugging physical + 3D fit; 3-in-a-row reliability test; Preparing Maker evidence for ICT-11"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Maker Lab · WeDo 2.0 & 3D Studio",
+    "subtitle": "Choose your Maker format and Helper Robot mission, and make 3 decisions on teamwork, WeDo 2.0 sensor code, and Tinkercad 3D design.",
+    "intro": "Welcome to the ICT-10 Maker Lab Studio! Review your Helper Robot prototype across the 3 rubric dimensions (Mission & Teamwork, WeDo 2.0 Sensors & Motors, Tinkercad 3D & Iteration) before saving evidence for ICT-11.",
+    "formats": [
+      {
+        "id": "wedo-3d-robot",
+        "title": "LEGO WeDo 2.0 + 3D Part",
+        "subtitle": "Working sensor-driven robot paired with a 3D-printed Tinkercad attachment",
+        "icon": "Bot",
+        "strengths": "Full hardware + CAD integration ready for the ICT-11 showcase."
+      },
+      {
+        "id": "wedo-code",
+        "title": "WeDo 2.0 Sensor Prototype",
+        "subtitle": "Reactive Motion/Tilt sensor robot with tuned motor power and sound/light",
+        "icon": "Cpu",
+        "strengths": "Solid physical computing build with clean 3-in-a-row reliability."
+      },
+      {
+        "id": "maker-blueprint",
+        "title": "Robot & 3D Design Blueprint",
+        "subtitle": "Role rotation log, WeDo block plan, and Tinkercad mm specification",
+        "icon": "FileText",
+        "strengths": "UDL-friendly engineering documentation and Plan B backup."
+      }
+    ],
+    "topics": [
+      {
+        "id": "robot-sorter",
+        "title": "Classroom Pencil / Recycling Helper",
+        "globalHook": "Automated sorters and dispensers reduce waste and keep shared spaces tidy.",
+        "personalHook": "Motion Sensor triggers a scoop/gate with a 3D-printed tray!",
+        "badge": "Classroom Helper",
+        "emoji": "♻️"
+      },
+      {
+        "id": "robot-guard",
+        "title": "Library Quiet / Door Monitor",
+        "globalHook": "Smart sensors in buildings save energy and remind people gently.",
+        "personalHook": "Motion or Tilt sensor waves a 3D-printed 'Welcome / Quiet' sign!",
+        "badge": "Smart Sign",
+        "emoji": "🚦"
+      },
+      {
+        "id": "robot-delivery",
+        "title": "Lab Supply Carrier",
+        "globalHook": "Warehouse robots use sensors to stop safely at the right station.",
+        "personalHook": "Carries erasers/markers in a 3D-printed basket and stops on Motion detect.",
+        "badge": "Carrier Bot",
+        "emoji": "🤖"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-ict10-1",
+        "order": 1,
+        "title": "Mission & team kit care (S55)",
+        "instruction": "Verify your helper mission and how your team shared the LEGO WeDo 2.0 kit:",
+        "rubricDimensionId": "rub-plan",
+        "criterionId": "10.1-plan",
+        "tip": "Level 4: practical school mission, 10-min rotation across all 4 roles, zero lost LEGO parts.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Practical mission + 4-role rotation + zero lost parts",
+            "previewText": "Our team rotated Builder, Coder, 3D Designer, and Tester every 10–15 min, checked our Hub # before pairing, and returned every piece to the tray.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Exemplary Maker Lab teamwork and kit care.",
+            "imageSvgId": "maker-wedo",
+            "attribution": "ICT-10 Studio · Teamwork & Kit Care"
+          },
+          {
+            "id": "s1-3",
+            "label": "Clear mission, fair roles, and tidy kit",
+            "previewText": "Clear helper mission, rotated roles fairly, and kept parts organised.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great teamwork; use strict rotation timers for Level 4.",
+            "imageSvgId": "maker-wedo",
+            "attribution": "ICT-10 Studio · Team Plan"
+          },
+          {
+            "id": "s1-2",
+            "label": "Basic idea, unequal building/coding turns",
+            "previewText": "One person did most of the building while others watched.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Rotate roles every 10 minutes so everyone builds and codes!",
+            "imageSvgId": "maker-sensors",
+            "attribution": "ICT-10 Studio · Rotate roles"
+          },
+          {
+            "id": "s1-1",
+            "label": "Unclear mission or careless kit handling",
+            "previewText": "No clear goal and loose LEGO pieces on the floor.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Define your mission and keep pieces in the tray lid.",
+            "imageSvgId": "maker-alert",
+            "attribution": "Studio Alert · Kit & Mission"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict10-2",
+        "order": 2,
+        "title": "WeDo 2.0 sensors & motor code (S56 & S58)",
+        "instruction": "Check your WeDo 2.0 sensor trigger, motor power, and stop logic:",
+        "rubricDimensionId": "rub-wedo",
+        "criterionId": "10.2-wedo",
+        "tip": "Level 4: `Forever` + `Wait Until [Motion/Tilt]`, safe power (4–7), clean `Motor Stop`, 3× reliable.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Reactive sensor loop + tuned power (4–7) + 3× reliable",
+            "previewText": "Uses `Forever` → `Wait Until [Motion/Tilt]`, tuned motor power (5) + duration, Hub light/sound feedback, and `Motor Stop`; passed 3× in a row!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Smooth, reliable physical computing.",
+            "imageSvgId": "maker-sensors",
+            "attribution": "ICT-10 Studio · Sensor Logic"
+          },
+          {
+            "id": "s2-3",
+            "label": "Working Motion/Tilt trigger and clean stop",
+            "previewText": "Robot reacts to sensor input and stops cleanly.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Solid sensor code; tune power and test 3× in a row for Level 4.",
+            "imageSvgId": "maker-sensors",
+            "attribution": "ICT-10 Studio · Sensor Logic"
+          },
+          {
+            "id": "s2-2",
+            "label": "Motor runs on Start without sensor input",
+            "previewText": "Motor spins on Play, ignoring Motion/Tilt sensors.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add `Wait Until [Motion/Tilt]` before the motor block!",
+            "imageSvgId": "maker-wedo",
+            "attribution": "ICT-10 Studio · Add sensor"
+          },
+          {
+            "id": "s2-1",
+            "label": "Motor stalls, runs at power 10 forever, or won't connect",
+            "previewText": "Uncontrolled power 10 pops gears or hub isn't connected.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Check solid blue Bluetooth and lower power to 5.",
+            "imageSvgId": "maker-alert",
+            "attribution": "Studio Alert · Motor/Hub check"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict10-3",
+        "order": 3,
+        "title": "Tinkercad 3D part & iteration (S57–S58)",
+        "instruction": "Verify your 3D-printed Tinkercad part and mechanical integration:",
+        "rubricDimensionId": "rub-3d",
+        "criterionId": "10.3-3d",
+        "tip": "Level 4: Z=0 flat base, ≤60 mm, +0.5 mm tolerance, `Ctrl+G`, `.stl` exported, iterated after fit test.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Z=0 flat base + ≤60 mm + tolerance + Ctrl+G + iterated fit",
+            "previewText": "Checked bottom view (Z=0), sized ≤60 mm with +0.5 mm tolerance, grouped with `Ctrl+G`, exported named `.stl`, and refined clearance after testing!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Precision CAD + real engineering iteration.",
+            "imageSvgId": "maker-3d",
+            "attribution": "ICT-10 Studio · 3D CAD & Integration"
+          },
+          {
+            "id": "s3-3",
+            "label": "Printable 3D part (≤60 mm, flat base, Ctrl+G)",
+            "previewText": "Flat base, grouped shapes, realistic mm dimensions for our robot.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great CAD; add tolerance check and clearance iteration for Level 4.",
+            "imageSvgId": "maker-3d",
+            "attribution": "ICT-10 Studio · 3D CAD"
+          },
+          {
+            "id": "s3-2",
+            "label": "Grouped, though missing flat base or wrong mm scale",
+            "previewText": "Part is either floating at Z>0 or way too big/tiny in mm.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Press `D` to drop to Workplane and check mm corners!",
+            "imageSvgId": "maker-sensors",
+            "attribution": "ICT-10 Studio · Fix Z=0 / mm"
+          },
+          {
+            "id": "s3-1",
+            "label": "Ungrouped floating shapes or mechanical jamming ignored",
+            "previewText": "Shapes aren't grouped and 3D part blocks the LEGO motor.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Group with `Ctrl+G` and adjust motor mount clearance.",
+            "imageSvgId": "maker-alert",
+            "attribution": "Studio Alert · 3D print check"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 58 · Maker Lab Self-Assessment",
+      "dianaPrompt": "Rate yourself honestly on the 3 areas of Robots & 3D Makers and pick your takeaway:",
+      "dianaAxes": [
+        {
+          "id": "diana-plan",
+          "label": "Teamwork & 6-kit care"
+        },
+        {
+          "id": "diana-wedo",
+          "label": "WeDo 2.0 sensors & motors"
+        },
+        {
+          "id": "diana-3d",
+          "label": "Tinkercad 3D & iteration"
+        }
+      ],
+      "exitTicketPrompt": "Final Maker Takeaway: Which engineering habit will you showcase in ICT-11 (Digital Portfolio)?",
+      "exitTicketChoices": [
+        "Rotate team roles fairly every 10–15 minutes and keep all LEGO pieces in the tray lid.",
+        "Test motors gently (power 4–6) with `Wait Until [Sensor]` before speeding up.",
+        "Always check Z=0 flat base, mm dimensions (+0.5 mm tolerance), and `Ctrl+G` before `.stl` export.",
+        "Test prototypes 3 times in a row and iterate when a mechanism jams."
+      ]
+    }
+  }
+}
