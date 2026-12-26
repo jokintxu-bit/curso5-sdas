@@ -40,6 +40,101 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'media-alert') {
+    return (
+      <div className="my-2 overflow-hidden rounded-2xl border-2 border-amber-300 bg-amber-50 p-4 shadow-sm">
+        <div className="flex items-start gap-3">
+          <span className="text-2xl" aria-hidden="true">📣</span>
+          <div className="space-y-1 text-sm text-amber-950">
+            <p className="font-bold uppercase tracking-wide text-amber-800">
+              Media Check · Check Before You Share
+            </p>
+            <p>
+              Is it a hidden ad, a sensational headline, or a remix without credit? Pause, verify the source, and give proper attribution!
+            </p>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (
+    imageId === 'media-ads' ||
+    imageId === 'media-remix' ||
+    imageId === 'media-headline'
+  ) {
+    return (
+      <div className="my-2 flex justify-center">
+        <svg
+          viewBox="0 0 320 120"
+          className="h-28 w-full max-w-sm rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 via-white to-amber-50 p-2 shadow-sm"
+          role="img"
+          aria-label="Media literacy illustration"
+        >
+          <rect x="18" y="18" width="90" height="84" rx="12" fill="#E0E7FF" stroke="#6366F1" strokeWidth="2" />
+          <text x="63" y="48" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#312E81">AD / NEWS</text>
+          <rect x="30" y="58" width="66" height="10" rx="4" fill="#A5B4FC" />
+          <rect x="30" y="74" width="46" height="10" rx="4" fill="#C7D2FE" />
+          <circle cx="160" cy="60" r="26" fill="#FEF3C7" stroke="#F59E0B" strokeWidth="2.5" />
+          <text x="160" y="65" textAnchor="middle" fontSize="18" fontWeight="bold" fill="#B45309">?</text>
+          <rect x="212" y="18" width="90" height="84" rx="12" fill="#D1FAE5" stroke="#10B981" strokeWidth="2" />
+          <text x="257" y="48" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#065F46">REMIX &amp; CC</text>
+          <rect x="224" y="58" width="66" height="10" rx="4" fill="#6EE7B7" />
+          <text x="257" y="84" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#047857">Credit Author</text>
+        </svg>
+      </div>
+    );
+  }
+
+  if (imageId === 'tour-alert') {
+    return (
+      <div className="my-2 overflow-hidden rounded-2xl border-2 border-emerald-300 bg-emerald-50 p-4 shadow-sm">
+        <div className="flex items-start gap-3">
+          <span className="text-2xl" aria-hidden="true">🧭</span>
+          <div className="space-y-1 text-sm text-emerald-950">
+            <p className="font-bold uppercase tracking-wide text-emerald-800">
+              Tour Debug · Check Your Scratch Logic
+            </p>
+            <p>
+              Trace each block step by step: check your <code className="rounded bg-emerald-100 px-1">ask [...] and wait</code>, <code className="rounded bg-emerald-100 px-1">if / else</code> branch, and <code className="rounded bg-emerald-100 px-1">score</code> variable!
+            </p>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (
+    imageId === 'tour-facts' ||
+    imageId === 'tour-blocks' ||
+    imageId === 'tour-3d'
+  ) {
+    return (
+      <div className="my-2 flex justify-center">
+        <svg
+          viewBox="0 0 320 120"
+          className="h-28 w-full max-w-sm rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 via-white to-sky-50 p-2 shadow-sm"
+          role="img"
+          aria-label="Interactive tour and Scratch coding illustration"
+        >
+          <rect x="16" y="20" width="88" height="24" rx="8" fill="#F59E0B" />
+          <text x="60" y="36" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#FFFFFF">when clicked</text>
+          <rect x="16" y="48" width="104" height="24" rx="8" fill="#0EA5E9" />
+          <text x="68" y="64" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#FFFFFF">ask &amp; wait</text>
+          <rect x="16" y="76" width="96" height="24" rx="8" fill="#10B981" />
+          <text x="64" y="92" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#FFFFFF">if / else +1</text>
+          <circle cx="176" cy="54" r="24" fill="#E0F2FE" stroke="#0284C7" strokeWidth="2.5" />
+          <path d="M176 34 C166 34 160 42 160 50 C160 62 176 74 176 74 C176 74 192 62 192 50 C192 42 186 34 176 34 Z" fill="#EF4444" />
+          <circle cx="176" cy="49" r="5" fill="#FFFFFF" />
+          <rect x="220" y="22" width="84" height="76" rx="12" fill="#ECFDF5" stroke="#059669" strokeWidth="2" />
+          <text x="262" y="50" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#065F46">TOUR GUIDE</text>
+          <text x="262" y="68" textAnchor="middle" fontSize="10" fill="#047857">Facts + 3D</text>
+          <text x="262" y="84" textAnchor="middle" fontSize="10" fill="#047857">Souvenir</text>
+        </svg>
+      </div>
+    );
+  }
+
   if (imageId === 'privacy-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

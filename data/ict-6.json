@@ -1,0 +1,2623 @@
+{
+  "id": "ict-6",
+  "code": "ICT-6",
+  "title": "Information & Media Literacy",
+  "subtitle": "Spot media influence in ads, remix creative work responsibly with credit, and look beyond headlines.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "5.º de Primaria · Year 5",
+  "trimester": "Term 2 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Common Sense Digital Citizenship · How We Express Ourselves",
+  "mission": {
+    "badge": "Mission ICT-6 · Media & Remix Studio",
+    "headline": "Look beyond headlines and create a Responsible Remix with proper credit!",
+    "contextStory": "Every day we see ads disguised as fun videos, remixed memes or Scratch projects, and dramatic news headlines that only tell half the story. Media creators frame information on purpose to influence what we buy or think. In this 6-session unit, you will analyze ads, remix creative work responsibly by citing the original creator, and rewrite a one-sided headline with real context.",
+    "challengeQuestion": "How does spotting media framing, respecting creative credit, and looking beyond headlines help us think independently?",
+    "finalProductTitle": "Responsible Remix (with Citation) & Reformulated Headline",
+    "finalProductDescription": "A two-part media literacy product: (1) a responsible remix of an existing creative work that cites the original creator and adds your own creative twist, and (2) a headline rewritten with real context instead of sensational framing.",
+    "emotionalPause": "Respecting other creators' work—giving credit when we remix a Scratch sprite, song, or photo—is how fair creative communities thrive.",
+    "campBaseNote": "Complete all 6 stations (Sessions 31–36) to unlock the Media & Remix Studio."
+  },
+  "glossary": [
+    {
+      "term": "Media Influence & Sponsored Ad",
+      "definition": "Ways ads, influencers, or media messages try to persuade you to buy, click, or believe something—sometimes disguised as normal videos.",
+      "example": "A YouTuber saying 'This drink is the best ever!' with a tiny '#ad' tag in the description.",
+      "supportNote": "ES: Influencia mediática y publicidad encubierta"
+    },
+    {
+      "term": "Copyright & Attribution (Credit)",
+      "definition": "Respecting the creator of a photo, music track, or Scratch project by checking permission/license and naming the original author.",
+      "example": "'Background music by OpenGameArt (CC BY 4.0) — remixed by Alex.'",
+      "supportNote": "ES: Derechos de autor y atribución / cita de fuente"
+    },
+    {
+      "term": "Responsible Remix",
+      "definition": "Taking existing creative work (with permission or Creative Commons/Scratch license), adding your own new idea, and citing the original source.",
+      "example": "Remixing a Scratch maze game by adding two new levels and crediting the original coder in Notes & Credits.",
+      "supportNote": "ES: Remix responsable · Carpool: Remixing content"
+    },
+    {
+      "term": "Media Frame",
+      "definition": "The angle or 'window' a headline or article chooses to show—highlighting one part of a story while hiding other important facts.",
+      "example": "Showing 'SCHOOL BANS PHONES!' without explaining it's only during class hours so students can focus.",
+      "supportNote": "ES: Encuadre mediático (cómo se cuenta una noticia)"
+    },
+    {
+      "term": "Looking Beyond Headlines",
+      "definition": "Reading the full article, checking who wrote it, and comparing sources before believing or sharing a headline.",
+      "example": "Reading past 'SCHOOL CUTS BREAK!' to discover break moved 10 minutes earlier for sports.",
+      "supportNote": "ES: Mirar más allá del titular"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CD-LOMLOE",
+      "title": "Media Literacy, Attribution & Critical Thinking (LOMLOE)",
+      "officialText": "Analyze persuasive advertising, respect intellectual property and Creative Commons attribution when remixing, and evaluate media framing critically."
+    },
+    {
+      "id": "ATL-CD",
+      "title": "IB PYP ATL · Critical Thinking & Debate",
+      "officialText": "Deconstruct hidden and overt advertising messages and debate how media influences choices."
+    },
+    {
+      "id": "ATL-EC",
+      "title": "IB PYP ATL · Ethics, Creativity & Research",
+      "officialText": "Create a responsible remix with clear attribution and investigate media frames to rewrite headlines with balanced context."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "6.1-ads",
+      "competencyId": "ATL-CD",
+      "oaId": "LO1",
+      "oaTitle": "Analyze advertising and hidden media influence in videos and feeds",
+      "saberBasico": "S31–32 · Critical thinking & Debate: spotting ads and persuasive techniques (Carpool: Media messages / Ads around us)",
+      "block": "Media Literacy · S31–32",
+      "descriptors": [
+        "CCL3",
+        "CD4",
+        "ATL-Critical-Thinking"
+      ],
+      "classroomRisk": "Not noticing sponsored influencer posts or '#ad' tags disguised as regular reviews.",
+      "teacherInterventionTip": "Ask: 'Who paid for this message, and what do they want you to buy or feel?'"
+    },
+    {
+      "id": "6.2-rem",
+      "competencyId": "ATL-EC",
+      "oaId": "LO2",
+      "oaTitle": "Create a responsible remix that adds original value and cites the source",
+      "saberBasico": "S33–34 · Ethics & Creativity: copyright, Creative Commons, and remixing responsibly (Carpool: Remixing content / Sharing our creations)",
+      "block": "Media Literacy · S33–34",
+      "descriptors": [
+        "CD3",
+        "CCEC3",
+        "ATL-Ethics"
+      ],
+      "classroomRisk": "Changing one color on someone else's Scratch project and claiming 'I made 100% of this!' without credit.",
+      "teacherInterventionTip": "Require two things in every remix: (1) visible attribution of the original creator, and (2) meaningful new creative change."
+    },
+    {
+      "id": "6.3-frm",
+      "competencyId": "CD-LOMLOE",
+      "oaId": "LO3",
+      "oaTitle": "Identify media framing and rewrite sensational headlines with real context",
+      "saberBasico": "S35–36 · Research & Critical thinking: looking beyond headlines and adding context (Carpool: Headlines at home / What's behind the headline?)",
+      "block": "Media Literacy · S35–36",
+      "descriptors": [
+        "CCL1",
+        "CCL3",
+        "CD4"
+      ],
+      "classroomRisk": "Believing or sharing a dramatic headline without reading the article or checking missing facts.",
+      "teacherInterventionTip": "Ask: 'What fact did the headline leave out, and how does the story look when you add it back?'"
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-ads",
+      "criterionId": "6.1-ads",
+      "dimension": "Spotting media & ad influence (S31–32)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Misses obvious ads or assumes influencer posts are unbiased."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Spots TV ads but misses hidden '#ad' or sponsored gaming posts."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Identifies overt and hidden ads and explains what they want you to do."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Analyzes persuasive tricks in ads critically during debate."
+        }
+      ]
+    },
+    {
+      "id": "rub-rem",
+      "criterionId": "6.2-rem",
+      "dimension": "Responsible remix & citation",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Copies someone else's work with no changes and no credit."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Adds a small change or mentions a site vaguely without real attribution."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Creates a meaningful remix and cites the original creator clearly."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Creates an original remix with clear source citation and respectful license awareness."
+        }
+      ]
+    },
+    {
+      "id": "rub-frm",
+      "criterionId": "6.3-frm",
+      "dimension": "Headline context & framing",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Accepts dramatic headlines at face value."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Notices a headline sounds dramatic without finding the missing context."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Rewrites the headline accurately adding the missing real context."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains how the original frame distorted the story and writes a balanced, contextual headline."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-media-ads-s31",
+      "order": 1,
+      "title": "Spotting Media Influence (Part 1)",
+      "subtitle": "Uncover how ads and sponsored posts try to influence what you buy or think",
+      "phase": "Critical Thinking (Session 31 · ATL)",
+      "sessionsRef": "Session 31 · Carpool: Media messages",
+      "icon": "Search",
+      "accentColor": "sky",
+      "criterionIds": [
+        "6.1-ads"
+      ],
+      "oaIds": [
+        "LO1"
+      ],
+      "saberBasicoSummary": "Critical thinking: spotting media influence and disguised sponsored content.",
+      "introStory": "In Session 31 we look at media messages all around us! Sometimes an ad is obvious (a TV commercial), and sometimes it wears a disguise—like a gamer saying 'This headset changed my life! #sponsored'.",
+      "helperPoster": {
+        "title": "Classroom Poster · Spotting Media Influence (S31)",
+        "subtitle": "Ask: Who made this, and why?",
+        "items": [
+          {
+            "label": "OBVIOUS ADS",
+            "detail": "Commercials, banners, and pre-roll video ads clearly selling a product."
+          },
+          {
+            "label": "DISGUISED ADS",
+            "detail": "Influencer unboxings, '#ad' / '#sponsored' tags, or 'Paid Partnership' labels."
+          },
+          {
+            "label": "CARPOOL TALK (HOME)",
+            "detail": "Ask at home: 'What media message tried to persuade us today?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict6-1-1",
+          "conceptTag": "spot-sponsored-ad",
+          "conceptLabel": "Recognize a disguised sponsored ad in an influencer video",
+          "type": "source-reading",
+          "typeLabel": "Ad Detective (S31)",
+          "criterionId": "6.1-ads",
+          "oaId": "LO1",
+          "saberBasico": "S31 · Critical thinking: spotting hidden media influence",
+          "prompt": "Your favorite gaming creator makes a 10-minute video saying: 'I'm just hanging out trying these new MegaCrisps—honestly the best snack in history!' In tiny gray letters at the bottom it says 'Paid Partnership'. What is this?",
+          "contextCard": {
+            "badge": "Session 31 · Media Check",
+            "title": "Paid Partnership",
+            "body": "Companies pay creators to make ads look like friendly advice."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A disguised sponsored ad: the snack company paid the creator to promote the chips.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Unbiased scientific research on snacks.",
+              "isCorrect": false,
+              "wrongHintBrief": "Paid partnerships are ads, not independent science."
+            },
+            {
+              "id": "c",
+              "text": "A Scratch remix.",
+              "isCorrect": false,
+              "wrongHintBrief": "That's a commercial sponsorship."
+            }
+          ],
+          "positiveFeedback": "Ad spotted! Always check for '#ad' or 'Paid Partnership' before trusting a creator's review.",
+          "missionConnection": "You'll use this critical eye in the Session 32 advertising debate.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-1-1-1",
+              "stepTitle": "Step 1 · Check the tiny label",
+              "question": "What does 'Paid Partnership' mean?",
+              "clue": "Someone paid for it.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The company paid the creator to promote the product.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Pick the first option."
+                },
+                {
+                  "id": "s1b",
+                  "text": "It's free science.",
+                  "isRightDirection": false,
+                  "feedback": "Paid partnerships are ads."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Recognize a disguised sponsored ad in an influencer video), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-1-1",
+            "type": "source-reading",
+            "typeLabel": "Reinforcement · Why hide ads?",
+            "prompt": "Why do brands pay influencers instead of only running normal TV commercials?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Because kids trust their favorite creators like friends and may not notice it's an ad.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because TV doesn't have sound.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's about trust and persuasion."
+              },
+              {
+                "id": "rc",
+                "text": "Because ads are illegal on TV.",
+                "isCorrect": false,
+                "wrongHintBrief": "Both exist; influencer ads feel more personal."
+              }
+            ],
+            "positiveFeedback": "Smart media insight!",
+            "socraticMiniHint": "Personal trust makes sponsored posts persuasive."
+          }
+        },
+        {
+          "id": "c-ict6-1-2",
+          "conceptTag": "persuasion-tricks",
+          "conceptLabel": "Identify emotional persuasion tricks used in advertising",
+          "type": "classification",
+          "typeLabel": "Ad Tricks (S31)",
+          "criterionId": "6.1-ads",
+          "oaId": "LO1",
+          "saberBasico": "S31 · How ads use emotion, music, and 'everyone has it' pressure",
+          "prompt": "An ad for new sneakers shows zero details about how durable they are—just cool music, slow-motion jumps, and kids cheering: 'Don't be the only one without AirZooms!' What trick is it using?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Emotional & peer-pressure persuasion: making you feel left out unless you buy the sneakers, without giving real facts.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Honest consumer testing.",
+              "isCorrect": false,
+              "wrongHintBrief": "It gives zero facts about quality or durability."
+            },
+            {
+              "id": "c",
+              "text": "Responsible remixing.",
+              "isCorrect": false,
+              "wrongHintBrief": "That's an ad persuasion trick."
+            }
+          ],
+          "positiveFeedback": "Sharp analysis! Ads often sell a feeling ('be cool, don't miss out') instead of real product facts.",
+          "missionConnection": "This will sharpen your arguments in Session 32.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-1-2-1",
+              "stepTitle": "Step 1 · Look for real facts",
+              "question": "Does the ad tell you if the sneakers last long or feel comfortable?",
+              "clue": "No real facts.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—it only pushes 'don't be the only one without them!'",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, lots of lab data.",
+                  "isRightDirection": false,
+                  "feedback": "There's zero quality data—just emotion."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Identify emotional persuasion tricks used in advertising), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-1-2",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Food ad trick",
+            "prompt": "Why do cereal boxes put bright cartoon mascots at eye level on supermarket shelves?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "To catch kids' eyes and persuade families to buy sugary cereal.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "To teach math.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's marketing design."
+              },
+              {
+                "id": "rc",
+                "text": "To protect privacy.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's an advertising trick."
+              }
+            ],
+            "positiveFeedback": "Offline media literacy too!",
+            "socraticMiniHint": "Packaging is media design."
+          }
+        },
+        {
+          "id": "c-ict6-1-3",
+          "conceptTag": "carpool-s31",
+          "conceptLabel": "Discuss 'Media messages' at home",
+          "type": "decision",
+          "typeLabel": "Carpool: Media Messages (S31)",
+          "criterionId": "6.1-ads",
+          "oaId": "LO1",
+          "saberBasico": "S31 · Carpool Conversation: Media messages",
+          "prompt": "Which Carpool Conversation question helps your family spot media influence together?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S31",
+            "title": "Media messages",
+            "body": "Ask who created the message and what they want you to do."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'When we see an ad or unboxing video, let's ask: Who made this, what do they want us to buy, and what did they leave out?'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Let's buy everything in the commercials so we fit in.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Ads are meant to be questioned, not obeyed."
+            },
+            {
+              "id": "c",
+              "text": "'Ads only appear on billboards.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Ads appear in apps, games, YouTube, and stores."
+            }
+          ],
+          "positiveFeedback": "Three golden media questions! Next in Session 32, we debate advertising messages.",
+          "missionConnection": "Bring these questions to Session 32.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-1-3-1",
+              "stepTitle": "Step 1 · Check the 3 questions",
+              "question": "Which option asks who made it, what they want, and what they left out?",
+              "clue": "First option.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first option.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Buy everything.",
+                  "isRightDirection": false,
+                  "feedback": "Critical thinkers question ads."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Discuss 'Media messages' at home), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-1-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Toy ad",
+            "prompt": "A toy ad shows a plastic robot flying across a room—with tiny text 'Robot does not actually fly.' Why?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "The ad uses camera tricks to make the toy look way better than it is in real life.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "The robot really flies.",
+                "isCorrect": false,
+                "wrongHintBrief": "The tiny disclaimer admits it doesn't!"
+              },
+              {
+                "id": "rc",
+                "text": "It's a mistake.",
+                "isCorrect": false,
+                "wrongHintBrief": "Special effects are used on purpose in ads."
+              }
+            ],
+            "positiveFeedback": "Always read the fine print!",
+            "socraticMiniHint": "Special effects can exaggerate toys."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Ad Spotter",
+        "prompt": "Describe one ad or '#sponsored' post you noticed recently and what feeling it tried to sell."
+      }
+    },
+    {
+      "id": "e2-ads-debate-s32",
+      "order": 2,
+      "title": "Spotting Media Influence (Part 2) · Debate",
+      "subtitle": "Debate advertising messages and tell helpful info from persuasive hype",
+      "phase": "Debate (Session 32 · ATL)",
+      "sessionsRef": "Session 32 · Carpool: Ads around us",
+      "icon": "Megaphone",
+      "accentColor": "amber",
+      "criterionIds": [
+        "6.1-ads"
+      ],
+      "oaIds": [
+        "LO1"
+      ],
+      "saberBasicoSummary": "Debate: analyzing advertising messages (formative assessment S31–32).",
+      "introStory": "In Session 32 we hold our Advertising Debate! Are all ads bad, or do ads help us learn about new things—as long as they are honest and clearly labeled? Let's analyze real ad messages together.",
+      "helperPoster": {
+        "title": "Classroom Poster · Ad Debate (S32)",
+        "subtitle": "Fair info vs. Tricky hype",
+        "items": [
+          {
+            "label": "FAIR AD",
+            "detail": "Clearly labeled 'Ad', shows real price/features, doesn't pretend to be a friend's neutral review."
+          },
+          {
+            "label": "TRICKY AD",
+            "detail": "Hides '#ad', uses fake countdowns ('1 left!'), or targets kids with hidden loot boxes."
+          },
+          {
+            "label": "CARPOOL TALK (HOME)",
+            "detail": "Ask at home: 'Where did we see ads around us today?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict6-2-1",
+          "conceptTag": "ad-debate-analysis",
+          "conceptLabel": "Present a critical, balanced analysis in the ad debate",
+          "type": "decision",
+          "typeLabel": "Ad Debate (S32)",
+          "criterionId": "6.1-ads",
+          "oaId": "LO1",
+          "saberBasico": "S32 · Debate: analyzing advertising messages (formative check S31–32)",
+          "prompt": "During the Session 32 debate, which student gives a Level 4 analysis of advertising?",
+          "contextCard": {
+            "badge": "Session 32 · Formative Check",
+            "title": "Debate Quality",
+            "body": "Look for clear reasoning about transparency and persuasion."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Ads aren't always bad if they show real facts and a clear AD label, but hidden influencer ads and fake countdowns trick kids by pretending to be neutral advice.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Every single ad should be illegal and nobody should ever sell anything.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Not balanced—businesses need ways to share products honestly."
+            },
+            {
+              "id": "c",
+              "text": "'Ads never influence me at all!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Ads influence everyone unless we actively spot their tricks."
+            }
+          ],
+          "positiveFeedback": "Level 4 analysis! Distinguishes honest, labeled ads from sneaky hidden persuasion.",
+          "missionConnection": "This critical thinking carries straight into headline analysis in Sessions 35–36.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-2-1-1",
+              "stepTitle": "Step 1 · Compare arguments",
+              "question": "Which student explains the difference between honest labeled ads and sneaky hidden ads?",
+              "clue": "First student.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first student.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The 'illegal' student.",
+                  "isRightDirection": false,
+                  "feedback": "Too extreme."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Present a critical, balanced analysis in the ad debate), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-2-1",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Fake scarcity",
+            "prompt": "An online shop flashes: 'ONLY 1 LEFT! 14 PEOPLE LOOKING NOW!' every time you refresh the page. What is that?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A fake urgency ad trick pushing you to buy fast.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A real-time emergency.",
+                "isCorrect": false,
+                "wrongHintBrief": "Resetting on refresh proves it's a timer trick."
+              },
+              {
+                "id": "rc",
+                "text": "Responsible remixing.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's a marketing trick."
+              }
+            ],
+            "positiveFeedback": "Fake scarcity busted!",
+            "socraticMiniHint": "Timers that reset are sales tricks."
+          }
+        },
+        {
+          "id": "c-ict6-2-2",
+          "conceptTag": "in-game-ads",
+          "conceptLabel": "Spot persuasive ads inside free games",
+          "type": "case-analysis",
+          "typeLabel": "Game Ads (S32)",
+          "criterionId": "6.1-ads",
+          "oaId": "LO1",
+          "saberBasico": "S32 · Recognizing ads and loot-box persuasion in games",
+          "prompt": "A free game lets you play for 2 minutes, then pops up: 'Watch this 30-second ad OR buy the Super-Mega-Box to continue!' What is happening?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The game uses interruption and reward-ads as its business model—it's good to recognize how 'free' games make money.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The game is broken.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's intentional monetization design."
+            },
+            {
+              "id": "c",
+              "text": "It's a Scratch school project.",
+              "isCorrect": false,
+              "wrongHintBrief": "School Scratch projects don't have commercial ads."
+            }
+          ],
+          "positiveFeedback": "Smart consumer! Knowing how 'free' games earn money helps you decide when to close them.",
+          "missionConnection": "Connects back to ICT-1 (Design Tricks) too!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-2-2-1",
+              "stepTitle": "Step 1 · How 'free' games earn",
+              "question": "How does a 'free' game with video ads make money?",
+              "clue": "From your ad views or box purchases.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "From players watching ads or buying boxes.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "By magic.",
+                  "isRightDirection": false,
+                  "feedback": "Ad views earn money for the company."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Spot persuasive ads inside free games), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-2-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Check before buying",
+            "prompt": "Before spending real money or coins in a game, what should you do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Pause and ask a parent—never make in-app purchases without permission.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Tap 'Buy' quickly.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always ask a parent first."
+              },
+              {
+                "id": "rc",
+                "text": "Use someone else's card.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never!"
+              }
+            ],
+            "positiveFeedback": "Safe and smart!",
+            "socraticMiniHint": "Always ask a parent before any purchase."
+          }
+        },
+        {
+          "id": "c-ict6-2-3",
+          "conceptTag": "carpool-s32",
+          "conceptLabel": "Map 'Ads around us' in daily life",
+          "type": "classification",
+          "typeLabel": "Carpool: Ads Around Us (S32)",
+          "criterionId": "6.1-ads",
+          "oaId": "LO1",
+          "saberBasico": "S32 · Carpool Conversation: Ads around us",
+          "prompt": "In 'Ads around us', a family counts ads on their way to school and online. Which list shows they noticed BOTH offline and online ads?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S32",
+            "title": "Ads around us",
+            "body": "Ads are everywhere—buses, apps, videos, and stores."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Bus-stop posters, radio jingles, pre-roll YouTube ads, and '#sponsored' posts in a sports app.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Only TV commercials.",
+              "isCorrect": false,
+              "wrongHintBrief": "Ads are in way more places than TV!"
+            },
+            {
+              "id": "c",
+              "text": "None—there are no ads anymore.",
+              "isCorrect": false,
+              "wrongHintBrief": "Ads are everywhere once you look."
+            }
+          ],
+          "positiveFeedback": "Sharp eyes everywhere! Next in Sessions 33–34, we learn how to Remix Responsibly.",
+          "missionConnection": "Get ready to create in Station 3!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-2-3-1",
+              "stepTitle": "Step 1 · Check variety",
+              "question": "Which list spots ads on streets, radio, AND apps?",
+              "clue": "First list.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first list.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only TV.",
+                  "isRightDirection": false,
+                  "feedback": "Look beyond TV."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Map 'Ads around us' in daily life), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-2-3",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Fact vs. ad",
+            "prompt": "A magazine has a page titled 'Sponsored Content: Why Brand X Juice Is Magic'. Is that independent news?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—'Sponsored Content' means Brand X paid for that page.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, it's 100% neutral news.",
+                "isCorrect": false,
+                "wrongHintBrief": "'Sponsored' always means paid ad."
+              },
+              {
+                "id": "rc",
+                "text": "It's a science textbook.",
+                "isCorrect": false,
+                "wrongHintBrief": "Paid brand pages are ads."
+              }
+            ],
+            "positiveFeedback": "Good label check!",
+            "socraticMiniHint": "'Sponsored' = paid advertisement."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Ad Radar",
+        "prompt": "Where was the sneakiest ad you spotted this week, and how did you recognize it?"
+      }
+    },
+    {
+      "id": "e3-remix-ethics-s33",
+      "order": 3,
+      "title": "Remix Responsibly (Part 1) · Credit",
+      "subtitle": "Respect other creators' work—check permissions and always cite the original source",
+      "phase": "Ethics (Session 33 · ATL)",
+      "sessionsRef": "Session 33 · Carpool: Remixing content",
+      "icon": "BookOpen",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "6.2-rem"
+      ],
+      "oaIds": [
+        "LO2"
+      ],
+      "saberBasicoSummary": "Ethics: respecting copyright, Creative Commons, and giving proper attribution when remixing.",
+      "introStory": "In Session 33 we prepare for our coding and media projects! In Scratch and Creative Commons, remixing is awesome—people share art, code, and music so others can build on it. But there is one golden rule: ALWAYS credit the original creator!",
+      "helperPoster": {
+        "title": "Classroom Poster · Copyright & Credit (S33)",
+        "subtitle": "Remixing is sharing—stealing without credit is plagiarism",
+        "items": [
+          {
+            "label": "CHECK PERMISSION",
+            "detail": "Use Creative Commons (CC) or Scratch Remix-friendly assets—never random copyrighted Google Images."
+          },
+          {
+            "label": "CITE THE SOURCE",
+            "detail": "Write clearly: Who made it + Title/Link + What you changed."
+          },
+          {
+            "label": "ADD YOUR TWIST",
+            "detail": "Don't just copy-paste! Add new levels, voices, art, or code."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict6-3-1",
+          "conceptTag": "citation-required",
+          "conceptLabel": "Choose a responsible remix that respects copyright and cites the source",
+          "type": "case-analysis",
+          "typeLabel": "Credit Check (S33)",
+          "criterionId": "6.2-rem",
+          "oaId": "LO2",
+          "saberBasico": "S33 · Ethics: respecting creative work of others",
+          "prompt": "Three students use a backdrop and sprite from another coder's Scratch project. Remembering our rubric ('cites the source'), which student remixes responsibly?",
+          "contextCard": {
+            "badge": "Session 33 · Remix Ethics",
+            "title": "Scratch Notes & Credits",
+            "body": "Scratch even has a 'Notes and Credits' box on purpose!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Sofia remixes the project, adds 3 new quiz questions and her own voiceover, and writes in Notes & Credits: 'Original template by @CoderLeo, remixed with new questions & audio by Sofia.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Marco downloads the sprites, re-uploads them as a brand-new project, and writes '100% made by me!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Hiding the original creator and claiming 100% credit is plagiarism."
+            },
+            {
+              "id": "c",
+              "text": "Tom grabs a copyrighted Disney movie clip without permission and puts no credit.",
+              "isCorrect": false,
+              "wrongHintBrief": "Copyrighted clips without permission + no credit violate creative rules."
+            }
+          ],
+          "positiveFeedback": "Responsible remixer! Sofia adds original value AND gives clear credit to @CoderLeo.",
+          "missionConnection": "You will follow this exact standard in your Remix product and in Experience CS (ICT-7–9)!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-3-1-1",
+              "stepTitle": "Step 1 · Check credit + change",
+              "question": "Which student gave clear credit to @CoderLeo AND added her own new content?",
+              "clue": "Sofia.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sofia.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Marco.",
+                  "isRightDirection": false,
+                  "feedback": "Marco claimed '100% made by me' without credit."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Choose a responsible remix that respects copyright and cites the source), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-3-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Free photo banks",
+            "prompt": "You need a photo of a castle for your Scratch tour (ICT-7). Where should you look?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A Creative Commons / public domain library (like Wikimedia Commons or Scratch library) and write the author credit.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Take any random copyrighted photo and erase the watermark.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never erase watermarks or steal copyrighted photos."
+              },
+              {
+                "id": "rc",
+                "text": "Guess a URL.",
+                "isCorrect": false,
+                "wrongHintBrief": "Use safe open-license banks."
+              }
+            ],
+            "positiveFeedback": "Clean attribution!",
+            "socraticMiniHint": "Use CC/public domain banks + cite author."
+          }
+        },
+        {
+          "id": "c-ict6-3-2",
+          "conceptTag": "fair-creative-commons",
+          "conceptLabel": "Understand what Creative Commons (CC) allows",
+          "type": "classification",
+          "typeLabel": "License Lab (S33)",
+          "criterionId": "6.2-rem",
+          "oaId": "LO2",
+          "saberBasico": "S33 · Understanding Creative Commons permissions",
+          "prompt": "A musician shares a song under 'CC BY 4.0' (Creative Commons Attribution). What does 'BY' mean?",
+          "options": [
+            {
+              "id": "a",
+              "text": "You are allowed to use and remix the song for free, AS LONG AS you give credit ('BY') to the creator.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "You must pay 1,000€.",
+              "isCorrect": false,
+              "wrongHintBrief": "Creative Commons is free to use under its rules."
+            },
+            {
+              "id": "c",
+              "text": "You must pretend you wrote the song yourself.",
+              "isCorrect": false,
+              "wrongHintBrief": "'BY' means credit the original creator!"
+            }
+          ],
+          "positiveFeedback": "License pro! Look for CC BY or CC0 when picking music and images for ICT projects.",
+          "missionConnection": "Great prep for ICT-7 (Adding images and sound in Scratch).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-3-2-1",
+              "stepTitle": "Step 1 · Decode 'BY'",
+              "question": "In 'CC BY', what does 'BY' remind you to say?",
+              "clue": "'Made BY [Creator's Name]!'",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Credit who it was made BY!",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Buy it for 1,000€.",
+                  "isRightDirection": false,
+                  "feedback": "CC BY is free with attribution."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Understand what Creative Commons (CC) allows), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-3-2",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Own work",
+            "prompt": "If YOU draw your own sprite in Scratch or design your own 3D model in Tinkercad, who owns it?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "You are the creator—and you can choose if others may remix it with credit!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nobody.",
+                "isCorrect": false,
+                "wrongHintBrief": "Original creators hold rights to their work."
+              },
+              {
+                "id": "rc",
+                "text": "Only a random website.",
+                "isCorrect": false,
+                "wrongHintBrief": "You created it!"
+              }
+            ],
+            "positiveFeedback": "You're a creator too!",
+            "socraticMiniHint": "Respect others' work just like you want yours respected."
+          }
+        },
+        {
+          "id": "c-ict6-3-3",
+          "conceptTag": "carpool-s33",
+          "conceptLabel": "Discuss 'Remixing content' with family",
+          "type": "decision",
+          "typeLabel": "Carpool: Remixing Content (S33)",
+          "criterionId": "6.2-rem",
+          "oaId": "LO2",
+          "saberBasico": "S33 · Carpool Conversation: Remixing content",
+          "prompt": "In your Carpool Conversation 'Remixing content', your parents ask: 'Isn't remixing just copying?' What is the best answer?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S33",
+            "title": "Remixing content",
+            "body": "Remixing has existed in music, art, and coding for decades!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Copying hides the original author and adds nothing new. Responsible remixing credits the original creator and transforms it with your own ideas!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Yes, remixing is just stealing.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Responsible remixing is legal and creative when licensed and credited."
+            },
+            {
+              "id": "c",
+              "text": "'There's no difference between copying and remixing.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Credit + transformation make all the difference."
+            }
+          ],
+          "positiveFeedback": "Clear, smart explanation! Next in Session 34, you create your own responsible remix.",
+          "missionConnection": "Ready for Session 34!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-3-3-1",
+              "stepTitle": "Step 1 · Two differences",
+              "question": "What two things separate a responsible remix from copying?",
+              "clue": "Credit + new ideas.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Citing the creator + adding your own new ideas.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Transformation and credit matter."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Discuss 'Remixing content' with family), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-3-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Remix example",
+            "prompt": "Which is a great example of a responsible remix?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Taking a CC-licensed poem, illustrating it with your own drawings, and crediting the poet.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Printing a book and putting your name on the cover.",
+                "isCorrect": false,
+                "wrongHintBrief": "That's copying without credit."
+              },
+              {
+                "id": "rc",
+                "text": "Deleting the author's name.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always keep the author's name."
+              }
+            ],
+            "positiveFeedback": "Creative and ethical!",
+            "socraticMiniHint": "Transform + credit."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Credit Habit",
+        "prompt": "Where can you check for 'Notes and Credits' or Creative Commons licenses when using images or sounds for ICT?"
+      }
+    },
+    {
+      "id": "e4-remix-create-s34",
+      "order": 4,
+      "title": "Remix Responsibly (Part 2) · Create",
+      "subtitle": "Transform an existing work with your own creative twist and full attribution",
+      "phase": "Creativity (Session 34 · ATL)",
+      "sessionsRef": "Session 34 · Carpool: Sharing our creations",
+      "icon": "Sparkles",
+      "accentColor": "teal",
+      "criterionIds": [
+        "6.2-rem"
+      ],
+      "oaIds": [
+        "LO2"
+      ],
+      "saberBasicoSummary": "Creativity: creating an original remix with meaningful transformation and clear citation (summative Part 1).",
+      "introStory": "In Session 34 we build our Responsible Remix! Remember: a great remix is NOT just changing a background color from blue to light blue. It adds real creative value (new story, new perspective, or new design) AND cites the source clearly.",
+      "helperPoster": {
+        "title": "Classroom Poster · Great Remix Checklist (S34)",
+        "subtitle": "Transform + Credit = Responsible Remix",
+        "items": [
+          {
+            "label": "1. ORIGINAL VALUE",
+            "detail": "Add your own voice, new scene, new data, or creative twist."
+          },
+          {
+            "label": "2. CLEAR SOURCE",
+            "detail": "Name the original work and creator/website."
+          },
+          {
+            "label": "3. CHECK TONE",
+            "detail": "Make sure your remix is respectful and doesn't mock classmates."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict6-4-1",
+          "conceptTag": "meaningful-remix",
+          "conceptLabel": "Evaluate whether a remix adds meaningful creative value",
+          "type": "editing-lab",
+          "typeLabel": "Remix Lab (S34)",
+          "criterionId": "6.2-rem",
+          "oaId": "LO2",
+          "saberBasico": "S34 · Creativity: creating a meaningful remix with attribution",
+          "prompt": "Two students remix a CC-licensed poster about 'Recycling at School'. Which remix reaches Level 4?",
+          "contextCard": {
+            "badge": "Session 34 · Summative Part 1",
+            "title": "Remix Quality",
+            "body": "Checked for: meaningful transformation + clear source citation."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Nora translates the key tips into a bilingual EN/ES infographic, adds two tips for our ICT 3D-printer filament scraps, and writes: 'Remixed from EcoSchool Poster (CC BY) by GreenClub.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leo changes one comma in the title and removes GreenClub's name.",
+              "isCorrect": false,
+              "wrongHintBrief": "Tiny edit + removing credit = Level 1."
+            },
+            {
+              "id": "c",
+              "text": "Sam leaves the poster identical and puts 'By Sam' at the bottom.",
+              "isCorrect": false,
+              "wrongHintBrief": "Zero transformation and false credit."
+            }
+          ],
+          "positiveFeedback": "Level 4 remix! Useful bilingual transformation, tailored to our 3D printer lab, and proper CC BY credit.",
+          "missionConnection": "Use this exact standard in the Media & Remix Studio!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-4-1-1",
+              "stepTitle": "Step 1 · Check value + credit",
+              "question": "Who added meaningful new value AND kept GreenClub's credit?",
+              "clue": "Nora.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Nora.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Leo.",
+                  "isRightDirection": false,
+                  "feedback": "Leo removed the credit and barely changed anything."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Evaluate whether a remix adds meaningful creative value), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-4-1",
+            "type": "editing-lab",
+            "typeLabel": "Reinforcement · Scratch remix",
+            "prompt": "You remix a Scratch 'Catch the Apple' game. Which change is a meaningful creative remix?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Changing the theme to 'Catch Ocean Plastic' with a score counter, new ocean sounds, and crediting the original coder.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Changing nothing at all.",
+                "isCorrect": false,
+                "wrongHintBrief": "Add your own creative twist."
+              },
+              {
+                "id": "rc",
+                "text": "Deleting the Credits box.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep the Credits box!"
+              }
+            ],
+            "positiveFeedback": "Awesome Scratch remix!",
+            "socraticMiniHint": "New theme + new mechanics + credit."
+          }
+        },
+        {
+          "id": "c-ict6-4-2",
+          "conceptTag": "respectful-remix-tone",
+          "conceptLabel": "Keep remixes respectful of people and communities",
+          "type": "decision",
+          "typeLabel": "Respectful Remix (S34)",
+          "criterionId": "6.2-rem",
+          "oaId": "LO2",
+          "saberBasico": "S34 · Ethical remixing: avoiding harmful or mocking edits",
+          "prompt": "Remixing memes or photos is popular online. When does a remix cross an ethical line?",
+          "options": [
+            {
+              "id": "a",
+              "text": "When it edits a classmate's or person's photo to mock, embarrass, or spread false claims about them.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "When it uses Creative Commons nature photos to make a science slide.",
+              "isCorrect": false,
+              "wrongHintBrief": "That's great creative use."
+            },
+            {
+              "id": "c",
+              "text": "When it credits the original artist.",
+              "isCorrect": false,
+              "wrongHintBrief": "Giving credit is ethical!"
+            }
+          ],
+          "positiveFeedback": "Clear ethical line! Creative remixing never punches down or embarrasses real people.",
+          "missionConnection": "Respect connects ICT-3 (Kindness) with ICT-6 (Media Literacy).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-4-2-1",
+              "stepTitle": "Step 1 · Check harm",
+              "question": "Does mocking a classmate's photo count as a responsible remix?",
+              "clue": "Never.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—ethical remixes never mock or embarrass people.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, if it's funny.",
+                  "isRightDirection": false,
+                  "feedback": "Harmful edits are cyberbullying, not responsible remixing."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Keep remixes respectful of people and communities), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-4-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Check before sharing",
+            "prompt": "Before sharing your remix in class, what two questions do you ask?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Did I add my own creative twist, and did I cite the original source?",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Did I hide the author's name?",
+                "isCorrect": false,
+                "wrongHintBrief": "Never hide the author."
+              },
+              {
+                "id": "rc",
+                "text": "Is it all caps clickbait?",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep it honest."
+              }
+            ],
+            "positiveFeedback": "Ready to share!",
+            "socraticMiniHint": "Transformation + citation."
+          }
+        },
+        {
+          "id": "c-ict6-4-3",
+          "conceptTag": "carpool-s34",
+          "conceptLabel": "Share creations proudly with family",
+          "type": "decision",
+          "typeLabel": "Carpool: Sharing Our Creations (S34)",
+          "criterionId": "6.2-rem",
+          "oaId": "LO2",
+          "saberBasico": "S34 · Carpool Conversation: Sharing our creations",
+          "prompt": "In 'Sharing our creations', you show your remix at home. What makes you proudest to explain?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S34",
+            "title": "Sharing our creations",
+            "body": "Explain both what inspired you and what YOU added."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Here is the original work I credited, and here is the new idea I built on top of it!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'I copied it and erased the author.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Nothing to be proud of there!"
+            },
+            {
+              "id": "c",
+              "text": "'I didn't change anything.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Your own creative voice matters."
+            }
+          ],
+          "positiveFeedback": "Proud creator! Next in Sessions 35–36, we look beyond news headlines.",
+          "missionConnection": "Ready for Media Frames!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-4-3-1",
+              "stepTitle": "Step 1 · Share the story",
+              "question": "What should you show your family when sharing a remix?",
+              "clue": "Original credit + your new idea.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The original credit AND what you created on top.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Just the copy.",
+                  "isRightDirection": false,
+                  "feedback": "Show your own creativity too."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Share creations proudly with family), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-4-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Attribution habit",
+            "prompt": "Even if a teacher doesn't check, why cite your source?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Because giving credit is fair and honest to the person who worked hard on the original.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because it makes the text longer.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's about fairness and honesty."
+              },
+              {
+                "id": "rc",
+                "text": "No reason.",
+                "isCorrect": false,
+                "wrongHintBrief": "Fairness matters."
+              }
+            ],
+            "positiveFeedback": "Integrity!",
+            "socraticMiniHint": "Credit is about fairness."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Remix Idea",
+        "prompt": "What is one Scratch project, image, or idea you would like to remix, and what new twist would you add?"
+      }
+    },
+    {
+      "id": "e5-media-frames-s35",
+      "order": 5,
+      "title": "Media Frames (Part 1) · Beyond Headlines",
+      "subtitle": "Investigate how headlines frame stories—and what important facts get left outside the frame",
+      "phase": "Research (Session 35 · ATL)",
+      "sessionsRef": "Session 35 · Carpool: Headlines at home",
+      "icon": "Newspaper",
+      "accentColor": "rose",
+      "criterionIds": [
+        "6.3-frm"
+      ],
+      "oaIds": [
+        "LO3"
+      ],
+      "saberBasicoSummary": "Research: understanding how media frames stories and why we must read beyond headlines.",
+      "introStory": "In Session 35 we investigate 'Media Frames'! Imagine taking a photo through a small cardboard frame: whatever is inside looks huge, and whatever is outside disappears. Headlines work the exact same way!",
+      "helperPoster": {
+        "title": "Classroom Poster · Media Frames (S35)",
+        "subtitle": "Ask: What is OUTSIDE the headline frame?",
+        "items": [
+          {
+            "label": "WHAT IS A FRAME?",
+            "detail": "Choosing which angle, words, or emotions to highlight in a headline."
+          },
+          {
+            "label": "WHAT GETS HIDDEN?",
+            "detail": "Important details—like 'why', 'when', or the other side of the story—often sit in paragraph 3."
+          },
+          {
+            "label": "CARPOOL TALK (HOME)",
+            "detail": "Ask at home: 'Let's read past the headline on one news story today!'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict6-5-1",
+          "conceptTag": "spot-media-frame",
+          "conceptLabel": "Spot what a sensational headline leaves outside the frame",
+          "type": "source-reading",
+          "typeLabel": "Frame Detective (S35)",
+          "criterionId": "6.3-frm",
+          "oaId": "LO3",
+          "saberBasico": "S35 · Research: how media frames news",
+          "prompt": "A headline screams: 'SCHOOL BANS ALL OUTDOOR PLAY!!' When you actually read the full article, paragraph 2 says: 'Due to a 2-hour thunderstorm warning this Tuesday morning, PE will move inside the gym.' What did the headline frame leave out?",
+          "contextCard": {
+            "badge": "Session 35 · Media Frame",
+            "title": "Read Paragraph 2!",
+            "body": "Headlines often exaggerate to get clicks while hiding the real context inside the article."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "The real context: it was ONLY for 2 hours during a thunderstorm warning, and PE still happened inside the gym!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Nothing—the headline told 100% of the truth.",
+              "isCorrect": false,
+              "wrongHintBrief": "Saying 'BANS ALL OUTDOOR PLAY' without mentioning the 2-hour storm is misleading!"
+            },
+            {
+              "id": "c",
+              "text": "The weather forecast for next year.",
+              "isCorrect": false,
+              "wrongHintBrief": "The missing fact is that it was a temporary 2-hour storm safety move."
+            }
+          ],
+          "positiveFeedback": "Frame busted! Reading past the headline revealed the whole truth in 10 seconds.",
+          "missionConnection": "In Session 36, you will rewrite misleading headlines like this with real context!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-5-1-1",
+              "stepTitle": "Step 1 · Compare headline vs. article",
+              "question": "Did the school ban outdoor play forever, or just move PE inside for 2 hours during a storm?",
+              "clue": "2 hours during a storm.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Just for 2 hours during a thunderstorm warning.",
+                  "isRightDirection": true,
+                  "feedback": "Right! So the headline left out the storm context."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Forever.",
+                  "isRightDirection": false,
+                  "feedback": "Read paragraph 2 again!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Spot what a sensational headline leaves outside the frame), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-5-1",
+            "type": "source-reading",
+            "typeLabel": "Reinforcement · Missing 'why'",
+            "prompt": "Headline: 'LIBRARY THROWS OUT 200 BOOKS!!' Article: 'Old, moldy, water-damaged books were recycled and replaced with 300 brand-new ones.' What was hidden?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "That the books were water-damaged and replaced by 300 new books!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nothing was hidden.",
+                "isCorrect": false,
+                "wrongHintBrief": "The headline made it sound like the library hates books!"
+              },
+              {
+                "id": "rc",
+                "text": "The librarian's favorite color.",
+                "isCorrect": false,
+                "wrongHintBrief": "The replacement with 300 new books is the key context."
+              }
+            ],
+            "positiveFeedback": "Great context catch!",
+            "socraticMiniHint": "Read the full story before reacting."
+          }
+        },
+        {
+          "id": "c-ict6-5-2",
+          "conceptTag": "compare-two-frames",
+          "conceptLabel": "Compare two different headlines describing the exact same event",
+          "type": "case-analysis",
+          "typeLabel": "Two Frames (S35)",
+          "criterionId": "6.3-frm",
+          "oaId": "LO3",
+          "saberBasico": "S35 · Comparing how word choice changes a story's frame",
+          "prompt": "Event: 50% of students voted for football and 50% voted for basketball for Field Day. Headline A: 'STUDENTS DIVIDED IN BITTER FIGHT OVER SPORTS!' Headline B: 'Year 5 Splits Evenly Between Football and Basketball for Field Day.' Which headline is fairer?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Headline B: it uses calm, accurate words ('splits evenly') instead of inventing a 'bitter fight'.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Headline A: 'bitter fight' makes it sound more exciting.",
+              "isCorrect": false,
+              "wrongHintBrief": "Adding dramatic words like 'bitter fight' distorts a normal friendly vote."
+            },
+            {
+              "id": "c",
+              "text": "Both are identical.",
+              "isCorrect": false,
+              "wrongHintBrief": "Word choice ('bitter fight' vs. 'splits evenly') totally changes how readers feel."
+            }
+          ],
+          "positiveFeedback": "Sharp media sense! Watch how loaded words ('bitter fight', 'disaster', 'shocking') bend the frame.",
+          "missionConnection": "Use calm, accurate words when rewriting headlines in Session 36.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-5-2-1",
+              "stepTitle": "Step 1 · Check word choice",
+              "question": "Was there actually a 'bitter fight' in the vote, or just a 50/50 split?",
+              "clue": "Just a 50/50 split.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Just an even 50/50 vote.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Pick Headline B."
+                },
+                {
+                  "id": "s1b",
+                  "text": "A bitter fight.",
+                  "isRightDirection": false,
+                  "feedback": "Headline A invented drama."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Compare two different headlines describing the exact same event), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-5-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Loaded words",
+            "prompt": "Which word in a headline is a 'loaded' emotional word?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'DISASTER' instead of 'small delay'.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'Tuesday'.",
+                "isCorrect": false,
+                "wrongHintBrief": "Tuesday is a neutral fact."
+              },
+              {
+                "id": "rc",
+                "text": "'30 students'.",
+                "isCorrect": false,
+                "wrongHintBrief": "30 students is a neutral fact."
+              }
+            ],
+            "positiveFeedback": "Loaded word spotted!",
+            "socraticMiniHint": "Watch out for exaggerated emotional words."
+          }
+        },
+        {
+          "id": "c-ict6-5-3",
+          "conceptTag": "carpool-s35",
+          "conceptLabel": "Practice 'Headlines at home' in Carpool Conversation",
+          "type": "decision",
+          "typeLabel": "Carpool: Headlines at Home (S35)",
+          "criterionId": "6.3-frm",
+          "oaId": "LO3",
+          "saberBasico": "S35 · Carpool Conversation: Headlines at home",
+          "prompt": "In 'Headlines at home', why is it a rule never to share a news post after reading ONLY the headline?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S35",
+            "title": "Headlines at home",
+            "body": "Research shows many people share links without ever opening them!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Because headlines can hide context or exaggerate—reading the full story and checking a second source stops us from spreading misinformation.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because headlines are always written in another language.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's about missing context."
+            },
+            {
+              "id": "c",
+              "text": "Because sharing links uses up all the electricity.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's about accuracy and truth."
+            }
+          ],
+          "positiveFeedback": "Smart family rule! Read before you share.",
+          "missionConnection": "Next in Session 36, we rewrite headlines with real context!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-5-3-1",
+              "stepTitle": "Step 1 · Why read first?",
+              "question": "What happens if you share a link after reading only the headline?",
+              "clue": "You might spread misleading framing.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "You might spread an exaggeration or miss the real context.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing ever goes wrong.",
+                  "isRightDirection": false,
+                  "feedback": "Always read before sharing."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Practice 'Headlines at home' in Carpool Conversation), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-5-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Second source",
+            "prompt": "If a headline sounds shocking, what is a quick way to check it?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Read the full article AND check if another reliable source reports the same facts.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Share it immediately.",
+                "isCorrect": false,
+                "wrongHintBrief": "Verify before sharing."
+              },
+              {
+                "id": "rc",
+                "text": "Read only the comments.",
+                "isCorrect": false,
+                "wrongHintBrief": "Comments are opinions, not verified sources."
+              }
+            ],
+            "positiveFeedback": "Fact-checker habit!",
+            "socraticMiniHint": "Full article + second reliable source."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Outside the Frame",
+        "prompt": "Why do you think news websites sometimes leave the most important 'why' out of the headline?"
+      }
+    },
+    {
+      "id": "e6-rewrite-headlines-s36",
+      "order": 6,
+      "title": "Media Frames (Part 2) · Rewrite Headlines",
+      "subtitle": "Reformulate misleading headlines by adding real context and evidence",
+      "phase": "Critical Thinking (Session 36 · ATL)",
+      "sessionsRef": "Session 36 · Carpool: What's behind the headline?",
+      "icon": "ClipboardCheck",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "6.3-frm",
+        "6.2-rem"
+      ],
+      "oaIds": [
+        "LO3",
+        "LO2"
+      ],
+      "saberBasicoSummary": "Critical thinking: rewriting sensational headlines with accurate context (summative Part 2).",
+      "introStory": "In Session 36 we put on our Editor hats! For our summative product, we pair our Responsible Remix with a Reformulated Headline that puts missing context right back into view—fair, accurate, and clear.",
+      "helperPoster": {
+        "title": "Classroom Poster · Headline Rewriter (S36)",
+        "subtitle": "Add WHO + WHAT + REAL CONTEXT",
+        "items": [
+          {
+            "label": "1. DROP THE DRAMA",
+            "detail": "Remove ALL CAPS, 'SHOCKING!!', and loaded exaggerations."
+          },
+          {
+            "label": "2. ADD MISSING CONTEXT",
+            "detail": "Include the 'when', 'why', or real numbers from the article."
+          },
+          {
+            "label": "3. CHECK ACCURACY",
+            "detail": "Ask: 'If someone only reads my new headline, do they get the true picture?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict6-6-1",
+          "conceptTag": "rewrite-headline-context",
+          "conceptLabel": "Rewrite a misleading headline by adding real context",
+          "type": "editing-lab",
+          "typeLabel": "Headline Rewriter (S36)",
+          "criterionId": "6.3-frm",
+          "oaId": "LO3",
+          "saberBasico": "S36 · Summative Part 2: reformulating a headline with real context",
+          "prompt": "Original headline: 'CITY PARKS DESTROYED BY STUDENTS!!' Full article: '20 Year 5 volunteers dug 10 small holes in Oak Park to plant new oak trees with park rangers.' Which reformulated headline reaches Level 4?",
+          "contextCard": {
+            "badge": "Session 36 · Summative Check",
+            "title": "Add Real Context",
+            "body": "Evaluated on: dropping sensational framing and adding accurate context."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Year 5 Volunteers Plant 10 New Oak Trees in Oak Park Alongside Park Rangers'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'KIDS RUIN PARK WITH HUGE HOLES!!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Still sensational and misleading!"
+            },
+            {
+              "id": "c",
+              "text": "'Something Happened in a Park'",
+              "isCorrect": false,
+              "wrongHintBrief": "Too vague—doesn't give the real context."
+            }
+          ],
+          "positiveFeedback": "Level 4 headline! Accurate, calm, and tells the real story (planting 10 oak trees with rangers).",
+          "missionConnection": "Use this exact skill in the Media & Remix Studio!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-6-1-1",
+              "stepTitle": "Step 1 · Find the real story",
+              "question": "Were the students destroying the park or planting trees with rangers?",
+              "clue": "Planting oak trees.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Planting 10 oak trees with park rangers.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Pick the accurate headline."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Destroying the park.",
+                  "isRightDirection": false,
+                  "feedback": "That was the fake frame!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Rewrite a misleading headline by adding real context), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-6-1",
+            "type": "editing-lab",
+            "typeLabel": "Reinforcement · Fix another headline",
+            "prompt": "Headline: 'SCREEN TIME RUINS EVERY KID'S BRAIN!!' Article: 'Study suggests 1 hour of balanced creative coding is fine, while late-night scrolling hurts sleep.' Rewrite it:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'Study Finds Late-Night Scrolling Hurts Sleep, While Balanced Creative Tech Use Is Healthy'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'SCREENS DESTROY EVERYTHING!!'",
+                "isCorrect": false,
+                "wrongHintBrief": "Still exaggerated."
+              },
+              {
+                "id": "rc",
+                "text": "'Brains Exist'",
+                "isCorrect": false,
+                "wrongHintBrief": "Missing the study's real finding."
+              }
+            ],
+            "positiveFeedback": "Fair, balanced headline!",
+            "socraticMiniHint": "Include both parts of the finding."
+          }
+        },
+        {
+          "id": "c-ict6-6-2",
+          "conceptTag": "verify-image-context",
+          "conceptLabel": "Check if a photo in a news post actually matches the story",
+          "type": "case-analysis",
+          "typeLabel": "Photo Context (S36)",
+          "criterionId": "6.3-frm",
+          "oaId": "LO3",
+          "saberBasico": "S36 · Carpool: What's behind the headline?",
+          "prompt": "A post says: 'GIANT SNOWSTORM HITS BILBAO TODAY!' and shows a dramatic photo of cars buried in snow. Looking closely, the street signs are in Russian and the trees have a 2012 date stamp. What happened?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S36",
+            "title": "What's behind the headline?",
+            "body": "Check dates, street signs, and weather clues inside photos!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "An old photo from another country was reused out of context to make the headline look more dramatic.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Bilbao street signs suddenly changed language overnight.",
+              "isCorrect": false,
+              "wrongHintBrief": "Always inspect clues in the photo!"
+            },
+            {
+              "id": "c",
+              "text": "The photo proves it happened today.",
+              "isCorrect": false,
+              "wrongHintBrief": "The 2012 stamp and foreign signs prove it's out of context."
+            }
+          ],
+          "positiveFeedback": "Visual fact-checker! Old or unrelated photos are one of the most common tricks behind fake headlines.",
+          "missionConnection": "Pair this with your ICT-4 Checklist for supercharged media literacy.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-6-2-1",
+              "stepTitle": "Step 1 · Inspect the photo",
+              "question": "What two clues in the photo show it is NOT Bilbao today?",
+              "clue": "Foreign signs + 2012 date.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The foreign street signs and the 2012 date stamp.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The snow color.",
+                  "isRightDirection": false,
+                  "feedback": "Look at the signs and date."
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Check if a photo in a news post actually matches the story), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-6-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Check the date",
+            "prompt": "Why should you always check the publication DATE on a dramatic article?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Because an old story from 5 years ago can be shared as if it happened today.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because dates don't matter.",
+                "isCorrect": false,
+                "wrongHintBrief": "Dates tell you if news is current."
+              },
+              {
+                "id": "rc",
+                "text": "Because Mondays are fake.",
+                "isCorrect": false,
+                "wrongHintBrief": "Check year and month!"
+              }
+            ],
+            "positiveFeedback": "Smart date check!",
+            "socraticMiniHint": "Old news shared as new = misleading frame."
+          }
+        },
+        {
+          "id": "c-ict6-6-3",
+          "conceptTag": "ready-media-studio",
+          "conceptLabel": "Connect Responsible Remix + Reformulated Headline for the final product",
+          "type": "decision",
+          "typeLabel": "Studio Prep (S36)",
+          "criterionId": "6.2-rem",
+          "oaId": "LO2",
+          "saberBasico": "S36 · Preparing the ICT-6 summative product",
+          "prompt": "To complete ICT-6 at Level 4, what two pieces must your final product include?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1) A responsible remix with meaningful new creative work + clear source citation, AND 2) a reformulated headline that adds real context.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Only a copied meme with no credit.",
+              "isCorrect": false,
+              "wrongHintBrief": "Needs transformation + credit + contextual headline."
+            },
+            {
+              "id": "c",
+              "text": "Only an ALL-CAPS clickbait headline.",
+              "isCorrect": false,
+              "wrongHintBrief": "We remove clickbait and add real context!"
+            }
+          ],
+          "positiveFeedback": "Ready for launch! Head into the Media & Remix Studio to assemble your ICT-6 product.",
+          "missionConnection": "Unlock the Media & Remix Studio now!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict6-6-3-1",
+              "stepTitle": "Step 1 · Check both pieces",
+              "question": "Which option includes BOTH the cited remix AND the contextual headline?",
+              "clue": "First option.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first option.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Copied meme.",
+                  "isRightDirection": false,
+                  "feedback": "Remember credit + context!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict6-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Connect Responsible Remix + Reformulated Headline for the final product), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact media literacy rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict6-6-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Why it matters",
+            "prompt": "How does media literacy connect to our IB theme 'How We Express Ourselves'?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "When we express ourselves by remixing and sharing news, we owe our audience honesty, context, and fair credit.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "We should never express ideas.",
+                "isCorrect": false,
+                "wrongHintBrief": "Express creatively AND responsibly!"
+              },
+              {
+                "id": "rc",
+                "text": "Only ads matter.",
+                "isCorrect": false,
+                "wrongHintBrief": "Honest expression builds trust."
+              }
+            ],
+            "positiveFeedback": "Central idea mastered!",
+            "socraticMiniHint": "Honesty, context, and fair credit."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Media Editor",
+        "prompt": "What is one question you will always ask when you see a dramatic headline from now on?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Media & Remix Studio · Responsible Remix & Headline",
+    "subtitle": "Choose your format and media focus, and make 3 decisions on ad analysis, responsible remixing, and headline framing.",
+    "intro": "Welcome to the Media & Remix Studio! Combine your ad awareness (S31–32), Responsible Remix with attribution (S33–34), and Reformulated Headline (S35–36) in 3 rubric-aligned decisions.",
+    "formats": [
+      {
+        "id": "remix-poster",
+        "title": "Annotated Remix Card",
+        "subtitle": "Your transformed remix + clear credit box + before/after headline",
+        "icon": "Image",
+        "strengths": "Shows your creative twist and source attribution side-by-side."
+      },
+      {
+        "id": "chromebook-slide",
+        "title": "Media Literacy Slide",
+        "subtitle": "Clean Chromebook slide ready for class sharing & ICT-11 portfolio",
+        "icon": "Globe",
+        "strengths": "Great for presenting your before/after headline analysis."
+      },
+      {
+        "id": "factcheck-zine",
+        "title": "Mini Fact-Check Zine",
+        "subtitle": "3-panel guide: Spot the Ad + Remix Credit + Beyond the Headline",
+        "icon": "Newspaper",
+        "strengths": "Easy to share with family for Carpool Conversations."
+      }
+    ],
+    "topics": [
+      {
+        "id": "media-eco-poster",
+        "title": "School Eco-Poster Remix + News Check",
+        "globalHook": "Eco campaigns often get remixed across schools—and need fair credit.",
+        "personalHook": "Remixing an eco-poster for our 3D-printer lab and fixing a dramatic school-park headline.",
+        "badge": "Remix & Context",
+        "emoji": "🌱"
+      },
+      {
+        "id": "media-scratch-game",
+        "title": "Scratch Game Remix + Influencer Ad",
+        "globalHook": "Millions of kids remix Scratch projects and watch gaming creators.",
+        "personalHook": "Crediting @CoderLeo in Notes & Credits and spotting '#sponsored' gaming snacks.",
+        "badge": "Coding & Ads",
+        "emoji": "🎮"
+      },
+      {
+        "id": "media-school-news",
+        "title": "School News Headline & Photo Check",
+        "globalHook": "Sensational headlines hide the real 'why' behind school and science stories.",
+        "personalHook": "Adding storm/tree-planting context back into the headline.",
+        "badge": "Beyond Headlines",
+        "emoji": "📰"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-ict6-1",
+        "order": 1,
+        "title": "Spotting media & ad influence (S31–S32)",
+        "instruction": "Show how you analyze ads and disguised sponsorships:",
+        "rubricDimensionId": "rub-ads",
+        "criterionId": "6.1-ads",
+        "tip": "Level 4: spot both obvious and hidden ('#ad', 'Paid Partnership') ads and explain their persuasion tricks.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Analyze overt & hidden ads + persuasion tricks",
+            "previewText": "I check for '#ad' or 'Paid Partnership' in influencer videos, spot emotional 'don't miss out!' hype, and separate honest labeled ads from sneaky persuasion.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Sharp critical analysis of overt and hidden ads.",
+            "imageSvgId": "media-ads",
+            "attribution": "ICT-6 Studio · Ad Detective (CC BY 4.0)"
+          },
+          {
+            "id": "s1-3",
+            "label": "Identify overt and hidden ads",
+            "previewText": "I spot TV commercials and '#sponsored' influencer posts and ask what they want me to buy.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Good ad spotting; explain emotional tricks for Level 4.",
+            "imageSvgId": "media-ads",
+            "attribution": "ICT-6 Studio · Ad Detective"
+          },
+          {
+            "id": "s1-2",
+            "label": "Spot TV ads only",
+            "previewText": "TV has ads, though YouTubers only give friendly advice.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Watch for '#ad' and 'Paid Partnership' tags!",
+            "imageSvgId": "media-remix",
+            "attribution": "ICT-6 Studio · Check #ad tags"
+          },
+          {
+            "id": "s1-1",
+            "label": "Trust all sponsored posts",
+            "previewText": "If a creator says it's the best ever, it's unbiased science.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Always check who paid for the message.",
+            "imageSvgId": "media-alert",
+            "attribution": "Studio Alert · Missed ad"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict6-2",
+        "order": 2,
+        "title": "Responsible remix & source citation (S33–S34)",
+        "instruction": "Present your Responsible Remix with proper attribution:",
+        "rubricDimensionId": "rub-rem",
+        "criterionId": "6.2-rem",
+        "tip": "Level 4: meaningful creative transformation + clear source citation + license awareness (CC BY).",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Original remix + clear CC BY attribution",
+            "previewText": "I used a CC BY template, added my own bilingual EN/ES tips for our 3D-printer lab, and wrote: 'Remixed from GreenClub Poster (CC BY 4.0) by [Author].'",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Meaningful transformation with complete attribution.",
+            "imageSvgId": "media-remix",
+            "attribution": "ICT-6 Studio · Responsible Remix"
+          },
+          {
+            "id": "s2-3",
+            "label": "Meaningful remix with source cited",
+            "previewText": "I added new levels/tips to the project and credited the original creator in Notes & Credits.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Solid remix and credit; mention the CC license for Level 4.",
+            "imageSvgId": "media-remix",
+            "attribution": "ICT-6 Studio · Responsible Remix"
+          },
+          {
+            "id": "s2-2",
+            "label": "Small edit or vague credit",
+            "previewText": "I changed one color and wrote 'found on the internet'.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add real transformation and name the actual creator/site.",
+            "imageSvgId": "media-headline",
+            "attribution": "ICT-6 Studio · Needs real credit"
+          },
+          {
+            "id": "s2-1",
+            "label": "Copy without changes or credit",
+            "previewText": "I took the whole project and wrote '100% by me!'.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Never claim someone else's work without credit.",
+            "imageSvgId": "media-alert",
+            "attribution": "Studio Alert · Missing credit"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict6-3",
+        "order": 3,
+        "title": "Reformulated headline with real context (S35–S36)",
+        "instruction": "Rewrite the sensational headline by putting the real context back:",
+        "rubricDimensionId": "rub-frm",
+        "criterionId": "6.3-frm",
+        "tip": "Level 4: explain how the original frame distorted the story and write a balanced, contextual headline.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Explain distortion + write balanced contextual headline",
+            "previewText": "The original 'CITY PARKS DESTROYED!!' frame hid the 'why'. Rewritten headline: 'Year 5 Volunteers Plant 10 New Oak Trees in Oak Park Alongside Park Rangers.'",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Exposes the distortion and restores full, accurate context.",
+            "imageSvgId": "media-headline",
+            "attribution": "ICT-6 Studio · Beyond the Headline"
+          },
+          {
+            "id": "s3-3",
+            "label": "Rewrite headline accurately with missing context",
+            "previewText": "New headline: 'Year 5 Students Plant 10 Oak Trees in Oak Park.'",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Accurate rewrite; explain what the old frame hid for Level 4.",
+            "imageSvgId": "media-headline",
+            "attribution": "ICT-6 Studio · Beyond the Headline"
+          },
+          {
+            "id": "s3-2",
+            "label": "Notice drama without adding missing facts",
+            "previewText": "The old headline sounds dramatic.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add the real 'who, what, and why' from the article.",
+            "imageSvgId": "media-ads",
+            "attribution": "ICT-6 Studio · Add context"
+          },
+          {
+            "id": "s3-1",
+            "label": "Keep dramatic headline",
+            "previewText": "'SHOCKING!! KIDS RUIN PARK!!'",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Drop the drama and read paragraph 2!",
+            "imageSvgId": "media-alert",
+            "attribution": "Studio Alert · Clickbait frame"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 36 · Media Literacy Self-Assessment",
+      "dianaPrompt": "Rate yourself honestly on the 3 areas of ICT-6 and pick your media habit pledge:",
+      "dianaAxes": [
+        {
+          "id": "diana-ads",
+          "label": "Spotting overt & hidden ads"
+        },
+        {
+          "id": "diana-rem",
+          "label": "Responsible remix & citation"
+        },
+        {
+          "id": "diana-frm",
+          "label": "Looking beyond headlines"
+        }
+      ],
+      "exitTicketPrompt": "Final Media Pledge: Which habit will you use before sharing or creating?",
+      "exitTicketChoices": [
+        "Check for '#ad' or 'Paid Partnership' and ask who paid for a message.",
+        "Always credit the original creator (Notes & Credits / CC BY) when I remix.",
+        "Read past the headline and check a second source before believing or sharing news.",
+        "Inspect dates and clues in photos so I don't get fooled by out-of-context images."
+      ]
+    }
+  }
+}

@@ -278,7 +278,15 @@ export type IllustrationSvgId =
   | 'rel-balance'
   | 'rel-script'
   | 'rel-safe'
-  | 'rel-alert';
+  | 'rel-alert'
+  | 'media-ads'
+  | 'media-remix'
+  | 'media-headline'
+  | 'media-alert'
+  | 'tour-facts'
+  | 'tour-blocks'
+  | 'tour-3d'
+  | 'tour-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

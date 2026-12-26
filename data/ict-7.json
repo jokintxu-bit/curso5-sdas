@@ -1,0 +1,2618 @@
+{
+  "id": "ict-7",
+  "code": "ICT-7",
+  "title": "Taking a Tour (Experience CS 5.1)",
+  "subtitle": "Become a digital tour guide: research real facts about a place, code an interactive Scratch quiz, and design a 3D souvenir!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "5.º de Primaria · Year 5",
+  "trimester": "Term 2 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Experience CS (Raspberry Pi Foundation) · Scratch & 3D",
+  "mission": {
+    "badge": "Mission ICT-7 · Experience CS 5.1 Lab",
+    "headline": "Code an interactive Scratch Tour Guide Quiz—and craft a 3D souvenir!",
+    "contextStory": "Welcome to Experience CS (Raspberry Pi Foundation)! In this unit, ICT connects with Social Studies: you become a tour guide for a real city, landmark, or natural wonder. Using your Chromebook and Scratch (scratch.mit.edu), you will research real facts, design quiz questions, program selection logic (if/else + score variable), add credited images and sound, debug bugs patiently—and even try designing a miniature 3D souvenir in Tinkercad!",
+    "challengeQuestion": "How can we combine accurate Social Studies research, Scratch selection logic (if/else + score), and credited multimedia to build an interactive tour quiz?",
+    "finalProductTitle": "Interactive Scratch Tour Guide Quiz (+ Optional 3D Souvenir)",
+    "finalProductDescription": "A working Scratch quiz game about a chosen place with verified facts, clear questions, bug-free if/else & score logic, credited images/sounds, and an optional miniature landmark keychain designed in Tinkercad for our 3D printer.",
+    "emotionalPause": "Debugging takes persistence! Every coder gets bugs—when a Scratch block doesn't work, we don't give up or blame ourselves; we test one block at a time and help our classmates.",
+    "campBaseNote": "Complete all 6 stations (Sessions 37–42) to unlock the Scratch Tour Quiz Studio."
+  },
+  "glossary": [
+    {
+      "term": "Sprite & Backdrop",
+      "definition": "A Sprite is a character or object you program in Scratch (like your tour guide); a Backdrop is the background scene (like the Eiffel Tower or Guggenheim).",
+      "example": "Switching backdrop to 'Bilbao_Museum' when the quiz moves to Question 2.",
+      "supportNote": "ES: Objeto (Sprite) y Fondo (Backdrop) en Scratch"
+    },
+    {
+      "term": "Selection (if / then / else)",
+      "definition": "A coding block that checks a condition: IF the player's answer matches the right answer, do one thing; ELSE do another.",
+      "example": "if <(answer) = [Bilbao]> then [say 'Correct!' / change score by 1] else [say 'Try next time!'].",
+      "supportNote": "ES: Estructura condicional (si... entonces... si no...)"
+    },
+    {
+      "term": "Variable (score)",
+      "definition": "A named box in Scratch memory that stores a changing value, like the player's score.",
+      "example": "Setting [score v] to (0) at the start and changing [score v] by (1) on each right answer.",
+      "supportNote": "ES: Variable (puntuación) · ¡Recuerda ponerla a 0 al empezar!"
+    },
+    {
+      "term": "ask [...] and wait",
+      "definition": "A Scratch Sensing block that displays a question, opens a text box for the player, and stores what they type in the (answer) block.",
+      "example": "ask [What river flows through Bilbao?] and wait",
+      "supportNote": "ES: Bloque preguntar y esperar (guarda en 'respuesta')"
+    },
+    {
+      "term": "Debugging",
+      "definition": "Finding and fixing errors ('bugs') in your Scratch code by reading blocks carefully and testing step by step.",
+      "example": "Fixing a bug where score keeps growing because you forgot [set score to 0] under [when green flag clicked].",
+      "supportNote": "ES: Depuración de errores · Evaluación formativa"
+    },
+    {
+      "term": "Tinkercad 3D Souvenir (Extension)",
+      "definition": "Designing a simple 3D miniature landmark or keychain on your Chromebook in Tinkercad to print on our classroom 3D printer.",
+      "example": "Combining basic cylinders and boxes with a keyring hole for a tiny lighthouse souvenir.",
+      "supportNote": "ES: Recuerdo turístico en 3D (ampliación con impresora 3D)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CD-LOMLOE",
+      "title": "Computational Thinking & Digital Creation (LOMLOE)",
+      "officialText": "Design, code, test, and debug interactive programs using sequence, selection (if/else), variables, and credited multimedia assets."
+    },
+    {
+      "id": "ECS-CS",
+      "title": "Experience CS · Programming & Debugging",
+      "officialText": "Decompose an interactive quiz into questions, user input, selection logic, score tracking, and systematic debugging."
+    },
+    {
+      "id": "CC-SS",
+      "title": "Social Studies & 3D Maker Connection",
+      "officialText": "Research accurate geographical/cultural facts from reliable sources and optionally model a 3D souvenir landmark."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "7.1-res",
+      "competencyId": "CC-SS",
+      "oaId": "LO1",
+      "oaTitle": "Research accurate, interesting facts about a chosen place and design clear quiz questions",
+      "saberBasico": "S37–39 · Tour Guide Setup, Research & Quiz Design: verified facts and clear answer options",
+      "block": "Experience CS 5.1 · S37–39",
+      "descriptors": [
+        "CCL3",
+        "STEM3",
+        "CD3"
+      ],
+      "classroomRisk": "Guessing facts from memory instead of checking reliable sources, or writing ambiguous quiz questions.",
+      "teacherInterventionTip": "Require 2 verified facts per question and clear exact-match answers (or A/B/C choices) so Scratch can check them reliably."
+    },
+    {
+      "id": "7.2-log",
+      "competencyId": "ECS-CS",
+      "oaId": "LO2",
+      "oaTitle": "Program Scratch quiz logic using ask/wait, if/else selection, and a score variable",
+      "saberBasico": "S40 · Programming Logic: ask [...] and wait, if <(answer) = [...]> then/else, set/change [score v]",
+      "block": "Experience CS 5.1 · S40",
+      "descriptors": [
+        "STEM1",
+        "CD3"
+      ],
+      "classroomRisk": "Forgetting to reset [score v] to 0 at Green Flag, or using 'if' without 'else' so wrong answers give no feedback.",
+      "teacherInterventionTip": "Remind students: 'Reset score to 0 at the green flag!' and check spelling inside <(answer) = [...] >."
+    },
+    {
+      "id": "7.3-med",
+      "competencyId": "CD-LOMLOE",
+      "oaId": "LO3",
+      "oaTitle": "Enrich the quiz with credited images/sounds (and optional 3D souvenir) and debug systematically",
+      "saberBasico": "S41–42 · Multimedia, Tinkercad 3D Extension, Debugging & Showcase: attribution, sound/backdrops, and persistence",
+      "block": "Experience CS 5.1 · S41–42",
+      "descriptors": [
+        "CD3",
+        "CCEC3",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Grabbing uncredited images or giving up when a Scratch bug appears.",
+      "teacherInterventionTip": "Observe debugging persistence (S41–42): ask students to read their blocks aloud line by line to spot the bug."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-res",
+      "criterionId": "7.1-res",
+      "dimension": "Research & quiz design (S37–39)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Facts are inaccurate or questions are confusing."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Includes basic facts with unclear answer expectations."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Researches accurate facts and designs clear quiz questions."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Shares fascinating, verified facts with crystal-clear questions and helpful hints."
+        }
+      ]
+    },
+    {
+      "id": "rub-log",
+      "criterionId": "7.2-log",
+      "dimension": "Scratch logic & score variable (S40)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Quiz does not check answers or track score."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Checks answers partially but forgets score reset or 'else' feedback."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Uses ask/wait, if/else, and score variable (reset to 0) accurately."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Clean, bug-free Scratch code with smooth flow, score tracking, and final score message."
+        }
+      ]
+    },
+    {
+      "id": "rub-med",
+      "criterionId": "7.3-med",
+      "dimension": "Multimedia, credit & debugging (S41–42)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "No backdrops/sounds or uncredited images; gives up on bugs."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Adds visuals/sounds without credit or needs constant help debugging."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Adds credited backdrops/sounds and debugs bugs with persistence."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Polished multimedia (and optional 3D souvenir) with full credit and independent debugging."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-tour-intro-s37",
+      "order": 1,
+      "title": "Being a Tour Guide (S37)",
+      "subtitle": "Explore the Scratch stage, sprites, and backdrops to plan your interactive tour",
+      "phase": "Explore & Plan (Session 37)",
+      "sessionsRef": "Session 37 · Experience CS 5.1",
+      "icon": "Compass",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "7.1-res"
+      ],
+      "oaIds": [
+        "LO1"
+      ],
+      "saberBasicoSummary": "Understanding the Tour Guide Quiz goal and Scratch workspace (Stage, Sprites, Backdrops, Green Flag).",
+      "introStory": "In Session 37 we launch Experience CS 5.1: Taking a Tour! You are a digital tour guide. First, let's explore how Scratch organizes a project—Sprites (your guide), Backdrops (places on the tour), and Event blocks (when green flag clicked).",
+      "helperPoster": {
+        "title": "Classroom Poster · Scratch Tour Workspace (S37)",
+        "subtitle": "Plan before you code!",
+        "items": [
+          {
+            "label": "STAGE & BACKDROPS",
+            "detail": "Each stop on your tour can have its own Backdrop photo or drawing."
+          },
+          {
+            "label": "TOUR GUIDE SPRITE",
+            "detail": "Your character welcomes the player, asks questions, and reacts to answers."
+          },
+          {
+            "label": "GREEN FLAG START",
+            "detail": "Always start your main script with [when green flag clicked] so anyone can play."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict7-1-1",
+          "conceptTag": "scratch-backdrop-vs-sprite",
+          "conceptLabel": "Distinguish a Sprite from a Backdrop in Scratch",
+          "type": "classification",
+          "typeLabel": "Scratch Workspace (S37)",
+          "criterionId": "7.1-res",
+          "oaId": "LO1",
+          "saberBasico": "S37 · Exploring the Scratch platform for Taking a Tour",
+          "prompt": "You want your tour guide robot to stand in front of a photo of San Juan de Gaztelugatxe. Which part is the SPRITE and which is the BACKDROP?",
+          "contextCard": {
+            "badge": "Session 37 · Scratch Basics",
+            "title": "Stage Elements",
+            "body": "Sprites move and speak; Backdrops are the scenery behind them."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "The tour guide robot is the Sprite; the photo of Gaztelugatxe is the Backdrop.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The photo of Gaztelugatxe is the Sprite; the robot is the Stage.",
+              "isCorrect": false,
+              "wrongHintBrief": "Scenery belongs in Backdrops on the Stage; characters are Sprites."
+            },
+            {
+              "id": "c",
+              "text": "Both are Variables.",
+              "isCorrect": false,
+              "wrongHintBrief": "Variables store numbers or words like score, not pictures."
+            }
+          ],
+          "positiveFeedback": "Scratch workspace mastered! Keeping characters as Sprites and places as Backdrops makes switching tour stops easy.",
+          "missionConnection": "You'll switch Backdrops as your tour moves from place to place.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-1-1-1",
+              "stepTitle": "Step 1 · Check roles",
+              "question": "Which one moves and asks questions, and which one is the background scenery?",
+              "clue": "Robot = character; Photo = scenery.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Robot is the Sprite; Gaztelugatxe photo is the Backdrop.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Both are variables.",
+                  "isRightDirection": false,
+                  "feedback": "Variables store data like score."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Distinguish a Sprite from a Backdrop in Scratch), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-1-1",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Start block",
+            "prompt": "Which Events block starts your Tour Guide Quiz when the player clicks Play?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "[when green flag clicked]",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "[hide]",
+                "isCorrect": false,
+                "wrongHintBrief": "Hide makes a sprite invisible."
+              },
+              {
+                "id": "rc",
+                "text": "[change score by 1]",
+                "isCorrect": false,
+                "wrongHintBrief": "That updates score, it doesn't start the program."
+              }
+            ],
+            "positiveFeedback": "Green Flag ready!",
+            "socraticMiniHint": "Look under Events (yellow blocks)."
+          }
+        },
+        {
+          "id": "c-ict7-1-2",
+          "conceptTag": "tour-scope",
+          "conceptLabel": "Choose a focused place for your 3-to-5 question tour",
+          "type": "decision",
+          "typeLabel": "Pick Your Place (S37)",
+          "criterionId": "7.1-res",
+          "oaId": "LO1",
+          "saberBasico": "S37 · Choosing a manageable tour destination",
+          "prompt": "Your Scratch quiz has 6 sessions to build. Which tour topic is BEST sized for a 3–5 question interactive tour?",
+          "options": [
+            {
+              "id": "a",
+              "text": "'A 4-stop tour of Bilbao' (Guggenheim, Casco Viejo, Puente Colgante, and Artxanda).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Every single street in every country on Earth.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Way too huge for a 5-question quiz!"
+            },
+            {
+              "id": "c",
+              "text": "'My bedroom floor.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Pick a real geographical/cultural place from Social Studies!"
+            }
+          ],
+          "positiveFeedback": "Great scope! A focused city, national park, or landmark gives you awesome facts and clear backdrops.",
+          "missionConnection": "In Session 38, you will research real facts about your chosen place.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-1-2-1",
+              "stepTitle": "Step 1 · Check size",
+              "question": "Which topic connects to Social Studies AND fits 4–5 great questions?",
+              "clue": "4-stop tour of Bilbao.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The 4-stop tour of Bilbao.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Every street on Earth.",
+                  "isRightDirection": false,
+                  "feedback": "Too big to research well."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Choose a focused place for your 3-to-5 question tour), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-1-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Tour goal",
+            "prompt": "What makes a Scratch tour guide quiz fun AND educational?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Surprising true facts + friendly guide reactions + a working score.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Making up fake facts.",
+                "isCorrect": false,
+                "wrongHintBrief": "Tour guides teach real Social Studies facts!"
+              },
+              {
+                "id": "rc",
+                "text": "Never telling the player if they were right.",
+                "isCorrect": false,
+                "wrongHintBrief": "Feedback makes quizzes fun."
+              }
+            ],
+            "positiveFeedback": "Great quiz design!",
+            "socraticMiniHint": "True facts + feedback + score."
+          }
+        },
+        {
+          "id": "c-ict7-1-3",
+          "conceptTag": "scratch-sequence",
+          "conceptLabel": "Read a short Scratch welcome sequence",
+          "type": "source-reading",
+          "typeLabel": "Code Reading (S37)",
+          "criterionId": "7.1-res",
+          "oaId": "LO1",
+          "saberBasico": "S37 · Reading Scratch blocks in order (sequence)",
+          "prompt": "Read these 3 Scratch blocks in order:\n1) [when green flag clicked]\n2) [switch backdrop to (Paris_Eiffel)]\n3) [say (Welcome to Paris! Ready for Question 1?) for (3) seconds]\nWhat happens on screen?",
+          "contextCard": {
+            "badge": "Code Reading · Sequence",
+            "title": "Top to Bottom",
+            "body": "Scratch runs connected blocks one by one from top to bottom."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "When the green flag is clicked, the Paris backdrop appears and the guide says 'Welcome to Paris! Ready for Question 1?' for 3 seconds.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The score changes to 100.",
+              "isCorrect": false,
+              "wrongHintBrief": "There is no score block in those 3 lines."
+            },
+            {
+              "id": "c",
+              "text": "Nothing happens until you press Space.",
+              "isCorrect": false,
+              "wrongHintBrief": "The trigger is [when green flag clicked], not Space."
+            }
+          ],
+          "positiveFeedback": "Clean code reading! Top-to-bottom sequence is the foundation of every Scratch script.",
+          "missionConnection": "Next in Session 38, we research verified facts for our tour.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-1-3-1",
+              "stepTitle": "Step 1 · Trace top to bottom",
+              "question": "What triggers the script, and what happens second?",
+              "clue": "Green flag, then switch backdrop.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Green flag triggers it, then Paris backdrop shows, then the guide speaks for 3 seconds.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Pressing Space.",
+                  "isRightDirection": false,
+                  "feedback": "Check block #1."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Read a short Scratch welcome sequence), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-1-3",
+            "type": "source-reading",
+            "typeLabel": "Reinforcement · Wait vs. Say",
+            "prompt": "What is the difference between [say (Hello!) for (2) seconds] and [say (Hello!)]?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "With 'for 2 seconds', the speech bubble disappears after 2 seconds and the next block runs.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "They are identical.",
+                "isCorrect": false,
+                "wrongHintBrief": "Timed 'say' pauses and clears the bubble cleanly."
+              },
+              {
+                "id": "rc",
+                "text": "One deletes the sprite.",
+                "isCorrect": false,
+                "wrongHintBrief": "Neither deletes sprites."
+              }
+            ],
+            "positiveFeedback": "Good block detail!",
+            "socraticMiniHint": "Timed 'say' keeps dialogue readable."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · My Tour Destination",
+        "prompt": "What city, landmark, or natural place will you be a tour guide for in ICT-7?"
+      }
+    },
+    {
+      "id": "e2-research-facts-s38",
+      "order": 2,
+      "title": "Research Real Facts (S38)",
+      "subtitle": "Collect verified Social Studies facts about your chosen place from reliable sources",
+      "phase": "Research (Session 38)",
+      "sessionsRef": "Session 38 · Experience CS 5.1",
+      "icon": "Search",
+      "accentColor": "sky",
+      "criterionIds": [
+        "7.1-res"
+      ],
+      "oaIds": [
+        "LO1"
+      ],
+      "saberBasicoSummary": "Researching accurate geographical and cultural facts using reliable sources (connecting ICT-6 & Social Studies).",
+      "introStory": "In Session 38 we put on our Social Studies researcher hats! A real tour guide never guesses facts. Let's collect 4–5 true, surprising facts about your place—and verify them in reliable sources.",
+      "helperPoster": {
+        "title": "Classroom Poster · Tour Research Rules (S38)",
+        "subtitle": "Real facts make your quiz trustworthy",
+        "items": [
+          {
+            "label": "VERIFY FACTS",
+            "detail": "Check at least 2 reliable sources (encyclopedia, official museum/park site, atlas)."
+          },
+          {
+            "label": "SURPRISING DETAILS",
+            "detail": "Look for fun numbers or records ('Built in 1893', '324 meters tall')."
+          },
+          {
+            "label": "NOTE SOURCES",
+            "detail": "Save where you got facts and images so you can cite them in Scratch!"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict7-2-1",
+          "conceptTag": "verify-tour-fact",
+          "conceptLabel": "Verify a geographical fact in reliable sources instead of guessing",
+          "type": "case-analysis",
+          "typeLabel": "Fact Check (S38)",
+          "criterionId": "7.1-res",
+          "oaId": "LO1",
+          "saberBasico": "S38 · Collecting real, verified data about the chosen place",
+          "prompt": "Leo is making a quiz about Egypt's Pyramids. He remembers someone saying 'The Great Pyramid is 5,000 meters tall!' and wants to put that in Scratch. What should he do?",
+          "contextCard": {
+            "badge": "Session 38 · Research",
+            "title": "Don't Guess!",
+            "body": "A tour guide checks reliable sources before coding facts into a quiz."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Check a reliable encyclopedia or museum site—he'll discover it's about 138–146 meters tall, not 5,000!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Put 5,000 meters anyway because big numbers sound cooler.",
+              "isCorrect": false,
+              "wrongHintBrief": "Fake facts ruin a Social Studies tour quiz!"
+            },
+            {
+              "id": "c",
+              "text": "Ask a random comment on a game.",
+              "isCorrect": false,
+              "wrongHintBrief": "Use encyclopedias or official educational sites."
+            }
+          ],
+          "positiveFeedback": "Fact-checked! Checking a reliable source saved Leo's quiz from a huge mistake.",
+          "missionConnection": "Accurate facts earn Level 3–4 on Research & Quiz Design.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-2-1-1",
+              "stepTitle": "Step 1 · Check reliability",
+              "question": "Should a tour guide guess numbers or verify them in an encyclopedia/museum site?",
+              "clue": "Verify!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Verify them in an encyclopedia or museum site.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Guess big numbers.",
+                  "isRightDirection": false,
+                  "feedback": "Never put unverified guesses in an educational quiz."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Verify a geographical fact in reliable sources instead of guessing), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-2-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Reliable source",
+            "prompt": "Which source is MOST reliable for checking the height of Mount Gorbeia?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "An official Basque Country geography/park portal or school atlas.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "An anonymous joke post.",
+                "isCorrect": false,
+                "wrongHintBrief": "Not reliable."
+              },
+              {
+                "id": "rc",
+                "text": "Guessing.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always check."
+              }
+            ],
+            "positiveFeedback": "Reliable source picked!",
+            "socraticMiniHint": "Use official portals or atlases."
+          }
+        },
+        {
+          "id": "c-ict7-2-2",
+          "conceptTag": "fun-fact-selection",
+          "conceptLabel": "Pick engaging, educational facts for a Year 5 audience",
+          "type": "classification",
+          "typeLabel": "Fact Picker (S38)",
+          "criterionId": "7.1-res",
+          "oaId": "LO1",
+          "saberBasico": "S38 · Choosing interesting Social Studies facts",
+          "prompt": "Which fact about the Puente Bizkaia (Hanging Bridge) makes the BEST tour guide fun fact for Question 1?",
+          "options": [
+            {
+              "id": "a",
+              "text": "'Built in 1893, it was the world's first transporter bridge carrying people and cars in a hanging gondola—and it's a UNESCO World Heritage Site!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'It is a bridge.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Too boring—add what makes it special!"
+            },
+            {
+              "id": "c",
+              "text": "'It was built by aliens in 3050.'",
+              "isCorrect": false,
+              "wrongHintBrief": "False fact!"
+            }
+          ],
+          "positiveFeedback": "Awesome tour fact! Specific year, cool mechanism, and UNESCO status make players curious.",
+          "missionConnection": "Turn facts like this into great quiz questions in Session 39.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-2-2-1",
+              "stepTitle": "Step 1 · Check interest & truth",
+              "question": "Which option is BOTH true AND interesting for players?",
+              "clue": "First option (1893 + UNESCO).",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The 1893 UNESCO transporter bridge fact.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Aliens in 3050.",
+                  "isRightDirection": false,
+                  "feedback": "Keep facts true!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Pick engaging, educational facts for a Year 5 audience), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-2-2",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Save the source",
+            "prompt": "While researching, you find a great Creative Commons photo of Bilbao. What should you write down right away?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "The author's name and website so you can credit them in Scratch Notes & Credits.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nothing—forget where you got it.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always save credit info right away!"
+              },
+              {
+                "id": "rc",
+                "text": "Your password.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never write passwords in notes."
+              }
+            ],
+            "positiveFeedback": "Great researcher habit!",
+            "socraticMiniHint": "Save credit info as you go."
+          }
+        },
+        {
+          "id": "c-ict7-2-3",
+          "conceptTag": "tinkercad-souvenir-plan",
+          "conceptLabel": "Connect your place research to an optional 3D Tinkercad souvenir",
+          "type": "decision",
+          "typeLabel": "3D Souvenir Idea (S38)",
+          "criterionId": "7.1-res",
+          "oaId": "LO1",
+          "saberBasico": "S38 · Extension: planning a miniature 3D souvenir in Tinkercad",
+          "prompt": "We have a 3D printer in ICT! If you finish early and want to design a miniature souvenir keychain for your tour stop in Tinkercad, what makes a 3D model actually printable?",
+          "contextCard": {
+            "badge": "3D Printer Extension",
+            "title": "Tinkercad Basics",
+            "body": "Simple solid shapes connected together + flat bottom + keyring hole!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Use simple joined shapes (boxes, cylinders, cones) sitting flat on the Workplane with a small keyring hole.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leave floating pieces hanging in mid-air with zero connection.",
+              "isCorrect": false,
+              "wrongHintBrief": "Floating pieces can't print in mid-air—everything must touch the Workplane or another shape!"
+            },
+            {
+              "id": "c",
+              "text": "Make walls 0.1 mm thin.",
+              "isCorrect": false,
+              "wrongHintBrief": "Super-thin walls snap or won't slice properly."
+            }
+          ],
+          "positiveFeedback": "3D maker mindset! Flat bottom + joined shapes = clean 3D print.",
+          "missionConnection": "You can try this extension in Session 41 or ICT-10!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-2-3-1",
+              "stepTitle": "Step 1 · 3D print rule",
+              "question": "Can a 3D printer print shapes floating in mid-air with nothing underneath?",
+              "clue": "Gravity!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—shapes must be joined and sit flat on the Workplane.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, easily.",
+                  "isRightDirection": false,
+                  "feedback": "Shapes need support or a flat base."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Connect your place research to an optional 3D Tinkercad souvenir), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-2-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Souvenir link",
+            "prompt": "Why is a tiny 3D-printed landmark keychain a cool addition to Taking a Tour?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "It gives players a real-world object from your tour stop alongside your digital Scratch game.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because 3D printers replace Scratch.",
+                "isCorrect": false,
+                "wrongHintBrief": "They complement each other!"
+              },
+              {
+                "id": "rc",
+                "text": "To block the screen.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's a fun physical souvenir."
+              }
+            ],
+            "positiveFeedback": "Digital + physical maker!",
+            "socraticMiniHint": "Scratch + 3D printing work great together."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Best Fact Found",
+        "prompt": "Write down the coolest verified fact you found about your tour place (and where you found it)."
+      }
+    },
+    {
+      "id": "e3-design-questions-s39",
+      "order": 3,
+      "title": "Design Quiz Questions (S39)",
+      "subtitle": "Write clear questions with unambiguous answers so Scratch can check them accurately",
+      "phase": "Design (Session 39)",
+      "sessionsRef": "Session 39 · Experience CS 5.1",
+      "icon": "FileText",
+      "accentColor": "amber",
+      "criterionIds": [
+        "7.1-res"
+      ],
+      "oaIds": [
+        "LO1"
+      ],
+      "saberBasicoSummary": "Designing quiz questions with clear, unambiguous answers for text-input checking in Scratch.",
+      "introStory": "In Session 39 we design our quiz questions! Computers check answers literally: if your Scratch block checks <(answer) = [Madrid]>, and the player types 'in Madrid, Spain', Scratch marks it wrong! Let's design super clear questions.",
+      "helperPoster": {
+        "title": "Classroom Poster · Writing Scratch-Ready Questions (S39)",
+        "subtitle": "Make it crystal clear what to type!",
+        "items": [
+          {
+            "label": "SINGLE-WORD OR A/B/C",
+            "detail": "Write: 'What is the capital of France? (One word)' or 'Type A, B, or C'."
+          },
+          {
+            "label": "CASE-INSENSITIVE NOTE",
+            "detail": "In Scratch, 'paris' = 'PARIS' is TRUE, but extra spaces or extra words are FALSE!"
+          },
+          {
+            "label": "HELPFUL HINTS",
+            "detail": "If a player misses, give a friendly hint or share the real fact!"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict7-3-1",
+          "conceptTag": "unambiguous-question",
+          "conceptLabel": "Design a quiz question whose answer is easy for Scratch to check",
+          "type": "editing-lab",
+          "typeLabel": "Question Design (S39)",
+          "criterionId": "7.1-res",
+          "oaId": "LO1",
+          "saberBasico": "S39 · Designing clear questions and correct/incorrect answers",
+          "prompt": "In Scratch, your block checks: if <(answer) = [1893]>. Which question prompt guarantees the player types '1893' cleanly?",
+          "contextCard": {
+            "badge": "Session 39 · Scratch Input Tip",
+            "title": "Literal Matching",
+            "body": "Tell the player the exact format (year, one word, or A/B/C)."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'In what year was the Puente Bizkaia built? (Type the 4-digit year, e.g. 1900)'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Tell me everything you know about the Puente Bizkaia!'",
+              "isCorrect": false,
+              "wrongHintBrief": "An open essay can never match [1893] in Scratch!"
+            },
+            {
+              "id": "c",
+              "text": "'Guess a number!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Too vague—players won't know you want the year."
+            }
+          ],
+          "positiveFeedback": "Scratch-smart question! Giving a format hint ('4-digit year') stops frustrating typos.",
+          "missionConnection": "Clear questions make your Scratch quiz way more fun to play in Session 42.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-3-1-1",
+              "stepTitle": "Step 1 · Check Scratch matching",
+              "question": "If Scratch checks <(answer) = [1893]>, what happens if a player types a 2-sentence essay?",
+              "clue": "False!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Scratch marks it wrong because it doesn't equal '1893'.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Pick the question with the 4-digit year hint."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Scratch reads essays.",
+                  "isRightDirection": false,
+                  "feedback": "Scratch checks exact text equality."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Design a quiz question whose answer is easy for Scratch to check), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-3-1",
+            "type": "editing-lab",
+            "typeLabel": "Reinforcement · Multiple choice in Scratch",
+            "prompt": "How can you make a hard city name (like 'Reykjavik') easy to answer without spelling errors in Scratch?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Give options A, B, C in the question and check <(answer) = [B]>!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Force players to spell it backwards.",
+                "isCorrect": false,
+                "wrongHintBrief": "A/B/C prevents spelling frustration."
+              },
+              {
+                "id": "rc",
+                "text": "Give no question.",
+                "isCorrect": false,
+                "wrongHintBrief": "A/B/C is super clean!"
+              }
+            ],
+            "positiveFeedback": "Pro quiz trick!",
+            "socraticMiniHint": "A/B/C options prevent spelling bugs."
+          }
+        },
+        {
+          "id": "c-ict7-3-2",
+          "conceptTag": "helpful-wrong-feedback",
+          "conceptLabel": "Write helpful, encouraging feedback for incorrect answers",
+          "type": "decision",
+          "typeLabel": "Quiz Feedback (S39)",
+          "criterionId": "7.1-res",
+          "oaId": "LO1",
+          "saberBasico": "S39 · Designing constructive 'else' feedback",
+          "prompt": "When a player gets Question 2 wrong in your tour quiz, what should the Tour Guide Sprite say in the [else] branch?",
+          "options": [
+            {
+              "id": "a",
+              "text": "'Good try! The answer is actually Bilbao—it's famous for the Guggenheim Museum!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'WRONG! YOU ARE TERRIBLE AT GEOGRAPHY!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Rude feedback makes players quit."
+            },
+            {
+              "id": "c",
+              "text": "Say nothing at all and freeze.",
+              "isCorrect": false,
+              "wrongHintBrief": "Players learn best when the tour guide shares the real fact!"
+            }
+          ],
+          "positiveFeedback": "Great tour guide! Friendly feedback teaches the real fact even when a player misses.",
+          "missionConnection": "Put this friendly message inside your [else] block in Session 40.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-3-2-1",
+              "stepTitle": "Step 1 · Check tone + learning",
+              "question": "Which feedback is encouraging AND teaches the real fact?",
+              "clue": "First option.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first option.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "WRONG! TERRIBLE!",
+                  "isRightDirection": false,
+                  "feedback": "Keep it kind and educational."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Write helpful, encouraging feedback for incorrect answers), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-3-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Quiz flow",
+            "prompt": "How many questions is a good target for a Year 5 Tour Quiz?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "3 to 5 well-researched questions with backdrops and feedback.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "100 questions with no feedback.",
+                "isCorrect": false,
+                "wrongHintBrief": "Quality beats quantity."
+              },
+              {
+                "id": "rc",
+                "text": "0 questions.",
+                "isCorrect": false,
+                "wrongHintBrief": "A quiz needs questions!"
+              }
+            ],
+            "positiveFeedback": "Just right!",
+            "socraticMiniHint": "3–5 polished questions."
+          }
+        },
+        {
+          "id": "c-ict7-3-3",
+          "conceptTag": "plan-quiz-table",
+          "conceptLabel": "Plan questions, answers, and backdrops before coding",
+          "type": "case-analysis",
+          "typeLabel": "Quiz Blueprint (S39)",
+          "criterionId": "7.1-res",
+          "oaId": "LO1",
+          "saberBasico": "S39 · Planning quiz content before opening Scratch blocks",
+          "prompt": "Before coding in Session 40, why do we write our 4 questions and answers in a planning table first?",
+          "options": [
+            {
+              "id": "a",
+              "text": "So when we open Scratch we already have verified facts and exact answer spellings, letting us focus 100% on coding and debugging.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "To waste time.",
+              "isCorrect": false,
+              "wrongHintBrief": "Planning saves lots of debugging time later!"
+            },
+            {
+              "id": "c",
+              "text": "Because Scratch doesn't allow typing.",
+              "isCorrect": false,
+              "wrongHintBrief": "Planning just keeps your code organized."
+            }
+          ],
+          "positiveFeedback": "Engineer habit! Plan the content first, then code cleanly.",
+          "missionConnection": "Ready for Session 40: Programming the Quiz Logic!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-3-3-1",
+              "stepTitle": "Step 1 · Why plan?",
+              "question": "What does planning questions first let you focus on in Session 40?",
+              "clue": "Coding and debugging.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Coding the if/else logic and debugging.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Wasting time.",
+                  "isRightDirection": false,
+                  "feedback": "Planning speeds up coding."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Plan questions, answers, and backdrops before coding), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-3-3",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Check answer key",
+            "prompt": "In your planning table for Question 3, you write: Question + Correct Answer + Wrong Feedback + Backdrop Name. What is that?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A complete blueprint for coding Question 3 in Scratch.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A phishing email.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's a coding blueprint."
+              },
+              {
+                "id": "rc",
+                "text": "A cookie banner.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's a quiz plan."
+              }
+            ],
+            "positiveFeedback": "Blueprint ready!",
+            "socraticMiniHint": "Everything you need to code fast."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Question 1 Draft",
+        "prompt": "Write your Question 1 and its exact answer (or A/B/C) ready to code in Scratch."
+      }
+    },
+    {
+      "id": "e4-program-logic-s40",
+      "order": 4,
+      "title": "Program the Quiz Logic (S40)",
+      "subtitle": "Read and debug Scratch blocks: ask/wait, if/else selection, and the score variable",
+      "phase": "Programming (Session 40)",
+      "sessionsRef": "Session 40 · Experience CS 5.1",
+      "icon": "GitBranch",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "7.2-log"
+      ],
+      "oaIds": [
+        "LO2"
+      ],
+      "saberBasicoSummary": "Programming & Debugging Scratch quiz logic: ask/wait, if/else, and resetting/changing [score v].",
+      "introStory": "In Session 40 we code the brain of our quiz! Every question uses three key Scratch ideas: (1) [ask ... and wait] to get the player's (answer), (2) [if <(answer) = [...]> then / else] to check it, and (3) a [score] variable that resets to 0 at the Green Flag!",
+      "helperPoster": {
+        "title": "Classroom Poster · Scratch Quiz Logic (S40)",
+        "subtitle": "3 blocks that power every quiz",
+        "items": [
+          {
+            "label": "1. RESET SCORE",
+            "detail": "Under [when green flag clicked], ALWAYS put [set [score v] to (0)]."
+          },
+          {
+            "label": "2. ASK & CHECK",
+            "detail": "[ask (Question?) and wait] → [if <(answer) = (Correct)> then ... else ...]"
+          },
+          {
+            "label": "3. UPDATE SCORE",
+            "detail": "Inside 'then': [change [score v] by (1)] + [say (Correct!) for (2) seconds]."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict7-4-1",
+          "conceptTag": "debug-missing-reset",
+          "conceptLabel": "Debug a Scratch score variable bug (forgetting set score to 0)",
+          "type": "editing-lab",
+          "typeLabel": "Scratch Debugger (S40)",
+          "criterionId": "7.2-log",
+          "oaId": "LO2",
+          "saberBasico": "S40 · Debugging Scratch variables: resetting score at Green Flag",
+          "prompt": "Look at this Scratch script:\n[when green flag clicked]\n[ask (Capital of Spain? One word) and wait]\n[if <(answer) = (Madrid)> then]\n  [change [score v] by (1)]\n[end]\nBug report: When the player clicks the Green Flag a SECOND time to replay, their score starts at 1 instead of 0 and becomes 2! How do you fix it?",
+          "contextCard": {
+            "badge": "Scratch Debug Lab · S40",
+            "title": "Score Keeps Growing!",
+            "body": "Trace what happens to the [score] variable when you replay."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Add [set [score v] to (0)] right under [when green flag clicked] before asking Question 1.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Delete the [score] variable completely.",
+              "isCorrect": false,
+              "wrongHintBrief": "We need [score] to track points—just reset it to 0 at the start!"
+            },
+            {
+              "id": "c",
+              "text": "Put [set [score v] to (0)] at the very END of the quiz.",
+              "isCorrect": false,
+              "wrongHintBrief": "If you put it at the end, the player won't see their final score!"
+            }
+          ],
+          "positiveFeedback": "Bug squashed! Resetting variables to 0 at [when green flag clicked] is one of the most important rules in Scratch.",
+          "missionConnection": "Check for this exact block in your own Scratch project!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-4-1-1",
+              "stepTitle": "Step 1 · Find the cause",
+              "question": "Why did the score start at 1 on the second playthrough?",
+              "clue": "It wasn't reset to 0.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Because [score] still held 1 from the first game!",
+                  "isRightDirection": true,
+                  "feedback": "Right! So where should [set [score v] to (0)] go?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because Scratch is broken.",
+                  "isRightDirection": false,
+                  "feedback": "Variables remember their last value until you reset them."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-4-1-2",
+              "stepTitle": "Step 2 · Place the fix",
+              "question": "Where do we put [set [score v] to (0)] so it resets on replay AND shows the final score at the end?",
+              "clue": "Right under Green Flag.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "Right under [when green flag clicked].",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "At the very end.",
+                  "isRightDirection": false,
+                  "feedback": "Resetting at the end would erase the final score before the player sees it."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-4-1",
+            "type": "editing-lab",
+            "typeLabel": "Reinforcement · Set vs. Change",
+            "prompt": "What is the difference between [set [score v] to (1)] and [change [score v] by (1)]?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'set' makes score equal 1; 'change by 1' adds 1 to whatever score already is.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "They do the exact same thing.",
+                "isCorrect": false,
+                "wrongHintBrief": "If score is 2, 'set to 1' drops it back to 1, while 'change by 1' makes it 3!"
+              },
+              {
+                "id": "rc",
+                "text": "'change by 1' resets score to 0.",
+                "isCorrect": false,
+                "wrongHintBrief": "Change adds (or subtracts)."
+              }
+            ],
+            "positiveFeedback": "Variable master!",
+            "socraticMiniHint": "'set' at start, 'change by 1' on each right answer."
+          }
+        },
+        {
+          "id": "c-ict7-4-2",
+          "conceptTag": "read-if-else-logic",
+          "conceptLabel": "Predict the output of an if/then/else Scratch block",
+          "type": "source-reading",
+          "typeLabel": "Code Tracing (S40)",
+          "criterionId": "7.2-log",
+          "oaId": "LO2",
+          "saberBasico": "S40 · Reading selection logic (if / then / else)",
+          "prompt": "Read this Scratch block:\n[set [score v] to (0)]\n[ask (Type A or B: Which river is in Egypt?) and wait]\n[if <(answer) = (A)> then]\n  [change [score v] by (1)]\n  [say (Yes! The Nile!) for (2) secs]\n[else]\n  [say (Not quite—it is the Nile!) for (2) secs]\n[end]\nThe player types 'B' and presses Enter. What happens?",
+          "contextCard": {
+            "badge": "Code Tracing · S40",
+            "title": "Follow the Branch",
+            "body": "Check if (answer) = 'A' is TRUE or FALSE when the player types 'B'."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Score stays 0, and the sprite says 'Not quite—it is the Nile!' for 2 seconds.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Score becomes 1, and the sprite says 'Yes! The Nile!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Since 'B' = 'A' is FALSE, Scratch skips 'then' and runs 'else'."
+            },
+            {
+              "id": "c",
+              "text": "Both 'Yes!' and 'Not quite!' run.",
+              "isCorrect": false,
+              "wrongHintBrief": "An if/else runs ONLY ONE branch, never both."
+            }
+          ],
+          "positiveFeedback": "Spot-on code tracing! You followed the FALSE path into [else] accurately.",
+          "missionConnection": "Every question in your quiz needs both 'then' and 'else' feedback.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-4-2-1",
+              "stepTitle": "Step 1 · Evaluate condition",
+              "question": "The player typed 'B'. Is <(B) = (A)> true or false?",
+              "clue": "False.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "False—so Scratch runs the [else] branch.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "True.",
+                  "isRightDirection": false,
+                  "feedback": "'B' does not equal 'A'."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-4-2-2",
+              "stepTitle": "Step 2 · Trace [else]",
+              "question": "In the [else] branch, does score change?",
+              "clue": "No change block there.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "No—score stays 0 and the sprite says 'Not quite—it is the Nile!'.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "Score becomes 1.",
+                  "isRightDirection": false,
+                  "feedback": "Score only changes inside [then]."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-4-2",
+            "type": "source-reading",
+            "typeLabel": "Reinforcement · Why if/else?",
+            "prompt": "Why is [if ... then ... else] better than using [if ... then] alone for a quiz question?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Because [else] lets you give helpful feedback whenever the player types a wrong answer.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because [if] alone doesn't exist.",
+                "isCorrect": false,
+                "wrongHintBrief": "[if] exists, but [if/else] handles both right and wrong answers cleanly."
+              },
+              {
+                "id": "rc",
+                "text": "Because [else] adds 10 points.",
+                "isCorrect": false,
+                "wrongHintBrief": "It handles the false branch."
+              }
+            ],
+            "positiveFeedback": "Clean selection logic!",
+            "socraticMiniHint": "[if/else] handles both right and wrong."
+          }
+        },
+        {
+          "id": "c-ict7-4-3",
+          "conceptTag": "debug-block-order",
+          "conceptLabel": "Spot a Scratch bug caused by checking (answer) BEFORE asking",
+          "type": "editing-lab",
+          "typeLabel": "Fix the Order (S40)",
+          "criterionId": "7.2-log",
+          "oaId": "LO2",
+          "saberBasico": "S40 · Debugging sequence inside Scratch quiz questions",
+          "prompt": "Bug report! Maya's Question 2 is ALWAYS marked wrong before the player can even type! Look at her blocks:\n1) [if <(answer) = (Rome)> then ... else ...]\n2) [ask (Capital of Italy?) and wait]\nWhat is the bug?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She put [if/else] BEFORE [ask ... and wait]—Scratch checks the old answer from Question 1 before asking Question 2! Swap their order.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Rome is spelled wrong.",
+              "isCorrect": false,
+              "wrongHintBrief": "Rome is spelled fine—look at the order of the blocks!"
+            },
+            {
+              "id": "c",
+              "text": "She needs to delete Question 2.",
+              "isCorrect": false,
+              "wrongHintBrief": "Just swap the order of the two blocks."
+            }
+          ],
+          "positiveFeedback": "Bug fixed! Always [ask ... and wait] FIRST, then check [(answer)] with [if/else] right after.",
+          "missionConnection": "Persistence in debugging is a core Experience CS skill!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-4-3-1",
+              "stepTitle": "Step 1 · Read top to bottom",
+              "question": "Which block runs FIRST in Maya's script: [if/else] or [ask ... and wait]?",
+              "clue": "[if/else] runs first!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "[if/else] runs before asking the question!",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! So how do we fix it?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "[ask] runs first.",
+                  "isRightDirection": false,
+                  "feedback": "Look at line 1 vs. line 2."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Spot a Scratch bug caused by checking (answer) BEFORE asking), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-4-3",
+            "type": "editing-lab",
+            "typeLabel": "Reinforcement · Final score message",
+            "prompt": "At the end of a 4-question quiz, how can your sprite say 'You scored 3!' using the [score] variable?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Use [say (join [You scored ] (score)) for (3) seconds].",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Type [You scored score] without dragging the orange (score) variable.",
+                "isCorrect": false,
+                "wrongHintBrief": "Typing the word 'score' literally prints the word 'score', not the number!"
+              },
+              {
+                "id": "rc",
+                "text": "Use [set score to 0] first.",
+                "isCorrect": false,
+                "wrongHintBrief": "Say the score BEFORE resetting!"
+              }
+            ],
+            "positiveFeedback": "Pro Scratch block!",
+            "socraticMiniHint": "Use [join] + the orange (score) oval."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Bug Squasher",
+        "prompt": "What is one Scratch bug you've seen (or might see) in your quiz, and how will you test for it?"
+      }
+    },
+    {
+      "id": "e5-multimedia-3d-s41",
+      "order": 5,
+      "title": "Add Images, Sound & 3D Souvenir (S41)",
+      "subtitle": "Enrich your tour with credited backdrops, sound effects, and an optional 3D Tinkercad souvenir",
+      "phase": "Create & Enrich (Session 41)",
+      "sessionsRef": "Session 41 · Experience CS 5.1",
+      "icon": "Image",
+      "accentColor": "rose",
+      "criterionIds": [
+        "7.3-med"
+      ],
+      "oaIds": [
+        "LO3"
+      ],
+      "saberBasicoSummary": "Enriching Scratch with backdrops, sound blocks, proper attribution, and optional Tinkercad 3D souvenir.",
+      "introStory": "In Session 41 we bring our tour alive! Now that the quiz logic works, we add backdrops for each stop, sound effects ([play sound ... until done] or [start sound ...]), and cite our sources in Notes & Credits. Fast finishers can also design a miniature 3D souvenir in Tinkercad!",
+      "helperPoster": {
+        "title": "Classroom Poster · Multimedia & 3D Extension (S41)",
+        "subtitle": "Code first, then polish visuals & sound!",
+        "items": [
+          {
+            "label": "BACKDROP SWITCH",
+            "detail": "Put [switch backdrop to (...)] before each question so the player travels!"
+          },
+          {
+            "label": "START SOUND VS. UNTIL DONE",
+            "detail": "[start sound] plays while the sprite speaks; [play sound ... until done] waits for the sound to finish."
+          },
+          {
+            "label": "CREDIT + 3D EXTENSION",
+            "detail": "Credit external photos/sounds in Notes & Credits. Optional: design a 3D landmark keychain in Tinkercad!"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict7-5-1",
+          "conceptTag": "start-sound-vs-until-done",
+          "conceptLabel": "Choose between [start sound] and [play sound ... until done]",
+          "type": "source-reading",
+          "typeLabel": "Sound Blocks (S41)",
+          "criterionId": "7.3-med",
+          "oaId": "LO3",
+          "saberBasico": "S41 · Enriching Scratch with sound blocks",
+          "prompt": "When the player answers right, you want a short 'Ding!' sound AND the sprite's 'Correct!' bubble to happen AT THE SAME TIME. Which block should go right above [say (Correct!) for (2) secs]?",
+          "contextCard": {
+            "badge": "Session 41 · Scratch Sound",
+            "title": "Timing Matters",
+            "body": "One sound block waits until the audio finishes; the other lets the next block run right away."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "[start sound (Ding v)]—it starts the sound and immediately runs the [say] block.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "[play sound (Ding v) until done]—Wait, that makes the sprite wait until the sound ends before speaking.",
+              "isCorrect": false,
+              "wrongHintBrief": "'until done' pauses the script until the sound finishes."
+            },
+            {
+              "id": "c",
+              "text": "[stop all sounds].",
+              "isCorrect": false,
+              "wrongHintBrief": "That silences audio instead of playing it."
+            }
+          ],
+          "positiveFeedback": "Audio timing nailed! [start sound] layers sound + speech smoothly.",
+          "missionConnection": "Your tour quiz will feel polished and responsive.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-5-1-1",
+              "stepTitle": "Step 1 · Compare the two",
+              "question": "Which block lets the next block run IMMEDIATELY instead of waiting for the sound to end?",
+              "clue": "[start sound].",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "[start sound].",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "[play sound ... until done].",
+                  "isRightDirection": false,
+                  "feedback": "'until done' waits."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Choose between [start sound] and [play sound ... until done]), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-5-1",
+            "type": "source-reading",
+            "typeLabel": "Reinforcement · Backdrop bug",
+            "prompt": "You added 3 backdrops (Paris, Tokyo, Cairo), but Question 2 still shows Paris! What block did you forget?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "[switch backdrop to (Tokyo v)] right before Question 2.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "[change score by 1].",
+                "isCorrect": false,
+                "wrongHintBrief": "That changes score, not scenery."
+              },
+              {
+                "id": "rc",
+                "text": "[stop all].",
+                "isCorrect": false,
+                "wrongHintBrief": "That stops the whole game."
+              }
+            ],
+            "positiveFeedback": "Scenery fixed!",
+            "socraticMiniHint": "Put [switch backdrop to] before each stop."
+          }
+        },
+        {
+          "id": "c-ict7-5-2",
+          "conceptTag": "credit-in-scratch",
+          "conceptLabel": "Cite external images and sounds properly in Scratch Notes & Credits",
+          "type": "decision",
+          "typeLabel": "Attribution in Scratch (S41)",
+          "criterionId": "7.3-med",
+          "oaId": "LO3",
+          "saberBasico": "S41 · Connecting ICT-6 attribution to Experience CS 5.1",
+          "prompt": "You uploaded a Creative Commons photo of Mount Fuji and a free chime sound into your Scratch project. Where should you credit them?",
+          "options": [
+            {
+              "id": "a",
+              "text": "In the Scratch project page's 'Notes and Credits' box with the creator/site names.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Nowhere—once uploaded to Scratch, you don't need credit.",
+              "isCorrect": false,
+              "wrongHintBrief": "Attribution is still required!"
+            },
+            {
+              "id": "c",
+              "text": "Delete the photo.",
+              "isCorrect": false,
+              "wrongHintBrief": "Using CC photos WITH credit is great!"
+            }
+          ],
+          "positiveFeedback": "Consistent digital citizenship! ICT-6 ethics in action inside Scratch.",
+          "missionConnection": "Credited multimedia is part of Level 3–4 on our rubric.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-5-2-1",
+              "stepTitle": "Step 1 · Where to credit?",
+              "question": "What is the official box on every Scratch project page for citations?",
+              "clue": "Notes and Credits.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The 'Notes and Credits' box.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nowhere.",
+                  "isRightDirection": false,
+                  "feedback": "Always credit external CC media."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Cite external images and sounds properly in Scratch Notes & Credits), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-5-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Backdrop reset",
+            "prompt": "If your tour ends on 'Tokyo' backdrop, what should you put under [when green flag clicked] so the next player starts at the Welcome screen?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "[switch backdrop to (Welcome v)] right under [when green flag clicked].",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nothing.",
+                "isCorrect": false,
+                "wrongHintBrief": "Without resetting the backdrop, replays start on the wrong screen!"
+              },
+              {
+                "id": "rc",
+                "text": "[hide].",
+                "isCorrect": false,
+                "wrongHintBrief": "Reset the backdrop explicitly."
+              }
+            ],
+            "positiveFeedback": "Clean replay!",
+            "socraticMiniHint": "Reset BOTH score and starting backdrop at Green Flag."
+          }
+        },
+        {
+          "id": "c-ict7-5-3",
+          "conceptTag": "tinkercad-3d-check",
+          "conceptLabel": "Design a printable 3D tour souvenir in Tinkercad (Extension)",
+          "type": "case-analysis",
+          "typeLabel": "3D Souvenir Lab (S41)",
+          "criterionId": "7.3-med",
+          "oaId": "LO3",
+          "saberBasico": "S41 · Extension: 3D-printed souvenir landmark in Tinkercad",
+          "prompt": "In the Tinkercad 3D extension, Aitor wants to print a miniature Eiffel Tower keychain. Before exporting STL for our classroom 3D printer, what should he check?",
+          "contextCard": {
+            "badge": "Tinkercad Extension · 3D Printer",
+            "title": "Print Check",
+            "body": "Remember: 1) Flat on Workplane, 2) Shapes grouped, 3) Size fits ~4–6 cm keychain."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "All shapes sit flat on the Workplane, are grouped together (Ctrl+G) with a keyring hole, and scaled to ~50 mm.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Make it 500 meters wide.",
+              "isCorrect": false,
+              "wrongHintBrief": "500 meters won't fit on the 3D printer bed!"
+            },
+            {
+              "id": "c",
+              "text": "Leave the keyring loop floating 5 mm above the tower.",
+              "isCorrect": false,
+              "wrongHintBrief": "Floating parts won't attach during printing."
+            }
+          ],
+          "positiveFeedback": "3D print ready! Grouped, flat, and ~50 mm prints cleanly without failing.",
+          "missionConnection": "Awesome maker connection between ICT-7 and our classroom 3D printer!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-5-3-1",
+              "stepTitle": "Step 1 · Check 3D rules",
+              "question": "Why must Aitor group shapes and check they touch the Workplane?",
+              "clue": "So it prints as one solid piece.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "So the printer prints one solid, connected keychain.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To make it 500 meters.",
+                  "isRightDirection": false,
+                  "feedback": "Keychains are around 40–60 mm."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Design a printable 3D tour souvenir in Tinkercad (Extension)), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-5-3",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Hole tool",
+            "prompt": "In Tinkercad, how do you make the hole in a keychain tag?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Place a Cylinder set to 'Hole' and Group (Ctrl+G) it with the solid tag.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Paint a black circle.",
+                "isCorrect": false,
+                "wrongHintBrief": "3D printers need real geometry holes, not paint."
+              },
+              {
+                "id": "rc",
+                "text": "Delete the tag.",
+                "isCorrect": false,
+                "wrongHintBrief": "Group a solid + a Hole cylinder."
+              }
+            ],
+            "positiveFeedback": "Tinkercad pro!",
+            "socraticMiniHint": "Solid + Hole + Group = real hole."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Multimedia Polish",
+        "prompt": "Which backdrop or sound effect made your Scratch tour feel most alive?"
+      }
+    },
+    {
+      "id": "e6-showcase-debug-s42",
+      "order": 6,
+      "title": "Tour Quiz Showcase & Debugging (S42)",
+      "subtitle": "Test classmates' quizzes, debug with persistence, and share constructive feedback",
+      "phase": "Share & Evaluate (Session 42)",
+      "sessionsRef": "Session 42 · Experience CS 5.1",
+      "icon": "Theater",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "7.3-med",
+        "7.2-log"
+      ],
+      "oaIds": [
+        "LO3",
+        "LO2"
+      ],
+      "saberBasicoSummary": "Testing, debugging persistence, and sharing the completed Tour Guide Quiz in the class showcase.",
+      "introStory": "In Session 42 it's Showcase Day! We play our classmates' Scratch Tour Quizzes, give kind and specific feedback, and fix any last bugs we discover during playtesting.",
+      "helperPoster": {
+        "title": "Classroom Poster · Playtest & Showcase (S42)",
+        "subtitle": "Playtesting finds bugs you didn't see!",
+        "items": [
+          {
+            "label": "PLAYTEST CHECK",
+            "detail": "Does Green Flag reset score to 0 and backdrop to Start? Does every question react to right AND wrong answers?"
+          },
+          {
+            "label": "KIND FEEDBACK",
+            "detail": "Share 1 thing you learned from their tour + 1 helpful bug/improvement tip."
+          },
+          {
+            "label": "PERSISTENCE",
+            "detail": "Finding a bug during showcase is normal—test, fix, and celebrate!"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict7-6-1",
+          "conceptTag": "playtest-bug-report",
+          "conceptLabel": "Give specific, helpful playtest feedback to a classmate",
+          "type": "case-analysis",
+          "typeLabel": "Playtest Peer Review (S42)",
+          "criterionId": "7.3-med",
+          "oaId": "LO3",
+          "saberBasico": "S42 · Sharing and debugging projects collaboratively",
+          "prompt": "You playtest your classmate's London Tour Quiz. Question 1 and 2 work great, but on Question 3 the score doesn't go up even when you type the right answer. What feedback helps most?",
+          "contextCard": {
+            "badge": "Session 42 · Showcase",
+            "title": "Specific Bug Report",
+            "body": "Good playtesters say WHERE the bug happened and WHAT they noticed."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I loved your Big Ben backdrop! On Question 3, when I typed the right answer, the score didn't increase—let's check your [change score by 1] block inside Q3.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Your game is broken, 0/10.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Rude and doesn't tell them where the bug is."
+            },
+            {
+              "id": "c",
+              "text": "'Everything is perfect!' (even though Q3 score is broken).",
+              "isCorrect": false,
+              "wrongHintBrief": "Kind honesty helps your classmate fix the bug."
+            }
+          ],
+          "positiveFeedback": "Awesome playtester! Kind praise + exact location of the bug helps them fix it in 30 seconds.",
+          "missionConnection": "Pair this with your Scratch rubric check in the Studio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-6-1-1",
+              "stepTitle": "Step 1 · What makes feedback useful?",
+              "question": "Does 'Your game is broken' tell your classmate which question had the bug?",
+              "clue": "No!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—naming Question 3 and the score block helps them fix it fast.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Always be specific and kind."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Give specific, helpful playtest feedback to a classmate), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-6-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Persistence",
+            "prompt": "During the showcase, you discover a typo in your Question 2 answer check. What is the best reaction?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Smile, thank your playtester, open Scratch, and fix the typo calmly!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Delete your whole Scratch project.",
+                "isCorrect": false,
+                "wrongHintBrief": "A typo takes 5 seconds to fix!"
+              },
+              {
+                "id": "rc",
+                "text": "Get mad at the playtester.",
+                "isCorrect": false,
+                "wrongHintBrief": "Playtesters help make your project better."
+              }
+            ],
+            "positiveFeedback": "True coder persistence!",
+            "socraticMiniHint": "Fix one bug at a time."
+          }
+        },
+        {
+          "id": "c-ict7-6-2",
+          "conceptTag": "final-playtest-checklist",
+          "conceptLabel": "Run a complete pre-showcase Scratch checklist",
+          "type": "decision",
+          "typeLabel": "Pre-Flight Check (S42)",
+          "criterionId": "7.2-log",
+          "oaId": "LO2",
+          "saberBasico": "S42 · Final debugging check before sharing",
+          "prompt": "Before sharing your Tour Guide Quiz link to Google Classroom, which 4-point check proves your quiz is ready?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1) Green Flag resets score=0 & Start backdrop · 2) All questions use if/else · 3) Sound/backdrops work · 4) Notes & Credits cite all external media.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "1) Only check Question 1 and ignore the rest.",
+              "isCorrect": false,
+              "wrongHintBrief": "Playtest from start to finish—twice!"
+            },
+            {
+              "id": "c",
+              "text": "1) Remove all questions.",
+              "isCorrect": false,
+              "wrongHintBrief": "That removes the quiz!"
+            }
+          ],
+          "positiveFeedback": "Pre-flight check passed! Testing twice from Green Flag catches 99% of bugs.",
+          "missionConnection": "Ready for the Scratch Tour Quiz Studio!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-6-2-1",
+              "stepTitle": "Step 1 · Why test twice?",
+              "question": "Why should you click Green Flag and play your quiz TWICE before submitting?",
+              "clue": "To check resets!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "To make sure score and backdrop reset cleanly on replay.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Replaying catches reset bugs."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Run a complete pre-showcase Scratch checklist), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-6-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Spelling check",
+            "prompt": "If Question 2 checks <(answer) = [Bilbao ]> with an accidental space after 'Bilbao', what happens when a player types 'Bilbao'?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Scratch marks it wrong because of the invisible space! Always trim extra spaces.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Scratch ignores spaces.",
+                "isCorrect": false,
+                "wrongHintBrief": "Scratch compares exact characters including spaces!"
+              },
+              {
+                "id": "rc",
+                "text": "It adds 10 points.",
+                "isCorrect": false,
+                "wrongHintBrief": "Invisible spaces cause subtle bugs."
+              }
+            ],
+            "positiveFeedback": "Classic Scratch bug caught!",
+            "socraticMiniHint": "Watch out for trailing spaces inside text boxes."
+          }
+        },
+        {
+          "id": "c-ict7-6-3",
+          "conceptTag": "experience-cs-reflection",
+          "conceptLabel": "Reflect on your Experience CS 5.1 coding & Social Studies journey",
+          "type": "decision",
+          "typeLabel": "Tour Wrap-Up (S42)",
+          "criterionId": "7.3-med",
+          "oaId": "LO3",
+          "saberBasico": "S42 · Connecting programming, Social Studies, and persistence",
+          "prompt": "What is the biggest skill you built in Taking a Tour (Experience CS 5.1) that will help you in ICT-8 (How to Program a Mystery)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Using [ask/wait] and [if/else] selection logic—and debugging bugs step by step instead of giving up.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Copying someone else's code without reading it.",
+              "isCorrect": false,
+              "wrongHintBrief": "Understanding your own logic helps you build branching stories next."
+            },
+            {
+              "id": "c",
+              "text": "Never testing my code.",
+              "isCorrect": false,
+              "wrongHintBrief": "Testing and debugging are superpowers!"
+            }
+          ],
+          "positiveFeedback": "Experience CS 5.1 complete! You're ready for the Scratch Tour Quiz Studio—and next up, Mystery stories!",
+          "missionConnection": "Unlock the Scratch Tour Quiz Studio now!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict7-6-3-1",
+              "stepTitle": "Step 1 · Carry forward",
+              "question": "Which coding structure from ICT-7 will also power choices in ICT-8 Mystery?",
+              "clue": "if/else selection.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "[if/else] selection and debugging persistence.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Deleting sprites.",
+                  "isRightDirection": false,
+                  "feedback": "Selection + debugging power ICT-8 too."
+                }
+              ]
+            },
+            {
+              "id": "s-ict7-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Reflect on your Experience CS 5.1 coding & Social Studies journey), which answer above fits best?",
+              "clue": "Re-read the options and Scratch blocks carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact Scratch/design rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict7-6-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Portfolio ready",
+            "prompt": "Should you save your Scratch Tour Quiz link for your end-of-year ICT-11 Digital Portfolio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! All three Experience CS Scratch projects go into our ICT-11 showcase.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, delete it.",
+                "isCorrect": false,
+                "wrongHintBrief": "Save your link for ICT-11!"
+              },
+              {
+                "id": "rc",
+                "text": "Only save the bugs.",
+                "isCorrect": false,
+                "wrongHintBrief": "Save the working project!"
+              }
+            ],
+            "positiveFeedback": "Saved for ICT-11!",
+            "socraticMiniHint": "Your portfolio is growing!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Tour Guide Pride",
+        "prompt": "What was the hardest bug you fixed in your Scratch Tour Quiz, and how did you solve it?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Scratch Tour Guide Quiz Studio",
+    "subtitle": "Choose your tour format and destination, and make 3 decisions on research, Scratch logic, and multimedia/debugging.",
+    "intro": "Welcome to the Experience CS 5.1 Studio! Review your Tour Guide Quiz design across the 3 rubric dimensions (Research, Scratch Logic, Multimedia & Debugging) before saving it for your ICT-11 portfolio.",
+    "formats": [
+      {
+        "id": "scratch-quiz",
+        "title": "Scratch Interactive Quiz",
+        "subtitle": "Full Scratch project with backdrops, sound, and score counter",
+        "icon": "Globe",
+        "strengths": "Interactive gameplay ready to share and play with classmates."
+      },
+      {
+        "id": "scratch-3d",
+        "title": "Scratch Quiz + 3D Souvenir",
+        "subtitle": "Scratch quiz paired with a miniature Tinkercad 3D landmark keychain",
+        "icon": "Sparkles",
+        "strengths": "Combines coding, Social Studies, and our classroom 3D printer!"
+      },
+      {
+        "id": "tour-storyboard",
+        "title": "Code & Fact Blueprint",
+        "subtitle": "Complete question table, Scratch block script, and source credits",
+        "icon": "FileText",
+        "strengths": "UDL-friendly planning view and solid Plan B backup."
+      }
+    ],
+    "topics": [
+      {
+        "id": "tour-bilbao",
+        "title": "Bilbao & Basque Landmarks",
+        "globalHook": "Local heritage like Puente Bizkaia (UNESCO) and Guggenheim inspires visitors worldwide.",
+        "personalHook": "4 stops around our area with verified dates and an optional 3D bridge keychain.",
+        "badge": "Local Heritage",
+        "emoji": "🌉"
+      },
+      {
+        "id": "tour-world-wonders",
+        "title": "World Wonders & Monuments",
+        "globalHook": "From the Pyramids of Giza to Machu Picchu, ancient sites hold amazing engineering secrets.",
+        "personalHook": "Testing friends on surprising heights, dates, and geography facts.",
+        "badge": "World Wonders",
+        "emoji": "🏛️"
+      },
+      {
+        "id": "tour-nature-parks",
+        "title": "National Parks & Ecosystems",
+        "globalHook": "Protected parks preserve unique wildlife and landscapes across continents.",
+        "personalHook": "Sharing wildlife facts with nature sound effects in Scratch.",
+        "badge": "Nature Tour",
+        "emoji": "🏔️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-ict7-1",
+        "order": 1,
+        "title": "Research & quiz design (S37–S39)",
+        "instruction": "Ensure your Social Studies facts and quiz questions are accurate and Scratch-ready:",
+        "rubricDimensionId": "rub-res",
+        "criterionId": "7.1-res",
+        "tip": "Level 4: verified, surprising facts from 2+ reliable sources + crystal-clear questions with format hints.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Verified surprising facts + clear questions with format hints",
+            "previewText": "Each of my 4 tour stops uses facts verified in 2 reliable sources (e.g. UNESCO/museum sites) and tells the player the exact format ('4-digit year' or 'Type A, B, or C') with helpful feedback.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Accurate research and frustration-free quiz design.",
+            "imageSvgId": "tour-facts",
+            "attribution": "ICT-7 Studio · Verified Tour Blueprint (CC BY 4.0)"
+          },
+          {
+            "id": "s1-3",
+            "label": "Accurate facts and clear quiz questions",
+            "previewText": "My questions use true facts checked online and clear answers.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Good facts; add format hints so Scratch matches cleanly for Level 4.",
+            "imageSvgId": "tour-facts",
+            "attribution": "ICT-7 Studio · Tour Blueprint"
+          },
+          {
+            "id": "s1-2",
+            "label": "Basic facts with unclear answer expectations",
+            "previewText": "I wrote open questions where players don't know how to type the answer.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add format hints or A/B/C options.",
+            "imageSvgId": "tour-blocks",
+            "attribution": "ICT-7 Studio · Clarify answers"
+          },
+          {
+            "id": "s1-1",
+            "label": "Guessed facts or confusing questions",
+            "previewText": "I guessed the numbers from memory without checking.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Verify your facts in reliable sources first.",
+            "imageSvgId": "tour-alert",
+            "attribution": "Studio Alert · Unverified facts"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict7-2",
+        "order": 2,
+        "title": "Scratch logic & score variable (S40)",
+        "instruction": "Configure your Scratch blocks for clean, bug-free gameplay:",
+        "rubricDimensionId": "rub-log",
+        "criterionId": "7.2-log",
+        "tip": "Level 4: Green Flag resets score=0 & Start backdrop, ask/wait comes BEFORE if/else, and final score uses [join].",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Bug-free if/else + score reset + [join] final score",
+            "previewText": "Under [when green flag clicked]: [set score to 0] & [switch backdrop to Start]. Each stop: [ask ... and wait] → [if/else] updating [score] + friendly feedback. End: [say (join [You scored ] (score))].",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Clean, replayable, bug-free Scratch selection logic.",
+            "imageSvgId": "tour-blocks",
+            "attribution": "ICT-7 Studio · Scratch Logic"
+          },
+          {
+            "id": "s2-3",
+            "label": "Working ask/wait, if/else, and score reset",
+            "previewText": "Green flag resets score to 0, and each question checks (answer) with if/else.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Solid logic; add a dynamic final score message with [join] for Level 4.",
+            "imageSvgId": "tour-blocks",
+            "attribution": "ICT-7 Studio · Scratch Logic"
+          },
+          {
+            "id": "s2-2",
+            "label": "Partial check (missing score reset or 'else')",
+            "previewText": "Answers work once, though score doesn't reset to 0 on replay.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add [set score to 0] under Green Flag!",
+            "imageSvgId": "tour-facts",
+            "attribution": "ICT-7 Studio · Reset bug"
+          },
+          {
+            "id": "s2-1",
+            "label": "No answer checking or score tracking",
+            "previewText": "The sprite just talks without checking player answers.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Add [ask/wait], [if/else], and [score].",
+            "imageSvgId": "tour-alert",
+            "attribution": "Studio Alert · Missing quiz logic"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict7-3",
+        "order": 3,
+        "title": "Multimedia, credit, 3D & debugging (S41–S42)",
+        "instruction": "Polish backdrops, sound, attribution, and showcase debugging:",
+        "rubricDimensionId": "rub-med",
+        "criterionId": "7.3-med",
+        "tip": "Level 4: credited backdrops/sounds, independent debugging (playtested twice), plus optional Tinkercad 3D souvenir.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Credited multimedia + 2× playtest debugging (+ 3D souvenir)",
+            "previewText": "Backdrops switch at each stop, [start sound] layers audio cleanly, Notes & Credits cite every CC image/sound, I playtested twice to squash bugs, and optionally modeled a 50 mm 3D landmark keychain!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Polished showcase project with full credit and strong debugging.",
+            "imageSvgId": "tour-3d",
+            "attribution": "ICT-7 Studio · Showcase & 3D Souvenir"
+          },
+          {
+            "id": "s3-3",
+            "label": "Credited backdrops/sounds and persistent debugging",
+            "previewText": "Added backdrops and sounds with Notes & Credits attribution and fixed playtest bugs.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great showcase polish; playtest twice or try the 3D souvenir for Level 4.",
+            "imageSvgId": "tour-3d",
+            "attribution": "ICT-7 Studio · Showcase Polish"
+          },
+          {
+            "id": "s3-2",
+            "label": "Visuals/sounds without credit",
+            "previewText": "Added photos and sounds without mentioning where they came from.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add source credits in Scratch Notes & Credits!",
+            "imageSvgId": "tour-blocks",
+            "attribution": "ICT-7 Studio · Add credits"
+          },
+          {
+            "id": "s3-1",
+            "label": "No multimedia or gave up on bugs",
+            "previewText": "Left blank white backdrop and stopped when a bug appeared.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Test one block at a time and ask for a playtest.",
+            "imageSvgId": "tour-alert",
+            "attribution": "Studio Alert · Needs polish & debug"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 42 · Experience CS 5.1 Self-Assessment",
+      "dianaPrompt": "Rate yourself honestly on the 3 areas of Taking a Tour and pick your coding takeaway:",
+      "dianaAxes": [
+        {
+          "id": "diana-res",
+          "label": "Verified Social Studies facts"
+        },
+        {
+          "id": "diana-log",
+          "label": "Scratch if/else & score logic"
+        },
+        {
+          "id": "diana-med",
+          "label": "Credited media & debugging"
+        }
+      ],
+      "exitTicketPrompt": "Final Coder Takeaway: Which Experience CS habit will you carry into ICT-8 (Mystery)?",
+      "exitTicketChoices": [
+        "Reset variables (like score = 0) and starting backdrops right under [when green flag clicked].",
+        "Read blocks top-to-bottom and playtest twice to find and fix bugs patiently.",
+        "Always put [ask ... and wait] BEFORE [if <(answer) = ...>] and give clear format hints.",
+        "Credit all external images and sounds in Scratch Notes & Credits."
+      ]
+    }
+  }
+}
