@@ -1,3 +1,5 @@
+import ict4Data from '@data/ict-4.json';
+import ict5Data from '@data/ict-5.json';
 import ict2Data from '@data/ict-2.json';
 import ict3Data from '@data/ict-3.json';
 import ict1Data from '@data/ict-1.json';
@@ -69,6 +71,8 @@ export const SDA_REGISTRY: Record<string, SdaDefinition> = {
   'ict-1': ict1Data as SdaDefinition,
   'ict-2': ict2Data as SdaDefinition,
   'ict-3': ict3Data as SdaDefinition,
+  'ict-4': ict4Data as SdaDefinition,
+  'ict-5': ict5Data as SdaDefinition,
 };
 
 export const DEFAULT_SDA_ID = 'sa4';

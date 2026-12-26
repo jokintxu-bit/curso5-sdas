@@ -40,6 +40,152 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'privacy-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          ALLOW ALL · 123456 · CLICKBAIT
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Privacy &amp; Anti-Trap Alert
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Pause 5 seconds! Check sender URLs, reject extra permissions, use strong passphrases, and never take the bait.
+        </p>
+      </div>
+    );
+  }
+
+  const isPrivacyTopic =
+    topicId === 'privacy-passwords' ||
+    topicId === 'privacy-risks' ||
+    topicId === 'privacy-phishing' ||
+    imageId === 'privacy-shield' ||
+    imageId === 'privacy-radar' ||
+    imageId === 'privacy-bait';
+
+  if (isPrivacyTopic) {
+    const mode =
+      imageId === 'privacy-radar'
+        ? 'radar'
+        : imageId === 'privacy-bait'
+        ? 'bait'
+        : 'shield';
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-teal-200 bg-gradient-to-b from-teal-50 via-parchment-50 to-sky-50"
+        role="img"
+        aria-label="ICT-4 Privacy & Safety Illustration"
+      >
+        <rect x="20" y="16" width="360" height="148" rx="12" fill="#FFFFFF" stroke="#0F766E" strokeWidth="2" />
+        <rect x="20" y="16" width="360" height="26" rx="12" fill="#CCFBF1" />
+        <text x="200" y="33" fontSize="9" fontWeight="800" textAnchor="middle" fill="#115E59">
+          {mode === 'radar'
+            ? 'ONLINE RISK RADAR · FREEZE & ASK CALMLY'
+            : mode === 'bait'
+            ? "DON'T TAKE THE BAIT · PHISHING & CLICKBAIT CHECKLIST ✓"
+            : 'PRIVACY SHIELD · PERMISSIONS & PASSPHRASES ✓'}
+        </text>
+        <rect x="38" y="54" width="102" height="96" rx="10" fill="#F0FDFA" stroke="#5EEAD4" strokeWidth="1.5" />
+        <circle cx="89" cy="92" r="24" fill="#0D9488" />
+        <text x="89" y="97" fontSize="14" fontWeight="800" textAnchor="middle" fill="#FFFFFF">
+          {mode === 'radar' ? '📡' : mode === 'bait' ? '🪝' : '🔐'}
+        </text>
+        <text x="89" y="134" fontSize="7.5" fontWeight="800" textAnchor="middle" fill="#115E59">
+          {mode === 'radar' ? 'NO-BLAME PACT' : mode === 'bait' ? '5-SEC PAUSE' : '2-STEP SAFE'}
+        </text>
+        <rect x="154" y="54" width="208" height="96" rx="8" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1.5" />
+        <text x="166" y="74" fontSize="8" fontWeight="800" fill="#0F766E">
+          {mode === 'radar' ? 'FAMILY SAFETY PLAN:' : mode === 'bait' ? 'CHECK BEFORE CLICKING:' : 'PRIVACY CONTROLS:'}
+        </text>
+        <text x="166" y="93" fontSize="8" fill="#334155">
+          {mode === 'radar' ? '1. Freeze—do not click pop-ups' : mode === 'bait' ? '1. Weird URL? (g00gle-xyz)' : '• Reject extra cookies'}
+        </text>
+        <text x="166" y="111" fontSize="8" fill="#334155">
+          {mode === 'radar' ? '2. Close tab or screenshot' : mode === 'bait' ? '2. Fake urgency or FREE prize?' : '• Location: While Using'}
+        </text>
+        <text x="166" y="129" fontSize="8" fill="#334155">
+          {mode === 'radar' ? '3. Tell parent/teacher calmly' : mode === 'bait' ? '3. ALL-CAPS clickbait? Skip!' : '• 3-word passphrase + symbol'}
+        </text>
+      </svg>
+    );
+  }
+
+  if (imageId === 'rel-alert') {
+    return (
+      <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <div className="absolute inset-0 opacity-15 flex items-center justify-center -rotate-12 text-2xl font-black text-rose-700 tracking-widest select-none">
+          PASSIVE · AGGRESSIVE · UNSAFE
+        </div>
+        <span className="relative z-10 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300">
+          Boundary &amp; Communication Alert
+        </span>
+        <p className="relative z-10 text-xs text-slate-700 mt-2">
+          Avoid giving in passively or attacking aggressively. Use the 3-part assertive formula: Clear No + I-statement + Calm exit!
+        </p>
+      </div>
+    );
+  }
+
+  const isRelTopic =
+    topicId === 'rel-peer-pressure' ||
+    topicId === 'rel-chat-boundary' ||
+    topicId === 'rel-online-friend' ||
+    imageId === 'rel-balance' ||
+    imageId === 'rel-script' ||
+    imageId === 'rel-safe';
+
+  if (isRelTopic) {
+    const mode =
+      imageId === 'rel-balance'
+        ? 'balance'
+        : imageId === 'rel-safe'
+        ? 'safe'
+        : 'script';
+
+    return (
+      <svg
+        viewBox="0 0 400 180"
+        className="w-full h-36 rounded-xl border border-amber-200 bg-gradient-to-b from-amber-50 via-parchment-50 to-indigo-50"
+        role="img"
+        aria-label="ICT-5 Relationships & Assertive Communication Illustration"
+      >
+        <rect x="20" y="16" width="360" height="148" rx="12" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+        <rect x="20" y="16" width="360" height="26" rx="12" fill="#FEF3C7" />
+        <text x="200" y="33" fontSize="9" fontWeight="800" textAnchor="middle" fill="#92400E">
+          {mode === 'balance'
+            ? 'REAL FRIENDS VS. FOLLOWERS · HEALTHY BALANCE'
+            : mode === 'safe'
+            ? 'SAFE ONLINE FRIENDSHIPS & CALM RESOLUTION ✓'
+            : 'ASSERTIVE ROLE-PLAY SCRIPT · FIRM + KIND ✓'}
+        </text>
+        <rect x="38" y="54" width="102" height="96" rx="10" fill="#FFFBEB" stroke="#FCD34D" strokeWidth="1.5" />
+        <circle cx="89" cy="92" r="24" fill="#D97706" />
+        <text x="89" y="97" fontSize="14" fontWeight="800" textAnchor="middle" fill="#FFFFFF">
+          {mode === 'balance' ? '⚖️' : mode === 'safe' ? '🛡️' : '💬'}
+        </text>
+        <text x="89" y="134" fontSize="7.5" fontWeight="800" textAnchor="middle" fill="#92400E">
+          {mode === 'balance' ? 'REAL TRUST' : mode === 'safe' ? 'NO SECRETS' : 'I-STATEMENT'}
+        </text>
+        <rect x="154" y="54" width="208" height="96" rx="8" fill="#F8FAFC" stroke="#E2E8F0" strokeWidth="1.5" />
+        <text x="166" y="74" fontSize="8" fontWeight="800" fill="#B45309">
+          {mode === 'balance' ? 'FRIENDSHIP VALUES:' : mode === 'safe' ? 'SAFETY BOUNDARIES:' : '3-PART ASSERTIVE SCRIPT:'}
+        </text>
+        <text x="166" y="93" fontSize="8" fill="#334155">
+          {mode === 'balance' ? '• Trust & listening > Likes' : mode === 'safe' ? '• Game topics only (no school)' : '1. Clear "No thanks"'}
+        </text>
+        <text x="166" y="111" fontSize="8" fill="#334155">
+          {mode === 'balance' ? '• Phones away when together' : mode === 'safe' ? '• Never meet alone' : '2. "I feel uncomfortable..."'}
+        </text>
+        <text x="166" y="129" fontSize="8" fill="#334155">
+          {mode === 'balance' ? '• Respect every "No"' : mode === 'safe' ? '• Solve 1-on-1 or block+tell' : '3. Calm alternative or exit'}
+        </text>
+      </svg>
+    );
+  }
+
   if (imageId === 'identity-alert') {
     return (
       <div className="relative h-36 w-full rounded-xl bg-rose-50 border-2 border-dashed border-rose-400 flex flex-col items-center justify-center p-4 text-center overflow-hidden">

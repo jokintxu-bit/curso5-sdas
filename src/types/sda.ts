@@ -270,7 +270,15 @@ export type IllustrationSvgId =
   | 'stand-campaign'
   | 'stand-help'
   | 'stand-mend'
-  | 'stand-alert';
+  | 'stand-alert'
+  | 'privacy-shield'
+  | 'privacy-radar'
+  | 'privacy-bait'
+  | 'privacy-alert'
+  | 'rel-balance'
+  | 'rel-script'
+  | 'rel-safe'
+  | 'rel-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

@@ -1,0 +1,2634 @@
+{
+  "id": "ict-5",
+  "code": "ICT-5",
+  "title": "Relationships & Communication",
+  "subtitle": "Tell real friends from online followers, set personal boundaries assertively, and navigate online friendships safely.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "5.º de Primaria · Year 5",
+  "trimester": "Term 2 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Common Sense Digital Citizenship · How We Express Ourselves",
+  "mission": {
+    "badge": "Mission ICT-5 · Assertive Communication Studio",
+    "headline": "Set clear boundaries online and write your own Assertive Role-Play Script!",
+    "contextStory": "Online spaces let us chat and play with people everywhere—but having 200 'followers' is very different from having real friends who know and respect you. Sometimes friends pressure us to send something we don't want to, or an online chat starts feeling uncomfortable. In this 6-session unit, you will compare friends vs. followers, practice saying 'no' assertively (firm + kind), and write your own Role-Play Script.",
+    "challengeQuestion": "How do honesty, clear personal boundaries, and mutual respect keep our real-life and online relationships healthy?",
+    "finalProductTitle": "Personal Assertive Role-Play Script",
+    "finalProductDescription": "An original role-play script showing how to say 'no' to peer pressure or communicate a personal boundary online with clarity and assertiveness (not aggressive, not passive).",
+    "emotionalPause": "Setting a boundary does not make you mean! Saying 'no' kindly and firmly protects friendships—real friends respect your limits.",
+    "campBaseNote": "Complete all 6 stations (Sessions 25–30) to unlock the Role-Play Script Studio."
+  },
+  "glossary": [
+    {
+      "term": "Friend vs. Follower",
+      "definition": "A real friend is someone you know, trust, and care about offline/in real life; a follower or online contact may only know your screen profile.",
+      "example": "Sharing a bad day with your close school friend vs. posting it to 150 game followers.",
+      "supportNote": "ES: Amigo real vs. seguidor · Carpool: Who are real friends?"
+    },
+    {
+      "term": "Personal Boundary",
+      "definition": "Your clear limit about what you feel comfortable sharing, playing, or doing—both offline and online.",
+      "example": "'I don't play games after 20:30, so I'm logging off now—see you tomorrow!'",
+      "supportNote": "ES: Límite personal · ATL: Empathy"
+    },
+    {
+      "term": "Assertive Communication",
+      "definition": "Saying how you feel or saying 'no' clearly, calmly, and respectfully—without being rude (aggressive) or giving in (passive).",
+      "example": "'No thanks, I'm not comfortable sharing that photo. Let's play another round instead.'",
+      "supportNote": "ES: Comunicación asertiva (firme y amable)"
+    },
+    {
+      "term": "Peer Pressure",
+      "definition": "When friends or teammates push you to do something you don't want to do ('Come on, everyone else is doing it!').",
+      "example": "Being pressured to stay up late or add an unknown player to a group chat.",
+      "supportNote": "ES: Presión de grupo · Role-play focus"
+    },
+    {
+      "term": "Online-Only Friend",
+      "definition": "Someone you only know through a game or app—never met in real life.",
+      "example": "Keep chats about the game only, never share private details, and never meet in person alone.",
+      "supportNote": "ES: Amistad solo en línea (límites seguros)"
+    },
+    {
+      "term": "I-Statement",
+      "definition": "A calm sentence starting with 'I feel...' or 'I'm not comfortable...' that explains your boundary without attacking the other person.",
+      "example": "'I feel uncomfortable when the chat gets too loud after 9 PM, so I'm muting it.'",
+      "supportNote": "ES: Mensaje en primera persona («Yo me siento…»)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CD-LOMLOE",
+      "title": "Healthy Digital Relationships & Safety (LOMLOE)",
+      "officialText": "Distinguish real-life friendships from online followers, maintain safe boundaries with online-only contacts, and resolve digital conflicts respectfully."
+    },
+    {
+      "id": "ATL-SC",
+      "title": "IB PYP ATL · Social, Debate & Empathy",
+      "officialText": "Balance offline and online relationships, empathize with others' personal boundaries, and listen respectfully during debates."
+    },
+    {
+      "id": "ATL-RP",
+      "title": "IB PYP ATL · Communication, Self-Awareness & Problem-Solving",
+      "officialText": "Practice assertive responses in role-play, monitor comfort levels in online friendships, and write a clear, assertive script."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "5.1-fvf",
+      "competencyId": "ATL-SC",
+      "oaId": "LO1",
+      "oaTitle": "Distinguish real friendships from online followers and balance offline/online time",
+      "saberBasico": "S25–26 · Social & Debate: Friends vs. Followers and offline/online balance (Carpool: Who are real friends? / Online vs offline friends)",
+      "block": "Relationships · S25–26",
+      "descriptors": [
+        "CCL5",
+        "CPSAA3",
+        "ATL-Social"
+      ],
+      "classroomRisk": "Measuring friendship by number of followers or game likes.",
+      "teacherInterventionTip": "Ask: 'Who shows up for you in real life when you need help, vs. who just taps a heart?'"
+    },
+    {
+      "id": "5.2-bnd",
+      "competencyId": "ATL-RP",
+      "oaId": "LO2",
+      "oaTitle": "Set personal boundaries and communicate assertively (firm + kind) under pressure",
+      "saberBasico": "S27–28 · Empathy & Role-play: assertive 'I-statements' and saying no to peer pressure (Carpool: Respecting boundaries / Saying no online)",
+      "block": "Relationships · S27–28",
+      "descriptors": [
+        "CCL1",
+        "CPSAA1",
+        "ATL-Communication"
+      ],
+      "classroomRisk": "Confusing assertiveness with aggression ('Shut up, leave me alone!') or giving in passively.",
+      "teacherInterventionTip": "Model the 3-part assertive script: Calm 'No' + I-statement + Friendly alternative or exit."
+    },
+    {
+      "id": "5.3-nav",
+      "competencyId": "CD-LOMLOE",
+      "oaId": "LO3",
+      "oaTitle": "Keep online-only friendships safe and solve conflicts respectfully",
+      "saberBasico": "S29–30 · Self-awareness & Problem-solving: safe boundaries with online friends and resolving conflicts (Carpool: Online friends / Safe online friendships)",
+      "block": "Relationships · S29–30",
+      "descriptors": [
+        "CD4",
+        "CC2",
+        "ATL-Problem-Solving"
+      ],
+      "classroomRisk": "Sharing real-life details or agreeing to meet an online-only friend because 'we've played together for a month.'",
+      "teacherInterventionTip": "Reinforce: 'Online-only friends stay online—never share school/city or meet without parents.'"
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-fvf",
+      "criterionId": "5.1-fvf",
+      "dimension": "Friends vs. followers & balance",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Treats online follower count as equal to real friendship."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Notices a difference but struggles to balance online/offline time."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Distinguishes real friends from followers and values offline connection."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains trust and mutual care in real friendships and keeps healthy balance."
+        }
+      ]
+    },
+    {
+      "id": "rub-bnd",
+      "criterionId": "5.2-bnd",
+      "dimension": "Assertive boundary script (S27–28)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Gives in to pressure (passive) or responds with insults (aggressive)."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Says 'no' vaguely without an I-statement or clear boundary."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Writes a clear, assertive script (firm + respectful) saying no to pressure."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Delivers a natural, confident assertive script with I-statement, clear boundary, and calm exit/alternative."
+        }
+      ]
+    },
+    {
+      "id": "rub-nav",
+      "criterionId": "5.3-nav",
+      "dimension": "Safe online friendships & conflict",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Shares private details or escalates online conflicts."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Knows basic rules but misses how to handle a boundary conflict."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Keeps online-only friendships safe and solves conflicts respectfully."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Recognizes red flags early, protects privacy, and resolves or exits conflicts calmly."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-friends-followers-s25",
+      "order": 1,
+      "title": "Friends vs. Followers (Part 1)",
+      "subtitle": "Tell the difference between real-life friends who know you and online followers",
+      "phase": "Social Awareness (Session 25 · ATL)",
+      "sessionsRef": "Session 25 · Carpool: Who are real friends?",
+      "icon": "Users",
+      "accentColor": "amber",
+      "criterionIds": [
+        "5.1-fvf"
+      ],
+      "oaIds": [
+        "LO1"
+      ],
+      "saberBasicoSummary": "Social: comparing real friendships (trust, mutual care) with online followers/contacts.",
+      "introStory": "In Session 25 we compare 'Friends' and 'Followers'. On apps and games, it's easy to collect 100 followers—but how many of them actually know who you are or help you when you're having a tough day?",
+      "helperPoster": {
+        "title": "Classroom Poster · Friends vs. Followers (S25)",
+        "subtitle": "Quality of trust > Number of followers",
+        "items": [
+          {
+            "label": "REAL FRIENDS",
+            "detail": "Know you offline, listen when you're sad, respect your boundaries, and share real moments."
+          },
+          {
+            "label": "FOLLOWERS / CONTACTS",
+            "detail": "People who watch a post or play a round—many don't really know you."
+          },
+          {
+            "label": "CARPOOL TALK (HOME)",
+            "detail": "Ask at home: 'What makes someone a true friend?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict5-1-1",
+          "conceptTag": "friend-vs-follower",
+          "conceptLabel": "Distinguish a real friend from an online follower",
+          "type": "classification",
+          "typeLabel": "Friendship Sort (S25)",
+          "criterionId": "5.1-fvf",
+          "oaId": "LO1",
+          "saberBasico": "S25 · Social: differences between friendship and followers",
+          "prompt": "Which relationship shows a REAL friendship rather than just an online follower?",
+          "contextCard": {
+            "badge": "Session 25 · Social Check",
+            "title": "Real Trust",
+            "body": "Think about who shows care in real life, not just taps."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Mateo sits with you when you hurt your knee at break, listens to your worries, and respects your 'no'.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'GamerKing88' tapped a heart emoji on your Scratch game once and never spoke to you again.",
+              "isCorrect": false,
+              "wrongHintBrief": "One like emoji is a follower interaction, not a real friendship."
+            },
+            {
+              "id": "c",
+              "text": "A random account with 0 posts started following your profile.",
+              "isCorrect": false,
+              "wrongHintBrief": "An unknown follower is not a friend."
+            }
+          ],
+          "positiveFeedback": "Clear difference! Real friendship is built on trust, care, and respect—not heart counts.",
+          "missionConnection": "Knowing who your real friends are helps you decide who to share with.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-1-1-1",
+              "stepTitle": "Step 1 · Check real care",
+              "question": "Who showed real-life care when you needed support?",
+              "clue": "Mateo at break.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Mateo sitting with you and listening.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Pick Mateo."
+                },
+                {
+                  "id": "s1b",
+                  "text": "GamerKing88.",
+                  "isRightDirection": false,
+                  "feedback": "One emoji tap doesn't build real friendship."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Distinguish a real friend from an online follower), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-1-1",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Follower count",
+            "prompt": "Does having 500 followers on a game mean you have 500 close friends?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—most followers are acquaintances or strangers, while real friends are built through trust.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, every follower is a best friend.",
+                "isCorrect": false,
+                "wrongHintBrief": "Follower numbers don't equal real trust."
+              },
+              {
+                "id": "rc",
+                "text": "Only if they use red badges.",
+                "isCorrect": false,
+                "wrongHintBrief": "Red badges are design tricks."
+              }
+            ],
+            "positiveFeedback": "Quality beats quantity!",
+            "socraticMiniHint": "Trust matters more than numbers."
+          }
+        },
+        {
+          "id": "c-ict5-1-2",
+          "conceptTag": "follower-pressure",
+          "conceptLabel": "Avoid changing your real self just for follower likes",
+          "type": "case-analysis",
+          "typeLabel": "Like Pressure (S25)",
+          "criterionId": "5.1-fvf",
+          "oaId": "LO1",
+          "saberBasico": "S25 · Staying authentic instead of chasing likes",
+          "prompt": "Nora feels tempted to do a silly, risky stunt on video just because her classmate says 'You'll get 100 likes!' What is the wisest thought?",
+          "options": [
+            {
+              "id": "a",
+              "text": "'My safety and dignity matter way more than 100 likes from followers who don't even know me.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Likes are the most important thing in Year 5.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Chasing likes can push you into unsafe or embarrassing choices."
+            },
+            {
+              "id": "c",
+              "text": "'If I get 100 likes, I'll never need real friends.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Online likes never replace real friendships."
+            }
+          ],
+          "positiveFeedback": "Strong self-worth! Never trade your safety or dignity for likes.",
+          "missionConnection": "This confidence will help you say 'no' to peer pressure in Session 28.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-1-2-1",
+              "stepTitle": "Step 1 · Compare value",
+              "question": "What lasts longer: 100 quick likes or your safety and dignity?",
+              "clue": "Safety and dignity.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Safety and dignity.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "100 likes.",
+                  "isRightDirection": false,
+                  "feedback": "Likes fade in a day; safety matters always."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Avoid changing your real self just for follower likes), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-1-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · True encouragement",
+            "prompt": "What does a real friend say if you don't want to be in a video?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'No problem, we can do something else!'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'Do it or you're not my friend!'",
+                "isCorrect": false,
+                "wrongHintBrief": "Real friends don't force you."
+              },
+              {
+                "id": "rc",
+                "text": "'I'll post you anyway.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Real friends respect consent."
+              }
+            ],
+            "positiveFeedback": "True friendship!",
+            "socraticMiniHint": "Real friends respect 'no'."
+          }
+        },
+        {
+          "id": "c-ict5-1-3",
+          "conceptTag": "carpool-s25",
+          "conceptLabel": "Discuss 'Who are real friends?' with family",
+          "type": "decision",
+          "typeLabel": "Carpool: Who Are Real Friends? (S25)",
+          "criterionId": "5.1-fvf",
+          "oaId": "LO1",
+          "saberBasico": "S25 · Carpool Conversation: Who are real friends?",
+          "prompt": "For 'Who are real friends?', which family reflection is deepest?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S25",
+            "title": "Who are real friends?",
+            "body": "Talk about what makes a friendship strong."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Real friends make you feel safe to be yourself, listen to you, and respect your limits—online and offline.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Real friends are whoever has the rarest skin in a game.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Game items don't make someone a kind friend."
+            },
+            {
+              "id": "c",
+              "text": "'Real friends never disagree.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Real friends can disagree kindly and still respect each other."
+            }
+          ],
+          "positiveFeedback": "Wise family definition! Next in Session 26, we debate balancing online and offline friendships.",
+          "missionConnection": "Bring this into your debate.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-1-3-1",
+              "stepTitle": "Step 1 · Pick the deep definition",
+              "question": "What do real friends make you feel?",
+              "clue": "Safe and respected.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Safe to be yourself and respected.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Rich in game skins.",
+                  "isRightDirection": false,
+                  "feedback": "Items aren't friendship."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Discuss 'Who are real friends?' with family), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-1-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Check trust",
+            "prompt": "Can an online chat replace hanging out with friends in person?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—in-person play, sports, and talking build deeper connection than text alone.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, texting is always better.",
+                "isCorrect": false,
+                "wrongHintBrief": "Balance is key!"
+              },
+              {
+                "id": "rc",
+                "text": "We should never talk in person.",
+                "isCorrect": false,
+                "wrongHintBrief": "Offline time is vital."
+              }
+            ],
+            "positiveFeedback": "Healthy balance!",
+            "socraticMiniHint": "Offline time strengthens real friendships."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Friendship Check",
+        "prompt": "Name two qualities of a real friend that an online 'like' button can never show."
+      }
+    },
+    {
+      "id": "e2-balance-debate-s26",
+      "order": 2,
+      "title": "Friends vs. Followers (Part 2) · Balance",
+      "subtitle": "Debate how to keep a healthy balance between real-life and online friendships",
+      "phase": "Debate (Session 26 · ATL)",
+      "sessionsRef": "Session 26 · Carpool: Online vs offline friends",
+      "icon": "Scale",
+      "accentColor": "teal",
+      "criterionIds": [
+        "5.1-fvf"
+      ],
+      "oaIds": [
+        "LO1"
+      ],
+      "saberBasicoSummary": "Debate: balancing offline connection and healthy online communication.",
+      "introStory": "In Session 26 we debate: how do we balance staying in touch with friends online (like messaging a sick classmate or playing a weekend match) without letting screens replace real-life hangouts?",
+      "helperPoster": {
+        "title": "Classroom Poster · Online vs. Offline Balance (S26)",
+        "subtitle": "Tech should support real friendships, not replace them",
+        "items": [
+          {
+            "label": "TECH HELPS WHEN...",
+            "detail": "Messaging a friend who moved away, or planning a Saturday park meetup."
+          },
+          {
+            "label": "TECH HURTS WHEN...",
+            "detail": "Ignoring friends sitting right next to you, or skipping sleep/play for chats."
+          },
+          {
+            "label": "CARPOOL TALK (HOME)",
+            "detail": "Ask at home: 'How did people stay friends before smartphones?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict5-2-1",
+          "conceptTag": "balance-debate",
+          "conceptLabel": "Give a balanced argument on online vs. offline friendships",
+          "type": "decision",
+          "typeLabel": "Balance Debate (S26)",
+          "criterionId": "5.1-fvf",
+          "oaId": "LO1",
+          "saberBasico": "S26 · Debate: balancing real-life and online relationships",
+          "prompt": "In the Session 26 debate, which argument shows the best balance?",
+          "contextCard": {
+            "badge": "Session 26 · Class Debate",
+            "title": "Online vs. Offline",
+            "body": "Find the sweet spot where tech helps real friendships."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Chatting online is great for keeping in touch with friends far away, as long as we put phones away when we hang out in person!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Texting friends is better than ever meeting them at the park.'",
+              "isCorrect": false,
+              "wrongHintBrief": "In-person play builds stronger connection."
+            },
+            {
+              "id": "c",
+              "text": "'Delete every contact so you never talk to anyone.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Healthy communication connects people safely."
+            }
+          ],
+          "positiveFeedback": "Balanced debater! Put phones away when together, use tech to bridge distance.",
+          "missionConnection": "This balance sets up healthy boundaries in Session 27.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-2-1-1",
+              "stepTitle": "Step 1 · Find the sweet spot",
+              "question": "Which student uses tech to connect far away AND protects in-person hangouts?",
+              "clue": "First student.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first student.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The 'texting only' student.",
+                  "isRightDirection": false,
+                  "feedback": "In-person time is essential."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Give a balanced argument on online vs. offline friendships), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-2-1",
+            "type": "decision",
+            "typeLabel": "Reinforcement · At the park",
+            "prompt": "You meet your three best friends at the park, and everyone sits on a bench staring at their own phones. What could you suggest?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'Hey, let's put our phones in our bags for an hour and actually play!'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Text your friend sitting 20 cm away.",
+                "isCorrect": false,
+                "wrongHintBrief": "Talk face-to-face when you're together!"
+              },
+              {
+                "id": "rc",
+                "text": "Walk home alone.",
+                "isCorrect": false,
+                "wrongHintBrief": "Suggesting a game together keeps everyone connected."
+              }
+            ],
+            "positiveFeedback": "Great leader move!",
+            "socraticMiniHint": "Protect face-to-face hangouts."
+          }
+        },
+        {
+          "id": "c-ict5-2-2",
+          "conceptTag": "misunderstanding-text",
+          "conceptLabel": "Notice why text chats cause more misunderstandings than talking",
+          "type": "case-analysis",
+          "typeLabel": "Tone Check (S26)",
+          "criterionId": "5.1-fvf",
+          "oaId": "LO1",
+          "saberBasico": "S26 · Recognizing communication limits in text messages",
+          "prompt": "You text 'Fine.' to a friend when you're just in a hurry. Your friend thinks you are angry with them! Why did that happen?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Text messages hide your voice tone and facial expression—a quick call or clear sentence ('All good, rushing to class!') prevents misunderstandings.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Your friend is bad at reading.",
+              "isCorrect": false,
+              "wrongHintBrief": "Even great readers can't hear tone in a one-word text!"
+            },
+            {
+              "id": "c",
+              "text": "Phones change words automatically.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's missing tone, not a bug."
+            }
+          ],
+          "positiveFeedback": "Smart communicator! Adding a warm word or calling when things feel tense saves friendships.",
+          "missionConnection": "You'll use clear wording in your Role-Play Script too.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-2-2-1",
+              "stepTitle": "Step 1 · Check what's missing",
+              "question": "What is missing in the text 'Fine.' that your friend would hear if you spoke?",
+              "clue": "Voice tone and smile.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Your friendly tone of voice and face.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Spellcheck.",
+                  "isRightDirection": false,
+                  "feedback": "It's about tone."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Notice why text chats cause more misunderstandings than talking), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-2-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Fix the tension",
+            "prompt": "A group chat argument is getting confusing and tense. What is the best move?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Suggest talking calmly in person at school tomorrow instead of typing angry paragraphs.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Type 20 angry messages.",
+                "isCorrect": false,
+                "wrongHintBrief": "Typing in anger escalates text fights."
+              },
+              {
+                "id": "rc",
+                "text": "Add 50 laughing emojis.",
+                "isCorrect": false,
+                "wrongHintBrief": "Mocking emojis make arguments worse."
+              }
+            ],
+            "positiveFeedback": "Mature conflict solver!",
+            "socraticMiniHint": "Take tense chats offline when you can."
+          }
+        },
+        {
+          "id": "c-ict5-2-3",
+          "conceptTag": "carpool-s26",
+          "conceptLabel": "Compare friendships across generations in Carpool Talk",
+          "type": "decision",
+          "typeLabel": "Carpool: Online vs Offline (S26)",
+          "criterionId": "5.1-fvf",
+          "oaId": "LO1",
+          "saberBasico": "S26 · Carpool Conversation: Online vs offline friends",
+          "prompt": "In your Carpool Conversation, your parents share how they stayed friends before smartphones. What is the biggest takeaway?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S26",
+            "title": "Online vs offline friends",
+            "body": "Friendships have always needed time, listening, and shared activities."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Tools change (bikes and landlines vs. chats), but real friendship still needs real time, trust, and listening.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "People couldn't have friends before smartphones.",
+              "isCorrect": false,
+              "wrongHintBrief": "People have made great friends for thousands of years!"
+            },
+            {
+              "id": "c",
+              "text": "Only online chats count as communication.",
+              "isCorrect": false,
+              "wrongHintBrief": "Face-to-face communication is the richest kind."
+            }
+          ],
+          "positiveFeedback": "Timeless insight! Real time and listening never go out of style.",
+          "missionConnection": "Next in Session 27, we learn how to set Personal Boundaries.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-2-3-1",
+              "stepTitle": "Step 1 · Find the timeless truth",
+              "question": "What does every friendship need, with or without smartphones?",
+              "clue": "Time, trust, and listening.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Real time, trust, and listening.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "A smartphone.",
+                  "isRightDirection": false,
+                  "feedback": "Phones are just tools."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Compare friendships across generations in Carpool Talk), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-2-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Caring gesture",
+            "prompt": "Your friend is sick at home for 3 days. How can tech help in a healthy way?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Send a kind voice note or call them for 10 minutes to share homework notes and say 'Get well soon!'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Ignore them.",
+                "isCorrect": false,
+                "wrongHintBrief": "Checking in shows you care."
+              },
+              {
+                "id": "rc",
+                "text": "Spam their phone at midnight.",
+                "isCorrect": false,
+                "wrongHintBrief": "Respect rest time!"
+              }
+            ],
+            "positiveFeedback": "Kind and balanced!",
+            "socraticMiniHint": "Use tech to show real care."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Hangout Rule",
+        "prompt": "What is one way you will protect screen-free time when hanging out with friends in person?"
+      }
+    },
+    {
+      "id": "e3-boundaries-s27",
+      "order": 3,
+      "title": "Communicating Personal Boundaries (Part 1)",
+      "subtitle": "Recognize your personal limits and respect other people's boundaries with empathy",
+      "phase": "Empathy (Session 27 · ATL)",
+      "sessionsRef": "Session 27 · Carpool: Respecting boundaries",
+      "icon": "Feather",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "5.2-bnd"
+      ],
+      "oaIds": [
+        "LO2"
+      ],
+      "saberBasicoSummary": "Empathy: identifying personal boundaries (time, privacy, comfort) and respecting when someone says 'no'.",
+      "introStory": "In Session 27 we talk about Personal Boundaries. Just like your bedroom has a door, your digital life has boundaries: when you log off, what you share, and what games feel okay. Different friends have different boundaries—and empathy means respecting them!",
+      "helperPoster": {
+        "title": "Classroom Poster · Personal Boundaries (S27)",
+        "subtitle": "Your 'no' matters—and your friend's 'no' matters too",
+        "items": [
+          {
+            "label": "TYPES OF BOUNDARIES",
+            "detail": "Time ('I log off at 20:00') · Privacy ('No photos of me') · Comfort ('I don't like scary games')."
+          },
+          {
+            "label": "RESPECTING OTHERS",
+            "detail": "If a friend says 'I have to go' or 'Please don't tag me', say 'No problem!'—never guilt-trip."
+          },
+          {
+            "label": "CARPOOL TALK (HOME)",
+            "detail": "Ask at home: 'How do we show respect when someone sets a boundary?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict5-3-1",
+          "conceptTag": "spot-boundary",
+          "conceptLabel": "Recognize a personal boundary and respond with empathy",
+          "type": "case-analysis",
+          "typeLabel": "Boundary Check (S27)",
+          "criterionId": "5.2-bnd",
+          "oaId": "LO2",
+          "saberBasico": "S27 · Empathy: respecting personal boundaries",
+          "prompt": "At 20:15, your friend Leo says in the game chat: 'Hey team, my family boundary is screens off at 20:15, so I'm logging off now. Good game!' How should a respectful friend reply?",
+          "contextCard": {
+            "badge": "Session 27 · Empathy Check",
+            "title": "Respecting Limits",
+            "body": "Guilt-tripping ('If you leave, you're a bad teammate!') is peer pressure."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'No problem Leo! Good game today, see you at school tomorrow!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Come on, stay 30 more minutes or we'll kick you from the team!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Threatening to kick someone out for following their boundary is peer pressure."
+            },
+            {
+              "id": "c",
+              "text": "'Your rules are babyish!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Mocking someone's boundary is unkind."
+            }
+          ],
+          "positiveFeedback": "Respectful friend! Supporting Leo's boundary makes it easy for everyone to keep healthy habits.",
+          "missionConnection": "Include respectful boundary responses in your Role-Play Script.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-3-1-1",
+              "stepTitle": "Step 1 · Spot peer pressure",
+              "question": "Which replies try to make Leo feel guilty for logging off?",
+              "clue": "Threatening or mocking.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The threat to kick him out and calling his rules babyish.",
+                  "isRightDirection": true,
+                  "feedback": "Right! So what is the empathetic reply?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Saying 'No problem, see you tomorrow!'",
+                  "isRightDirection": false,
+                  "feedback": "Spot on!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Recognize a personal boundary and respond with empathy), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-3-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Different comfort levels",
+            "prompt": "Your friend says 'I don't feel comfortable joining a chat with strangers.' What do you say?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'Totally fair—let's keep it just our school friends!'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'You're being silly, just join!'",
+                "isCorrect": false,
+                "wrongHintBrief": "Respect different comfort levels."
+              },
+              {
+                "id": "rc",
+                "text": "Add the strangers anyway.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never cross a friend's safety boundary."
+              }
+            ],
+            "positiveFeedback": "Safe and empathetic!",
+            "socraticMiniHint": "Respect comfort boundaries."
+          }
+        },
+        {
+          "id": "c-ict5-3-2",
+          "conceptTag": "know-your-limits",
+          "conceptLabel": "Identify when a personal boundary is being crossed online",
+          "type": "classification",
+          "typeLabel": "Boundary Radar (S27)",
+          "criterionId": "5.2-bnd",
+          "oaId": "LO2",
+          "saberBasico": "S27 · Recognizing your own comfort signals",
+          "prompt": "Which situation is a sign that someone is crossing your personal boundary online?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A classmate keeps asking for your account password or keeps tagging you in embarrassing memes after you asked them to stop.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A teammate says 'Nice pass!' in a game.",
+              "isCorrect": false,
+              "wrongHintBrief": "That's friendly encouragement."
+            },
+            {
+              "id": "c",
+              "text": "Your teacher shares the ICT homework link in Google Classroom.",
+              "isCorrect": false,
+              "wrongHintBrief": "That's normal school communication."
+            }
+          ],
+          "positiveFeedback": "Boundary radar sharp! When you already asked someone to stop and they keep pushing, a boundary is being crossed.",
+          "missionConnection": "In Session 28, we practice assertive scripts to hold that boundary firmly.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-3-2-1",
+              "stepTitle": "Step 1 · Check the signal",
+              "question": "In which option did someone ignore your 'please stop' and ask for private things?",
+              "clue": "First option.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Asking for your password and tagging you after you said stop.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Saying 'Nice pass!'",
+                  "isRightDirection": false,
+                  "feedback": "That's kind teamwork."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Identify when a personal boundary is being crossed online), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-3-2",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Group chat overload",
+            "prompt": "A class chat sends 200 messages while you're trying to do homework. What boundary helps?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Mute the chat notifications until homework is done and tell friends you check it after 19:00.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Throw your Chromebook across the room.",
+                "isCorrect": false,
+                "wrongHintBrief": "Use calm settings!"
+              },
+              {
+                "id": "rc",
+                "text": "Stop doing homework forever.",
+                "isCorrect": false,
+                "wrongHintBrief": "Protect your study boundary."
+              }
+            ],
+            "positiveFeedback": "Smart boundary!",
+            "socraticMiniHint": "Mute notifications when you need focus."
+          }
+        },
+        {
+          "id": "c-ict5-3-3",
+          "conceptTag": "carpool-s27",
+          "conceptLabel": "Discuss 'Respecting boundaries' at home",
+          "type": "decision",
+          "typeLabel": "Carpool: Respecting Boundaries (S27)",
+          "criterionId": "5.2-bnd",
+          "oaId": "LO2",
+          "saberBasico": "S27 · Carpool Conversation: Respecting boundaries",
+          "prompt": "In your Carpool Conversation, you talk about respecting boundaries. Which rule works best both at home and online?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S27",
+            "title": "Respecting boundaries",
+            "body": "No means no—offline and online."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'When someone says No or Stop—for a photo, a game, or a tickle—we stop immediately without arguing.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Only adults have boundaries; kids can't say no to friends.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Kids have a right to healthy boundaries too!"
+            },
+            {
+              "id": "c",
+              "text": "'Boundaries only matter on weekends.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Respect matters every day."
+            }
+          ],
+          "positiveFeedback": "Crystal clear! Respecting 'No' immediately builds safe homes and safe classrooms.",
+          "missionConnection": "Next in Session 28, we practice assertive responses in role-play!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-3-3-1",
+              "stepTitle": "Step 1 · Universal rule",
+              "question": "When someone says 'No' or 'Stop', when should we stop?",
+              "clue": "Immediately.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Immediately, without arguing.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "After 10 more tries.",
+                  "isRightDirection": false,
+                  "feedback": "Respect means stopping right away."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Discuss 'Respecting boundaries' at home), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-3-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Knocking",
+            "prompt": "How is asking permission before posting a friend's photo like knocking on a closed door?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Both show respect for the other person's space and choice.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Neither matters.",
+                "isCorrect": false,
+                "wrongHintBrief": "Both show basic respect."
+              },
+              {
+                "id": "rc",
+                "text": "Knocking breaks doors.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's about politeness and consent."
+              }
+            ],
+            "positiveFeedback": "Great comparison!",
+            "socraticMiniHint": "Asking = knocking politely."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · My Boundary",
+        "prompt": "What is one personal boundary you want friends to respect when chatting or gaming with you?"
+      }
+    },
+    {
+      "id": "e4-assertive-roleplay-s28",
+      "order": 4,
+      "title": "Communicating Personal Boundaries (Part 2)",
+      "subtitle": "Practice assertive 'I-statements' to say no to peer pressure—firm and kind",
+      "phase": "Role-Play (Session 28 · ATL)",
+      "sessionsRef": "Session 28 · Carpool: Saying no online",
+      "icon": "Theater",
+      "accentColor": "rose",
+      "criterionIds": [
+        "5.2-bnd"
+      ],
+      "oaIds": [
+        "LO2"
+      ],
+      "saberBasicoSummary": "Role-play: practicing assertive responses (I-statement + clear no + exit/alternative) — formative check S27–28.",
+      "introStory": "In Session 28 we practice Assertive Role-Plays! When friends pressure us, there are 3 ways people react: Passive (give in silently), Aggressive (yell or insult), or Assertive (calm, clear 'no' + respect). Assertive wins every time!",
+      "helperPoster": {
+        "title": "Classroom Poster · 3-Part Assertive Formula (S28)",
+        "subtitle": "Firm + Kind = Assertive",
+        "items": [
+          {
+            "label": "1. CLEAR 'NO'",
+            "detail": "'No thanks' or 'I'm not doing that' (say it clearly, don't say 'maybe' if you mean no)."
+          },
+          {
+            "label": "2. I-STATEMENT",
+            "detail": "'I feel uncomfortable when...' or 'I prefer to keep my photos private.'"
+          },
+          {
+            "label": "3. EXIT OR ALTERNATIVE",
+            "detail": "'Let's play another game instead' or 'I'm logging off now, bye!'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict5-4-1",
+          "conceptTag": "passive-aggressive-assertive",
+          "conceptLabel": "Choose an assertive response over passive or aggressive",
+          "type": "classification",
+          "typeLabel": "Style Sort (S28)",
+          "criterionId": "5.2-bnd",
+          "oaId": "LO2",
+          "saberBasico": "S28 · Role-play: practicing assertive responses (formative check S27–28)",
+          "prompt": "Friends in a group chat pressure you: 'Send us a funny video of your little brother sleeping, everyone is posting embarrassing family clips!' Which reply is ASSERTIVE (Level 4)?",
+          "contextCard": {
+            "badge": "Session 28 · Formative Check",
+            "title": "Assertive Formula",
+            "body": "Clear No + I-statement + Calm exit/alternative."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'No thanks, I don't post photos of my family without asking—it doesn't feel respectful to me. Let's share our Scratch memes instead!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Shut up, you're all idiots! Leave me alone forever!'",
+              "isCorrect": false,
+              "wrongHintBrief": "That's aggressive—attacking others instead of stating your boundary calmly."
+            },
+            {
+              "id": "c",
+              "text": "'Okay... I guess I'll send it if everyone else is doing it...'",
+              "isCorrect": false,
+              "wrongHintBrief": "That's passive—giving in to peer pressure when you feel uncomfortable."
+            }
+          ],
+          "positiveFeedback": "Level 4 assertive response! Clear 'no', respectful I-statement ('doesn't feel respectful to me'), and a fun alternative.",
+          "missionConnection": "This exact 3-part formula is the heart of your final Role-Play Script!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-4-1-1",
+              "stepTitle": "Step 1 · Sort the styles",
+              "question": "Which reply gives in silently (passive) and which one insults (aggressive)?",
+              "clue": "Look at #2 and #3.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "#2 is aggressive and #3 is passive.",
+                  "isRightDirection": true,
+                  "feedback": "Right! So which one is calm, firm, and kind (assertive)?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "#1.",
+                  "isRightDirection": false,
+                  "feedback": "Spot on! Select #1."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Choose an assertive response over passive or aggressive), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-4-1",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Say no to late gaming",
+            "prompt": "Your teammate says: 'Play one more match, it's only 21:00!' You have to sleep. Which reply is assertive?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'No thanks, I'm tired and my bedtime rule is 20:30. Good luck tomorrow!'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'You're a terrible friend for asking!'",
+                "isCorrect": false,
+                "wrongHintBrief": "Aggressive—no need to insult."
+              },
+              {
+                "id": "rc",
+                "text": "'Fine, I'll stay up till midnight...'",
+                "isCorrect": false,
+                "wrongHintBrief": "Passive—giving in hurts your sleep."
+              }
+            ],
+            "positiveFeedback": "Calm and clear!",
+            "socraticMiniHint": "Firm + kind = assertive."
+          }
+        },
+        {
+          "id": "c-ict5-4-2",
+          "conceptTag": "build-i-statement",
+          "conceptLabel": "Turn an attacking 'You-statement' into a calm 'I-statement'",
+          "type": "editing-lab",
+          "typeLabel": "I-Statement Lab (S28)",
+          "criterionId": "5.2-bnd",
+          "oaId": "LO2",
+          "saberBasico": "S28 · Writing assertive I-statements",
+          "prompt": "Rewrite this aggressive message into a calm I-statement: 'YOU ALWAYS SPAM MY CHAT AND YOU ARE SO ANNOYING!!'",
+          "options": [
+            {
+              "id": "a",
+              "text": "'I feel overwhelmed when there are 50 notifications in a row, so I'm muting the chat until after homework.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'YOU ARE THE WORST PERSON EVER!!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Still an aggressive 'You' attack."
+            },
+            {
+              "id": "c",
+              "text": "'I guess I'll just read all 500 messages and miss dinner.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Passive—doesn't set a boundary."
+            }
+          ],
+          "positiveFeedback": "Awesome rewrite! 'I feel...' explains your boundary clearly without starting a fight.",
+          "missionConnection": "Use at least one I-statement in your Role-Play Script.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-4-2-1",
+              "stepTitle": "Step 1 · Check the starter",
+              "question": "Which sentence starts calmly with 'I feel...' instead of attacking with 'YOU ALWAYS...'?",
+              "clue": "First option.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first option.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The ALL-CAPS one.",
+                  "isRightDirection": false,
+                  "feedback": "That's still aggressive."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Turn an attacking 'You-statement' into a calm 'I-statement'), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-4-2",
+            "type": "editing-lab",
+            "typeLabel": "Reinforcement · Saying no to a link",
+            "prompt": "A friend pressures you to click a sketchy 'free skins' link. Write an assertive no:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'No thanks, I don't click prize links because I protect my account. Let's just play normal mode!'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'Click it yourself, dummy!'",
+                "isCorrect": false,
+                "wrongHintBrief": "Too aggressive."
+              },
+              {
+                "id": "rc",
+                "text": "'Okay, I'll type my password...'",
+                "isCorrect": false,
+                "wrongHintBrief": "Unsafe and passive."
+              }
+            ],
+            "positiveFeedback": "Safe and assertive!",
+            "socraticMiniHint": "State your 'no' + reason + alternative."
+          }
+        },
+        {
+          "id": "c-ict5-4-3",
+          "conceptTag": "carpool-s28",
+          "conceptLabel": "Practice 'Saying no online' in Carpool Conversation",
+          "type": "decision",
+          "typeLabel": "Carpool: Saying No Online (S28)",
+          "criterionId": "5.2-bnd",
+          "oaId": "LO2",
+          "saberBasico": "S28 · Carpool Conversation: Saying no online",
+          "prompt": "In your Carpool Conversation 'Saying no online', why is it helpful to have 2 ready-made exit lines memorized?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S28",
+            "title": "Saying no online",
+            "body": "When you're tired or pressured, having a line ready makes saying no easy!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Because in a fast chat, having a calm phrase ready ('Gotta go, family rule!' or 'Not my thing, catch you tomorrow!') stops you from freezing or giving in.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "So you can copy-paste insults faster.",
+              "isCorrect": false,
+              "wrongHintBrief": "Exit lines are calm and respectful."
+            },
+            {
+              "id": "c",
+              "text": "Because you're not allowed to log off.",
+              "isCorrect": false,
+              "wrongHintBrief": "You are ALWAYS allowed to log off."
+            }
+          ],
+          "positiveFeedback": "Great life skill! Memorizing 2 calm exit lines makes peer pressure powerless.",
+          "missionConnection": "Put your favorite exit line into your Role-Play Script!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-4-3-1",
+              "stepTitle": "Step 1 · Why prepare lines?",
+              "question": "Does having a calm exit line ready make it easier or harder to resist peer pressure?",
+              "clue": "Much easier!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Easier—you don't freeze or give in.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Harder.",
+                  "isRightDirection": false,
+                  "feedback": "Preparation builds confidence."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Practice 'Saying no online' in Carpool Conversation), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-4-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Blame the parent trick",
+            "prompt": "Is it okay to use 'My parents' rule is screens off now, gotta go!' if a friend won't stop pressuring you?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Using a family rule is a smart, drama-free exit.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, you have to argue for 20 minutes.",
+                "isCorrect": false,
+                "wrongHintBrief": "A quick exit saves drama."
+              },
+              {
+                "id": "rc",
+                "text": "Never log off.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always protect your boundaries."
+              }
+            ],
+            "positiveFeedback": "Smart exit!",
+            "socraticMiniHint": "Family rules make easy, drama-free exits."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · My Assertive Line",
+        "prompt": "Write one assertive 'I-statement' you could actually use if a friend pressures you online."
+      }
+    },
+    {
+      "id": "e5-online-friendships-s29",
+      "order": 5,
+      "title": "Navigating Online Friendships (Part 1)",
+      "subtitle": "Keep online-only friendships safe—spot red flags and protect personal details",
+      "phase": "Self-Awareness (Session 29 · ATL)",
+      "sessionsRef": "Session 29 · Carpool: Online friends",
+      "icon": "Globe",
+      "accentColor": "sky",
+      "criterionIds": [
+        "5.3-nav"
+      ],
+      "oaIds": [
+        "LO3"
+      ],
+      "saberBasicoSummary": "Self-awareness: keeping online-only friendships safe (game-only topics, no private info, never meeting alone).",
+      "introStory": "In Session 29 we talk about 'Online-Only Friends'—players you team up with in games or coding forums whom you have never met in person. You can have fun teaming up, as long as you keep clear safety boundaries!",
+      "helperPoster": {
+        "title": "Classroom Poster · Safe Online Friendships (S29)",
+        "subtitle": "Fun to team up—keep personal life private",
+        "items": [
+          {
+            "label": "SAFE TOPICS",
+            "detail": "Talk about the game, Scratch code, or sports—NOT your school, street, or family schedule."
+          },
+          {
+            "label": "RED FLAGS",
+            "detail": "Asking to keep secrets from parents, asking for photos, or asking to meet in person."
+          },
+          {
+            "label": "MEETING RULE",
+            "detail": "NEVER meet an online-only friend in person without your parents!"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict5-5-1",
+          "conceptTag": "safe-online-chat",
+          "conceptLabel": "Keep conversations with online-only friends within safe boundaries",
+          "type": "classification",
+          "typeLabel": "Topic Check (S29)",
+          "criterionId": "5.3-nav",
+          "oaId": "LO3",
+          "saberBasico": "S29 · Self-awareness: maintaining safe online-only friendships",
+          "prompt": "You've played a building game on weekends with an online-only teammate 'BrickBuilder'. Which chat topic is SAFE?",
+          "contextCard": {
+            "badge": "Session 29 · Safe Boundaries",
+            "title": "Online-Only Friends",
+            "body": "Keep it on the game/project—never share real-life location or secrets."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Let's build a bridge on the north island and trade wood blocks!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'I go to school near Bilbao and I walk home alone at 16:30.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Never share your school, city, or daily schedule!"
+            },
+            {
+              "id": "c",
+              "text": "'Don't tell my parents we're switching to a secret video app.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Asking for secrets from parents is a huge red flag."
+            }
+          ],
+          "positiveFeedback": "Safe boundary! Talking about the game itself is fun and keeps your real life protected.",
+          "missionConnection": "Include safe online-friendship limits in your final script or checklist.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-5-1-1",
+              "stepTitle": "Step 1 · Check personal info",
+              "question": "Which message shares your real-life school, city, and schedule?",
+              "clue": "The Bilbao / 16:30 one.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The second message.",
+                  "isRightDirection": true,
+                  "feedback": "Right! And which one asks for secrets?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The bridge message.",
+                  "isRightDirection": false,
+                  "feedback": "Building a bridge in the game is totally safe!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-5-1-2",
+              "stepTitle": "Step 2 · Pick the safe topic",
+              "question": "So which message stays safely inside the game?",
+              "clue": "Bridge + wood blocks.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The first message.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "The secret video app.",
+                  "isRightDirection": false,
+                  "feedback": "Never keep secret apps from parents."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-5-1",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Meetup request",
+            "prompt": "An online-only friend says: 'I'm visiting your town! Meet me at the mall alone!' What do you do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Say NO immediately, do not go, and tell your parents right away.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Go alone to say hi.",
+                "isCorrect": false,
+                "wrongHintBrief": "NEVER meet an online-only contact alone!"
+              },
+              {
+                "id": "rc",
+                "text": "Give them your home address instead.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never share your address!"
+              }
+            ],
+            "positiveFeedback": "100% safe decision!",
+            "socraticMiniHint": "Never meet online-only contacts without parents."
+          }
+        },
+        {
+          "id": "c-ict5-5-2",
+          "conceptTag": "spot-grooming-red-flag",
+          "conceptLabel": "Recognize manipulative 'secret' requests in online friendships",
+          "type": "case-analysis",
+          "typeLabel": "Trust Check (S29)",
+          "criterionId": "5.3-nav",
+          "oaId": "LO3",
+          "saberBasico": "S29 · Spotting red flags in online friendships",
+          "prompt": "An online friend gives you free game coins and then says: 'Since I gave you a gift, send me a selfie and don't tell your mom.' What is this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A major red flag: gifts + asking for photos + 'don't tell your mom' is manipulation. Stop chatting, block, and tell a parent.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A fair trade for free coins.",
+              "isCorrect": false,
+              "wrongHintBrief": "Real friends never ask for secret selfies in exchange for gifts."
+            },
+            {
+              "id": "c",
+              "text": "Normal game rules.",
+              "isCorrect": false,
+              "wrongHintBrief": "Safe games never ask for secret selfies."
+            }
+          ],
+          "positiveFeedback": "Sharp boundary! Anyone who asks you to hide things from your parents is not a safe friend.",
+          "missionConnection": "Tell a trusted adult immediately if this ever happens.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-5-2-1",
+              "stepTitle": "Step 1 · Spot the two traps",
+              "question": "What are the two biggest red flags here?",
+              "clue": "Selfie + 'don't tell your mom'.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Asking for a photo and asking to keep it secret from your mom.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Giving game coins.",
+                  "isRightDirection": false,
+                  "feedback": "Using gifts to demand secret photos is manipulation."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Recognize manipulative 'secret' requests in online friendships), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-5-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Gut feeling",
+            "prompt": "If an online chat suddenly starts making you feel weird or pressured, what should you trust?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Your gut feeling—log off, block if needed, and tell a trusted adult.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Keep chatting so you don't seem rude.",
+                "isCorrect": false,
+                "wrongHintBrief": "Your safety is ALWAYS more important than seeming polite to a stranger."
+              },
+              {
+                "id": "rc",
+                "text": "Give them your password.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never!"
+              }
+            ],
+            "positiveFeedback": "Trust your gut!",
+            "socraticMiniHint": "Safety beats politeness with strangers."
+          }
+        },
+        {
+          "id": "c-ict5-5-3",
+          "conceptTag": "carpool-s29",
+          "conceptLabel": "Discuss 'Online friends' with family",
+          "type": "decision",
+          "typeLabel": "Carpool: Online Friends (S29)",
+          "criterionId": "5.3-nav",
+          "oaId": "LO3",
+          "saberBasico": "S29 · Carpool Conversation: Online friends",
+          "prompt": "In your Carpool Conversation 'Online friends', what is the smartest family rule?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S29",
+            "title": "Online friends",
+            "body": "Parents should know who you team up with online."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Only add people we know in real life on private chats, and if playing with online-only teammates, keep mics/chats on game topics only and parents in the loop.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Add every stranger who sends a request.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Adding strangers opens privacy risks."
+            },
+            {
+              "id": "c",
+              "text": "'Never tell parents who you play with.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Transparency keeps you safe."
+            }
+          ],
+          "positiveFeedback": "Smart family rule! Keeping parents in the loop protects your fun.",
+          "missionConnection": "Next in Session 30, we solve conflicts and write our final Assertive Role-Play Script!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-5-3-1",
+              "stepTitle": "Step 1 · Check family rule",
+              "question": "Which rule keeps online gaming fun AND safe?",
+              "clue": "Real-life friends on chats + parents in the loop.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first rule.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Adding every stranger.",
+                  "isRightDirection": false,
+                  "feedback": "Always filter friend requests."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Discuss 'Online friends' with family), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-5-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Friend request",
+            "prompt": "You get a friend request from 'CoolBoy_999' whom you don't recognize from school. What do you do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Ignore/decline it (or check with a parent if you think it might be a real classmate).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Accept immediately.",
+                "isCorrect": false,
+                "wrongHintBrief": "Don't accept unknown requests."
+              },
+              {
+                "id": "rc",
+                "text": "Send your phone number.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep your number private."
+              }
+            ],
+            "positiveFeedback": "Safe choice!",
+            "socraticMiniHint": "Decline unknown requests."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Safe Boundaries",
+        "prompt": "What are two things you should NEVER share with an online-only friend?"
+      }
+    },
+    {
+      "id": "e6-conflicts-script-s30",
+      "order": 6,
+      "title": "Navigating Online Friendships (Part 2) · Script",
+      "subtitle": "Resolve digital friendship conflicts calmly and write your Assertive Role-Play Script",
+      "phase": "Problem-Solving (Session 30 · ATL)",
+      "sessionsRef": "Session 30 · Carpool: Safe online friendships",
+      "icon": "ClipboardCheck",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "5.3-nav",
+        "5.2-bnd"
+      ],
+      "oaIds": [
+        "LO3",
+        "LO2"
+      ],
+      "saberBasicoSummary": "Problem-solving: resolving conflicts respectfully and writing the summative Assertive Role-Play Script.",
+      "introStory": "In Session 30 we learn how to handle conflicts in online friendships calmly—and we write our summative product: an original Assertive Role-Play Script on how to say 'no' to peer pressure or set a personal boundary online!",
+      "helperPoster": {
+        "title": "Classroom Poster · Role-Play Script Criteria (S30)",
+        "subtitle": "Evaluated on: Clarity + Assertiveness",
+        "items": [
+          {
+            "label": "1. CLEAR SITUATION",
+            "detail": "Show the pressure or boundary moment clearly (who is asking, what is happening)."
+          },
+          {
+            "label": "2. ASSERTIVE RESPONSE",
+            "detail": "Clear 'No' + calm I-statement + respectful tone (not aggressive, not passive)."
+          },
+          {
+            "label": "3. SAFE RESOLUTION",
+            "detail": "Offer a healthy alternative or log off calmly—and tell an adult if pressure continues."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict5-6-1",
+          "conceptTag": "solve-friend-conflict",
+          "conceptLabel": "Resolve a friendship conflict online without escalating",
+          "type": "case-analysis",
+          "typeLabel": "Conflict Lab (S30)",
+          "criterionId": "5.3-nav",
+          "oaId": "LO3",
+          "saberBasico": "S30 · Problem-solving: what to do in online friendship conflicts",
+          "prompt": "Your close school friend gets mad because you couldn't play online yesterday and leaves a grumpy comment. How do you solve this conflict best?",
+          "contextCard": {
+            "badge": "Session 30 · Conflict Resolution",
+            "title": "De-escalate",
+            "body": "Public arguments in group chats only add drama."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Message them calmly one-on-one (or talk at break): 'I saw your comment—I had family homework yesterday. I value playing with you; want to team up this Friday?'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Write 10 angry replies in the public group chat so everyone takes sides.",
+              "isCorrect": false,
+              "wrongHintBrief": "Public group-chat fights make conflicts bigger."
+            },
+            {
+              "id": "c",
+              "text": "Block your real-life friend forever without talking.",
+              "isCorrect": false,
+              "wrongHintBrief": "For a small misunderstanding with a real friend, calm communication fixes it."
+            }
+          ],
+          "positiveFeedback": "Great conflict solver! One-on-one calm communication heals misunderstandings fast.",
+          "missionConnection": "Include calm resolution in your Role-Play Script.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-6-1-1",
+              "stepTitle": "Step 1 · Public vs. private",
+              "question": "Should you resolve a small misunderstanding with a friend in a public group chat or one-on-one?",
+              "clue": "One-on-one / in person.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "One-on-one or in person at school.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Pick the first option."
+                },
+                {
+                  "id": "s1b",
+                  "text": "In a public group chat.",
+                  "isRightDirection": false,
+                  "feedback": "Public fights add drama."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Resolve a friendship conflict online without escalating), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-6-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · When to walk away",
+            "prompt": "What if someone online keeps insulting you even after you set a boundary calmly?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Stop replying, block/mute them, and tell a trusted adult.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Keep arguing for an hour.",
+                "isCorrect": false,
+                "wrongHintBrief": "Walking away protects your peace."
+              },
+              {
+                "id": "rc",
+                "text": "Send insults back.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never retaliate."
+              }
+            ],
+            "positiveFeedback": "Know when to exit!",
+            "socraticMiniHint": "Calm exit + block + adult help."
+          }
+        },
+        {
+          "id": "c-ict5-6-2",
+          "conceptTag": "evaluate-roleplay-script",
+          "conceptLabel": "Evaluate a Role-Play Script for clarity and assertiveness",
+          "type": "decision",
+          "typeLabel": "Script Check (S30)",
+          "criterionId": "5.2-bnd",
+          "oaId": "LO2",
+          "saberBasico": "S30 · Summative criteria: clarity and assertiveness in the Role-Play Script",
+          "prompt": "Remember the summative rubric: your Role-Play Script is evaluated on CLARITY and ASSERTIVENESS. Which script reaches Level 4?",
+          "contextCard": {
+            "badge": "Session 30 · Summative Rubric",
+            "title": "Clarity & Assertiveness",
+            "body": "Clear No + I-statement + Respectful tone + Exit/Alternative."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Alex: 'Come on, add that random player to our class chat!' | Mia: 'No thanks, Alex. I feel uncomfortable having strangers in our class chat because we share school info. Let's keep it just our class!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Alex: 'Add him!' | Mia: 'Maybe later idk...'",
+              "isCorrect": false,
+              "wrongHintBrief": "Unclear and passive ('maybe... idk')—doesn't hold the boundary."
+            },
+            {
+              "id": "c",
+              "text": "Alex: 'Add him!' | Mia: 'NO WAY, YOU ARE DUMB!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Aggressive—insults the friend."
+            }
+          ],
+          "positiveFeedback": "Level 4 script! Crystal clear, zero insults, uses an I-statement, and explains the boundary calmly.",
+          "missionConnection": "You'll build your full Role-Play Script in the Studio right after this!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-6-2-1",
+              "stepTitle": "Step 1 · Check both criteria",
+              "question": "Which script is BOTH clear (no 'maybe') AND assertive (no insults)?",
+              "clue": "Mia's first script.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first script.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The 'maybe' script.",
+                  "isRightDirection": false,
+                  "feedback": "'Maybe' is passive and unclear."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Evaluate a Role-Play Script for clarity and assertiveness), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-6-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Fix a passive line",
+            "prompt": "Improve this passive line: 'Um, well, I guess I don't really want to send that photo if you don't mind...' Which is assertive?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'No thanks, I'm not comfortable sending that photo. Let's talk about something else.'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'Ugh, shut up!'",
+                "isCorrect": false,
+                "wrongHintBrief": "Aggressive."
+              },
+              {
+                "id": "rc",
+                "text": "'Okay, here it is.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Passive."
+              }
+            ],
+            "positiveFeedback": "Clear and confident!",
+            "socraticMiniHint": "Drop 'um, if you don't mind' and state your boundary clearly."
+          }
+        },
+        {
+          "id": "c-ict5-6-3",
+          "conceptTag": "carpool-s30",
+          "conceptLabel": "Close with 'Safe online friendships'",
+          "type": "decision",
+          "typeLabel": "Carpool: Safe Online Friendships (S30)",
+          "criterionId": "5.3-nav",
+          "oaId": "LO3",
+          "saberBasico": "S30 · Carpool Conversation: Safe online friendships",
+          "prompt": "To finish ICT-5, which sentence summarizes the Central Idea of our whole unit?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S30",
+            "title": "Safe online friendships",
+            "body": "Honesty + clear limits + mutual respect."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Communicating boundaries clearly and caring for our digital and real-life friendships requires honesty and mutual respect.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Good friendships mean never saying 'no' to peer pressure.",
+              "isCorrect": false,
+              "wrongHintBrief": "Saying 'no' keeps friendships healthy."
+            },
+            {
+              "id": "c",
+              "text": "Online relationships don't need respect.",
+              "isCorrect": false,
+              "wrongHintBrief": "Online and offline both deserve respect."
+            }
+          ],
+          "positiveFeedback": "Central idea mastered! You're ready to write your Assertive Role-Play Script in the Studio.",
+          "missionConnection": "Unlock the Role-Play Script Studio now!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict5-6-3-1",
+              "stepTitle": "Step 1 · Check the 3 pillars",
+              "question": "What 3 things do healthy relationships require?",
+              "clue": "Clarity, honesty, mutual respect.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Clarity, honesty, and mutual respect.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Never saying no.",
+                  "isRightDirection": false,
+                  "feedback": "Boundaries protect friendships."
+                }
+              ]
+            },
+            {
+              "id": "s-ict5-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Close with 'Safe online friendships'), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact communication skill.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict5-6-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Ready for Term 2",
+            "prompt": "If a friend respects your 'no' online, what does that show?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "They are a trustworthy friend who cares about your comfort.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "They don't like you.",
+                "isCorrect": false,
+                "wrongHintBrief": "Respecting limits shows real care."
+              },
+              {
+                "id": "rc",
+                "text": "You lost the game.",
+                "isCorrect": false,
+                "wrongHintBrief": "Mutual respect is a win for everyone."
+              }
+            ],
+            "positiveFeedback": "Mutual respect!",
+            "socraticMiniHint": "True friends respect boundaries."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Script Ready",
+        "prompt": "Who are the two characters in your Role-Play Script, and what boundary will they communicate?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Assertive Communication Studio · Role-Play Script",
+    "subtitle": "Choose your script format and pressure scenario, and make 3 decisions of friendship balance, assertive boundaries, and safe conflict resolution.",
+    "intro": "Welcome to the Assertive Communication Studio! Design your original Role-Play Script (S25–30) showing how to say 'no' to peer pressure or communicate a personal boundary online with clarity and assertiveness.",
+    "formats": [
+      {
+        "id": "dialogue-script",
+        "title": "Two-Character Dialogue Script",
+        "subtitle": "A clean stage/chat script ready to perform in pairs in class",
+        "icon": "Theater",
+        "strengths": "Shows exact turn-by-turn assertive words and calm body language."
+      },
+      {
+        "id": "chat-comic",
+        "title": "Chat Comic Strip",
+        "subtitle": "Speech-bubble chat mockup contrasting Passive/Aggressive vs. Assertive",
+        "icon": "FileText",
+        "strengths": "Visual, easy to read, and great for your ICT-11 Digital Portfolio."
+      },
+      {
+        "id": "carpool-cards",
+        "title": "Boundary Script Cards",
+        "subtitle": "Pocket response cards for tricky peer-pressure moments",
+        "icon": "Users",
+        "strengths": "Gives you ready-to-use lines for real chats and games."
+      }
+    ],
+    "topics": [
+      {
+        "id": "rel-peer-pressure",
+        "title": "Saying No to Peer Pressure",
+        "globalHook": "Friends often push each other to post silly clips or stay up late.",
+        "personalHook": "Saying 'no' clearly without losing friends or using insults.",
+        "badge": "Peer Pressure",
+        "emoji": "🛑"
+      },
+      {
+        "id": "rel-chat-boundary",
+        "title": "Setting a Time or Privacy Boundary",
+        "globalHook": "Group chats can get noisy during homework or late at night.",
+        "personalHook": "Using an I-statement to mute a chat or log off calmly.",
+        "badge": "Personal Boundary",
+        "emoji": "⏰"
+      },
+      {
+        "id": "rel-online-friend",
+        "title": "Keeping Online Friendships Safe",
+        "globalHook": "Online-only teammates can be fun when boundaries stay clear.",
+        "personalHook": "Refusing to share school/location or add strangers to class chats.",
+        "badge": "Safe Online Friends",
+        "emoji": "🛡️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-ict5-1",
+        "order": 1,
+        "title": "Friends vs. followers & balance (S25–S26)",
+        "instruction": "Frame the relationship context in your script:",
+        "rubricDimensionId": "rub-fvf",
+        "criterionId": "5.1-fvf",
+        "tip": "Level 4: value real trust and mutual care over likes/followers and protect offline balance.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Value real trust & offline balance over follower likes",
+            "previewText": "My script reminds both characters that real friendship is built on trust and offline respect—not chasing 100 likes or staying online past bedtime.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Clear contrast between real trust and online likes.",
+            "imageSvgId": "rel-balance",
+            "attribution": "ICT-5 Studio · Real Trust & Balance (CC BY 4.0)"
+          },
+          {
+            "id": "s1-3",
+            "label": "Distinguish real friends from followers",
+            "previewText": "The characters know real friends respect limits while followers don't really know you.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Good distinction; add offline balance for Level 4.",
+            "imageSvgId": "rel-balance",
+            "attribution": "ICT-5 Studio · Friends vs. Followers"
+          },
+          {
+            "id": "s1-2",
+            "label": "Notice a difference without balance",
+            "previewText": "Followers are online and friends are at school.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Explain trust and healthy offline/online balance.",
+            "imageSvgId": "rel-script",
+            "attribution": "ICT-5 Studio · Add balance"
+          },
+          {
+            "id": "s1-1",
+            "label": "Treat likes as equal to friendship",
+            "previewText": "Getting 100 likes is worth doing anything.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Never trade safety or dignity for likes.",
+            "imageSvgId": "rel-alert",
+            "attribution": "Studio Alert · Like trap"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict5-2",
+        "order": 2,
+        "title": "Assertive boundary script (S27–S28)",
+        "instruction": "Write the main assertive response in your Role-Play Script:",
+        "rubricDimensionId": "rub-bnd",
+        "criterionId": "5.2-bnd",
+        "tip": "Level 4: Clear 'No' + calm I-statement + respectful alternative or exit (no insults, no 'maybe').",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Assertive 3-part line: Clear No + I-statement + Alternative/Exit",
+            "previewText": "'No thanks, I'm not comfortable sharing family photos or adding strangers to our chat—I prefer keeping personal life private. Let's play another round or talk at break tomorrow!'",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Confident, clear, empathetic, and zero aggression.",
+            "imageSvgId": "rel-script",
+            "attribution": "ICT-5 Studio · Assertive 3-Part Script"
+          },
+          {
+            "id": "s2-3",
+            "label": "Clear assertive script saying no respectfully",
+            "previewText": "'No thanks, I don't want to do that. Please respect my boundary.'",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Clear and respectful; add an I-statement and friendly alternative for Level 4.",
+            "imageSvgId": "rel-script",
+            "attribution": "ICT-5 Studio · Assertive Script"
+          },
+          {
+            "id": "s2-2",
+            "label": "Vague 'no' without I-statement",
+            "previewText": "'Umm, maybe not right now...'",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Drop 'maybe' and use a clear I-statement!",
+            "imageSvgId": "rel-balance",
+            "attribution": "ICT-5 Studio · Too passive"
+          },
+          {
+            "id": "s2-1",
+            "label": "Passive give-in or aggressive insult",
+            "previewText": "'Shut up, you're stupid!' or 'Fine, I'll do it anyway...'",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Practice the firm + kind assertive formula.",
+            "imageSvgId": "rel-alert",
+            "attribution": "Studio Alert · Passive/Aggressive"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict5-3",
+        "order": 3,
+        "title": "Safe online friendships & conflict resolution (S29–S30)",
+        "instruction": "Show how the conflict or online boundary ends safely:",
+        "rubricDimensionId": "rub-nav",
+        "criterionId": "5.3-nav",
+        "tip": "Level 4: spot red flags early, keep private data safe, and resolve calmly (or block + tell adult if pushed).",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Calm resolution + privacy protection + adult backup if needed",
+            "previewText": "The real friend respects the boundary ('No problem!'), and if anyone online keeps pushing or asks for secrets/meetups, the character logs off, blocks, and tells a parent.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Covers both respectful resolution and safety backup.",
+            "imageSvgId": "rel-safe",
+            "attribution": "ICT-5 Studio · Safe Resolution"
+          },
+          {
+            "id": "s3-3",
+            "label": "Keep online friendships safe and resolve calmly",
+            "previewText": "Keep private info offline and resolve small misunderstandings one-on-one.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Solid resolution; add what to do if someone keeps pushing for Level 4.",
+            "imageSvgId": "rel-safe",
+            "attribution": "ICT-5 Studio · Safe Resolution"
+          },
+          {
+            "id": "s3-2",
+            "label": "Miss how to handle ongoing pressure",
+            "previewText": "Just hope they stop asking.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Use exit lines, block, and tell an adult if pressure continues.",
+            "imageSvgId": "rel-script",
+            "attribution": "ICT-5 Studio · Needs action"
+          },
+          {
+            "id": "s3-1",
+            "label": "Escalate conflict or share private details",
+            "previewText": "Argue in the public chat and share my school name.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Protect private details and de-escalate.",
+            "imageSvgId": "rel-alert",
+            "attribution": "Studio Alert · Unsafe ending"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 30 · Communication Self-Assessment",
+      "dianaPrompt": "Rate yourself honestly on the 3 areas of ICT-5 and pick your relationship pledge:",
+      "dianaAxes": [
+        {
+          "id": "diana-fvf",
+          "label": "Friends vs. followers & balance"
+        },
+        {
+          "id": "diana-bnd",
+          "label": "Assertive I-statements & saying no"
+        },
+        {
+          "id": "diana-nav",
+          "label": "Safe online friendships & conflict"
+        }
+      ],
+      "exitTicketPrompt": "Final Communication Pledge: Which skill will you use in your friendships?",
+      "exitTicketChoices": [
+        "Use the 3-part assertive formula (Clear No + I-statement + Calm exit) when pressured.",
+        "Respect my friends' 'no' immediately without guilt-tripping.",
+        "Keep online-only friendships on safe game/project topics—never share location or meet alone.",
+        "Solve misunderstandings calmly one-on-one instead of fighting in public group chats."
+      ]
+    }
+  }
+}

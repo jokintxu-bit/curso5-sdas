@@ -1,0 +1,2629 @@
+{
+  "id": "ict-4",
+  "code": "ICT-4",
+  "title": "Privacy & Safety",
+  "subtitle": "Stop hidden tracking, use your Online Risk Radar, and build a personal checklist against phishing and clickbait.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "5.º de Primaria · Year 5",
+  "trimester": "Term 1 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Common Sense Digital Citizenship · How We Organize Ourselves",
+  "mission": {
+    "badge": "Mission ICT-4 · Privacy & Anti-Trap Lab",
+    "headline": "Protect your data, activate your Risk Radar, and don't take the bait!",
+    "contextStory": "Every time you tap 'Accept All' on a game or website, apps can collect your location, searches, and clicks without you noticing. Meanwhile, tricky messages (phishing) and exaggerated headlines (clickbait) try to fool you into clicking fast. In this 6-session unit, you will uncover what tracks you, debate a Family Safety Plan, and build your own Phishing & Clickbait Checklist.",
+    "challengeQuestion": "How does protecting our personal data and spotting online traps (phishing and clickbait) keep us in control of our digital life?",
+    "finalProductTitle": "Family Safety Plan & Personal Phishing/Clickbait Checklist",
+    "finalProductDescription": "A two-part safety toolkit: (1) a Family Safety Plan for handling online risks and app permissions, and (2) a personal checklist for spotting phishing and clickbait before clicking—to be reviewed at year-end in ICT-11.",
+    "emotionalPause": "Learning about online risks shouldn't make you scared—it makes you prepared! Just like looking both ways before crossing a street, a calm Risk Radar keeps you safe and confident.",
+    "campBaseNote": "Complete all 6 stations (Sessions 19–24) to unlock the Privacy & Anti-Trap Studio."
+  },
+  "glossary": [
+    {
+      "term": "Tracking & Cookies",
+      "definition": "Small files or background tools apps use to remember what you click, search, and where you go.",
+      "example": "Searching for football boots once and suddenly seeing boot ads on every page.",
+      "supportNote": "ES: Rastreo y cookies · Carpool: What tracks me?"
+    },
+    {
+      "term": "Personal Data",
+      "definition": "Information that identifies you—like your full name, home address, phone number, school, or passwords.",
+      "example": "A free quiz asking for your birthday, email, and street name just to tell you 'which animal you are'.",
+      "supportNote": "ES: Datos personales · ATL: Self-Management"
+    },
+    {
+      "term": "Online Risk Radar",
+      "definition": "Your habit of pausing to check if a link, download, or pop-up is safe before tapping.",
+      "example": "Checking the sender's email address before clicking 'Reset your password now!'",
+      "supportNote": "ES: Radar de riesgos en línea"
+    },
+    {
+      "term": "Phishing",
+      "definition": "A fake message, email, or pop-up pretending to be from a trusted company or friend to steal passwords or data.",
+      "example": "'URGENT! Your game account will be deleted in 1 hour—click here and enter your password!'",
+      "supportNote": "ES: Suplantación / Phishing · No piques el anzuelo"
+    },
+    {
+      "term": "Clickbait",
+      "definition": "An exaggerated, dramatic headline or thumbnail designed to make you tap out of curiosity or shock.",
+      "example": "'YOU WON'T BELIEVE WHAT HAPPENED NEXT!! (100% REAL!!)'",
+      "supportNote": "ES: Ciberanzuelo / Titular sensacionalista"
+    },
+    {
+      "term": "Two-Step Verification / Strong Password",
+      "definition": "Using a long, unique passphrase and a second check (like a parent's code) so hackers can't enter even if they guess a word.",
+      "example": "Using 'Blue-Dragon-Reads-14!' instead of '123456' or 'password'.",
+      "supportNote": "ES: Contraseña segura y verificación en dos pasos"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CD-LOMLOE",
+      "title": "Data Protection, Privacy & Cybersecurity (LOMLOE)",
+      "officialText": "Protect personal data on digital devices, manage app permissions, use strong passwords, and identify phishing, malware, and clickbait risks."
+    },
+    {
+      "id": "ATL-IR",
+      "title": "IB PYP ATL · Research & Self-Management",
+      "officialText": "Investigate how websites track users and apply practical privacy choices (permissions, strong passwords, minimal data sharing)."
+    },
+    {
+      "id": "ATL-CC",
+      "title": "IB PYP ATL · Critical Thinking, Debate & Creativity",
+      "officialText": "Identify online risks, debate family safety responses, and design examples of clickbait alongside a personal anti-trap checklist."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.1-trk",
+      "competencyId": "ATL-IR",
+      "oaId": "LO1",
+      "oaTitle": "Identify what data apps collect and apply stronger privacy choices",
+      "saberBasico": "S19–20 · Research & Self-management: tracking, app permissions, and strong passwords (Carpool: What tracks me? / Stronger privacy choices)",
+      "block": "Privacy & Safety · S19–20",
+      "descriptors": [
+        "CD4",
+        "CPSAA4",
+        "ATL-Research"
+      ],
+      "classroomRisk": "Clicking 'Allow All' on every app pop-up without checking what permissions are requested.",
+      "teacherInterventionTip": "Ask: 'Does a calculator app really need access to your camera and exact GPS location?'"
+    },
+    {
+      "id": "4.2-rad",
+      "competencyId": "ATL-CC",
+      "oaId": "LO2",
+      "oaTitle": "Spot online risks and debate practical Family Safety Plan responses",
+      "saberBasico": "S21–22 · Critical thinking & Debate: Online Risk Radar and Family Safety Plan (Carpool: What's risky online? / Family safety plan)",
+      "block": "Privacy & Safety · S21–22",
+      "descriptors": [
+        "CD4",
+        "CCL1",
+        "ATL-Critical-Thinking"
+      ],
+      "classroomRisk": "Thinking 'nothing bad can happen on a kids' site' or panicking instead of following a calm plan.",
+      "teacherInterventionTip": "In S21–22 debate, require a calm 3-step family response (Don't click, Close/Screenshot, Ask adult)."
+    },
+    {
+      "id": "4.3-phi",
+      "competencyId": "CD-LOMLOE",
+      "oaId": "LO3",
+      "oaTitle": "Detect phishing and clickbait traps using a personal checklist",
+      "saberBasico": "S23–24 · Research & Creativity: spotting phishing red flags and clickbait (Carpool: Avoiding traps online / Spotting fake headlines)",
+      "block": "Privacy & Safety · S23–24",
+      "descriptors": [
+        "CD4",
+        "CCL3",
+        "CCEC3"
+      ],
+      "classroomRisk": "Falling for urgent prize pop-ups ('You won a free tablet!') or shocking headlines.",
+      "teacherInterventionTip": "Use the 3-clue Phishing/Clickbait Checklist: Weird sender/URL? Fake urgency/prize? Asking for password/personal info?"
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-trk",
+      "criterionId": "4.1-trk",
+      "dimension": "Privacy & app permissions",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Accepts all permissions and shares personal data freely."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Knows tracking exists but doesn't check app permissions."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Checks app permissions, limits data shared, and uses strong passwords."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains why apps track data and configures privacy settings thoughtfully."
+        }
+      ]
+    },
+    {
+      "id": "rub-rad",
+      "criterionId": "4.2-rad",
+      "dimension": "Online Risk Radar & Debate (S21–22)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Misses obvious pop-up or download risks."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Spots a risk but reacts in panic or clicks anyway."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Identifies risks calmly and contributes to the Family Safety Plan."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Evaluates risks critically and defends clear, calm family safety protocols."
+        }
+      ]
+    },
+    {
+      "id": "rub-phi",
+      "criterionId": "4.3-phi",
+      "dimension": "Phishing & Clickbait Checklist",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Cannot tell real messages from phishing or clickbait."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Spots one clue (like 'FREE!') but misses sender/URL checks."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Uses a personal checklist (sender, urgency, password ask) to avoid traps."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Applies a complete checklist accurately and explains how clickbait manipulates curiosity."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "e1-tracking-s19",
+      "order": 1,
+      "title": "Tracking You (Part 1) · What Tracks Me?",
+      "subtitle": "Uncover what data websites and apps collect in the background—often without you noticing",
+      "phase": "Research (Session 19 · ATL)",
+      "sessionsRef": "Session 19 · Carpool: What tracks me?",
+      "icon": "Search",
+      "accentColor": "teal",
+      "criterionIds": [
+        "4.1-trk"
+      ],
+      "oaIds": [
+        "LO1"
+      ],
+      "saberBasicoSummary": "Research: understanding cookies, location tracking, and data collected silently by apps.",
+      "introStory": "In Session 19 we look behind the screen! Have you ever searched for one pair of sneakers and then seen sneaker ads on three different websites? That's tracking. Let's investigate what data apps collect about us.",
+      "helperPoster": {
+        "title": "Classroom Poster · What Tracks Me? (S19)",
+        "subtitle": "If an app is 'free', ask what data it collects",
+        "items": [
+          {
+            "label": "COOKIES & CLICKS",
+            "detail": "Websites remember what you search, click, and watch to show targeted ads."
+          },
+          {
+            "label": "APP PERMISSIONS",
+            "detail": "Some apps ask for GPS location, camera, or contacts even when they don't need them."
+          },
+          {
+            "label": "CARPOOL TALK (HOME)",
+            "detail": "Ask at home: 'Why do we see ads for things we just searched?'"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict4-1-1",
+          "conceptTag": "why-ads-follow",
+          "conceptLabel": "Explain how cookies and search tracking work",
+          "type": "case-analysis",
+          "typeLabel": "Tracking Lab (S19)",
+          "criterionId": "4.1-trk",
+          "oaId": "LO1",
+          "saberBasico": "S19 · Research: data we share without knowing (Tracking You Part 1)",
+          "prompt": "Sam searches for 'electric guitars' on a browser. Ten minutes later, a completely different website shows Sam three ads for electric guitars. How did that happen?",
+          "contextCard": {
+            "badge": "Session 19 · Tracking Mystery",
+            "title": "Ad Trail",
+            "body": "Websites use tracking cookies and ad networks to follow what you look at."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Tracking cookies and ad tools recorded Sam's search and shared that interest across sites.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The guitar shop guessed Sam's mind by magic.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's digital tracking, not magic!"
+            },
+            {
+              "id": "c",
+              "text": "Sam's Chromebook screen is broken.",
+              "isCorrect": false,
+              "wrongHintBrief": "Targeted ads are a normal tracking feature, not a broken screen."
+            }
+          ],
+          "positiveFeedback": "Tracking uncovered! Cookies and ad trackers follow your clicks across websites.",
+          "missionConnection": "In Session 20 you will learn how to limit tracking in your browser and app settings.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-1-1-1",
+              "stepTitle": "Step 1 · Trace the clue",
+              "question": "What recorded Sam's search for electric guitars?",
+              "clue": "Small files websites save.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Tracking cookies and ad trackers.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Pick the first answer."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Magic.",
+                  "isRightDirection": false,
+                  "feedback": "Computers use code and cookies, not magic."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Explain how cookies and search tracking work), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-1-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Unnecessary permission",
+            "prompt": "A simple flashlight app asks for permission to read your Contacts and exact GPS Location. What should you do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Say NO / Deny—a flashlight only needs the light, not your contacts or location!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Tap 'Allow All' quickly without reading.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never give unnecessary permissions."
+              },
+              {
+                "id": "rc",
+                "text": "Give it your home address too.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep personal data private."
+              }
+            ],
+            "positiveFeedback": "Smart permission check!",
+            "socraticMiniHint": "Ask: does the app actually NEED this permission to work?"
+          }
+        },
+        {
+          "id": "c-ict4-1-2",
+          "conceptTag": "free-quiz-data",
+          "conceptLabel": "Spot personal data traps in 'free' online quizzes",
+          "type": "source-reading",
+          "typeLabel": "Data Trap (S19)",
+          "criterionId": "4.1-trk",
+          "oaId": "LO1",
+          "saberBasico": "S19 · Recognizing unnecessary personal data collection",
+          "prompt": "A 'free' website says: 'Find out which Dragon you are! Enter your full name, school name, birthday, and parent's email to see your result!' What is really happening?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is collecting valuable personal data under the guise of a fun quiz—close it!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "It needs your school name to calculate your dragon color.",
+              "isCorrect": false,
+              "wrongHintBrief": "A dragon quiz doesn't need your real school or birthday!"
+            },
+            {
+              "id": "c",
+              "text": "It is a mandatory ICT assignment.",
+              "isCorrect": false,
+              "wrongHintBrief": "Our ICT tools never ask you for personal home data on random quiz sites."
+            }
+          ],
+          "positiveFeedback": "Great data radar! Never trade real personal data for a random 'free' quiz.",
+          "missionConnection": "Remember this for your Family Safety Plan.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-1-2-1",
+              "stepTitle": "Step 1 · Question the form",
+              "question": "Does a dragon personality quiz really need your school name and birthday?",
+              "clue": "No!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—it's just collecting personal data.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Fun quizzes don't need real identity details."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Spot personal data traps in 'free' online quizzes), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-1-2",
+            "type": "source-reading",
+            "typeLabel": "Reinforcement · Nicknames",
+            "prompt": "When a safe class game (like Kahoot or Scratch) asks for a display name, what is safest?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Use a fun nickname or first name only—never your full name + birthday.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Use your home address.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep addresses private."
+              },
+              {
+                "id": "rc",
+                "text": "Use your password as your nickname.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never type your password as a username!"
+              }
+            ],
+            "positiveFeedback": "Safe and creative!",
+            "socraticMiniHint": "Nicknames protect your identity."
+          }
+        },
+        {
+          "id": "c-ict4-1-3",
+          "conceptTag": "carpool-s19",
+          "conceptLabel": "Discuss 'What tracks me?' with family",
+          "type": "decision",
+          "typeLabel": "Carpool: What Tracks Me? (S19)",
+          "criterionId": "4.1-trk",
+          "oaId": "LO1",
+          "saberBasico": "S19 · Carpool Conversation: What tracks me?",
+          "prompt": "Which Carpool Conversation question helps your family notice tracking at home?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S19",
+            "title": "What tracks me?",
+            "body": "Check phone and smart TV settings together!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Let's check one app on our family tablet—what permissions (camera, microphone, location) did we give it?'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Let's click Accept All Cookies on every site without reading.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Rejecting unnecessary cookies protects privacy."
+            },
+            {
+              "id": "c",
+              "text": "'Tracking doesn't exist on phones.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Apps on phones and tablets track data too."
+            }
+          ],
+          "positiveFeedback": "Practical family audit! Checking permissions together takes 2 minutes and protects everyone.",
+          "missionConnection": "Next in Session 20, we practice stronger privacy choices.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-1-3-1",
+              "stepTitle": "Step 1 · Pick the smart audit",
+              "question": "What can a family check together in 2 minutes on a tablet?",
+              "clue": "App permissions.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Which permissions (camera, mic, location) each app has.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Screen wallpaper.",
+                  "isRightDirection": false,
+                  "feedback": "Wallpaper doesn't affect tracking."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Discuss 'What tracks me?' with family), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-1-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Cookie pop-up",
+            "prompt": "A website pops up: 'Accept All Cookies' (big green button) vs. 'Reject Non-Essential' (small link). Which protects your privacy better?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Reject Non-Essential (or Manage Settings).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Always click Accept All.",
+                "isCorrect": false,
+                "wrongHintBrief": "Accept All allows extra tracking cookies."
+              },
+              {
+                "id": "rc",
+                "text": "Enter your password.",
+                "isCorrect": false,
+                "wrongHintBrief": "Cookie banners never need passwords."
+              }
+            ],
+            "positiveFeedback": "Good eye! Companies make 'Accept All' bright green on purpose.",
+            "socraticMiniHint": "Look for 'Reject' or 'Necessary only'."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Permission Check",
+        "prompt": "Check one app or game you use: does it ask for any permission (location, mic, camera) it doesn't really need?"
+      }
+    },
+    {
+      "id": "e2-privacy-choices-s20",
+      "order": 2,
+      "title": "Tracking You (Part 2) · Stronger Privacy",
+      "subtitle": "Make stronger privacy choices: permissions, private settings, and strong passwords",
+      "phase": "Self-Management (Session 20 · ATL)",
+      "sessionsRef": "Session 20 · Carpool: Stronger privacy choices",
+      "icon": "SlidersHorizontal",
+      "accentColor": "indigo",
+      "criterionIds": [
+        "4.1-trk"
+      ],
+      "oaIds": [
+        "LO1"
+      ],
+      "saberBasicoSummary": "Self-management: configuring stronger privacy choices and building strong, memorable passphrases.",
+      "introStory": "In Session 20 we take control! We can't turn off the whole internet, so we use smart privacy choices: limiting location to 'Only While Using', creating strong passphrases, and never reusing the same password everywhere.",
+      "helperPoster": {
+        "title": "Classroom Poster · Stronger Privacy Choices (S20)",
+        "subtitle": "Lock your digital doors properly",
+        "items": [
+          {
+            "label": "STRONG PASSPHRASE",
+            "detail": "12+ characters mixing 3 random words + symbol/number (e.g. 'Green-Panda-Jumps-9!'). Never '123456' or your name."
+          },
+          {
+            "label": "LOCATION: WHILE USING",
+            "detail": "Set maps to 'Only While Using App'—never 'Always' unless needed."
+          },
+          {
+            "label": "KEEP SECRETS SECRET",
+            "detail": "Never share passwords with friends—only trusted parents/teachers if needed for school."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict4-2-1",
+          "conceptTag": "strong-passphrase",
+          "conceptLabel": "Choose a strong, memorable passphrase over a weak password",
+          "type": "classification",
+          "typeLabel": "Password Lab (S20)",
+          "criterionId": "4.1-trk",
+          "oaId": "LO1",
+          "saberBasico": "S20 · Self-management: strong passwords",
+          "prompt": "Three students create a password for their Scratch account. Which one is BOTH strong and easy to remember?",
+          "contextCard": {
+            "badge": "Session 20 · Password Check",
+            "title": "No Names or 123456",
+            "body": "Weak passwords can be guessed by bots in less than 1 second!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Purple-Robot-Cooks-42!' (long passphrase with random words, number, and symbol)",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'leo2016' (name + birth year)",
+              "isCorrect": false,
+              "wrongHintBrief": "Hackers guess names and birth years first!"
+            },
+            {
+              "id": "c",
+              "text": "'12345678'",
+              "isCorrect": false,
+              "wrongHintBrief": "'12345678' is one of the most hacked passwords in the world."
+            }
+          ],
+          "positiveFeedback": "Unbreakable passphrase! Three unrelated words + number + symbol is super strong and easy for you to picture.",
+          "missionConnection": "Include strong passwords in your Family Safety Plan.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-2-1-1",
+              "stepTitle": "Step 1 · Spot weak passwords",
+              "question": "Why are 'leo2016' and '12345678' weak?",
+              "clue": "Easy to guess.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Bots guess names, birth years, and '12345678' in seconds.",
+                  "isRightDirection": true,
+                  "feedback": "Right! Which option is long and unique?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "'Purple-Robot-Cooks-42!'",
+                  "isRightDirection": false,
+                  "feedback": "Spot on!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Choose a strong, memorable passphrase over a weak password), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-2-1",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Password sharing",
+            "prompt": "Your best friend asks for your Chromebook/Scratch password 'just to check something.' What do you do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Say no kindly—passwords are private, even with best friends.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Write it on a sticky note for them.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep passwords private."
+              },
+              {
+                "id": "rc",
+                "text": "Text it in the group chat.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never put passwords in chats!"
+              }
+            ],
+            "positiveFeedback": "Smart boundary!",
+            "socraticMiniHint": "Only you (and your parents/teacher for school) should know your password."
+          }
+        },
+        {
+          "id": "c-ict4-2-2",
+          "conceptTag": "location-setting",
+          "conceptLabel": "Configure location permissions safely",
+          "type": "decision",
+          "typeLabel": "App Settings (S20)",
+          "criterionId": "4.1-trk",
+          "oaId": "LO1",
+          "saberBasico": "S20 · Managing location and microphone permissions",
+          "prompt": "A weather or map app asks for your Location: 'Allow Always', 'Allow While Using App', or 'Don't Allow'. Which setting gives you the best balance of usefulness and privacy?",
+          "options": [
+            {
+              "id": "a",
+              "text": "'Allow While Using App'—it only checks your area when you actually open the map.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Allow Always'—let it track every step you take 24/7.",
+              "isCorrect": false,
+              "wrongHintBrief": "It doesn't need to track you when the app is closed."
+            },
+            {
+              "id": "c",
+              "text": "'Post my GPS coordinates publicly.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Never broadcast your live location publicly."
+            }
+          ],
+          "positiveFeedback": "Balanced privacy choice! 'While Using App' gives you the weather without 24/7 background tracking.",
+          "missionConnection": "Add this setting to your Family Safety Plan.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-2-2-1",
+              "stepTitle": "Step 1 · Check necessity",
+              "question": "Does a map app need to track where you are at 3:00 AM while closed?",
+              "clue": "No!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—only while you are using the app.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, 24/7.",
+                  "isRightDirection": false,
+                  "feedback": "It only needs location when open."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Configure location permissions safely), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-2-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Turn off mic",
+            "prompt": "You notice a game has Microphone access turned ON even though it's a single-player puzzle. What do you do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Turn Microphone permission OFF in Settings.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Leave it on.",
+                "isCorrect": false,
+                "wrongHintBrief": "Turn off permissions the app doesn't need."
+              },
+              {
+                "id": "rc",
+                "text": "Scream into the mic.",
+                "isCorrect": false,
+                "wrongHintBrief": "Just toggle the permission off."
+              }
+            ],
+            "positiveFeedback": "Clean settings!",
+            "socraticMiniHint": "Review and turn off extra permissions."
+          }
+        },
+        {
+          "id": "c-ict4-2-3",
+          "conceptTag": "carpool-s20",
+          "conceptLabel": "Apply 'Stronger privacy choices' at home",
+          "type": "decision",
+          "typeLabel": "Carpool: Stronger Privacy Choices (S20)",
+          "criterionId": "4.1-trk",
+          "oaId": "LO1",
+          "saberBasico": "S20 · Carpool Conversation: Stronger privacy choices",
+          "prompt": "For 'Stronger privacy choices', which habit is BEST for a whole family to adopt?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S20",
+            "title": "Stronger privacy choices",
+            "body": "Different passwords + updated devices = strong safety."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Use a different strong passphrase for each important account, and turn on Two-Step Verification with parents.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Use the exact same simple password ('futbol123') for every single account.",
+              "isCorrect": false,
+              "wrongHintBrief": "If one site leaks 'futbol123', hackers can open ALL your accounts."
+            },
+            {
+              "id": "c",
+              "text": "Never log out on shared school Chromebooks.",
+              "isCorrect": false,
+              "wrongHintBrief": "Always log out on shared devices!"
+            }
+          ],
+          "positiveFeedback": "Gold-standard family privacy habit!",
+          "missionConnection": "Next in Session 21, we activate our Online Risk Radar.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-2-3-1",
+              "stepTitle": "Step 1 · Avoid password reuse",
+              "question": "Why is using 'futbol123' on 10 websites dangerous?",
+              "clue": "One leak opens all 10.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "If one site gets hacked, all 10 accounts are at risk.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Pick the first option."
+                },
+                {
+                  "id": "s1b",
+                  "text": "It's super safe.",
+                  "isRightDirection": false,
+                  "feedback": "Always use unique passphrases."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Apply 'Stronger privacy choices' at home), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-2-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Shared computer",
+            "prompt": "You finish using a shared library or lab computer. What should you always do before standing up?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Sign out of your account completely.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Leave your email open for the next student.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always sign out!"
+              },
+              {
+                "id": "rc",
+                "text": "Unplug the monitor only.",
+                "isCorrect": false,
+                "wrongHintBrief": "Unplugging the monitor doesn't sign you out."
+              }
+            ],
+            "positiveFeedback": "Good habit!",
+            "socraticMiniHint": "Always sign out on shared devices."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Password Upgrade",
+        "prompt": "Invent a fun 3-word passphrase idea (don't write your real password!) and explain why it's stronger than '123456'."
+      }
+    },
+    {
+      "id": "e3-risk-radar-s21",
+      "order": 3,
+      "title": "Online Risk Radar (Part 1)",
+      "subtitle": "Spot risky links, fake download buttons, and stranger contact requests fast",
+      "phase": "Critical Thinking (Session 21 · ATL)",
+      "sessionsRef": "Session 21 · Carpool: What's risky online?",
+      "icon": "Compass",
+      "accentColor": "amber",
+      "criterionIds": [
+        "4.2-rad"
+      ],
+      "oaIds": [
+        "LO2"
+      ],
+      "saberBasicoSummary": "Critical thinking: identifying online risks (fake downloads, suspicious links, unknown friend requests).",
+      "introStory": "In Session 21 we turn on our Online Risk Radar! Most websites are fine, just like most streets are safe—but we still look out for potholes: fake 'DOWNLOAD NOW!' ads, unknown DMs asking personal questions, and sketchy links.",
+      "helperPoster": {
+        "title": "Classroom Poster · Online Risk Radar (S21)",
+        "subtitle": "Pause 5 seconds before you click or reply",
+        "items": [
+          {
+            "label": "FAKE DOWNLOADS",
+            "detail": "Watch out for flashing green 'DOWNLOAD!' ads next to real files—they can install malware."
+          },
+          {
+            "label": "UNKNOWN DMS",
+            "detail": "A stranger online asking 'What school do you go to?' or 'Send a photo' = instant RED FLAG."
+          },
+          {
+            "label": "SKETCHY LINKS",
+            "detail": "Weird shortened URLs promising free Robux, gems, or prizes are almost always traps."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict4-3-1",
+          "conceptTag": "spot-risky-dm",
+          "conceptLabel": "Identify a risky stranger message in a game",
+          "type": "case-analysis",
+          "typeLabel": "Risk Radar (S21)",
+          "criterionId": "4.2-rad",
+          "oaId": "LO2",
+          "saberBasico": "S21 · Critical thinking: spotting online risks",
+          "prompt": "While playing an online game, a player named 'ProHelper99' messages you: 'Hey! You're awesome! What city and school do you go to? Let's move to private video chat!' What should your Risk Radar say?",
+          "contextCard": {
+            "badge": "Session 21 · Risk Radar",
+            "title": "Stranger Red Flag",
+            "body": "People online aren't always who they claim to be."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "RED FLAG! Never share your city, school, or move to private chat with someone you don't know in real life—block and tell an adult.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Tell them your school name because they said you're awesome.",
+              "isCorrect": false,
+              "wrongHintBrief": "Compliments are a common trick to get personal info."
+            },
+            {
+              "id": "c",
+              "text": "Send them your home phone number.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never share phone numbers with strangers online."
+            }
+          ],
+          "positiveFeedback": "Risk Radar 10/10! Compliments don't make a stranger safe. Never share location or move to private chat.",
+          "missionConnection": "Include this stranger-safety rule in your Family Safety Plan.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-3-1-1",
+              "stepTitle": "Step 1 · Spot the red flag",
+              "question": "Why is 'ProHelper99' asking for your city, school, and private video chat a red flag?",
+              "clue": "You don't know them in real life.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Because strangers shouldn't ask for personal location or private video.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly! Pick the first option."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because they want to help with math.",
+                  "isRightDirection": false,
+                  "feedback": "Never share personal info with online strangers."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Identify a risky stranger message in a game), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-3-1",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Free gems link",
+            "prompt": "A stranger in chat posts: 'Click free-gems-now.xyz and log in for 10,000 free gems!' What is that?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A scam/phishing link trying to steal your game password.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "An official gift from the game.",
+                "isCorrect": false,
+                "wrongHintBrief": "Official gifts happen inside the real game, not on weird .xyz links."
+              },
+              {
+                "id": "rc",
+                "text": "A Carpool Conversation.",
+                "isCorrect": false,
+                "wrongHintBrief": "Definitely a scam!"
+              }
+            ],
+            "positiveFeedback": "Scam spotted!",
+            "socraticMiniHint": "If it sounds too good to be true, it's a trap."
+          }
+        },
+        {
+          "id": "c-ict4-3-2",
+          "conceptTag": "fake-download-button",
+          "conceptLabel": "Distinguish a real link from a flashy fake download ad",
+          "type": "classification",
+          "typeLabel": "Ad vs. File (S21)",
+          "criterionId": "4.2-rad",
+          "oaId": "LO2",
+          "saberBasico": "S21 · Spotting fake download buttons and malware risks",
+          "prompt": "You are downloading a free sound effect for your Scratch project (ICT-7) and see two buttons: a flashing neon 'DOWNLOAD FREE NOW!!' banner at the top, and a small link 'sound_bell.wav' inside the site's player. Which one is safer?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The 'sound_bell.wav' file link inside the real player (and ask your teacher if unsure)—flashing 'DOWNLOAD NOW!!' banners are usually ads or malware.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The biggest flashing neon button.",
+              "isCorrect": false,
+              "wrongHintBrief": "Ad networks make fake download buttons huge on purpose!"
+            },
+            {
+              "id": "c",
+              "text": "Click both as fast as possible.",
+              "isCorrect": false,
+              "wrongHintBrief": "Clicking ad banners can install unwanted software."
+            }
+          ],
+          "positiveFeedback": "Smart Scratch creator! Always check the actual file name and ask an adult if a download page looks confusing.",
+          "missionConnection": "You'll use this exact skill when adding sounds in Experience CS (ICT-7).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-3-2-1",
+              "stepTitle": "Step 1 · Spot the ad trap",
+              "question": "Why do scammy ads use huge flashing 'DOWNLOAD NOW!!' buttons?",
+              "clue": "To trick you into clicking.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "To trick you into clicking an ad or malware instead of the real file.",
+                  "isRightDirection": true,
+                  "feedback": "Yes! Pick the real .wav link."
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because they are safer.",
+                  "isRightDirection": false,
+                  "feedback": "Flashing ad banners are a classic trap."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Distinguish a real link from a flashy fake download ad), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-3-2",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Pop-up virus warning",
+            "prompt": "A website pops up a scary flashing box: 'YOUR CHROMEBOOK HAS 47 VIRUSES! CLICK HERE TO FIX!' What should you do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Close the browser tab right away and tell your teacher/parent—never click the pop-up.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Click it immediately.",
+                "isCorrect": false,
+                "wrongHintBrief": "Real virus scans don't run as flashy web pop-ups."
+              },
+              {
+                "id": "rc",
+                "text": "Type your password into the pop-up.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never type passwords into pop-ups!"
+              }
+            ],
+            "positiveFeedback": "Calm and safe!",
+            "socraticMiniHint": "Close the tab and tell an adult."
+          }
+        },
+        {
+          "id": "c-ict4-3-3",
+          "conceptTag": "carpool-s21",
+          "conceptLabel": "Discuss 'What's risky online?' with family",
+          "type": "decision",
+          "typeLabel": "Carpool: What's Risky Online? (S21)",
+          "criterionId": "4.2-rad",
+          "oaId": "LO2",
+          "saberBasico": "S21 · Carpool Conversation: What's risky online?",
+          "prompt": "For 'What's risky online?', which family agreement keeps everyone calm when something sketchy pops up?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S21",
+            "title": "What's risky online?",
+            "body": "Having a calm plan stops panic."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'If a weird pop-up or stranger message appears, freeze—don't click—and call a parent/teacher to look together.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Keep clicking buttons until it goes away.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Clicking more pop-ups can make things worse."
+            },
+            {
+              "id": "c",
+              "text": "'Hide the Chromebook under the bed so nobody knows.'",
+              "isCorrect": false,
+              "wrongHintBrief": "You won't get in trouble for reporting a pop-up—always tell an adult."
+            }
+          ],
+          "positiveFeedback": "Calm 'Freeze & Ask' rule! Adults are there to help, not blame.",
+          "missionConnection": "Next in Session 22, we debate and finalize our Family Safety Plan.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-3-3-1",
+              "stepTitle": "Step 1 · Pick the calm habit",
+              "question": "What should you do the instant a weird pop-up appears?",
+              "clue": "Freeze and ask.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Freeze, don't click, and ask an adult.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Keep clicking.",
+                  "isRightDirection": false,
+                  "feedback": "Never click sketchy pop-ups."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Discuss 'What's risky online?' with family), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-3-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · No blame",
+            "prompt": "If you accidentally clicked a weird link, what is the BEST thing to do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Tell a parent or teacher right away so they can check the device safely.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Keep it secret out of fear.",
+                "isCorrect": false,
+                "wrongHintBrief": "Telling early stops any problem fast."
+              },
+              {
+                "id": "rc",
+                "text": "Click it 5 more times.",
+                "isCorrect": false,
+                "wrongHintBrief": "Stop clicking and tell an adult."
+              }
+            ],
+            "positiveFeedback": "Honesty keeps you safe!",
+            "socraticMiniHint": "Tell an adult right away."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Risk Radar",
+        "prompt": "What is one online risk you feel much better at spotting now?"
+      }
+    },
+    {
+      "id": "e4-safety-debate-s22",
+      "order": 4,
+      "title": "Online Risk Radar (Part 2) · Safety Plan",
+      "subtitle": "Debate how to react to online risks and build your Family Safety Plan",
+      "phase": "Debate (Session 22 · ATL)",
+      "sessionsRef": "Session 22 · Carpool: Family safety plan",
+      "icon": "Users",
+      "accentColor": "sky",
+      "criterionIds": [
+        "4.2-rad"
+      ],
+      "oaIds": [
+        "LO2"
+      ],
+      "saberBasicoSummary": "Debate: agreeing on calm, practical Family Safety Plan rules (evaluated formatively in S21–22).",
+      "introStory": "In Session 22 we debate how families should respond to online risks! Should kids have zero internet until age 18, or should families build smart safety rules together? Let's debate calmly and draft our Family Safety Plan.",
+      "helperPoster": {
+        "title": "Classroom Poster · Family Safety Plan Debate (S22)",
+        "subtitle": "Safety + Trust = Control",
+        "items": [
+          {
+            "label": "3-STEP RESPONSE",
+            "detail": "1) Pause / Don't click · 2) Close or Screenshot · 3) Tell a trusted adult."
+          },
+          {
+            "label": "BALANCED RULES",
+            "detail": "Use safe sites/apps agreed with family, keep devices in shared spaces when chatting."
+          },
+          {
+            "label": "NO-BLAME PACT",
+            "detail": "Kids promise to ask when unsure; adults promise to help calmly without anger."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict4-4-1",
+          "conceptTag": "safety-debate-argument",
+          "conceptLabel": "Contribute a balanced, practical argument to the Family Safety Plan debate",
+          "type": "decision",
+          "typeLabel": "Safety Debate (S22)",
+          "criterionId": "4.2-rad",
+          "oaId": "LO2",
+          "saberBasico": "S22 · Debate: how to react to online risks (formative check S21–22)",
+          "prompt": "In the Session 22 debate, which student gives a Level 4 argument for the Family Safety Plan?",
+          "contextCard": {
+            "badge": "Session 22 · Formative Check",
+            "title": "Debate Quality",
+            "body": "Good safety plans balance independence for learning with clear adult backup."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Instead of banning all websites, our Family Safety Plan uses approved kid-safe tools, a Freeze-before-clicking rule, and a No-Blame promise so I always tell my parents if something looks weird.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Ban all computers forever so nobody ever sees a pop-up.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Not realistic—we need digital literacy for school and the future."
+            },
+            {
+              "id": "c",
+              "text": "'Kids should click whatever they want and never ask parents.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Having adult backup keeps everyone safer."
+            }
+          ],
+          "positiveFeedback": "Level 4 debate contribution! Balances real digital learning with a smart No-Blame safety net.",
+          "missionConnection": "This becomes Part 1 of your final product in the Privacy & Anti-Trap Studio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-4-1-1",
+              "stepTitle": "Step 1 · Check balance",
+              "question": "Which plan lets you use school/creative tools safely while keeping adult backup?",
+              "clue": "No-Blame + Freeze rule.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first student's plan.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Banning all computers.",
+                  "isRightDirection": false,
+                  "feedback": "Too extreme and blocks learning."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Contribute a balanced, practical argument to the Family Safety Plan debate), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-4-1",
+            "type": "decision",
+            "typeLabel": "Reinforcement · No-Blame Pact",
+            "prompt": "Why is a 'No-Blame Promise' so important in a Family Safety Plan?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Because kids won't be afraid to ask for help fast if a weird pop-up or message appears.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because it means there are no rules.",
+                "isCorrect": false,
+                "wrongHintBrief": "There ARE clear rules—and calm support when something goes wrong."
+              },
+              {
+                "id": "rc",
+                "text": "Because it gives free gems.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's about family trust."
+              }
+            ],
+            "positiveFeedback": "Trust = faster safety!",
+            "socraticMiniHint": "Calm help beats fear."
+          }
+        },
+        {
+          "id": "c-ict4-4-2",
+          "conceptTag": "shared-space-rule",
+          "conceptLabel": "Understand why using unfamiliar apps in shared spaces helps safety",
+          "type": "case-analysis",
+          "typeLabel": "Safe Spaces (S22)",
+          "criterionId": "4.2-rad",
+          "oaId": "LO2",
+          "saberBasico": "S22 · Organizing safe habits at home",
+          "prompt": "Why do many Family Safety Plans include 'Keep online gaming/chats in shared family spaces (like the living room)'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Because if a stranger says something weird or a pop-up appears, a parent is right nearby to help immediately.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because Wi-Fi only reaches the kitchen.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's about quick support and healthy boundaries, not Wi-Fi."
+            },
+            {
+              "id": "c",
+              "text": "So siblings can steal your controller.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's for safety and support."
+            }
+          ],
+          "positiveFeedback": "Practical family safety! Being in a shared space makes getting help effortless.",
+          "missionConnection": "Great addition to your Family Safety Plan.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-4-2-1",
+              "stepTitle": "Step 1 · Why shared spaces?",
+              "question": "How does playing in a shared space help if a weird message appears?",
+              "clue": "Help is right nearby.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A parent is nearby to help immediately.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It makes Wi-Fi stronger.",
+                  "isRightDirection": false,
+                  "feedback": "It's about adult support."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Understand why using unfamiliar apps in shared spaces helps safety), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-4-2",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Checking a new app",
+            "prompt": "You want to download a new game your friend mentioned. What is the Family Safety Plan step?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Check the age rating and permissions together with a parent before installing.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Install it secretly.",
+                "isCorrect": false,
+                "wrongHintBrief": "Check together first."
+              },
+              {
+                "id": "rc",
+                "text": "Enter your parent's credit card.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never use payment info without permission!"
+              }
+            ],
+            "positiveFeedback": "Responsible choice!",
+            "socraticMiniHint": "Check age rating + permissions together."
+          }
+        },
+        {
+          "id": "c-ict4-4-3",
+          "conceptTag": "carpool-s22",
+          "conceptLabel": "Finalize your 'Family safety plan' Carpool Conversation",
+          "type": "decision",
+          "typeLabel": "Carpool: Family Safety Plan (S22)",
+          "criterionId": "4.2-rad",
+          "oaId": "LO2",
+          "saberBasico": "S22 · Carpool Conversation: Family safety plan",
+          "prompt": "Which rule fits BEST in your Carpool Conversation 'Family safety plan'?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S22",
+            "title": "Family safety plan",
+            "body": "Clear, memorable rules work best."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'We check new apps together, use strong passphrases, never share private info with strangers, and ask an adult calmly whenever unsure.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'We click every link to test if it's a virus.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Never test suspicious links!"
+            },
+            {
+              "id": "c",
+              "text": "'We share our passwords with the whole neighborhood.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Keep passwords private."
+            }
+          ],
+          "positiveFeedback": "Complete Family Safety Plan! Next we hunt down Phishing and Clickbait in Sessions 23–24.",
+          "missionConnection": "Ready for Don't Take the Bait!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-4-3-1",
+              "stepTitle": "Step 1 · Check all 4 habits",
+              "question": "Which option combines app checks, strong passphrases, stranger safety, and asking adults?",
+              "clue": "First option.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The first option.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Clicking every link.",
+                  "isRightDirection": false,
+                  "feedback": "Never click sketchy links."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Finalize your 'Family safety plan' Carpool Conversation), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-4-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Safe vs. risky",
+            "prompt": "When in doubt about a link or message, what is the golden rule?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Pause, don't click, and ask a trusted adult.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Click fast before it disappears.",
+                "isCorrect": false,
+                "wrongHintBrief": "Fake urgency tries to rush you—pause!"
+              },
+              {
+                "id": "rc",
+                "text": "Forward it to friends.",
+                "isCorrect": false,
+                "wrongHintBrief": "Don't pass traps to friends."
+              }
+            ],
+            "positiveFeedback": "Golden rule mastered!",
+            "socraticMiniHint": "Pause and ask."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Family Safety Rule",
+        "prompt": "What is the #1 rule in your Family Safety Plan that everyone in your house agrees to follow?"
+      }
+    },
+    {
+      "id": "e5-phishing-s23",
+      "order": 5,
+      "title": "Don't Take the Bait! (Part 1) · Phishing",
+      "subtitle": "Spot phishing emails, fake login pages, and urgent prize traps before clicking",
+      "phase": "Research (Session 23 · ATL)",
+      "sessionsRef": "Session 23 · Carpool: Avoiding traps online",
+      "icon": "Mail",
+      "accentColor": "rose",
+      "criterionIds": [
+        "4.3-phi"
+      ],
+      "oaIds": [
+        "LO3"
+      ],
+      "saberBasicoSummary": "Research: identifying phishing red flags (weird sender address, fake urgency, asking for password/money).",
+      "introStory": "In Session 23 we become Phishing Detectives! Phishing is like fishing with a fake worm: scammers send a message pretending to be your game, bank, or school to hook your password. Let's learn the 3 red flags so you never take the bait!",
+      "helperPoster": {
+        "title": "Classroom Poster · 3 Phishing Red Flags (S23)",
+        "subtitle": "Check BEFORE you click!",
+        "items": [
+          {
+            "label": "1. WEIRD SENDER / URL",
+            "detail": "Look closely at the email/link: 'support@rob1ox-free-prizes.xyz' is NOT the real site!"
+          },
+          {
+            "label": "2. FAKE URGENCY OR PRIZE",
+            "detail": "'ACT IN 10 MINUTES OR ACCOUNT DELETED!' or 'YOU WON A FREE PHONE!'"
+          },
+          {
+            "label": "3. ASKS FOR SECRETS",
+            "detail": "Real companies and teachers NEVER ask for your password in an email or pop-up."
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict4-5-1",
+          "conceptTag": "spot-phishing-email",
+          "conceptLabel": "Spot phishing red flags in a suspicious message",
+          "type": "source-reading",
+          "typeLabel": "Phishing Detective (S23)",
+          "criterionId": "4.3-phi",
+          "oaId": "LO3",
+          "saberBasico": "S23 · Research: detecting phishing clues",
+          "prompt": "You receive an email from 'security@g00gle-verify-now.xyz' saying: 'URGENT!! Your Chromebook will be locked in 30 minutes! Click here and type your password!' How many phishing red flags are here?",
+          "contextCard": {
+            "badge": "Session 23 · Phishing Inspection",
+            "title": "Inspect the Email",
+            "body": "Check: 1) Sender address, 2) Tone/urgency, 3) What it asks for."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "All 3 red flags: fake misspelled domain (g00gle-verify-now.xyz), fake urgency ('30 minutes!'), and asking for your password!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Zero red flags—it looks totally official.",
+              "isCorrect": false,
+              "wrongHintBrief": "Look closely at 'g00gle' with zeros and the password request!"
+            },
+            {
+              "id": "c",
+              "text": "Only 1 red flag—the word Chromebook.",
+              "isCorrect": false,
+              "wrongHintBrief": "Check the sender address, urgency, and password ask."
+            }
+          ],
+          "positiveFeedback": "Phishing busted! You spotted all 3 classic traps: fake URL with zeros, panic countdown, and password theft.",
+          "missionConnection": "These 3 checks go straight into your Personal Phishing/Clickbait Checklist.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-5-1-1",
+              "stepTitle": "Step 1 · Check the sender",
+              "question": "Look at 'g00gle-verify-now.xyz'—is that Google's real address?",
+              "clue": "Zeros instead of O's + .xyz!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No, it's a fake look-alike address.",
+                  "isRightDirection": true,
+                  "feedback": "Right! And what else does it ask for?"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, it's real.",
+                  "isRightDirection": false,
+                  "feedback": "Real Google emails don't come from 'g00gle-verify-now.xyz'."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-5-1-2",
+              "stepTitle": "Step 2 · Check what it asks",
+              "question": "Do real school or tech teams ask you to email your password?",
+              "clue": "Never!",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "No—asking for your password + 30-min urgency = all 3 red flags.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s2b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Never type your password into a suspicious link."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-5-1",
+            "type": "source-reading",
+            "typeLabel": "Reinforcement · Fake prize",
+            "prompt": "A pop-up says: 'Congratulations! You are our 1,000,000th visitor! Enter your parent's phone and address to claim your FREE tablet!' What is it?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A phishing/scam trap—close it without entering anything.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A real gift from the internet.",
+                "isCorrect": false,
+                "wrongHintBrief": "Random visitor prizes are always scams."
+              },
+              {
+                "id": "rc",
+                "text": "A school survey.",
+                "isCorrect": false,
+                "wrongHintBrief": "School surveys don't pop up with free tablets."
+              }
+            ],
+            "positiveFeedback": "Didn't take the bait!",
+            "socraticMiniHint": "Random '1,000,000th visitor' prizes are classic scams."
+          }
+        },
+        {
+          "id": "c-ict4-5-2",
+          "conceptTag": "verify-directly",
+          "conceptLabel": "Know how to verify a message safely without clicking the link",
+          "type": "decision",
+          "typeLabel": "Safe Verification (S23)",
+          "criterionId": "4.3-phi",
+          "oaId": "LO3",
+          "saberBasico": "S23 · How to check if an alert is real",
+          "prompt": "If you ever get a message saying 'Your game account has a login alert', what is the SAFEST way to check if it's real?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do NOT click the link in the message; open the real app or official website directly yourself (with a parent) and check.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Click the link in the email and type your password to see.",
+              "isCorrect": false,
+              "wrongHintBrief": "If it's phishing, that hands your password straight to the scammer!"
+            },
+            {
+              "id": "c",
+              "text": "Reply to the email with your password.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never reply with passwords."
+            }
+          ],
+          "positiveFeedback": "Pro cybersecurity habit! Never use the link inside a suspicious message—go to the real site yourself.",
+          "missionConnection": "Add 'Go to the official site directly' to your checklist.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-5-2-1",
+              "stepTitle": "Step 1 · Safe check",
+              "question": "Should you click the link inside a scary message or open the real app yourself?",
+              "clue": "Open the real app yourself.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Open the real app/site yourself without clicking the message link.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Click the message link.",
+                  "isRightDirection": false,
+                  "feedback": "That's how phishing traps work."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Know how to verify a message safely without clicking the link), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-5-2",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Misspelled friend",
+            "prompt": "Your friend's account suddenly sends: 'hey look at this weird pic of u [link]'. What might have happened?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Their account may be hacked/phished—don't click the link; ask your friend in person!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Click it immediately.",
+                "isCorrect": false,
+                "wrongHintBrief": "Hacked friend accounts often send phishing links."
+              },
+              {
+                "id": "rc",
+                "text": "Forward it to everyone.",
+                "isCorrect": false,
+                "wrongHintBrief": "Don't spread suspicious links."
+              }
+            ],
+            "positiveFeedback": "Smart check!",
+            "socraticMiniHint": "Verify with your friend in person."
+          }
+        },
+        {
+          "id": "c-ict4-5-3",
+          "conceptTag": "carpool-s23",
+          "conceptLabel": "Share 'Avoiding traps online' at home",
+          "type": "case-analysis",
+          "typeLabel": "Carpool: Avoiding Traps Online (S23)",
+          "criterionId": "4.3-phi",
+          "oaId": "LO3",
+          "saberBasico": "S23 · Carpool Conversation: Avoiding traps online",
+          "prompt": "In your Carpool Conversation, you show your family a fake delivery SMS: 'Your package is stuck! Pay 2€ at bit.ly/pack99 now!' What should everyone at home do?",
+          "contextCard": {
+            "badge": "Carpool Conversation · S23",
+            "title": "Avoiding traps online",
+            "body": "Adults get phishing texts too! Kids can help spot them."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Delete it, don't click the shortened link, and check the real delivery company's website if expecting a package.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Click the link and enter a bank card.",
+              "isCorrect": false,
+              "wrongHintBrief": "Scammers use fake 2€ fees to steal card details!"
+            },
+            {
+              "id": "c",
+              "text": "Text back your home address.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never reply to scam texts."
+            }
+          ],
+          "positiveFeedback": "You just saved your family from a real-world phishing text!",
+          "missionConnection": "Next in Session 24, we tackle Clickbait headlines and finalize our checklist.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-5-3-1",
+              "stepTitle": "Step 1 · Spot the delivery scam",
+              "question": "Why do scammers ask for a tiny 2€ fee with a weird link?",
+              "clue": "To steal card details.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "To trick people into entering bank card details on a fake site.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because delivery companies use bit.ly.",
+                  "isRightDirection": false,
+                  "feedback": "Real companies use their official site/app."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Share 'Avoiding traps online' at home), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-5-3",
+            "type": "case-analysis",
+            "typeLabel": "Reinforcement · Shortened URL",
+            "prompt": "Why should we be extra careful with weird shortened links from strangers?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Because you can't see the real destination website until you click.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because they are too long.",
+                "isCorrect": false,
+                "wrongHintBrief": "They hide the real web address."
+              },
+              {
+                "id": "rc",
+                "text": "Because they are always safe.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always check who sent them."
+              }
+            ],
+            "positiveFeedback": "Good eye!",
+            "socraticMiniHint": "Shortened links hide the real URL."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Phishing Clues",
+        "prompt": "List the 3 Phishing Red Flags in your own words so you can teach them at home."
+      }
+    },
+    {
+      "id": "e6-clickbait-s24",
+      "order": 6,
+      "title": "Don't Take the Bait! (Part 2) · Clickbait",
+      "subtitle": "Spot exaggerated clickbait headlines and complete your Personal Anti-Trap Checklist",
+      "phase": "Creativity & Action (Session 24 · ATL)",
+      "sessionsRef": "Session 24 · Carpool: Spotting fake headlines",
+      "icon": "ClipboardCheck",
+      "accentColor": "emerald",
+      "criterionIds": [
+        "4.3-phi",
+        "4.2-rad"
+      ],
+      "oaIds": [
+        "LO3",
+        "LO2"
+      ],
+      "saberBasicoSummary": "Creativity: creating/spotting clickbait examples and finalizing the Personal Phishing/Clickbait Checklist (summative).",
+      "introStory": "In Session 24 we inspect Clickbait! Unlike phishing (which steals passwords), clickbait uses dramatic headlines ('YOU WON'T BELIEVE WHAT HAPPENED TO THIS DOG!!') to trick you into clicking so websites make ad money. Let's spot it and build our summative checklist!",
+      "helperPoster": {
+        "title": "Classroom Poster · Spotting Clickbait (S24)",
+        "subtitle": "Curiosity + Shock = Clickbait",
+        "items": [
+          {
+            "label": "CLICKBAIT CLUES",
+            "detail": "ALL CAPS, '100% REAL!!', shocked-face thumbnails, or hiding the key fact ('This 1 trick...')."
+          },
+          {
+            "label": "HOW TO BEAT IT",
+            "detail": "Ask: 'Does the headline give real info, or is it just teasing my curiosity?'"
+          },
+          {
+            "label": "CHECKLIST READY",
+            "detail": "Combine Phishing + Clickbait checks into your Personal Checklist!"
+          }
+        ]
+      },
+      "challenges": [
+        {
+          "id": "c-ict4-6-1",
+          "conceptTag": "spot-clickbait",
+          "conceptLabel": "Distinguish a clickbait headline from an honest informative headline",
+          "type": "classification",
+          "typeLabel": "Headline Sort (S24)",
+          "criterionId": "4.3-phi",
+          "oaId": "LO3",
+          "saberBasico": "S24 · Creativity & Critical thinking: spotting clickbait vs. real headlines",
+          "prompt": "Compare three headlines about a new school science discovery. Which one is CLICKBAIT?",
+          "contextCard": {
+            "badge": "Session 24 · Carpool: Spotting Fake Headlines",
+            "title": "Compare Headlines",
+            "body": "Honest headlines tell you WHAT happened; clickbait hides it behind shock."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'DOCTORS HATE THIS!! ONE WEIRD FRUIT CHANGES EVERYTHING!! (WATCH BEFORE DELETED!!)'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Year 5 Students Test Water Filters Using Sand and Charcoal in Science Lab'",
+              "isCorrect": false,
+              "wrongHintBrief": "That is clear, honest, and informative."
+            },
+            {
+              "id": "c",
+              "text": "'Local Library Opens Free Coding Club on Saturdays'",
+              "isCorrect": false,
+              "wrongHintBrief": "Specific, calm, and informative."
+            }
+          ],
+          "positiveFeedback": "Clickbait spotted! ALL CAPS, exclamation marks, and 'WATCH BEFORE DELETED!!' are classic clickbait tricks.",
+          "missionConnection": "Include clickbait clues in your Personal Checklist in the Final Studio!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-6-1-1",
+              "stepTitle": "Step 1 · Check the clues",
+              "question": "Which headline uses ALL CAPS, dramatic promises, and hides the actual fact?",
+              "clue": "The fruit one.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The 'DOCTORS HATE THIS!!' headline.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The coding club headline.",
+                  "isRightDirection": false,
+                  "feedback": "That gives clear facts calmly."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Distinguish a clickbait headline from an honest informative headline), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-6-1",
+            "type": "classification",
+            "typeLabel": "Reinforcement · Why clickbait exists",
+            "prompt": "Why do websites write dramatic clickbait headlines?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "To get more clicks and earn money from ads—even if the article is boring or false.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "To help you finish homework faster.",
+                "isCorrect": false,
+                "wrongHintBrief": "Clickbait wastes your time."
+              },
+              {
+                "id": "rc",
+                "text": "To protect your privacy.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's about ad clicks, not privacy."
+              }
+            ],
+            "positiveFeedback": "You see the business behind the bait!",
+            "socraticMiniHint": "More clicks = more ad views."
+          }
+        },
+        {
+          "id": "c-ict4-6-2",
+          "conceptTag": "create-avoid-clickbait",
+          "conceptLabel": "Model a clickbait headline and rewrite it honestly",
+          "type": "editing-lab",
+          "typeLabel": "Fix the Headline (S24)",
+          "criterionId": "4.3-phi",
+          "oaId": "LO3",
+          "saberBasico": "S24 · Creativity: turning clickbait into an honest headline (Don't Take the Bait Part 2)",
+          "prompt": "In Session 24, a student invents a clickbait headline for a video about a 3D-printed pencil holder: 'INSANE 3D PRINTER TRICK!! 99% FAIL!!' How do you rewrite it into an honest headline?",
+          "options": [
+            {
+              "id": "a",
+              "text": "'How to Design a Simple Pencil Holder in Tinkercad and Print It in 3D'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'SHOCKING!! YOU WILL CRY WATCHING THIS PENCIL HOLDER!!'",
+              "isCorrect": false,
+              "wrongHintBrief": "That's even stronger clickbait!"
+            },
+            {
+              "id": "c",
+              "text": "'CLICK NOW OR NEVER!!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Fake urgency clickbait."
+            }
+          ],
+          "positiveFeedback": "Honest, clear, and helpful! Real creators tell viewers what they will actually learn.",
+          "missionConnection": "This connects directly to ICT-6 (Media Literacy: Looking Beyond Headlines).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-6-2-1",
+              "stepTitle": "Step 1 · Make it honest",
+              "question": "Which headline tells the viewer what the video is actually about?",
+              "clue": "Tinkercad pencil holder.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The Tinkercad 3D pencil holder headline.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "The 'YOU WILL CRY' one.",
+                  "isRightDirection": false,
+                  "feedback": "That's exaggerated clickbait."
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Model a clickbait headline and rewrite it honestly), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-6-2",
+            "type": "editing-lab",
+            "typeLabel": "Reinforcement · Thumbnail check",
+            "prompt": "A video thumbnail has 5 huge red arrows pointing at nothing and a shocked face. What is that?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Visual clickbait designed to make you tap out of curiosity.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A strong password.",
+                "isCorrect": false,
+                "wrongHintBrief": "Visual clickbait."
+              },
+              {
+                "id": "rc",
+                "text": "A Device Parking Spot.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's an attention trap."
+              }
+            ],
+            "positiveFeedback": "Visual clickbait spotted!",
+            "socraticMiniHint": "Red arrows + shocked faces = tap bait."
+          }
+        },
+        {
+          "id": "c-ict4-6-3",
+          "conceptTag": "build-personal-checklist",
+          "conceptLabel": "Assemble a complete Phishing & Clickbait Personal Checklist",
+          "type": "decision",
+          "typeLabel": "Final Checklist (S24)",
+          "criterionId": "4.3-phi",
+          "oaId": "LO3",
+          "saberBasico": "S24 · Summative product: Personal Checklist for detecting phishing & clickbait",
+          "prompt": "Which 4-point Personal Checklist is MOST effective before clicking a link or headline?",
+          "contextCard": {
+            "badge": "Session 24 · Summative Checklist",
+            "title": "4-Point Check",
+            "body": "Short enough to use every day, complete enough to catch both phishing and clickbait."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "1) Check sender/URL spelling · 2) Spot fake urgency or free prizes · 3) Never enter passwords from a message link · 4) Spot ALL-CAPS clickbait & ask an adult if unsure.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "1) Click fast · 2) Type password · 3) Share with friends.",
+              "isCorrect": false,
+              "wrongHintBrief": "That falls into every trap!"
+            },
+            {
+              "id": "c",
+              "text": "1) Only check if the colors look pretty.",
+              "isCorrect": false,
+              "wrongHintBrief": "Scammers make pretty fake sites too."
+            }
+          ],
+          "positiveFeedback": "Complete 4-point checklist! You're ready to build your Family Safety Plan & Checklist in the Studio.",
+          "missionConnection": "Unlock the Privacy & Anti-Trap Studio now to finalize your ICT-4 product!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-ict4-6-3-1",
+              "stepTitle": "Step 1 · Verify all 4 points",
+              "question": "Does the first checklist catch BOTH phishing (URL, urgency, password) AND clickbait (ALL CAPS)?",
+              "clue": "Yes!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Yes, it covers both traps plus asking an adult.",
+                  "isRightDirection": true,
+                  "feedback": "Exact match!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No.",
+                  "isRightDirection": false,
+                  "feedback": "Read all 4 points—it covers everything!"
+                }
+              ]
+            },
+            {
+              "id": "s-ict4-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Assemble a complete Phishing & Clickbait Personal Checklist), which answer above fits best?",
+              "clue": "Re-read the options carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-ict4-6-3",
+            "type": "decision",
+            "typeLabel": "Reinforcement · Pause before tapping",
+            "prompt": "What is the 5-second superpower that makes your checklist work?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Pausing for 5 seconds to check before tapping.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Tapping as fast as possible.",
+                "isCorrect": false,
+                "wrongHintBrief": "Speed helps scammers; pausing helps you!"
+              },
+              {
+                "id": "rc",
+                "text": "Closing your eyes and tapping.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always check calmly."
+              }
+            ],
+            "positiveFeedback": "5-second pause superpower!",
+            "socraticMiniHint": "Pause, check, then decide."
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Anti-Trap Master",
+        "prompt": "Which item on your Phishing & Clickbait Checklist will you share with your family tonight?"
+      }
+    }
+  ],
+  "finalSimulator": {
+    "title": "Privacy & Anti-Trap Studio · Safety Plan & Checklist",
+    "subtitle": "Choose your format and focus, and make 3 key decisions to build your Family Safety Plan & Personal Phishing/Clickbait Checklist.",
+    "intro": "Welcome to the Privacy & Anti-Trap Studio! Combine your Family Safety Plan (S19–22) and your Personal Phishing/Clickbait Checklist (S23–24) in 3 rubric-aligned decisions.",
+    "formats": [
+      {
+        "id": "safety-checklist",
+        "title": "2-in-1 Safety Card",
+        "subtitle": "Family Safety Plan on one side, Phishing/Clickbait Checklist on the other",
+        "icon": "ClipboardCheck",
+        "strengths": "Compact, practical, and easy to keep next to the family computer or tablet."
+      },
+      {
+        "id": "chromebook-guide",
+        "title": "Digital Privacy Guide",
+        "subtitle": "Interactive Chromebook reference saved in your ICT-11 Digital Portfolio",
+        "icon": "Globe",
+        "strengths": "Ready to present and review at the end of Year 5."
+      },
+      {
+        "id": "family-quiz",
+        "title": "Family Anti-Trap Challenge",
+        "subtitle": "Checklist + 3 practice traps to test your parents at home",
+        "icon": "Users",
+        "strengths": "Turns Carpool Conversations into a fun family safety game."
+      }
+    ],
+    "topics": [
+      {
+        "id": "privacy-passwords",
+        "title": "Permissions & Strong Passphrases",
+        "globalHook": "Most account hacks happen from weak passwords or reused logins.",
+        "personalHook": "Using 3-word passphrases, Two-Step Verification, and denying extra app permissions.",
+        "badge": "Privacy & Passwords",
+        "emoji": "🔐"
+      },
+      {
+        "id": "privacy-risks",
+        "title": "Online Risk Radar & Shared Spaces",
+        "globalHook": "Knowing how to react calmly to weird pop-ups or stranger DMs keeps kids safe.",
+        "personalHook": "Our Freeze-and-Ask rule + No-Blame family promise.",
+        "badge": "Risk Radar",
+        "emoji": "📡"
+      },
+      {
+        "id": "privacy-phishing",
+        "title": "Don't Take the Bait (Phishing & Clickbait)",
+        "globalHook": "Scam texts and clickbait headlines try to rush our brains every day.",
+        "personalHook": "Checking sender URLs, fake urgency, and ALL-CAPS bait before tapping.",
+        "badge": "Anti-Trap Checklist",
+        "emoji": "🪝"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-ict4-1",
+        "order": 1,
+        "title": "Privacy & app permissions (S19–S20)",
+        "instruction": "Set your family's rules for tracking, app permissions, and passwords:",
+        "rubricDimensionId": "rub-trk",
+        "criterionId": "4.1-trk",
+        "tip": "Level 4: explain why apps track data and configure permissions, cookies, and unique passphrases.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Configure permissions, reject extra cookies & use passphrases",
+            "previewText": "Apps track clicks with cookies to target ads. We reject non-essential cookies, set location to 'While Using', and use unique 12+ character passphrases with Two-Step Verification.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Complete, thoughtful control over tracking and passwords.",
+            "imageSvgId": "privacy-shield",
+            "attribution": "ICT-4 Studio · Privacy Shield (CC BY 4.0)"
+          },
+          {
+            "id": "s1-3",
+            "label": "Check permissions and use strong passwords",
+            "previewText": "We check app permissions before installing and use strong passphrases.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great habits; explain WHY tracking happens for Level 4.",
+            "imageSvgId": "privacy-shield",
+            "attribution": "ICT-4 Studio · Privacy Shield"
+          },
+          {
+            "id": "s1-2",
+            "label": "Know tracking exists without changing settings",
+            "previewText": "Apps track us, though I just click Allow.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Deny unnecessary permissions and reject extra cookies.",
+            "imageSvgId": "privacy-radar",
+            "attribution": "ICT-4 Studio · Update settings"
+          },
+          {
+            "id": "s1-1",
+            "label": "Accept all permissions and share data freely",
+            "previewText": "Tap Allow All and use '123456' everywhere.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Revisit Stations 1–2 to lock your digital doors.",
+            "imageSvgId": "privacy-alert",
+            "attribution": "Studio Alert · Weak privacy"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict4-2",
+        "order": 2,
+        "title": "Online Risk Radar & Family Safety Plan (S21–S22)",
+        "instruction": "Define how your family reacts calmly when an online risk appears:",
+        "rubricDimensionId": "rub-rad",
+        "criterionId": "4.2-rad",
+        "tip": "Level 4: calm 3-step protocol (Freeze, Close/Screenshot, Ask adult) + No-Blame pact.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Calm 3-step protocol + shared spaces + No-Blame pact",
+            "previewText": "Our Family Safety Plan: 1) Freeze—don't click weird pop-ups or stranger DMs; 2) Close tab or screenshot; 3) Tell a parent/teacher calmly under our No-Blame pact, and check new apps together.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Balanced, calm, and realistic Family Safety Plan.",
+            "imageSvgId": "privacy-radar",
+            "attribution": "ICT-4 Studio · Online Risk Radar"
+          },
+          {
+            "id": "s2-3",
+            "label": "Clear risk steps and Family Safety Plan",
+            "previewText": "We don't reply to strangers, close virus pop-ups, and tell a parent.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Strong plan; add the No-Blame pact and app check for Level 4.",
+            "imageSvgId": "privacy-radar",
+            "attribution": "ICT-4 Studio · Online Risk Radar"
+          },
+          {
+            "id": "s2-2",
+            "label": "Spot a risk but react in panic",
+            "previewText": "If a pop-up appears, I panic and hide the Chromebook.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). You won't get in trouble—tell an adult calmly.",
+            "imageSvgId": "privacy-shield",
+            "attribution": "ICT-4 Studio · Stay calm"
+          },
+          {
+            "id": "s2-1",
+            "label": "Click pop-ups or chat privately with strangers",
+            "previewText": "Click free-gem links and tell strangers my school.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Never click sketchy links or share school/city.",
+            "imageSvgId": "privacy-alert",
+            "attribution": "Studio Alert · Risky behavior"
+          }
+        ]
+      },
+      {
+        "id": "sim-ict4-3",
+        "order": 3,
+        "title": "Personal Phishing & Clickbait Checklist (S23–S24)",
+        "instruction": "Build your personal checklist to detect phishing and clickbait before clicking:",
+        "rubricDimensionId": "rub-phi",
+        "criterionId": "4.3-phi",
+        "tip": "Level 4: complete checklist covering sender/URL, fake urgency, password asks, and ALL-CAPS clickbait.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Complete 4-point Phishing & Clickbait Checklist",
+            "previewText": "Before I click: 1) Check sender/URL spelling (watch for 'g00gle'); 2) Spot fake urgency or free prizes; 3) Never type passwords from a link—open the real app myself; 4) Spot ALL-CAPS clickbait teasing curiosity.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Complete checklist that catches both phishing and clickbait.",
+            "imageSvgId": "privacy-bait",
+            "attribution": "ICT-4 Studio · Anti-Trap Checklist"
+          },
+          {
+            "id": "s3-3",
+            "label": "Practical checklist for sender, urgency, and passwords",
+            "previewText": "Check who sent it, watch for urgent 'click now!' traps, and don't enter passwords.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great phishing check; add clickbait curiosity clues for Level 4.",
+            "imageSvgId": "privacy-bait",
+            "attribution": "ICT-4 Studio · Anti-Trap Checklist"
+          },
+          {
+            "id": "s3-2",
+            "label": "Spot one clue only ('FREE!')",
+            "previewText": "Watch out for messages that say FREE.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add sender URL checks and password rules.",
+            "imageSvgId": "privacy-radar",
+            "attribution": "ICT-4 Studio · Incomplete checklist"
+          },
+          {
+            "id": "s3-1",
+            "label": "Click first, check later",
+            "previewText": "If a headline looks exciting, click it immediately.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Use the 5-second pause before tapping!",
+            "imageSvgId": "privacy-alert",
+            "attribution": "Studio Alert · Took the bait"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 24 · Privacy & Safety Self-Assessment",
+      "dianaPrompt": "Rate yourself honestly on the 3 core areas of ICT-4 and pick your family safety commitment:",
+      "dianaAxes": [
+        {
+          "id": "diana-trk",
+          "label": "Managing permissions & passphrases"
+        },
+        {
+          "id": "diana-rad",
+          "label": "Online Risk Radar & Family Plan"
+        },
+        {
+          "id": "diana-phi",
+          "label": "Phishing & Clickbait Checklist"
+        }
+      ],
+      "exitTicketPrompt": "Final Safety Pledge: Which habit will you practice every week until our ICT-11 review?",
+      "exitTicketChoices": [
+        "Pause 5 seconds and run my Phishing & Clickbait Checklist before clicking any link.",
+        "Check app permissions and reject non-essential cookies instead of tapping 'Allow All'.",
+        "Use unique 3-word passphrases and always sign out on shared computers.",
+        "Use our Freeze-and-Ask Family Safety Plan whenever a weird pop-up or stranger DM appears."
+      ]
+    }
+  }
+}
