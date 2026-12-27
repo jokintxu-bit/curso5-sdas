@@ -1,0 +1,1425 @@
+{
+  "id": "3-ict-3",
+  "code": "3-ICT-3",
+  "title": "Digital Footprint & Identity",
+  "subtitle": "Explore digital footprints, the Identity Iceberg, and our 3 Rings of Responsibility!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "3.º de Primaria · Year 3",
+  "trimester": "Term 1 · 3 sessions",
+  "sessionsCount": 3,
+  "thread": "Common Sense · Block 3 · Digital Footprint & Identity",
+  "mission": {
+    "badge": "Mission 3-ICT-3 · Footprint & Rings",
+    "headline": "Design Your Rings of Responsibility Poster & Identity Iceberg!",
+    "contextStory": "Everything we share online leaves a Digital Footprint—and like an iceberg, only a tiny safe tip belongs online while our deep private self stays offline. In Block 3, you will map positive footprints, the Identity Iceberg, and our 3 Rings of Responsibility (Self, Friends/Family, Community)!",
+    "challengeQuestion": "How do we leave positive digital footprints and care for ourselves, others, and our community online?",
+    "finalProductTitle": "Rings of Responsibility Poster + Identity Iceberg",
+    "finalProductDescription": "A clear 3-ring poster (Me, Friends & Family, Wider Community) with concrete responsible digital actions.",
+    "emotionalPause": "You don't have to show everything about yourself online! Keeping parts of your identity offline is healthy and smart.",
+    "campBaseNote": "Complete all 3 stations (Sessions 7–9) to unlock the Footprint & Rings Studio."
+  },
+  "glossary": [
+    {
+      "term": "Digital Footprint",
+      "definition": "The trail of posts, comments, and activities you leave behind online.",
+      "example": "A kind comment leaves a positive footprint!",
+      "supportNote": "ES: Huella digital"
+    },
+    {
+      "term": "Identity Iceberg",
+      "definition": "Like an iceberg: a small safe tip shows online (hobbies), while deep personal parts stay private offline.",
+      "example": "Showing 'I love chess' online, keeping family secrets offline.",
+      "supportNote": "ES: Iceberg de la identidad digital"
+    },
+    {
+      "term": "Rings of Responsibility",
+      "definition": "3 circles of care: 1) Yourself, 2) Friends & Family, 3) Wider Community.",
+      "example": "Using kind words cares for Friends & Community!",
+      "supportNote": "ES: Anillos de responsabilidad (yo, cercanos, comunidad)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CS-DC",
+      "code": "CS-DC",
+      "title": "Common Sense · Footprint & Rings",
+      "description": "Distinguish positive/negative footprints, identity boundaries, and 3 rings of responsibility.",
+      "officialText": "Common Sense Grade 3: Understand digital footprints, identity iceberg, and rings of responsibility."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Ethics & Self-Awareness",
+      "description": "Reflect on online identity boundaries and ethical responsibility.",
+      "officialText": "IB PYP ATL: Self-awareness, ethical reflection, and community care."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Digital Identity (Year 3)",
+      "description": "Build a positive, safe digital footprint.",
+      "officialText": "LOMLOE CD (3.º Primaria): Recognise digital footprints and act responsibly."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.3-fpt",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 1 · Digital Footprints",
+      "oaTitle": "Tell positive footprints from negative ones",
+      "saberBasico": "Recognising how posts and comments build lasting digital trails.",
+      "block": "Block 3 · S7",
+      "descriptors": [
+        "CD4",
+        "CPSAA1"
+      ],
+      "classroomRisk": "Thinking deleted comments leave zero trace.",
+      "teacherInterventionTip": "Use toothpaste/footprints in snow metaphor."
+    },
+    {
+      "id": "3.3-ice",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 2 · Identity Iceberg",
+      "oaTitle": "Separate public hobbies from deep private identity",
+      "saberBasico": "Choosing safe surface hobbies vs. private family/feelings offline.",
+      "block": "Block 3 · S8",
+      "descriptors": [
+        "CPSAA1",
+        "CCEC3"
+      ],
+      "classroomRisk": "Sharing private family worries publicly.",
+      "teacherInterventionTip": "Draw the waterline: above = safe tip; below = private self."
+    },
+    {
+      "id": "3.3-rng",
+      "competencyId": "CS-DC",
+      "oaId": "LO 3 · Rings of Responsibility",
+      "oaTitle": "Apply responsibilities to Self, Others, and Community",
+      "saberBasico": "Creating a 3-ring poster with concrete digital examples.",
+      "block": "Block 3 · S9",
+      "descriptors": [
+        "CC1",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Only thinking of 'Myself' and forgetting community.",
+      "teacherInterventionTip": "Give 1 concrete example per ring."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-fpt",
+      "criterionId": "3.3-fpt",
+      "dimension": "Digital Footprints (S7)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Unaware of footprints."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Knows posts stay, misses comments."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Distinguishes positive vs. negative footprints."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Plans positive, helpful digital footprints."
+        }
+      ]
+    },
+    {
+      "id": "rub-ice",
+      "criterionId": "3.3-ice",
+      "dimension": "Identity Iceberg (S8)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Puts private details above the waterline."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Separates basic facts."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Builds a clear, safe Identity Iceberg."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains thoughtfully what stays private below the waterline."
+        }
+      ]
+    },
+    {
+      "id": "rub-rng",
+      "criterionId": "3.3-rng",
+      "dimension": "Rings of Responsibility (S9)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Missing rings or examples."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Covers 1–2 rings."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Covers all 3 rings with clear examples."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Designs a clear, concrete Rings of Responsibility poster across all 3 rings."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Our Digital Footprints",
+      "subtitle": "Discover how posts and comments leave lasting positive or negative tracks.",
+      "accentColor": "sky",
+      "icon": "Footprints",
+      "criterionIds": [
+        "3.3-fpt"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict3-1-1",
+          "conceptTag": "pos-fpt",
+          "conceptLabel": "Positive Digital Footprint",
+          "type": "multiple_choice",
+          "typeLabel": "Footprint & Identity",
+          "criterionId": "3.3-fpt",
+          "oaId": "LO 1",
+          "saberBasico": "Identifying positive footprints",
+          "prompt": "Which action leaves a **POSITIVE** digital footprint?",
+          "contextCard": {
+            "badge": "Footprint Trail",
+            "title": "Compare 2 actions",
+            "body": "Choose kindness and creativity."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Commenting 'Great Scratch drawing!' on a classmate's project.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Typing 'This stinks!' in a chat.",
+              "isCorrect": false,
+              "wrongHintBrief": "Mean comments leave a negative footprint!"
+            }
+          ],
+          "positiveFeedback": "Awesome positive track!",
+          "missionConnection": "Leave footprints you're proud of.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict3-1-1-1",
+              "stepTitle": "Step 1 · Positive vs. negative",
+              "question": "Which comment helps the community?",
+              "clue": "Kind praise.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "'Great Scratch drawing!' is encouraging and kind.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Mean insult.",
+                  "isRightDirection": false,
+                  "feedback": "Kindness!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict3-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Positive Digital Footprint), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict3-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Do **comments** count as part of your digital footprint?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Comments leave tracks too!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-3ict3-1-2",
+          "conceptTag": "permanent-fpt",
+          "conceptLabel": "Footprints Last",
+          "type": "multiple_choice",
+          "typeLabel": "Footprint & Identity",
+          "criterionId": "3.3-fpt",
+          "oaId": "LO 1",
+          "saberBasico": "Understanding permanence of online posts",
+          "prompt": "If you post a mean message and delete it 1 minute later, is it guaranteed to be gone forever?",
+          "contextCard": {
+            "badge": "Delete Check",
+            "title": "Screenshots exist",
+            "body": "Think before posting."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "No—someone might have already seen or screenshotted it!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Yes, 100% erased from everyone's memory.",
+              "isCorrect": false,
+              "wrongHintBrief": "People remember and screenshots last!"
+            }
+          ],
+          "positiveFeedback": "Pause before posting—prevention beats deleting!",
+          "missionConnection": "Think first, post second.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict3-1-2-1",
+              "stepTitle": "Step 1 · Why pause?",
+              "question": "What can happen in 1 minute before you delete?",
+              "clue": "Screenshot.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Someone can read or screenshot it.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Pause first!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict3-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Footprints Last), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict3-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "A good check before posting is: 'Would I be proud if my teacher saw this?'",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Great check!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Smart!"
+          }
+        },
+        {
+          "id": "c-3ict3-1-3",
+          "conceptTag": "clean-fpt",
+          "conceptLabel": "Building Helpful Trails",
+          "type": "multiple_choice",
+          "typeLabel": "Footprint & Identity",
+          "criterionId": "3.3-fpt",
+          "oaId": "LO 1",
+          "saberBasico": "Choosing positive digital actions",
+          "prompt": "In Year 3, what is a fun way to build a positive digital footprint?",
+          "contextCard": {
+            "badge": "Year 3 ICT",
+            "title": "Creative sharing",
+            "body": "Share safely."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Sharing your Scratch Weather/Art projects safely with zero PII!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Spamming emojis.",
+              "isCorrect": false,
+              "wrongHintBrief": "Creative projects shine!"
+            }
+          ],
+          "positiveFeedback": "Great goal!",
+          "missionConnection": "Ready for the Identity Iceberg!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict3-1-3-1",
+              "stepTitle": "Step 1 · Positive goal",
+              "question": "What shows your learning positively?",
+              "clue": "Scratch projects.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Safe, creative Scratch projects and kind comments.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Spam.",
+                  "isRightDirection": false,
+                  "feedback": "Creative projects!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict3-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Building Helpful Trails), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict3-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Digital footprint = the trail we leave online?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Yes!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Onward!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Footprint",
+        "prompt": "Name 1 positive digital footprint you want to leave this year."
+      },
+      "sessionsRef": "Session 7 · Week 7",
+      "phase": "Block 3 · Session 7",
+      "introStory": "Walking across fresh snow leaves footprints behind. Online, our clicks and comments do the exact same thing!",
+      "helperPoster": {
+        "title": "Positive vs. Negative Footprints",
+        "subtitle": "What trail are you leaving?",
+        "items": [
+          {
+            "label": "Positive",
+            "detail": "Kind comments, helpful teamwork, safe Scratch projects."
+          },
+          {
+            "label": "Negative",
+            "detail": "Mean jokes, copying work, posting private info."
+          },
+          {
+            "label": "Remember",
+            "detail": "Screenshots can keep posts even if you hit Delete!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Identifying positive footprints; Understanding permanence of online posts; Choosing positive digital actions"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Digital Identity Iceberg",
+      "subtitle": "Separate what's safe to show above the waterline from what stays private below.",
+      "accentColor": "indigo",
+      "icon": "Mountain",
+      "criterionIds": [
+        "3.3-ice"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict3-2-1",
+          "conceptTag": "iceberg-above",
+          "conceptLabel": "Above the Waterline",
+          "type": "multiple_choice",
+          "typeLabel": "Footprint & Identity",
+          "criterionId": "3.3-ice",
+          "oaId": "LO 2",
+          "saberBasico": "What belongs above vs. below the waterline",
+          "prompt": "On your **Identity Iceberg**, which item goes **ABOVE** the waterline (safe to share)?",
+          "contextCard": {
+            "badge": "Iceberg Map",
+            "title": "Above = safe tip",
+            "body": "Check for PII or deep privacy."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I love drawing dragons and playing piano!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Your home address and parents' phone number.",
+              "isCorrect": false,
+              "wrongHintBrief": "That stays deep BELOW!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Hobbies are safe above the waterline.",
+          "missionConnection": "Keep private details below.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict3-2-1-1",
+              "stepTitle": "Step 1 · Above vs. below",
+              "question": "Why are hobbies safe above?",
+              "clue": "No PII.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Hobbies share your interests without revealing where you live.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Addresses are safe.",
+                  "isRightDirection": false,
+                  "feedback": "Hobbies are safe!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict3-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Above the Waterline), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict3-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Where do **passwords and home addresses** go on the Iceberg?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Deep BELOW the waterline (private)!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Above.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always below!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Safe & smart!"
+          }
+        },
+        {
+          "id": "c-3ict3-2-2",
+          "conceptTag": "iceberg-offline",
+          "conceptLabel": "Keeping Parts Offline",
+          "type": "multiple_choice",
+          "typeLabel": "Footprint & Identity",
+          "criterionId": "3.3-ice",
+          "oaId": "LO 2",
+          "saberBasico": "Valuing offline private identity",
+          "prompt": "Is it completely healthy to keep most of your feelings, family moments, and personal life OFFLINE?",
+          "contextCard": {
+            "badge": "Healthy Identity",
+            "title": "90% offline",
+            "body": "You don't have to post everything!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Real life doesn't need to be posted online to be special.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No, you must post every hour.",
+              "isCorrect": false,
+              "wrongHintBrief": "Offline life is precious!"
+            }
+          ],
+          "positiveFeedback": "Wise and grounded!",
+          "missionConnection": "Enjoy offline moments.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict3-2-2-1",
+              "stepTitle": "Step 1 · Why keep offline?",
+              "question": "Does every fun moment need a photo posted?",
+              "clue": "No!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Enjoying moments offline keeps privacy and peace.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Offline is great!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict3-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Keeping Parts Offline), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict3-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Do you control what you put above the waterline?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—you choose!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "You're in charge!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Rings of Responsibility next!"
+          }
+        },
+        {
+          "id": "c-3ict3-2-3",
+          "conceptTag": "iceberg-respect",
+          "conceptLabel": "Respecting Others' Icebergs",
+          "type": "multiple_choice",
+          "typeLabel": "Footprint & Identity",
+          "criterionId": "3.3-ice",
+          "oaId": "LO 2",
+          "saberBasico": "Respecting friends' privacy",
+          "prompt": "Should you ever post something from BELOW a friend's iceberg (like their address or private worry)?",
+          "contextCard": {
+            "badge": "Respect",
+            "title": "Friends' privacy",
+            "body": "Protect friends too."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "No—never share a friend's private info!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Yes, if it's funny.",
+              "isCorrect": false,
+              "wrongHintBrief": "Protect friends' privacy!"
+            }
+          ],
+          "positiveFeedback": "Respectful friend!",
+          "missionConnection": "Ready for Station 3!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict3-2-3-1",
+              "stepTitle": "Step 1 · Protecting friends",
+              "question": "Why protect a friend's below-waterline info?",
+              "clue": "Trust.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Respects their privacy and builds trust.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Trust!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict3-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Respecting Others' Icebergs), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict3-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Identity Iceberg clear?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Drawing mine.",
+                "isCorrect": false,
+                "wrongHintBrief": "Great!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Iceberg",
+        "prompt": "Name 1 thing ABOVE your iceberg and 1 thing BELOW."
+      },
+      "sessionsRef": "Session 8 · Week 8",
+      "phase": "Block 3 · Session 8",
+      "introStory": "An iceberg shows only 10% above the water—and 90% stays safely beneath! Let's build your Identity Iceberg.",
+      "helperPoster": {
+        "title": "Identity Iceberg",
+        "subtitle": "Above vs. Below the Waterline:",
+        "items": [
+          {
+            "label": "ABOVE (Safe Tip)",
+            "detail": "Hobbies, favourite book, safe nickname, school art."
+          },
+          {
+            "label": "BELOW (Private)",
+            "detail": "Full name, address, feelings/worries, family secrets, passwords."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "What belongs above vs. below the waterline; Valuing offline private identity; Respecting friends' privacy"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Our Rings of Responsibility",
+      "subtitle": "Map your digital responsibilities to Yourself, Friends/Family, and the Wider Community!",
+      "accentColor": "emerald",
+      "icon": "Target",
+      "criterionIds": [
+        "3.3-rng",
+        "3.3-fpt"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict3-3-1",
+          "conceptTag": "ring-community",
+          "conceptLabel": "Which Ring Is It?",
+          "type": "multiple_choice",
+          "typeLabel": "Footprint & Identity",
+          "criterionId": "3.3-rng",
+          "oaId": "LO 3",
+          "saberBasico": "Categorising responsibilities across 3 rings",
+          "prompt": "You write a kind, encouraging comment on a stranger's public Scratch game and credit a sound you used. Which **Ring of Responsibility** is this?",
+          "contextCard": {
+            "badge": "Rings Poster",
+            "title": "Me / Close Circle / Community",
+            "body": "Who does it help?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Ring 3: The Wider Community!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Only Ring 1 (Me).",
+              "isCorrect": false,
+              "wrongHintBrief": "It cares for the wider Scratch community!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Kindness + credits care for the whole community.",
+          "missionConnection": "Add this example to Ring 3 of your poster.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict3-3-1-1",
+              "stepTitle": "Step 1 · Community ring",
+              "question": "Why is crediting a creator Ring 3?",
+              "clue": "Wider world.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Shows respect to creators across the wider online community.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only myself.",
+                  "isRightDirection": false,
+                  "feedback": "Ring 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict3-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Which Ring Is It?), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict3-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Asking your friend before posting their photo belongs to...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Ring 2: Friends & Family!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Ring 3 only.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ring 2: Friends & Family!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Clear rings!"
+          }
+        },
+        {
+          "id": "c-3ict3-3-2",
+          "conceptTag": "ring-me",
+          "conceptLabel": "Ring 1: Responsibility to Myself",
+          "type": "multiple_choice",
+          "typeLabel": "Footprint & Identity",
+          "criterionId": "3.3-rng",
+          "oaId": "LO 3",
+          "saberBasico": "Self-responsibility online",
+          "prompt": "Which habit belongs in **Ring 1 (Responsibility to Myself)**?",
+          "contextCard": {
+            "badge": "Ring 1",
+            "title": "Taking care of ME",
+            "body": "Safety + balance."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Keeping my passwords secret and stopping screens before bedtime.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Sharing my address.",
+              "isCorrect": false,
+              "wrongHintBrief": "Protect yourself!"
+            }
+          ],
+          "positiveFeedback": "Great self-care!",
+          "missionConnection": "Put 1 example in each ring on your poster.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict3-3-2-1",
+              "stepTitle": "Step 1 · Self care",
+              "question": "Why is bedtime screen-off Ring 1?",
+              "clue": "My health.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Takes care of your own sleep and focus.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Ring 1!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict3-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Ring 1: Responsibility to Myself), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict3-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Does every online choice ripple outward across the rings?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Like ripples in water!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-3ict3-3-3",
+          "conceptTag": "ready-studio-33",
+          "conceptLabel": "Unlocking Block 3 Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Footprint & Identity",
+          "criterionId": "3.3-fpt",
+          "oaId": "LO 1",
+          "saberBasico": "Synthesising Block 3",
+          "prompt": "Ready to review your **Digital Footprint, Identity Iceberg, and Rings Poster** in the Studio?",
+          "contextCard": {
+            "badge": "Block 3 Complete",
+            "title": "Studio Ready",
+            "body": "3 sessions done!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's enter the Studio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's review!"
+            }
+          ],
+          "positiveFeedback": "Off to the Studio!",
+          "missionConnection": "Great job in 3-ICT-3!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict3-3-3-1",
+              "stepTitle": "Step 1 · Unit 3 trio",
+              "question": "Name our 3 Block 3 topics.",
+              "clue": "Footprint, Iceberg, Rings.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Digital Footprints, Identity Iceberg, and Rings of Responsibility!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict3-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking Block 3 Studio), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict3-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · 3 Rings",
+        "prompt": "Write 1 action for Ring 1 (Me), Ring 2 (Friends), and Ring 3 (Community)."
+      },
+      "sessionsRef": "Session 9 · Week 9",
+      "phase": "Block 3 · Session 9",
+      "introStory": "Like ripples in a pond, every online choice touches 3 Rings: Me, My Close Circle, and My Community!",
+      "helperPoster": {
+        "title": "3 Rings of Responsibility",
+        "subtitle": "Include all 3 in your poster:",
+        "items": [
+          {
+            "label": "Ring 1 · ME",
+            "detail": "Protect my passwords, take breaks, stay safe."
+          },
+          {
+            "label": "Ring 2 · FRIENDS & FAMILY",
+            "detail": "Ask consent before posting photos, be a kind friend."
+          },
+          {
+            "label": "Ring 3 · COMMUNITY",
+            "detail": "Credit creators, don't spread rumours, welcome everyone!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Categorising responsibilities across 3 rings; Self-responsibility online; Synthesising Block 3"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Footprint & Rings Studio",
+    "subtitle": "Choose your poster format and focus, and review your 3 Block 3 skills.",
+    "intro": "Welcome to the 3-ICT-3 Studio! Review your Digital Footprints, Identity Iceberg, and Rings of Responsibility Poster.",
+    "formats": [
+      {
+        "id": "rings-poster",
+        "title": "Rings of Responsibility Poster",
+        "subtitle": "3-circle visual poster with concrete examples",
+        "icon": "Target",
+        "strengths": "Clear community awareness."
+      },
+      {
+        "id": "iceberg-art",
+        "title": "Identity Iceberg Drawing",
+        "subtitle": "Above vs. below the waterline diagram",
+        "icon": "Mountain",
+        "strengths": "Visual privacy guide."
+      },
+      {
+        "id": "footprint-log",
+        "title": "Positive Footprint Plan",
+        "subtitle": "Kind & creative trail checklist",
+        "icon": "Footprints",
+        "strengths": "Great Year 3 goal."
+      }
+    ],
+    "topics": [
+      {
+        "id": "y3-trail",
+        "title": "Leaving Positive Trails",
+        "globalHook": "Footprints last.",
+        "personalHook": "Kind comments & safe Scratch.",
+        "badge": "Footprint",
+        "emoji": "👣"
+      },
+      {
+        "id": "y3-ice",
+        "title": "My Safe Iceberg",
+        "globalHook": "90% stays private.",
+        "personalHook": "Hobbies above, PII below.",
+        "badge": "Identity",
+        "emoji": "🧊"
+      },
+      {
+        "id": "y3-rings",
+        "title": "3 Rings of Care",
+        "globalHook": "Choices ripple outward.",
+        "personalHook": "Me, Friends, Community.",
+        "badge": "Responsibility",
+        "emoji": "🎯"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-33-1",
+        "order": 1,
+        "title": "Digital Footprints (S7)",
+        "instruction": "Check your footprint habits:",
+        "rubricDimensionId": "rub-fpt",
+        "criterionId": "3.3-fpt",
+        "tip": "Level 4: pauses before posting, knows screenshots last, builds positive creative footprints.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Pauses before posting + builds positive creative footprints",
+            "previewText": "I pause before commenting, remember screenshots exist, and build positive trails with kind words and Scratch!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Proud footprint.",
+            "imageSvgId": "g3-fpt",
+            "attribution": "3-ICT-3 Studio · Positive Trail"
+          },
+          {
+            "id": "s1-3",
+            "label": "Tells positive from negative footprints",
+            "previewText": "I know kind posts build good footprints.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Remember Delete doesn't erase screenshots for Level 4.",
+            "imageSvgId": "g3-fpt",
+            "attribution": "3-ICT-3 Studio · Footprint"
+          },
+          {
+            "id": "s1-2",
+            "label": "Thinks Delete erases everything",
+            "previewText": "I post fast thinking Delete fixes anything.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Pause BEFORE posting!",
+            "imageSvgId": "g3-ice",
+            "attribution": "3-ICT-3 Studio · Pause first"
+          },
+          {
+            "id": "s1-1",
+            "label": "Posts mean comments or PII",
+            "previewText": "I leave unkind comments.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Build kind trails!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Check trail"
+          }
+        ]
+      },
+      {
+        "id": "sim-33-2",
+        "order": 2,
+        "title": "Identity Iceberg (S8)",
+        "instruction": "Check your iceberg boundaries:",
+        "rubricDimensionId": "rub-ice",
+        "criterionId": "3.3-ice",
+        "tip": "Level 4: safe hobbies above, all PII/worries below, respects friends' icebergs.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Safe hobbies above + private PII below + respects friends",
+            "previewText": "Above my waterline: safe hobbies; below: PII, passwords, and private feelings—and I protect friends' icebergs too!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Healthy boundaries.",
+            "imageSvgId": "g3-ice",
+            "attribution": "3-ICT-3 Studio · Safe Iceberg"
+          },
+          {
+            "id": "s2-3",
+            "label": "Separates public hobbies from private info",
+            "previewText": "I keep private info below the waterline.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also protect friends' icebergs for Level 4.",
+            "imageSvgId": "g3-ice",
+            "attribution": "3-ICT-3 Studio · Clear Iceberg"
+          },
+          {
+            "id": "s2-2",
+            "label": "Shares too many personal worries publicly",
+            "previewText": "I put private details above the waterline.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Keep deep personal details offline!",
+            "imageSvgId": "g3-rng",
+            "attribution": "3-ICT-3 Studio · Keep below"
+          },
+          {
+            "id": "s2-1",
+            "label": "Posts address/surname above waterline",
+            "previewText": "My iceberg puts PII on top.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Move PII below!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Move PII below"
+          }
+        ]
+      },
+      {
+        "id": "sim-33-3",
+        "order": 3,
+        "title": "Rings of Responsibility (S9)",
+        "instruction": "Check your 3 Rings poster:",
+        "rubricDimensionId": "rub-rng",
+        "criterionId": "3.3-rng",
+        "tip": "Level 4: clear concrete examples in all 3 rings (Me, Friends/Family, Wider Community).",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "All 3 rings with concrete digital examples",
+            "previewText": "My poster gives clear examples for Ring 1 (passwords/sleep), Ring 2 (photo consent), and Ring 3 (kindness/credits)!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Community leader.",
+            "imageSvgId": "g3-rng",
+            "attribution": "3-ICT-3 Studio · 3 Rings Poster"
+          },
+          {
+            "id": "s3-3",
+            "label": "Covers all 3 rings clearly",
+            "previewText": "I included Me, Friends, and Community.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add concrete digital actions in each ring for Level 4.",
+            "imageSvgId": "g3-rng",
+            "attribution": "3-ICT-3 Studio · 3 Rings"
+          },
+          {
+            "id": "s3-2",
+            "label": "Only thinks of Ring 1 (Me)",
+            "previewText": "I forgot Friends and Community rings.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add Ring 2 and Ring 3!",
+            "imageSvgId": "g3-fpt",
+            "attribution": "3-ICT-3 Studio · Add rings"
+          },
+          {
+            "id": "s3-1",
+            "label": "No examples or missing rings",
+            "previewText": "Poster is incomplete.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Fill all 3 rings!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Complete rings"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 9 · 3-ICT-3 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 skills of Unit 3:",
+      "dianaAxes": [
+        {
+          "id": "diana-fpt",
+          "label": "Positive digital footprints"
+        },
+        {
+          "id": "diana-ice",
+          "label": "Identity Iceberg boundaries"
+        },
+        {
+          "id": "diana-rng",
+          "label": "3 Rings of Responsibility"
+        }
+      ],
+      "exitTicketPrompt": "Which Ring of Responsibility will you focus on this week?",
+      "exitTicketChoices": [
+        "Ring 1 (Me): keep passwords secret and rest on time.",
+        "Ring 2 (Friends): ask before posting photos.",
+        "Ring 3 (Community): leave kind comments and credit others.",
+        "Keep my Identity Iceberg safe above and below water."
+      ]
+    }
+  }
+}

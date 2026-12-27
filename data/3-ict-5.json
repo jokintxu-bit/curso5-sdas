@@ -1,0 +1,1429 @@
+{
+  "id": "3-ict-5",
+  "code": "3-ict-5",
+  "title": "Information & Media Literacy",
+  "subtitle": "Find real sources, spot altered photos, and make smart choices about what's Trending Now!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "3.º de Primaria · Year 3",
+  "trimester": "Term 2 · 3 sessions",
+  "sessionsCount": 3,
+  "thread": "Common Sense · Block 5 · Information & Media Literacy",
+  "mission": {
+    "badge": "Mission 3-ICT-5 · Media Detectives",
+    "headline": "Apply Your Source Verification Checklist & Photo/Trend Radar!",
+    "contextStory": "Not everything online is true or unedited! In Block 5, you will trace where a fact came from, spot photos that were digitally altered, and decide for yourself instead of just following what is 'Trending Now!'",
+    "challengeQuestion": "How do we check if a source is real, spot altered pictures, and make our own choices about trends?",
+    "finalProductTitle": "Source Verification Checklist + Media Detective Notes",
+    "finalProductDescription": "A 3-question source checklist applied to a real claim, plus before/after photo and trend reflection notes.",
+    "emotionalPause": "Trends can make you feel like you MUST do what everyone else does. Pause—you decide what's safe and fun for YOU!",
+    "campBaseNote": "Complete all 3 stations (Sessions 13–15) to unlock the Media Detectives Studio."
+  },
+  "glossary": [
+    {
+      "term": "Source",
+      "definition": "The original website, book, or person where information came from.",
+      "example": "National Geographic Kids is a trustworthy source for animal facts.",
+      "supportNote": "ES: Fuente de información"
+    },
+    {
+      "term": "Altered Image",
+      "definition": "A photo changed on a computer (cropped, recoloured, or objects added/removed).",
+      "example": "Putting a giant penguin in a desert photo!",
+      "supportNote": "ES: Imagen manipulada / editada"
+    },
+    {
+      "term": "Trending",
+      "definition": "Something super popular right now online—which doesn't automatically mean it's true or safe!",
+      "example": "A silly viral challenge can trend even if it's unsafe.",
+      "supportNote": "ES: Tendencia / de moda"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CS-DC",
+      "code": "CS-DC",
+      "title": "Common Sense · Media Literacy",
+      "description": "Check information sources, detect altered images, and evaluate online trends.",
+      "officialText": "Common Sense Grade 3: Find sources, spot altered images, and think critically about trends."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Research & Critical Thinking",
+      "description": "Verify source credibility and question manipulated visuals and viral trends.",
+      "officialText": "IB PYP ATL: Research and critical thinking skills."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Information Literacy (Year 3)",
+      "description": "Contrast basic digital sources and recognise edited images.",
+      "officialText": "LOMLOE CD (3.º Primaria): Search and verify basic digital information."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.5-src",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · Finding the Source",
+      "oaTitle": "Check who made a fact/site and if it's reliable",
+      "saberBasico": "Checking author/site, comparing 2 sources, using kid-safe encyclopedias.",
+      "block": "Block 5 · S13",
+      "descriptors": [
+        "CD1",
+        "STEM3"
+      ],
+      "classroomRisk": "Believing the first funny site on Google.",
+      "teacherInterventionTip": "Ask: 'Who wrote this? Are they an expert?'"
+    },
+    {
+      "id": "3.5-alt",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 2 · Perfectly Altered",
+      "oaTitle": "Spot digitally altered images and edit ethically",
+      "saberBasico": "Looking for weird shadows/edges and never tricking people with fake edits.",
+      "block": "Block 5 · S14",
+      "descriptors": [
+        "CD1",
+        "CCEC3"
+      ],
+      "classroomRisk": "Thinking every photo on the internet is 100% real.",
+      "teacherInterventionTip": "Show fun before/after edits and ask students to spot 2 clues."
+    },
+    {
+      "id": "3.5-trn",
+      "competencyId": "CS-DC",
+      "oaId": "LO 3 · Trending Now!",
+      "oaTitle": "Make independent, safe choices about trends",
+      "saberBasico": "Asking 'Is it safe, kind, and fun for ME?' before copying a trend.",
+      "block": "Block 5 · S15",
+      "descriptors": [
+        "CPSAA1",
+        "CPSAA2"
+      ],
+      "classroomRisk": "Copying unsafe viral trends just to fit in.",
+      "teacherInterventionTip": "Practice saying: 'Cool trend, not for me!'"
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-src",
+      "criterionId": "3.5-src",
+      "dimension": "Finding the Source (S13)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Trusts any site blindly."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Checks title only."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Checks author/site and compares 2 sources."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Applies full source checklist to a real claim clearly."
+        }
+      ]
+    },
+    {
+      "id": "rub-alt",
+      "criterionId": "3.5-alt",
+      "dimension": "Perfectly Altered (S14)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Believes edited photos are real."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Notices huge edits only."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Spots altered clues (lighting, edges) and edits ethically."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains how edits change meaning and keeps edits honest."
+        }
+      ]
+    },
+    {
+      "id": "rub-trn",
+      "criterionId": "3.5-trn",
+      "dimension": "Trending Now! (S15)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Follows every trend without thinking."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Pauses sometimes."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Evaluates if a trend is safe and fits their own interests."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Makes confident independent choices and explains why."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Finding the Source",
+      "subtitle": "Trace who wrote a fact and check if it's trustworthy using our Source Checklist.",
+      "accentColor": "sky",
+      "icon": "SearchCheck",
+      "criterionIds": [
+        "3.5-src"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict5-1-1",
+          "conceptTag": "best-source",
+          "conceptLabel": "Most Reliable Source",
+          "type": "multiple_choice",
+          "typeLabel": "Media Literacy",
+          "criterionId": "3.5-src",
+          "oaId": "LO 1",
+          "saberBasico": "Evaluating source credibility",
+          "prompt": "You're researching **dolphins** for Science. Which source is MOST trustworthy?",
+          "contextCard": {
+            "badge": "Research Lab",
+            "title": "Dolphin report",
+            "body": "Compare the 3 sources."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "National Geographic Kids or an Aquarium website.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A site called `SuperWildRumors.fun` with no author.",
+              "isCorrect": false,
+              "wrongHintBrief": "No author + rumor site = unreliable!"
+            }
+          ],
+          "positiveFeedback": "Ace researcher! Expert science sites give checked facts.",
+          "missionConnection": "Use this checklist for school reports.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict5-1-1-1",
+              "stepTitle": "Step 1 · Who is the expert?",
+              "question": "Which source has real marine biologists checking facts?",
+              "clue": "National Geographic / Aquarium.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Real science organisations verify facts.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Rumor blog.",
+                  "isRightDirection": false,
+                  "feedback": "Expert sites!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict5-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Most Reliable Source), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict5-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If 1 random post makes a wild claim and 2 science sites say it's false...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Trust the 2 checked science sites!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Trust the random post.",
+                "isCorrect": false,
+                "wrongHintBrief": "Cross-check!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Fact-checker!"
+          }
+        },
+        {
+          "id": "c-3ict5-1-2",
+          "conceptTag": "check-author",
+          "conceptLabel": "Who Wrote It?",
+          "type": "multiple_choice",
+          "typeLabel": "Media Literacy",
+          "criterionId": "3.5-src",
+          "oaId": "LO 1",
+          "saberBasico": "Checking author and date",
+          "prompt": "Why should you look for an **author** and **date** on an informational webpage?",
+          "contextCard": {
+            "badge": "Source Clues",
+            "title": "Author & Date",
+            "body": "Good sites show who and when."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "To know if a real expert wrote it recently!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because dates make pages pretty.",
+              "isCorrect": false,
+              "wrongHintBrief": "Author + date show expertise and freshness!"
+            }
+          ],
+          "positiveFeedback": "Sharp detective work!",
+          "missionConnection": "Check author + date.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict5-1-2-1",
+              "stepTitle": "Step 1 · Why date matters",
+              "question": "Why does a 2005 tech article need checking today?",
+              "clue": "Outdated!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Technology changes fast—check recent sources!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Never changes.",
+                  "isRightDirection": false,
+                  "feedback": "Check the date!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict5-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Who Wrote It?), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict5-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you aren't sure whether a site is trustworthy, ask...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Your teacher or librarian!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nobody.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ask an adult!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-3ict5-1-3",
+          "conceptTag": "source-checklist",
+          "conceptLabel": "Checklist Complete",
+          "type": "multiple_choice",
+          "typeLabel": "Media Literacy",
+          "criterionId": "3.5-src",
+          "oaId": "LO 1",
+          "saberBasico": "Applying 3-question checklist",
+          "prompt": "What are the 3 questions in your Source Checklist?",
+          "contextCard": {
+            "badge": "Block 5 Product",
+            "title": "Checklist",
+            "body": "Who, Why, and 2 sources."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "1) Who made it? 2) Why? 3) Do 2 trusted sources agree?",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "1) Is it purple? 2) Is it loud?",
+              "isCorrect": false,
+              "wrongHintBrief": "Check Who, Why, and Cross-check!"
+            }
+          ],
+          "positiveFeedback": "Checklist locked in!",
+          "missionConnection": "Ready for Altered Images!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict5-1-3-1",
+              "stepTitle": "Step 1 · 3 checks",
+              "question": "Name the 3 checks.",
+              "clue": "Who, Why, 2 sources.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Author/Source, Purpose, and Cross-check!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Colours.",
+                  "isRightDirection": false,
+                  "feedback": "Who, Why, 2 sources!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict5-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Checklist Complete), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict5-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Source Checklist ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Writing it.",
+                "isCorrect": false,
+                "wrongHintBrief": "Great!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Source Finder",
+        "prompt": "Name 1 trustworthy website or encyclopedia for school research."
+      },
+      "sessionsRef": "Session 13 · Week 13",
+      "phase": "Block 5 · Session 13",
+      "introStory": "A website says *'Elephants can fly with their ears!'* Wait—WHO wrote that? Let's check the source!",
+      "helperPoster": {
+        "title": "3-Question Source Checklist",
+        "subtitle": "Check before trusting:",
+        "items": [
+          {
+            "label": "1. Who made it?",
+            "detail": "Is it a museum, encyclopedia, or an unknown joke blog?"
+          },
+          {
+            "label": "2. Why?",
+            "detail": "To teach facts (Inform) or trick/sell (Persuade)?"
+          },
+          {
+            "label": "3. Do 2 agree?",
+            "detail": "Check a second trusted source!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Evaluating source credibility; Checking author and date; Applying 3-question checklist"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Perfectly Altered",
+      "subtitle": "Spot digitally altered photos and learn ethical photo editing.",
+      "accentColor": "purple",
+      "icon": "Image",
+      "criterionIds": [
+        "3.5-alt"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict5-2-1",
+          "conceptTag": "spot-edit",
+          "conceptLabel": "Spotting Photo Clues",
+          "type": "multiple_choice",
+          "typeLabel": "Media Literacy",
+          "criterionId": "3.5-alt",
+          "oaId": "LO 2",
+          "saberBasico": "Detecting altered photos",
+          "prompt": "A viral photo shows a bright pink elephant standing on a snowy street, with a jagged outline and no shadow on the snow. What happened?",
+          "contextCard": {
+            "badge": "Photo Lab",
+            "title": "Before / After",
+            "body": "Look at outline and shadow."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It was digitally altered—missing shadow + jagged edges are classic edit clues!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Pink elephants live in snowy cities.",
+              "isCorrect": false,
+              "wrongHintBrief": "Look at the missing shadow and jagged edges!"
+            }
+          ],
+          "positiveFeedback": "Eagle-eyed detective! Shadows and edges reveal edits fast.",
+          "missionConnection": "Always check shadows and lighting.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict5-2-1-1",
+              "stepTitle": "Step 1 · Edit clues",
+              "question": "What two clues gave the edit away?",
+              "clue": "Outline + shadow.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Jagged cut-out edge and missing shadow on the snow.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Snowflakes.",
+                  "isRightDirection": false,
+                  "feedback": "Edges + shadow!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict5-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Spotting Photo Clues), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict5-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Can photo filters and edits make ads look more magical than real products?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—ads often alter photos to look extra shiny or huge!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, ads never edit photos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ads edit photos all the time!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Smart viewer!"
+          }
+        },
+        {
+          "id": "c-3ict5-2-2",
+          "conceptTag": "ethical-edit",
+          "conceptLabel": "Editing Photos Ethically",
+          "type": "multiple_choice",
+          "typeLabel": "Media Literacy",
+          "criterionId": "3.5-alt",
+          "oaId": "LO 2",
+          "saberBasico": "Ethical vs. deceptive photo editing",
+          "prompt": "Is it okay to edit a funny photo of a dragon flying over your drawing for an **art project**?",
+          "contextCard": {
+            "badge": "Creative Ethics",
+            "title": "Art vs. Trick",
+            "body": "Intent matters!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Creative art edits are awesome—just be honest that it's art/edited, and never edit photos to embarrass someone!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No, editing is always illegal.",
+              "isCorrect": false,
+              "wrongHintBrief": "Creative art is great when honest and kind!"
+            }
+          ],
+          "positiveFeedback": "Golden rule of editing: Honest art = YES; tricking or hurting people = NO!",
+          "missionConnection": "Edit creatively and kindly.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict5-2-2-1",
+              "stepTitle": "Step 1 · Art vs. harm",
+              "question": "When is photo editing NOT okay?",
+              "clue": "Tricking/hurting.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "When used to spread fake news or embarrass someone.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Art class.",
+                  "isRightDirection": false,
+                  "feedback": "Never trick or hurt!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict5-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Editing Photos Ethically), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict5-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Before editing a photo of a classmate, you must...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Ask their permission and keep it kind!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Make it embarrassing.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ask consent and be kind!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Kind creator!"
+          }
+        },
+        {
+          "id": "c-3ict5-2-3",
+          "conceptTag": "before-after",
+          "conceptLabel": "Comparing Before & After",
+          "type": "multiple_choice",
+          "typeLabel": "Media Literacy",
+          "criterionId": "3.5-alt",
+          "oaId": "LO 2",
+          "saberBasico": "Understanding how edits change meaning",
+          "prompt": "If someone crops a photo so tightly that you can't see the whole scene, can that change the story?",
+          "contextCard": {
+            "badge": "Cropping Trick",
+            "title": "Before / After",
+            "body": "Context matters."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes—cropping can hide what was really happening!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cropping changes context!"
+            }
+          ],
+          "positiveFeedback": "Sharp media literacy!",
+          "missionConnection": "Ready for Trending Now!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict5-2-3-1",
+              "stepTitle": "Step 1 · Why cropping matters",
+              "question": "What can cropping hide?",
+              "clue": "Context.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Important details around the edge of the photo.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Context!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict5-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Comparing Before & After), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict5-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Altered image clues mastered?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Checking.",
+                "isCorrect": false,
+                "wrongHintBrief": "Onward!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Photo Detective",
+        "prompt": "What are 2 clues that a photo might be digitally altered?"
+      },
+      "sessionsRef": "Session 14 · Week 14",
+      "phase": "Block 5 · Session 14",
+      "introStory": "Look at that photo of a cat riding a flying pizza! Fun art—just don't pretend it's real news!",
+      "helperPoster": {
+        "title": "Spotting Altered Images",
+        "subtitle": "Look for 3 clues:",
+        "items": [
+          {
+            "label": "1. Weird Lighting",
+            "detail": "Shadows pointing different ways."
+          },
+          {
+            "label": "2. Fuzzy Edges",
+            "detail": "Cut-out stickers pasted on a background."
+          },
+          {
+            "label": "3. Too Impossible",
+            "detail": "Is a shark really swimming in a metro station?"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Detecting altered photos; Ethical vs. deceptive photo editing; Understanding how edits change meaning"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Trending Now!",
+      "subtitle": "Question viral trends and decide for yourself what is safe, kind, and fun for YOU.",
+      "accentColor": "amber",
+      "icon": "TrendingUp",
+      "criterionIds": [
+        "3.5-trn",
+        "3.5-src"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict5-3-1",
+          "conceptTag": "trend-safety",
+          "conceptLabel": "Evaluating a Viral Trend",
+          "type": "multiple_choice",
+          "typeLabel": "Media Literacy",
+          "criterionId": "3.5-trn",
+          "oaId": "LO 3",
+          "saberBasico": "Assessing trend safety and kindness",
+          "prompt": "A new 'Trending Challenge' tells kids to balance a cup of water on their Chromebook keyboard. What do you decide?",
+          "contextCard": {
+            "badge": "Trend Check",
+            "title": "100,000 views!",
+            "body": "Popular ≠ smart!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Skip it! It's unsafe for Chromebooks—popular doesn't mean smart.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Do it because 100,000 people watched it.",
+              "isCorrect": false,
+              "wrongHintBrief": "Water + Chromebooks = disaster!"
+            }
+          ],
+          "positiveFeedback": "Independent thinker! Safety beats viral views every time.",
+          "missionConnection": "Think for yourself on trends.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict5-3-1-1",
+              "stepTitle": "Step 1 · Popular vs. smart",
+              "question": "If 100,000 people watch an unsafe trick, does that make it safe?",
+              "clue": "No!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Views don't make unsafe things safe.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Think for yourself!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict5-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Evaluating a Viral Trend), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict5-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If a trend is **fun, safe, and kind** (like a drawing challenge or dance), is it okay to enjoy?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Fun, safe, kind trends are great!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Safe + kind trends are fun!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Smart choices!"
+          }
+        },
+        {
+          "id": "c-3ict5-3-2",
+          "conceptTag": "own-interests",
+          "conceptLabel": "Choosing Your Own Style",
+          "type": "multiple_choice",
+          "typeLabel": "Media Literacy",
+          "criterionId": "3.5-trn",
+          "oaId": "LO 3",
+          "saberBasico": "Independent personal choices",
+          "prompt": "Your friends all like a trending game, but you actually prefer coding art or reading comics. What is great to remember?",
+          "contextCard": {
+            "badge": "Be Yourself",
+            "title": "Unique interests",
+            "body": "You don't have to like every trend!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It's awesome to enjoy what YOU genuinely like—you don't need to copy every trend!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Pretend to like it anyway.",
+              "isCorrect": false,
+              "wrongHintBrief": "Be proud of your own interests!"
+            }
+          ],
+          "positiveFeedback": "Confident and authentic!",
+          "missionConnection": "Celebrate your own interests.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict5-3-2-1",
+              "stepTitle": "Step 1 · Being yourself",
+              "question": "Why is having your own favourite hobbies great?",
+              "clue": "Unique you!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Makes you authentic and happy.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Bad.",
+                  "isRightDirection": false,
+                  "feedback": "Be yourself!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict5-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Choosing Your Own Style), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict5-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to enter the **Media Detectives Studio**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Almost.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's review!"
+              }
+            ],
+            "positiveFeedback": "Off to the Studio!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-3ict5-3-3",
+          "conceptTag": "ready-studio-35",
+          "conceptLabel": "Unlocking Block 5 Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Media Literacy",
+          "criterionId": "3.5-src",
+          "oaId": "LO 1",
+          "saberBasico": "Synthesising Block 5",
+          "prompt": "Ready to review your **Source Checklist, Photo Detective, and Trend Choices**?",
+          "contextCard": {
+            "badge": "Block 5 Complete",
+            "title": "Studio Ready",
+            "body": "3 sessions done!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's enter the Studio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's review!"
+            }
+          ],
+          "positiveFeedback": "Let's go!",
+          "missionConnection": "Great job in 3-ICT-5!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict5-3-3-1",
+              "stepTitle": "Step 1 · Unit 5 trio",
+              "question": "Name our 3 Block 5 topics.",
+              "clue": "Sources, Altered Photos, Trends.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Finding the Source, Perfectly Altered, and Trending Now!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict5-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking Block 5 Studio), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict5-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Trend Thinker",
+        "prompt": "What are the 3 questions you ask before joining a viral trend?"
+      },
+      "sessionsRef": "Session 15 · Week 15",
+      "phase": "Block 5 · Session 15",
+      "introStory": "Everyone is doing a new viral challenge! Wait—just because something is **Trending**, should we automatically copy it?",
+      "helperPoster": {
+        "title": "3 Trend Questions",
+        "subtitle": "Before joining any trend:",
+        "items": [
+          {
+            "label": "1. Is it SAFE?",
+            "detail": "Could anyone get hurt or break a rule?"
+          },
+          {
+            "label": "2. Is it KIND?",
+            "detail": "Does it embarrass or leave anyone out?"
+          },
+          {
+            "label": "3. Do I LIKE it?",
+            "detail": "Or am I only copying because it's trending?"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Assessing trend safety and kindness; Independent personal choices; Synthesising Block 5"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Media Detectives Studio",
+    "subtitle": "Choose your detective format and focus, and review your 3 Block 5 skills.",
+    "intro": "Welcome to the 3-ICT-5 Studio! Review your Source Checklist, Altered Photo radar, and Trend choices.",
+    "formats": [
+      {
+        "id": "source-list",
+        "title": "Source Verification Checklist",
+        "subtitle": "Who, Why, and 2-source cross-check",
+        "icon": "SearchCheck",
+        "strengths": "Great for Science/Socials."
+      },
+      {
+        "id": "photo-compare",
+        "title": "Before/After Photo Notes",
+        "subtitle": "Lighting, edges, and ethical editing",
+        "icon": "Image",
+        "strengths": "Sharp visual literacy."
+      },
+      {
+        "id": "trend-guide",
+        "title": "Trend Decision Card",
+        "subtitle": "Safe, Kind, and For Me? check",
+        "icon": "TrendingUp",
+        "strengths": "Confident independence."
+      }
+    ],
+    "topics": [
+      {
+        "id": "y3-facts",
+        "title": "Checking Animal Facts",
+        "globalHook": "Rumors spread fast.",
+        "personalHook": "Verify with 2 science sites.",
+        "badge": "Sources",
+        "emoji": "🐬"
+      },
+      {
+        "id": "y3-photos",
+        "title": "Spotting Fake Photos",
+        "globalHook": "Edits can fool eyes.",
+        "personalHook": "Check shadows and outlines.",
+        "badge": "Photos",
+        "emoji": "🖼️"
+      },
+      {
+        "id": "y3-trends",
+        "title": "Smart Trend Choices",
+        "globalHook": "Viral ≠ safe.",
+        "personalHook": "Pick what's safe, kind, and fun for you.",
+        "badge": "Trends",
+        "emoji": "✨"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-35-1",
+        "order": 1,
+        "title": "Finding the Source (S13)",
+        "instruction": "Check your source-checking habit:",
+        "rubricDimensionId": "rub-src",
+        "criterionId": "3.5-src",
+        "tip": "Level 4: checks author/site, date, purpose, and cross-checks 2 credible sources.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Checks author, date, purpose + 2 credible sources",
+            "previewText": "My checklist verifies who wrote it, when, why, and confirms with 2 expert sources like NatGeo Kids!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Ace researcher.",
+            "imageSvgId": "g3-src",
+            "attribution": "3-ICT-5 Studio · Source Pro"
+          },
+          {
+            "id": "s1-3",
+            "label": "Checks author and compares 2 sites",
+            "previewText": "I check who made the site and compare with another source.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also check the date and purpose for Level 4.",
+            "imageSvgId": "g3-src",
+            "attribution": "3-ICT-5 Studio · Verified"
+          },
+          {
+            "id": "s1-2",
+            "label": "Reads only the website title",
+            "previewText": "I trust a site if the title sounds scientific.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Check the author and 1 other source!",
+            "imageSvgId": "g3-alt",
+            "attribution": "3-ICT-5 Studio · Dig deeper"
+          },
+          {
+            "id": "s1-1",
+            "label": "Trusts random joke blogs",
+            "previewText": "I believe the first funny post I see.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Use the 3-Question Source Checklist!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Check source"
+          }
+        ]
+      },
+      {
+        "id": "sim-35-2",
+        "order": 2,
+        "title": "Perfectly Altered (S14)",
+        "instruction": "Check your photo literacy:",
+        "rubricDimensionId": "rub-alt",
+        "criterionId": "3.5-alt",
+        "tip": "Level 4: spots shadows/edges/cropping and edits ethically (honest art, consent).",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Spots shadows/edges/cropping + ethical editing",
+            "previewText": "I spot missing shadows and jagged edges, notice tight cropping, and only edit photos for honest art with consent!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Sharp visual eye.",
+            "imageSvgId": "g3-alt",
+            "attribution": "3-ICT-5 Studio · Photo Detective"
+          },
+          {
+            "id": "s2-3",
+            "label": "Spots altered clues and edits kindly",
+            "previewText": "I look for weird outlines and don't edit to hurt people.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also watch for misleading cropping for Level 4.",
+            "imageSvgId": "g3-alt",
+            "attribution": "3-ICT-5 Studio · Sharp Eye"
+          },
+          {
+            "id": "s2-2",
+            "label": "Assumes most online photos are unedited",
+            "previewText": "I only notice giant obvious cartoons.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Check shadows and edges!",
+            "imageSvgId": "g3-trn",
+            "attribution": "3-ICT-5 Studio · Look closer"
+          },
+          {
+            "id": "s2-1",
+            "label": "Edits photos to embarrass classmates",
+            "previewText": "I share funny edits without asking.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Never edit to hurt or trick!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Edit ethically"
+          }
+        ]
+      },
+      {
+        "id": "sim-35-3",
+        "order": 3,
+        "title": "Trending Now! (S15)",
+        "instruction": "Check how you handle trends:",
+        "rubricDimensionId": "rub-trn",
+        "criterionId": "3.5-trn",
+        "tip": "Level 4: asks Safe, Kind, and For Me? before joining any trend.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Independent choice: Safe, Kind, and For Me?",
+            "previewText": "I ask if a trend is safe, kind, and genuinely fun for me—and happily skip unsafe viral challenges!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Confident thinker.",
+            "imageSvgId": "g3-trn",
+            "attribution": "3-ICT-5 Studio · Own Choice"
+          },
+          {
+            "id": "s3-3",
+            "label": "Skips unsafe trends",
+            "previewText": "I avoid dangerous challenges even if popular.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also trust your own unique hobbies for Level 4.",
+            "imageSvgId": "g3-trn",
+            "attribution": "3-ICT-5 Studio · Smart Choice"
+          },
+          {
+            "id": "s3-2",
+            "label": "Feels pressured by view counts",
+            "previewText": "If it has 100k views, I feel like I must copy it.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Views ≠ smart! Ask Safe & Kind first.",
+            "imageSvgId": "g3-src",
+            "attribution": "3-ICT-5 Studio · Think first"
+          },
+          {
+            "id": "s3-1",
+            "label": "Copies risky trends",
+            "previewText": "I do whatever is trending.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Pause and ask an adult!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Stay safe"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 15 · 3-ICT-5 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 skills of Unit 5:",
+      "dianaAxes": [
+        {
+          "id": "diana-src",
+          "label": "Checking sources"
+        },
+        {
+          "id": "diana-alt",
+          "label": "Spotting altered photos"
+        },
+        {
+          "id": "diana-trn",
+          "label": "Independent trend choices"
+        }
+      ],
+      "exitTicketPrompt": "Which Media Detective skill will you use next time you search online?",
+      "exitTicketChoices": [
+        "Check who wrote it and compare 2 reliable sites.",
+        "Look for weird shadows or edges in viral photos.",
+        "Ask Safe, Kind, and For Me? before copying a trend.",
+        "Only edit photos honestly and with permission."
+      ]
+    }
+  }
+}

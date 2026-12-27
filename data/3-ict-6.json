@@ -1,0 +1,1433 @@
+{
+  "id": "3-ict-6",
+  "code": "3-ict-6",
+  "title": "Relationships & Communication",
+  "subtitle": "Master Emoji Power, know when a joke goes too far, and connect safely with Pen Pals!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "3.º de Primaria · Year 3",
+  "trimester": "Term 2 · 3 sessions",
+  "sessionsCount": 3,
+  "thread": "Common Sense · Block 6 · Relationships & Communication",
+  "mission": {
+    "badge": "Mission 3-ICT-6 · Kind Communicators",
+    "headline": "Write a Kind, Clear Pen Pal Message Using Emoji Power & Humour Boundaries!",
+    "contextStory": "How can we make sure our online messages sound warm and never accidentally hurt someone? In Block 6, you will explore Emoji Power, learn where jokes stop being funny, and write a respectful, PII-safe Pen Pal message!",
+    "challengeQuestion": "How do emojis shape tone, when does a joke cross the line, and how do we message Pen Pals safely?",
+    "finalProductTitle": "Safe & Respectful Pen Pal Message Exchange",
+    "finalProductDescription": "A clear, friendly, PII-free Pen Pal message using helpful emojis and respectful humour.",
+    "emotionalPause": "If a 'joke' hurts someone's feelings, it stops being funny—listening and adjusting shows real maturity!",
+    "campBaseNote": "Complete all 3 stations (Sessions 16–18) to unlock the Kind Communicators Studio."
+  },
+  "glossary": [
+    {
+      "term": "Emoji Power",
+      "definition": "Using emojis to show friendly facial expressions in text—while avoiding confusing or rude emojis.",
+      "example": "'See you tomorrow! 😊' feels warmer than 'See you tomorrow.'",
+      "supportNote": "ES: El poder de los emojis para mostrar tono"
+    },
+    {
+      "term": "Joke vs. Hurt",
+      "definition": "A real joke makes BOTH people laugh; if one person feels sad or embarrassed, it crossed the line.",
+      "example": "Laughing WITH a friend = fun; laughing AT a friend = hurtful.",
+      "supportNote": "ES: Broma sana frente a ofensa"
+    },
+    {
+      "term": "Pen Pal",
+      "definition": "A friend (or partner class) you exchange friendly letters or supervised messages with.",
+      "example": "Sharing school hobbies with a partner class with zero PII!",
+      "supportNote": "ES: Amigo/a por correspondencia"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CS-DC",
+      "code": "CS-DC",
+      "title": "Common Sense · Tone & Humour",
+      "description": "Use emojis thoughtfully, recognise humour boundaries, and message safely.",
+      "officialText": "Common Sense Grade 3: Use emojis clearly, tell jokes from hurt, and connect safely with pen pals."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Communication & Empathy",
+      "description": "Adjust tone for clarity and empathise with how jokes land.",
+      "officialText": "IB PYP ATL: Empathetic communication and collaboration."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Respectful Digital Communication",
+      "description": "Write clear, kind, PII-safe messages.",
+      "officialText": "LOMLOE CD (3.º Primaria): Communicate respectfully and safely in digital exchanges."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.6-emo",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · Emoji Power",
+      "oaTitle": "Use emojis to clarify friendly tone",
+      "saberBasico": "Choosing clear emojis that match kind words and avoiding confusing spam.",
+      "block": "Block 6 · S16",
+      "descriptors": [
+        "CCL1",
+        "CD4"
+      ],
+      "classroomRisk": "Sending 20 ambiguous emojis with no clear words.",
+      "teacherInterventionTip": "Rule: Words first, 1–2 matching emojis second!"
+    },
+    {
+      "id": "3.6-jok",
+      "competencyId": "CS-DC",
+      "oaId": "LO 2 · Is It Just a Joke?",
+      "oaTitle": "Tell harmless humour from hurtful teasing",
+      "saberBasico": "Laughing WITH vs. AT, stopping immediately when someone looks hurt.",
+      "block": "Block 6 · S17",
+      "descriptors": [
+        "CC1",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Excusing mean teasing with 'Relax, it was just a joke!'",
+      "teacherInterventionTip": "Teach: If only one side is laughing, it's not a joke—stop and apologise."
+    },
+    {
+      "id": "3.6-pen",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 3 · Safe Pen Pals",
+      "oaTitle": "Exchange respectful, PII-safe Pen Pal messages",
+      "saberBasico": "Greeting, asking a curious question, sharing safe hobbies (zero PII).",
+      "block": "Block 6 · S18",
+      "descriptors": [
+        "CCL1",
+        "CD4"
+      ],
+      "classroomRisk": "Sharing home address or surname in a Pen Pal letter.",
+      "teacherInterventionTip": "Apply Block 2 Privacy Doors to every Pen Pal message!"
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-emo",
+      "criterionId": "3.6-emo",
+      "dimension": "Emoji Power (S16)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Spams confusing emojis."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Adds emojis randomly."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Uses 1–2 clear emojis to support kind text."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Rewrites blunt text into warm, clear emoji-supported messages."
+        }
+      ]
+    },
+    {
+      "id": "rub-jok",
+      "criterionId": "3.6-jok",
+      "dimension": "Is It Just a Joke? (S17)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Defends hurtful teasing as 'just a joke'."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Notices hurt sometimes."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Distinguishes laughing WITH vs. AT and stops hurt."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Models respectful humour and supports friends who feel teased."
+        }
+      ]
+    },
+    {
+      "id": "rub-pen",
+      "criterionId": "3.6-pen",
+      "dimension": "Safe Pen Pal Exchange (S18)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Includes PII or rude tone."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Polite, though forgets a question or detail."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Writes a warm, curious, PII-safe Pen Pal message."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Exchanges rich, respectful, 100% PII-safe messages with great questions."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Emoji Power: Expressing Ourselves Online",
+      "subtitle": "Use 1–2 clear emojis to show friendly tone—without confusing your reader!",
+      "accentColor": "amber",
+      "icon": "Smile",
+      "criterionIds": [
+        "3.6-emo"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict6-1-1",
+          "conceptTag": "emoji-tone",
+          "conceptLabel": "Warming Up Plain Text",
+          "type": "multiple_choice",
+          "typeLabel": "Communication",
+          "criterionId": "3.6-emo",
+          "oaId": "LO 1",
+          "saberBasico": "Using emojis to clarify tone",
+          "prompt": "Your friend asks if you liked their story. You write: `It was fine.` They think you're bored! How can **Emoji Power** fix the tone?",
+          "contextCard": {
+            "badge": "Message Rewrite",
+            "title": "Add warmth",
+            "body": "Clear words + matching emoji."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'It was really fun to read! 😊🌟'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Fine 😒😒😒😒😒😒'",
+              "isCorrect": false,
+              "wrongHintBrief": "Roll-eye emojis sound annoyed!"
+            }
+          ],
+          "positiveFeedback": "Warm and crystal clear!",
+          "missionConnection": "Rewrite blunt texts with clear words + 1–2 emojis.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict6-1-1-1",
+              "stepTitle": "Step 1 · Matching emoji",
+              "question": "Which emoji shows genuine happiness?",
+              "clue": "`😊🌟`.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Smiling and star emojis match 'really fun'!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "`😒`.",
+                  "isRightDirection": false,
+                  "feedback": "`😊🌟`!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict6-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Warming Up Plain Text), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict6-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Is sending 30 random crocodile/rocket emojis instead of words clear?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—words first, 1–2 matching emojis second!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep messages clear!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Clear communicator!"
+          }
+        },
+        {
+          "id": "c-3ict6-1-2",
+          "conceptTag": "emoji-misread",
+          "conceptLabel": "Confusing Emojis",
+          "type": "multiple_choice",
+          "typeLabel": "Communication",
+          "criterionId": "3.6-emo",
+          "oaId": "LO 1",
+          "saberBasico": "Avoiding ambiguous emojis",
+          "prompt": "Can different people sometimes read the same emoji differently (like `🙃` upside-down face or `💀`)?",
+          "contextCard": {
+            "badge": "Tone Check",
+            "title": "Clear vs. vague",
+            "body": "Stick to simple, friendly emojis."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes—so clear words + simple emojis like `😊👍🎉` are always safest!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No, every emoji means one thing.",
+              "isCorrect": false,
+              "wrongHintBrief": "Some emojis are confusing!"
+            }
+          ],
+          "positiveFeedback": "Smart! Simple words + clear emojis = zero mix-ups.",
+          "missionConnection": "Keep emojis simple.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict6-1-2-1",
+              "stepTitle": "Step 1 · Safest emojis",
+              "question": "Why use `😊` or `👍` in class messages?",
+              "clue": "Clear.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Everyone immediately understands they mean happy/great.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Confusing.",
+                  "isRightDirection": false,
+                  "feedback": "Clear & friendly!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict6-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Confusing Emojis), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict6-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Emojis replace ALL words in schoolwork?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—use clear sentences plus 1–2 emojis when appropriate!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes.",
+                "isCorrect": false,
+                "wrongHintBrief": "Words matter most!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-3ict6-1-3",
+          "conceptTag": "emoji-kind",
+          "conceptLabel": "Kind Emoji Support",
+          "type": "multiple_choice",
+          "typeLabel": "Communication",
+          "criterionId": "3.6-emo",
+          "oaId": "LO 1",
+          "saberBasico": "Supportive emojis",
+          "prompt": "Your friend is nervous about a spelling test. Which message cheers them up?",
+          "contextCard": {
+            "badge": "Support",
+            "title": "Encouragement",
+            "body": "Warm words + emoji."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'You've got this! 💪😊'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Good luck 👎'",
+              "isCorrect": false,
+              "wrongHintBrief": "Thumbs-down is unkind!"
+            }
+          ],
+          "positiveFeedback": "Encouraging friend!",
+          "missionConnection": "Ready for Station 2!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict6-1-3-1",
+              "stepTitle": "Step 1 · Cheer up",
+              "question": "Which emoji fits 'You've got this!'?",
+              "clue": "`💪😊`.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Strong arm + smile!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "`👎`.",
+                  "isRightDirection": false,
+                  "feedback": "`💪😊`!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict6-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Kind Emoji Support), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict6-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Emoji Power mastered?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Practising.",
+                "isCorrect": false,
+                "wrongHintBrief": "Onward!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Emoji Power",
+        "prompt": "Rewrite `Okay.` into a warm, clear message using Emoji Power."
+      },
+      "sessionsRef": "Session 16 · Week 16",
+      "phase": "Block 6 · Session 16",
+      "introStory": "Sometimes plain text sounds grumpy! One little `😊` or `🎉` brings your real smile onto the screen.",
+      "helperPoster": {
+        "title": "Emoji Power Rules",
+        "subtitle": "Make emojis help, not confuse:",
+        "items": [
+          {
+            "label": "1. Words First",
+            "detail": "Say what you mean in clear words first."
+          },
+          {
+            "label": "2. 1–2 Emojis",
+            "detail": "Add 1–2 matching emojis (`Great job! 🌟`), not 25!"
+          },
+          {
+            "label": "3. Check Meaning",
+            "detail": "Avoid weird or sarcastic emojis that confuse."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Using emojis to clarify tone; Avoiding ambiguous emojis; Supportive emojis"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Is It Just a Joke?",
+      "subtitle": "Tell harmless jokes (laughing WITH) from hurtful teasing (laughing AT).",
+      "accentColor": "rose",
+      "icon": "MessageCircle",
+      "criterionIds": [
+        "3.6-jok"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict6-2-1",
+          "conceptTag": "laugh-with-at",
+          "conceptLabel": "Laughing WITH vs. AT",
+          "type": "multiple_choice",
+          "typeLabel": "Communication",
+          "criterionId": "3.6-jok",
+          "oaId": "LO 2",
+          "saberBasico": "Distinguishing harmless humour from hurt",
+          "prompt": "Compare A: *Telling a silly knock-knock joke that makes your whole table laugh* vs. B: *Posting a nickname mocking Leo's glasses and saying 'Just a joke!'* Which crossed the line?",
+          "contextCard": {
+            "badge": "Humour Check",
+            "title": "Case A vs. Case B",
+            "body": "Apply the 2-Person Laugh Test."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Case B crossed the line—mocking someone's appearance is laughing AT them, not WITH them!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Case A.",
+              "isCorrect": false,
+              "wrongHintBrief": "Knock-knock jokes are fun for everyone!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Real jokes never punch down or embarrass someone.",
+          "missionConnection": "Use the 2-Person Laugh Test.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict6-2-1-1",
+              "stepTitle": "Step 1 · Why Case B hurt",
+              "question": "Did Leo enjoy the nickname about his glasses?",
+              "clue": "No!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "If the target isn't smiling, it's hurtful teasing, not a joke.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Not a joke!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict6-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Laughing WITH vs. AT), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict6-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you accidentally tell a joke that hurts a friend, what should you say?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'I'm sorry, I didn't mean to hurt you—I'll stop.'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'You're just a baby!'",
+                "isCorrect": false,
+                "wrongHintBrief": "Stop and apologise kindly!"
+              }
+            ],
+            "positiveFeedback": "Brave and kind!",
+            "socraticMiniHint": "True friend!"
+          }
+        },
+        {
+          "id": "c-3ict6-2-2",
+          "conceptTag": "missing-face-joke",
+          "conceptLabel": "Jokes in Text Need Extra Care",
+          "type": "multiple_choice",
+          "typeLabel": "Communication",
+          "criterionId": "3.6-jok",
+          "oaId": "LO 2",
+          "saberBasico": "Why text jokes get misunderstood",
+          "prompt": "Why is it easier for a joke to sound mean in a **text message** than face-to-face?",
+          "contextCard": {
+            "badge": "Text vs. Voice",
+            "title": "Missing tone",
+            "body": "No smile or laugh in plain text."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "In text, people can't hear your friendly laugh or see your smile!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Text deletes joke words.",
+              "isCorrect": false,
+              "wrongHintBrief": "Missing voice and smile!"
+            }
+          ],
+          "positiveFeedback": "Right! Save tricky jokes for in person.",
+          "missionConnection": "Keep online humour clearly kind.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict6-2-2-1",
+              "stepTitle": "Step 1 · What's missing?",
+              "question": "What helps in person that is missing in text?",
+              "clue": "Smile & voice.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Friendly tone of voice and facial expressions.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Spelling.",
+                  "isRightDirection": false,
+                  "feedback": "Smile & voice!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict6-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Jokes in Text Need Extra Care), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict6-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "When someone says 'Please stop that joke', you should...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Stop immediately!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Keep going.",
+                "isCorrect": false,
+                "wrongHintBrief": "Stop right away!"
+              }
+            ],
+            "positiveFeedback": "Respectful!",
+            "socraticMiniHint": "Well done!"
+          }
+        },
+        {
+          "id": "c-3ict6-2-3",
+          "conceptTag": "stand-joke",
+          "conceptLabel": "Standing Up for a Friend",
+          "type": "multiple_choice",
+          "typeLabel": "Communication",
+          "criterionId": "3.6-jok",
+          "oaId": "LO 2",
+          "saberBasico": "Speaking up against hurtful jokes",
+          "prompt": "A group laughs AT a classmate's mistake and writes 'Just kidding!' How can you be an ally?",
+          "contextCard": {
+            "badge": "Ally Move",
+            "title": "Speaking up",
+            "body": "Support kindly."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Say 'Not cool, let's stop' and check on your classmate kindly.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Laugh along.",
+              "isCorrect": false,
+              "wrongHintBrief": "Be an ally!"
+            }
+          ],
+          "positiveFeedback": "Heroic ally!",
+          "missionConnection": "Ready for Pen Pals!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict6-2-3-1",
+              "stepTitle": "Step 1 · Ally action",
+              "question": "What breaks a mean 'joke' group?",
+              "clue": "1 ally voice.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "One calm voice saying 'Let's stop' + supporting the classmate.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Joining in.",
+                  "isRightDirection": false,
+                  "feedback": "Speak up kindly!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict6-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Standing Up for a Friend), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict6-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "2-Person Laugh Test clear?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Got it.",
+                "isCorrect": false,
+                "wrongHintBrief": "Onward!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Kind Humour",
+        "prompt": "What is the difference between laughing WITH someone and laughing AT someone?"
+      },
+      "sessionsRef": "Session 17 · Week 17",
+      "phase": "Block 6 · Session 17",
+      "introStory": "'Relax, it was just a joke!'—wait: if the other person looks sad, was it really a joke?",
+      "helperPoster": {
+        "title": "Joke vs. Hurt",
+        "subtitle": "The 2-Person Laugh Test:",
+        "items": [
+          {
+            "label": "Laughing WITH",
+            "detail": "Both people smile and feel included!"
+          },
+          {
+            "label": "Laughing AT",
+            "detail": "One person feels small, embarrassed, or targeted."
+          },
+          {
+            "label": "If It Hurts",
+            "detail": "Stop right away and apologise—never say 'You're too sensitive!'"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Distinguishing harmless humour from hurt; Why text jokes get misunderstood; Speaking up against hurtful jokes"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Pen Pals in a Connected World",
+      "subtitle": "Write a friendly, curious, and PII-safe Pen Pal message!",
+      "accentColor": "sky",
+      "icon": "Mail",
+      "criterionIds": [
+        "3.6-pen",
+        "3.6-emo"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict6-3-1",
+          "conceptTag": "penpal-safe",
+          "conceptLabel": "Best Pen Pal Message",
+          "type": "multiple_choice",
+          "typeLabel": "Communication",
+          "criterionId": "3.6-pen",
+          "oaId": "LO 3",
+          "saberBasico": "Writing PII-safe Pen Pal messages",
+          "prompt": "Which Pen Pal draft is **safe, friendly, and curious**?",
+          "contextCard": {
+            "badge": "Pen Pal Lab",
+            "title": "Compare 2 drafts",
+            "body": "Check PII + tone + question."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Hi! 😊 I'm Leo in Year 3! I love soccer and drawing robots. What's your favourite book? 📚'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Hi I'm Leo Garcia at Street 14, call me at 600-123-456!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Way too much PII!"
+            }
+          ],
+          "positiveFeedback": "Awesome Pen Pal message! Friendly, curious, and zero PII.",
+          "missionConnection": "Use this formula for your exchange.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict6-3-1-1",
+              "stepTitle": "Step 1 · Checking drafts",
+              "question": "Why is the first draft safe and great?",
+              "clue": "No PII + question.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "First name only, hobbies, kind emoji, and a friendly question!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Has phone number.",
+                  "isRightDirection": false,
+                  "feedback": "Safe & curious!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict6-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Best Pen Pal Message), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict6-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "In a Pen Pal exchange, should you share your **home address or phone number**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Never—keep Privacy Doors closed!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep PII private!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Safe Pen Pal!"
+          }
+        },
+        {
+          "id": "c-3ict6-3-2",
+          "conceptTag": "penpal-curious",
+          "conceptLabel": "Asking Great Questions",
+          "type": "multiple_choice",
+          "typeLabel": "Communication",
+          "criterionId": "3.6-pen",
+          "oaId": "LO 3",
+          "saberBasico": "Building connection with questions",
+          "prompt": "Why is ending your Pen Pal message with a **curious question** so helpful?",
+          "contextCard": {
+            "badge": "Conversation",
+            "title": "Keeping it going",
+            "body": "Gives your Pen Pal something fun to answer!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It shows interest in them and makes it easy for them to write back!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "To test them.",
+              "isCorrect": false,
+              "wrongHintBrief": "Builds friendly conversation!"
+            }
+          ],
+          "positiveFeedback": "Thoughtful communicator!",
+          "missionConnection": "Ready for the Studio!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict6-3-2-1",
+              "stepTitle": "Step 1 · Why ask?",
+              "question": "How does a question help your Pen Pal?",
+              "clue": "Easy reply.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Gives them a fun topic to reply about.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Easy reply!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict6-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Asking Great Questions), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict6-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Block 6 complete—Experience CS Scratch coding starts next in Block 7!",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Woohoo!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Scratch is next!"
+              }
+            ],
+            "positiveFeedback": "Let's enter the Studio!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-3ict6-3-3",
+          "conceptTag": "ready-studio-36",
+          "conceptLabel": "Unlocking Block 6 Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Communication",
+          "criterionId": "3.6-emo",
+          "oaId": "LO 1",
+          "saberBasico": "Synthesising Block 6",
+          "prompt": "Ready to review your **Emoji Power, Humour Boundaries, and Pen Pal Message**?",
+          "contextCard": {
+            "badge": "Block 6 Complete",
+            "title": "Studio Ready",
+            "body": "3 sessions done!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's enter the Studio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's review!"
+            }
+          ],
+          "positiveFeedback": "Off to the Studio!",
+          "missionConnection": "Great job in 3-ICT-6!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict6-3-3-1",
+              "stepTitle": "Step 1 · Unit 6 trio",
+              "question": "Name our 3 Block 6 topics.",
+              "clue": "Emoji Power, Just a Joke?, Pen Pals.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Emoji Power, Humour Boundaries, and Safe Pen Pals!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict6-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking Block 6 Studio), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict6-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Pen Pal",
+        "prompt": "Write 1 friendly question you would ask a Pen Pal in another school."
+      },
+      "sessionsRef": "Session 18 · Week 18",
+      "phase": "Block 6 · Session 18",
+      "introStory": "Connecting with students in another class or city is exciting—let's make sure our Pen Pal message is warm, curious, and 100% safe!",
+      "helperPoster": {
+        "title": "Safe Pen Pal Formula",
+        "subtitle": "4 parts of a great Pen Pal message:",
+        "items": [
+          {
+            "label": "1. Friendly Greeting",
+            "detail": "'Hi Pen Pal! 😊' (First name only!)"
+          },
+          {
+            "label": "2. Safe Share",
+            "detail": "Hobbies, favourite book, or Bilbao weather (ZERO PII!)."
+          },
+          {
+            "label": "3. Curious Question",
+            "detail": "'What games or sports do you play at break?'"
+          },
+          {
+            "label": "4. Adult-Checked",
+            "detail": "Teacher reviews before sending!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Writing PII-safe Pen Pal messages; Building connection with questions; Synthesising Block 6"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Kind Communicators Studio",
+    "subtitle": "Choose your message format and focus, and review your 3 Block 6 skills.",
+    "intro": "Welcome to the 3-ICT-6 Studio! Review your Emoji Power, Joke vs. Hurt test, and Safe Pen Pal exchange.",
+    "formats": [
+      {
+        "id": "penpal-letter",
+        "title": "Safe Pen Pal Letter",
+        "subtitle": "Greeting, safe hobbies, emoji, and question",
+        "icon": "Mail",
+        "strengths": "Ready for supervised exchange."
+      },
+      {
+        "id": "emoji-guide",
+        "title": "Emoji Power Guide",
+        "subtitle": "Words first + 1–2 matching emojis",
+        "icon": "Smile",
+        "strengths": "Prevents tone mix-ups."
+      },
+      {
+        "id": "humour-pledge",
+        "title": "2-Person Laugh Charter",
+        "subtitle": "Laughing WITH vs. AT agreement",
+        "icon": "MessageCircle",
+        "strengths": "Builds class empathy."
+      }
+    ],
+    "topics": [
+      {
+        "id": "y3-emoji",
+        "title": "Warm Text Tone",
+        "globalHook": "Text misses voice.",
+        "personalHook": "Use clear words + 1–2 kind emojis.",
+        "badge": "Emoji Power",
+        "emoji": "😊"
+      },
+      {
+        "id": "y3-joke",
+        "title": "Kind Humour Rules",
+        "globalHook": "Jokes should include.",
+        "personalHook": "Pass the 2-Person Laugh Test.",
+        "badge": "Empathy",
+        "emoji": "🤝"
+      },
+      {
+        "id": "y3-penpal",
+        "title": "Connected Pen Pals",
+        "globalHook": "Connecting safely.",
+        "personalHook": "Hobbies + curious question, zero PII.",
+        "badge": "Pen Pals",
+        "emoji": "✉️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-36-1",
+        "order": 1,
+        "title": "Emoji Power (S16)",
+        "instruction": "Check your emoji habits:",
+        "rubricDimensionId": "rub-emo",
+        "criterionId": "3.6-emo",
+        "tip": "Level 4: clear words first, 1–2 matching friendly emojis, avoids ambiguous/spam emojis.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Words first + 1–2 clear matching emojis",
+            "previewText": "I write clear, polite sentences first and add 1–2 simple emojis (`😊👍`) to show warm tone!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Clear & warm.",
+            "imageSvgId": "g3-emo",
+            "attribution": "3-ICT-6 Studio · Emoji Power"
+          },
+          {
+            "id": "s1-3",
+            "label": "Uses friendly emojis clearly",
+            "previewText": "I use simple emojis to make messages friendlier.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Always keep words clear first for Level 4.",
+            "imageSvgId": "g3-emo",
+            "attribution": "3-ICT-6 Studio · Friendly Tone"
+          },
+          {
+            "id": "s1-2",
+            "label": "Sends 20 random emojis with no words",
+            "previewText": "I send giant rows of random emojis.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Use words first + 1–2 emojis!",
+            "imageSvgId": "g3-pen",
+            "attribution": "3-ICT-6 Studio · Words first"
+          },
+          {
+            "id": "s1-1",
+            "label": "Uses rude/eye-roll emojis (`😒👎`)",
+            "previewText": "I send sarcastic emojis.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Choose kind emojis!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Check tone"
+          }
+        ]
+      },
+      {
+        "id": "sim-36-2",
+        "order": 2,
+        "title": "Is It Just a Joke? (S17)",
+        "instruction": "Check your humour boundaries:",
+        "rubricDimensionId": "rub-jok",
+        "criterionId": "3.6-jok",
+        "tip": "Level 4: laughs WITH (not AT), stops & apologises if hurt, speaks up as an ally.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Laughs WITH + stops if hurt + stands up as ally",
+            "previewText": "I check that both people are smiling, stop and apologise right away if something hurts, and back up classmates!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Kindness leader.",
+            "imageSvgId": "g3-jok",
+            "attribution": "3-ICT-6 Studio · Kind Humour"
+          },
+          {
+            "id": "s2-3",
+            "label": "Tells harmless jokes and stops if asked",
+            "previewText": "I keep jokes friendly and stop when asked.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also speak up for teased classmates for Level 4.",
+            "imageSvgId": "g3-jok",
+            "attribution": "3-ICT-6 Studio · Friendly"
+          },
+          {
+            "id": "s2-2",
+            "label": "Says 'Just kidding!' when someone looks sad",
+            "previewText": "I excuse teasing by saying 'just a joke'.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). If one person is sad, stop and apologise!",
+            "imageSvgId": "g3-emo",
+            "attribution": "3-ICT-6 Studio · Laugh WITH"
+          },
+          {
+            "id": "s2-1",
+            "label": "Mocks appearances or mistakes online",
+            "previewText": "I laugh AT classmates online.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Never mock others!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Hurtful teasing"
+          }
+        ]
+      },
+      {
+        "id": "sim-36-3",
+        "order": 3,
+        "title": "Safe Pen Pals (S18)",
+        "instruction": "Check your Pen Pal message:",
+        "rubricDimensionId": "rub-pen",
+        "criterionId": "3.6-pen",
+        "tip": "Level 4: warm greeting, safe hobbies (zero PII), curious question, teacher-checked.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Warm greeting + safe hobbies + curious question + zero PII",
+            "previewText": "My Pen Pal letter uses first name only, shares hobbies with warm emojis, asks a curious question, and has zero PII!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Ready to connect safely.",
+            "imageSvgId": "g3-pen",
+            "attribution": "3-ICT-6 Studio · Safe Pen Pal"
+          },
+          {
+            "id": "s3-3",
+            "label": "Polite, PII-safe Pen Pal message",
+            "previewText": "I wrote a friendly message with no PII.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add a curious question for your Pen Pal for Level 4.",
+            "imageSvgId": "g3-pen",
+            "attribution": "3-ICT-6 Studio · Polite"
+          },
+          {
+            "id": "s3-2",
+            "label": "Forgets a question or too brief (`Hi.`)",
+            "previewText": "My message is 2 words with no question.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Share a hobby and ask a question!",
+            "imageSvgId": "g3-emo",
+            "attribution": "3-ICT-6 Studio · Add detail"
+          },
+          {
+            "id": "s3-1",
+            "label": "Includes home address or phone number",
+            "previewText": "I put my street address in my letter.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Remove all PII immediately!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Remove PII"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 18 · 3-ICT-6 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 skills of Unit 6:",
+      "dianaAxes": [
+        {
+          "id": "diana-emo",
+          "label": "Using Emoji Power clearly"
+        },
+        {
+          "id": "diana-jok",
+          "label": "Laughing WITH, not AT"
+        },
+        {
+          "id": "diana-pen",
+          "label": "Safe, curious Pen Pals"
+        }
+      ],
+      "exitTicketPrompt": "Which Unit 6 skill will you use in your messages?",
+      "exitTicketChoices": [
+        "Words first + 1–2 matching friendly emojis.",
+        "Stop immediately if a joke hurts someone.",
+        "Keep Pen Pal messages warm, curious, and PII-free.",
+        "Save tricky jokes for face-to-face."
+      ]
+    }
+  }
+}

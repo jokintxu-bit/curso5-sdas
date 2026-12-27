@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Libro Digital de Aula · 3.º Primaria · ICT &amp; Digital Literacy (3-ICT-1 a 3-ICT-10)</title>
+<style>
+  :root {
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #d97706;
+    --accent-light: #fffbeb;
+    --emerald: #065f46;
+    --emerald-light: #ecfdf5;
+    --purple: #581c87;
+    --purple-light: #faf5ff;
+    --slate-900: #0f172a;
+    --slate-700: #334155;
+    --slate-500: #64748b;
+    --slate-200: #e2e8f0;
+    --bg: #f8fafc;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--slate-900); line-height: 1.5; }
+  header {
+    background: var(--primary); color: white; padding: 12px 20px; display: flex; justify-content: space-between;
+    align-items: center; flex-wrap: wrap; gap: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); position: sticky; top: 0; z-index: 100;
+  }
+  .brand h1 { font-size: 1.1rem; font-weight: 700; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .brand p { font-size: 0.78rem; opacity: 0.88; }
+  .mode-badge {
+    font-size: 0.75rem; padding: 4px 12px; border-radius: 12px; background: rgba(255,255,255,0.2);
+    cursor: pointer; border: 1px solid rgba(255,255,255,0.35); color: white; font-weight: 600; transition: all 0.15s;
+  }
+  .mode-badge:hover { background: rgba(255,255,255,0.3); }
+  .mode-badge.teacher-active { background: #f59e0b; color: #0f172a; border-color: #fef08a; }
+  .mode-badge.teacher-active:hover { background: #fbbf24; }
+  .timer-box {
+    background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); border-radius: 10px;
+    padding: 6px 12px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  }
+  #timer-display { font-size: 1.35rem; font-weight: 800; font-variant-numeric: tabular-nums; min-width: 66px; text-align: center; }
+  .timer-btns button { background: white; color: var(--primary); border: none; border-radius: 6px; padding: 4px 8px; font-size: 0.76rem; font-weight: 700; cursor: pointer; margin-left: 3px; }
+  .timer-btns button:hover { background: #dbeafe; }
+  .timer-btns button.stop { background: #fca5a5; color: #7f1d1d; }
+
+  .unit-bar { background: #0f172a; padding: 8px 20px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .unit-btn {
+    border: 1px solid rgba(255,255,255,0.18); background: rgba(255,255,255,0.08); color: #e2e8f0;
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 0.78rem; cursor: pointer; transition: all 0.15s; text-align: left;
+  }
+  .unit-btn:hover { background: rgba(255,255,255,0.18); color: white; }
+  .unit-btn.active { background: #f59e0b; color: #0f172a; border-color: #fef08a; }
+  .unit-btn .unit-sub { display: block; font-size: 0.64rem; font-weight: 500; opacity: 0.85; }
+
+  nav.session-bar { background: white; border-bottom: 2px solid var(--slate-200); padding: 10px 20px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .ses-btn {
+    border: 1.5px solid var(--slate-200); background: var(--bg); color: var(--slate-700);
+    padding: 6px 12px; border-radius: 8px; font-weight: 700; font-size: 0.82rem; cursor: pointer; transition: all 0.15s;
+  }
+  .ses-btn:hover { border-color: var(--primary); color: var(--primary); }
+  .ses-btn.active { background: var(--primary); color: white; border-color: var(--primary); }
+  .ses-btn .phase-tag { display: block; font-size: 0.65rem; font-weight: 500; opacity: 0.88; }
+
+  main { max-width: 1140px; margin: 20px auto; padding: 0 18px 60px; }
+  .book-page { background: white; border-radius: 14px; border: 1px solid var(--slate-200); box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06); overflow: hidden; }
+  .page-header {
+    background: var(--primary-light); border-bottom: 2px solid #bfdbfe; padding: 18px 26px;
+    display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px;
+  }
+  .badge { display: inline-block; background: var(--primary); color: white; font-size: 0.74rem; font-weight: 700; padding: 3px 10px; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+  .page-header h2 { font-size: 1.45rem; color: var(--primary); }
+  .recap-pill { background: white; border: 1px solid #93c5fd; border-radius: 8px; padding: 9px 14px; font-size: 0.84rem; color: var(--slate-700); max-width: 460px; }
+
+  .grid-2 { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; padding: 22px 26px; }
+  @media (max-width: 860px) { .grid-2 { grid-template-columns: 1fr; } }
+
+  .card { border: 1px solid var(--slate-200); border-radius: 10px; padding: 16px 18px; margin-bottom: 16px; }
+  .card h3 { font-size: 1.02rem; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+  .timeline-item { border-left: 4px solid var(--primary); padding: 8px 12px; margin-bottom: 10px; background: #f8fafc; border-radius: 0 8px 8px 0; }
+  .time-chip { background: var(--primary); color: white; font-weight: 700; font-size: 0.76rem; padding: 2px 8px; border-radius: 4px; margin-right: 6px; }
+
+  .teacher-panel { background: var(--purple-light); border: 1.5px solid #d8b4fe; border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; font-size: 0.87rem; color: #3b0764; }
+  .teacher-panel h3 { color: var(--purple); font-size: 0.96rem; margin-bottom: 8px; }
+  .teacher-panel ul { padding-left: 18px; }
+  .teacher-panel li { margin-bottom: 5px; }
+
+  .model-box { background: var(--accent-light); border: 1.5px solid #fcd34d; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+  .model-box h3 { color: #92400e; margin-bottom: 6px; }
+  .ficha-screen { background: #ffffff; border: 2px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 16px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
+  .ficha-screen h3 { color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; margin-bottom: 10px; font-size: 1rem; }
+  .story-quote { background: #f8fafc; border-left: 4px solid var(--accent); padding: 10px 14px; margin: 10px 0; border-radius: 6px; font-size: 0.9rem; }
+  .opt-item { border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 12px; margin-bottom: 6px; font-size: 0.88rem; background: #fff; }
+  .opt-item.correct-reveal { border-color: #10b981; background: #ecfdf5; font-weight: 600; }
+  .reveal-btn { background: var(--primary); color: white; border: none; border-radius: 7px; padding: 6px 12px; font-size: 0.82rem; font-weight: 700; cursor: pointer; margin-top: 8px; }
+  .reveal-btn:hover { background: #1d4ed8; }
+
+  .notebook-box { background: var(--emerald-light); border: 1.5px solid #6ee7b7; border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; }
+  .notebook-box h3 { color: var(--emerald); margin-bottom: 6px; font-size: 0.98rem; }
+  .classroom-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+  .classroom-link { display: inline-block; background: var(--emerald); color: white; text-decoration: none; padding: 6px 12px; border-radius: 7px; font-size: 0.82rem; font-weight: 700; }
+  .copy-btn { background: white; color: var(--emerald); border: 1.5px solid var(--emerald); padding: 5px 11px; border-radius: 7px; font-size: 0.82rem; font-weight: 700; cursor: pointer; }
+  .drive-box { background: #f1f5f9; border: 1px dashed #94a3b8; border-radius: 8px; padding: 12px 15px; font-size: 0.86rem; }
+  .schema-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.86rem; background: white; }
+  .schema-table th, .schema-table td { border: 1px solid #cbd5e1; padding: 7px 9px; text-align: left; }
+  .schema-table th { background: #fef3c7; }
+
+  .footer-nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 26px; background: #f1f5f9; border-top: 1px solid var(--slate-200); gap: 10px; flex-wrap: wrap; }
+  .nav-arrow { background: var(--primary); color: white; border: none; padding: 9px 18px; border-radius: 8px; font-weight: 700; cursor: pointer; }
+  .nav-arrow:disabled { opacity: 0.35; cursor: not-allowed; }
+
+  .pin-backdrop { display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55); align-items: center; justify-content: center; z-index: 1000; padding: 16px; }
+  .pin-backdrop.open { display: flex; }
+  .pin-modal { background: white; border-radius: 12px; max-width: 360px; width: 100%; padding: 22px; box-shadow: 0 20px 35px rgba(0,0,0,0.22); border: 1px solid var(--slate-200); }
+  .pin-modal h3 { color: var(--primary); font-size: 1.08rem; margin-bottom: 6px; }
+  .pin-modal p { font-size: 0.85rem; color: var(--slate-500); margin-bottom: 12px; }
+  .pin-input { width: 100%; padding: 10px 12px; border: 1.5px solid #cbd5e1; border-radius: 8px; font-size: 1.05rem; letter-spacing: 2px; margin-bottom: 8px; }
+  .pin-input:focus { outline: none; border-color: var(--primary); }
+  .pin-error { color: #dc2626; font-size: 0.82rem; min-height: 18px; margin-bottom: 10px; font-weight: 600; }
+  .pin-actions { display: flex; justify-content: flex-end; gap: 8px; }
+  .pin-btn-cancel { background: var(--slate-200); color: var(--slate-700); border: none; padding: 8px 14px; border-radius: 7px; font-weight: 600; cursor: pointer; }
+  .pin-btn-ok { background: var(--primary); color: white; border: none; padding: 8px 16px; border-radius: 7px; font-weight: 700; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <h1>
+      💻 3.º Primaria · ICT &amp; Digital Literacy · Libro Digital de Aula
+      <button type="button" id="mode-btn" class="mode-badge" onclick="toggleTeacherMode()">🔒 Vista Alumno</button>
+    </h1>
+    <p>The American School of Bilbao · 10 Unidades · 30 Sesiones (1 × 45 min/semana · 20'+20') · Chromebooks 1:1</p>
+  </div>
+  <div class="timer-box">
+    <span>⏱️ Temporizador:</span>
+    <span id="timer-display">20:00</span>
+    <div class="timer-btns">
+      <button type="button" onclick="startTimer(10)">10'</button>
+      <button type="button" onclick="startTimer(15)">15'</button>
+      <button type="button" onclick="startTimer(20)">20'</button>
+      <button type="button" onclick="startTimer(25)">25'</button>
+      <button type="button" onclick="startTimer(30)">30'</button>
+      <button type="button" class="stop" onclick="stopTimer()">Parar</button>
+    </div>
+  </div>
+</header>
+
+<div class="unit-bar" id="unit-bar"></div>
+<nav class="session-bar" id="session-bar"></nav>
+
+<main>
+  <div class="book-page" id="book-content"></div>
+</main>
+
+<div id="pin-backdrop" class="pin-backdrop" role="dialog" aria-modal="true" aria-labelledby="pin-title">
+  <div class="pin-modal">
+    <h3 id="pin-title">🔐 Acceso Vista Docente</h3>
+    <p>Introduce la clave docente (2026) para ver riesgos de aula, criterios y respuestas proyectables.</p>
+    <input type="password" id="pin-input" class="pin-input" placeholder="••••" autocomplete="off">
+    <div id="pin-error" class="pin-error"></div>
+    <div class="pin-actions">
+      <button type="button" class="pin-btn-cancel" onclick="closePinModal()">Cancelar</button>
+      <button type="button" class="pin-btn-ok" onclick="submitPinModal()">Desbloquear</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const _PIN_HASH = "MjAyNg==";
+const UNITS = [{"id": "3-ict-1", "code": "3-ICT-1", "shortTitle": "Charter & Focus", "title": "Healthy Habits & Digital Citizenship", "trimester": "Term 1 · 3 sessions", "thread": "Common Sense · Block 1 · Healthy Habits", "classroomUrl": "https://curso5-sdas.vercel.app/?sda=3-ict-1&modo=aula", "finalProduct": "Personal Anti-Distraction Infographic + Class Charter", "sessions": [{"localNum": 1, "globalNum": 1, "title": "Sesión 1 · Our Digital Citizenship Charter", "phase": "Block 1 · Session 1", "meta": "ATL: Colaboración | 20' + 20'", "recap": "Welcome to Year 3 ICT! Let's build our class Digital Citizenship Charter together!", "steps": [{"t": "20'", "desc": "Pacto de aula (4 reglas: 2 manos, 1 pestaña, amabilidad, avisar si sale pop-up)."}, {"t": "20'", "desc": "Estación 1 en Chromebook + firma del pacto."}], "risk": "Llevar el Chromebook abierto con una mano.", "planb": "Póster del pacto en papel firmado.", "saber": "Chromebook physical care; Asking the teacher on weird pop-ups; Focused Chromebook use", "posterTitle": "Class Digital Charter", "posterSubtitle": "4 rules for every ICT lesson:", "posterItems": [{"label": "1. Gentle Hands", "detail": "Carry Chromebooks with 2 hands and keep drinks away."}, {"label": "2. Stay on Task", "detail": "Only open the links/tabs for today's mission."}, {"label": "3. Be Kind", "detail": "Use polite words in every comment."}, {"label": "4. Ask an Adult", "detail": "Stop and tell the teacher if something weird pops up."}], "challenge": {"typeLabel": "Healthy Habits", "prompt": "You need to carry your Chromebook from your desk to the charging cart. What is the safest way?", "contextTitle": "20' + 20' session", "contextBody": "Keep our class Chromebooks safe all year!", "options": [{"text": "Close the lid gently and carry it with TWO hands.", "isCorrect": true}, {"text": "Hold it by the open screen with one hand while running.", "isCorrect": false}], "feedback": "Spot on! Lid closed + two hands = zero accidents."}, "starTitle": "Station 1 Star · Charter", "starPrompt": "Which rule in our Digital Charter is most important to you?"}, {"localNum": 2, "globalNum": 2, "title": "Sesión 2 · Making Healthy Media Choices", "phase": "Block 1 · Session 2", "meta": "ATL: Autoconciencia | 20' + 20'", "recap": "Screens can be awesome for learning and fun—as long as we balance them with sleep, family, and outdoor play!", "steps": [{"t": "20'", "desc": "Semáforo Qué / Cuándo / Cuánto + regla de dormir sin pantallas."}, {"t": "20'", "desc": "Estación 2 en Chromebook + plan personal."}], "risk": "Pensar que sano = cero pantallas.", "planb": "Tarjetas de hábitos en papel.", "saber": "Evaluating media choices; Recognising screen fatigue; Protecting sleep from screens", "posterTitle": "Healthy Media Check", "posterSubtitle": "Ask 3 questions:", "posterItems": [{"label": "WHAT?", "detail": "Is it fun, creative, or educational—and safe for Year 3?"}, {"label": "WHEN?", "detail": "After homework/chores and NOT right before sleep!"}, {"label": "HOW MUCH?", "detail": "Set a timer so there's time to play outside too."}], "challenge": {"typeLabel": "Healthy Habits", "prompt": "Compare Choice A: *'Watch 3 hours of random videos in bed at 11 PM'* vs. Choice B: *'Code Scratch for 25 minutes after school, then play soccer outside.'* Which is healthy?", "contextTitle": "Compare A vs. B", "contextBody": "Think about sleep and movement.", "options": [{"text": "Choice B—balanced, creative, and leaves time for outdoor play and sleep!", "isCorrect": true}, {"text": "Choice A—late-night 3-hour scrolling.", "isCorrect": false}], "feedback": "Spot on! Balance = happy brain and body."}, "starTitle": "Station 2 Star · Balance", "starPrompt": "What is one offline activity you love doing after screen time?"}, {"localNum": 3, "globalNum": 3, "title": "Sesión 3 · Outsmarting Attention Thieves", "phase": "Block 1 · Session 3", "meta": "ATL: Autogestión | 20' + 20'", "recap": "Aha! Why did 5 minutes of videos turn into 40 minutes?! Meet the **Attention Thieves**—and how to beat them!", "steps": [{"t": "20'", "desc": "Cazar ladrones de atención (autoplay, puntos rojos, pestañas extra)."}, {"t": "20'", "desc": "Estación 3 + Studio + infografía de 3 trucos."}], "risk": "Dejarse llevar por la cuenta atrás de autoplay.", "planb": "Infografía dibujada en folio con 3 trucos.", "saber": "Identifying autoplay as an attention thief; Creating anti-distraction strategies; Synthesising Block 1", "posterTitle": "Beat the Attention Thieves", "posterSubtitle": "3 tricks for your infographic:", "posterItems": [{"label": "1. Turn Off Autoplay", "detail": "YOU decide when to stop, not the 'Next in 5s' clock!"}, {"label": "2. Ignore Red Dots", "detail": "Red notification badges are bait to make you click."}, {"label": "3. Use a Timer", "detail": "When the bell rings, close the lid!"}], "challenge": {"typeLabel": "Healthy Habits", "prompt": "You finish one short animal video, and a giant circle counts down *'Next video in 5... 4... 3...'* What is this Attention Thief trying to do?", "contextTitle": "Countdown circle", "contextBody": "Autoplay never wants you to stop.", "options": [{"text": "Keep you watching video after video without stopping to decide!", "isCorrect": true}, {"text": "Help you finish your homework.", "isCorrect": false}], "feedback": "Thief caught! Turn off autoplay or press Pause right away."}, "starTitle": "Station 3 Star · Focus Pro", "starPrompt": "What is your #1 trick to beat Attention Thieves?"}]}, {"id": "3-ict-2", "code": "3-ICT-2", "shortTitle": "Passwords & Gaming", "title": "Privacy & Safety", "trimester": "Term 1 · 3 sessions", "thread": "Common Sense · Block 2 · Privacy & Safety", "classroomUrl": "https://curso5-sdas.vercel.app/?sda=3-ict-2&modo=aula", "finalProduct": "Family Online Gaming Plan + Privacy Doors Guide", "sessions": [{"localNum": 1, "globalNum": 4, "title": "Sesión 4 · Protecting Our Online Accounts", "phase": "Block 2 · Session 4", "meta": "ATL: Autogestión | 20' + 20'", "recap": "A weak password is like locking your bike with a piece of string! Let's build unbreakable passwords.", "steps": [{"t": "20'", "desc": "Receta de contraseña fuerte (8+ caracteres, sin `123456` ni nombre) y no compartirla."}, {"t": "20'", "desc": "Estación 1 en Chromebook + demostración."}], "risk": "Compartir la contraseña con su mejor amigo.", "planb": "Receta en papel (sin escribir su clave real).", "saber": "Creating strong passwords; Not sharing passwords with friends; Using different passwords", "posterTitle": "Strong Password Recipe", "posterSubtitle": "3 rules for a super lock:", "posterItems": [{"label": "1. Make It Long", "detail": "8+ characters (e.g. 2–3 fun words + number!)."}, {"label": "2. No Easy Clues", "detail": "Never `123456`, `password`, or your name/birthday."}, {"label": "3. Keep It Secret", "detail": "Only you and your parents know it!"}], "challenge": {"typeLabel": "Privacy & Gaming", "prompt": "Which password is STRONGEST and safest?", "contextTitle": "Compare 3 locks", "contextBody": "Look for length + mix + no personal clues.", "options": [{"text": "`Green!Frog42`", "isCorrect": true}, {"text": "`123456`", "isCorrect": false}, {"text": "`Leo2017`", "isCorrect": false}], "feedback": "Awesome lock! Fun to remember, super hard to guess."}, "starTitle": "Station 1 Star · Password Pro", "starPrompt": "What makes a password strong (without typing your real password)?"}, {"localNum": 2, "globalNum": 5, "title": "Sesión 5 · Privacy Doors", "phase": "Block 2 · Session 5", "meta": "ATL: Pensamiento crítico | 20' + 20'", "recap": "Imagine your personal info lives behind little doors. Which doors stay LOCKED, and which are safe to open?", "steps": [{"t": "20'", "desc": "Juego de Puertas Cerradas (dirección, colegio) vs. Abiertas (color favorito)."}, {"t": "20'", "desc": "Estación 2 en Chromebook + semáforo."}], "risk": "Olvidar escudos del colegio en fotos.", "planb": "Semáforo dibujado en cuaderno.", "saber": "Classifying private vs. safe info; Spotting private clues in photos; Applying privacy traffic light", "posterTitle": "Privacy Doors", "posterSubtitle": "Closed vs. Open:", "posterItems": [{"label": "CLOSED (Private)", "detail": "Full name, home address, phone, school name, birthday."}, {"label": "ASK ADULT (Yellow)", "detail": "Posting a photo or signing up for a new app."}, {"label": "OPEN (Safe)", "detail": "Favourite colour, favourite sport, pet's species (dog/cat)!"}], "challenge": {"typeLabel": "Privacy & Gaming", "prompt": "You're filling a public profile on a safe drawing site. Which detail MUST stay behind a **CLOSED Privacy Door**?", "contextTitle": "Public profile", "contextBody": "Keep personal details locked.", "options": [{"text": "Your home street address and school name.", "isCorrect": true}, {"text": "'I love drawing dinosaurs!'", "isCorrect": false}], "feedback": "Door locked tight! Address and school stay private."}, "starTitle": "Station 2 Star · Privacy Guard", "starPrompt": "Name 2 things that ALWAYS stay behind a CLOSED Privacy Door."}, {"localNum": 3, "globalNum": 6, "title": "Sesión 6 · Level Up: Gaming Safely Online", "phase": "Block 2 · Session 6", "meta": "ATL: Social / Autogestión | 20' + 20'", "recap": "Level up! How do we keep online games fun, fair, and safe? Let's build our Family Gaming Plan!", "steps": [{"t": "20'", "desc": "Reglas de oro en juegos: apodo seguro, solo amigos reales, buen perder."}, {"t": "20'", "desc": "Estación 3 + Studio + Plan familiar de juegos."}], "risk": "Aceptar solicitudes de desconocidos.", "planb": "Plantilla de Plan familiar en papel.", "saber": "Handling stranger requests in games; Kind and fair online play; Synthesising Block 2", "posterTitle": "Safe Gaming Rules", "posterSubtitle": "Put these in your Family Gaming Plan:", "posterItems": [{"label": "1. Safe Nickname", "detail": "No real full name or age (`TurboFox9`)."}, {"label": "2. Known Friends Only", "detail": "Only play/chat with real-life friends (with parent OK)."}, {"label": "3. Kind & Fair", "detail": "Say 'Good game!'—never trash-talk or cheat."}], "challenge": {"typeLabel": "Privacy & Gaming", "prompt": "While playing an online game, a player named `ProGamer99` you've NEVER met asks: *'Accept my friend request and tell me what city you live in!'* What do you do?", "contextTitle": "Unknown player", "contextBody": "Never share location or add strangers.", "options": [{"text": "Decline/ignore the request, keep Privacy Doors closed, and tell a parent.", "isCorrect": true}, {"text": "Tell them your city and school.", "isCorrect": false}], "feedback": "Level Up! Safe gamers only add real-life friends with parent OK."}, "starTitle": "Station 3 Star · Safe Gamer", "starPrompt": "What is the #1 rule in your Family Online Gaming Plan?"}]}, {"id": "3-ict-3", "code": "3-ICT-3", "shortTitle": "Footprint & Rings", "title": "Digital Footprint & Identity", "trimester": "Term 1 · 3 sessions", "thread": "Common Sense · Block 3 · Digital Footprint & Identity", "classroomUrl": "https://curso5-sdas.vercel.app/?sda=3-ict-3&modo=aula", "finalProduct": "Rings of Responsibility Poster + Identity Iceberg", "sessions": [{"localNum": 1, "globalNum": 7, "title": "Sesión 7 · Our Digital Footprints", "phase": "Block 3 · Session 7", "meta": "ATL: Autoconciencia | 20' + 20'", "recap": "Walking across fresh snow leaves footprints behind. Online, our clicks and comments do the exact same thing!", "steps": [{"t": "20'", "desc": "Metáfora de huellas en la nieve + permanencia (capturas)."}, {"t": "20'", "desc": "Estación 1 en Chromebook + diario breve."}], "risk": "Creer que borrar elimina todo al instante.", "planb": "Huellas dibujadas en el cuaderno.", "saber": "Identifying positive footprints; Understanding permanence of online posts; Choosing positive digital actions", "posterTitle": "Positive vs. Negative Footprints", "posterSubtitle": "What trail are you leaving?", "posterItems": [{"label": "Positive", "detail": "Kind comments, helpful teamwork, safe Scratch projects."}, {"label": "Negative", "detail": "Mean jokes, copying work, posting private info."}, {"label": "Remember", "detail": "Screenshots can keep posts even if you hit Delete!"}], "challenge": {"typeLabel": "Footprint & Identity", "prompt": "Which action leaves a **POSITIVE** digital footprint?", "contextTitle": "Compare 2 actions", "contextBody": "Choose kindness and creativity.", "options": [{"text": "Commenting 'Great Scratch drawing!' on a classmate's project.", "isCorrect": true}, {"text": "Typing 'This stinks!' in a chat.", "isCorrect": false}], "feedback": "Awesome positive track!"}, "starTitle": "Station 1 Star · Footprint", "starPrompt": "Name 1 positive digital footprint you want to leave this year."}, {"localNum": 2, "globalNum": 8, "title": "Sesión 8 · Digital Identity Iceberg", "phase": "Block 3 · Session 8", "meta": "ATL: Creatividad / Reflexión | 20' + 20'", "recap": "An iceberg shows only 10% above the water—and 90% stays safely beneath! Let's build your Identity Iceberg.", "steps": [{"t": "20'", "desc": "Línea del agua: aficiones arriba (10%) vs. datos privados abajo (90%)."}, {"t": "20'", "desc": "Estación 2 en Chromebook + dibujo del iceberg."}], "risk": "Poner dirección o preocupaciones íntimas arriba.", "planb": "Iceberg en folio con línea azul.", "saber": "What belongs above vs. below the waterline; Valuing offline private identity; Respecting friends' privacy", "posterTitle": "Identity Iceberg", "posterSubtitle": "Above vs. Below the Waterline:", "posterItems": [{"label": "ABOVE (Safe Tip)", "detail": "Hobbies, favourite book, safe nickname, school art."}, {"label": "BELOW (Private)", "detail": "Full name, address, feelings/worries, family secrets, passwords."}], "challenge": {"typeLabel": "Footprint & Identity", "prompt": "On your **Identity Iceberg**, which item goes **ABOVE** the waterline (safe to share)?", "contextTitle": "Above = safe tip", "contextBody": "Check for PII or deep privacy.", "options": [{"text": "'I love drawing dragons and playing piano!'", "isCorrect": true}, {"text": "Your home address and parents' phone number.", "isCorrect": false}], "feedback": "Spot on! Hobbies are safe above the waterline."}, "starTitle": "Station 2 Star · Iceberg", "starPrompt": "Name 1 thing ABOVE your iceberg and 1 thing BELOW."}, {"localNum": 3, "globalNum": 9, "title": "Sesión 9 · Our Rings of Responsibility", "phase": "Block 3 · Session 9", "meta": "ATL: Ética | 20' + 20'", "recap": "Like ripples in a pond, every online choice touches 3 Rings: Me, My Close Circle, and My Community!", "steps": [{"t": "20'", "desc": "3 círculos concéntricos: Yo, Amigos/Familia, Comunidad."}, {"t": "20'", "desc": "Estación 3 + Studio + Póster de 3 Anillos."}], "risk": "Olvidar el anillo 3 (Comunidad).", "planb": "Póster de 3 anillos en cartulina.", "saber": "Categorising responsibilities across 3 rings; Self-responsibility online; Synthesising Block 3", "posterTitle": "3 Rings of Responsibility", "posterSubtitle": "Include all 3 in your poster:", "posterItems": [{"label": "Ring 1 · ME", "detail": "Protect my passwords, take breaks, stay safe."}, {"label": "Ring 2 · FRIENDS & FAMILY", "detail": "Ask consent before posting photos, be a kind friend."}, {"label": "Ring 3 · COMMUNITY", "detail": "Credit creators, don't spread rumours, welcome everyone!"}], "challenge": {"typeLabel": "Footprint & Identity", "prompt": "You write a kind, encouraging comment on a stranger's public Scratch game and credit a sound you used. Which **Ring of Responsibility** is this?", "contextTitle": "Me / Close Circle / Community", "contextBody": "Who does it help?", "options": [{"text": "Ring 3: The Wider Community!", "isCorrect": true}, {"text": "Only Ring 1 (Me).", "isCorrect": false}], "feedback": "Spot on! Kindness + credits care for the whole community."}, "starTitle": "Station 3 Star · 3 Rings", "starPrompt": "Write 1 action for Ring 1 (Me), Ring 2 (Friends), and Ring 3 (Community)."}]}, {"id": "3-ict-4", "code": "3-ICT-4", "shortTitle": "Words & Conflicts", "title": "Cyberbullying & Online Harms", "trimester": "Term 2 · 3 sessions", "thread": "Common Sense · Block 4 · Cyberbullying & Online Harms", "classroomUrl": "https://curso5-sdas.vercel.app/?sda=3-ict-4&modo=aula", "finalProduct": "Personal Conflict-Solving Step Guide", "sessions": [{"localNum": 1, "globalNum": 10, "title": "Sesión 10 · When Words Hurt", "phase": "Block 4 · Session 10", "meta": "ATL: Empatía / Role-play | 20' + 20'", "recap": "Sticks and stones... wait: mean words on a screen DO hurt! Let's practice how to respond.", "steps": [{"t": "20'", "desc": "Role-play: no responder con insultos, apoyar al compañero y avisar al adulto."}, {"t": "20'", "desc": "Estación 1 en Chromebook."}], "risk": "Responder con otro insulto.", "planb": "Tarjetas de frases amables.", "saber": "Upstander response to hurtful words; Recognising cyberbullying; Positive online impact", "posterTitle": "When Words Hurt Online", "posterSubtitle": "3 smart moves:", "posterItems": [{"label": "1. Don't Reply Meanly", "detail": "Insults back only make it worse."}, {"label": "2. Support the Friend", "detail": "'Are you okay? Come play with us!'"}, {"label": "3. Tell an Adult", "detail": "Show a teacher or parent right away."}], "challenge": {"typeLabel": "Kindness & Conflict", "prompt": "Someone writes *'You're terrible at reading, nobody wants you in our group!'* to your classmate. What should you do?", "contextTitle": "Class chat", "contextBody": "Help your classmate safely.", "options": [{"text": "Send a kind note to your classmate, don't join in, and tell the teacher!", "isCorrect": true}, {"text": "Write 'HAHA TRUE'!", "isCorrect": false}], "feedback": "Brave upstander! Kindness + telling an adult stops harm."}, "starTitle": "Station 1 Star · Empathy", "starPrompt": "What is one kind thing you can say to a friend who got a mean comment?"}, {"localNum": 2, "globalNum": 11, "title": "Sesión 11 · Resolving Conflicts Online", "phase": "Block 4 · Session 11", "meta": "ATL: Resolución de problemas | 20' + 20'", "recap": "Two friends argue over a game rule in chat. How do we solve it without yelling in ALL CAPS?", "steps": [{"t": "20'", "desc": "Guía de 4 pasos: Pausar, «Me siento...», Hablar en persona, Pedir ayuda."}, {"t": "20'", "desc": "Estación 2 en Chromebook + Guía personal."}], "risk": "Intentar arreglar enfados graves por chat rápido.", "planb": "Guía de 4 pasos escrita en el cuaderno.", "saber": "Constructive 'I feel' communication; Pausing before reacting; Active listening in conflicts", "posterTitle": "4-Step Conflict Guide", "posterSubtitle": "Follow these calm steps:", "posterItems": [{"label": "1. Pause & Breathe", "detail": "Step away for 5 minutes before typing."}, {"label": "2. Use 'I Feel...'", "detail": "'I felt left out when...' (no name-calling!)."}, {"label": "3. Talk in Person", "detail": "Solve big feelings face-to-face at school."}, {"label": "4. Ask an Adult", "detail": "Get a teacher/parent if stuck."}], "challenge": {"typeLabel": "Kindness & Conflict", "prompt": "Your friend didn't pass you the ball in a team game and then teased you in chat. Which message follows our **Conflict Step Guide**?", "contextTitle": "Step 2: 'I feel...'", "contextBody": "Share feelings without insulting.", "options": [{"text": "'I felt hurt when you teased me in chat. Can we talk at break tomorrow?'", "isCorrect": true}, {"text": "'YOU ARE THE WORST FRIEND EVER!!'", "isCorrect": false}], "feedback": "Awesome 'I feel...' statement! Honest, calm, and respectful."}, "starTitle": "Station 2 Star · Peacemaker", "starPrompt": "Write the 4 steps of your Personal Conflict-Solving Guide."}, {"localNum": 3, "globalNum": 12, "title": "Sesión 12 · Need Space or Repair?", "phase": "Block 4 · Session 12", "meta": "ATL: Autoconciencia / Ética | 20' + 20'", "recap": "Sometimes you need 10 minutes of quiet space; sometimes you're ready to repair; and if it's unsafe, you block and tell an adult!", "steps": [{"t": "20'", "desc": "Tomar espacio si hay enfado vs. Reparar con amigos vs. Bloquear si es desconocido/acoso."}, {"t": "20'", "desc": "Estación 3 + Studio + Plan de reparación."}], "risk": "Intentar «reparar» con un desconocido.", "planb": "Semáforo Espacio / Reparar / Bloquear.", "saber": "Choosing space when emotions run high; Repairing safe friendships; Synthesising Block 4", "posterTitle": "Space, Repair, or Block?", "posterSubtitle": "Pick the right tool:", "posterItems": [{"label": "TAKE SPACE", "detail": "Angry or overwhelmed → unplug for a while first!"}, {"label": "REPAIR", "detail": "Calm + real friend + safe → talk kindly or M.E.N.D."}, {"label": "BLOCK & TELL", "detail": "Mean stranger or ongoing bully → block + tell adult!"}], "challenge": {"typeLabel": "Kindness & Conflict", "prompt": "You and your friend are both still super mad after a game argument. Should you force a talk right this second, or **Take Space**?", "contextTitle": "Both still angry", "contextBody": "Cool down before talking.", "options": [{"text": "Take Space first—wait until both of you feel calm, then repair!", "isCorrect": true}, {"text": "Keep arguing right now.", "isCorrect": false}], "feedback": "Wise timing! Space first, repair when calm."}, "starTitle": "Station 3 Star · Space & Repair", "starPrompt": "When is it best to Take Space before trying to Repair?"}]}, {"id": "3-ict-5", "code": "3-ict-5", "shortTitle": "Sources & Trends", "title": "Information & Media Literacy", "trimester": "Term 2 · 3 sessions", "thread": "Common Sense · Block 5 · Information & Media Literacy", "classroomUrl": "https://curso5-sdas.vercel.app/?sda=3-ict-5&modo=aula", "finalProduct": "Source Verification Checklist + Media Detective Notes", "sessions": [{"localNum": 1, "globalNum": 13, "title": "Sesión 13 · Finding the Source", "phase": "Block 5 · Session 13", "meta": "ATL: Investigación | 20' + 20'", "recap": "A website says *'Elephants can fly with their ears!'* Wait—WHO wrote that? Let's check the source!", "steps": [{"t": "20'", "desc": "3 preguntas de la fuente (Quién, Por qué, 2 fuentes fiables)."}, {"t": "20'", "desc": "Estación 1 en Chromebook + checklist real."}], "risk": "Creer el primer blog gracioso.", "planb": "Checklist impreso de 3 preguntas.", "saber": "Evaluating source credibility; Checking author and date; Applying 3-question checklist", "posterTitle": "3-Question Source Checklist", "posterSubtitle": "Check before trusting:", "posterItems": [{"label": "1. Who made it?", "detail": "Is it a museum, encyclopedia, or an unknown joke blog?"}, {"label": "2. Why?", "detail": "To teach facts (Inform) or trick/sell (Persuade)?"}, {"label": "3. Do 2 agree?", "detail": "Check a second trusted source!"}], "challenge": {"typeLabel": "Media Literacy", "prompt": "You're researching **dolphins** for Science. Which source is MOST trustworthy?", "contextTitle": "Dolphin report", "contextBody": "Compare the 3 sources.", "options": [{"text": "National Geographic Kids or an Aquarium website.", "isCorrect": true}, {"text": "A site called `SuperWildRumors.fun` with no author.", "isCorrect": false}], "feedback": "Ace researcher! Expert science sites give checked facts."}, "starTitle": "Station 1 Star · Source Finder", "starPrompt": "Name 1 trustworthy website or encyclopedia for school research."}, {"localNum": 2, "globalNum": 14, "title": "Sesión 14 · Perfectly Altered", "phase": "Block 5 · Session 14", "meta": "ATL: Pensamiento crítico | 20' + 20'", "recap": "Look at that photo of a cat riding a flying pizza! Fun art—just don't pretend it's real news!", "steps": [{"t": "20'", "desc": "Detectar sombras raras, bordes y recortes + edición ética."}, {"t": "20'", "desc": "Estación 2 en Chromebook + antes/después."}], "risk": "Editar fotos para reírse de alguien.", "planb": "Comparar 2 fotos impresas.", "saber": "Detecting altered photos; Ethical vs. deceptive photo editing; Understanding how edits change meaning", "posterTitle": "Spotting Altered Images", "posterSubtitle": "Look for 3 clues:", "posterItems": [{"label": "1. Weird Lighting", "detail": "Shadows pointing different ways."}, {"label": "2. Fuzzy Edges", "detail": "Cut-out stickers pasted on a background."}, {"label": "3. Too Impossible", "detail": "Is a shark really swimming in a metro station?"}], "challenge": {"typeLabel": "Media Literacy", "prompt": "A viral photo shows a bright pink elephant standing on a snowy street, with a jagged outline and no shadow on the snow. What happened?", "contextTitle": "Before / After", "contextBody": "Look at outline and shadow.", "options": [{"text": "It was digitally altered—missing shadow + jagged edges are classic edit clues!", "isCorrect": true}, {"text": "Pink elephants live in snowy cities.", "isCorrect": false}], "feedback": "Eagle-eyed detective! Shadows and edges reveal edits fast."}, "starTitle": "Station 2 Star · Photo Detective", "starPrompt": "What are 2 clues that a photo might be digitally altered?"}, {"localNum": 3, "globalNum": 15, "title": "Sesión 15 · Trending Now!", "phase": "Block 5 · Session 15", "meta": "ATL: Pensamiento crítico | 20' + 20'", "recap": "Everyone is doing a new viral challenge! Wait—just because something is **Trending**, should we automatically copy it?", "steps": [{"t": "20'", "desc": "3 preguntas ante una moda: ¿Es segura? ¿Amable? ¿Me gusta a mí?"}, {"t": "20'", "desc": "Estación 3 + Studio + mini-reflexión."}], "risk": "Copiar retos peligrosos por tener muchas visitas.", "planb": "Mini-ensayo de 3 frases en cuaderno.", "saber": "Assessing trend safety and kindness; Independent personal choices; Synthesising Block 5", "posterTitle": "3 Trend Questions", "posterSubtitle": "Before joining any trend:", "posterItems": [{"label": "1. Is it SAFE?", "detail": "Could anyone get hurt or break a rule?"}, {"label": "2. Is it KIND?", "detail": "Does it embarrass or leave anyone out?"}, {"label": "3. Do I LIKE it?", "detail": "Or am I only copying because it's trending?"}], "challenge": {"typeLabel": "Media Literacy", "prompt": "A new 'Trending Challenge' tells kids to balance a cup of water on their Chromebook keyboard. What do you decide?", "contextTitle": "100,000 views!", "contextBody": "Popular ≠ smart!", "options": [{"text": "Skip it! It's unsafe for Chromebooks—popular doesn't mean smart.", "isCorrect": true}, {"text": "Do it because 100,000 people watched it.", "isCorrect": false}], "feedback": "Independent thinker! Safety beats viral views every time."}, "starTitle": "Station 3 Star · Trend Thinker", "starPrompt": "What are the 3 questions you ask before joining a viral trend?"}]}, {"id": "3-ict-6", "code": "3-ict-6", "shortTitle": "Emoji & Pen Pals", "title": "Relationships & Communication", "trimester": "Term 2 · 3 sessions", "thread": "Common Sense · Block 6 · Relationships & Communication", "classroomUrl": "https://curso5-sdas.vercel.app/?sda=3-ict-6&modo=aula", "finalProduct": "Safe & Respectful Pen Pal Message Exchange", "sessions": [{"localNum": 1, "globalNum": 16, "title": "Sesión 16 · Emoji Power", "phase": "Block 6 · Session 16", "meta": "ATL: Comunicación | 20' + 20'", "recap": "Sometimes plain text sounds grumpy! One little `😊` or `🎉` brings your real smile onto the screen.", "steps": [{"t": "20'", "desc": "Regla: palabras claras primero + 1 o 2 emojis que acompañen."}, {"t": "20'", "desc": "Estación 1 en Chromebook + reescribir mensajes."}], "risk": "Enviar 20 emojis sin texto.", "planb": "Reescritura de 2 mensajes en cuaderno.", "saber": "Using emojis to clarify tone; Avoiding ambiguous emojis; Supportive emojis", "posterTitle": "Emoji Power Rules", "posterSubtitle": "Make emojis help, not confuse:", "posterItems": [{"label": "1. Words First", "detail": "Say what you mean in clear words first."}, {"label": "2. 1–2 Emojis", "detail": "Add 1–2 matching emojis (`Great job! 🌟`), not 25!"}, {"label": "3. Check Meaning", "detail": "Avoid weird or sarcastic emojis that confuse."}], "challenge": {"typeLabel": "Communication", "prompt": "Your friend asks if you liked their story. You write: `It was fine.` They think you're bored! How can **Emoji Power** fix the tone?", "contextTitle": "Add warmth", "contextBody": "Clear words + matching emoji.", "options": [{"text": "'It was really fun to read! 😊🌟'", "isCorrect": true}, {"text": "'Fine 😒😒😒😒😒😒'", "isCorrect": false}], "feedback": "Warm and crystal clear!"}, "starTitle": "Station 1 Star · Emoji Power", "starPrompt": "Rewrite `Okay.` into a warm, clear message using Emoji Power."}, {"localNum": 2, "globalNum": 17, "title": "Sesión 17 · Is It Just a Joke?", "phase": "Block 6 · Session 17", "meta": "ATL: Empatía / Debate | 20' + 20'", "recap": "'Relax, it was just a joke!'—wait: if the other person looks sad, was it really a joke?", "steps": [{"t": "20'", "desc": "Prueba de las 2 sonrisas: reírse CON vs. reírse DE."}, {"t": "20'", "desc": "Estación 2 en Chromebook + acuerdos de humor."}], "risk": "Excusar burlas con «era broma».", "planb": "Acuerdos de humor sano en pizarra.", "saber": "Distinguishing harmless humour from hurt; Why text jokes get misunderstood; Speaking up against hurtful jokes", "posterTitle": "Joke vs. Hurt", "posterSubtitle": "The 2-Person Laugh Test:", "posterItems": [{"label": "Laughing WITH", "detail": "Both people smile and feel included!"}, {"label": "Laughing AT", "detail": "One person feels small, embarrassed, or targeted."}, {"label": "If It Hurts", "detail": "Stop right away and apologise—never say 'You're too sensitive!'"}], "challenge": {"typeLabel": "Communication", "prompt": "Compare A: *Telling a silly knock-knock joke that makes your whole table laugh* vs. B: *Posting a nickname mocking Leo's glasses and saying 'Just a joke!'* Which crossed the line?", "contextTitle": "Case A vs. Case B", "contextBody": "Apply the 2-Person Laugh Test.", "options": [{"text": "Case B crossed the line—mocking someone's appearance is laughing AT them, not WITH them!", "isCorrect": true}, {"text": "Case A.", "isCorrect": false}], "feedback": "Spot on! Real jokes never punch down or embarrass someone."}, "starTitle": "Station 2 Star · Kind Humour", "starPrompt": "What is the difference between laughing WITH someone and laughing AT someone?"}, {"localNum": 3, "globalNum": 18, "title": "Sesión 18 · Pen Pals in a Connected World", "phase": "Block 6 · Session 18", "meta": "ATL: Colaboración | 20' + 20'", "recap": "Connecting with students in another class or city is exciting—let's make sure our Pen Pal message is warm, curious, and 100% safe!", "steps": [{"t": "20'", "desc": "Fórmula Pen Pal: Saludo + aficiones (cero PII) + pregunta curiosa."}, {"t": "20'", "desc": "Estación 3 + Studio + mensaje Pen Pal."}], "risk": "Incluir dirección o teléfono en la carta.", "planb": "Borrador revisado antes de enviar.", "saber": "Writing PII-safe Pen Pal messages; Building connection with questions; Synthesising Block 6", "posterTitle": "Safe Pen Pal Formula", "posterSubtitle": "4 parts of a great Pen Pal message:", "posterItems": [{"label": "1. Friendly Greeting", "detail": "'Hi Pen Pal! 😊' (First name only!)"}, {"label": "2. Safe Share", "detail": "Hobbies, favourite book, or Bilbao weather (ZERO PII!)."}, {"label": "3. Curious Question", "detail": "'What games or sports do you play at break?'"}, {"label": "4. Adult-Checked", "detail": "Teacher reviews before sending!"}], "challenge": {"typeLabel": "Communication", "prompt": "Which Pen Pal draft is **safe, friendly, and curious**?", "contextTitle": "Compare 2 drafts", "contextBody": "Check PII + tone + question.", "options": [{"text": "'Hi! 😊 I'm Leo in Year 3! I love soccer and drawing robots. What's your favourite book? 📚'", "isCorrect": true}, {"text": "'Hi I'm Leo Garcia at Street 14, call me at 600-123-456!'", "isCorrect": false}], "feedback": "Awesome Pen Pal message! Friendly, curious, and zero PII."}, "starTitle": "Station 3 Star · Pen Pal", "starPrompt": "Write 1 friendly question you would ask a Pen Pal in another school."}]}, {"id": "3-ict-7", "code": "3-ict-7", "shortTitle": "Weather Watchers (3.1)", "title": "Weather Watchers (Experience CS 3.1)", "trimester": "Term 2 · 2 sessions", "thread": "Experience CS (Raspberry Pi Foundation) · Data & Charts", "classroomUrl": "https://curso5-sdas.vercel.app/?sda=3-ict-7&modo=aula", "finalProduct": "Interactive Scratch Weather Chart", "sessions": [{"localNum": 1, "globalNum": 19, "title": "Sesión 19 · Weather Watchers (1/2)", "phase": "Experience CS 3.1 · Session 19", "meta": "ATL: Investigación | 20' + 20'", "recap": "Meteorologists don't guess—they observe and record data! Today we collect our weather table for Scratch.", "steps": [{"t": "20'", "desc": "Tabla de conteo del tiempo (Soleado, Nublado, Lluvioso, Ventoso) y comprobar suma."}, {"t": "20'", "desc": "Estación 1 en Chromebook + escala de barras."}], "risk": "Inventar números en lugar de contar datos reales.", "planb": "Tabla de conteo en papel.", "saber": "Verifying weather tally counts; Comparing bar chart heights; Scaling data in Scratch", "posterTitle": "Weather Tally Table", "posterSubtitle": "How to record clean data:", "posterItems": [{"label": "Categories", "detail": "Sunny, Cloudy, Rainy, Windy."}, {"label": "Tally Marks", "detail": "Count each day carefully (e.g. Sunny = 3, Rainy = 2)."}, {"label": "Total Check", "detail": "Add your counts—do they match the total days observed?"}], "challenge": {"typeLabel": "Data & Scratch", "prompt": "You recorded 5 school days of weather: 2 Sunny, 2 Cloudy, 1 Rainy. What should the total count equal?", "contextTitle": "5-day weather log", "contextBody": "Add 2 + 2 + 1.", "options": [{"text": "`5` days—your tally matches the 5 days observed!", "isCorrect": true}, {"text": "`10` days.", "isCorrect": false}], "feedback": "Accurate data scientist! Always check your totals."}, "starTitle": "Station 1 Star · Meteorologist", "starPrompt": "Write down your weather counts (Sunny, Cloudy, Rainy, Windy) for Scratch!"}, {"localNum": 2, "globalNum": 20, "title": "Sesión 20 · Weather Watchers (2/2)", "phase": "Experience CS 3.1 · Session 20", "meta": "ATL: Comunicación | 20' + 20'", "recap": "Turn your data table into a living Scratch chart—click any weather icon to hear the report!", "steps": [{"t": "20'", "desc": "Altura proporcional + `when this sprite clicked` + `say for 3 secs` + etiquetas."}, {"t": "20'", "desc": "Estación 2 + Studio + guardar enlace Scratch."}], "risk": "Hacer la barra de 1 día más alta que la de 4.", "planb": "Gráfico de barras coloreado en papel.", "saber": "Clickable chart sprites; Labelling chart axes clearly; Reviewing Weather Watchers", "posterTitle": "Interactive Chart Blocks", "posterSubtitle": "Wire up each weather sprite:", "posterItems": [{"label": "1. Reset", "detail": "`when green flag clicked` → `show` + place on chart."}, {"label": "2. Interactive!", "detail": "`when this sprite clicked` → `say [Sunny: 3 days!] for (3) secs`!"}, {"label": "3. Title & Labels", "detail": "Label Sunny, Cloudy, Rainy clearly on Backdrop."}], "challenge": {"typeLabel": "Data & Scratch", "prompt": "You want the Sun sprite to speak when a classmate clicks on it (`'We had 3 Sunny days!'`). Which yellow Events block goes on top?", "contextTitle": "Clickable chart", "contextBody": "Wait for a mouse click on the sprite.", "options": [{"text": "`when this sprite clicked`", "isCorrect": true}, {"text": "`when [space v] key pressed`", "isCorrect": false}], "feedback": "Spot on! `when this sprite clicked` makes your chart interactive."}, "starTitle": "Station 2 Star · Weather Coder", "starPrompt": "What did your interactive Scratch Weather Chart show most clearly?"}]}, {"id": "3-ict-8", "code": "3-ict-8", "shortTitle": "Picture This! (3.2)", "title": "Picture This! (Experience CS 3.2)", "trimester": "Term 3 · 2 sessions", "thread": "Experience CS (Raspberry Pi Foundation) · Coding & Art", "classroomUrl": "https://curso5-sdas.vercel.app/?sda=3-ict-8&modo=aula", "finalProduct": "Interactive Scratch Word Art ('Picture This!')", "sessions": [{"localNum": 1, "globalNum": 21, "title": "Sesión 21 · Picture This! (1/2)", "phase": "Experience CS 3.2 · Session 21", "meta": "ATL: Creatividad | 20' + 20'", "recap": "If your word is `GROW`, its letters can grow bigger! If your word is `DANCE`, they can wiggle and change colour!", "steps": [{"t": "20'", "desc": "Elegir palabra positiva (3–5 letras), sprites por letra y efecto acorde al significado."}, {"t": "20'", "desc": "Estación 1 en Chromebook + diseño en Scratch."}], "risk": "Pintar la palabra en el fondo en lugar de usar sprites.", "planb": "Boceto de letras en papel.", "saber": "Matching animation to word meaning; Adding individual letter sprites; Choosing a matching backdrop", "posterTitle": "Word Art Sketch Plan", "posterSubtitle": "Plan 3 things before coding:", "posterItems": [{"label": "1. Pick a Word", "detail": "Short, positive word (3–5 letters like `JOY`, `GROW`, `STAR`)."}, {"label": "2. Letter Sprites", "detail": "Add each letter from Scratch's Letters library!"}, {"label": "3. Match Motion", "detail": "`GROW` → `change size`; `SPIN` → `turn 15 degrees`!"}], "challenge": {"typeLabel": "Coding & Art", "prompt": "You picked the word **GROW** for your Word Art. Which Scratch block matches the meaning of *GROW* best?", "contextTitle": "Word = GROW", "contextBody": "Make the letters actually grow!", "options": [{"text": "`repeat (5)` → `change size by (10)` → `wait (0.2) secs`!", "isCorrect": true}, {"text": "`hide` forever.", "isCorrect": false}], "feedback": "Awesome! Motion and meaning match perfectly."}, "starTitle": "Station 1 Star · Word Artist", "starPrompt": "What word did you pick, and what effect will each letter do?"}, {"localNum": 2, "globalNum": 22, "title": "Sesión 22 · Picture This! (2/2)", "phase": "Experience CS 3.2 · Session 22", "meta": "ATL: Comunicación | 20' + 20'", "recap": "Make every letter come alive when clicked—and reset cleanly when you press the Green Flag!", "steps": [{"t": "20'", "desc": "`clear graphic effects`, `set size 100%`, `point in direction 90` + `repeat` + `start sound`."}, {"t": "20'", "desc": "Estación 2 + Studio + guardar enlace Scratch."}], "risk": "Letras torcidas o gigantes al reiniciar.", "planb": "Tarjetas de bloques de reinicio.", "saber": "Resetting graphic effects and angle; Layering sound with letter clicks; Reviewing Picture This!", "posterTitle": "Word Art Code Pattern", "posterSubtitle": "Put on each letter sprite:", "posterItems": [{"label": "Reset!", "detail": "`when green flag clicked` → `clear graphic effects` + `set size to (100)%` + `point in direction (90)`"}, {"label": "Animate!", "detail": "`when this sprite clicked` → `repeat (8)` → `change [color v] effect by (25)` + `turn 15 degrees`"}], "challenge": {"typeLabel": "Coding & Art", "prompt": "You spun your letter `S` around and changed its size to 180%. When you click **Green Flag** to reset, it stays huge and upside-down! Which blocks fix it?", "contextTitle": "Replay reset", "contextBody": "Reset angle, size, and graphic effects!", "options": [{"text": "`clear graphic effects`, `set size to (100)%`, and `point in direction (90)` under `when green flag clicked`.", "isCorrect": true}, {"text": "Delete the letter `S`.", "isCorrect": false}], "feedback": "Clean coder! Always reset size, direction, and effects."}, "starTitle": "Station 2 Star · Code Artist", "starPrompt": "Which effect (`color`, `size`, `turn`, or `sound`) looked coolest in your Word Art?"}]}, {"id": "3-ict-9", "code": "3-ict-9", "shortTitle": "Like, Literally? (3.3)", "title": "Like, Literally? (Experience CS 3.3)", "trimester": "Term 3 · 2 sessions", "thread": "Experience CS (Raspberry Pi Foundation) · Storytelling & Idioms", "classroomUrl": "https://curso5-sdas.vercel.app/?sda=3-ict-9&modo=aula", "finalProduct": "Interactive Scratch Idiom Animation ('Like, Literally?')", "sessions": [{"localNum": 1, "globalNum": 23, "title": "Sesión 23 · Like, Literally? (1/2)", "phase": "Experience CS 3.3 · Session 23", "meta": "ATL: Pensamiento creativo | 20' + 20'", "recap": "'Break a leg!' 'Hold your horses!' Imagine if those happened *literally*! Let's plan a hilarious Scratch scene!", "steps": [{"t": "20'", "desc": "Escena 1 (chiste literal) + Escena 2 (significado real) en 2–3 líneas."}, {"t": "20'", "desc": "Estación 1 en Chromebook + elegir sprites."}], "risk": "Olvidar explicar el significado real.", "planb": "Guion gráfico de 2 viñetas en papel.", "saber": "Understanding literal vs. figurative idioms; Selecting sprites for an idiom; Planning concise Scratch dialogue", "posterTitle": "Idiom Storyboard Plan", "posterSubtitle": "2 scenes for your animation:", "posterItems": [{"label": "Scene 1 · LITERAL", "detail": "Show the funny word-for-word picture (e.g. a Cat & Dog falling from a cloud!)."}, {"label": "Scene 2 · REAL MEANING", "detail": "Character says: 'Haha, no! It really means raining very hard!'"}], "challenge": {"typeLabel": "Story & Code", "prompt": "You choose the idiom **'It's a piece of cake!'** What should Scene 1 (Literal) and Scene 2 (Real Meaning) show?", "contextTitle": "Piece of cake!", "contextBody": "Contrast literal vs. real.", "options": [{"text": "Scene 1: A giant slice of cake doing homework! Scene 2: 'It really means: super easy!'", "isCorrect": true}, {"text": "Only a blank screen.", "isCorrect": false}], "feedback": "Hilarious and crystal clear!"}, "starTitle": "Station 1 Star · Storyboard", "starPrompt": "Which idiom did you pick, and what is your funny literal picture?"}, {"localNum": 2, "globalNum": 24, "title": "Sesión 24 · Like, Literally? (2/2)", "phase": "Experience CS 3.3 · Session 24", "meta": "ATL: Comunicación | 20' + 20'", "recap": "Action! Let's time the literal surprise and the punchline so both characters shine!", "steps": [{"t": "20'", "desc": "Sincronizar `say for (2) secs` + `wait (2) secs` + `glide` + reset."}, {"t": "20'", "desc": "Estación 2 + Studio + guardar los 3 enlaces Experience CS."}], "risk": "Que ambos personajes hablen a la vez.", "planb": "Tabla simple de tiempos en pizarra.", "saber": "Synchronising two sprites with wait; Completing Experience CS 3.1–3.3; Reviewing Like, Literally?", "posterTitle": "Timing Two Sprites", "posterSubtitle": "Stop them talking at once:", "posterItems": [{"label": "Sprite 1", "detail": "`say [Look, it's raining cats and dogs!] for (2) secs`"}, {"label": "Sprite 2", "detail": "`wait (2) secs` → `say [Haha! That just means raining hard!] for (3) secs`"}, {"label": "Reset!", "detail": "Put `go to x: y:` and `show` under Green Flag!"}], "challenge": {"typeLabel": "Story & Code", "prompt": "Sprite 1 says Line 1 for `2` seconds. Sprite 2 should reply RIGHT AFTER Sprite 1 finishes. What goes at the top of Sprite 2's script?", "contextTitle": "Both talk at once!", "contextBody": "Wait for Sprite 1 to finish.", "options": [{"text": "`when green flag clicked` → `wait (2) seconds` → `say [Reply!] for (3) secs`.", "isCorrect": true}, {"text": "`say [Reply!]` with no `wait`.", "isCorrect": false}], "feedback": "Spot on! Matching `wait` seconds keeps dialogue clean."}, "starTitle": "Station 2 Star · Story Coder", "starPrompt": "What did you enjoy most across all 3 Scratch units in Year 3?"}]}, {"id": "3-ict-10", "code": "3-ict-10", "shortTitle": "Portfolio & Finale", "title": "Digital Portfolio & Community Project", "trimester": "Term 3 · 6 sessions", "thread": "Block 8 · Year 3 Portfolio & Community Showcase", "classroomUrl": "https://curso5-sdas.vercel.app/?sda=3-ict-10&modo=aula", "finalProduct": "Year 3 Digital Portfolio & Community Resource", "sessions": [{"localNum": 1, "globalNum": 25, "title": "Sesión 25 · Portafolio intermedio", "phase": "Block 8 · Session 25", "meta": "ATL: Metacognición | 20' + 20'", "recap": "Look at how much you learned in 24 sessions! Today we curate our Year 3 Portfolio.", "steps": [{"t": "20'", "desc": "Seleccionar ciudadanía + 3 enlaces Scratch (3.1, 3.2, 3.3) con botón Share."}, {"t": "20'", "desc": "Estación 1 en Chromebook + frase de crecimiento."}], "risk": "Enlaces sin compartir (404).", "planb": "Ficha de recopilación en papel.", "saber": "Curating portfolio evidence; Metacognitive growth reflection; Connecting portfolio to community project", "posterTitle": "Year 3 Portfolio", "posterSubtitle": "Collect these 2 pillars:", "posterItems": [{"label": "Citizenship (S1–18)", "detail": "Favourite artefact (Charter, Rings Poster, Conflict Guide, or Pen Pal)."}, {"label": "Experience CS (S19–24)", "detail": "Shared links to Weather Watchers, Picture This!, and Like Literally?"}], "challenge": {"typeLabel": "Portfolio & Project", "prompt": "Which portfolio entry shows real learning across Year 3?", "contextTitle": "Session 25", "contextBody": "Evidence + short reflection.", "options": [{"text": "Your Rings of Responsibility poster + 3 Shared Scratch projects, each with 1 sentence on what you learned!", "isCorrect": true}, {"text": "3 blank files named `test1`.", "isCorrect": false}], "feedback": "Great curator!"}, "starTitle": "Station 1 Star · Curator", "starPrompt": "Which Year 3 project are you proudest to put in your portfolio?"}, {"localNum": 2, "globalNum": 26, "title": "Sesión 26 · Proyecto final I: investigación y guion", "phase": "Block 8 · Session 26", "meta": "ATL: Investigación | 20' + 20'", "recap": "Great creators plan first! Who is your message for—Year 2 students, classmates, or families?", "steps": [{"t": "20'", "desc": "Definir Mensaje, Público (p. ej. 2.º o familias) y Canal (Slides, póster, Scratch)."}, {"t": "20'", "desc": "Estación 2 en Chromebook + guion."}], "risk": "Guion sin público definido.", "planb": "Plantilla 3 preguntas en cuaderno.", "saber": "Targeting audience and channel; Researching accurate tips; Planning source credits", "posterTitle": "Project Script (Guion)", "posterSubtitle": "Answer 3 planning questions:", "posterItems": [{"label": "1. Message", "detail": "What 1–3 key tips are you teaching?"}, {"label": "2. Audience", "detail": "Year 2 kids? Classmates? Families?"}, {"label": "3. Channel", "detail": "Google Slides, Infographic Poster, or Scratch animation?"}], "challenge": {"typeLabel": "Portfolio & Project", "prompt": "You want to teach **Year 2 students** about **Privacy Doors**. Which script & channel works BEST?", "contextTitle": "Audience = Year 2", "contextBody": "Keep it visual and simple.", "options": [{"text": "Simple words, bright Open/Closed Door drawings, and 3 clear examples in Slides or Scratch!", "isCorrect": true}, {"text": "A 5-page tiny-font essay with zero pictures.", "isCorrect": false}], "feedback": "Audience-first designer!"}, "starTitle": "Station 2 Star · Scriptwriter", "starPrompt": "What is your project's Message, Audience, and Channel?"}, {"localNum": 3, "globalNum": 27, "title": "Sesión 27 · Proyecto final II: producción 1", "phase": "Block 8 · Session 27", "meta": "ATL: Ética | 20' + 20'", "recap": "Time to build Version 1! Focus on clear tips, clean visuals, and proper credits.", "steps": [{"t": "20'", "desc": "Construir v1 (máx. 2–3 viñetas, alto contraste) y citar fuentes reales (no «Google»)."}, {"t": "20'", "desc": "Estación 3 en Chromebook."}], "risk": "Poner «De Google» en créditos.", "planb": "Lista de fuentes anotada en papel.", "saber": "Attributing sources ethically; Understanding iterative versions; High contrast readability", "posterTitle": "Version 1 Checklist", "posterSubtitle": "Build cleanly today:", "posterItems": [{"label": "1. Clear Title", "detail": "Hook your audience immediately."}, {"label": "2. 2–3 Key Tips", "detail": "Short, readable bullets (no walls of text!)."}, {"label": "3. Credits", "detail": "Cite Scratch Library, CC images, or classmates!"}], "challenge": {"typeLabel": "Portfolio & Project", "prompt": "You added a cool robot icon from a Creative Commons site and a sound from Scratch Library. What MUST go at the bottom of your slide/project?", "contextTitle": "Production 1", "contextBody": "Honour creators!", "options": [{"text": "A clear Credits line naming the site/creator and Scratch Library!", "isCorrect": true}, {"text": "'From Google'.", "isCorrect": false}], "feedback": "Ethical creator! Credits belong in Version 1 from day one."}, "starTitle": "Station 3 Star · Builder", "starPrompt": "What sources or helpers did you credit in Version 1?"}, {"localNum": 4, "globalNum": 28, "title": "Sesión 28 · Proyecto final III: producción 2", "phase": "Block 8 · Session 28", "meta": "ATL: Colaboración | 20' + 20'", "recap": "Two heads are better than one! Let's trade feedback and level up Version 1 into Version 2.", "steps": [{"t": "20'", "desc": "Intercambio 2 Stars & 1 Wish y mejora visible a Versión 2 + Plan B."}, {"t": "20'", "desc": "Estación 4 en Chromebook."}], "risk": "No aplicar ninguna mejora en v2.", "planb": "Tarjeta 2 Stars & 1 Wish.", "saber": "Actionable peer feedback; Thanking peer reviewers; Preparing visual backup", "posterTitle": "From v1 to v2", "posterSubtitle": "How to level up today:", "posterItems": [{"label": "1. Test Partner's v1", "detail": "Give 2 Stars (praise) + 1 Wish (specific tip)."}, {"label": "2. Upgrade to v2", "detail": "Make 1–2 real improvements from your partner's Wish!"}, {"label": "3. Recheck Credits", "detail": "Make sure nothing got deleted."}], "challenge": {"typeLabel": "Portfolio & Project", "prompt": "Your partner's poster has awesome drawings, but the password tip is tiny at the bottom. Which **Wish** helps them build Version 2?", "contextTitle": "2 Stars & 1 Wish", "contextBody": "Be specific and kind.", "options": [{"text": "'Star 1: Cool lock drawing! Star 2: Clear title! Wish: Make the password tip bigger so everyone can read it.'", "isCorrect": true}, {"text": "'Fix everything.'", "isCorrect": false}], "feedback": "Gold-standard feedback!"}, "starTitle": "Station 4 Star · Version 2", "starPrompt": "What did you improve between Version 1 and Version 2?"}, {"localNum": 5, "globalNum": 29, "title": "Sesión 29 · Ensayo y presentación", "phase": "Block 8 · Session 29", "meta": "ATL: Metacognición | 20' + 20'", "recap": "Dress rehearsal! Today we check permissions/zero PII and practice presenting calmly in English.", "steps": [{"t": "20'", "desc": "Checklist de permisos y cero PII (solo nombre) + ensayo de 60s en inglés."}, {"t": "20'", "desc": "Estación 5 en Chromebook."}], "risk": "Mostrar apellidos o fotos sin permiso.", "planb": "Checklist de seguridad firmado.", "saber": "Pre-showcase safety and permissions audit; Oral presentation skills; Readiness for final showcase", "posterTitle": "Rehearsal & Safety Check", "posterSubtitle": "Before Community Day:", "posterItems": [{"label": "1. Zero PII", "detail": "First name only—no surnames, addresses, or emails!"}, {"label": "2. Permissions", "detail": "Any classmate photo has permission (or show projects only)."}, {"label": "3. 60s Pitch", "detail": "Smile → Hook → Show v2 / Demo → Top Tip!"}], "challenge": {"typeLabel": "Portfolio & Project", "prompt": "During rehearsal, you notice your slide has your full surname AND a photo of a friend who didn't say yes. What MUST you fix before presenting?", "contextTitle": "Session 29", "contextBody": "Zero PII + permissions!", "options": [{"text": "Change to first name + Year 3 only, and remove/replace the friend's photo!", "isCorrect": true}, {"text": "Present it anyway.", "isCorrect": false}], "feedback": "Safety audit passed!"}, "starTitle": "Station 5 Star · Rehearsed", "starPrompt": "What is your 1-sentence opening Hook for your presentation?"}, {"localNum": 6, "globalNum": 30, "title": "Sesión 30 · Cierre y compromisos", "phase": "Block 8 · Session 30", "meta": "ATL: Autogestión | 20' + 20'", "recap": "Session 30—you completed all 30 weeks of Year 3 ICT! Celebrate, cheer on classmates, and make your personal pledge!", "steps": [{"t": "20'", "desc": "Exposición breve, 2 notas amables a compañeros y Studio final."}, {"t": "20'", "desc": "Estación 6 + Pacto de bienestar digital para verano y 4.º."}], "risk": "Notas vacías tipo «ok».", "planb": "Diploma/compromiso de cierre en el cuaderno.", "saber": "Giving positive showcase feedback; Setting a personal well-being commitment; Completing Year 3 ICT", "posterTitle": "Year 3 ICT Complete!", "posterSubtitle": "30 Sessions of Growth:", "posterItems": [{"label": "Citizenship", "detail": "Charter, Privacy Doors, Rings, Conflict Guide, S.I.F.T. & Pen Pals!"}, {"label": "Scratch Coding", "detail": "Weather Watchers, Picture This!, Like Literally?"}, {"label": "Year 4 Next!", "detail": "Keep your Digital Well-Being Pledge alive!"}], "challenge": {"typeLabel": "Portfolio & Project", "prompt": "After watching a classmate's final presentation, which feedback note is kind and specific?", "contextTitle": "Peer appreciation", "contextBody": "Be warm and specific.", "options": [{"text": "'I loved your Privacy Doors drawings and how clearly you explained Closed vs. Open!'", "isCorrect": true}, {"text": "'Ok.'", "isCorrect": false}], "feedback": "Warm, generous classmate!"}, "starTitle": "Station 6 Star · Year 3 Graduate", "starPrompt": "What is your #1 Digital Well-Being Pledge for the summer and Year 4?"}]}];
+
+let isTeacherMode = false;
+try { isTeacherMode = sessionStorage.getItem("g3_ict_teacher_mode") === "true"; } catch (e) {}
+
+let currentUnitIdx = 0;
+let currentSesIdx = 0;
+let showAnswer = false;
+try {
+  const savedU = parseInt(localStorage.getItem("g3_ict_unit") || "0", 10);
+  const savedS = parseInt(localStorage.getItem("g3_ict_ses") || "0", 10);
+  if (!isNaN(savedU) && savedU >= 0 && savedU < UNITS.length) currentUnitIdx = savedU;
+  if (!isNaN(savedS) && savedS >= 0 && savedS < UNITS[currentUnitIdx].sessions.length) currentSesIdx = savedS;
+} catch (e) {}
+
+let timerInterval = null;
+let secondsLeft = 1200;
+
+function esc(str) {
+  return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+function updateModeButton() {
+  const btn = document.getElementById("mode-btn");
+  if (isTeacherMode) {
+    btn.textContent = "🔓 Vista Docente (Activa)";
+    btn.classList.add("teacher-active");
+  } else {
+    btn.textContent = "🔒 Vista Alumno";
+    btn.classList.remove("teacher-active");
+  }
+}
+
+function toggleTeacherMode() {
+  if (isTeacherMode) {
+    isTeacherMode = false;
+    try { sessionStorage.setItem("g3_ict_teacher_mode", "false"); } catch (e) {}
+    updateModeButton();
+    renderPage();
+    return;
+  }
+  const backdrop = document.getElementById("pin-backdrop");
+  const input = document.getElementById("pin-input");
+  document.getElementById("pin-error").textContent = "";
+  input.value = "";
+  backdrop.classList.add("open");
+  setTimeout(() => input.focus(), 50);
+}
+
+function closePinModal() { document.getElementById("pin-backdrop").classList.remove("open"); }
+
+function submitPinModal() {
+  const input = document.getElementById("pin-input");
+  const err = document.getElementById("pin-error");
+  const entered = (input.value || "").trim();
+  let ok = false;
+  try { ok = (btoa(entered) === _PIN_HASH); } catch (e) {}
+  if (ok) {
+    isTeacherMode = true;
+    try { sessionStorage.setItem("g3_ict_teacher_mode", "true"); } catch (e) {}
+    closePinModal();
+    updateModeButton();
+    renderPage();
+  } else {
+    err.textContent = "Clave incorrecta.";
+    input.value = "";
+    input.focus();
+  }
+}
+
+document.getElementById("pin-input").addEventListener("keydown", function(e) {
+  if (e.key === "Enter") { e.preventDefault(); submitPinModal(); }
+  else if (e.key === "Escape") closePinModal();
+});
+document.getElementById("pin-backdrop").addEventListener("click", function(e) { if (e.target === this) closePinModal(); });
+
+function selectUnit(uIdx) {
+  currentUnitIdx = uIdx;
+  currentSesIdx = 0;
+  showAnswer = false;
+  try { localStorage.setItem("g3_ict_unit", String(uIdx)); localStorage.setItem("g3_ict_ses", "0"); } catch (e) {}
+  renderUnits(); renderSessions(); renderPage();
+}
+
+function selectSession(sIdx) {
+  currentSesIdx = sIdx;
+  showAnswer = false;
+  try { localStorage.setItem("g3_ict_ses", String(sIdx)); } catch (e) {}
+  renderSessions(); renderPage();
+}
+
+function toggleReveal() { showAnswer = !showAnswer; renderPage(); }
+
+function copyClassroomLink(url, btnId) {
+  const btn = document.getElementById(btnId);
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(() => {
+      if (btn) { btn.textContent = "✅ Enlace copiado"; setTimeout(() => { btn.textContent = "📋 Copiar enlace Classroom"; }, 1800); }
+    }).catch(() => {});
+  }
+}
+
+function renderUnits() {
+  const bar = document.getElementById("unit-bar");
+  bar.innerHTML = UNITS.map((u, idx) => `
+    <button type="button" class="unit-btn ${idx === currentUnitIdx ? 'active' : ''}" onclick="selectUnit(${idx})">
+      ${esc(u.code)}
+      <span class="unit-sub">${esc(u.shortTitle)}</span>
+    </button>
+  `).join("");
+}
+
+function renderSessions() {
+  const u = UNITS[currentUnitIdx];
+  const bar = document.getElementById("session-bar");
+  bar.innerHTML = u.sessions.map((s, idx) => `
+    <button type="button" class="ses-btn ${idx === currentSesIdx ? 'active' : ''}" onclick="selectSession(${idx})">
+      Sesión ${s.globalNum}
+      <span class="phase-tag">${esc(s.phase)}</span>
+    </button>
+  `).join("");
+}
+
+function renderPage() {
+  const u = UNITS[currentUnitIdx];
+  const s = u.sessions[currentSesIdx];
+  const container = document.getElementById("book-content");
+
+  const teacherHtml = isTeacherMode ? `
+    <div class="teacher-panel">
+      <h3>👩‍🏫 Notas de Gestión Docente (${esc(u.code)})</h3>
+      <ul>
+        <li><strong>Riesgo de aula:</strong> ${esc(s.risk)}</li>
+        <li><strong>Foco curricular:</strong> ${esc(s.saber)}</li>
+        <li><strong>Producto final de unidad:</strong> ${esc(u.finalProduct)}</li>
+        <li><strong>DUA en Chromebook:</strong> Lectura en voz alta (EN), glosario EN→ES y árbol socrático automático si fallan.</li>
+      </ul>
+    </div>
+  ` : "";
+
+  const posterRows = (s.posterItems || []).map(it => `
+    <tr><td><strong>${esc(it.label)}</strong></td><td>${esc(it.detail)}</td></tr>
+  `).join("");
+
+  const ch = s.challenge;
+  let challengeHtml = "";
+  if (ch) {
+    const optsHtml = ch.options.map((o, i) => `
+      <div class="opt-item ${showAnswer && o.isCorrect ? 'correct-reveal' : ''}">
+        <strong>${"ABCD"[i]}.</strong> ${esc(o.text)} ${showAnswer && o.isCorrect ? '✅' : ''}
+      </div>
+    `).join("");
+    challengeHtml = `
+      <div class="ficha-screen">
+        <h3>🎯 Reto Proyectable de Apertura · ${esc(ch.typeLabel)}</h3>
+        ${ch.contextBody ? `<div class="story-quote"><strong>${esc(ch.contextTitle)}:</strong> ${esc(ch.contextBody)}</div>` : ""}
+        <p style="font-size:0.93rem; font-weight:600; margin-bottom:10px;">${esc(ch.prompt)}</p>
+        ${optsHtml}
+        <button type="button" class="reveal-btn" onclick="toggleReveal()">${showAnswer ? '🙈 Ocultar respuesta' : '👁️ Ver respuesta en pizarra'}</button>
+        ${showAnswer && ch.feedback ? `<p style="margin-top:8px; font-size:0.86rem; color:#065f46; font-weight:600;">💡 ${esc(ch.feedback)}</p>` : ""}
+      </div>
+    `;
+  }
+
+  container.innerHTML = `
+    <div class="page-header">
+      <div>
+        <span class="badge">${esc(u.code)} · ${esc(u.trimester)} · Sesión ${s.globalNum} de 30</span>
+        <h2>${esc(s.title)}</h2>
+        <p style="font-size:0.88rem; color:#334155; margin-top:4px;">📌 ${esc(s.meta)}</p>
+      </div>
+      <div class="recap-pill"><strong>🧵 Hilo de la sesión:</strong> ${esc(s.recap)}</div>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        ${teacherHtml}
+        <div class="card">
+          <h3>⏱️ Secuencia de Aula (45 min · 20'+20')</h3>
+          ${s.steps.map(st => `
+            <div class="timeline-item">
+              <span class="time-chip">${esc(st.t)}</span>
+              <span style="font-size:0.92rem; color:#1e293b;">${esc(st.desc)}</span>
+            </div>
+          `).join("")}
+        </div>
+
+        <div class="notebook-box">
+          <h3>💻 Actividad en Chromebook (Modo Aula)</h3>
+          <p style="font-size:0.88rem;">Comparte este enlace en Google Classroom para que entren directo a <strong>${esc(u.code)}</strong> (Estación ${s.localNum}):</p>
+          <div class="classroom-row">
+            <a class="classroom-link" href="${esc(u.classroomUrl)}" target="_blank" rel="noopener">🚀 Abrir ${esc(u.code)} (Modo Aula)</a>
+            <button type="button" id="copy-cls-btn" class="copy-btn" onclick="copyClassroomLink('${esc(u.classroomUrl)}', 'copy-cls-btn')">📋 Copiar enlace Classroom</button>
+          </div>
+        </div>
+
+        <div class="drive-box"><strong>🛟 Plan B (sin red / alternativo):</strong> ${esc(s.planb)}</div>
+      </div>
+
+      <div>
+        <div class="model-box">
+          <h3>📌 ${esc(s.posterTitle)}</h3>
+          ${s.posterSubtitle ? `<p style="font-size:0.84rem; color:#78350f; margin-bottom:6px;">${esc(s.posterSubtitle)}</p>` : ""}
+          <table class="schema-table"><tr><th>Clave</th><th>Idea principal</th></tr>${posterRows}</table>
+        </div>
+        ${challengeHtml}
+        ${s.starPrompt ? `<div class="drive-box" style="background:#fffbeb; border-color:#fcd34d;"><strong>⭐ ${esc(s.starTitle)}:</strong> ${esc(s.starPrompt)}</div>` : ""}
+      </div>
+    </div>
+
+    <div class="footer-nav">
+      <button type="button" class="nav-arrow" onclick="selectSession(${currentSesIdx - 1})" ${currentSesIdx === 0 ? "disabled" : ""}>⬅️ Sesión anterior</button>
+      <span style="font-weight:700; color:#475569;">${esc(u.code)} · Sesión ${s.localNum} de ${u.sessions.length} (Global S${s.globalNum}/30)</span>
+      <button type="button" class="nav-arrow" onclick="selectSession(${currentSesIdx + 1})" ${currentSesIdx === u.sessions.length - 1 ? "disabled" : ""}>Siguiente sesión ➡️</button>
+    </div>
+  `;
+}
+
+function updateDisplay() {
+  const m = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
+  const s = String(secondsLeft % 60).padStart(2, "0");
+  document.getElementById("timer-display").textContent = `${m}:${s}`;
+}
+
+function startTimer(mins) {
+  stopTimer();
+  secondsLeft = mins * 60;
+  updateDisplay();
+  timerInterval = setInterval(() => {
+    if (secondsLeft > 0) { secondsLeft--; updateDisplay(); }
+    else { stopTimer(); document.getElementById("timer-display").textContent = "¡TIEMPO!"; }
+  }, 1000);
+}
+
+function stopTimer() { if (timerInterval) clearInterval(timerInterval); }
+
+updateModeButton();
+renderUnits();
+renderSessions();
+renderPage();
+</script>
+</body>
+</html>

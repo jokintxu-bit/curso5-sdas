@@ -1,0 +1,2427 @@
+{
+  "id": "3-ict-10",
+  "code": "3-ict-10",
+  "title": "Digital Portfolio & Community Project",
+  "subtitle": "Curate your Year 3 work, produce a community awareness project with peer feedback, and celebrate digital well-being!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "3.º de Primaria · Year 3",
+  "trimester": "Term 3 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Block 8 · Year 3 Portfolio & Community Showcase",
+  "mission": {
+    "badge": "Mission 3-ICT-10 · Year 3 Grand Finale",
+    "headline": "Curate Your Year 3 Portfolio & Present Your Community Awareness Project!",
+    "contextStory": "You reached Block 8—Sessions 25 to 30 of Year 3 ICT! First you will curate your best Digital Citizenship work and 3 Experience CS Scratch projects (Weather Watchers, Picture This!, Like Literally?). Then you will plan, produce, improve with peer feedback, safety-check, and present a Digital Citizenship resource for our school community!",
+    "challengeQuestion": "How can we curate our Year 3 learning, create a clear safety/citizenship resource with credits, and present it proudly?",
+    "finalProductTitle": "Year 3 Digital Portfolio & Community Resource",
+    "finalProductDescription": "A curated Year 3 portfolio + a peer-reviewed Digital Citizenship resource (poster, slide, or Scratch guide) audited for zero PII and full credits, presented to the school community.",
+    "emotionalPause": "Sharing your work with classmates or families is exciting! Speak calmly, show your live demo or visual, and be proud of all 30 sessions.",
+    "campBaseNote": "Complete all 6 stations (Sessions 25–30) to unlock the Year 3 Finale Studio."
+  },
+  "glossary": [
+    {
+      "term": "Intermediate Portfolio",
+      "definition": "Collecting your best work from across the year + writing why you chose it.",
+      "example": "Picking your Rings Poster + 3 Shared Scratch projects.",
+      "supportNote": "ES: Porfolio intermedio / recopilación comentada"
+    },
+    {
+      "term": "Target Audience & Channel",
+      "definition": "Deciding WHO your message is for (e.g. Year 2 kids or families) and HOW you'll share it (poster, slide, Scratch).",
+      "example": "A colourful poster for Year 2 about strong passwords!",
+      "supportNote": "ES: Público destinatario y canal"
+    },
+    {
+      "term": "Safety & Credits Check",
+      "definition": "Checking zero PII, parent/photo permissions, and citing every helper or CC source before publishing.",
+      "example": "First name only + crediting Scratch Library sounds.",
+      "supportNote": "ES: Revisión de seguridad, permisos y créditos"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "LOMLOE-CD",
+      "code": "CD / Portfolio",
+      "title": "Curation, Production & Safety",
+      "description": "Curate Year 3 evidence and produce a cited, PII-safe community resource.",
+      "officialText": "LOMLOE CD (3.º Primaria): Curate and produce safe, credited digital resources."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Metacognition, Research & Collaboration",
+      "description": "Plan, iterate with peer feedback, and reflect on digital well-being habits.",
+      "officialText": "IB PYP ATL: Metacognition, collaboration, and responsible communication."
+    },
+    {
+      "id": "LOMLOE-CCL",
+      "code": "CCL / English",
+      "title": "Community Presentation",
+      "description": "Present Year 3 projects clearly and commit to healthy summer/Year 4 habits.",
+      "officialText": "LOMLOE CCL (3.º Primaria): Communicate digital projects clearly to the community."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.10-cur",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · Portfolio & Script Plan",
+      "oaTitle": "Curate Year 3 evidence and plan a community message",
+      "saberBasico": "Selecting Citizenship + 3 Scratch links and planning audience, channel, and message.",
+      "block": "Block 8 · S25–26",
+      "descriptors": [
+        "CPSAA5",
+        "CD3"
+      ],
+      "classroomRisk": "Picking unshared Scratch links or unclear audience.",
+      "teacherInterventionTip": "Verify Share buttons and name target audience (e.g. Year 2 or families)."
+    },
+    {
+      "id": "3.10-prd",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 2 · Production, Credits & Iteration",
+      "oaTitle": "Build v1, credit sources, and improve v2 with peer feedback",
+      "saberBasico": "Drafting v1 with credits, applying 2 Stars & 1 Wish to build v2, passing safety audit.",
+      "block": "Block 8 · S27–29",
+      "descriptors": [
+        "CD3",
+        "CD4",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Skipping credits or ignoring peer feedback.",
+      "teacherInterventionTip": "Require 1 visible change between v1 and v2 + Safety/Permissions checklist."
+    },
+    {
+      "id": "3.10-prs",
+      "competencyId": "LOMLOE-CCL",
+      "oaId": "LO 3 · Showcase & Well-Being Pledge",
+      "oaTitle": "Present to the community and commit to healthy digital habits",
+      "saberBasico": "Clear presentation using rubric, kind peer feedback, and personal well-being pledge.",
+      "block": "Block 8 · S29–30",
+      "descriptors": [
+        "CCL1",
+        "CPSAA2"
+      ],
+      "classroomRisk": "Reading silently or forgetting summer/Year 4 screen balance.",
+      "teacherInterventionTip": "Celebrate growth and write 1 concrete Year 4 habit pledge."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-cur",
+      "criterionId": "3.10-cur",
+      "dimension": "Portfolio & Script Plan (S25–S26)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Missing artefacts or unclear plan."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Includes 1–2 items, vague script."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Curates Citizenship + 3 Scratch links and plans audience/channel clearly."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Thoughtful portfolio reflection + crisp research & script for community project!"
+        }
+      ]
+    },
+    {
+      "id": "rub-prd",
+      "criterionId": "3.10-prd",
+      "dimension": "Production, Credits & Audit (S27–S29)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Incomplete v1, no credits, or PII leak."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "v1 built, minimal v2 edits or missing credit."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Builds v1 with credits, improves v2 from feedback, passes safety check."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Polished v2 resource, full credits, zero PII, and thorough rehearsal!"
+        }
+      ]
+    },
+    {
+      "id": "rub-prs",
+      "criterionId": "3.10-prs",
+      "dimension": "Community Showcase & Pledge (S29–S30)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Cannot explain project or no pledge."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Quiet presentation, brief pledge."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Presents clearly, gives kind feedback, sets personal pledge."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Confident community presentation, warm peer feedback, and concrete Year 4 pledge!"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Portafolio intermedio",
+      "subtitle": "Select your best Year 3 evidence and reflect on what you learned.",
+      "accentColor": "sky",
+      "icon": "FolderHeart",
+      "criterionIds": [
+        "3.10-cur"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict10-1-1",
+          "conceptTag": "curate-3",
+          "conceptLabel": "Picking Meaningful Evidence",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Curating portfolio evidence",
+          "prompt": "Which portfolio entry shows real learning across Year 3?",
+          "contextCard": {
+            "badge": "Portfolio Entry",
+            "title": "Session 25",
+            "body": "Evidence + short reflection."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Your Rings of Responsibility poster + 3 Shared Scratch projects, each with 1 sentence on what you learned!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "3 blank files named `test1`.",
+              "isCorrect": false,
+              "wrongHintBrief": "Pick polished work and reflect!"
+            }
+          ],
+          "positiveFeedback": "Great curator!",
+          "missionConnection": "Check that all 3 Scratch links are Shared.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-1-1-1",
+              "stepTitle": "Step 1 · Good entry",
+              "question": "Why add 1 sentence on what you learned?",
+              "clue": "Reflection.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Shows you understand why the project matters.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Reflection!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Picking Meaningful Evidence), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Did you check the orange **Share** button on your 3 Scratch projects?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Checking now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Click Share!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Links ready!"
+          }
+        },
+        {
+          "id": "c-3ict10-1-2",
+          "conceptTag": "growth-3",
+          "conceptLabel": "Noticing Your Growth",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Metacognitive growth reflection",
+          "prompt": "What is a great reflection sentence for your Year 3 Portfolio?",
+          "contextCard": {
+            "badge": "Metacognition",
+            "title": "Looking back",
+            "body": "Celebrate progress!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'At first Scratch timing confused me, now I can sync two sprites with `wait`!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'I learned nothing.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Celebrate all your new skills!"
+            }
+          ],
+          "positiveFeedback": "Proud growth mindset!",
+          "missionConnection": "Write 1 reflection sentence.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-1-2-1",
+              "stepTitle": "Step 1 · Growth mindset",
+              "question": "Why compare 'at first' vs. 'now'?",
+              "clue": "Shows growth.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Highlights how practice made you stronger.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Boring.",
+                  "isRightDirection": false,
+                  "feedback": "Shows growth!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Noticing Your Growth), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Portfolio entry complete?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Writing now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Great!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Station 2 next!"
+          }
+        },
+        {
+          "id": "c-3ict10-1-3",
+          "conceptTag": "prep-proj",
+          "conceptLabel": "Looking Ahead to Final Project",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Connecting portfolio to community project",
+          "prompt": "In Sessions 26–30, you'll create a **Community Resource** to teach others one Year 3 ICT skill. Which topic fits best?",
+          "contextCard": {
+            "badge": "Community Project",
+            "title": "Teaching others",
+            "body": "Pick a topic you care about!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Strong Passwords, Privacy Doors, Beating Attention Thieves, or Kindness Online!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Your private home address.",
+              "isCorrect": false,
+              "wrongHintBrief": "Teach a helpful digital citizenship skill!"
+            }
+          ],
+          "positiveFeedback": "Awesome topics!",
+          "missionConnection": "Let's plan it in Station 2!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-1-3-1",
+              "stepTitle": "Step 1 · Good topic",
+              "question": "Who can learn from your resource?",
+              "clue": "Younger kids or families!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Year 2 students, classmates, or families!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nobody.",
+                  "isRightDirection": false,
+                  "feedback": "School community!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Looking Ahead to Final Project), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for Session 26?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Almost.",
+                "isCorrect": false,
+                "wrongHintBrief": "Onward!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Curator",
+        "prompt": "Which Year 3 project are you proudest to put in your portfolio?"
+      },
+      "sessionsRef": "Session 25 · Week 25",
+      "phase": "Block 8 · Session 25",
+      "introStory": "Look at how much you learned in 24 sessions! Today we curate our Year 3 Portfolio.",
+      "helperPoster": {
+        "title": "Year 3 Portfolio",
+        "subtitle": "Collect these 2 pillars:",
+        "items": [
+          {
+            "label": "Citizenship (S1–18)",
+            "detail": "Favourite artefact (Charter, Rings Poster, Conflict Guide, or Pen Pal)."
+          },
+          {
+            "label": "Experience CS (S19–24)",
+            "detail": "Shared links to Weather Watchers, Picture This!, and Like Literally?"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Curating portfolio evidence; Metacognitive growth reflection; Connecting portfolio to community project"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Proyecto final I: investigación y guion",
+      "subtitle": "Plan your message, target audience, and channel (poster, slide, or Scratch) before building.",
+      "accentColor": "indigo",
+      "icon": "FileText",
+      "criterionIds": [
+        "3.10-cur"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict10-2-1",
+          "conceptTag": "audience-match",
+          "conceptLabel": "Matching Message to Audience",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Targeting audience and channel",
+          "prompt": "You want to teach **Year 2 students** about **Privacy Doors**. Which script & channel works BEST?",
+          "contextCard": {
+            "badge": "Planning Lab",
+            "title": "Audience = Year 2",
+            "body": "Keep it visual and simple."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Simple words, bright Open/Closed Door drawings, and 3 clear examples in Slides or Scratch!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A 5-page tiny-font essay with zero pictures.",
+              "isCorrect": false,
+              "wrongHintBrief": "Year 2 loves bright visuals and simple tips!"
+            }
+          ],
+          "positiveFeedback": "Audience-first designer!",
+          "missionConnection": "Write your 3-part script.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-2-1-1",
+              "stepTitle": "Step 1 · Why visuals?",
+              "question": "What helps Year 2 students understand fast?",
+              "clue": "Pictures + simple words.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Clear drawings and short rules!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "5-page essay.",
+                  "isRightDirection": false,
+                  "feedback": "Visuals + simple words!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Matching Message to Audience), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Naming your **Channel** means choosing...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Google Slides, Poster, or Scratch!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "TV channel 99.",
+                "isCorrect": false,
+                "wrongHintBrief": "Your digital format!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Clear plan!"
+          }
+        },
+        {
+          "id": "c-3ict10-2-2",
+          "conceptTag": "fact-verify",
+          "conceptLabel": "Checking Facts Before Building",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Researching accurate tips",
+          "prompt": "Before building your resource, how do you make sure your tips are accurate?",
+          "contextCard": {
+            "badge": "Research",
+            "title": "Check facts",
+            "body": "Use our Year 3 lessons!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Review our Year 3 ICT posters/glossary (or S.I.F.T. a source) so every tip is accurate!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Make up random rules.",
+              "isCorrect": false,
+              "wrongHintBrief": "Verify accuracy first!"
+            }
+          ],
+          "positiveFeedback": "Accurate and reliable!",
+          "missionConnection": "Save your script.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-2-2-1",
+              "stepTitle": "Step 1 · Why verify?",
+              "question": "Why check facts before teaching others?",
+              "clue": "Trust.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "People rely on your advice—keep it accurate!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Accuracy builds trust!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Checking Facts Before Building), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Script complete (Message + Audience + Channel)?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Finishing now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Great!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Production 1 next!"
+          }
+        },
+        {
+          "id": "c-3ict10-2-3",
+          "conceptTag": "ready-prod",
+          "conceptLabel": "Planning Credits Early",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Planning source credits",
+          "prompt": "As you gather pictures or sounds for your project, what should you write down right away?",
+          "contextCard": {
+            "badge": "Smart Habit",
+            "title": "Credits",
+            "body": "Don't forget where assets came from!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Where each image/sound came from so you can cite it cleanly!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Nothing.",
+              "isCorrect": false,
+              "wrongHintBrief": "Track sources as you go!"
+            }
+          ],
+          "positiveFeedback": "Pro creator habit!",
+          "missionConnection": "See you in Production 1!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-2-3-1",
+              "stepTitle": "Step 1 · Track early",
+              "question": "Why note sources while researching?",
+              "clue": "Easy citing.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Much faster than hunting for links at the end!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Harder.",
+                  "isRightDirection": false,
+                  "feedback": "Saves time!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Planning Credits Early), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to build Version 1?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Almost.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Scriptwriter",
+        "prompt": "What is your project's Message, Audience, and Channel?"
+      },
+      "sessionsRef": "Session 26 · Week 26",
+      "phase": "Block 8 · Session 26",
+      "introStory": "Great creators plan first! Who is your message for—Year 2 students, classmates, or families?",
+      "helperPoster": {
+        "title": "Project Script (Guion)",
+        "subtitle": "Answer 3 planning questions:",
+        "items": [
+          {
+            "label": "1. Message",
+            "detail": "What 1–3 key tips are you teaching?"
+          },
+          {
+            "label": "2. Audience",
+            "detail": "Year 2 kids? Classmates? Families?"
+          },
+          {
+            "label": "3. Channel",
+            "detail": "Google Slides, Infographic Poster, or Scratch animation?"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Targeting audience and channel; Researching accurate tips; Planning source credits"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Proyecto final II: producción 1",
+      "subtitle": "Build Version 1 of your resource and cite all sources and credits clearly!",
+      "accentColor": "emerald",
+      "icon": "Wrench",
+      "criterionIds": [
+        "3.10-prd"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict10-3-1",
+          "conceptTag": "cite-v1",
+          "conceptLabel": "Citing Sources in Version 1",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-prd",
+          "oaId": "LO 2",
+          "saberBasico": "Attributing sources ethically",
+          "prompt": "You added a cool robot icon from a Creative Commons site and a sound from Scratch Library. What MUST go at the bottom of your slide/project?",
+          "contextCard": {
+            "badge": "Attribution Check",
+            "title": "Production 1",
+            "body": "Honour creators!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A clear Credits line naming the site/creator and Scratch Library!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'From Google'.",
+              "isCorrect": false,
+              "wrongHintBrief": "Google is a search engine—name the real source!"
+            }
+          ],
+          "positiveFeedback": "Ethical creator! Credits belong in Version 1 from day one.",
+          "missionConnection": "Add your credits line now.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-3-1-1",
+              "stepTitle": "Step 1 · Why cite?",
+              "question": "Why not write 'From Google'?",
+              "clue": "Credit creator.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Name the actual site/creator who made it.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Too short.",
+                  "isRightDirection": false,
+                  "feedback": "Name the real source!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Citing Sources in Version 1), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Keeping text to **2–3 short bullets** per slide makes it...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Super easy for visitors to read!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Too empty.",
+                "isCorrect": false,
+                "wrongHintBrief": "Short + visual is best!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Clean layout!"
+          }
+        },
+        {
+          "id": "c-3ict10-3-2",
+          "conceptTag": "v1-done",
+          "conceptLabel": "Version 1 = Working Draft",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-prd",
+          "oaId": "LO 2",
+          "saberBasico": "Understanding iterative versions",
+          "prompt": "Does Version 1 have to be 100% finished and perfect today?",
+          "contextCard": {
+            "badge": "Iteration Mindset",
+            "title": "v1 → feedback → v2",
+            "body": "Feedback makes v2 shine!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "No—Version 1 gets your core message & credits built so a partner can give feedback for Version 2!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Yes, never change v1.",
+              "isCorrect": false,
+              "wrongHintBrief": "v1 is meant to grow into v2!"
+            }
+          ],
+          "positiveFeedback": "True maker mindset!",
+          "missionConnection": "Finish Version 1 neatly.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-3-2-1",
+              "stepTitle": "Step 1 · Why v1 then v2?",
+              "question": "What happens between v1 and v2?",
+              "clue": "Peer feedback!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Classmates help spot ways to make v2 even clearer.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Feedback!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Version 1 = Working Draft), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Version 1 saved safely?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Saving now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Save!"
+              }
+            ],
+            "positiveFeedback": "Great!",
+            "socraticMiniHint": "Version 2 next!"
+          }
+        },
+        {
+          "id": "c-3ict10-3-3",
+          "conceptTag": "contrast-v1",
+          "conceptLabel": "Readable Colours",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-prd",
+          "oaId": "LO 2",
+          "saberBasico": "High contrast readability",
+          "prompt": "Which text colour is easiest to read on a white slide?",
+          "contextCard": {
+            "badge": "Readability",
+            "title": "High contrast",
+            "body": "Think of visitors!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Dark navy or black text.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Light yellow text.",
+              "isCorrect": false,
+              "wrongHintBrief": "Yellow on white is invisible!"
+            }
+          ],
+          "positiveFeedback": "Sharp design eye!",
+          "missionConnection": "Ready for Production 2!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-3-3-1",
+              "stepTitle": "Step 1 · Contrast",
+              "question": "Why avoid light yellow on white?",
+              "clue": "Hard to read.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Low contrast disappears on projectors.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Too bright.",
+                  "isRightDirection": false,
+                  "feedback": "Use dark on light!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Readable Colours), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for peer feedback & v2?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Finishing v1.",
+                "isCorrect": false,
+                "wrongHintBrief": "Onward!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Builder",
+        "prompt": "What sources or helpers did you credit in Version 1?"
+      },
+      "sessionsRef": "Session 27 · Week 27",
+      "phase": "Block 8 · Session 27",
+      "introStory": "Time to build Version 1! Focus on clear tips, clean visuals, and proper credits.",
+      "helperPoster": {
+        "title": "Version 1 Checklist",
+        "subtitle": "Build cleanly today:",
+        "items": [
+          {
+            "label": "1. Clear Title",
+            "detail": "Hook your audience immediately."
+          },
+          {
+            "label": "2. 2–3 Key Tips",
+            "detail": "Short, readable bullets (no walls of text!)."
+          },
+          {
+            "label": "3. Credits",
+            "detail": "Cite Scratch Library, CC images, or classmates!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Attributing sources ethically; Understanding iterative versions; High contrast readability"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "Proyecto final III: producción 2",
+      "subtitle": "Exchange 2 Stars & 1 Wish with a partner and upgrade Version 1 into Version 2!",
+      "accentColor": "amber",
+      "icon": "Sparkles",
+      "criterionIds": [
+        "3.10-prd"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict10-4-1",
+          "conceptTag": "helpful-wish",
+          "conceptLabel": "Giving a Helpful Wish",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-prd",
+          "oaId": "LO 2",
+          "saberBasico": "Actionable peer feedback",
+          "prompt": "Your partner's poster has awesome drawings, but the password tip is tiny at the bottom. Which **Wish** helps them build Version 2?",
+          "contextCard": {
+            "badge": "Peer Feedback",
+            "title": "2 Stars & 1 Wish",
+            "body": "Be specific and kind."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Star 1: Cool lock drawing! Star 2: Clear title! Wish: Make the password tip bigger so everyone can read it.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Fix everything.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Be specific and encouraging!"
+            }
+          ],
+          "positiveFeedback": "Gold-standard feedback!",
+          "missionConnection": "Apply your partner's Wish to build v2.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-4-1-1",
+              "stepTitle": "Step 1 · Specific Wish",
+              "question": "Why suggest making the tip bigger?",
+              "clue": "Actionable.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Your partner knows the exact edit to make in v2!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Mean.",
+                  "isRightDirection": false,
+                  "feedback": "Kind + specific!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Giving a Helpful Wish), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Did you make at least 1 real improvement from v1 to **v2**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Editing v2 now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Upgrade to v2!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Looking sharp!"
+          }
+        },
+        {
+          "id": "c-3ict10-4-2",
+          "conceptTag": "team-credit",
+          "conceptLabel": "Crediting Your Partner",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-prd",
+          "oaId": "LO 2",
+          "saberBasico": "Thanking peer reviewers",
+          "prompt": "Can you add a tiny thank-you line in Credits for the classmate who helped review your project?",
+          "contextCard": {
+            "badge": "Collaboration",
+            "title": "Gratitude",
+            "body": "Great teammates thank helpers."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes—'Thanks to [First Name] for peer feedback!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Thanking helpers is awesome!"
+            }
+          ],
+          "positiveFeedback": "Generous teammate!",
+          "missionConnection": "Ready for Rehearsal & Safety Check!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-4-2-1",
+              "stepTitle": "Step 1 · Why thank?",
+              "question": "How does crediting helpers feel?",
+              "clue": "Appreciated!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Builds a warm, collaborative classroom.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Bad.",
+                  "isRightDirection": false,
+                  "feedback": "Builds community!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Crediting Your Partner), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Version 2 looking great?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Polishing.",
+                "isCorrect": false,
+                "wrongHintBrief": "Onward!"
+              }
+            ],
+            "positiveFeedback": "Great!",
+            "socraticMiniHint": "Session 29 next!"
+          }
+        },
+        {
+          "id": "c-3ict10-4-3",
+          "conceptTag": "backup-v2",
+          "conceptLabel": "Plan B Visual Check",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-prd",
+          "oaId": "LO 2",
+          "saberBasico": "Preparing visual backup",
+          "prompt": "If your project is a Scratch game, why is keeping a screenshot on your slide/card smart before Session 29?",
+          "contextCard": {
+            "badge": "Tech Prep",
+            "title": "Plan B",
+            "body": "In case Wi-Fi lags."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "You can still show and explain your work if Wi-Fi slows down!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No reason.",
+              "isCorrect": false,
+              "wrongHintBrief": "Smart backup!"
+            }
+          ],
+          "positiveFeedback": "Prepared presenter!",
+          "missionConnection": "See you in Session 29!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-4-3-1",
+              "stepTitle": "Step 1 · Plan B",
+              "question": "What does a screenshot protect against?",
+              "clue": "Wi-Fi lag.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Keeps your presentation smooth no matter what!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Smooth backup!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Plan B Visual Check), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for Rehearsal?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Almost.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Version 2",
+        "prompt": "What did you improve between Version 1 and Version 2?"
+      },
+      "sessionsRef": "Session 28 · Week 28",
+      "phase": "Block 8 · Session 28",
+      "introStory": "Two heads are better than one! Let's trade feedback and level up Version 1 into Version 2.",
+      "helperPoster": {
+        "title": "From v1 to v2",
+        "subtitle": "How to level up today:",
+        "items": [
+          {
+            "label": "1. Test Partner's v1",
+            "detail": "Give 2 Stars (praise) + 1 Wish (specific tip)."
+          },
+          {
+            "label": "2. Upgrade to v2",
+            "detail": "Make 1–2 real improvements from your partner's Wish!"
+          },
+          {
+            "label": "3. Recheck Credits",
+            "detail": "Make sure nothing got deleted."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Actionable peer feedback; Thanking peer reviewers; Preparing visual backup"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "Ensayo y presentación a la comunidad",
+      "subtitle": "Run the Safety & Permissions Checklist and rehearse your presentation with the rubric!",
+      "accentColor": "rose",
+      "icon": "Presentation",
+      "criterionIds": [
+        "3.10-prd",
+        "3.10-prs"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict10-5-1",
+          "conceptTag": "perm-check",
+          "conceptLabel": "Permissions & Zero PII Check",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-prd",
+          "oaId": "LO 2",
+          "saberBasico": "Pre-showcase safety and permissions audit",
+          "prompt": "During rehearsal, you notice your slide has your full surname AND a photo of a friend who didn't say yes. What MUST you fix before presenting?",
+          "contextCard": {
+            "badge": "Safety Checklist",
+            "title": "Session 29",
+            "body": "Zero PII + permissions!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Change to first name + Year 3 only, and remove/replace the friend's photo!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Present it anyway.",
+              "isCorrect": false,
+              "wrongHintBrief": "Always fix PII and permissions first!"
+            }
+          ],
+          "positiveFeedback": "Safety audit passed!",
+          "missionConnection": "Verify every slide before Session 30.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-5-1-1",
+              "stepTitle": "Step 1 · Why fix both?",
+              "question": "What two rules protect everyone?",
+              "clue": "Zero PII + Consent.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "First name only protects you; removing unpermitted photos protects friends.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Neither.",
+                  "isRightDirection": false,
+                  "feedback": "Zero PII + Consent!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Permissions & Zero PII Check), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Using the **rubric** during rehearsal helps you...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Spot any missing piece before the real presentation!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Get stressed.",
+                "isCorrect": false,
+                "wrongHintBrief": "Rubrics show you how to shine!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Smart prep!"
+          }
+        },
+        {
+          "id": "c-3ict10-5-2",
+          "conceptTag": "rehearse-voice",
+          "conceptLabel": "Speaking Clearly in English",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-prs",
+          "oaId": "LO 3",
+          "saberBasico": "Oral presentation skills",
+          "prompt": "During rehearsal, what helps visitors understand your English presentation best?",
+          "contextCard": {
+            "badge": "Speaking Tips",
+            "title": "Rehearsal",
+            "body": "Voice + eye contact."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Speak slowly, smile, look at your audience, and point to your visual!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Mumble super fast while staring at the floor.",
+              "isCorrect": false,
+              "wrongHintBrief": "Slow and clear wins!"
+            }
+          ],
+          "positiveFeedback": "Confident speaker!",
+          "missionConnection": "Practice once with a partner.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-5-2-1",
+              "stepTitle": "Step 1 · Good pace",
+              "question": "Why speak a little slower than usual?",
+              "clue": "Clarity.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Gives visitors time to hear and understand your ideas.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Boring.",
+                  "isRightDirection": false,
+                  "feedback": "Super clear!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Speaking Clearly in English), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Rehearsed your 60-second pitch?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Practising now.",
+                "isCorrect": false,
+                "wrongHintBrief": "You've got this!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Grand Finale next!"
+          }
+        },
+        {
+          "id": "c-3ict10-5-3",
+          "conceptTag": "ready-s30",
+          "conceptLabel": "Ready for Session 30!",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-prs",
+          "oaId": "LO 3",
+          "saberBasico": "Readiness for final showcase",
+          "prompt": "Tabs prepped, safety checked, and pitch rehearsed—ready for Session 30 Celebration & Closure?",
+          "contextCard": {
+            "badge": "Final Step",
+            "title": "Session 30",
+            "body": "Showtime!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's celebrate Year 3 ICT!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Almost.",
+              "isCorrect": false,
+              "wrongHintBrief": "You're ready!"
+            }
+          ],
+          "positiveFeedback": "See you at the Finale!",
+          "missionConnection": "Great work!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-5-3-1",
+              "stepTitle": "Step 1 · Checklist",
+              "question": "All 3 ready: Safety, Credits, Rehearsal?",
+              "clue": "Yes!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Cleared for Session 30!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No.",
+                  "isRightDirection": false,
+                  "feedback": "Ready!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Ready for Session 30!), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Excited for Session 30?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A bit nervous—and ready!",
+                "isCorrect": false,
+                "wrongHintBrief": "You've got this!"
+              }
+            ],
+            "positiveFeedback": "Shine bright!",
+            "socraticMiniHint": "Onward!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Rehearsed",
+        "prompt": "What is your 1-sentence opening Hook for your presentation?"
+      },
+      "sessionsRef": "Session 29 · Week 29",
+      "phase": "Block 8 · Session 29",
+      "introStory": "Dress rehearsal! Today we check permissions/zero PII and practice presenting calmly in English.",
+      "helperPoster": {
+        "title": "Rehearsal & Safety Check",
+        "subtitle": "Before Community Day:",
+        "items": [
+          {
+            "label": "1. Zero PII",
+            "detail": "First name only—no surnames, addresses, or emails!"
+          },
+          {
+            "label": "2. Permissions",
+            "detail": "Any classmate photo has permission (or show projects only)."
+          },
+          {
+            "label": "3. 60s Pitch",
+            "detail": "Smile → Hook → Show v2 / Demo → Top Tip!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Pre-showcase safety and permissions audit; Oral presentation skills; Readiness for final showcase"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "Cierre y compromisos de bienestar digital",
+      "subtitle": "Present your project, give kind peer feedback, and sign your Digital Well-Being Pledge for Year 4!",
+      "accentColor": "teal",
+      "icon": "Award",
+      "criterionIds": [
+        "3.10-prs",
+        "3.10-cur"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict10-6-1",
+          "conceptTag": "community-fb",
+          "conceptLabel": "Kind Community Feedback",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-prs",
+          "oaId": "LO 3",
+          "saberBasico": "Giving positive showcase feedback",
+          "prompt": "After watching a classmate's final presentation, which feedback note is kind and specific?",
+          "contextCard": {
+            "badge": "Showcase Walk",
+            "title": "Peer appreciation",
+            "body": "Be warm and specific."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I loved your Privacy Doors drawings and how clearly you explained Closed vs. Open!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Ok.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Share one specific thing you liked!"
+            }
+          ],
+          "positiveFeedback": "Warm, generous classmate!",
+          "missionConnection": "Leave 2 kind notes today.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-6-1-1",
+              "stepTitle": "Step 1 · Specific praise",
+              "question": "Why name the Privacy Doors drawing?",
+              "clue": "Proves you listened.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Shows genuine attention and makes your classmate proud.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Too long.",
+                  "isRightDirection": false,
+                  "feedback": "Specific = kind!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Kind Community Feedback), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Remember to thank visitors or classmates who listen to your presentation!",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Always!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Warm manners!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great host!"
+          }
+        },
+        {
+          "id": "c-3ict10-6-2",
+          "conceptTag": "wellbeing-pledge-y3",
+          "conceptLabel": "Your Digital Well-Being Pledge",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-cur",
+          "oaId": "LO 1",
+          "saberBasico": "Setting a personal well-being commitment",
+          "prompt": "As Year 3 ends, which **Digital Well-Being Pledge** will you keep over the summer and into **Year 4**?",
+          "contextCard": {
+            "badge": "Final Pledge",
+            "title": "Session 30",
+            "body": "Carry your best habits forward!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Keep screens off before bed, protect my Privacy Doors, and use kind words online!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Forget everything.",
+              "isCorrect": false,
+              "wrongHintBrief": "Keep your healthy habits!"
+            }
+          ],
+          "positiveFeedback": "Proud Year 3 ICT Graduate!",
+          "missionConnection": "Enjoy a balanced, creative summer.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-6-2-1",
+              "stepTitle": "Step 1 · Summer habits",
+              "question": "Why keep screen balance in summer?",
+              "clue": "Energy & joy!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "More time for outdoor play, rest, and safe fun.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Happy summer!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Your Digital Well-Being Pledge), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "In **Year 4 ICT**, you will build...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Digit Dash, Logic and Lore, and optional 3D tokens!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nothing.",
+                "isCorrect": false,
+                "wrongHintBrief": "Awesome Year 4 projects await!"
+              }
+            ],
+            "positiveFeedback": "So exciting!",
+            "socraticMiniHint": "Let's enter the Finale Studio!"
+          }
+        },
+        {
+          "id": "c-3ict10-6-3",
+          "conceptTag": "finale-studio-310",
+          "conceptLabel": "Unlocking the Year 3 Finale Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Portfolio & Project",
+          "criterionId": "3.10-prs",
+          "oaId": "LO 3",
+          "saberBasico": "Completing Year 3 ICT",
+          "prompt": "Ready to complete the final **Year 3 Digital Portfolio Studio**?",
+          "contextCard": {
+            "badge": "Grand Finale",
+            "title": "30 Sessions Done!",
+            "body": "Celebrate!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's review our Year 3 journey!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Skip.",
+              "isCorrect": false,
+              "wrongHintBrief": "Finish strong!"
+            }
+          ],
+          "positiveFeedback": "Congratulations, Year 3 ICT Graduate!",
+          "missionConnection": "Open the Studio below!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict10-6-3-1",
+              "stepTitle": "Step 1 · 3 pillars",
+              "question": "What 3 things did you check?",
+              "clue": "Portfolio, Production/Safety, Presentation.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "All 3!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict10-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking the Year 3 Finale Studio), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict10-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "See you in Year 4!",
+            "options": [
+              {
+                "id": "ra",
+                "text": "See you in Year 4!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Bye.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep shining!"
+              }
+            ],
+            "positiveFeedback": "Bravo!",
+            "socraticMiniHint": "Time for the Studio!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Year 3 Graduate",
+        "prompt": "What is your #1 Digital Well-Being Pledge for the summer and Year 4?"
+      },
+      "sessionsRef": "Session 30 · Week 30",
+      "phase": "Block 8 · Session 30",
+      "introStory": "Session 30—you completed all 30 weeks of Year 3 ICT! Celebrate, cheer on classmates, and make your personal pledge!",
+      "helperPoster": {
+        "title": "Year 3 ICT Complete!",
+        "subtitle": "30 Sessions of Growth:",
+        "items": [
+          {
+            "label": "Citizenship",
+            "detail": "Charter, Privacy Doors, Rings, Conflict Guide, S.I.F.T. & Pen Pals!"
+          },
+          {
+            "label": "Scratch Coding",
+            "detail": "Weather Watchers, Picture This!, Like Literally?"
+          },
+          {
+            "label": "Year 4 Next!",
+            "detail": "Keep your Digital Well-Being Pledge alive!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Giving positive showcase feedback; Setting a personal well-being commitment; Completing Year 3 ICT"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Year 3 Digital Portfolio Studio",
+    "subtitle": "Choose your showcase format and topic, and review your 3 Block 8 criteria.",
+    "intro": "Welcome to the 3-ICT-10 Grand Finale Studio! Review your Portfolio & Script, Production v2 & Safety Audit, and Community Presentation & Pledge.",
+    "formats": [
+      {
+        "id": "y3-slides",
+        "title": "Portfolio Slide Deck",
+        "subtitle": "Citizenship + 3 Scratch links + v2 resource",
+        "icon": "Presentation",
+        "strengths": "Clear 60s presentation."
+      },
+      {
+        "id": "y3-poster",
+        "title": "Community Awareness Poster",
+        "subtitle": "Visual infographic for Year 2 or families",
+        "icon": "FileText",
+        "strengths": "Great classroom wall display."
+      },
+      {
+        "id": "y3-scratch",
+        "title": "Interactive Scratch Guide",
+        "subtitle": "Animated citizenship tips in Scratch",
+        "icon": "Sparkles",
+        "strengths": "Interactive demo!"
+      }
+    ],
+    "topics": [
+      {
+        "id": "y3-privacy",
+        "title": "Privacy Doors & Passwords",
+        "globalHook": "Safety starts with strong locks.",
+        "personalHook": "Teach Year 2 what stays closed.",
+        "badge": "Safety",
+        "emoji": "🔐"
+      },
+      {
+        "id": "y3-kind",
+        "title": "Kindness & Conflict Steps",
+        "globalHook": "Kind words build community.",
+        "personalHook": "Share Emoji Power & 4-Step Guide.",
+        "badge": "Kindness",
+        "emoji": "🤝"
+      },
+      {
+        "id": "y3-cs",
+        "title": "My 3 Scratch Creations",
+        "globalHook": "Code expresses data & stories.",
+        "personalHook": "Showcase 3.1, 3.2, and 3.3!",
+        "badge": "Scratch",
+        "emoji": "💻"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-310-1",
+        "order": 1,
+        "title": "Portfolio & Script Plan (S25–S26)",
+        "instruction": "Check your curated work & script:",
+        "rubricDimensionId": "rub-cur",
+        "criterionId": "3.10-cur",
+        "tip": "Level 4: Citizenship + 3 Shared Scratch links + reflection + clear audience/channel script.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Citizenship + 3 Shared Scratch links + clear script & reflection",
+            "previewText": "Curated my best Citizenship work, 3 Shared Scratch links (3.1, 3.2, 3.3), growth reflection, and clear Message/Audience/Channel script!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Thoughtful curation.",
+            "imageSvgId": "g3-cur",
+            "attribution": "3-ICT-10 Studio · Curated"
+          },
+          {
+            "id": "s1-3",
+            "label": "Curated portfolio and clear script",
+            "previewText": "Included main projects and planned audience/channel.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Verify all 3 Scratch links are Shared for Level 4.",
+            "imageSvgId": "g3-cur",
+            "attribution": "3-ICT-10 Studio · Good Plan"
+          },
+          {
+            "id": "s1-2",
+            "label": "Missing Scratch links or unclear audience",
+            "previewText": "Only 1 item or vague script.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add all 3 Shared Scratch links and name your audience!",
+            "imageSvgId": "g3-prd",
+            "attribution": "3-ICT-10 Studio · Add links"
+          },
+          {
+            "id": "s1-1",
+            "label": "Unshared drafts or no plan",
+            "previewText": "Broken 404 links.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Click Share in Scratch and plan your script!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Fix links"
+          }
+        ]
+      },
+      {
+        "id": "sim-310-2",
+        "order": 2,
+        "title": "Production v2, Credits & Safety (S27–S29)",
+        "instruction": "Check your v2 edits, credits, and safety:",
+        "rubricDimensionId": "rub-prd",
+        "criterionId": "3.10-prd",
+        "tip": "Level 4: v1 → feedback → v2 upgrade, full credits, zero PII, photo permissions checked.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Upgraded v2 from feedback + full credits + zero PII",
+            "previewText": "Built v1, upgraded to v2 using my partner's Wish, credited all sources/helpers, and passed the Zero PII & Permissions check!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Safe & polished.",
+            "imageSvgId": "g3-prd",
+            "attribution": "3-ICT-10 Studio · Safe v2"
+          },
+          {
+            "id": "s2-3",
+            "label": "Built v2 with credits and safe content",
+            "previewText": "Improved v1 and checked safety/credits.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Double-check photo permissions & Plan B for Level 4.",
+            "imageSvgId": "g3-prd",
+            "attribution": "3-ICT-10 Studio · Audited"
+          },
+          {
+            "id": "s2-2",
+            "label": "Skipped v2 edits or missing credits",
+            "previewText": "Didn't apply feedback or wrote 'From Google'.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Apply 1 Wish to v2 and name real sources!",
+            "imageSvgId": "g3-cur",
+            "attribution": "3-ICT-10 Studio · Improve v2"
+          },
+          {
+            "id": "s2-1",
+            "label": "Leaks surname/PII or unpermitted photo",
+            "previewText": "Full surname or unapproved photo on slide.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Remove PII and unapproved photos immediately!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Safety fix"
+          }
+        ]
+      },
+      {
+        "id": "sim-310-3",
+        "order": 3,
+        "title": "Community Showcase & Pledge (S29–S30)",
+        "instruction": "Check your presentation & pledge:",
+        "rubricDimensionId": "rub-prs",
+        "criterionId": "3.10-prs",
+        "tip": "Level 4: rehearsed 60s pitch, clear English, kind peer notes, concrete Year 4 pledge.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Rehearsed 60s pitch + kind feedback + Year 4 pledge",
+            "previewText": "Presented clearly in English, left kind specific notes for classmates, and wrote my Digital Well-Being Pledge for Year 4!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Year 3 ICT Graduate!",
+            "imageSvgId": "g3-prs",
+            "attribution": "3-ICT-10 Studio · Graduate"
+          },
+          {
+            "id": "s3-3",
+            "label": "Clear presentation and personal pledge",
+            "previewText": "Presented project and set a well-being habit.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Give specific peer feedback for Level 4.",
+            "imageSvgId": "g3-prs",
+            "attribution": "3-ICT-10 Studio · Presenter"
+          },
+          {
+            "id": "s3-2",
+            "label": "Reads quietly without eye contact",
+            "previewText": "Mumbled off slide quickly.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Speak slowly, smile, and point to your visual!",
+            "imageSvgId": "g3-cur",
+            "attribution": "3-ICT-10 Studio · Speak clearly"
+          },
+          {
+            "id": "s3-1",
+            "label": "Unprepared or no pledge",
+            "previewText": "Skipped rehearsal and pledge.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Rehearse 60s and write 1 well-being pledge!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Rehearse"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 30 · Year 3 ICT Final Self-Assessment",
+      "dianaPrompt": "Rate yourself on your Year 3 ICT Finale:",
+      "dianaAxes": [
+        {
+          "id": "diana-cur",
+          "label": "Portfolio curation & script"
+        },
+        {
+          "id": "diana-prd",
+          "label": "v2 polish, credits & zero PII"
+        },
+        {
+          "id": "diana-prs",
+          "label": "Presentation & well-being pledge"
+        }
+      ],
+      "exitTicketPrompt": "Year 3 Graduation Takeaway: Which habit will you carry into Year 4?",
+      "exitTicketChoices": [
+        "Close Privacy Doors on PII and use strong secret passwords.",
+        "Pause before posting, use Emoji Power kindly, and S.I.F.T. sources.",
+        "Test Scratch code step by step and reset cleanly on Green Flag.",
+        "Balance screens with outdoor play and sleep!"
+      ]
+    }
+  }
+}

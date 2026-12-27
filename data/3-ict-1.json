@@ -1,0 +1,1433 @@
+{
+  "id": "3-ict-1",
+  "code": "3-ICT-1",
+  "title": "Healthy Habits & Digital Citizenship",
+  "subtitle": "Build our class Digital Charter, make healthy media choices, and outsmart attention thieves!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "3.º de Primaria · Year 3",
+  "trimester": "Term 1 · 3 sessions",
+  "sessionsCount": 3,
+  "thread": "Common Sense · Block 1 · Healthy Habits",
+  "mission": {
+    "badge": "Mission 3-ICT-1 · Digital Charter",
+    "headline": "Design Your Personal Anti-Distraction Infographic & Class Charter!",
+    "contextStory": "Welcome to Year 3 ICT! Once a week we meet for 45 minutes on our Chromebooks. In this first mission, we will create our class Digital Citizenship Charter, compare healthy vs. unhealthy media choices, and learn how to beat 'attention thieves' like autoplay and pop-ups!",
+    "challengeQuestion": "How can we stay focused, make healthy screen choices, and follow our class digital charter?",
+    "finalProductTitle": "Personal Anti-Distraction Infographic + Class Charter",
+    "finalProductDescription": "A simple 3-tip infographic showing how to pause autoplay, mute pop-ups, and balance screen time with offline fun.",
+    "emotionalPause": "Apps are designed to grab your attention! Taking one deep breath and closing extra tabs puts YOU back in charge.",
+    "campBaseNote": "Complete all 3 stations (Sessions 1–3) to unlock the Healthy Habits Studio."
+  },
+  "glossary": [
+    {
+      "term": "Digital Citizen",
+      "definition": "Someone who uses computers and the internet safely, kindly, and responsibly.",
+      "example": "Following our class charter on Chromebooks every week.",
+      "supportNote": "ES: Ciudadano digital"
+    },
+    {
+      "term": "Healthy Media Choice",
+      "definition": "Picking videos or games that teach, inspire, or relax us—and stopping on time.",
+      "example": "20 minutes of coding, then playing outside!",
+      "supportNote": "ES: Elección saludable de medios"
+    },
+    {
+      "term": "Attention Thief",
+      "definition": "An app trick (autoplay, red badges, pop-ups) trying to keep you staring at the screen.",
+      "example": "Autoplay starting the next video before you even decide.",
+      "supportNote": "ES: Ladrón de atención"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CS-DC",
+      "code": "CS-DC",
+      "title": "Common Sense · Digital Balance",
+      "description": "Agree on class digital norms, choose healthy media, and manage attention.",
+      "officialText": "Common Sense Grade 3: Build a digital charter, make healthy media choices, and outsmart attention thieves."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Self-Management & Collaboration",
+      "description": "Collaborate on class agreements and self-regulate screen focus.",
+      "officialText": "IB PYP ATL: Collaboration, self-awareness, and self-management."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Digital Well-Being (Year 3)",
+      "description": "Use Chromebooks responsibly and balance digital activity with rest and play.",
+      "officialText": "LOMLOE CD (3.º Primaria): Adopt healthy and safe digital habits."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.1-cha",
+      "competencyId": "CS-DC",
+      "oaId": "LO 1 · Class Digital Charter",
+      "oaTitle": "Agree on safe, kind Chromebook habits",
+      "saberBasico": "Care for Chromebooks, ask before clicking, and be kind online.",
+      "block": "Block 1 · S1",
+      "descriptors": [
+        "CC1",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Rushing onto Chromebooks without agreed care rules.",
+      "teacherInterventionTip": "Sign the 4-rule class charter together in Session 1."
+    },
+    {
+      "id": "3.1-med",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 2 · Healthy Media Choices",
+      "oaTitle": "Tell healthy media choices from unhealthy ones",
+      "saberBasico": "Balancing screen time with sleep, outdoor play, and reading.",
+      "block": "Block 1 · S2",
+      "descriptors": [
+        "CPSAA1",
+        "CPSAA2"
+      ],
+      "classroomRisk": "Thinking 'healthy' means zero screens ever.",
+      "teacherInterventionTip": "Emphasise balance: What, When, and How Much."
+    },
+    {
+      "id": "3.1-att",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 3 · Outsmarting Attention Thieves",
+      "oaTitle": "Spot and stop digital distractors",
+      "saberBasico": "Turning off autoplay, closing extra tabs, and setting a timer.",
+      "block": "Block 1 · S3",
+      "descriptors": [
+        "CPSAA1",
+        "CD4"
+      ],
+      "classroomRisk": "Getting pulled into autoplay loops.",
+      "teacherInterventionTip": "Practice pausing 3 seconds when a 'Next Video' countdown appears."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-cha",
+      "criterionId": "3.1-cha",
+      "dimension": "Class Digital Charter (S1)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Ignores Chromebook rules."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Follows rules with reminders."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Follows and explains our Digital Charter."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Models Digital Charter care and helps classmates."
+        }
+      ]
+    },
+    {
+      "id": "rub-med",
+      "criterionId": "3.1-med",
+      "dimension": "Healthy Media Choices (S2)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Makes unbalanced screen choices."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Spots obvious healthy habits."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Distinguishes healthy vs. unhealthy media habits."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Builds a balanced personal media plan with clear offline time."
+        }
+      ]
+    },
+    {
+      "id": "rub-att",
+      "criterionId": "3.1-att",
+      "dimension": "Beating Attention Thieves (S3)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Gets hooked by autoplay/pop-ups."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Notices distractors after prompting."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Identifies attention thieves and picks smart focus strategies."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Creates a clear anti-distraction infographic with 3+ practical tricks."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Our Digital Citizenship Charter",
+      "subtitle": "Agree on how we care for our Chromebooks and treat each other online.",
+      "accentColor": "sky",
+      "icon": "ShieldCheck",
+      "criterionIds": [
+        "3.1-cha"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict1-1-1",
+          "conceptTag": "chromebook-care",
+          "conceptLabel": "Caring for Chromebooks",
+          "type": "multiple_choice",
+          "typeLabel": "Healthy Habits",
+          "criterionId": "3.1-cha",
+          "oaId": "LO 1",
+          "saberBasico": "Chromebook physical care",
+          "prompt": "You need to carry your Chromebook from your desk to the charging cart. What is the safest way?",
+          "contextCard": {
+            "badge": "ICT Lab",
+            "title": "20' + 20' session",
+            "body": "Keep our class Chromebooks safe all year!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Close the lid gently and carry it with TWO hands.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Hold it by the open screen with one hand while running.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never carry by the screen—it can crack!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Lid closed + two hands = zero accidents.",
+          "missionConnection": "Follow this rule every week.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict1-1-1-1",
+              "stepTitle": "Step 1 · Safe carrying",
+              "question": "Why close the lid and use two hands?",
+              "clue": "Protects screen.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Keeps the screen and hinges safe from drops.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Makes it heavier.",
+                  "isRightDirection": false,
+                  "feedback": "Protects the screen!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict1-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Caring for Chromebooks), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict1-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Should you keep water bottles right next to your Chromebook keyboard?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—keep drinks far away from keyboards!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, right on top.",
+                "isCorrect": false,
+                "wrongHintBrief": "Spills ruin keyboards!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great lab habit!"
+          }
+        },
+        {
+          "id": "c-3ict1-1-2",
+          "conceptTag": "weird-popup",
+          "conceptLabel": "When Something Weird Pops Up",
+          "type": "multiple_choice",
+          "typeLabel": "Healthy Habits",
+          "criterionId": "3.1-cha",
+          "oaId": "LO 1",
+          "saberBasico": "Asking the teacher on weird pop-ups",
+          "prompt": "A strange pop-up appears on your Chromebook screen. What does our Digital Charter say?",
+          "contextCard": {
+            "badge": "Charter Rule #4",
+            "title": "Unexpected pop-up",
+            "body": "Don't click randomly!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Freeze, don't click it, and raise your hand to tell the teacher.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Click 'YES' 10 times to make it go away.",
+              "isCorrect": false,
+              "wrongHintBrief": "Clicking can open unsafe pages!"
+            }
+          ],
+          "positiveFeedback": "Awesome Charter follower!",
+          "missionConnection": "Always ask an adult.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict1-1-2-1",
+              "stepTitle": "Step 1 · Why not click?",
+              "question": "What happens if you click a strange pop-up?",
+              "clue": "More pop-ups.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It could open an unsafe site.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Fixes it.",
+                  "isRightDirection": false,
+                  "feedback": "Ask the teacher!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict1-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (When Something Weird Pops Up), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict1-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Being a good **Digital Citizen** means being...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Safe, kind, and responsible online.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Loud and careless.",
+                "isCorrect": false,
+                "wrongHintBrief": "Safe, kind, and responsible!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Charter signed!"
+          }
+        },
+        {
+          "id": "c-3ict1-1-3",
+          "conceptTag": "stay-on-task",
+          "conceptLabel": "Staying on Mission",
+          "type": "multiple_choice",
+          "typeLabel": "Healthy Habits",
+          "criterionId": "3.1-cha",
+          "oaId": "LO 1",
+          "saberBasico": "Focused Chromebook use",
+          "prompt": "During our 45-minute ICT lesson, why do we keep only today's mission tab open?",
+          "contextCard": {
+            "badge": "Focus Tip",
+            "title": "1 lesson per week",
+            "body": "Make every minute count!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "So we finish our mission, learn well, and don't slow down the Chromebook.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because Chromebooks explode with 2 tabs.",
+              "isCorrect": false,
+              "wrongHintBrief": "Staying on task helps you learn!"
+            }
+          ],
+          "positiveFeedback": "Focused Year 3 coder!",
+          "missionConnection": "One mission tab at a time.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict1-1-3-1",
+              "stepTitle": "Step 1 · Why 1 tab?",
+              "question": "How does 1 mission tab help?",
+              "clue": "Focus.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Keeps your brain focused on today's goal.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Focus!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict1-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Staying on Mission), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict1-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to sign our Class Digital Charter?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "We're a team!"
+              }
+            ],
+            "positiveFeedback": "Welcome to ICT 3!",
+            "socraticMiniHint": "Great start!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Charter",
+        "prompt": "Which rule in our Digital Charter is most important to you?"
+      },
+      "sessionsRef": "Session 1 · Week 1",
+      "phase": "Block 1 · Session 1",
+      "introStory": "Welcome to Year 3 ICT! Let's build our class Digital Citizenship Charter together!",
+      "helperPoster": {
+        "title": "Class Digital Charter",
+        "subtitle": "4 rules for every ICT lesson:",
+        "items": [
+          {
+            "label": "1. Gentle Hands",
+            "detail": "Carry Chromebooks with 2 hands and keep drinks away."
+          },
+          {
+            "label": "2. Stay on Task",
+            "detail": "Only open the links/tabs for today's mission."
+          },
+          {
+            "label": "3. Be Kind",
+            "detail": "Use polite words in every comment."
+          },
+          {
+            "label": "4. Ask an Adult",
+            "detail": "Stop and tell the teacher if something weird pops up."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Chromebook physical care; Asking the teacher on weird pop-ups; Focused Chromebook use"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Making Healthy Media Choices",
+      "subtitle": "Tell healthy screen habits from unhealthy ones using What, When, and How Much.",
+      "accentColor": "emerald",
+      "icon": "Heart",
+      "criterionIds": [
+        "3.1-med"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict1-2-1",
+          "conceptTag": "healthy-vs-not",
+          "conceptLabel": "Healthy vs. Unhealthy Choice",
+          "type": "multiple_choice",
+          "typeLabel": "Healthy Habits",
+          "criterionId": "3.1-med",
+          "oaId": "LO 2",
+          "saberBasico": "Evaluating media choices",
+          "prompt": "Compare Choice A: *'Watch 3 hours of random videos in bed at 11 PM'* vs. Choice B: *'Code Scratch for 25 minutes after school, then play soccer outside.'* Which is healthy?",
+          "contextCard": {
+            "badge": "Media Balance",
+            "title": "Compare A vs. B",
+            "body": "Think about sleep and movement."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Choice B—balanced, creative, and leaves time for outdoor play and sleep!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Choice A—late-night 3-hour scrolling.",
+              "isCorrect": false,
+              "wrongHintBrief": "Late screens hurt sleep and energy!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Balance = happy brain and body.",
+          "missionConnection": "Aim for Choice B habits.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict1-2-1-1",
+              "stepTitle": "Step 1 · Why Choice B?",
+              "question": "What two healthy things does Choice B include?",
+              "clue": "Creativity + movement.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Creative coding + outdoor play + good sleep.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "All-night screens.",
+                  "isRightDirection": false,
+                  "feedback": "Balance!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict1-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Healthy vs. Unhealthy Choice), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict1-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Is watching a cool nature video with your family a healthy media choice?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Shared, calm, and educational.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Great shared media!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Healthy choice!"
+          }
+        },
+        {
+          "id": "c-3ict1-2-2",
+          "conceptTag": "body-signal",
+          "conceptLabel": "Listening to Your Body",
+          "type": "multiple_choice",
+          "typeLabel": "Healthy Habits",
+          "criterionId": "3.1-med",
+          "oaId": "LO 2",
+          "saberBasico": "Recognising screen fatigue",
+          "prompt": "Your eyes feel tired and your legs feel fidgety after using a tablet. What is your body asking for?",
+          "contextCard": {
+            "badge": "Body Clues",
+            "title": "Tired eyes",
+            "body": "Listen to your body."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A screen break: drink water, stretch, and look out the window!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Turn the brightness up to 100%.",
+              "isCorrect": false,
+              "wrongHintBrief": "Take a break!"
+            }
+          ],
+          "positiveFeedback": "Great self-awareness!",
+          "missionConnection": "Take breaks when your body asks.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict1-2-2-1",
+              "stepTitle": "Step 1 · Break time",
+              "question": "What helps tired eyes?",
+              "clue": "Looking far away + rest.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Resting eyes and moving your body.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "More screen.",
+                  "isRightDirection": false,
+                  "feedback": "Rest!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict1-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Listening to Your Body), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict1-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Setting a **timer** before starting a game helps you...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Stop on time without arguing!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Play forever.",
+                "isCorrect": false,
+                "wrongHintBrief": "Timers help you stop on time!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Smart habit!"
+          }
+        },
+        {
+          "id": "c-3ict1-2-3",
+          "conceptTag": "bedtime-rule",
+          "conceptLabel": "Bedtime Screen Rule",
+          "type": "multiple_choice",
+          "typeLabel": "Healthy Habits",
+          "criterionId": "3.1-med",
+          "oaId": "LO 2",
+          "saberBasico": "Protecting sleep from screens",
+          "prompt": "Why is turning screens off **30 minutes before bedtime** a great healthy habit?",
+          "contextCard": {
+            "badge": "Sleep Science",
+            "title": "Restful nights",
+            "body": "Bright screens wake your brain up."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It helps your brain calm down so you fall asleep easily and feel great tomorrow.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because tablets melt in the dark.",
+              "isCorrect": false,
+              "wrongHintBrief": "Helps your brain rest!"
+            }
+          ],
+          "positiveFeedback": "Healthy sleeper!",
+          "missionConnection": "Keep devices out of bed.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict1-2-3-1",
+              "stepTitle": "Step 1 · Sleep & screens",
+              "question": "What does bright screen light do right before bed?",
+              "clue": "Wakes brain.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Tricks your brain into thinking it's still daytime.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Makes you taller.",
+                  "isRightDirection": false,
+                  "feedback": "Calms brain when off!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict1-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Bedtime Screen Rule), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict1-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to outsmart Attention Thieves in Station 3?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Not yet.",
+                "isCorrect": false,
+                "wrongHintBrief": "Onward!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Balance",
+        "prompt": "What is one offline activity you love doing after screen time?"
+      },
+      "sessionsRef": "Session 2 · Week 2",
+      "phase": "Block 1 · Session 2",
+      "introStory": "Screens can be awesome for learning and fun—as long as we balance them with sleep, family, and outdoor play!",
+      "helperPoster": {
+        "title": "Healthy Media Check",
+        "subtitle": "Ask 3 questions:",
+        "items": [
+          {
+            "label": "WHAT?",
+            "detail": "Is it fun, creative, or educational—and safe for Year 3?"
+          },
+          {
+            "label": "WHEN?",
+            "detail": "After homework/chores and NOT right before sleep!"
+          },
+          {
+            "label": "HOW MUCH?",
+            "detail": "Set a timer so there's time to play outside too."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Evaluating media choices; Recognising screen fatigue; Protecting sleep from screens"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Outsmarting Attention Thieves",
+      "subtitle": "Spot autoplay, red notification dots, and pop-ups—and build your Anti-Distraction Infographic!",
+      "accentColor": "amber",
+      "icon": "Zap",
+      "criterionIds": [
+        "3.1-att",
+        "3.1-med"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict1-3-1",
+          "conceptTag": "autoplay-thief",
+          "conceptLabel": "Beating Autoplay",
+          "type": "multiple_choice",
+          "typeLabel": "Healthy Habits",
+          "criterionId": "3.1-att",
+          "oaId": "LO 3",
+          "saberBasico": "Identifying autoplay as an attention thief",
+          "prompt": "You finish one short animal video, and a giant circle counts down *'Next video in 5... 4... 3...'* What is this Attention Thief trying to do?",
+          "contextCard": {
+            "badge": "Video App",
+            "title": "Countdown circle",
+            "body": "Autoplay never wants you to stop."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Keep you watching video after video without stopping to decide!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Help you finish your homework.",
+              "isCorrect": false,
+              "wrongHintBrief": "Autoplay tries to keep you glued to the screen!"
+            }
+          ],
+          "positiveFeedback": "Thief caught! Turn off autoplay or press Pause right away.",
+          "missionConnection": "Put 'Turn off Autoplay' on your infographic!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict1-3-1-1",
+              "stepTitle": "Step 1 · Why countdown?",
+              "question": "Does autoplay ask if you're tired or have homework?",
+              "clue": "No!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It plays the next video automatically so you keep watching.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Press pause!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict1-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Beating Autoplay), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict1-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What is a bright red circle with `9+` on an app icon?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A notification badge trying to grab your attention!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A free pizza.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's an attention-grabbing badge!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Ignore the red dot!"
+          }
+        },
+        {
+          "id": "c-3ict1-3-2",
+          "conceptTag": "infographic-tips",
+          "conceptLabel": "Your Anti-Distraction Infographic",
+          "type": "multiple_choice",
+          "typeLabel": "Healthy Habits",
+          "criterionId": "3.1-att",
+          "oaId": "LO 3",
+          "saberBasico": "Creating anti-distraction strategies",
+          "prompt": "Which 3 tips make the BEST **Anti-Distraction Infographic** (Block 1 product)?",
+          "contextCard": {
+            "badge": "Block 1 Product",
+            "title": "Infographic",
+            "body": "Clear, visual, and practical."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "1) Turn off Autoplay, 2) Close extra tabs, 3) Set a timer & take offline breaks!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "1) Open 20 tabs, 2) Leave sound on max, 3) Never pause.",
+              "isCorrect": false,
+              "wrongHintBrief": "Those are distractions!"
+            }
+          ],
+          "positiveFeedback": "Awesome infographic plan!",
+          "missionConnection": "Share your 3 tips at home too.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict1-3-2-1",
+              "stepTitle": "Step 1 · Best tips",
+              "question": "Why are those 3 tips great?",
+              "clue": "Actionable.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Anyone can use them immediately to stay focused.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Confusing.",
+                  "isRightDirection": false,
+                  "feedback": "Clear & practical!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict1-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Your Anti-Distraction Infographic), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict1-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Closing extra browser tabs helps you...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Focus on one thing without getting distracted!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Lose your work.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep only your mission tab!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Focus master!"
+          }
+        },
+        {
+          "id": "c-3ict1-3-3",
+          "conceptTag": "ready-studio-31",
+          "conceptLabel": "Unlocking Block 1 Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Healthy Habits",
+          "criterionId": "3.1-med",
+          "oaId": "LO 2",
+          "saberBasico": "Synthesising Block 1",
+          "prompt": "Ready to review your **Class Charter, Healthy Choices, and Anti-Distraction Infographic** in the Studio?",
+          "contextCard": {
+            "badge": "Block 1 Complete",
+            "title": "Studio Ready",
+            "body": "3 sessions done!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's enter the Studio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's review!"
+            }
+          ],
+          "positiveFeedback": "Off to the Studio!",
+          "missionConnection": "Great job in 3-ICT-1!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict1-3-3-1",
+              "stepTitle": "Step 1 · Unit 1 trio",
+              "question": "Name our 3 Block 1 topics.",
+              "clue": "Charter, Healthy Media, Attention Thieves.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Class Charter, Healthy Media Choices, and Outsmarting Attention Thieves!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only games.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict1-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking Block 1 Studio), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict1-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Focus Pro",
+        "prompt": "What is your #1 trick to beat Attention Thieves?"
+      },
+      "sessionsRef": "Session 3 · Week 3",
+      "phase": "Block 1 · Session 3",
+      "introStory": "Aha! Why did 5 minutes of videos turn into 40 minutes?! Meet the **Attention Thieves**—and how to beat them!",
+      "helperPoster": {
+        "title": "Beat the Attention Thieves",
+        "subtitle": "3 tricks for your infographic:",
+        "items": [
+          {
+            "label": "1. Turn Off Autoplay",
+            "detail": "YOU decide when to stop, not the 'Next in 5s' clock!"
+          },
+          {
+            "label": "2. Ignore Red Dots",
+            "detail": "Red notification badges are bait to make you click."
+          },
+          {
+            "label": "3. Use a Timer",
+            "detail": "When the bell rings, close the lid!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Identifying autoplay as an attention thief; Creating anti-distraction strategies; Synthesising Block 1"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Healthy Habits & Focus Studio",
+    "subtitle": "Choose your infographic format and focus, and review your 3 Block 1 habits.",
+    "intro": "Welcome to the 3-ICT-1 Studio! Review your Class Digital Charter, Healthy Media Choices, and Anti-Distraction Infographic.",
+    "formats": [
+      {
+        "id": "infographic",
+        "title": "Anti-Distraction Infographic",
+        "subtitle": "3 visual tricks to beat attention thieves",
+        "icon": "Zap",
+        "strengths": "Clear desk reminder."
+      },
+      {
+        "id": "charter-card",
+        "title": "Class Charter Card",
+        "subtitle": "4 Chromebook care & kindness rules",
+        "icon": "ShieldCheck",
+        "strengths": "Great lab habit."
+      },
+      {
+        "id": "balance-plan",
+        "title": "Healthy Media Plan",
+        "subtitle": "What, When, and How Much checklist",
+        "icon": "Heart",
+        "strengths": "Home-school balance."
+      }
+    ],
+    "topics": [
+      {
+        "id": "y3-autoplay",
+        "title": "Beating Autoplay",
+        "globalHook": "Autoplay counts down fast.",
+        "personalHook": "Pause and turn off autoplay.",
+        "badge": "Focus",
+        "emoji": "⏸️"
+      },
+      {
+        "id": "y3-sleep",
+        "title": "Bedtime Screen Balance",
+        "globalHook": "Sleep keeps brains sharp.",
+        "personalHook": "Screens off 30 min before bed.",
+        "badge": "Sleep",
+        "emoji": "🌙"
+      },
+      {
+        "id": "y3-lab",
+        "title": "Chromebook Lab Care",
+        "globalHook": "Shared tools need gentle hands.",
+        "personalHook": "Two hands, 1 tab, ask on pop-ups.",
+        "badge": "Charter",
+        "emoji": "💻"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-31-1",
+        "order": 1,
+        "title": "Class Digital Charter (S1)",
+        "instruction": "Check your Chromebook & lab habits:",
+        "rubricDimensionId": "rub-cha",
+        "criterionId": "3.1-cha",
+        "tip": "Level 4: 2-hand carry, 1 mission tab, freezes & asks teacher on weird pop-ups.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "2-hand carry + 1 tab + asks adult on pop-ups",
+            "previewText": "I carry my Chromebook with 2 hands, stay on our mission tab, use kind words, and ask the teacher on weird pop-ups.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Model Digital Citizen.",
+            "imageSvgId": "g3-cha",
+            "attribution": "3-ICT-1 Studio · Charter Star"
+          },
+          {
+            "id": "s1-3",
+            "label": "Follows class Chromebook rules",
+            "previewText": "I handle my Chromebook carefully and stay on task.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Remember to freeze & ask on pop-ups for Level 4.",
+            "imageSvgId": "g3-cha",
+            "attribution": "3-ICT-1 Studio · Good Citizen"
+          },
+          {
+            "id": "s1-2",
+            "label": "Needs reminders about extra tabs",
+            "previewText": "I sometimes open extra tabs when bored.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Keep only 1 mission tab open!",
+            "imageSvgId": "g3-att",
+            "attribution": "3-ICT-1 Studio · Stay on task"
+          },
+          {
+            "id": "s1-1",
+            "label": "Carries by screen or clicks random pop-ups",
+            "previewText": "I hold the screen or click pop-ups fast.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Lid closed, 2 hands, never click weird pop-ups!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Charter check"
+          }
+        ]
+      },
+      {
+        "id": "sim-31-2",
+        "order": 2,
+        "title": "Healthy Media Choices (S2)",
+        "instruction": "Check your screen balance:",
+        "rubricDimensionId": "rub-med",
+        "criterionId": "3.1-med",
+        "tip": "Level 4: uses What/When/How Much, sets timer, screens off 30 min before bed.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "What/When/How Much + timer + offline play + sleep",
+            "previewText": "I pick creative/fun media, use a timer, play outside daily, and turn screens off 30 min before bed.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Healthy balance.",
+            "imageSvgId": "g3-med",
+            "attribution": "3-ICT-1 Studio · Balanced"
+          },
+          {
+            "id": "s2-3",
+            "label": "Balances screens with offline play",
+            "previewText": "I take breaks and play outside after screen time.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add a timer & bedtime rule for Level 4.",
+            "imageSvgId": "g3-med",
+            "attribution": "3-ICT-1 Studio · Healthy"
+          },
+          {
+            "id": "s2-2",
+            "label": "Plays until tired eyes",
+            "previewText": "I keep playing even when my eyes feel tired.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Stretch and look out the window!",
+            "imageSvgId": "g3-att",
+            "attribution": "3-ICT-1 Studio · Take breaks"
+          },
+          {
+            "id": "s2-1",
+            "label": "Late-night scrolling in bed",
+            "previewText": "I watch videos late at night in bed.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Keep screens out of bedtime!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Protect sleep"
+          }
+        ]
+      },
+      {
+        "id": "sim-31-3",
+        "order": 3,
+        "title": "Outsmarting Attention Thieves (S3)",
+        "instruction": "Check your anti-distraction infographic:",
+        "rubricDimensionId": "rub-att",
+        "criterionId": "3.1-att",
+        "tip": "Level 4: turns off autoplay, ignores red dots, closes extra tabs, uses timer.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Autoplay off + ignores red dots + 1 tab + timer",
+            "previewText": "My infographic clearly shows how to beat autoplay, ignore red notification dots, and use a timer!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Focus champion.",
+            "imageSvgId": "g3-att",
+            "attribution": "3-ICT-1 Studio · Focus Pro"
+          },
+          {
+            "id": "s3-3",
+            "label": "Spots autoplay and uses focus tips",
+            "previewText": "I notice attention thieves and close extra tabs.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add red dots & timer to your infographic for Level 4.",
+            "imageSvgId": "g3-att",
+            "attribution": "3-ICT-1 Studio · Focus"
+          },
+          {
+            "id": "s3-2",
+            "label": "Lets autoplay play 5 extra videos",
+            "previewText": "I notice autoplay, though I let it keep playing.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Press Pause when the countdown starts!",
+            "imageSvgId": "g3-med",
+            "attribution": "3-ICT-1 Studio · Press pause"
+          },
+          {
+            "id": "s3-1",
+            "label": "Clicks every red dot and pop-up",
+            "previewText": "I tap every badge and notification.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Red dots are bait—ignore them!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Beat thieves"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 3 · 3-ICT-1 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 skills of Unit 1:",
+      "dianaAxes": [
+        {
+          "id": "diana-cha",
+          "label": "Class Digital Charter"
+        },
+        {
+          "id": "diana-med",
+          "label": "Healthy media balance"
+        },
+        {
+          "id": "diana-att",
+          "label": "Beating attention thieves"
+        }
+      ],
+      "exitTicketPrompt": "Which tip from your infographic will you try today?",
+      "exitTicketChoices": [
+        "Turn off autoplay so I choose when to stop.",
+        "Ignore red notification dots.",
+        "Close extra tabs and use a timer.",
+        "Carry my Chromebook gently with two hands."
+      ]
+    }
+  }
+}

@@ -1,0 +1,1051 @@
+{
+  "id": "3-ict-7",
+  "code": "3-ict-7",
+  "title": "Weather Watchers (Experience CS 3.1)",
+  "subtitle": "Think like a meteorologist: collect real weather data and build an interactive Scratch weather chart!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "3.º de Primaria · Year 3",
+  "trimester": "Term 2 · 2 sessions",
+  "sessionsCount": 2,
+  "thread": "Experience CS (Raspberry Pi Foundation) · Data & Charts",
+  "mission": {
+    "badge": "Mission 3-ICT-7 · Experience CS 3.1",
+    "headline": "Collect Weather Data & Code an Interactive Scratch Weather Chart!",
+    "contextStory": "Welcome to Block 7: Experience CS (Raspberry Pi Foundation)! In 2 focused sessions (S19–S20), you become a Weather Watcher: you will record real weather observations (Sunny, Cloudy, Rainy, Windy) and code an interactive Scratch chart where sprites/bars show your data and explain it when clicked!",
+    "challengeQuestion": "How can we collect accurate weather data and represent it as an interactive chart in Scratch?",
+    "finalProductTitle": "Interactive Scratch Weather Chart",
+    "finalProductDescription": "A Scratch project displaying collected weather data with clear labels, bar/sprite heights matching the counts, and clickable/Flag explanations.",
+    "emotionalPause": "First Scratch coding unit in Year 3! Test one block at a time—if a bar looks the wrong height, adjust the number calmly.",
+    "campBaseNote": "Complete both stations (Sessions 19–20) to unlock the Weather Watchers Studio."
+  },
+  "glossary": [
+    {
+      "term": "Data & Tally",
+      "definition": "Facts or numbers we collect by observing—like counting 3 Sunny days and 2 Rainy days.",
+      "example": "Monday: Sunny, Tuesday: Rainy, Wednesday: Sunny = 2 Sunny!",
+      "supportNote": "ES: Datos y recuento"
+    },
+    {
+      "term": "Bar Chart / Graph",
+      "definition": "A visual picture where taller bars show bigger numbers so you can compare data fast.",
+      "example": "Sunny bar (3) is taller than Rainy bar (1).",
+      "supportNote": "ES: Gráfico de barras"
+    },
+    {
+      "term": "Interactive Sprite",
+      "definition": "A Scratch character or bar that speaks (`say`) or plays a sound when clicked (`when this sprite clicked`).",
+      "example": "Clicking the Rain Cloud says: 'We had 2 rainy days!'",
+      "supportNote": "ES: Objeto interactivo en Scratch"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "EXP-CS",
+      "code": "EXP-CS",
+      "title": "Experience CS · Data Representation",
+      "description": "Collect real-world weather data and represent it visually in Scratch.",
+      "officialText": "Experience CS 3.1 (Raspberry Pi Foundation): Collect weather data and build an interactive chart."
+    },
+    {
+      "id": "LOMLOE-STEM",
+      "code": "STEM / Maths",
+      "title": "Data Collection & Bar Charts",
+      "description": "Record observations accurately and match bar heights to data counts.",
+      "officialText": "LOMLOE STEM (3.º Primaria): Collect, count, and represent simple weather data."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Digital Creation (Scratch)",
+      "description": "Build and present an interactive Scratch data project.",
+      "officialText": "LOMLOE CD (3.º Primaria): Create and present interactive digital charts."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.7-dat",
+      "competencyId": "LOMLOE-STEM",
+      "oaId": "LO 1 · Weather Data Collection",
+      "oaTitle": "Observe and record weather data accurately",
+      "saberBasico": "Counting Sunny/Cloudy/Rainy/Windy days clearly in a tally table.",
+      "block": "Experience CS 3.1 · S19",
+      "descriptors": [
+        "STEM1",
+        "STEM2"
+      ],
+      "classroomRisk": "Guessing numbers instead of using real recorded weather.",
+      "teacherInterventionTip": "Use our 5-day Bilbao weather log on the board!"
+    },
+    {
+      "id": "3.7-cht",
+      "competencyId": "EXP-CS",
+      "oaId": "LO 2 · Interactive Scratch Chart",
+      "oaTitle": "Build a Scratch chart matching data with clickable sprites",
+      "saberBasico": "Proportional bar/sprite heights (`set size` / drawn bars) + `when this sprite clicked` + `say`.",
+      "block": "Experience CS 3.1 · S20",
+      "descriptors": [
+        "CD3",
+        "CCL1"
+      ],
+      "classroomRisk": "Making Rainy (1 day) taller than Sunny (4 days).",
+      "teacherInterventionTip": "Check bar heights visually against the tally table!"
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-dat",
+      "criterionId": "3.7-dat",
+      "dimension": "Weather Data Collection (S19)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "No data recorded."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Partial tally with missing labels."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Accurate weather tally table with clear categories."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Accurate multi-day weather log with clear totals ready for Scratch."
+        }
+      ]
+    },
+    {
+      "id": "rub-cht",
+      "criterionId": "3.7-cht",
+      "dimension": "Interactive Scratch Chart (S20)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Chart doesn't match data or has no interactivity."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Shows bars, missing click interaction."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Bar heights match data and sprites explain counts on click."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Polished interactive chart with matching heights, sound/costumes, and clear presentation!"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Weather Watchers (1/2)",
+      "subtitle": "Think like a meteorologist: observe and tally real weather data cleanly.",
+      "accentColor": "sky",
+      "icon": "CloudSun",
+      "criterionIds": [
+        "3.7-dat"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict7-1-1",
+          "conceptTag": "tally-check",
+          "conceptLabel": "Checking Weather Totals",
+          "type": "multiple_choice",
+          "typeLabel": "Data & Scratch",
+          "criterionId": "3.7-dat",
+          "oaId": "LO 1",
+          "saberBasico": "Verifying weather tally counts",
+          "prompt": "You recorded 5 school days of weather: 2 Sunny, 2 Cloudy, 1 Rainy. What should the total count equal?",
+          "contextCard": {
+            "badge": "Meteorology Lab",
+            "title": "5-day weather log",
+            "body": "Add 2 + 2 + 1."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`5` days—your tally matches the 5 days observed!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`10` days.",
+              "isCorrect": false,
+              "wrongHintBrief": "2 + 2 + 1 = 5!"
+            }
+          ],
+          "positiveFeedback": "Accurate data scientist! Always check your totals.",
+          "missionConnection": "Verify your weather table totals.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict7-1-1-1",
+              "stepTitle": "Step 1 · Adding counts",
+              "question": "What is 2 + 2 + 1?",
+              "clue": "5.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "5 days total—matches the 5 days observed!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "10.",
+                  "isRightDirection": false,
+                  "feedback": "5!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict7-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Checking Weather Totals), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict7-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Why use clear categories like `Sunny / Cloudy / Rainy` instead of `Kind of weird sky`?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Clear categories make charts easy to read and compare!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No reason.",
+                "isCorrect": false,
+                "wrongHintBrief": "Clear labels make great charts!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Clean data!"
+          }
+        },
+        {
+          "id": "c-3ict7-1-2",
+          "conceptTag": "tallest-bar",
+          "conceptLabel": "Comparing Weather Data",
+          "type": "multiple_choice",
+          "typeLabel": "Data & Scratch",
+          "criterionId": "3.7-dat",
+          "oaId": "LO 1",
+          "saberBasico": "Comparing bar chart heights",
+          "prompt": "In a bar chart for: **Sunny = 4**, **Cloudy = 2**, **Rainy = 1**, which bar MUST be tallest?",
+          "contextCard": {
+            "badge": "Chart Preview",
+            "title": "Comparing numbers",
+            "body": "Biggest number = tallest bar."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "The **Sunny** bar (4 is the biggest number).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The **Rainy** bar (1).",
+              "isCorrect": false,
+              "wrongHintBrief": "4 > 2 > 1, so Sunny is tallest!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Bar heights must match the data!",
+          "missionConnection": "Keep proportions accurate in Scratch.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict7-1-2-1",
+              "stepTitle": "Step 1 · Biggest number",
+              "question": "Which is biggest: 4, 2, or 1?",
+              "clue": "4 (Sunny).",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "So Sunny gets the tallest bar!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "1.",
+                  "isRightDirection": false,
+                  "feedback": "4 (Sunny)!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict7-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Comparing Weather Data), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict7-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Data + tally table ready for Scratch in Session 20?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Finishing now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Save your numbers!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-3ict7-1-3",
+          "conceptTag": "bar-scale",
+          "conceptLabel": "Proportional Bar Sizes",
+          "type": "multiple_choice",
+          "typeLabel": "Data & Scratch",
+          "criterionId": "3.7-dat",
+          "oaId": "LO 1",
+          "saberBasico": "Scaling data in Scratch",
+          "prompt": "If 1 day = `30` steps tall on your Scratch chart, how tall should **3 Sunny days** be?",
+          "contextCard": {
+            "badge": "Scratch Maths",
+            "title": "1 day = 30",
+            "body": "Multiply 3 × 30."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`90` steps tall (`3 × 30 = 90`).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`10` steps tall.",
+              "isCorrect": false,
+              "wrongHintBrief": "3 × 30 = 90!"
+            }
+          ],
+          "positiveFeedback": "Awesome maths + coding!",
+          "missionConnection": "Ready to build the interactive chart!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict7-1-3-1",
+              "stepTitle": "Step 1 · Scaling up",
+              "question": "What is 3 times 30?",
+              "clue": "90.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "3 × 30 = 90!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "10.",
+                  "isRightDirection": false,
+                  "feedback": "90!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict7-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Proportional Bar Sizes), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict7-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Can we use different colours for Sunny (yellow) and Rainy (blue)?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—colour-coding makes charts super clear!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Colours help readers!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "See you in Session 20!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Meteorologist",
+        "prompt": "Write down your weather counts (Sunny, Cloudy, Rainy, Windy) for Scratch!"
+      },
+      "sessionsRef": "Session 19 · Week 19",
+      "phase": "Experience CS 3.1 · Session 19",
+      "introStory": "Meteorologists don't guess—they observe and record data! Today we collect our weather table for Scratch.",
+      "helperPoster": {
+        "title": "Weather Tally Table",
+        "subtitle": "How to record clean data:",
+        "items": [
+          {
+            "label": "Categories",
+            "detail": "Sunny, Cloudy, Rainy, Windy."
+          },
+          {
+            "label": "Tally Marks",
+            "detail": "Count each day carefully (e.g. Sunny = 3, Rainy = 2)."
+          },
+          {
+            "label": "Total Check",
+            "detail": "Add your counts—do they match the total days observed?"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Verifying weather tally counts; Comparing bar chart heights; Scaling data in Scratch"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Weather Watchers (2/2)",
+      "subtitle": "Build your interactive Scratch Weather Chart with clickable sprites and present your findings!",
+      "accentColor": "emerald",
+      "icon": "BarChart3",
+      "criterionIds": [
+        "3.7-cht",
+        "3.7-dat"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict7-2-1",
+          "conceptTag": "click-chart",
+          "conceptLabel": "Making the Chart Interactive",
+          "type": "multiple_choice",
+          "typeLabel": "Data & Scratch",
+          "criterionId": "3.7-cht",
+          "oaId": "LO 2",
+          "saberBasico": "Clickable chart sprites",
+          "prompt": "You want the Sun sprite to speak when a classmate clicks on it (`'We had 3 Sunny days!'`). Which yellow Events block goes on top?",
+          "contextCard": {
+            "badge": "Scratch Events",
+            "title": "Clickable chart",
+            "body": "Wait for a mouse click on the sprite."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`when this sprite clicked`",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`when [space v] key pressed`",
+              "isCorrect": false,
+              "wrongHintBrief": "Use `when this sprite clicked` for clicking sprites!"
+            }
+          ],
+          "positiveFeedback": "Spot on! `when this sprite clicked` makes your chart interactive.",
+          "missionConnection": "Add click reports to every weather sprite.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict7-2-1-1",
+              "stepTitle": "Step 1 · Click block",
+              "question": "Which block listens for clicking a specific sprite?",
+              "clue": "`when this sprite clicked`.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Runs right when someone clicks that sprite!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "`hide`.",
+                  "isRightDirection": false,
+                  "feedback": "`when this sprite clicked`!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict7-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Making the Chart Interactive), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict7-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Adding `start sound [chirp v]` or `[rain v]` when clicked makes your chart...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Even more fun and clear!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Broken.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sound effects add great feedback!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great polish!"
+          }
+        },
+        {
+          "id": "c-3ict7-2-2",
+          "conceptTag": "chart-labels",
+          "conceptLabel": "Readable Chart Labels",
+          "type": "multiple_choice",
+          "typeLabel": "Data & Scratch",
+          "criterionId": "3.7-cht",
+          "oaId": "LO 2",
+          "saberBasico": "Labelling chart axes clearly",
+          "prompt": "Why should your Scratch backdrop label **Sunny, Cloudy, Rainy** under the bars?",
+          "contextCard": {
+            "badge": "Data Communication",
+            "title": "Showcase",
+            "body": "Visitors need to know what each bar means."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "So anyone looking at your chart immediately understands what each bar represents!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No reason.",
+              "isCorrect": false,
+              "wrongHintBrief": "Labels make charts readable!"
+            }
+          ],
+          "positiveFeedback": "Data communication pro!",
+          "missionConnection": "Save your Scratch URL for Block 8!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict7-2-2-1",
+              "stepTitle": "Step 1 · Why label?",
+              "question": "What happens to a bar chart with zero labels?",
+              "clue": "Confusing!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Visitors won't know what the bars are counting!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Clear.",
+                  "isRightDirection": false,
+                  "feedback": "Always label!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict7-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Readable Chart Labels), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict7-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Saved your Weather Watchers link for **Block 8 (Portfolio)**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—project #1 of 3 ready!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Saving now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Save your link!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Let's enter the Studio!"
+          }
+        },
+        {
+          "id": "c-3ict7-2-3",
+          "conceptTag": "ready-studio-37",
+          "conceptLabel": "Unlocking Weather Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Data & Scratch",
+          "criterionId": "3.7-dat",
+          "oaId": "LO 1",
+          "saberBasico": "Reviewing Weather Watchers",
+          "prompt": "Ready to review your **Weather Data & Interactive Scratch Chart** in the Studio?",
+          "contextCard": {
+            "badge": "Experience CS 3.1 Complete",
+            "title": "Studio Ready",
+            "body": "2 sessions done!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's enter the Studio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's review!"
+            }
+          ],
+          "positiveFeedback": "Off to the Weather Watchers Studio!",
+          "missionConnection": "Congrats on Experience CS 3.1!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict7-2-3-1",
+              "stepTitle": "Step 1 · Next up",
+              "question": "What comes next in **3-ICT-8**?",
+              "clue": "Picture This!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Coding interactive Word Art in Scratch!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Picture This!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict7-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking Weather Studio), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict7-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Weather Coder",
+        "prompt": "What did your interactive Scratch Weather Chart show most clearly?"
+      },
+      "sessionsRef": "Session 20 · Week 20",
+      "phase": "Experience CS 3.1 · Session 20",
+      "introStory": "Turn your data table into a living Scratch chart—click any weather icon to hear the report!",
+      "helperPoster": {
+        "title": "Interactive Chart Blocks",
+        "subtitle": "Wire up each weather sprite:",
+        "items": [
+          {
+            "label": "1. Reset",
+            "detail": "`when green flag clicked` → `show` + place on chart."
+          },
+          {
+            "label": "2. Interactive!",
+            "detail": "`when this sprite clicked` → `say [Sunny: 3 days!] for (3) secs`!"
+          },
+          {
+            "label": "3. Title & Labels",
+            "detail": "Label Sunny, Cloudy, Rainy clearly on Backdrop."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Clickable chart sprites; Labelling chart axes clearly; Reviewing Weather Watchers"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Weather Watchers Studio (Experience CS 3.1)",
+    "subtitle": "Choose your chart format and weather focus, and review your 2 Unit 3.1 skills.",
+    "intro": "Welcome to the Experience CS 3.1 Studio! Review your Weather Data Collection and Interactive Scratch Chart.",
+    "formats": [
+      {
+        "id": "weather-bars",
+        "title": "Scratch Bar Chart",
+        "subtitle": "Proportional bars + clickable weather sprites",
+        "icon": "BarChart3",
+        "strengths": "Clear data comparison."
+      },
+      {
+        "id": "weather-icons",
+        "title": "Interactive Icon Map",
+        "subtitle": "Clickable Sun/Cloud/Rain sprites with sound",
+        "icon": "CloudSun",
+        "strengths": "Fun visual storytelling."
+      },
+      {
+        "id": "weather-table",
+        "title": "Meteorologist Tally Sheet",
+        "subtitle": "Data table + chart scale plan",
+        "icon": "FileText",
+        "strengths": "UDL planning view."
+      }
+    ],
+    "topics": [
+      {
+        "id": "y3-bilbao",
+        "title": "5-Day School Weather",
+        "globalHook": "Local weather changes daily.",
+        "personalHook": "Track Sunny, Cloudy, Rainy, Windy days.",
+        "badge": "Local Data",
+        "emoji": "🌦️"
+      },
+      {
+        "id": "y3-seasons",
+        "title": "Comparing Two Weeks",
+        "globalHook": "Patterns emerge over time.",
+        "personalHook": "Compare Week 1 vs. Week 2 totals.",
+        "badge": "Comparison",
+        "emoji": "📊"
+      },
+      {
+        "id": "y3-climate",
+        "title": "Weather & Clothing Guide",
+        "globalHook": "Forecasts help us dress smartly.",
+        "personalHook": "Sprites suggest umbrella or sunglasses on click!",
+        "badge": "Helpful",
+        "emoji": "☂️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-37-1",
+        "order": 1,
+        "title": "Weather Data Collection (S19)",
+        "instruction": "Check your weather tally table:",
+        "rubricDimensionId": "rub-dat",
+        "criterionId": "3.7-dat",
+        "tip": "Level 4: clear categories, accurate tally, verified total, scaled for Scratch.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Clear categories + verified total + scaled for Scratch",
+            "previewText": "Recorded 5 days across Sunny/Cloudy/Rainy/Windy, checked total = 5, and scaled bar heights accurately!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Ace meteorologist.",
+            "imageSvgId": "g3-dat",
+            "attribution": "3-ICT-7 Studio · Clean Data"
+          },
+          {
+            "id": "s1-3",
+            "label": "Accurate tally table with clear categories",
+            "previewText": "Recorded real weather counts clearly.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Verify totals and scale ratios for Level 4.",
+            "imageSvgId": "g3-dat",
+            "attribution": "3-ICT-7 Studio · Weather Log"
+          },
+          {
+            "id": "s1-2",
+            "label": "Missing categories or unverified total",
+            "previewText": "Some days missing or totals don't add up.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Check that your counts sum to total days!",
+            "imageSvgId": "g3-cht",
+            "attribution": "3-ICT-7 Studio · Check totals"
+          },
+          {
+            "id": "s1-1",
+            "label": "Guessed random numbers",
+            "previewText": "Made up numbers without observing.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Record real weather observations!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Observe real data"
+          }
+        ]
+      },
+      {
+        "id": "sim-37-2",
+        "order": 2,
+        "title": "Interactive Scratch Chart (S20)",
+        "instruction": "Check your Scratch chart & interactivity:",
+        "rubricDimensionId": "rub-cht",
+        "criterionId": "3.7-cht",
+        "tip": "Level 4: proportional bar heights, clear labels, `when this sprite clicked` + `say` + sound, saved for Block 8.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Proportional bars + labels + click report + sound + saved",
+            "previewText": "Bar heights match data, labels are clear, `when this sprite clicked` reports counts + plays sound, and URL saved for Block 8!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Interactive data story.",
+            "imageSvgId": "g3-cht",
+            "attribution": "3-ICT-7 Studio · Interactive Chart"
+          },
+          {
+            "id": "s2-3",
+            "label": "Matching bar heights and clickable sprites",
+            "previewText": "Bars match counts and sprites speak on click.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add backdrop labels & sound for Level 4.",
+            "imageSvgId": "g3-cht",
+            "attribution": "3-ICT-7 Studio · Working Chart"
+          },
+          {
+            "id": "s2-2",
+            "label": "Bars don't match counts or not clickable",
+            "previewText": "Rainy (1) looks taller than Sunny (4) or no click event.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Match heights to counts and add `when this sprite clicked`!",
+            "imageSvgId": "g3-dat",
+            "attribution": "3-ICT-7 Studio · Fix scale/click"
+          },
+          {
+            "id": "s2-1",
+            "label": "No chart or no blocks",
+            "previewText": "Blank Stage.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Add weather sprites and click events!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Build chart"
+          }
+        ]
+      },
+      {
+        "id": "sim-37-3",
+        "order": 3,
+        "title": "Presenting Your Data (S20)",
+        "instruction": "Check how you explain your chart:",
+        "rubricDimensionId": "rub-cht",
+        "criterionId": "3.7-cht",
+        "tip": "Level 4: explains which weather happened most/least and shows how clicking works.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Explains most/least weather + demos click interaction",
+            "previewText": "I clearly explain which weather happened most/least and show classmates how clicking each sprite works!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Clear data presenter.",
+            "imageSvgId": "g3-cht",
+            "attribution": "3-ICT-7 Studio · Data Presenter"
+          },
+          {
+            "id": "s3-3",
+            "label": "Shows chart and names counts",
+            "previewText": "I share my weather counts clearly.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Compare most vs. least for Level 4.",
+            "imageSvgId": "g3-cht",
+            "attribution": "3-ICT-7 Studio · Clear"
+          },
+          {
+            "id": "s3-2",
+            "label": "Silent screen without explaining",
+            "previewText": "I didn't explain what the bars show.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Point to the tallest bar and explain it!",
+            "imageSvgId": "g3-dat",
+            "attribution": "3-ICT-7 Studio · Explain chart"
+          },
+          {
+            "id": "s3-1",
+            "label": "Unshared or unfinished",
+            "previewText": "Chart isn't ready to show.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Finish labels and click Share!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Finish & share"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 20 · Experience CS 3.1 Self-Assessment",
+      "dianaPrompt": "Rate yourself on Weather Watchers:",
+      "dianaAxes": [
+        {
+          "id": "diana-dat",
+          "label": "Collecting accurate weather data"
+        },
+        {
+          "id": "diana-cht",
+          "label": "Proportional Scratch chart"
+        },
+        {
+          "id": "diana-int",
+          "label": "Clickable sprite reports"
+        }
+      ],
+      "exitTicketPrompt": "Which Scratch block made your Weather Chart interactive?",
+      "exitTicketChoices": [
+        "`when this sprite clicked` + `say [...] for (3) secs`.",
+        "`when green flag clicked` to reset positions.",
+        "`start sound` for fun weather sound effects.",
+        "Proportional bar heights matching our tally table."
+      ]
+    }
+  }
+}

@@ -1,0 +1,1433 @@
+{
+  "id": "3-ict-4",
+  "code": "3-ICT-4",
+  "title": "Cyberbullying & Online Harms",
+  "subtitle": "Recognise when words hurt, resolve online conflicts step by step, and know when to take space or repair.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "3.º de Primaria · Year 3",
+  "trimester": "Term 2 · 3 sessions",
+  "sessionsCount": 3,
+  "thread": "Common Sense · Block 4 · Cyberbullying & Online Harms",
+  "mission": {
+    "badge": "Mission 3-ICT-4 · Kindness & Conflict Solvers",
+    "headline": "Create Your Personal Conflict-Solving Step Guide!",
+    "contextStory": "Words on a screen have real feelings behind them! In Block 4, you will notice when online words hurt, practice calm conflict-solving steps, and decide when to take cool-down space vs. repair a friendship.",
+    "challengeQuestion": "How do we respond when words hurt online, solve conflicts calmly, and know when to take space or repair?",
+    "finalProductTitle": "Personal Conflict-Solving Step Guide",
+    "finalProductDescription": "A clear 4-step guide for handling mean messages or online conflicts safely and kindly.",
+    "emotionalPause": "If a message hurts your feelings, you never have to handle it alone—step back, breathe, and tell a trusted adult.",
+    "campBaseNote": "Complete all 3 stations (Sessions 10–12) to unlock the Conflict Solvers Studio."
+  },
+  "glossary": [
+    {
+      "term": "Cyberbullying",
+      "definition": "Repeated, intentional meanness using phones, tablets, or computers.",
+      "example": "Sending cruel messages or leaving someone out on purpose repeatedly.",
+      "supportNote": "ES: Ciberacoso"
+    },
+    {
+      "term": "Conflict Resolution",
+      "definition": "Calm steps to fix a disagreement without insults or fighting.",
+      "example": "Cool down → Listen → Use 'I feel...' → Agree on a fix.",
+      "supportNote": "ES: Resolución pacífica de conflictos"
+    },
+    {
+      "term": "Take Space vs. Repair",
+      "definition": "Taking Space means pausing when angry or unsafe; Repairing means talking kindly once calm.",
+      "example": "Taking 10 minutes to cool down before talking in person.",
+      "supportNote": "ES: Tomar espacio frente a reparar"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CS-DC",
+      "code": "CS-DC",
+      "title": "Common Sense · Empathy & Harm Prevention",
+      "description": "Recognise hurtful online words, resolve conflicts, and choose space or repair.",
+      "officialText": "Common Sense Grade 3: Address cyberbullying, resolve conflicts, and handle online hurt."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Empathy & Problem Solving",
+      "description": "Practice empathetic role-play and constructive conflict-solving steps.",
+      "officialText": "IB PYP ATL: Empathy, problem-solving, and self-regulation."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Digital Coexistence (Year 3)",
+      "description": "Respond safely to online harm and seek adult support.",
+      "officialText": "LOMLOE CD (3.º Primaria): Prevent cyberbullying and resolve conflicts respectfully."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.4-hrt",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · When Words Hurt",
+      "oaTitle": "Recognise hurtful online behaviour and upstander responses",
+      "saberBasico": "Distinguishing accidents from cyberbullying and supporting targets.",
+      "block": "Block 4 · S10",
+      "descriptors": [
+        "CC1",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Replying with mean words back.",
+      "teacherInterventionTip": "Role-play: Support friend + Tell adult + Don't reply meanly."
+    },
+    {
+      "id": "3.4-res",
+      "competencyId": "CS-DC",
+      "oaId": "LO 2 · Resolving Conflicts",
+      "oaTitle": "Use calm steps to solve online disagreements",
+      "saberBasico": "Cool down, use 'I feel...' statements, talk in person, ask adult help.",
+      "block": "Block 4 · S11",
+      "descriptors": [
+        "CPSAA3",
+        "CCL1"
+      ],
+      "classroomRisk": "Trying to solve big feelings only through fast text.",
+      "teacherInterventionTip": "Teach 'I feel ___ when ___' sentence frame."
+    },
+    {
+      "id": "3.4-rep",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 3 · Space or Repair",
+      "oaTitle": "Decide when to take space vs. repair",
+      "saberBasico": "Taking calm space first, repairing when safe, or blocking + telling adult if unsafe.",
+      "block": "Block 4 · S12",
+      "descriptors": [
+        "CPSAA1",
+        "CD4"
+      ],
+      "classroomRisk": "Forcing repair with a stranger or unsafe bully.",
+      "teacherInterventionTip": "Clarify: repair with friends when safe; block + tell adult for bullies/strangers."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-hrt",
+      "criterionId": "3.4-hrt",
+      "dimension": "When Words Hurt (S10)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Replies meanly or laughs along."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Knows words hurt, unsure what to do."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Chooses kind upstander responses and tells an adult."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Models empathy, supports targets, and saves evidence safely."
+        }
+      ]
+    },
+    {
+      "id": "rub-res",
+      "criterionId": "3.4-res",
+      "dimension": "Resolving Conflicts (S11)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Fights in chat."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Steps back without a plan."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Uses calm conflict steps ('I feel...', talk in person)."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Creates a clear, practical Personal Step Guide for solving conflicts."
+        }
+      ]
+    },
+    {
+      "id": "rub-rep",
+      "criterionId": "3.4-rep",
+      "dimension": "Space or Repair (S12)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Reacts impulsively in anger."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Pauses sometimes."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Knows when to take cool-down space vs. repair kindly."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Makes wise space/repair choices and seeks adult help whenever unsafe."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "When Words Hurt",
+      "subtitle": "Notice the real impact of online words and practice kind upstander responses.",
+      "accentColor": "rose",
+      "icon": "Heart",
+      "criterionIds": [
+        "3.4-hrt"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict4-1-1",
+          "conceptTag": "hurtful-chat",
+          "conceptLabel": "Mean Message in Class Chat",
+          "type": "multiple_choice",
+          "typeLabel": "Kindness & Conflict",
+          "criterionId": "3.4-hrt",
+          "oaId": "LO 1",
+          "saberBasico": "Upstander response to hurtful words",
+          "prompt": "Someone writes *'You're terrible at reading, nobody wants you in our group!'* to your classmate. What should you do?",
+          "contextCard": {
+            "badge": "Role-Play",
+            "title": "Class chat",
+            "body": "Help your classmate safely."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Send a kind note to your classmate, don't join in, and tell the teacher!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Write 'HAHA TRUE'!",
+              "isCorrect": false,
+              "wrongHintBrief": "Never join in meanness!"
+            }
+          ],
+          "positiveFeedback": "Brave upstander! Kindness + telling an adult stops harm.",
+          "missionConnection": "Always stand up for classmates.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict4-1-1-1",
+              "stepTitle": "Step 1 · Upstander choice",
+              "question": "How can you help your classmate right away?",
+              "clue": "Kindness + adult.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Comfort your classmate and tell a trusted adult.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Laugh.",
+                  "isRightDirection": false,
+                  "feedback": "Support + tell adult!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict4-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Mean Message in Class Chat), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict4-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If YOU receive a mean message, is it your fault?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—never!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never your fault!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Remember that!"
+          }
+        },
+        {
+          "id": "c-3ict4-1-2",
+          "conceptTag": "accident-vs-bully",
+          "conceptLabel": "Accident vs. Cyberbullying",
+          "type": "multiple_choice",
+          "typeLabel": "Kindness & Conflict",
+          "criterionId": "3.4-hrt",
+          "oaId": "LO 1",
+          "saberBasico": "Recognising cyberbullying",
+          "prompt": "What makes **cyberbullying** different from a one-time accidental misunderstanding?",
+          "contextCard": {
+            "badge": "Know the Difference",
+            "title": "One time vs. repeated",
+            "body": "Check intent and pattern."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Cyberbullying is repeated, intentional meanness online.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Saying 'hello' once.",
+              "isCorrect": false,
+              "wrongHintBrief": "Repeated intentional meanness = cyberbullying!"
+            }
+          ],
+          "positiveFeedback": "Clear definition!",
+          "missionConnection": "Report repeated meanness right away.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict4-1-2-1",
+              "stepTitle": "Step 1 · Key words",
+              "question": "Which two words describe cyberbullying?",
+              "clue": "Repeated & intentional.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Happening repeatedly on purpose to hurt someone.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Accidental.",
+                  "isRightDirection": false,
+                  "feedback": "Repeated & intentional!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict4-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Accident vs. Cyberbullying), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict4-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Should you save a screenshot before blocking a bully?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—so a parent or teacher has proof!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Save proof for a trusted adult!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Smart!"
+          }
+        },
+        {
+          "id": "c-3ict4-1-3",
+          "conceptTag": "kind-words-power",
+          "conceptLabel": "Power of Kind Words",
+          "type": "multiple_choice",
+          "typeLabel": "Kindness & Conflict",
+          "criterionId": "3.4-hrt",
+          "oaId": "LO 1",
+          "saberBasico": "Positive online impact",
+          "prompt": "Can one kind message turn a sad friend's day around?",
+          "contextCard": {
+            "badge": "Empathy",
+            "title": "Positive words",
+            "body": "Kindness matters."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes—one kind message reminds them they aren't alone!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Kind words are powerful!"
+            }
+          ],
+          "positiveFeedback": "Spread kindness!",
+          "missionConnection": "Ready for Conflict Resolution!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict4-1-3-1",
+              "stepTitle": "Step 1 · Why kindness helps",
+              "question": "What does a kind note show a hurt friend?",
+              "clue": "Care.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "That someone cares and stands with them.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Shows care!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict4-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Power of Kind Words), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict4-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Words on screens have real feelings behind them?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Real people, real feelings!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Onward!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Empathy",
+        "prompt": "What is one kind thing you can say to a friend who got a mean comment?"
+      },
+      "sessionsRef": "Session 10 · Week 10",
+      "phase": "Block 4 · Session 10",
+      "introStory": "Sticks and stones... wait: mean words on a screen DO hurt! Let's practice how to respond.",
+      "helperPoster": {
+        "title": "When Words Hurt Online",
+        "subtitle": "3 smart moves:",
+        "items": [
+          {
+            "label": "1. Don't Reply Meanly",
+            "detail": "Insults back only make it worse."
+          },
+          {
+            "label": "2. Support the Friend",
+            "detail": "'Are you okay? Come play with us!'"
+          },
+          {
+            "label": "3. Tell an Adult",
+            "detail": "Show a teacher or parent right away."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Upstander response to hurtful words; Recognising cyberbullying; Positive online impact"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Resolving Conflicts Online",
+      "subtitle": "Build your Personal Step Guide to solve digital disagreements calmly.",
+      "accentColor": "sky",
+      "icon": "CheckSquare",
+      "criterionIds": [
+        "3.4-res"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict4-2-1",
+          "conceptTag": "i-feel-stmt",
+          "conceptLabel": "Using 'I Feel...' Statements",
+          "type": "multiple_choice",
+          "typeLabel": "Kindness & Conflict",
+          "criterionId": "3.4-res",
+          "oaId": "LO 2",
+          "saberBasico": "Constructive 'I feel' communication",
+          "prompt": "Your friend didn't pass you the ball in a team game and then teased you in chat. Which message follows our **Conflict Step Guide**?",
+          "contextCard": {
+            "badge": "Conflict Lab",
+            "title": "Step 2: 'I feel...'",
+            "body": "Share feelings without insulting."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I felt hurt when you teased me in chat. Can we talk at break tomorrow?'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'YOU ARE THE WORST FRIEND EVER!!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Name-calling makes conflicts explode!"
+            }
+          ],
+          "positiveFeedback": "Awesome 'I feel...' statement! Honest, calm, and respectful.",
+          "missionConnection": "Put 'Use I feel...' in your Step Guide.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict4-2-1-1",
+              "stepTitle": "Step 1 · Why 'I feel...'?",
+              "question": "Why is 'I felt hurt' better than 'YOU ARE THE WORST'?",
+              "clue": "No attack.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Shares your feeling without attacking the other person.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Louder.",
+                  "isRightDirection": false,
+                  "feedback": "Calm & honest!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict4-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Using 'I Feel...' Statements), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict4-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Where is it easiest to solve a friendship disagreement?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Calmly in person (face-to-face)!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "In a 20-person group chat.",
+                "isCorrect": false,
+                "wrongHintBrief": "In person is much clearer!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Peacemaker!"
+          }
+        },
+        {
+          "id": "c-3ict4-2-2",
+          "conceptTag": "step-guide-order",
+          "conceptLabel": "First Step in a Conflict",
+          "type": "multiple_choice",
+          "typeLabel": "Kindness & Conflict",
+          "criterionId": "3.4-res",
+          "oaId": "LO 2",
+          "saberBasico": "Pausing before reacting",
+          "prompt": "You feel super angry reading a text. What is **Step 1** of your Personal Step Guide?",
+          "contextCard": {
+            "badge": "Step 1",
+            "title": "Angry moment",
+            "body": "Don't type while furious!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Pause, put the device down, and take 3 deep breaths.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Type 10 angry replies fast.",
+              "isCorrect": false,
+              "wrongHintBrief": "Pause first!"
+            }
+          ],
+          "positiveFeedback": "Cool head wins!",
+          "missionConnection": "Add Step 1 to your guide.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict4-2-2-1",
+              "stepTitle": "Step 1 · Why pause?",
+              "question": "What happens when you pause before replying?",
+              "clue": "Calmer mind.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Your anger cools so you don't say something you regret.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Pause helps!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict4-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (First Step in a Conflict), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict4-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If two friends can't agree even after talking calmly, who can help?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A teacher or parent!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Internet strangers.",
+                "isCorrect": false,
+                "wrongHintBrief": "Trusted adults!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Smart guide!"
+          }
+        },
+        {
+          "id": "c-3ict4-2-3",
+          "conceptTag": "listen-both",
+          "conceptLabel": "Listening to Both Sides",
+          "type": "multiple_choice",
+          "typeLabel": "Kindness & Conflict",
+          "criterionId": "3.4-res",
+          "oaId": "LO 2",
+          "saberBasico": "Active listening in conflicts",
+          "prompt": "When solving a mix-up with a friend, should you ALSO listen to their side of the story?",
+          "contextCard": {
+            "badge": "Two Sides",
+            "title": "Fairness",
+            "body": "Sometimes it really was an accident!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes—listening helps uncover accidental misunderstandings!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No, talk over them.",
+              "isCorrect": false,
+              "wrongHintBrief": "Listen calmly!"
+            }
+          ],
+          "positiveFeedback": "Fair and kind!",
+          "missionConnection": "Ready for Space or Repair!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict4-2-3-1",
+              "stepTitle": "Step 1 · Why listen?",
+              "question": "What might you discover by listening?",
+              "clue": "Mix-up!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Maybe they didn't mean it that way at all.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Listening solves mix-ups!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict4-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Listening to Both Sides), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict4-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "4-Step Conflict Guide clear?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Writing it.",
+                "isCorrect": false,
+                "wrongHintBrief": "Great!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Peacemaker",
+        "prompt": "Write the 4 steps of your Personal Conflict-Solving Guide."
+      },
+      "sessionsRef": "Session 11 · Week 11",
+      "phase": "Block 4 · Session 11",
+      "introStory": "Two friends argue over a game rule in chat. How do we solve it without yelling in ALL CAPS?",
+      "helperPoster": {
+        "title": "4-Step Conflict Guide",
+        "subtitle": "Follow these calm steps:",
+        "items": [
+          {
+            "label": "1. Pause & Breathe",
+            "detail": "Step away for 5 minutes before typing."
+          },
+          {
+            "label": "2. Use 'I Feel...'",
+            "detail": "'I felt left out when...' (no name-calling!)."
+          },
+          {
+            "label": "3. Talk in Person",
+            "detail": "Solve big feelings face-to-face at school."
+          },
+          {
+            "label": "4. Ask an Adult",
+            "detail": "Get a teacher/parent if stuck."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Constructive 'I feel' communication; Pausing before reacting; Active listening in conflicts"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Need Space or Repair? Handling Online Hurt",
+      "subtitle": "Know when to take calm space, when to repair with a friend, and when to block + tell an adult.",
+      "accentColor": "teal",
+      "icon": "ShieldCheck",
+      "criterionIds": [
+        "3.4-rep",
+        "3.4-hrt"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict4-3-1",
+          "conceptTag": "take-space",
+          "conceptLabel": "When to Take Space",
+          "type": "multiple_choice",
+          "typeLabel": "Kindness & Conflict",
+          "criterionId": "3.4-rep",
+          "oaId": "LO 3",
+          "saberBasico": "Choosing space when emotions run high",
+          "prompt": "You and your friend are both still super mad after a game argument. Should you force a talk right this second, or **Take Space**?",
+          "contextCard": {
+            "badge": "Space vs. Repair",
+            "title": "Both still angry",
+            "body": "Cool down before talking."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Take Space first—wait until both of you feel calm, then repair!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Keep arguing right now.",
+              "isCorrect": false,
+              "wrongHintBrief": "Calm space prevents worse hurt!"
+            }
+          ],
+          "positiveFeedback": "Wise timing! Space first, repair when calm.",
+          "missionConnection": "Add Space vs. Repair to your guide.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict4-3-1-1",
+              "stepTitle": "Step 1 · Why space first?",
+              "question": "What happens if two angry people try to talk immediately?",
+              "clue": "More yelling.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Taking 15 minutes to cool down makes repairing easy.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Instant peace.",
+                  "isRightDirection": false,
+                  "feedback": "Cool down first!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict4-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (When to Take Space), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict4-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If an **unknown stranger** is being mean or creepy, should you try to 'repair' a friendship with them?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—BLOCK them immediately and tell a trusted adult!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, keep chatting.",
+                "isCorrect": false,
+                "wrongHintBrief": "Block strangers and tell an adult!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Safety first!"
+          }
+        },
+        {
+          "id": "c-3ict4-3-2",
+          "conceptTag": "repair-friend",
+          "conceptLabel": "When to Repair",
+          "type": "multiple_choice",
+          "typeLabel": "Kindness & Conflict",
+          "criterionId": "3.4-rep",
+          "oaId": "LO 3",
+          "saberBasico": "Repairing safe friendships",
+          "prompt": "You accidentally snapped at your close friend in chat, and now you both feel calm. What is the **Repair** move?",
+          "contextCard": {
+            "badge": "Repair Choice",
+            "title": "Close friend, calm mood",
+            "body": "Rebuild trust."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Say 'I'm sorry I snapped earlier—you're a great friend. Let's start fresh!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Never speak to them again.",
+              "isCorrect": false,
+              "wrongHintBrief": "Safe friendships are worth repairing!"
+            }
+          ],
+          "positiveFeedback": "Heartwarming repair!",
+          "missionConnection": "Keep your Conflict Guide handy.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict4-3-2-1",
+              "stepTitle": "Step 1 · Repairing",
+              "question": "When is repairing right?",
+              "clue": "Safe & calm.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "When both feel calm and it's a safe friendship.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "With strangers.",
+                  "isRightDirection": false,
+                  "feedback": "Safe friendships!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict4-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (When to Repair), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict4-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Block 4 complete—ready for the Conflict Solvers Studio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Almost.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-3ict4-3-3",
+          "conceptTag": "ready-studio-34",
+          "conceptLabel": "Unlocking Block 4 Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Kindness & Conflict",
+          "criterionId": "3.4-hrt",
+          "oaId": "LO 1",
+          "saberBasico": "Synthesising Block 4",
+          "prompt": "Ready to review your **Upstander Moves, Conflict Step Guide, and Space/Repair Plan**?",
+          "contextCard": {
+            "badge": "Block 4 Complete",
+            "title": "Studio Ready",
+            "body": "3 sessions done!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's enter the Studio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's review!"
+            }
+          ],
+          "positiveFeedback": "Off to the Studio!",
+          "missionConnection": "Great job in 3-ICT-4!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict4-3-3-1",
+              "stepTitle": "Step 1 · Unit 4 trio",
+              "question": "Name our 3 Block 4 topics.",
+              "clue": "When Words Hurt, Resolving Conflicts, Space or Repair.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Upstander support, 4-Step Conflict Guide, and Space vs. Repair!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict4-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking Block 4 Studio), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict4-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Space & Repair",
+        "prompt": "When is it best to Take Space before trying to Repair?"
+      },
+      "sessionsRef": "Session 12 · Week 12",
+      "phase": "Block 4 · Session 12",
+      "introStory": "Sometimes you need 10 minutes of quiet space; sometimes you're ready to repair; and if it's unsafe, you block and tell an adult!",
+      "helperPoster": {
+        "title": "Space, Repair, or Block?",
+        "subtitle": "Pick the right tool:",
+        "items": [
+          {
+            "label": "TAKE SPACE",
+            "detail": "Angry or overwhelmed → unplug for a while first!"
+          },
+          {
+            "label": "REPAIR",
+            "detail": "Calm + real friend + safe → talk kindly or M.E.N.D."
+          },
+          {
+            "label": "BLOCK & TELL",
+            "detail": "Mean stranger or ongoing bully → block + tell adult!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Choosing space when emotions run high; Repairing safe friendships; Synthesising Block 4"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Kindness & Conflict Solvers Studio",
+    "subtitle": "Choose your guide format and focus, and review your 3 Block 4 skills.",
+    "intro": "Welcome to the 3-ICT-4 Studio! Review your Upstander response, 4-Step Conflict Guide, and Space vs. Repair choices.",
+    "formats": [
+      {
+        "id": "step-guide",
+        "title": "Personal Conflict Step Guide",
+        "subtitle": "4 clear steps for calm problem-solving",
+        "icon": "CheckSquare",
+        "strengths": "Practical desk guide."
+      },
+      {
+        "id": "space-card",
+        "title": "Space vs. Repair Card",
+        "subtitle": "When to pause, repair, or block + tell adult",
+        "icon": "ShieldCheck",
+        "strengths": "Clear decision tree."
+      },
+      {
+        "id": "kind-poster",
+        "title": "Upstander Kindness Poster",
+        "subtitle": "Supportive phrases for classmates",
+        "icon": "Heart",
+        "strengths": "Builds class empathy."
+      }
+    ],
+    "topics": [
+      {
+        "id": "y3-upstand",
+        "title": "Supporting Hurt Friends",
+        "globalHook": "Words hurt online.",
+        "personalHook": "Kind note + tell adult + no mean reply.",
+        "badge": "Upstander",
+        "emoji": "🤝"
+      },
+      {
+        "id": "y3-ifeel",
+        "title": "Using 'I Feel...' Calmly",
+        "globalHook": "Blame escalates fights.",
+        "personalHook": "Pause + 'I feel...' + talk in person.",
+        "badge": "Conflict",
+        "emoji": "🕊️"
+      },
+      {
+        "id": "y3-space",
+        "title": "Space, Repair, or Block",
+        "globalHook": "Different situations need different tools.",
+        "personalHook": "Space when mad, repair with friends, block bullies.",
+        "badge": "Wisdom",
+        "emoji": "🧭"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-34-1",
+        "order": 1,
+        "title": "When Words Hurt (S10)",
+        "instruction": "Check your upstander response:",
+        "rubricDimensionId": "rub-hrt",
+        "criterionId": "3.4-hrt",
+        "tip": "Level 4: doesn't reply meanly, supports target warmly, saves proof, tells trusted adult.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Supports target + saves proof + tells adult + no mean reply",
+            "previewText": "I never laugh at mean posts, comfort my classmate, save a screenshot, and tell a trusted adult.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! True upstander.",
+            "imageSvgId": "g3-hrt",
+            "attribution": "3-ICT-4 Studio · Upstander"
+          },
+          {
+            "id": "s1-3",
+            "label": "Supports friend and tells an adult",
+            "previewText": "I comfort my friend and tell a teacher/parent.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also save a screenshot before blocking for Level 4.",
+            "imageSvgId": "g3-hrt",
+            "attribution": "3-ICT-4 Studio · Kind Helper"
+          },
+          {
+            "id": "s1-2",
+            "label": "Feels bad, stays silent",
+            "previewText": "I know it's wrong, though I don't help or tell anyone.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Send one kind note and tell an adult!",
+            "imageSvgId": "g3-res",
+            "attribution": "3-ICT-4 Studio · Step up"
+          },
+          {
+            "id": "s1-1",
+            "label": "Replies meanly or laughs along",
+            "previewText": "I insult back or laugh.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Never add meanness!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Be kind"
+          }
+        ]
+      },
+      {
+        "id": "sim-34-2",
+        "order": 2,
+        "title": "Resolving Conflicts (S11)",
+        "instruction": "Check your 4-Step Conflict Guide:",
+        "rubricDimensionId": "rub-res",
+        "criterionId": "3.4-res",
+        "tip": "Level 4: pauses, uses 'I feel...', listens to both sides, talks in person or asks adult.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "4-Step Guide: Pause + 'I feel...' + Listen + Talk in person",
+            "previewText": "My guide uses Pause, 'I feel...' statements, listening to both sides, and talking in person (or getting adult help).",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Peacemaker.",
+            "imageSvgId": "g3-res",
+            "attribution": "3-ICT-4 Studio · 4-Step Guide"
+          },
+          {
+            "id": "s2-3",
+            "label": "Uses calm conflict steps",
+            "previewText": "I pause and talk calmly instead of yelling.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Practice 'I feel...' statements for Level 4.",
+            "imageSvgId": "g3-res",
+            "attribution": "3-ICT-4 Studio · Calm Solver"
+          },
+          {
+            "id": "s2-2",
+            "label": "Tries to solve big fights in fast chat",
+            "previewText": "I type fast in chat while still upset.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Pause and talk in person!",
+            "imageSvgId": "g3-rep",
+            "attribution": "3-ICT-4 Studio · Pause first"
+          },
+          {
+            "id": "s2-1",
+            "label": "Yells in ALL CAPS or name-calls",
+            "previewText": "I blame and use ALL CAPS.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Follow Step 1: Pause!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Cool down"
+          }
+        ]
+      },
+      {
+        "id": "sim-34-3",
+        "order": 3,
+        "title": "Space or Repair? (S12)",
+        "instruction": "Check your Space/Repair decision:",
+        "rubricDimensionId": "rub-rep",
+        "criterionId": "3.4-rep",
+        "tip": "Level 4: takes space when angry, repairs with safe friends when calm, blocks + tells adult for strangers/bullies.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Space when angry + Repair when calm + Block unsafe bullies",
+            "previewText": "I take space when heated, repair warmly with safe friends once calm, and block + tell an adult if someone is unsafe.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Wise choices.",
+            "imageSvgId": "g3-rep",
+            "attribution": "3-ICT-4 Studio · Space & Repair"
+          },
+          {
+            "id": "s3-3",
+            "label": "Knows when to pause vs. repair",
+            "previewText": "I take space and repair with friends.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Remember: block + tell adult for unsafe bullies for Level 4.",
+            "imageSvgId": "g3-rep",
+            "attribution": "3-ICT-4 Studio · Wise"
+          },
+          {
+            "id": "s3-2",
+            "label": "Forces repair while still angry",
+            "previewText": "I try to argue it out immediately.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Take 10 minutes of space first!",
+            "imageSvgId": "g3-hrt",
+            "attribution": "3-ICT-4 Studio · Take space"
+          },
+          {
+            "id": "s3-1",
+            "label": "Keeps chatting with mean strangers",
+            "previewText": "I try to fix things with creepy strangers.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Block strangers and tell an adult!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Block & tell"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 12 · 3-ICT-4 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 skills of Unit 4:",
+      "dianaAxes": [
+        {
+          "id": "diana-hrt",
+          "label": "Upstander support"
+        },
+        {
+          "id": "diana-res",
+          "label": "4-Step Conflict Guide"
+        },
+        {
+          "id": "diana-rep",
+          "label": "Space vs. Repair"
+        }
+      ],
+      "exitTicketPrompt": "Which step from your Conflict Guide will you remember most?",
+      "exitTicketChoices": [
+        "Pause and breathe before typing.",
+        "Use 'I feel...' instead of blaming.",
+        "Solve friendship mix-ups calmly in person.",
+        "Block unsafe bullies and tell a trusted adult."
+      ]
+    }
+  }
+}

@@ -40,6 +40,57 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'g3-alert') {
+    return (
+      <div className="my-2 overflow-hidden rounded-2xl border-2 border-amber-300 bg-amber-50 p-4 shadow-sm">
+        <div className="flex items-start gap-3">
+          <span className="text-2xl" aria-hidden="true">🌟</span>
+          <div className="space-y-1 text-sm text-amber-950">
+            <p className="font-bold uppercase tracking-wide text-amber-800">
+              Year 3 ICT Check · Charter, Privacy &amp; Scratch
+            </p>
+            <p>
+              Close Privacy Doors on PII, use kind Emoji Power, verify sources, and reset your Scratch sprites on Green Flag!
+            </p>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (imageId?.startsWith('g3-')) {
+    const isScratch = ['g3-dat', 'g3-cht', 'g3-art', 'g3-cod', 'g3-pl', 'g3-an'].includes(imageId);
+    return (
+      <div className="my-2 flex justify-center">
+        <svg
+          viewBox="0 0 320 120"
+          className="h-28 w-full max-w-sm rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 via-white to-sky-50 p-2 shadow-sm"
+          role="img"
+          aria-label="Year 3 ICT illustration"
+        >
+          <rect x="18" y="22" width="90" height="76" rx="12" fill={isScratch ? '#ECFDF5' : '#E0F2FE'} stroke={isScratch ? '#059669' : '#0284C7'} strokeWidth="2" />
+          <text x="63" y="54" textAnchor="middle" fontSize="11" fontWeight="bold" fill={isScratch ? '#065F46' : '#0369A1'}>
+            {isScratch ? 'SCRATCH 3' : 'YEAR 3 ICT'}
+          </text>
+          <text x="63" y="72" textAnchor="middle" fontSize="9.5" fill="#334155">
+            {isScratch ? 'Data & Art' : 'Charter & Care'}
+          </text>
+          <circle cx="160" cy="60" r="24" fill="#FEF3C7" stroke="#D97706" strokeWidth="2.5" />
+          <text x="160" y="65" textAnchor="middle" fontSize="16" fontWeight="bold" fill="#92400E">
+            {isScratch ? '🎨' : '🚪'}
+          </text>
+          <rect x="212" y="22" width="90" height="76" rx="12" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="2" />
+          <text x="257" y="54" textAnchor="middle" fontSize="10.5" fontWeight="bold" fill="#312E81">
+            {isScratch ? 'TIMING & CLICK' : '3 RINGS & KIND'}
+          </text>
+          <text x="257" y="72" textAnchor="middle" fontSize="9.5" fill="#4338CA">
+            {isScratch ? 'Green Flag' : 'Safe Online'}
+          </text>
+        </svg>
+      </div>
+    );
+  }
+
   if (imageId === 'g4-alert') {
     return (
       <div className="my-2 overflow-hidden rounded-2xl border-2 border-amber-300 bg-amber-50 p-4 shadow-sm">

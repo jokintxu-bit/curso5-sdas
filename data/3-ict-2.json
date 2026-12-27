@@ -1,0 +1,1435 @@
+{
+  "id": "3-ict-2",
+  "code": "3-ICT-2",
+  "title": "Privacy & Safety",
+  "subtitle": "Protect online accounts with strong passwords, use Privacy Doors, and level up to safe online gaming!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "3.º de Primaria · Year 3",
+  "trimester": "Term 1 · 3 sessions",
+  "sessionsCount": 3,
+  "thread": "Common Sense · Block 2 · Privacy & Safety",
+  "mission": {
+    "badge": "Mission 3-ICT-2 · Privacy Doors & Safe Gaming",
+    "headline": "Build Your Family Online Gaming Plan & Privacy Door Guide!",
+    "contextStory": "In Block 2, you become a Privacy Guard! You will learn how to create strong secret passwords, decide when to open or close 'Privacy Doors', and write a Family Online Gaming Plan to review at home.",
+    "challengeQuestion": "How do strong passwords, Privacy Doors, and fair gaming rules keep our accounts and games safe?",
+    "finalProductTitle": "Family Online Gaming Plan + Privacy Doors Guide",
+    "finalProductDescription": "A family-ready plan with safe username, password, chat, and timer rules for online games.",
+    "emotionalPause": "Games can get exciting! Remember: keep personal details locked behind closed Privacy Doors and stay kind to teammates.",
+    "campBaseNote": "Complete all 3 stations (Sessions 4–6) to unlock the Privacy & Gaming Studio."
+  },
+  "glossary": [
+    {
+      "term": "Strong Password",
+      "definition": "A secret code that is long (8+ characters) and mixes words/numbers—never `123456` or your name.",
+      "example": "`Blue!Tiger88` is strong; `alex2017` is easy to guess.",
+      "supportNote": "ES: Contraseña segura"
+    },
+    {
+      "term": "Privacy Door",
+      "definition": "Choosing what stays CLOSED/private (address, password, school) vs. OPEN/safe (favourite animal).",
+      "example": "Closing the Privacy Door on your home street name.",
+      "supportNote": "ES: Puerta de privacidad (qué cerrar y qué abrir)"
+    },
+    {
+      "term": "Safe Gaming",
+      "definition": "Playing with safe nicknames, muted stranger voice chat, kind sportsmanship, and adult-approved games.",
+      "example": "Playing with school friends instead of strangers.",
+      "supportNote": "ES: Juego online seguro y justo"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CS-DC",
+      "code": "CS-DC",
+      "title": "Common Sense · Privacy & Accounts",
+      "description": "Create strong passwords, distinguish private vs. public info, and game safely.",
+      "officialText": "Common Sense Grade 3: Protect accounts, use privacy doors, and game safely."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Critical Thinking & Self-Management",
+      "description": "Evaluate what information to keep private and manage gaming rules.",
+      "officialText": "IB PYP ATL: Critical thinking and self-management."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Digital Security (Year 3)",
+      "description": "Protect personal accounts and practice safe online play.",
+      "officialText": "LOMLOE CD (3.º Primaria): Protect digital accounts and personal data."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.2-pwd",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 1 · Strong Passwords",
+      "oaTitle": "Create strong, secret passwords",
+      "saberBasico": "Avoiding `123456`/names, using 8+ mixed characters, never sharing passwords.",
+      "block": "Block 2 · S4",
+      "descriptors": [
+        "CD4",
+        "STEM3"
+      ],
+      "classroomRisk": "Sharing passwords with friends or using `123456`.",
+      "teacherInterventionTip": "Use '3 Random Words + Number' recipe."
+    },
+    {
+      "id": "3.2-prv",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 2 · Privacy Doors",
+      "oaTitle": "Know which privacy doors stay closed",
+      "saberBasico": "Traffic light of private info (name, address, school) vs. safe fun facts.",
+      "block": "Block 2 · S5",
+      "descriptors": [
+        "CD4",
+        "CPSAA2"
+      ],
+      "classroomRisk": "Sharing school name or photo in public profiles.",
+      "teacherInterventionTip": "Ask: 'Open door or Closed door?'"
+    },
+    {
+      "id": "3.2-gam",
+      "competencyId": "CS-DC",
+      "oaId": "LO 3 · Safe Online Gaming",
+      "oaTitle": "Apply safe, fair rules in online games",
+      "saberBasico": "Safe nicknames, no stranger chats, fair play, and family gaming plan.",
+      "block": "Block 2 · S6",
+      "descriptors": [
+        "CPSAA3",
+        "CC1"
+      ],
+      "classroomRisk": "Accepting friend requests from strangers in games.",
+      "teacherInterventionTip": "Only add people you know in real life (with parent OK)."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-pwd",
+      "criterionId": "3.2-pwd",
+      "dimension": "Protecting Accounts (S4)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Uses weak passwords (`123456`) or shares them."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Knows passwords are secret, picks short ones."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Creates a strong, secret password and keeps it private."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Uses long, memorable passphrases + different passwords per site."
+        }
+      ]
+    },
+    {
+      "id": "rub-prv",
+      "criterionId": "3.2-prv",
+      "dimension": "Privacy Doors (S5)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Leaves private info doors wide open."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Closes address, forgets school/birthday."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Closes Privacy Doors on all personal details."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains clearly why each Privacy Door stays closed."
+        }
+      ]
+    },
+    {
+      "id": "rub-gam",
+      "criterionId": "3.2-gam",
+      "dimension": "Safe Gaming Plan (S6)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Chats with strangers or ignores rules."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Knows basic rules, incomplete plan."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Builds a safe, fair Family Gaming Plan."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Creates and reviews a complete Family Gaming Plan with safe chat & timer rules."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Protecting Our Online Accounts",
+      "subtitle": "Build strong secret passwords and never share them—even with friends!",
+      "accentColor": "indigo",
+      "icon": "KeyRound",
+      "criterionIds": [
+        "3.2-pwd"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict2-1-1",
+          "conceptTag": "best-pwd",
+          "conceptLabel": "Strongest Password",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Gaming",
+          "criterionId": "3.2-pwd",
+          "oaId": "LO 1",
+          "saberBasico": "Creating strong passwords",
+          "prompt": "Which password is STRONGEST and safest?",
+          "contextCard": {
+            "badge": "Password Lab",
+            "title": "Compare 3 locks",
+            "body": "Look for length + mix + no personal clues."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`Green!Frog42`",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`123456`",
+              "isCorrect": false,
+              "wrongHintBrief": "Way too easy to guess!"
+            },
+            {
+              "id": "c",
+              "text": "`Leo2017`",
+              "isCorrect": false,
+              "wrongHintBrief": "Uses your name and birth year!"
+            }
+          ],
+          "positiveFeedback": "Awesome lock! Fun to remember, super hard to guess.",
+          "missionConnection": "Use this recipe for your accounts.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict2-1-1-1",
+              "stepTitle": "Step 1 · Password check",
+              "question": "Why is `Green!Frog42` strongest?",
+              "clue": "Long + mixed.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Has 12 characters, capitals, symbol, and numbers—with no PII.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Too short.",
+                  "isRightDirection": false,
+                  "feedback": "Strongest!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict2-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Strongest Password), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict2-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Who is allowed to know your password?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Only you and your parents/teacher (for school).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "All your classmates.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep passwords secret!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Secret locked!"
+          }
+        },
+        {
+          "id": "c-3ict2-1-2",
+          "conceptTag": "friend-pwd",
+          "conceptLabel": "When a Friend Asks",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Gaming",
+          "criterionId": "3.2-pwd",
+          "oaId": "LO 1",
+          "saberBasico": "Not sharing passwords with friends",
+          "prompt": "Your best friend says: *'Tell me your game password so I can level up your character!'* What do you say?",
+          "contextCard": {
+            "badge": "Friend Check",
+            "title": "Password rule",
+            "body": "True friends respect safety."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Sorry, I never share passwords—let's play side by side instead!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Sure, here it is!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Never share passwords, even with friends!"
+            }
+          ],
+          "positiveFeedback": "Smart and friendly!",
+          "missionConnection": "Keep passwords private.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict2-1-2-1",
+              "stepTitle": "Step 1 · Why not share?",
+              "question": "What can happen if a password is shared?",
+              "clue": "Gets passed on.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "If your account gets changed or shared further, you lose control.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Keep it secret!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict2-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (When a Friend Asks), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict2-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Should you log out when using a **shared** classroom device?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—always log out!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always log out on shared devices!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great habit!"
+          }
+        },
+        {
+          "id": "c-3ict2-1-3",
+          "conceptTag": "unique-pwd",
+          "conceptLabel": "One Key or Many Keys?",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Gaming",
+          "criterionId": "3.2-pwd",
+          "oaId": "LO 1",
+          "saberBasico": "Using different passwords",
+          "prompt": "Why is having DIFFERENT passwords for different sites safer than using the exact same one everywhere?",
+          "contextCard": {
+            "badge": "Lock Analogy",
+            "title": "House vs. bike lock",
+            "body": "One stolen key shouldn't open everything."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "If one site has a leak, your other accounts still stay safe!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No reason.",
+              "isCorrect": false,
+              "wrongHintBrief": "Protects other accounts!"
+            }
+          ],
+          "positiveFeedback": "Pro security thinking!",
+          "missionConnection": "Keep accounts safe.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict2-1-3-1",
+              "stepTitle": "Step 1 · Why different?",
+              "question": "If a thief steals your bike key and it also opens your house...",
+              "clue": "Everything opens!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Different keys protect your other accounts.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Different keys = safer!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict2-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (One Key or Many Keys?), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict2-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for Privacy Doors next?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Almost.",
+                "isCorrect": false,
+                "wrongHintBrief": "Onward!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Password Pro",
+        "prompt": "What makes a password strong (without typing your real password)?"
+      },
+      "sessionsRef": "Session 4 · Week 4",
+      "phase": "Block 2 · Session 4",
+      "introStory": "A weak password is like locking your bike with a piece of string! Let's build unbreakable passwords.",
+      "helperPoster": {
+        "title": "Strong Password Recipe",
+        "subtitle": "3 rules for a super lock:",
+        "items": [
+          {
+            "label": "1. Make It Long",
+            "detail": "8+ characters (e.g. 2–3 fun words + number!)."
+          },
+          {
+            "label": "2. No Easy Clues",
+            "detail": "Never `123456`, `password`, or your name/birthday."
+          },
+          {
+            "label": "3. Keep It Secret",
+            "detail": "Only you and your parents know it!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Creating strong passwords; Not sharing passwords with friends; Using different passwords"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Privacy Doors",
+      "subtitle": "Decide which information doors stay CLOSED (private) and which can be OPEN (safe).",
+      "accentColor": "sky",
+      "icon": "DoorClosed",
+      "criterionIds": [
+        "3.2-prv"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict2-2-1",
+          "conceptTag": "closed-door",
+          "conceptLabel": "Which Door Stays CLOSED?",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Gaming",
+          "criterionId": "3.2-prv",
+          "oaId": "LO 2",
+          "saberBasico": "Classifying private vs. safe info",
+          "prompt": "You're filling a public profile on a safe drawing site. Which detail MUST stay behind a **CLOSED Privacy Door**?",
+          "contextCard": {
+            "badge": "Privacy Door Check",
+            "title": "Public profile",
+            "body": "Keep personal details locked."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Your home street address and school name.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'I love drawing dinosaurs!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Hobbies are an OPEN door!"
+            }
+          ],
+          "positiveFeedback": "Door locked tight! Address and school stay private.",
+          "missionConnection": "Use the Privacy Door check.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict2-2-1-1",
+              "stepTitle": "Step 1 · Closed door",
+              "question": "Why keep school name and address closed?",
+              "clue": "Location.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Strangers shouldn't know where you live or study.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Dinosaurs are secret.",
+                  "isRightDirection": false,
+                  "feedback": "Location stays private!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict2-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Which Door Stays CLOSED?), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict2-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Is *'My favourite colour is purple'* an **OPEN** safe door?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—safe fun fact!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, top secret.",
+                "isCorrect": false,
+                "wrongHintBrief": "Colours are safe!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Easy!"
+          }
+        },
+        {
+          "id": "c-3ict2-2-2",
+          "conceptTag": "photo-door",
+          "conceptLabel": "Privacy Doors in Photos",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Gaming",
+          "criterionId": "3.2-prv",
+          "oaId": "LO 2",
+          "saberBasico": "Spotting private clues in photos",
+          "prompt": "You want to share a photo of your LEGO tower, and your school uniform crest is right behind it. Open or Closed door?",
+          "contextCard": {
+            "badge": "Photo Check",
+            "title": "Uniform crest",
+            "body": "Check backgrounds!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "CLOSED until you crop or retake the photo without the school crest!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "OPEN.",
+              "isCorrect": false,
+              "wrongHintBrief": "School crests reveal where you go to school!"
+            }
+          ],
+          "positiveFeedback": "Eagle eyes!",
+          "missionConnection": "Scan backgrounds before sharing.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict2-2-2-1",
+              "stepTitle": "Step 1 · Why crop?",
+              "question": "What does a school crest reveal?",
+              "clue": "Your school.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Tells strangers where you study.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Crop it out!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict2-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Privacy Doors in Photos), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict2-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you're unsure whether a door should be open or closed, ask...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A parent or teacher!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A stranger.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ask a trusted adult!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Safe choice!"
+          }
+        },
+        {
+          "id": "c-3ict2-2-3",
+          "conceptTag": "traffic-door",
+          "conceptLabel": "Privacy Traffic Light",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Gaming",
+          "criterionId": "3.2-prv",
+          "oaId": "LO 2",
+          "saberBasico": "Applying privacy traffic light",
+          "prompt": "Which Traffic Light colour matches: *'Sharing your real phone number online'*?",
+          "contextCard": {
+            "badge": "Traffic Light",
+            "title": "Green / Yellow / Red",
+            "body": "Phone number = personal contact."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "RED — STOP! Keep phone numbers private.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "GREEN.",
+              "isCorrect": false,
+              "wrongHintBrief": "Phone numbers are always RED!"
+            }
+          ],
+          "positiveFeedback": "Spot on!",
+          "missionConnection": "Ready for Safe Gaming next!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict2-2-3-1",
+              "stepTitle": "Step 1 · Red light",
+              "question": "Why is phone number RED?",
+              "clue": "Direct contact.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Strangers could call or text you.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Green.",
+                  "isRightDirection": false,
+                  "feedback": "Always RED!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict2-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Privacy Traffic Light), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict2-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Privacy Doors clear?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Reviewing.",
+                "isCorrect": false,
+                "wrongHintBrief": "You've got it!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Level Up next!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Privacy Guard",
+        "prompt": "Name 2 things that ALWAYS stay behind a CLOSED Privacy Door."
+      },
+      "sessionsRef": "Session 5 · Week 5",
+      "phase": "Block 2 · Session 5",
+      "introStory": "Imagine your personal info lives behind little doors. Which doors stay LOCKED, and which are safe to open?",
+      "helperPoster": {
+        "title": "Privacy Doors",
+        "subtitle": "Closed vs. Open:",
+        "items": [
+          {
+            "label": "CLOSED (Private)",
+            "detail": "Full name, home address, phone, school name, birthday."
+          },
+          {
+            "label": "ASK ADULT (Yellow)",
+            "detail": "Posting a photo or signing up for a new app."
+          },
+          {
+            "label": "OPEN (Safe)",
+            "detail": "Favourite colour, favourite sport, pet's species (dog/cat)!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Classifying private vs. safe info; Spotting private clues in photos; Applying privacy traffic light"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Level Up: Gaming Safely Online",
+      "subtitle": "Practice safe nicknames, stranger boundaries, and build your Family Online Gaming Plan!",
+      "accentColor": "emerald",
+      "icon": "Gamepad2",
+      "criterionIds": [
+        "3.2-gam",
+        "3.2-prv"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict2-3-1",
+          "conceptTag": "stranger-game",
+          "conceptLabel": "Stranger Friend Request",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Gaming",
+          "criterionId": "3.2-gam",
+          "oaId": "LO 3",
+          "saberBasico": "Handling stranger requests in games",
+          "prompt": "While playing an online game, a player named `ProGamer99` you've NEVER met asks: *'Accept my friend request and tell me what city you live in!'* What do you do?",
+          "contextCard": {
+            "badge": "Gaming Chat",
+            "title": "Unknown player",
+            "body": "Never share location or add strangers."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Decline/ignore the request, keep Privacy Doors closed, and tell a parent.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Tell them your city and school.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never share location with strangers!"
+            }
+          ],
+          "positiveFeedback": "Level Up! Safe gamers only add real-life friends with parent OK.",
+          "missionConnection": "Put this rule in your Family Gaming Plan.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict2-3-1-1",
+              "stepTitle": "Step 1 · Why decline?",
+              "question": "Do you actually know who `ProGamer99` is in real life?",
+              "clue": "No!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Anyone can pretend to be a kid online—never share PII.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Stay safe!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict2-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Stranger Friend Request), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict2-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If someone in a game chat starts being mean or creepy, you can...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Mute/block them, leave the match, and tell a parent!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Argue back.",
+                "isCorrect": false,
+                "wrongHintBrief": "Mute, leave, and tell an adult!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Smart gamer!"
+          }
+        },
+        {
+          "id": "c-3ict2-3-2",
+          "conceptTag": "fair-play",
+          "conceptLabel": "Good Sportsmanship",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Gaming",
+          "criterionId": "3.2-gam",
+          "oaId": "LO 3",
+          "saberBasico": "Kind and fair online play",
+          "prompt": "Your team just lost a close match. What shows **good sportsmanship**?",
+          "contextCard": {
+            "badge": "After the Match",
+            "title": "Win or lose",
+            "body": "Keep games fun for everyone."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Say 'Good game!' and take a calm breath.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Type 'YOU ALL CHEATED!!' in chat.",
+              "isCorrect": false,
+              "wrongHintBrief": "Stay kind and calm!"
+            }
+          ],
+          "positiveFeedback": "True champion!",
+          "missionConnection": "Kindness makes games fun.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict2-3-2-1",
+              "stepTitle": "Step 1 · Why be kind?",
+              "question": "What happens when players say 'Good game!'?",
+              "clue": "Everyone enjoys it.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Keeps gaming friendly and stress-free.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Fun for all!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict2-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Good Sportsmanship), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict2-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Asking a parent before downloading a new game or buying game items...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Keeps your device and family safe!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Is unnecessary.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always ask first!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great Family Plan!"
+          }
+        },
+        {
+          "id": "c-3ict2-3-3",
+          "conceptTag": "ready-studio-32",
+          "conceptLabel": "Unlocking Block 2 Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Gaming",
+          "criterionId": "3.2-prv",
+          "oaId": "LO 2",
+          "saberBasico": "Synthesising Block 2",
+          "prompt": "Ready to review your **Password, Privacy Doors, and Family Gaming Plan** in the Studio?",
+          "contextCard": {
+            "badge": "Block 2 Complete",
+            "title": "Studio Ready",
+            "body": "3 sessions done!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's enter the Studio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's review!"
+            }
+          ],
+          "positiveFeedback": "Off to the Studio!",
+          "missionConnection": "Great job in 3-ICT-2!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict2-3-3-1",
+              "stepTitle": "Step 1 · Unit 2 trio",
+              "question": "Name our 3 Block 2 topics.",
+              "clue": "Passwords, Privacy Doors, Safe Gaming.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Strong Passwords, Privacy Doors, and Safe Online Gaming!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict2-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking Block 2 Studio), which answer above fits best?",
+              "clue": "Re-read the scenario and safety rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict2-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Safe Gamer",
+        "prompt": "What is the #1 rule in your Family Online Gaming Plan?"
+      },
+      "sessionsRef": "Session 6 · Week 6",
+      "phase": "Block 2 · Session 6",
+      "introStory": "Level up! How do we keep online games fun, fair, and safe? Let's build our Family Gaming Plan!",
+      "helperPoster": {
+        "title": "Safe Gaming Rules",
+        "subtitle": "Put these in your Family Gaming Plan:",
+        "items": [
+          {
+            "label": "1. Safe Nickname",
+            "detail": "No real full name or age (`TurboFox9`)."
+          },
+          {
+            "label": "2. Known Friends Only",
+            "detail": "Only play/chat with real-life friends (with parent OK)."
+          },
+          {
+            "label": "3. Kind & Fair",
+            "detail": "Say 'Good game!'—never trash-talk or cheat."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Handling stranger requests in games; Kind and fair online play; Synthesising Block 2"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Privacy & Safe Gaming Studio",
+    "subtitle": "Choose your plan format and focus, and review your 3 Block 2 skills.",
+    "intro": "Welcome to the 3-ICT-2 Studio! Review your Strong Passwords, Privacy Doors, and Family Gaming Plan.",
+    "formats": [
+      {
+        "id": "gaming-plan",
+        "title": "Family Online Gaming Plan",
+        "subtitle": "Shared home rules for safe nicknames, chat & time",
+        "icon": "Gamepad2",
+        "strengths": "Great family agreement."
+      },
+      {
+        "id": "privacy-doors",
+        "title": "Privacy Doors Chart",
+        "subtitle": "Open vs. Closed info guide",
+        "icon": "DoorClosed",
+        "strengths": "Clear visual rule."
+      },
+      {
+        "id": "pwd-card",
+        "title": "Password Recipe Card",
+        "subtitle": "3-step guide for unbreakable passwords",
+        "icon": "KeyRound",
+        "strengths": "Protects every account."
+      }
+    ],
+    "topics": [
+      {
+        "id": "y3-pwd",
+        "title": "Strong Secret Passwords",
+        "globalHook": "Strong locks keep accounts safe.",
+        "personalHook": "8+ mixed characters, never shared.",
+        "badge": "Passwords",
+        "emoji": "🔑"
+      },
+      {
+        "id": "y3-doors",
+        "title": "Closing Privacy Doors",
+        "globalHook": "Keep PII behind closed doors.",
+        "personalHook": "Check photo backgrounds too.",
+        "badge": "Privacy",
+        "emoji": "🚪"
+      },
+      {
+        "id": "y3-play",
+        "title": "Safe & Fair Gaming",
+        "globalHook": "Games are best with real friends.",
+        "personalHook": "No stranger chat + 'Good game!'",
+        "badge": "Gaming",
+        "emoji": "🎮"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-32-1",
+        "order": 1,
+        "title": "Protecting Accounts (S4)",
+        "instruction": "Check your password habits:",
+        "rubricDimensionId": "rub-pwd",
+        "criterionId": "3.2-pwd",
+        "tip": "Level 4: 8+ mixed characters, unique per site, never shared, logs out on shared devices.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Long mixed passphrase + secret + logs out on shared devices",
+            "previewText": "I use 8+ mixed characters with zero PII, never share with friends, and always log out on shared Chromebooks.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Ironclad lock.",
+            "imageSvgId": "g3-pwd",
+            "attribution": "3-ICT-2 Studio · Password Pro"
+          },
+          {
+            "id": "s1-3",
+            "label": "Strong secret password",
+            "previewText": "I pick strong passwords and keep them secret.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Remember to log out on shared devices for Level 4.",
+            "imageSvgId": "g3-pwd",
+            "attribution": "3-ICT-2 Studio · Safe Lock"
+          },
+          {
+            "id": "s1-2",
+            "label": "Uses short password or shares with best friend",
+            "previewText": "My password is short or my best friend knows it.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Keep passwords 100% secret!",
+            "imageSvgId": "g3-prv",
+            "attribution": "3-ICT-2 Studio · Keep secret"
+          },
+          {
+            "id": "s1-1",
+            "label": "Uses `123456` or own name",
+            "previewText": "My password is `123456` or my name.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Use the 3-word + number recipe!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Weak lock"
+          }
+        ]
+      },
+      {
+        "id": "sim-32-2",
+        "order": 2,
+        "title": "Privacy Doors (S5)",
+        "instruction": "Check which doors stay closed:",
+        "rubricDimensionId": "rub-prv",
+        "criterionId": "3.2-prv",
+        "tip": "Level 4: closes doors on full name, address, phone, school, and photo backgrounds.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Closes all PII doors + scans photo backgrounds",
+            "previewText": "I keep address, school, phone, and surname behind CLOSED doors and check photos for school crests.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Privacy Guard.",
+            "imageSvgId": "g3-prv",
+            "attribution": "3-ICT-2 Studio · Doors Locked"
+          },
+          {
+            "id": "s2-3",
+            "label": "Closes address and personal details",
+            "previewText": "I keep my name, address, and phone private.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also scan photo backgrounds for Level 4.",
+            "imageSvgId": "g3-prv",
+            "attribution": "3-ICT-2 Studio · Safe Doors"
+          },
+          {
+            "id": "s2-2",
+            "label": "Forgets school logo in photos",
+            "previewText": "I hide my address, though I forget school crests in photos.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Scan behind objects in photos!",
+            "imageSvgId": "g3-gam",
+            "attribution": "3-ICT-2 Studio · Check photos"
+          },
+          {
+            "id": "s2-1",
+            "label": "Shares address or phone publicly",
+            "previewText": "I post PII openly.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Close all PII doors!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Door open"
+          }
+        ]
+      },
+      {
+        "id": "sim-32-3",
+        "order": 3,
+        "title": "Safe Online Gaming (S6)",
+        "instruction": "Check your Family Gaming Plan:",
+        "rubricDimensionId": "rub-gam",
+        "criterionId": "3.2-gam",
+        "tip": "Level 4: safe nickname, real-life friends only, mutes/reports mean players, asks parents.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Safe nickname + known friends + good sport + family plan",
+            "previewText": "My Family Gaming Plan covers safe nicknames, real-life friends only, muting mean chat, and parent-approved timers.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Level-Up Gamer.",
+            "imageSvgId": "g3-gam",
+            "attribution": "3-ICT-2 Studio · Safe Gamer"
+          },
+          {
+            "id": "s3-3",
+            "label": "Follows safe gaming and kind chat rules",
+            "previewText": "I use a safe nickname and play kindly.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Review the full plan with family for Level 4.",
+            "imageSvgId": "g3-gam",
+            "attribution": "3-ICT-2 Studio · Fair Play"
+          },
+          {
+            "id": "s3-2",
+            "label": "Accepts stranger requests if they seem nice",
+            "previewText": "I sometimes add strangers in games.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Only add real-life friends with parent OK!",
+            "imageSvgId": "g3-prv",
+            "attribution": "3-ICT-2 Studio · No strangers"
+          },
+          {
+            "id": "s3-1",
+            "label": "Shares city in game chat or trash-talks",
+            "previewText": "I tell strangers my city or argue in chat.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Close Privacy Doors and stay kind!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Unsafe chat"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 6 · 3-ICT-2 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 skills of Unit 2:",
+      "dianaAxes": [
+        {
+          "id": "diana-pwd",
+          "label": "Strong secret passwords"
+        },
+        {
+          "id": "diana-prv",
+          "label": "Closing Privacy Doors"
+        },
+        {
+          "id": "diana-gam",
+          "label": "Safe & fair gaming"
+        }
+      ],
+      "exitTicketPrompt": "Which rule will you share in your Family Online Gaming Plan tonight?",
+      "exitTicketChoices": [
+        "Use a safe nickname with zero PII.",
+        "Only add real-life friends with parent permission.",
+        "Mute/leave mean chats and tell a parent.",
+        "Set a game timer and say 'Good game!'"
+      ]
+    }
+  }
+}

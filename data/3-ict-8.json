@@ -1,0 +1,1047 @@
+{
+  "id": "3-ict-8",
+  "code": "3-ict-8",
+  "title": "Picture This! (Experience CS 3.2)",
+  "subtitle": "Combine coding and art in Scratch: sketch word art and bring letters to life with colour, spin, and click effects!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "3.º de Primaria · Year 3",
+  "trimester": "Term 3 · 2 sessions",
+  "sessionsCount": 2,
+  "thread": "Experience CS (Raspberry Pi Foundation) · Coding & Art",
+  "mission": {
+    "badge": "Mission 3-ICT-8 · Experience CS 3.2",
+    "headline": "Design & Code Interactive Word Art in Scratch ('Picture This!')",
+    "contextStory": "Welcome to Experience CS 3.2! Code isn't just for games—artists use code too! In 2 sessions (S21–S22), you will sketch an expressive Word Art design (like `GROW`, `JOY`, or `SHINE`), then program each letter sprite in Scratch with colour effects, spins, sounds, and Green Flag resets!",
+    "challengeQuestion": "How can we combine visual art and Scratch effects (`change color effect`, `turn`, `wait`) to make interactive Word Art?",
+    "finalProductTitle": "Interactive Scratch Word Art ('Picture This!')",
+    "finalProductDescription": "A colourful Scratch Word Art project where letters animate with loops, colour/size effects, sound, and clean Green Flag resets.",
+    "emotionalPause": "Art and coding both grow through experimenting! Try a colour or spin effect—if it looks wild, tweak the number or press `clear graphic effects`!",
+    "campBaseNote": "Complete both stations (Sessions 21–22) to unlock the Picture This! Studio."
+  },
+  "glossary": [
+    {
+      "term": "Word Art",
+      "definition": "Turning a meaningful word into visual art where letter shapes, colours, and motion match the word's meaning.",
+      "example": "Making the word `GROW` get bigger, or `SPIN` rotate!",
+      "supportNote": "ES: Arte de palabras (Word Art)"
+    },
+    {
+      "term": "Graphic Effect (`change color effect`)",
+      "definition": "A purple Looks block that shifts a sprite's colour, brightness, or whirl.",
+      "example": "`repeat (10)` → `change [color v] effect by (25)`.",
+      "supportNote": "ES: Efecto gráfico (`cambiar efecto color`)"
+    },
+    {
+      "term": "Clear Graphic Effects",
+      "definition": "A Looks block that resets a sprite back to its original colours when clicking Green Flag.",
+      "example": "Putting `clear graphic effects` under `when green flag clicked`.",
+      "supportNote": "ES: Quitar efectos gráficos (reinicio limpio)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "EXP-CS",
+      "code": "EXP-CS",
+      "title": "Experience CS · Creative Coding",
+      "description": "Use loops, graphic effects, and click events to animate Word Art in Scratch.",
+      "officialText": "Experience CS 3.2 (Raspberry Pi Foundation): Combine art and code in Picture This!"
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Creativity & Visual Design",
+      "description": "Match letter animation and colour choices to a word's meaning.",
+      "officialText": "IB PYP ATL: Creative thinking and visual expression."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Artistic Digital Creation",
+      "description": "Create and present interactive digital word art safely.",
+      "officialText": "LOMLOE CD (3.º Primaria): Express ideas creatively through digital coding."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.8-art",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · Word Art Sketch & Meaning",
+      "oaTitle": "Design word art where colours and motion match meaning",
+      "saberBasico": "Choosing a positive word, planning letter sprites, and matching effects to meaning.",
+      "block": "Experience CS 3.2 · S21",
+      "descriptors": [
+        "CCEC3",
+        "CD3"
+      ],
+      "classroomRisk": "Picking a random effect that fights the word's meaning (e.g. disappearing `CALM`).",
+      "teacherInterventionTip": "Ask: 'How does `SPIN` or `GROW` want to move?'"
+    },
+    {
+      "id": "3.8-cod",
+      "competencyId": "EXP-CS",
+      "oaId": "LO 2 · Interactive Effects & Reset",
+      "oaTitle": "Code letter animations with loops, effects, and resets",
+      "saberBasico": "`when this sprite clicked` + `repeat` + `change color/size` + `clear graphic effects` on Green Flag.",
+      "block": "Experience CS 3.2 · S22",
+      "descriptors": [
+        "STEM1",
+        "CD3"
+      ],
+      "classroomRisk": "Letters spinning upside-down and staying crooked on replay.",
+      "teacherInterventionTip": "Always put `point in direction (90)` and `clear graphic effects` under Green Flag!"
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-art",
+      "criterionId": "3.8-art",
+      "dimension": "Word Art Design & Meaning (S21)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "No sketch or random unrelated letters."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Basic word chosen, minimal art."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Clear Word Art sketch where colours/effects match the word."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Expressive, creative Word Art matching backdrop, sound, and motion to meaning!"
+        }
+      ]
+    },
+    {
+      "id": "rub-cod",
+      "criterionId": "3.8-cod",
+      "dimension": "Interactive Effects & Reset (S22)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Letters don't animate or break on replay."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Animates once, forgets Green Flag reset."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Each letter animates on click/Flag with clean resets."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Polished interactive Word Art with loops, `clear graphic effects`, sound, and saved for Block 8!"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Picture This! (1/2)",
+      "subtitle": "Sketch your Word Art and match animation ideas to your word's meaning.",
+      "accentColor": "purple",
+      "icon": "Palette",
+      "criterionIds": [
+        "3.8-art"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict8-1-1",
+          "conceptTag": "word-meaning",
+          "conceptLabel": "Matching Code to Meaning",
+          "type": "multiple_choice",
+          "typeLabel": "Coding & Art",
+          "criterionId": "3.8-art",
+          "oaId": "LO 1",
+          "saberBasico": "Matching animation to word meaning",
+          "prompt": "You picked the word **GROW** for your Word Art. Which Scratch block matches the meaning of *GROW* best?",
+          "contextCard": {
+            "badge": "Art + Code",
+            "title": "Word = GROW",
+            "body": "Make the letters actually grow!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`repeat (5)` → `change size by (10)` → `wait (0.2) secs`!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`hide` forever.",
+              "isCorrect": false,
+              "wrongHintBrief": "Hiding makes it vanish instead of grow!"
+            }
+          ],
+          "positiveFeedback": "Awesome! Motion and meaning match perfectly.",
+          "missionConnection": "Pick an effect that fits your word.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict8-1-1-1",
+              "stepTitle": "Step 1 · Matching meaning",
+              "question": "What does `change size by (10)` make a letter do?",
+              "clue": "Grow bigger!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Gets larger step by step—just like GROW!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Vanish.",
+                  "isRightDirection": false,
+                  "feedback": "Grow bigger!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict8-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Matching Code to Meaning), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict8-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If your word is **RAINBOW**, which purple Looks block fits best?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`change [color v] effect by (25)`!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`hide`.",
+                "isCorrect": false,
+                "wrongHintBrief": "Colour effect makes rainbows!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Colourful coding!"
+          }
+        },
+        {
+          "id": "c-3ict8-1-2",
+          "conceptTag": "letter-sprites",
+          "conceptLabel": "Using Letter Sprites",
+          "type": "multiple_choice",
+          "typeLabel": "Coding & Art",
+          "criterionId": "3.8-art",
+          "oaId": "LO 1",
+          "saberBasico": "Adding individual letter sprites",
+          "prompt": "Why is adding each letter (`J`, `O`, `Y`) as its own separate **Sprite** better than painting the whole word onto the Backdrop?",
+          "contextCard": {
+            "badge": "Sprite Setup",
+            "title": "Separate letters",
+            "body": "Think about interactivity!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Because each letter can have its own colour, spin, sound, and click code!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because Backdrops can't show letters.",
+              "isCorrect": false,
+              "wrongHintBrief": "Separate sprites let each letter animate on its own!"
+            }
+          ],
+          "positiveFeedback": "Smart design! Separate sprites = independent animations.",
+          "missionConnection": "Add your letters in Scratch.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict8-1-2-1",
+              "stepTitle": "Step 1 · Why separate?",
+              "question": "Can you click a single letter `J` if it's painted flat on the Backdrop?",
+              "clue": "No.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Separate sprites let players click each letter!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Separate sprites!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict8-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Using Letter Sprites), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict8-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Keeping your word to **3–5 letters** helps you finish cleanly in 2 sessions?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, pick 25 letters.",
+                "isCorrect": false,
+                "wrongHintBrief": "3–5 letters is the sweet spot!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Ready to code in Session 22!"
+          }
+        },
+        {
+          "id": "c-3ict8-1-3",
+          "conceptTag": "art-backdrop",
+          "conceptLabel": "Matching Backdrop",
+          "type": "multiple_choice",
+          "typeLabel": "Coding & Art",
+          "criterionId": "3.8-art",
+          "oaId": "LO 1",
+          "saberBasico": "Choosing a matching backdrop",
+          "prompt": "Which Backdrop pairs best with the Word Art **STARS**?",
+          "contextCard": {
+            "badge": "Visual Design",
+            "title": "Backdrop choice",
+            "body": "Support the theme."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A dark night sky / Galaxy backdrop so bright letters pop!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A messy grocery store.",
+              "isCorrect": false,
+              "wrongHintBrief": "Match the backdrop to your word!"
+            }
+          ],
+          "positiveFeedback": "Great artist's eye!",
+          "missionConnection": "See you in Session 22!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict8-1-3-1",
+              "stepTitle": "Step 1 · Contrast",
+              "question": "Why does a dark sky make bright letters pop?",
+              "clue": "High contrast!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Bright letters stand out clearly against dark space.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Invisible.",
+                  "isRightDirection": false,
+                  "feedback": "High contrast!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict8-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Matching Backdrop), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict8-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Word Art sketch ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Sketching now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Have fun!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Word Artist",
+        "prompt": "What word did you pick, and what effect will each letter do?"
+      },
+      "sessionsRef": "Session 21 · Week 21",
+      "phase": "Experience CS 3.2 · Session 21",
+      "introStory": "If your word is `GROW`, its letters can grow bigger! If your word is `DANCE`, they can wiggle and change colour!",
+      "helperPoster": {
+        "title": "Word Art Sketch Plan",
+        "subtitle": "Plan 3 things before coding:",
+        "items": [
+          {
+            "label": "1. Pick a Word",
+            "detail": "Short, positive word (3–5 letters like `JOY`, `GROW`, `STAR`)."
+          },
+          {
+            "label": "2. Letter Sprites",
+            "detail": "Add each letter from Scratch's Letters library!"
+          },
+          {
+            "label": "3. Match Motion",
+            "detail": "`GROW` → `change size`; `SPIN` → `turn 15 degrees`!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Matching animation to word meaning; Adding individual letter sprites; Choosing a matching backdrop"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Picture This! (2/2)",
+      "subtitle": "Code interactive letter effects with loops and Green Flag resets, then present your Word Art!",
+      "accentColor": "emerald",
+      "icon": "Sparkles",
+      "criterionIds": [
+        "3.8-cod",
+        "3.8-art"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict8-2-1",
+          "conceptTag": "clear-effects",
+          "conceptLabel": "The Crooked-Letter Replay Bug",
+          "type": "multiple_choice",
+          "typeLabel": "Coding & Art",
+          "criterionId": "3.8-cod",
+          "oaId": "LO 2",
+          "saberBasico": "Resetting graphic effects and angle",
+          "prompt": "You spun your letter `S` around and changed its size to 180%. When you click **Green Flag** to reset, it stays huge and upside-down! Which blocks fix it?",
+          "contextCard": {
+            "badge": "Bug Report",
+            "title": "Replay reset",
+            "body": "Reset angle, size, and graphic effects!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`clear graphic effects`, `set size to (100)%`, and `point in direction (90)` under `when green flag clicked`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Delete the letter `S`.",
+              "isCorrect": false,
+              "wrongHintBrief": "Just reset it on Green Flag!"
+            }
+          ],
+          "positiveFeedback": "Clean coder! Always reset size, direction, and effects.",
+          "missionConnection": "Add these resets to every letter.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict8-2-1-1",
+              "stepTitle": "Step 1 · 3 resets",
+              "question": "What 3 things can change during a letter animation?",
+              "clue": "Colour, size, angle.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Reset them with `clear graphic effects`, `set size 100%`, and `point in direction 90`.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict8-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The Crooked-Letter Replay Bug), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict8-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you want ALL letters to animate right when Green Flag is clicked too, use...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`when green flag clicked` (after resets) or `when this sprite clicked`!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`stop all`.",
+                "isCorrect": false,
+                "wrongHintBrief": "Use Green Flag or sprite clicked!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-3ict8-2-2",
+          "conceptTag": "sound-art",
+          "conceptLabel": "Adding Musical Notes",
+          "type": "multiple_choice",
+          "typeLabel": "Coding & Art",
+          "criterionId": "3.8-cod",
+          "oaId": "LO 2",
+          "saberBasico": "Layering sound with letter clicks",
+          "prompt": "You want each letter to play a musical note when clicked! Which block plays a sound without pausing the spin?",
+          "contextCard": {
+            "badge": "Sound Palette",
+            "title": "Music + spin",
+            "body": "Non-blocking audio."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`start sound [...]`",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`stop all sounds`",
+              "isCorrect": false,
+              "wrongHintBrief": "`start sound` plays while spinning!"
+            }
+          ],
+          "positiveFeedback": "Interactive musical Word Art!",
+          "missionConnection": "Save your Scratch URL for Block 8.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict8-2-2-1",
+              "stepTitle": "Step 1 · Why `start sound`?",
+              "question": "Does `start sound` pause the spin?",
+              "clue": "No!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Plays sound immediately while the loop keeps spinning.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "No pause!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict8-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Adding Musical Notes), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict8-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Saved your **Picture This!** Scratch link for Block 8?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—project #2 of 3 ready!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Saving now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Save your link!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Ready for Studio!"
+          }
+        },
+        {
+          "id": "c-3ict8-2-3",
+          "conceptTag": "ready-studio-38",
+          "conceptLabel": "Unlocking Picture This! Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Coding & Art",
+          "criterionId": "3.8-art",
+          "oaId": "LO 1",
+          "saberBasico": "Reviewing Picture This!",
+          "prompt": "Ready to review your **Word Art Design & Interactive Effects** in the Studio?",
+          "contextCard": {
+            "badge": "Experience CS 3.2 Complete",
+            "title": "Studio Ready",
+            "body": "2 sessions done!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's enter the Studio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's review!"
+            }
+          ],
+          "positiveFeedback": "Off to the Picture This! Studio!",
+          "missionConnection": "Congrats on Experience CS 3.2!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict8-2-3-1",
+              "stepTitle": "Step 1 · Next up",
+              "question": "What comes next in **3-ICT-9**?",
+              "clue": "Like, Literally?",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Animating an idiom in Scratch!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Like, Literally?!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict8-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking Picture This! Studio), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict8-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Code Artist",
+        "prompt": "Which effect (`color`, `size`, `turn`, or `sound`) looked coolest in your Word Art?"
+      },
+      "sessionsRef": "Session 22 · Week 22",
+      "phase": "Experience CS 3.2 · Session 22",
+      "introStory": "Make every letter come alive when clicked—and reset cleanly when you press the Green Flag!",
+      "helperPoster": {
+        "title": "Word Art Code Pattern",
+        "subtitle": "Put on each letter sprite:",
+        "items": [
+          {
+            "label": "Reset!",
+            "detail": "`when green flag clicked` → `clear graphic effects` + `set size to (100)%` + `point in direction (90)`"
+          },
+          {
+            "label": "Animate!",
+            "detail": "`when this sprite clicked` → `repeat (8)` → `change [color v] effect by (25)` + `turn 15 degrees`"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Resetting graphic effects and angle; Layering sound with letter clicks; Reviewing Picture This!"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Picture This! Studio (Experience CS 3.2)",
+    "subtitle": "Choose your Word Art format and style, and review your 2 Unit 3.2 skills.",
+    "intro": "Welcome to the Experience CS 3.2 Studio! Review your Word Art Meaning & Design and Interactive Scratch Effects.",
+    "formats": [
+      {
+        "id": "word-click",
+        "title": "Clickable Musical Word Art",
+        "subtitle": "Each letter animates & plays a note on click",
+        "icon": "Sparkles",
+        "strengths": "Super fun interactive showcase."
+      },
+      {
+        "id": "word-auto",
+        "title": "Animated Title Banner",
+        "subtitle": "Letters animate in sequence on Green Flag",
+        "icon": "Play",
+        "strengths": "Great animated story title."
+      },
+      {
+        "id": "word-sketch",
+        "title": "Art & Code Storyboard",
+        "subtitle": "Letter sketches + block plan",
+        "icon": "FileText",
+        "strengths": "UDL planning view."
+      }
+    ],
+    "topics": [
+      {
+        "id": "y3-grow",
+        "title": "GROW / SHINE",
+        "globalHook": "Positive words inspire.",
+        "personalHook": "Size + brightness effects match meaning.",
+        "badge": "Meaning",
+        "emoji": "🌱"
+      },
+      {
+        "id": "y3-dance",
+        "title": "DANCE / SPIN",
+        "globalHook": "Movement brings art alive.",
+        "personalHook": "Turn loops + musical notes.",
+        "badge": "Motion",
+        "emoji": "💃"
+      },
+      {
+        "id": "y3-joy",
+        "title": "JOY / PEACE",
+        "globalHook": "Colours express feelings.",
+        "personalHook": "Rainbow colour effects + calm backdrop.",
+        "badge": "Colour",
+        "emoji": "🌈"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-38-1",
+        "order": 1,
+        "title": "Word Art Design & Meaning (S21)",
+        "instruction": "Check your artistic choices:",
+        "rubricDimensionId": "rub-art",
+        "criterionId": "3.8-art",
+        "tip": "Level 4: 3–5 letter word, separate letter sprites, colours/motion/backdrop match meaning.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Separate letter sprites + motion & backdrop match meaning",
+            "previewText": "My 3–5 letter word uses separate sprites, high-contrast backdrop, and animations that express the word's meaning!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! True digital artist.",
+            "imageSvgId": "g3-art",
+            "attribution": "3-ICT-8 Studio · Word Art"
+          },
+          {
+            "id": "s1-3",
+            "label": "Clear Word Art matching meaning",
+            "previewText": "Letters and colours fit the word well.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also match the backdrop contrast for Level 4.",
+            "imageSvgId": "g3-art",
+            "attribution": "3-ICT-8 Studio · Good Art"
+          },
+          {
+            "id": "s1-2",
+            "label": "Painted on Backdrop (can't click letters)",
+            "previewText": "Word is flat on the Backdrop.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Use separate Letter sprites so each animates!",
+            "imageSvgId": "g3-cod",
+            "attribution": "3-ICT-8 Studio · Use sprites"
+          },
+          {
+            "id": "s1-1",
+            "label": "Random letters with no theme",
+            "previewText": "Unrelated letters.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Pick a positive 3–5 letter word!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Pick a word"
+          }
+        ]
+      },
+      {
+        "id": "sim-38-2",
+        "order": 2,
+        "title": "Interactive Effects & Reset (S22)",
+        "instruction": "Check your Scratch blocks and reset:",
+        "rubricDimensionId": "rub-cod",
+        "criterionId": "3.8-cod",
+        "tip": "Level 4: loops + `change color/size/turn` + `start sound` + Green Flag resets size/angle/effects.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Loops + effects + sound + full Green Flag reset",
+            "previewText": "Letters animate smoothly with `repeat`, `change color/size/turn`, `start sound`, and reset cleanly on Green Flag!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Polished code.",
+            "imageSvgId": "g3-cod",
+            "attribution": "3-ICT-8 Studio · Clean Effects"
+          },
+          {
+            "id": "s2-3",
+            "label": "Working letter animations and resets",
+            "previewText": "Letters animate on click and reset on Green Flag.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add sound or extra loops for Level 4.",
+            "imageSvgId": "g3-cod",
+            "attribution": "3-ICT-8 Studio · Working Code"
+          },
+          {
+            "id": "s2-2",
+            "label": "Letters stay crooked or huge on replay",
+            "previewText": "Forgot `clear graphic effects`, `set size 100%`, or `point in direction 90`.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add all 3 resets under Green Flag!",
+            "imageSvgId": "g3-art",
+            "attribution": "3-ICT-8 Studio · Add resets"
+          },
+          {
+            "id": "s2-1",
+            "label": "No animation blocks",
+            "previewText": "Letters never move or change.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Add `repeat` + `change color effect`!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Add effects"
+          }
+        ]
+      },
+      {
+        "id": "sim-38-3",
+        "order": 3,
+        "title": "Showcase & Portfolio Save (S22)",
+        "instruction": "Check your showcase readiness:",
+        "rubricDimensionId": "rub-cod",
+        "criterionId": "3.8-cod",
+        "tip": "Level 4: clicked Share, wrote Instructions, saved link for Block 8.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Shared + clear Instructions + saved for Block 8",
+            "previewText": "Clicked Share, wrote 'Click each letter!', and saved my URL for Block 8!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Ready to shine.",
+            "imageSvgId": "g3-cod",
+            "attribution": "3-ICT-8 Studio · Shared"
+          },
+          {
+            "id": "s3-3",
+            "label": "Presented project clearly",
+            "previewText": "Shared Word Art with classmates.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add Instructions and save URL for Block 8 for Level 4.",
+            "imageSvgId": "g3-cod",
+            "attribution": "3-ICT-8 Studio · Presented"
+          },
+          {
+            "id": "s3-2",
+            "label": "Forgot to click Share",
+            "previewText": "Classmates can't open my link.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Click Share in Scratch!",
+            "imageSvgId": "g3-art",
+            "attribution": "3-ICT-8 Studio · Click Share"
+          },
+          {
+            "id": "s3-1",
+            "label": "Not saved",
+            "previewText": "Project lost.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Save and Share your Scratch project!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Save project"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 22 · Experience CS 3.2 Self-Assessment",
+      "dianaPrompt": "Rate yourself on Picture This!:",
+      "dianaAxes": [
+        {
+          "id": "diana-art",
+          "label": "Word Art matching meaning"
+        },
+        {
+          "id": "diana-cod",
+          "label": "Loops & graphic effects"
+        },
+        {
+          "id": "diana-rst",
+          "label": "Clean Green Flag resets"
+        }
+      ],
+      "exitTicketPrompt": "Which reset block keeps Scratch Word Art neat on replay?",
+      "exitTicketChoices": [
+        "`clear graphic effects`.",
+        "`set size to (100)%`.",
+        "`point in direction (90)`.",
+        "All three under `when green flag clicked`!"
+      ]
+    }
+  }
+}

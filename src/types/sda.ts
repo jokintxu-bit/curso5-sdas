@@ -313,7 +313,18 @@ export type IllustrationSvgId =
   | 'g4-mov' | 'g4-var' | 'g4-dbg'
   | 'g4-stat' | 'g4-cond' | 'g4-bal'
   | 'g4-cur' | 'g4-aud' | 'g4-pre'
-  | 'g4-alert';
+  | 'g4-alert'
+  | 'g3-cha' | 'g3-med' | 'g3-att'
+  | 'g3-pwd' | 'g3-prv' | 'g3-gam'
+  | 'g3-fpt' | 'g3-ice' | 'g3-rng'
+  | 'g3-hrt' | 'g3-res' | 'g3-rep'
+  | 'g3-src' | 'g3-alt' | 'g3-trn'
+  | 'g3-emo' | 'g3-jok' | 'g3-pen'
+  | 'g3-dat' | 'g3-cht'
+  | 'g3-art' | 'g3-cod'
+  | 'g3-pl' | 'g3-an'
+  | 'g3-cur' | 'g3-prd' | 'g3-prs'
+  | 'g3-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

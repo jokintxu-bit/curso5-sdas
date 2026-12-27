@@ -1,0 +1,1047 @@
+{
+  "id": "3-ict-9",
+  "code": "3-ict-9",
+  "title": "Like, Literally? (Experience CS 3.3)",
+  "subtitle": "Pick an idiom (like 'Raining cats and dogs!'), plan a mini-story, and animate it in Scratch!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "3.º de Primaria · Year 3",
+  "trimester": "Term 3 · 2 sessions",
+  "sessionsCount": 2,
+  "thread": "Experience CS (Raspberry Pi Foundation) · Storytelling & Idioms",
+  "mission": {
+    "badge": "Mission 3-ICT-9 · Experience CS 3.3",
+    "headline": "Animate an Idiom ('Like, Literally?') in Scratch!",
+    "contextStory": "Welcome to Experience CS 3.3! Idioms are funny expressions whose real meaning is different from their literal words—like *'It's raining cats and dogs!'* or *'Piece of cake!'* In 2 sessions (S23–S24), you will plan a mini-script and animate the funny literal meaning + real meaning in Scratch!",
+    "challengeQuestion": "How can we plan a storyboard and use Scratch motion, dialogue, and `wait` timing to animate an idiom clearly?",
+    "finalProductTitle": "Interactive Scratch Idiom Animation ('Like, Literally?')",
+    "finalProductDescription": "A funny, clear Scratch animation showing both the literal joke and real meaning of an idiom with clean timing and Green Flag resets.",
+    "emotionalPause": "Timing two characters in a joke takes a couple of tries! Adjust `wait` seconds slowly until the punchline lands just right.",
+    "campBaseNote": "Complete both stations (Sessions 23–24) to unlock the Like, Literally? Studio."
+  },
+  "glossary": [
+    {
+      "term": "Idiom (Expresión idiomática)",
+      "definition": "A saying whose real meaning is different from the literal words.",
+      "example": "'Piece of cake!' really means 'Super easy!'",
+      "supportNote": "ES: Expresión idiomática / frase hecha"
+    },
+    {
+      "term": "Literal vs. Figurative",
+      "definition": "Literal = exact word-for-word picture; Figurative = the real everyday meaning.",
+      "example": "Literal 'raining cats and dogs' = pets falling from clouds; Real = raining very hard!",
+      "supportNote": "ES: Sentido literal frente a sentido figurado"
+    },
+    {
+      "term": "Storyboard & Timing (`wait`)",
+      "definition": "Planning Scene 1 → Scene 2 and using `wait` or `say for secs` so characters take turns.",
+      "example": "Sprite 1 talks for 2s → Sprite 2 waits 2s, then replies!",
+      "supportNote": "ES: Guion gráfico y sincronización"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "EXP-CS",
+      "code": "EXP-CS",
+      "title": "Experience CS · Sequences & Timing",
+      "description": "Plan a mini-storyboard and synchronise sprites in Scratch.",
+      "officialText": "Experience CS 3.3 (Raspberry Pi Foundation): Animate an idiom in Scratch."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Creative Thinking & Language",
+      "description": "Illustrate literal vs. figurative meanings creatively.",
+      "officialText": "IB PYP ATL: Creative thinking and language arts connection."
+    },
+    {
+      "id": "LOMLOE-CCL",
+      "code": "CCL / CD",
+      "title": "Linguistic & Digital Storytelling",
+      "description": "Explain idioms clearly through digital animation.",
+      "officialText": "LOMLOE CCL / CD (3.º Primaria): Tell stories creatively with digital timing."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.9-pl",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · Idiom Storyboard",
+      "oaTitle": "Choose an idiom and plan literal + real meaning scenes",
+      "saberBasico": "Short 2-part script showing the funny literal picture and the real meaning.",
+      "block": "Experience CS 3.3 · S23",
+      "descriptors": [
+        "CCL1",
+        "CCEC3"
+      ],
+      "classroomRisk": "Animation has no explanation of what the idiom actually means.",
+      "teacherInterventionTip": "Require both: the funny literal scene AND 'It really means...'"
+    },
+    {
+      "id": "3.9-an",
+      "competencyId": "EXP-CS",
+      "oaId": "LO 2 · Synchronised Animation",
+      "oaTitle": "Code timed motion, dialogue, and resets in Scratch",
+      "saberBasico": "`glide`, `say for secs`, `wait` timing between sprites, and Green Flag resets.",
+      "block": "Experience CS 3.3 · S24",
+      "descriptors": [
+        "STEM1",
+        "CD3"
+      ],
+      "classroomRisk": "Two sprites speaking at the exact same second.",
+      "teacherInterventionTip": "Match `wait (2) secs` on Sprite 2 to Sprite 1's `say for (2) secs`!"
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-pl",
+      "criterionId": "3.9-pl",
+      "dimension": "Idiom Plan & Meaning (S23)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Unclear idiom or no storyboard."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Shows literal joke only."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Plans clear storyboard with both literal joke and real meaning."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Clever, funny storyboard clearly contrasting literal and real meaning!"
+        }
+      ]
+    },
+    {
+      "id": "rub-an",
+      "criterionId": "3.9-an",
+      "dimension": "Timed Scratch Animation (S24)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Sprites overlap or don't reset."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Moves once, timing overlaps."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Clean `glide`, `wait` turn-taking, and Green Flag resets."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Polished comedic timing, sound/costumes, clean reset, and saved for Block 8!"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Like, Literally? (1/2)",
+      "subtitle": "Pick a fun idiom and plan a 2-part storyboard (literal joke + real meaning).",
+      "accentColor": "amber",
+      "icon": "Sparkles",
+      "criterionIds": [
+        "3.9-pl"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict9-1-1",
+          "conceptTag": "idiom-meaning",
+          "conceptLabel": "Literal vs. Real Meaning",
+          "type": "multiple_choice",
+          "typeLabel": "Story & Code",
+          "criterionId": "3.9-pl",
+          "oaId": "LO 1",
+          "saberBasico": "Understanding literal vs. figurative idioms",
+          "prompt": "You choose the idiom **'It's a piece of cake!'** What should Scene 1 (Literal) and Scene 2 (Real Meaning) show?",
+          "contextCard": {
+            "badge": "Storyboard Lab",
+            "title": "Piece of cake!",
+            "body": "Contrast literal vs. real."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Scene 1: A giant slice of cake doing homework! Scene 2: 'It really means: super easy!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Only a blank screen.",
+              "isCorrect": false,
+              "wrongHintBrief": "Show BOTH literal joke and real meaning!"
+            }
+          ],
+          "positiveFeedback": "Hilarious and crystal clear!",
+          "missionConnection": "Sketch your 2 scenes quickly.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict9-1-1-1",
+              "stepTitle": "Step 1 · Two scenes",
+              "question": "Why show BOTH literal and real meaning?",
+              "clue": "Funny + clear.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The literal scene is the joke; Scene 2 teaches what it really means!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Confusing.",
+                  "isRightDirection": false,
+                  "feedback": "Both make it awesome!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict9-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Literal vs. Real Meaning), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict9-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "In **'Hold your horses!'**, the real meaning is...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Wait a moment / slow down!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Carry a real horse.",
+                "isCorrect": false,
+                "wrongHintBrief": "That's the funny literal joke!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great idiom!"
+          }
+        },
+        {
+          "id": "c-3ict9-1-2",
+          "conceptTag": "pick-sprites",
+          "conceptLabel": "Choosing Matching Sprites",
+          "type": "multiple_choice",
+          "typeLabel": "Story & Code",
+          "criterionId": "3.9-pl",
+          "oaId": "LO 1",
+          "saberBasico": "Selecting sprites for an idiom",
+          "prompt": "For **'Time flies!'**, which 2 sprites make the literal joke instantly funny?",
+          "contextCard": {
+            "badge": "Sprite Picker",
+            "title": "Time flies!",
+            "body": "Time = clock; flies = wings!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A **Clock** sprite (or Alarm) with drawn **wings** gliding across the sky!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A potato sitting still.",
+              "isCorrect": false,
+              "wrongHintBrief": "Flying clock = instant visual joke!"
+            }
+          ],
+          "positiveFeedback": "Comedy genius!",
+          "missionConnection": "Pick sprites that bring your idiom to life.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict9-1-2-1",
+              "stepTitle": "Step 1 · Visual joke",
+              "question": "Why put wings on a clock?",
+              "clue": "Literal!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Shows 'time' literally flying!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Visual comedy!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict9-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Choosing Matching Sprites), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict9-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Idiom + 2-part storyboard ready for Scratch?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Sketching now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Have fun!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Let's animate in Session 24!"
+          }
+        },
+        {
+          "id": "c-3ict9-1-3",
+          "conceptTag": "short-script",
+          "conceptLabel": "Keeping Scripts Concise",
+          "type": "multiple_choice",
+          "typeLabel": "Story & Code",
+          "criterionId": "3.9-pl",
+          "oaId": "LO 1",
+          "saberBasico": "Planning concise Scratch dialogue",
+          "prompt": "Why are **2–3 short lines** better than a 20-line speech in a 2-session animation?",
+          "contextCard": {
+            "badge": "Time Management",
+            "title": "2 sessions total",
+            "body": "Short & snappy wins!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Short lines are funnier, easier to read, and let you finish coding cleanly!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Long essays are better in animations.",
+              "isCorrect": false,
+              "wrongHintBrief": "Short & punchy = great comedy!"
+            }
+          ],
+          "positiveFeedback": "Smart planning!",
+          "missionConnection": "See you in Session 24!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict9-1-3-1",
+              "stepTitle": "Step 1 · Punchy timing",
+              "question": "What makes a joke land well?",
+              "clue": "Short & clear.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Short, clear lines with good timing.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "20 lines.",
+                  "isRightDirection": false,
+                  "feedback": "Short & punchy!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict9-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Keeping Scripts Concise), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict9-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to code?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Almost.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Storyboard",
+        "prompt": "Which idiom did you pick, and what is your funny literal picture?"
+      },
+      "sessionsRef": "Session 23 · Week 23",
+      "phase": "Experience CS 3.3 · Session 23",
+      "introStory": "'Break a leg!' 'Hold your horses!' Imagine if those happened *literally*! Let's plan a hilarious Scratch scene!",
+      "helperPoster": {
+        "title": "Idiom Storyboard Plan",
+        "subtitle": "2 scenes for your animation:",
+        "items": [
+          {
+            "label": "Scene 1 · LITERAL",
+            "detail": "Show the funny word-for-word picture (e.g. a Cat & Dog falling from a cloud!)."
+          },
+          {
+            "label": "Scene 2 · REAL MEANING",
+            "detail": "Character says: 'Haha, no! It really means raining very hard!'"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Understanding literal vs. figurative idioms; Selecting sprites for an idiom; Planning concise Scratch dialogue"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Like, Literally? (2/2)",
+      "subtitle": "Animate your idiom in Scratch with `glide`, timed `wait` turns, and Green Flag resets!",
+      "accentColor": "emerald",
+      "icon": "Play",
+      "criterionIds": [
+        "3.9-an",
+        "3.9-pl"
+      ],
+      "challenges": [
+        {
+          "id": "c-3ict9-2-1",
+          "conceptTag": "wait-sync",
+          "conceptLabel": "Stopping Overlapping Speech",
+          "type": "multiple_choice",
+          "typeLabel": "Story & Code",
+          "criterionId": "3.9-an",
+          "oaId": "LO 2",
+          "saberBasico": "Synchronising two sprites with wait",
+          "prompt": "Sprite 1 says Line 1 for `2` seconds. Sprite 2 should reply RIGHT AFTER Sprite 1 finishes. What goes at the top of Sprite 2's script?",
+          "contextCard": {
+            "badge": "Timing Bug",
+            "title": "Both talk at once!",
+            "body": "Wait for Sprite 1 to finish."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`when green flag clicked` → `wait (2) seconds` → `say [Reply!] for (3) secs`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`say [Reply!]` with no `wait`.",
+              "isCorrect": false,
+              "wrongHintBrief": "Without `wait (2)`, both talk at 0.00 seconds!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Matching `wait` seconds keeps dialogue clean.",
+          "missionConnection": "Test your timing from Green Flag.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict9-2-1-1",
+              "stepTitle": "Step 1 · Matching seconds",
+              "question": "If Sprite 1 speaks for `3` seconds, how long should Sprite 2 `wait`?",
+              "clue": "`3` seconds.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Match Sprite 2's `wait` to Sprite 1's speaking time!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "`0` seconds.",
+                  "isRightDirection": false,
+                  "feedback": "`3` seconds!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict9-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Stopping Overlapping Speech), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict9-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which motion block smoothly drops a Cat sprite from top (`y: 150`) to bottom (`y: -120`)?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`glide (1.5) secs to x: (0) y: (-120)`.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`stop all`.",
+                "isCorrect": false,
+                "wrongHintBrief": "`glide` animates smooth falling!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Smooth motion!"
+          }
+        },
+        {
+          "id": "c-3ict9-2-2",
+          "conceptTag": "save-39",
+          "conceptLabel": "Saving Experience CS Trio!",
+          "type": "multiple_choice",
+          "typeLabel": "Story & Code",
+          "criterionId": "3.9-an",
+          "oaId": "LO 2",
+          "saberBasico": "Completing Experience CS 3.1–3.3",
+          "prompt": "With **Weather Watchers (3.1)**, **Picture This! (3.2)**, and **Like, Literally? (3.3)** done, what do you do with all 3 Scratch links?",
+          "contextCard": {
+            "badge": "Block 7 Complete!",
+            "title": "3 Scratch Projects",
+            "body": "Block 8 Portfolio is next!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Click Share on all 3 and save their URLs for Block 8 (Portfolio & Final Project)!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Delete them.",
+              "isCorrect": false,
+              "wrongHintBrief": "Showcase them in Block 8!"
+            }
+          ],
+          "positiveFeedback": "Woohoo! Experience CS Trio complete!",
+          "missionConnection": "Enter the Studio below.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict9-2-2-1",
+              "stepTitle": "Step 1 · Portfolio trio",
+              "question": "Name your 3 Year 3 Scratch projects.",
+              "clue": "Weather Watchers, Picture This!, Like Literally?",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "All 3 go into your Block 8 Portfolio!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "None.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict9-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Saving Experience CS Trio!), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict9-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Green Flag resets working on all sprites?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Checking now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Test twice!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Ready for Studio!"
+          }
+        },
+        {
+          "id": "c-3ict9-2-3",
+          "conceptTag": "ready-studio-39",
+          "conceptLabel": "Unlocking Idiom Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Story & Code",
+          "criterionId": "3.9-pl",
+          "oaId": "LO 1",
+          "saberBasico": "Reviewing Like, Literally?",
+          "prompt": "Ready to review your **Idiom Storyboard & Timed Animation** in the Studio?",
+          "contextCard": {
+            "badge": "Experience CS 3.3 Complete",
+            "title": "Studio Ready",
+            "body": "2 sessions done!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's enter the Studio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's review!"
+            }
+          ],
+          "positiveFeedback": "Off to the Like, Literally? Studio!",
+          "missionConnection": "Congrats on finishing Block 7!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-3ict9-2-3-1",
+              "stepTitle": "Step 1 · Next up",
+              "question": "What is our final unit?",
+              "clue": "3-ICT-10!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Block 8: Digital Portfolio & Community Project!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Block 8!"
+                }
+              ]
+            },
+            {
+              "id": "s-3ict9-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking Idiom Studio), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-3ict9-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Story Coder",
+        "prompt": "What did you enjoy most across all 3 Scratch units in Year 3?"
+      },
+      "sessionsRef": "Session 24 · Week 24",
+      "phase": "Experience CS 3.3 · Session 24",
+      "introStory": "Action! Let's time the literal surprise and the punchline so both characters shine!",
+      "helperPoster": {
+        "title": "Timing Two Sprites",
+        "subtitle": "Stop them talking at once:",
+        "items": [
+          {
+            "label": "Sprite 1",
+            "detail": "`say [Look, it's raining cats and dogs!] for (2) secs`"
+          },
+          {
+            "label": "Sprite 2",
+            "detail": "`wait (2) secs` → `say [Haha! That just means raining hard!] for (3) secs`"
+          },
+          {
+            "label": "Reset!",
+            "detail": "Put `go to x: y:` and `show` under Green Flag!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Synchronising two sprites with wait; Completing Experience CS 3.1–3.3; Reviewing Like, Literally?"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Like, Literally? Studio (Experience CS 3.3)",
+    "subtitle": "Choose your animation format and idiom, and review your 2 Unit 3.3 skills.",
+    "intro": "Welcome to the Experience CS 3.3 Studio! Review your Idiom Storyboard and Timed Scratch Animation.",
+    "formats": [
+      {
+        "id": "idiom-duo",
+        "title": "2-Character Comedy Sketch",
+        "subtitle": "Literal gag + figurative explanation",
+        "icon": "Play",
+        "strengths": "Funny and educational."
+      },
+      {
+        "id": "idiom-action",
+        "title": "Animated Action Scene",
+        "subtitle": "Gliding sprites + sound effects + punchline",
+        "icon": "Sparkles",
+        "strengths": "Dynamic visual storytelling."
+      },
+      {
+        "id": "idiom-script",
+        "title": "Storyboard & Timing Sheet",
+        "subtitle": "Scene 1/2 sketches + wait-time table",
+        "icon": "FileText",
+        "strengths": "UDL planning view."
+      }
+    ],
+    "topics": [
+      {
+        "id": "y3-rain",
+        "title": "Raining Cats & Dogs",
+        "globalHook": "Funny weather idiom.",
+        "personalHook": "Gliding pets + umbrella punchline.",
+        "badge": "Classic",
+        "emoji": "🐱"
+      },
+      {
+        "id": "y3-cake",
+        "title": "Piece of Cake",
+        "globalHook": "Means 'super easy'.",
+        "personalHook": "Talking cake slice solving maths!",
+        "badge": "Food",
+        "emoji": "🍰"
+      },
+      {
+        "id": "y3-time",
+        "title": "Time Flies!",
+        "globalHook": "Means 'time goes fast'.",
+        "personalHook": "Clock sprite with flapping wings!",
+        "badge": "Action",
+        "emoji": "⏰"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-39-1",
+        "order": 1,
+        "title": "Idiom Plan & Meaning (S23)",
+        "instruction": "Check your storyboard:",
+        "rubricDimensionId": "rub-pl",
+        "criterionId": "3.9-pl",
+        "tip": "Level 4: clear 2-part storyboard showing BOTH the literal joke and real meaning.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Funny literal joke + clear real meaning explanation",
+            "previewText": "My storyboard clearly contrasts the funny literal scene with 'It really means...'",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Clever storytelling.",
+            "imageSvgId": "g3-pl",
+            "attribution": "3-ICT-9 Studio · Idiom Storyboard"
+          },
+          {
+            "id": "s1-3",
+            "label": "Shows idiom and meaning",
+            "previewText": "Includes literal scene and meaning.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Keep dialogue short and punchy for Level 4.",
+            "imageSvgId": "g3-pl",
+            "attribution": "3-ICT-9 Studio · Clear Story"
+          },
+          {
+            "id": "s1-2",
+            "label": "Only literal joke, missing real meaning",
+            "previewText": "Funny picture, though never explains what the idiom means.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add Scene 2 explaining the real meaning!",
+            "imageSvgId": "g3-an",
+            "attribution": "3-ICT-9 Studio · Add meaning"
+          },
+          {
+            "id": "s1-1",
+            "label": "No idiom or plan",
+            "previewText": "Random sprites with no story.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Pick an idiom and sketch 2 scenes!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Plan story"
+          }
+        ]
+      },
+      {
+        "id": "sim-39-2",
+        "order": 2,
+        "title": "Timed Scratch Animation (S24)",
+        "instruction": "Check your timing & resets:",
+        "rubricDimensionId": "rub-an",
+        "criterionId": "3.9-an",
+        "tip": "Level 4: `glide` motion, matched `wait` turn-taking, sound/costumes, Green Flag reset.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Smooth glide + matched wait timing + sound + Green Flag reset",
+            "previewText": "Sprites glide smoothly, take turns cleanly using matched `wait` seconds, play sound, and reset x/y on Green Flag!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Comedic timing pro.",
+            "imageSvgId": "g3-an",
+            "attribution": "3-ICT-9 Studio · Crisp Timing"
+          },
+          {
+            "id": "s2-3",
+            "label": "Working motion, dialogue, and reset",
+            "previewText": "Animation plays cleanly and resets.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Fine-tune `wait` timing & sound for Level 4.",
+            "imageSvgId": "g3-an",
+            "attribution": "3-ICT-9 Studio · Working"
+          },
+          {
+            "id": "s2-2",
+            "label": "Sprites talk over each other",
+            "previewText": "Both sprites speak at 0.00s (missing `wait`).",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add `wait` on Sprite 2!",
+            "imageSvgId": "g3-pl",
+            "attribution": "3-ICT-9 Studio · Sync wait"
+          },
+          {
+            "id": "s2-1",
+            "label": "No motion or broken reset",
+            "previewText": "Sprites stuck off-screen.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Add `go to x: y:` under Green Flag!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Reset x/y"
+          }
+        ]
+      },
+      {
+        "id": "sim-39-3",
+        "order": 3,
+        "title": "Block 7 Trio Saved (S24)",
+        "instruction": "Check your Experience CS links:",
+        "rubricDimensionId": "rub-an",
+        "criterionId": "3.9-an",
+        "tip": "Level 4: all 3 Experience CS projects (3.1, 3.2, 3.3) Shared and saved for Block 8.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "All 3 Experience CS links Shared & saved for Block 8",
+            "previewText": "Weather Watchers (3.1), Picture This! (3.2), and Like, Literally? (3.3) are all Shared and saved!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Ready for Block 8!",
+            "imageSvgId": "g3-an",
+            "attribution": "3-ICT-9 Studio · Trio Saved"
+          },
+          {
+            "id": "s3-3",
+            "label": "Like, Literally? Shared & presented",
+            "previewText": "Shared and presented my idiom animation.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Gather all 3 Scratch links for Block 8 for Level 4.",
+            "imageSvgId": "g3-an",
+            "attribution": "3-ICT-9 Studio · Shared"
+          },
+          {
+            "id": "s3-2",
+            "label": "Forgot to click Share",
+            "previewText": "Project isn't Shared yet.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Click Share in Scratch!",
+            "imageSvgId": "g3-pl",
+            "attribution": "3-ICT-9 Studio · Click Share"
+          },
+          {
+            "id": "s3-1",
+            "label": "Not saved",
+            "previewText": "Missing link.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Save and Share now!",
+            "imageSvgId": "g3-alert",
+            "attribution": "Studio Alert · Save link"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 24 · Experience CS 3.3 Self-Assessment",
+      "dianaPrompt": "Rate yourself on Like, Literally?:",
+      "dianaAxes": [
+        {
+          "id": "diana-pl",
+          "label": "Literal + real meaning storyboard"
+        },
+        {
+          "id": "diana-an",
+          "label": "Matched `wait` timing & glide"
+        },
+        {
+          "id": "diana-rst",
+          "label": "Clean Green Flag resets"
+        }
+      ],
+      "exitTicketPrompt": "How do you stop two Scratch sprites from talking at the exact same time?",
+      "exitTicketChoices": [
+        "Match `wait (X) secs` on Sprite 2 to Sprite 1's `say for (X) secs`!",
+        "Use `glide` for smooth motion.",
+        "Reset `go to x: y:` under `when green flag clicked`.",
+        "Test from Green Flag twice to check comedic timing."
+      ]
+    }
+  }
+}
