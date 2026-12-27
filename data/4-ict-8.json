@@ -1,0 +1,2452 @@
+{
+  "id": "4-ict-8",
+  "code": "4-ICT-8",
+  "title": "Digit Dash (Experience CS 4.2)",
+  "subtitle": "Code a fast-paced chase game in Scratch: move a player sprite, collect targets, and use variables for score and a multiplier!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "4.º de Primaria · Year 4",
+  "trimester": "Term 3 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Experience CS (Raspberry Pi Foundation) · Variables & Games",
+  "mission": {
+    "badge": "Mission 4-ICT-8 · Experience CS 4.2",
+    "headline": "Program 'Digit Dash'—a Scratch Chase Game with Score & Multiplier Variables!",
+    "contextStory": "Welcome to Experience CS 4.2! Now that you can animate sprites, let's build an interactive game: **Digit Dash**. Your player chases and collects targets on Stage while a `score` variable counts points AND a `multiplier` variable boosts object values—then you will debug and tune difficulty for classmates!",
+    "challengeQuestion": "How do variables (`score` and `multiplier`), collision checks (`touching`), and difficulty tuning make a Scratch chase game fun and fair?",
+    "finalProductTitle": "Playable Scratch 'Digit Dash' Chase Game",
+    "finalProductDescription": "A replayable Scratch chase game with smooth player controls, `touching` collection, `score` and `multiplier` variables reset on Green Flag, and balanced speed.",
+    "emotionalPause": "If your score jumps by +50 on one touch or your target moves too fast to catch, don't stress—every game designer tunes variables step by step!",
+    "campBaseNote": "Complete all 6 stations (Sessions 43–48) to unlock the Digit Dash Game Studio."
+  },
+  "glossary": [
+    {
+      "term": "Variable (`score`)",
+      "definition": "A labelled box in computer memory that stores a changing number during the game.",
+      "example": "`set [score v] to (0)` at start; `change [score v] by (1)` on collect.",
+      "supportNote": "ES: Variable (caja que guarda un número cambiante)"
+    },
+    {
+      "term": "Multiplier Variable",
+      "definition": "A second variable that multiplies how many points each collected object is worth!",
+      "example": "`change [score v] by ((1) * (multiplier))`.",
+      "supportNote": "ES: Variable multiplicador de puntuación"
+    },
+    {
+      "term": "Collision (`touching [...]?`)",
+      "definition": "A light-blue Sensing block that checks if two sprites are touching right now.",
+      "example": "`if <touching [Player v]?> then` → add points and jump to random position!",
+      "supportNote": "ES: Detección de colisión (`¿tocando a...?`)"
+    },
+    {
+      "term": "Game Balance / Tuning",
+      "definition": "Adjusting speed, wait time, and target size so the game is neither impossible nor boring.",
+      "example": "Slowing glide from `0.3 secs` to `1.5 secs` so players can catch it.",
+      "supportNote": "ES: Ajuste de dificultad / equilibrio del juego"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "EXP-CS",
+      "code": "EXP-CS",
+      "title": "Experience CS · Variables & Events",
+      "description": "Use variables (`score`, `multiplier`), sensing collisions, and loops to build a chase game.",
+      "officialText": "Experience CS 4.2 (Raspberry Pi Foundation): Build Digit Dash using variables and collision logic."
+    },
+    {
+      "id": "LOMLOE-STEM",
+      "code": "STEM / Maths",
+      "title": "Variables & Multiplication Logic",
+      "description": "Apply multiplication with a second variable and tune numerical speed/timer parameters.",
+      "officialText": "LOMLOE STEM (4.º Primaria): Model changing quantities and multiplication in digital games."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Debugging & Game Testing",
+      "description": "Debug double-scoring and reset bugs and refine gameplay after playtesting.",
+      "officialText": "LOMLOE CD (4.º Primaria): Test, debug, and share interactive Scratch games."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.8-mov",
+      "competencyId": "EXP-CS",
+      "oaId": "LO 1 · Chase Controls & Collision",
+      "oaTitle": "Program player movement and target `touching` detection",
+      "saberBasico": "Arrow/mouse controls, `forever` + `if <touching>` loop, and moving target to random position.",
+      "block": "Experience CS 4.2 · S43 & S45",
+      "descriptors": [
+        "STEM1",
+        "CD3"
+      ],
+      "classroomRisk": "Target stays in one spot and scores 60 points in 1 second!",
+      "teacherInterventionTip": "Always put `go to [random position v]` right after `change [score v]`."
+    },
+    {
+      "id": "4.8-var",
+      "competencyId": "LOMLOE-STEM",
+      "oaId": "LO 2 · Score & Multiplier Variables",
+      "oaTitle": "Store and update `score` and `multiplier` variables",
+      "saberBasico": "Green Flag reset (`score=0`, `multiplier=1`) and `change [score v] by (1 * multiplier)`.",
+      "block": "Experience CS 4.2 · S44 & S46",
+      "descriptors": [
+        "STEM1",
+        "STEM2"
+      ],
+      "classroomRisk": "Forgetting to reset `score` to 0 on Green Flag.",
+      "teacherInterventionTip": "Check `set [score v] to (0)` and `set [multiplier v] to (1)` under Green Flag."
+    },
+    {
+      "id": "4.8-dbg",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 3 · Debugging & Difficulty Tuning",
+      "oaTitle": "Debug gameplay bugs and tune fair difficulty",
+      "saberBasico": "Playtesting speed/size, fixing multi-touch bugs, and sharing Notes & Credits.",
+      "block": "Experience CS 4.2 · S47–48",
+      "descriptors": [
+        "CD3",
+        "CPSAA4"
+      ],
+      "classroomRisk": "Making the game impossible (0.1s glide) so only the author can play.",
+      "teacherInterventionTip": "Test with a classmate: can they score at least 5 points in 20 seconds?"
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-mov",
+      "criterionId": "4.8-mov",
+      "dimension": "Controls & Collision (S43 & S45)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Player doesn't move or targets don't react."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Movement works, collision check misses `forever`."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Smooth controls, `forever` + `if <touching>`, and random respawn."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Responsive controls, crisp sound/visual feedback on collect, and clean respawn."
+        }
+      ]
+    },
+    {
+      "id": "rub-var",
+      "criterionId": "4.8-var",
+      "dimension": "Score & Multiplier Variables (S44 & S46)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "No score variable."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Score counts, doesn't reset on Green Flag."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Score and multiplier reset on Green Flag and update accurately."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Dynamic `score` + `multiplier` boost (e.g. bonus star doubles multiplier) with clean reset."
+        }
+      ]
+    },
+    {
+      "id": "rub-dbg",
+      "criterionId": "4.8-dbg",
+      "dimension": "Debugging & Game Balance (S47–S48)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Unplayable bugs or impossible speed."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Plays once, needs difficulty tuning."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Debugged replayability + balanced speed tested by a peer."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Zero bugs, well-tuned difficulty curve, clear instructions, and saved for Block 8!"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "El reto del juego de persecución",
+      "subtitle": "Design your Digit Dash chase game: Player sprite + Target sprite + smooth controls.",
+      "accentColor": "sky",
+      "icon": "Gamepad2",
+      "criterionIds": [
+        "4.8-mov"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict8-1-1",
+          "conceptTag": "arrow-move",
+          "conceptLabel": "Smooth Player Controls",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-mov",
+          "oaId": "LO 1",
+          "saberBasico": "Arrow key movement",
+          "prompt": "How do you make your Player sprite move UP when the Up Arrow key is pressed?",
+          "contextCard": {
+            "badge": "Motion Palette",
+            "title": "x = left/right, y = up/down",
+            "body": "Remember: y goes up and down!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`when [up arrow v] key pressed` → `change y by (10)`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`change x by (10)`.",
+              "isCorrect": false,
+              "wrongHintBrief": "`x` moves right, not up!"
+            }
+          ],
+          "positiveFeedback": "Spot on! `change y by (10)` moves UP; `-10` moves DOWN.",
+          "missionConnection": "Code all 4 arrow keys (or mouse follow).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-1-1-1",
+              "stepTitle": "Step 1 · x vs. y",
+              "question": "Which coordinate moves UP and DOWN in Scratch?",
+              "clue": "y.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "`y` is vertical (up + / down -); `x` is horizontal.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "x.",
+                  "isRightDirection": false,
+                  "feedback": "`y` is vertical!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Smooth Player Controls), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which block moves a sprite **LEFT**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`change x by (-10)`.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`change x by (10)`.",
+                "isCorrect": false,
+                "wrongHintBrief": "+10 moves right; -10 moves left!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Coordinates mastered!"
+          }
+        },
+        {
+          "id": "c-4ict8-1-2",
+          "conceptTag": "target-glide",
+          "conceptLabel": "Moving Target",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-mov",
+          "oaId": "LO 1",
+          "saberBasico": "Random target movement",
+          "prompt": "You want your Target coin/digit to wander around the Stage continuously. Which script works?",
+          "contextCard": {
+            "badge": "Target Script",
+            "title": "Control + Motion",
+            "body": "Keep it moving on its own."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`when green flag clicked` → `forever` → `glide (1.5) secs to [random position v]`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`glide (1.5) secs` without `forever`.",
+              "isCorrect": false,
+              "wrongHintBrief": "Without `forever`, it stops after 1 move!"
+            }
+          ],
+          "positiveFeedback": "Smooth wandering target!",
+          "missionConnection": "Wrap target movement in `forever`.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-1-2-1",
+              "stepTitle": "Step 1 · Why `forever`?",
+              "question": "What happens without `forever`?",
+              "clue": "Stops after 1 move.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It glides once and stops forever.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Runs faster.",
+                  "isRightDirection": false,
+                  "feedback": "Use `forever`!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Moving Target), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "To stop a sprite from disappearing halfway off the Stage edge, add...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`if on edge, bounce`.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`hide`.",
+                "isCorrect": false,
+                "wrongHintBrief": "`if on edge, bounce` keeps it inside!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-4ict8-1-3",
+          "conceptTag": "sprite-size",
+          "conceptLabel": "Good Arcade Proportions",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-mov",
+          "oaId": "LO 1",
+          "saberBasico": "Sizing sprites for gameplay",
+          "prompt": "Your Player and Target are both huge (size 200%), filling the whole Stage! What should you do?",
+          "contextCard": {
+            "badge": "Stage Balance",
+            "title": "Playability",
+            "body": "Leave room to actually chase!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Set sizes around 40%–60% so there is plenty of space to move and dodge.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Make them 500%.",
+              "isCorrect": false,
+              "wrongHintBrief": "Smaller sprites make chasing fun!"
+            }
+          ],
+          "positiveFeedback": "Arcade designer eye!",
+          "missionConnection": "Adjust sprite sizes neatly.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-1-3-1",
+              "stepTitle": "Step 1 · Why smaller?",
+              "question": "Why is 40–60% size better than 200%?",
+              "clue": "Space to move.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Gives room on Stage for real chasing.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "More room to play!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Good Arcade Proportions), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to add a `score` variable next?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Not yet.",
+                "isCorrect": false,
+                "wrongHintBrief": "Variables are up next!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Game Controls",
+        "prompt": "Did you choose arrow keys or mouse-pointer for your Player sprite, and why?"
+      },
+      "sessionsRef": "Session 43 · Weeks 22–24",
+      "phase": "Experience CS 4.2 · Session 43",
+      "introStory": "Every great arcade game starts with simple, responsive controls! Let's make your player dash smoothly across the Stage.",
+      "helperPoster": {
+        "title": "Chase Game Setup",
+        "subtitle": "2 main roles on Stage:",
+        "items": [
+          {
+            "label": "Player Sprite",
+            "detail": "Controlled by arrow keys or `go to [mouse-pointer v]`."
+          },
+          {
+            "label": "Target Sprite",
+            "detail": "Moves/glides around (`go to [random position v]`)."
+          },
+          {
+            "label": "Rule",
+            "detail": "Keep sprites medium size (40–60%) so there's room to chase!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Arrow key movement; Random target movement; Sizing sprites for gameplay"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Variables: guardar la puntuación",
+      "subtitle": "Create a `score` variable and reset it to 0 under `when green flag clicked`.",
+      "accentColor": "amber",
+      "icon": "Hash",
+      "criterionIds": [
+        "4.8-var"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict8-2-1",
+          "conceptTag": "var-reset",
+          "conceptLabel": "The Score Reset Rule",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-var",
+          "oaId": "LO 2",
+          "saberBasico": "Resetting score to 0 on Green Flag",
+          "prompt": "You scored 12 points! Then your friend clicks the **Green Flag** to start a new game, and `score` starts at 12 instead of 0! What did you forget?",
+          "contextCard": {
+            "badge": "Bug Report",
+            "title": "Score didn't reset",
+            "body": "Variables remember their last number unless told otherwise."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Add `set [score v] to (0)` right under `when green flag clicked`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Add `change [score v] by (1)` under Green Flag.",
+              "isCorrect": false,
+              "wrongHintBrief": "That adds 1 instead of resetting to 0!"
+            }
+          ],
+          "positiveFeedback": "Golden rule locked in! Always `set [score v] to (0)` on Green Flag.",
+          "missionConnection": "Test replay reset every time.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-2-1-1",
+              "stepTitle": "Step 1 · set vs. change",
+              "question": "What is the difference between `set score to 0` and `change score by 1`?",
+              "clue": "Replace vs. add.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "`set` replaces the score with 0; `change` adds onto it.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Same thing.",
+                  "isRightDirection": false,
+                  "feedback": "`set` resets to 0!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The Score Reset Rule), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Where do you click **Make a Variable** in Scratch?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Orange **Variables** category.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Blue Motion.",
+                "isCorrect": false,
+                "wrongHintBrief": "Variables is orange!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Easy!"
+          }
+        },
+        {
+          "id": "c-4ict8-2-2",
+          "conceptTag": "var-meaning",
+          "conceptLabel": "What Is a Variable?",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-var",
+          "oaId": "LO 2",
+          "saberBasico": "Understanding variables as labelled storage",
+          "prompt": "How would you explain a **variable** in Scratch to a Year 3 student?",
+          "contextCard": {
+            "badge": "CS Concept",
+            "title": "Plain English",
+            "body": "Think of a labelled box."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A labelled box that stores a value (like `score`) that can change while the game runs.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A background picture.",
+              "isCorrect": false,
+              "wrongHintBrief": "That's a Backdrop!"
+            }
+          ],
+          "positiveFeedback": "Crystal clear! Labelled box = variable.",
+          "missionConnection": "Use clear names like `score` (not `x123`).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-2-2-1",
+              "stepTitle": "Step 1 · Why name it `score`?",
+              "question": "Why call it `score` instead of `banana`?",
+              "clue": "Clarity.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Clear names tell you what number is inside the box.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Scratch bans `banana`.",
+                  "isRightDirection": false,
+                  "feedback": "Clarity!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (What Is a Variable?), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Should the `score` checkbox stay ticked so players can see their points on Stage?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, hide it.",
+                "isCorrect": false,
+                "wrongHintBrief": "Players love seeing their score!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Arcade ready!"
+          }
+        },
+        {
+          "id": "c-4ict8-2-3",
+          "conceptTag": "var-timer",
+          "conceptLabel": "Optional Countdown Timer",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-var",
+          "oaId": "LO 2",
+          "saberBasico": "Using a second variable for time",
+          "prompt": "If you add a `time` variable that starts at `30` and counts down by `-1` every second, what block counts down?",
+          "contextCard": {
+            "badge": "Bonus Challenge",
+            "title": "30-second round",
+            "body": "Think negative change!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`repeat (30)` → `wait (1) secs` → `change [time v] by (-1)`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`change [time v] by (1)`.",
+              "isCorrect": false,
+              "wrongHintBrief": "Positive +1 counts UP, not down!"
+            }
+          ],
+          "positiveFeedback": "Awesome! `-1` counts down cleanly.",
+          "missionConnection": "Try a 30-second timer if you finish early!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-2-3-1",
+              "stepTitle": "Step 1 · Counting down",
+              "question": "To go from 30 to 29, do you change by +1 or -1?",
+              "clue": "-1.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "`-1` subtracts 1 each second.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "+1.",
+                  "isRightDirection": false,
+                  "feedback": "`-1` counts down!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Optional Countdown Timer), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to connect `touching` + `score` in Station 3?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Almost.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's wire them up!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Variables",
+        "prompt": "What does `set [score v] to (0)` do that `change [score v] by (0)` does NOT?"
+      },
+      "sessionsRef": "Session 44 · Weeks 22–24",
+      "phase": "Experience CS 4.2 · Session 44",
+      "introStory": "What's an arcade game without a high score? Today we build the game's memory box: a `score` variable!",
+      "helperPoster": {
+        "title": "Variable Golden Rules",
+        "subtitle": "Using `score` cleanly:",
+        "items": [
+          {
+            "label": "1. Make a Variable",
+            "detail": "Orange **Variables** palette → name it `score`."
+          },
+          {
+            "label": "2. Reset to 0",
+            "detail": "`set [score v] to (0)` under `when green flag clicked`!"
+          },
+          {
+            "label": "3. Change by +1",
+            "detail": "`change [score v] by (1)` when Target is caught!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Resetting score to 0 on Green Flag; Understanding variables as labelled storage; Using a second variable for time"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Sumar puntos al recoger objetos",
+      "subtitle": "Use `forever` + `if <touching [Player v]?>` to score points and respawn the target.",
+      "accentColor": "emerald",
+      "icon": "Target",
+      "criterionIds": [
+        "4.8-mov",
+        "4.8-var"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict8-3-1",
+          "conceptTag": "missing-forever",
+          "conceptLabel": "The 'Only Checked Once' Bug",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-mov",
+          "oaId": "LO 1",
+          "saberBasico": "Wrapping collision check in forever",
+          "prompt": "You put `when green flag clicked` → `if <touching [Player v]?> then change [score v] by (1)` WITHOUT `forever`. You touch the Target 5 seconds later and get 0 points! Why?",
+          "contextCard": {
+            "badge": "Bug Report #1",
+            "title": "0 points on touch",
+            "body": "When did Scratch check `<touching>`?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Without `forever`, Scratch checked `<touching>` only ONCE at 0.00 seconds when Green Flag was clicked, then stopped!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because `touching` only works on Tuesdays.",
+              "isCorrect": false,
+              "wrongHintBrief": "Wrap `if <touching>` inside `forever`!"
+            }
+          ],
+          "positiveFeedback": "Classic Scratch bug squashed! `forever` keeps checking every frame.",
+          "missionConnection": "Always wrap `if <touching>` in `forever`.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-3-1-1",
+              "stepTitle": "Step 1 · Why `forever`?",
+              "question": "How many times does `if` run without `forever`?",
+              "clue": "Once!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Only once right when Green Flag is clicked.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "100 times.",
+                  "isRightDirection": false,
+                  "feedback": "Wrap it in `forever`!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The 'Only Checked Once' Bug), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which colour category holds `<touching [...]?>`?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Light blue **Sensing**.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Green Operators.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sensing is light blue!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-4ict8-3-2",
+          "conceptTag": "double-score",
+          "conceptLabel": "The '+50 Points in 1 Touch' Bug",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-var",
+          "oaId": "LO 2",
+          "saberBasico": "Respawning immediately to avoid multi-scoring",
+          "prompt": "You touch the Target once and `score` jumps from 0 to 47!! Why did it count 47 times?",
+          "contextCard": {
+            "badge": "Bug Report #2",
+            "title": "Score exploded to 47!",
+            "body": "The Target didn't move away after the first frame!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "You forgot `go to [random position v]` (or `hide` + `wait`) right after adding points, so they kept touching for 47 frames!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Scratch multiplied by 47 randomly.",
+              "isCorrect": false,
+              "wrongHintBrief": "Respawn immediately so it only scores once!"
+            }
+          ],
+          "positiveFeedback": "Pro game-dev fix! Immediate respawn = exact +1 per catch.",
+          "missionConnection": "Put `go to [random position v]` inside the `if`.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-3-2-1",
+              "stepTitle": "Step 1 · Why 47 points?",
+              "question": "While two sprites overlap for 1 second, how many times does `forever` run?",
+              "clue": "~30–50 times!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Every frame adds +1 until the target moves away.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Once.",
+                  "isRightDirection": false,
+                  "feedback": "Move it away immediately!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The '+50 Points in 1 Touch' Bug), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Adding `start sound [coin v]` inside the `if <touching>` makes catching feel...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Super rewarding and responsive!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Broken.",
+                "isCorrect": false,
+                "wrongHintBrief": "Sound feedback makes games pop!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Fun arcade feel!"
+          }
+        },
+        {
+          "id": "c-4ict8-3-3",
+          "conceptTag": "clone-bonus",
+          "conceptLabel": "Multiple Targets!",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-mov",
+          "oaId": "LO 1",
+          "saberBasico": "Duplicating targets cleanly",
+          "prompt": "Once 1 Target sprite works bug-free, what is the easiest way to have 3 Targets on Stage?",
+          "contextCard": {
+            "badge": "More Action",
+            "title": "3 targets",
+            "body": "Build 1 cleanly first!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Right-click the working Target sprite → **Duplicate** twice (so all 3 already have the working code!).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Code 3 completely different broken scripts.",
+              "isCorrect": false,
+              "wrongHintBrief": "Duplicate the working sprite!"
+            }
+          ],
+          "positiveFeedback": "Smart workflow! Test 1 → duplicate for 3.",
+          "missionConnection": "Test 1 target before duplicating.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-3-3-1",
+              "stepTitle": "Step 1 · Why test 1 first?",
+              "question": "Why debug Target #1 before duplicating?",
+              "clue": "Saves time.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "If Target #1 has a bug, duplicating copies the bug 3 times!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Fix 1, then duplicate!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Multiple Targets!), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Collection and scoring working smoothly?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Fixing respawn.",
+                "isCorrect": false,
+                "wrongHintBrief": "Add `go to random position`!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Ready for the Multiplier!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Collision",
+        "prompt": "Why must `go to [random position v]` be inside `if <touching>`?"
+      },
+      "sessionsRef": "Session 45 · Weeks 22–24",
+      "phase": "Experience CS 4.2 · Session 45",
+      "introStory": "Watch out for the classic '+50 points on 1 touch' bug! Let's wire `touching` + respawn properly.",
+      "helperPoster": {
+        "title": "Clean Collection Script",
+        "subtitle": "Put this on your Target sprite:",
+        "items": [
+          {
+            "label": "1. Loop",
+            "detail": "`when green flag clicked` → `forever`"
+          },
+          {
+            "label": "2. Check",
+            "detail": "`if <touching [Player v]?> then`"
+          },
+          {
+            "label": "3. Score + Sound",
+            "detail": "`start sound [collect v]` → `change [score v] by (1)`"
+          },
+          {
+            "label": "4. Respawn!",
+            "detail": "`go to [random position v]` (stops +50 double-scoring!)"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Wrapping collision check in forever; Respawning immediately to avoid multi-scoring; Duplicating targets cleanly"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "El multiplicador de puntuación",
+      "subtitle": "Add a second variable (`multiplier`) to boost object values dynamically!",
+      "accentColor": "indigo",
+      "icon": "Sparkles",
+      "criterionIds": [
+        "4.8-var"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict8-4-1",
+          "conceptTag": "mult-block",
+          "conceptLabel": "Coding the Multiplier",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-var",
+          "oaId": "LO 2",
+          "saberBasico": "Multiplying score with a variable",
+          "prompt": "Normally each Target gives 1 point. Now `multiplier` is `3`. Which block adds `1 × multiplier` (= 3 points) to `score`?",
+          "contextCard": {
+            "badge": "Operators + Variables",
+            "title": "Green `*` block",
+            "body": "Plug `1` and `(multiplier)` into `*`."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`change [score v] by ((1) * (multiplier))`",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`change [score v] by (1)`",
+              "isCorrect": false,
+              "wrongHintBrief": "That ignores `multiplier`!"
+            },
+            {
+              "id": "c",
+              "text": "`set [score v] to (multiplier)`",
+              "isCorrect": false,
+              "wrongHintBrief": "That erases previous points!"
+            }
+          ],
+          "positiveFeedback": "Maths + CS perfection! `change score by (1 * multiplier)` scales automatically.",
+          "missionConnection": "Build this with the green `*` Operator block.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-4-1-1",
+              "stepTitle": "Step 1 · Why `change` not `set`?",
+              "question": "If `score` is 10 and `multiplier` is 3, what should the new `score` be?",
+              "clue": "13.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "`change` adds 3 to 10 (= 13); `set` would erase 10!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "3.",
+                  "isRightDirection": false,
+                  "feedback": "Use `change`!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Coding the Multiplier), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If `multiplier` starts at **0** by mistake at Green Flag, what is `1 * 0`?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`0`! Players would score ZERO points forever—so always reset `multiplier` to `1`!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`10`.",
+                "isCorrect": false,
+                "wrongHintBrief": "Anything times 0 is 0—reset `multiplier` to `1`!"
+              }
+            ],
+            "positiveFeedback": "Huge bug avoided! Always `set [multiplier v] to (1)`!",
+            "socraticMiniHint": "Sharp maths!"
+          }
+        },
+        {
+          "id": "c-4ict8-4-2",
+          "conceptTag": "mult-bonus",
+          "conceptLabel": "Power-Up Multiplier",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-var",
+          "oaId": "LO 2",
+          "saberBasico": "Increasing multiplier with a bonus sprite",
+          "prompt": "When the Player catches a rare Golden Star, you run `change [multiplier v] by (1)`. If `multiplier` was `1`, and you catch 2 regular coins next, how many points do those 2 coins give?",
+          "contextCard": {
+            "badge": "Trace the Variables",
+            "title": "`multiplier` went 1 → 2",
+            "body": "Each regular coin gives `1 * multiplier`."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "2 + 2 = 4 points!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "1 + 1 = 2 points.",
+              "isCorrect": false,
+              "wrongHintBrief": "`multiplier` is now 2, so 2 coins × 2 = 4!"
+            },
+            {
+              "id": "c",
+              "text": "100 points.",
+              "isCorrect": false,
+              "wrongHintBrief": "2 + 2 = 4!"
+            }
+          ],
+          "positiveFeedback": "Exact variable trace! Variables make games exciting.",
+          "missionConnection": "Test your Golden Star bonus!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-4-2-1",
+              "stepTitle": "Step 1 · Tracing 2 coins",
+              "question": "After Golden Star, `multiplier` = 2. Each coin = `1 * 2`. Two coins = ?",
+              "clue": "4 points.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "2 points + 2 points = 4 points!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "2 points.",
+                  "isRightDirection": false,
+                  "feedback": "4 points!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Power-Up Multiplier), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which colour category holds the multiplication `*` block?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Green **Operators**.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Blue Motion.",
+                "isCorrect": false,
+                "wrongHintBrief": "Operators are green!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-4ict8-4-3",
+          "conceptTag": "hazard-sprite",
+          "conceptLabel": "Optional Hazard (-1 Point)",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-var",
+          "oaId": "LO 2",
+          "saberBasico": "Negative score change for hazards",
+          "prompt": "Want extra challenge? If the Player touches a Red Obstacle, `change [score v] by (-1)`. What happens if `score` is 5?",
+          "contextCard": {
+            "badge": "Optional Hazard",
+            "title": "Dodging",
+            "body": "5 + (-1) = ?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`score` drops to `4`!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`score` jumps to `6`.",
+              "isCorrect": false,
+              "wrongHintBrief": "`-1` subtracts 1!"
+            }
+          ],
+          "positiveFeedback": "Clean arcade risk-and-reward!",
+          "missionConnection": "Add a hazard if you want extra challenge.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-4-3-1",
+              "stepTitle": "Step 1 · Subtracting 1",
+              "question": "What does `change score by (-1)` do to 5?",
+              "clue": "Makes it 4.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "5 - 1 = 4.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Makes it 50.",
+                  "isRightDirection": false,
+                  "feedback": "4!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Optional Hazard (-1 Point)), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Multiplier reset to `1` and `score` reset to `0` on Green Flag?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Checking now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always check both!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Ready to debug & tune!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Multiplier",
+        "prompt": "Why must `multiplier` be reset to `1` (not `0`) under `when green flag clicked`?"
+      },
+      "sessionsRef": "Session 46 · Weeks 22–24",
+      "phase": "Experience CS 4.2 · Session 46",
+      "introStory": "Collecting 1 point at a time is fun—what if grabbing a Golden Star doubles your `multiplier` from 1× to 2×?!",
+      "helperPoster": {
+        "title": "Multiplier Math Pattern",
+        "subtitle": "2 variables working together:",
+        "items": [
+          {
+            "label": "Green Flag Reset",
+            "detail": "`set [score v] to (0)` AND `set [multiplier v] to (1)`!"
+          },
+          {
+            "label": "Normal Target",
+            "detail": "`change [score v] by ((1) * (multiplier))` (green `*` block!)."
+          },
+          {
+            "label": "Bonus Star",
+            "detail": "`change [multiplier v] by (1)` (or `set [multiplier v] to (2)`)."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Multiplying score with a variable; Increasing multiplier with a bonus sprite; Negative score change for hazards"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "Depuración y ajuste de dificultad",
+      "subtitle": "Playtest your Digit Dash game, squash bugs, and tune speed so it's fun for everyone.",
+      "accentColor": "rose",
+      "icon": "SlidersHorizontal",
+      "criterionIds": [
+        "4.8-dbg"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict8-5-1",
+          "conceptTag": "tune-speed",
+          "conceptLabel": "Tuning Impossible Speed",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-dbg",
+          "oaId": "LO 3",
+          "saberBasico": "Balancing game difficulty",
+          "prompt": "During playtesting, your classmate scores **0 points in 20 seconds** because the Target uses `glide (0.2) secs to [random position v]`. How do you make it fair?",
+          "contextCard": {
+            "badge": "Playtest Feedback",
+            "title": "Too fast!",
+            "body": "In `glide (X) secs`, BIGGER numbers = SLOWER movement!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Increase the glide time from `0.2` to `1.5` or `2.0` seconds so the Target moves smoothly!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Change `0.2` to `0.01` seconds.",
+              "isCorrect": false,
+              "wrongHintBrief": "`0.01` is 20× faster—even harder!"
+            }
+          ],
+          "positiveFeedback": "Awesome tuning! Larger glide seconds = slower, fairer movement.",
+          "missionConnection": "Watch a classmate playtest and tune speed.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-5-1-1",
+              "stepTitle": "Step 1 · Glide timing",
+              "question": "Which is SLOWER: `glide (0.2) secs` or `glide (2) secs`?",
+              "clue": "`glide (2) secs`.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Taking 2 seconds to cross the Stage is much slower and easier to catch!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "`0.2` secs.",
+                  "isRightDirection": false,
+                  "feedback": "`2` secs is slower!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Tuning Impossible Speed), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Good difficulty means...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Challenging enough to be exciting, fair enough for players to score!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Impossible for everyone.",
+                "isCorrect": false,
+                "wrongHintBrief": "Fun + fair!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great game designer!"
+          }
+        },
+        {
+          "id": "c-4ict8-5-2",
+          "conceptTag": "gradual-level",
+          "conceptLabel": "Level-Up Difficulty",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-dbg",
+          "oaId": "LO 3",
+          "saberBasico": "Increasing challenge over time",
+          "prompt": "How could you make Digit Dash start easy and get slightly faster once `score > 10`?",
+          "contextCard": {
+            "badge": "Pro Tuning",
+            "title": "Dynamic difficulty",
+            "body": "Check `score` with `if`!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Use `if <(score) > (10)> then glide (0.8) secs else glide (1.5) secs`!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Delete the Player sprite at score 10.",
+              "isCorrect": false,
+              "wrongHintBrief": "Adjust speed with `if/else`!"
+            }
+          ],
+          "positiveFeedback": "Pro arcade design! Progressive difficulty keeps players hooked.",
+          "missionConnection": "Try progressive speed if you want a challenge.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-5-2-1",
+              "stepTitle": "Step 1 · Dynamic speed",
+              "question": "At `score = 3`, which branch runs in `if <(score) > (10)>`?",
+              "clue": "`else` (`1.5` secs).",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Starts friendly at `1.5` secs, then speeds up after 10!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "`then`.",
+                  "isRightDirection": false,
+                  "feedback": "`else`!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Level-Up Difficulty), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "When a classmate playtests your game, should you grab their keyboard?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—watch silently and note where they struggle!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, play for them.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let them test!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "True QA tester!"
+          }
+        },
+        {
+          "id": "c-4ict8-5-3",
+          "conceptTag": "end-screen",
+          "conceptLabel": "Clean Game-Over Message",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-dbg",
+          "oaId": "LO 3",
+          "saberBasico": "Stopping scripts cleanly at timer 0",
+          "prompt": "If you have a 30-second timer and `time = 0`, what stops the game cleanly and shows the final score?",
+          "contextCard": {
+            "badge": "Ending the Round",
+            "title": "Clean finish",
+            "body": "Use `say (join)` + `stop all`."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`say (join [Time's up! Score: ] (score)) for (3) secs` → `stop [all v]`!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Let the score keep changing after Time's up!",
+              "isCorrect": false,
+              "wrongHintBrief": "Stop scripts cleanly at 0!"
+            }
+          ],
+          "positiveFeedback": "Crisp arcade finish!",
+          "missionConnection": "Add clear instructions on the Project Page.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-5-3-1",
+              "stepTitle": "Step 1 · Joining text + variable",
+              "question": "Which green Operator combines `'Score: '` and `(score)`?",
+              "clue": "`join [Score: ] (score)`.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "`join` glues text and numbers together.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "`+`.",
+                  "isRightDirection": false,
+                  "feedback": "`join`!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Clean Game-Over Message), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "All bugs fixed and difficulty tuned?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Tuning now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Test twice!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Ready to share!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Game Tuner",
+        "prompt": "What speed or size number did you adjust after watching a classmate play your game?"
+      },
+      "sessionsRef": "Session 47 · Weeks 22–24",
+      "phase": "Experience CS 4.2 · Session 47",
+      "introStory": "If only the creator can score 1 point, the game is too hard! Let's playtest and tune the difficulty.",
+      "helperPoster": {
+        "title": "Difficulty & Debug Check",
+        "subtitle": "Tune these 3 dials after playtesting:",
+        "items": [
+          {
+            "label": "1. Target Speed",
+            "detail": "`glide (1.5) secs` = fair; `0.2 secs` = impossible!"
+          },
+          {
+            "label": "2. Player Speed",
+            "detail": "`change x/y by (8–12)` feels snappy."
+          },
+          {
+            "label": "3. Replay Test",
+            "detail": "Click Green Flag twice—do `score=0` and `multiplier=1` reset?"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Balancing game difficulty; Increasing challenge over time; Stopping scripts cleanly at timer 0"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "Presentación del juego",
+      "subtitle": "Share Digit Dash, play classmates' games, and unlock the Digit Dash Studio!",
+      "accentColor": "teal",
+      "icon": "Trophy",
+      "criterionIds": [
+        "4.8-dbg",
+        "4.8-var"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict8-6-1",
+          "conceptTag": "arcade-instructions",
+          "conceptLabel": "Clear Player Instructions",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-dbg",
+          "oaId": "LO 3",
+          "saberBasico": "Writing clear game instructions",
+          "prompt": "Before sharing Digit Dash with the class, what should you write in Scratch's **Instructions** box?",
+          "contextCard": {
+            "badge": "Arcade Day",
+            "title": "Project Page",
+            "body": "Players need to know the controls!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Click Green Flag! Move with Arrow Keys, catch coins for points, and grab Golden Stars to boost your multiplier!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Nothing—let them guess.",
+              "isCorrect": false,
+              "wrongHintBrief": "Clear instructions make games fun!"
+            }
+          ],
+          "positiveFeedback": "Player-friendly creator!",
+          "missionConnection": "Fill Instructions + Notes & Credits.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-6-1-1",
+              "stepTitle": "Step 1 · Why instructions?",
+              "question": "What happens if players don't know whether to use Arrow Keys or Mouse?",
+              "clue": "Confusion.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "They sit still thinking the game is broken!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Write clear controls!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Clear Player Instructions), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Did you save your Digit Dash URL for **4-ICT-10 (Digital Portfolio)**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—project #2 of 3 complete!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Save your link!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "2 of 3 Scratch games done!"
+          }
+        },
+        {
+          "id": "c-4ict8-6-2",
+          "conceptTag": "peer-arcade",
+          "conceptLabel": "Arcade Peer Appreciation",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-dbg",
+          "oaId": "LO 3",
+          "saberBasico": "Giving specific game feedback",
+          "prompt": "Which comment on a classmate's Digit Dash game is most encouraging and specific?",
+          "contextCard": {
+            "badge": "Gallery Walk",
+            "title": "Feedback",
+            "body": "Name a variable or mechanic you liked!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Awesome multiplier star! Your 1.5s target speed felt super fair—my high score was 14!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Meh.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Be kind and specific!"
+            }
+          ],
+          "positiveFeedback": "Kind arcade spirit!",
+          "missionConnection": "Celebrate each other's games.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-6-2-1",
+              "stepTitle": "Step 1 · Specific praise",
+              "question": "Why mention the multiplier and speed?",
+              "clue": "Shows you played.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Proves you noticed their coding effort.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Too long.",
+                  "isRightDirection": false,
+                  "feedback": "Specific = meaningful!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Arcade Peer Appreciation), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Next unit **4-ICT-9 (Logic and Lore)** adds...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Hero stats, power-ups, and `if/else` endings!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Only blank screens.",
+                "isCorrect": false,
+                "wrongHintBrief": "An awesome survival adventure!"
+              }
+            ],
+            "positiveFeedback": "Exciting!",
+            "socraticMiniHint": "Let's enter the Studio!"
+          }
+        },
+        {
+          "id": "c-4ict8-6-3",
+          "conceptTag": "ready-studio-48",
+          "conceptLabel": "Unlocking Digit Dash Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Game",
+          "criterionId": "4.8-var",
+          "oaId": "LO 2",
+          "saberBasico": "Reviewing Digit Dash",
+          "prompt": "Ready to review your **Digit Dash** controls, variables, and difficulty tuning in the Studio?",
+          "contextCard": {
+            "badge": "Unit 4.2 Complete",
+            "title": "Studio Ready",
+            "body": "Controls + Variables + Balance!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's self-assess in the Studio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's review!"
+            }
+          ],
+          "positiveFeedback": "Let's go to the Digit Dash Studio!",
+          "missionConnection": "Congrats on 4-ICT-8!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict8-6-3-1",
+              "stepTitle": "Step 1 · Unit 4.2 trio",
+              "question": "What 3 things power Digit Dash?",
+              "clue": "Controls, Variables, Tuning.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Player/Target collision, `score` & `multiplier` variables, and difficulty tuning!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only colours.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict8-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking Digit Dash Studio), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict8-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for the Studio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Arcade Dev",
+        "prompt": "What was the funniest or trickiest bug you fixed in Digit Dash?"
+      },
+      "sessionsRef": "Session 48 · Weeks 22–24",
+      "phase": "Experience CS 4.2 · Session 48",
+      "introStory": "Arcade Day! Playtest classmates' Digit Dash games, leave kind feedback, and save your link for Block 8!",
+      "helperPoster": {
+        "title": "Arcade Showcase Ready",
+        "subtitle": "Before sharing Digit Dash:",
+        "items": [
+          {
+            "label": "1. Instructions",
+            "detail": "Tell players: 'Use Arrow Keys to catch targets!'"
+          },
+          {
+            "label": "2. Reset Check",
+            "detail": "Green Flag sets `score=0`, `multiplier=1`."
+          },
+          {
+            "label": "3. Portfolio Link",
+            "detail": "Save your Scratch URL for 4-ICT-10!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Writing clear game instructions; Giving specific game feedback; Reviewing Digit Dash"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Digit Dash Studio (Experience CS 4.2)",
+    "subtitle": "Choose your game format and theme, and review your 3 Unit 4.2 skills.",
+    "intro": "Welcome to the Experience CS 4.2 Studio! Review your chase controls & collision, `score` & `multiplier` variables, and difficulty tuning.",
+    "formats": [
+      {
+        "id": "dash-arcade",
+        "title": "Scratch Chase Game",
+        "subtitle": "Arrow/mouse controls, `score`, `multiplier`, and sound",
+        "icon": "Gamepad2",
+        "strengths": "Fun, replayable arcade game."
+      },
+      {
+        "id": "dash-timed",
+        "title": "Timed High-Score Edition",
+        "subtitle": "30-second countdown timer + progressive speed",
+        "icon": "Clock",
+        "strengths": "Exciting competitive round."
+      },
+      {
+        "id": "dash-blueprint",
+        "title": "Variable & Logic Blueprint",
+        "subtitle": "Script map for Player, Target, and Multiplier Star",
+        "icon": "FileText",
+        "strengths": "UDL planning view."
+      }
+    ],
+    "topics": [
+      {
+        "id": "u8-space",
+        "title": "Space Gem Dash",
+        "globalHook": "Arcade space games test reflexes.",
+        "personalHook": "Catch shooting stars while dodging asteroids.",
+        "badge": "Space",
+        "emoji": "🚀"
+      },
+      {
+        "id": "u8-ocean",
+        "title": "Ocean Coin Quest",
+        "globalHook": "Sea creatures navigate currents.",
+        "personalHook": "Swim for pearls with a Golden Shell 2× multiplier.",
+        "badge": "Ocean",
+        "emoji": "🐠"
+      },
+      {
+        "id": "u8-sports",
+        "title": "Playground Ball Rush",
+        "globalHook": "Fast sports need quick reactions.",
+        "personalHook": "Collect basketballs with a whistle sound effect.",
+        "badge": "Sports",
+        "emoji": "🏀"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-48-1",
+        "order": 1,
+        "title": "Controls & Collision (S43 & S45)",
+        "instruction": "Check your movement and `touching` logic:",
+        "rubricDimensionId": "rub-mov",
+        "criterionId": "4.8-mov",
+        "tip": "Level 4: smooth controls, `forever` + `if <touching>`, sound feedback, instant random respawn.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Smooth controls + forever/touching + sound + instant respawn",
+            "previewText": "Arrow/mouse controls move smoothly; Target uses `forever` + `if <touching>`, plays sound, and jumps to `random position` immediately.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Crisp, bug-free arcade action.",
+            "imageSvgId": "g4-mov",
+            "attribution": "4-ICT-8 Studio · Arcade Action"
+          },
+          {
+            "id": "s1-3",
+            "label": "Working controls, forever/touching, and respawn",
+            "previewText": "Player moves and Target respawns cleanly on touch.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add sound feedback for Level 4.",
+            "imageSvgId": "g4-mov",
+            "attribution": "4-ICT-8 Studio · Working Chase"
+          },
+          {
+            "id": "s1-2",
+            "label": "Missing `forever` or missing respawn (double-scores)",
+            "previewText": "Forgot `forever` or score jumps by +40 on one touch.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Wrap in `forever` and add `go to random position`!",
+            "imageSvgId": "g4-var",
+            "attribution": "4-ICT-8 Studio · Fix collision"
+          },
+          {
+            "id": "s1-1",
+            "label": "Sprites don't move or don't interact",
+            "previewText": "No controls or no `touching` check.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Add arrow controls and `if <touching>`!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Missing controls"
+          }
+        ]
+      },
+      {
+        "id": "sim-48-2",
+        "order": 2,
+        "title": "Score & Multiplier Variables (S44 & S46)",
+        "instruction": "Check your variable setup:",
+        "rubricDimensionId": "rub-var",
+        "criterionId": "4.8-var",
+        "tip": "Level 4: Green Flag resets `score=0`, `multiplier=1`, uses `(1 * multiplier)`, bonus boosts multiplier.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Resets score=0 & multiplier=1 + (1*multiplier) + bonus star",
+            "previewText": "Green Flag sets `score=0` and `multiplier=1`; Target adds `1 * multiplier`; Golden Star boosts `multiplier`!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Clean variable math.",
+            "imageSvgId": "g4-var",
+            "attribution": "4-ICT-8 Studio · Variable Pro"
+          },
+          {
+            "id": "s2-3",
+            "label": "Working score, multiplier, and Green Flag reset",
+            "previewText": "Both variables reset cleanly and update on collection.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add a dynamic bonus star for Level 4.",
+            "imageSvgId": "g4-var",
+            "attribution": "4-ICT-8 Studio · Score + Multiplier"
+          },
+          {
+            "id": "s2-2",
+            "label": "Score doesn't reset or multiplier starts at 0",
+            "previewText": "Score keeps old points on replay or `multiplier=0` gives 0 points.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Set `score=0` and `multiplier=1` on Green Flag!",
+            "imageSvgId": "g4-mov",
+            "attribution": "4-ICT-8 Studio · Fix reset"
+          },
+          {
+            "id": "s2-1",
+            "label": "No variables used",
+            "previewText": "No `score` or `multiplier` variable.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Create `score` and `multiplier` in Variables!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Missing variables"
+          }
+        ]
+      },
+      {
+        "id": "sim-48-3",
+        "order": 3,
+        "title": "Debugging & Game Balance (S47–S48)",
+        "instruction": "Check your playtesting and balance:",
+        "rubricDimensionId": "rub-dbg",
+        "criterionId": "4.8-dbg",
+        "tip": "Level 4: peer-tested, tuned glide speed (~1.2–1.8s), clear Instructions, saved for Block 8.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Peer-tested + tuned speed + clear instructions + saved",
+            "previewText": "Classmate playtested twice, tuned glide speed (1.5s) and sprite size (50%), wrote clear Instructions, and saved URL for Block 8!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Arcade showcase ready.",
+            "imageSvgId": "g4-dbg",
+            "attribution": "4-ICT-8 Studio · Balanced Game"
+          },
+          {
+            "id": "s3-3",
+            "label": "Debugged and fair difficulty",
+            "previewText": "Fixed replay bugs and tuned fair target speed.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add clear Project Page Instructions for Level 4.",
+            "imageSvgId": "g4-dbg",
+            "attribution": "4-ICT-8 Studio · Fair Balance"
+          },
+          {
+            "id": "s3-2",
+            "label": "Target moves at 0.2s (impossible) or no instructions",
+            "previewText": "Too fast to catch or players don't know the keys.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Slow glide to `1.5` secs and write Instructions!",
+            "imageSvgId": "g4-var",
+            "attribution": "4-ICT-8 Studio · Tune speed"
+          },
+          {
+            "id": "s3-1",
+            "label": "Unfixed bugs on replay",
+            "previewText": "Game breaks on second Green Flag click.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Test Green Flag twice in a row!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Replay bug"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 48 · Experience CS 4.2 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 areas of Digit Dash:",
+      "dianaAxes": [
+        {
+          "id": "diana-mov",
+          "label": "Controls & `touching` respawn"
+        },
+        {
+          "id": "diana-var",
+          "label": "`score` & `multiplier` variables"
+        },
+        {
+          "id": "diana-dbg",
+          "label": "Debugging & fair difficulty"
+        }
+      ],
+      "exitTicketPrompt": "Which Digit Dash lesson will you carry into 4-ICT-9 (Logic and Lore)?",
+      "exitTicketChoices": [
+        "Always reset all variables (`score=0`, `multiplier=1`) under `when green flag clicked`.",
+        "Put `go to random position` inside `if <touching>` so points don't jump by +40.",
+        "Wrap `if <touching>` inside `forever` so Scratch checks continuously.",
+        "Playtest with a classmate to tune fair speed and difficulty."
+      ]
+    }
+  }
+}

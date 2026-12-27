@@ -1,0 +1,2438 @@
+{
+  "id": "4-ict-7",
+  "code": "4-ICT-7",
+  "title": "The Me Project (Experience CS 4.1)",
+  "subtitle": "Meet Scratch & the Code Editor: design a custom sprite of yourself, animate costumes, add dialogue, and optionally 3D-print a mini avatar tag!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "4.º de Primaria · Year 4",
+  "trimester": "Term 2 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Experience CS (Raspberry Pi Foundation) · Scratch Intro",
+  "mission": {
+    "badge": "Mission 4-ICT-7 · Experience CS 4.1",
+    "headline": "Code an Animated 'All About Me' Story in Scratch (+ Optional 3D Avatar Tag)!",
+    "contextStory": "Welcome to Block 7: Experience CS (Raspberry Pi Foundation)! On your Chromebook, you will explore Scratch (scratch.mit.edu), design a custom sprite that represents YOU (with safe nickname/hobbies—no PII!), animate it with loops and costumes, add speech bubbles to tell your story, share peer feedback, and optionally model a 3D avatar keychain in Tinkercad for our classroom 3D printer!",
+    "challengeQuestion": "How can we use Scratch sprites, costumes, motion, and speech blocks to tell a safe, animated personal story?",
+    "finalProductTitle": "Animated Scratch 'The Me Project' (+ Optional 3D Avatar Tag)",
+    "finalProductDescription": "An interactive Scratch project introducing yourself with a custom sprite, smooth costume animation, clear `say` dialogue, peer-tested polish, and an optional 50 mm Tinkercad 3D avatar keychain.",
+    "emotionalPause": "First time coding in Scratch? Every coder clicks the wrong block at first—read blocks top to bottom, test often, and celebrate small animations!",
+    "campBaseNote": "Complete all 6 stations (Sessions 37–42) to unlock The Me Project Studio."
+  },
+  "glossary": [
+    {
+      "term": "Sprite & Costume",
+      "definition": "A Sprite is a character/object you code in Scratch; Costumes are different poses/looks for the same sprite.",
+      "example": "Switching between Costume 1 and Costume 2 makes your character wave or walk!",
+      "supportNote": "ES: Objeto (Sprite) y Disfraces (Costumes)"
+    },
+    {
+      "term": "Code Editor & Green Flag",
+      "definition": "The Scratch workspace where you snap coloured blocks together; `when green flag clicked` starts your story.",
+      "example": "Snapping `when green flag clicked` → `say [Hi!]`.",
+      "supportNote": "ES: Editor de código y Bandera Verde"
+    },
+    {
+      "term": "Loop (`repeat` / `forever`)",
+      "definition": "A Control block that repeats the blocks inside it instead of copying them 10 times.",
+      "example": "`repeat (4)` → `next costume` + `wait (0.3) secs`.",
+      "supportNote": "ES: Bucle (`repetir` / `por siempre`)"
+    },
+    {
+      "term": "Speech Bubble (`say for secs`)",
+      "definition": "A purple Looks block that shows dialogue for a set number of seconds.",
+      "example": "`say [I love basketball and coding!] for (3) seconds`.",
+      "supportNote": "ES: Bocadillo de diálogo (`decir durante ... segundos`)"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "EXP-CS",
+      "code": "EXP-CS",
+      "title": "Experience CS · Sequences & Animation",
+      "description": "Use Scratch sequences, costumes, loops, and dialogue to create an animated personal story.",
+      "officialText": "Experience CS 4.1 (Raspberry Pi Foundation): Create an animated 'The Me Project' in Scratch."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Creativity & Peer Feedback",
+      "description": "Design a personal sprite safely and improve projects through peer feedback.",
+      "officialText": "IB PYP ATL: Creative expression and constructive peer feedback."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Digital Creation & 3D Extension",
+      "description": "Create safe digital stories and optionally model a 3D avatar tag in Tinkercad.",
+      "officialText": "LOMLOE CD (4.º Primaria): Program interactive stories safely and explore 3D CAD."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.7-spr",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · Custom Sprite & Safety",
+      "oaTitle": "Design a custom sprite representing you with zero PII",
+      "saberBasico": "Exploring Stage/Sprites/Editor and representing hobbies safely without full name/address.",
+      "block": "Experience CS 4.1 · S37–38",
+      "descriptors": [
+        "CD3",
+        "CD4"
+      ],
+      "classroomRisk": "Putting full surname, address, or phone number inside 'About Me' text.",
+      "teacherInterventionTip": "Connect to 4-ICT-1: share hobbies & first name/nickname only!"
+    },
+    {
+      "id": "4.7-ani",
+      "competencyId": "EXP-CS",
+      "oaId": "LO 2 · Animation & Dialogue",
+      "oaTitle": "Animate sprite with loops/costumes and clear `say` dialogue",
+      "saberBasico": "Green Flag reset, `repeat` + `next costume` + `wait`, and sequential `say for secs`.",
+      "block": "Experience CS 4.1 · S39–40",
+      "descriptors": [
+        "STEM1",
+        "CD3"
+      ],
+      "classroomRisk": "Switching costumes with no `wait` block (too fast to see!) or overlapping `say`.",
+      "teacherInterventionTip": "Always add `wait (0.2–0.4) secs` inside costume animation loops."
+    },
+    {
+      "id": "4.7-fbk",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 3 · Peer Feedback & 3D Tag",
+      "oaTitle": "Improve project from peer feedback (+ optional 3D tag)",
+      "saberBasico": "Two Stars & a Wish feedback, fixing reset bugs, and optional Tinkercad Z=0 avatar tag.",
+      "block": "Experience CS 4.1 · S41–42",
+      "descriptors": [
+        "CPSAA3",
+        "CCEC3"
+      ],
+      "classroomRisk": "Saying only 'cool' without testing, or floating shapes in Tinkercad.",
+      "teacherInterventionTip": "Use '2 Stars + 1 Wish' cards and inspect Z=0 before `.stl` export."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-spr",
+      "criterionId": "4.7-spr",
+      "dimension": "Custom Sprite & PII Safety (S37–S38)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Uses default cat with no personalisation or shares PII."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Customises colours slightly, minimal story."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Designs a custom sprite + backdrop representing hobbies safely (zero PII)."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Creative custom sprite with 2+ costumes, personal backdrop, and 100% PII-safe story."
+        }
+      ]
+    },
+    {
+      "id": "rub-ani",
+      "criterionId": "4.7-ani",
+      "dimension": "Animation & Dialogue (S39–S40)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "No movement or dialogue on Green Flag."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Moves once or speaks too fast to read."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Smooth loop animation (`wait` + `next costume`) and readable `say for secs`."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Expressive animation + timed dialogue + Green Flag position/costume reset."
+        }
+      ]
+    },
+    {
+      "id": "rub-fbk",
+      "criterionId": "4.7-fbk",
+      "dimension": "Peer Feedback & 3D Tag (S41–S42)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "No feedback given or ignores bugs."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Gives vague feedback, minimal edits."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Gives concrete peer feedback and improves project cleanly."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Actionable 2-Stars-1-Wish feedback, polished showcase, plus optional 3D avatar tag!"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Introducción a Scratch y al Code Editor",
+      "subtitle": "Explore the Stage, Sprites, Backdrops, and Green Flag in Scratch.",
+      "accentColor": "emerald",
+      "icon": "Compass",
+      "criterionIds": [
+        "4.7-spr"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict7-1-1",
+          "conceptTag": "scratch-flag",
+          "conceptLabel": "Starting with Green Flag",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-spr",
+          "oaId": "LO 1",
+          "saberBasico": "Green Flag event block",
+          "prompt": "You snapped `move (10) steps` and `say [Hello!]`, but nothing happens when a classmate clicks the **Green Flag**. Why?",
+          "contextCard": {
+            "badge": "Code Area Check",
+            "title": "Missing hat block",
+            "body": "Blocks need a 'hat' block on top to know WHEN to run!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "You need `when green flag clicked` (yellow Events) snapped on top!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because Scratch hates the number 10.",
+              "isCorrect": false,
+              "wrongHintBrief": "It needs the Green Flag hat block!"
+            }
+          ],
+          "positiveFeedback": "Spot on! `when green flag clicked` is the start button.",
+          "missionConnection": "Start main scripts with Green Flag.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-1-1-1",
+              "stepTitle": "Step 1 · Why a hat block?",
+              "question": "What does `when green flag clicked` tell Scratch?",
+              "clue": "When to start.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Run these blocks as soon as the player clicks Green Flag.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Delete the sprite.",
+                  "isRightDirection": false,
+                  "feedback": "Starts the script!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Starting with Green Flag), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which colour category holds **Motion** blocks (`move`, `glide`, `go to x: y:`)?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Blue!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Pink.",
+                "isCorrect": false,
+                "wrongHintBrief": "Motion is blue!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Know your palette!"
+          }
+        },
+        {
+          "id": "c-4ict7-1-2",
+          "conceptTag": "stage-vs-sprite",
+          "conceptLabel": "Stage vs. Sprite",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-spr",
+          "oaId": "LO 1",
+          "saberBasico": "Sprites vs. Backdrops",
+          "prompt": "In Scratch, you want your character to walk in front of a basketball court. Which is the **Sprite** and which is the **Backdrop**?",
+          "contextCard": {
+            "badge": "Workspace Check",
+            "title": "Character + Scene",
+            "body": "Keep character and background separate."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Your character is the **Sprite**; the basketball court is the **Backdrop**.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Both are Backdrops.",
+              "isCorrect": false,
+              "wrongHintBrief": "Characters are Sprites; scenes are Backdrops!"
+            }
+          ],
+          "positiveFeedback": "Crystal clear!",
+          "missionConnection": "Pick a backdrop that matches your story.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-1-2-1",
+              "stepTitle": "Step 1 · Roles",
+              "question": "Which one moves around the Stage?",
+              "clue": "Sprite.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The Sprite moves; the Backdrop is the background scene.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Backdrop.",
+                  "isRightDirection": false,
+                  "feedback": "Sprites move!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Stage vs. Sprite), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Where do you click to add a new background scene?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Choose a **Backdrop** (bottom-right picture icon).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Delete all blocks.",
+                "isCorrect": false,
+                "wrongHintBrief": "Bottom-right Backdrop icon!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Ready to create!"
+          }
+        },
+        {
+          "id": "c-4ict7-1-3",
+          "conceptTag": "x-y-reset",
+          "conceptLabel": "Resetting Position",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-spr",
+          "oaId": "LO 1",
+          "saberBasico": "Resetting sprite position on start",
+          "prompt": "Your sprite walked off the right edge of the Stage! Which block brings it back to the centre every time you click Green Flag?",
+          "contextCard": {
+            "badge": "Lost Sprite",
+            "title": "Off the edge",
+            "body": "Centre of Stage is x: 0, y: 0."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`go to x: (0) y: (0)` right under `when green flag clicked`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`move (1000) steps`.",
+              "isCorrect": false,
+              "wrongHintBrief": "That pushes it further off screen!"
+            }
+          ],
+          "positiveFeedback": "Pro Scratch habit! Reset `go to x: y:` at Green Flag.",
+          "missionConnection": "Never lose your sprite!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-1-3-1",
+              "stepTitle": "Step 1 · Centre coordinates",
+              "question": "What are the centre coordinates of the Scratch Stage?",
+              "clue": "(0, 0).",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "x: 0, y: 0 is dead centre!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "(999, 999).",
+                  "isRightDirection": false,
+                  "feedback": "(0, 0)!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Resetting Position), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Is Scratch free to run in your Chromebook browser at `scratch.mit.edu`?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Runs right in the browser!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Let's design your sprite next!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Scratch Explorer",
+        "prompt": "What backdrop will you choose for your 'Me Project'?"
+      },
+      "sessionsRef": "Session 37 · Weeks 19–21",
+      "phase": "Experience CS 4.1 · Session 37",
+      "introStory": "Welcome to Scratch! Snap coloured blocks together like LEGO bricks to make characters move and talk!",
+      "helperPoster": {
+        "title": "Scratch Workspace",
+        "subtitle": "4 main areas on your screen:",
+        "items": [
+          {
+            "label": "Block Palette (Left)",
+            "detail": "Blue = Motion, Purple = Looks, Yellow = Events, Orange = Control."
+          },
+          {
+            "label": "Code Area (Middle)",
+            "detail": "Where you snap blocks together."
+          },
+          {
+            "label": "Stage (Top-Right)",
+            "detail": "Where your sprite performs!"
+          },
+          {
+            "label": "Green Flag",
+            "detail": "Starts your script (`when green flag clicked`)."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Green Flag event block; Sprites vs. Backdrops; Resetting sprite position on start"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Creación del sprite personalizado",
+      "subtitle": "Design a custom sprite that represents YOU (with 2+ costumes and zero PII!).",
+      "accentColor": "sky",
+      "icon": "Palette",
+      "criterionIds": [
+        "4.7-spr"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict7-2-1",
+          "conceptTag": "pii-me-project",
+          "conceptLabel": "Safe 'All About Me'",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-spr",
+          "oaId": "LO 1",
+          "saberBasico": "Keeping personal Scratch projects PII-safe",
+          "prompt": "In **The Me Project**, you're introducing yourself! Which details are **SAFE** to include in your Scratch story?",
+          "contextCard": {
+            "badge": "4-ICT-1 Meets Scratch",
+            "title": "Safety check",
+            "body": "Remember PII rules!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Your first name/nickname, favourite sport, pet, and favourite book!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Your full surname, home street address, and phone number.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never put PII in Scratch projects!"
+            }
+          ],
+          "positiveFeedback": "Safe AND personal! Hobbies tell a great story with zero PII.",
+          "missionConnection": "Keep your Me Project PII-free.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-2-1-1",
+              "stepTitle": "Step 1 · Safe details",
+              "question": "Which details show who you are without revealing your address?",
+              "clue": "Hobbies & favourites.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sports, hobbies, music, and first name/nickname.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Street address.",
+                  "isRightDirection": false,
+                  "feedback": "Hobbies are safe!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Safe 'All About Me'), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Where do you draw or change your sprite's shirt colour and expression?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "In the **Costumes** tab (top-left next to Code).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "In the Sounds tab.",
+                "isCorrect": false,
+                "wrongHintBrief": "Costumes tab!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Get creative!"
+          }
+        },
+        {
+          "id": "c-4ict7-2-2",
+          "conceptTag": "dup-costume",
+          "conceptLabel": "Easy Animation Prep",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-spr",
+          "oaId": "LO 1",
+          "saberBasico": "Duplicating costumes for animation",
+          "prompt": "You want your custom sprite to wave hello. What is the fastest way to make Costume 2 in the Costumes editor?",
+          "contextCard": {
+            "badge": "Costume Editor",
+            "title": "2 frames",
+            "body": "Don't redraw the whole body from scratch!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Right-click Costume 1 → **Duplicate**, then only move the arm/hand in Costume 2!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Delete Costume 1.",
+              "isCorrect": false,
+              "wrongHintBrief": "Duplicate first, then tweak!"
+            }
+          ],
+          "positiveFeedback": "Smart animator shortcut! Duplicate + tiny tweak = smooth animation.",
+          "missionConnection": "Make 2–3 costumes for your sprite.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-2-2-1",
+              "stepTitle": "Step 1 · Why duplicate?",
+              "question": "Why duplicate Costume 1 instead of drawing from zero?",
+              "clue": "Consistent.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Keeps the body identical so only the waving arm moves!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Deletes everything.",
+                  "isRightDirection": false,
+                  "feedback": "Smooth consistency!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Easy Animation Prep), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you draw a small prop (like a guitar or soccer ball) near your sprite, you can...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Group parts in Vector mode so they move together!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Leave everything scattered.",
+                "isCorrect": false,
+                "wrongHintBrief": "Vector Group keeps shapes tidy!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Nice design!"
+          }
+        },
+        {
+          "id": "c-4ict7-2-3",
+          "conceptTag": "sprite-name",
+          "conceptLabel": "Naming Sprites Clearly",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-spr",
+          "oaId": "LO 1",
+          "saberBasico": "Good sprite naming habits",
+          "prompt": "Why is naming your sprite `Hero_Alex` better than leaving it as `Sprite1`?",
+          "contextCard": {
+            "badge": "Organisation",
+            "title": "Clean workspace",
+            "body": "Especially when you add more sprites later!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "So you immediately know which sprite you're coding.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because `Sprite1` can't move.",
+              "isCorrect": false,
+              "wrongHintBrief": "Clear names help you stay organised!"
+            }
+          ],
+          "positiveFeedback": "Clean coder habit!",
+          "missionConnection": "Name your sprites clearly.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-2-3-1",
+              "stepTitle": "Step 1 · Why name sprites?",
+              "question": "What helps when you have 4 sprites in a game?",
+              "clue": "Clear names.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Knowing which is Player, Coin, Enemy, etc.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Clear names!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Naming Sprites Clearly), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Custom sprite + 2 costumes ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Not yet.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's animate it next!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Time to animate!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Character Designer",
+        "prompt": "What 2 costumes did you create for your custom sprite?"
+      },
+      "sessionsRef": "Session 38 · Weeks 19–21",
+      "phase": "Experience CS 4.1 · Session 38",
+      "introStory": "Instead of using the default orange cat, let's paint or customise a character that shows your style and hobbies!",
+      "helperPoster": {
+        "title": "Custom Sprite Checklist",
+        "subtitle": "Make your sprite uniquely yours:",
+        "items": [
+          {
+            "label": "1. Costumes Tab",
+            "detail": "Edit colours, hair, shirt, or draw your own sprite!"
+          },
+          {
+            "label": "2. 2+ Costumes",
+            "detail": "Duplicate Costume 1 → tweak arms/eyes for Costume 2!"
+          },
+          {
+            "label": "3. Zero PII",
+            "detail": "Show hobbies & first name/nickname—NO surname or address!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Keeping personal Scratch projects PII-safe; Duplicating costumes for animation; Good sprite naming habits"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Animación básica",
+      "subtitle": "Bring your sprite to life using `repeat`, `next costume`, `wait`, and smooth motion.",
+      "accentColor": "indigo",
+      "icon": "Play",
+      "criterionIds": [
+        "4.7-ani"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict7-3-1",
+          "conceptTag": "anim-wait",
+          "conceptLabel": "The Too-Fast Animation Bug",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-ani",
+          "oaId": "LO 2",
+          "saberBasico": "Using wait inside costume loops",
+          "prompt": "You put `next costume` inside `repeat (10)`, and your sprite flickers way too fast to see! What block fixes it?",
+          "contextCard": {
+            "badge": "Animation Bug",
+            "title": "Too fast!",
+            "body": "Computers run loops in milliseconds!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Add `wait (0.25) seconds` inside the `repeat` loop right after `next costume`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Change `repeat (10)` to `repeat (1000)`.",
+              "isCorrect": false,
+              "wrongHintBrief": "More repeats still flicker fast without `wait`!"
+            }
+          ],
+          "positiveFeedback": "Classic Scratch bug squashed! `0.2–0.4` seconds makes smooth animation.",
+          "missionConnection": "Always add `wait` in costume loops.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-3-1-1",
+              "stepTitle": "Step 1 · Why it flickered",
+              "question": "How fast does Scratch run `next costume` with no `wait`?",
+              "clue": "Milliseconds!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Roughly 30 times per second—too fast for our eyes!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Once an hour.",
+                  "isRightDirection": false,
+                  "feedback": "Add `wait`!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The Too-Fast Animation Bug), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which block smoothly slides a sprite across the Stage over 2 seconds?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`glide (2) secs to x: (...) y: (...)`",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`hide`",
+                "isCorrect": false,
+                "wrongHintBrief": "`glide` slides smoothly!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Smooth mover!"
+          }
+        },
+        {
+          "id": "c-4ict7-3-2",
+          "conceptTag": "loop-vs-copy",
+          "conceptLabel": "Why Use `repeat`?",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-ani",
+          "oaId": "LO 2",
+          "saberBasico": "Loops vs. repeating blocks manually",
+          "prompt": "Your sprite needs to step forward and switch costume 8 times. Why is `repeat (8)` better than snapping 16 separate blocks?",
+          "contextCard": {
+            "badge": "Code Efficiency",
+            "title": "Short & clean",
+            "body": "Compare 3 blocks vs. 16 blocks."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It's shorter, cleaner, and easy to change from 8 to 12 in one click!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because Scratch only allows 5 blocks total.",
+              "isCorrect": false,
+              "wrongHintBrief": "Loops keep code clean and editable!"
+            }
+          ],
+          "positiveFeedback": "Coder efficiency!",
+          "missionConnection": "Use loops whenever actions repeat.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-3-2-1",
+              "stepTitle": "Step 1 · Changing 8 to 12",
+              "question": "With `repeat (8)`, how many numbers do you edit to make it 12?",
+              "clue": "Just 1!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Just change `8` to `12`!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "16 blocks.",
+                  "isRightDirection": false,
+                  "feedback": "Just 1 number!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Why Use `repeat`?), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which colour category holds `repeat` and `wait`?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Orange **Control**.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Blue Motion.",
+                "isCorrect": false,
+                "wrongHintBrief": "Control is orange!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-4ict7-3-3",
+          "conceptTag": "costume-reset",
+          "conceptLabel": "Starting on Costume 1",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-ani",
+          "oaId": "LO 2",
+          "saberBasico": "Resetting starting costume",
+          "prompt": "At the end of your animation, your sprite is upside down on Costume 3. What should go under `when green flag clicked`?",
+          "contextCard": {
+            "badge": "Reset Habit",
+            "title": "Clean start",
+            "body": "Always start in the same pose."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`switch costume to [costume1 v]` and `point in direction (90)`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Nothing.",
+              "isCorrect": false,
+              "wrongHintBrief": "Reset costume and direction on Green Flag!"
+            }
+          ],
+          "positiveFeedback": "Clean reset! Every replay starts sharp.",
+          "missionConnection": "Add resets to Green Flag.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-3-3-1",
+              "stepTitle": "Step 1 · Why reset?",
+              "question": "If you don't reset direction from upside-down, what happens on replay?",
+              "clue": "Stays upside-down!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It starts the next run upside-down.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Fixes itself.",
+                  "isRightDirection": false,
+                  "feedback": "Reset it!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Starting on Costume 1), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Animation smooth and reset cleanly?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Working on it.",
+                "isCorrect": false,
+                "wrongHintBrief": "Test Green Flag twice!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Ready for dialogue!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Animator",
+        "prompt": "What `wait` time (in seconds) looked smoothest for your sprite animation?"
+      },
+      "sessionsRef": "Session 39 · Weeks 19–21",
+      "phase": "Experience CS 4.1 · Session 39",
+      "introStory": "Click `next costume` inside `repeat (10)` with NO wait block... WHOOSH! It blurs at super speed! Let's fix the timing.",
+      "helperPoster": {
+        "title": "Smooth Animation Pattern",
+        "subtitle": "Snap these 3 blocks:",
+        "items": [
+          {
+            "label": "1. Loop",
+            "detail": "`repeat (6)` (or `forever`)"
+          },
+          {
+            "label": "2. Change Look",
+            "detail": "`next costume` (purple Looks)"
+          },
+          {
+            "label": "3. Pause!",
+            "detail": "`wait (0.25) seconds` (orange Control) so human eyes can see it!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Using wait inside costume loops; Loops vs. repeating blocks manually; Resetting starting costume"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "Diálogo y narrativa",
+      "subtitle": "Add readable `say [...] for (...) seconds` speech bubbles to tell your story.",
+      "accentColor": "amber",
+      "icon": "MessageSquare",
+      "criterionIds": [
+        "4.7-ani"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict7-4-1",
+          "conceptTag": "say-vs-sayfor",
+          "conceptLabel": "`say` vs. `say for secs`",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-ani",
+          "oaId": "LO 2",
+          "saberBasico": "Timed speech bubbles",
+          "prompt": "You use `say [Hi! I'm Alex!] for (3) seconds`, followed by `say [I love swimming!] for (3) seconds`. Why is `for (...) seconds` better than plain `say`?",
+          "contextCard": {
+            "badge": "Looks Palette",
+            "title": "2 different `say` blocks",
+            "body": "One has a timer; one doesn't."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`say for secs` pauses so the reader can read Line 1 before Line 2 replaces it!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Plain `say` deletes the sprite.",
+              "isCorrect": false,
+              "wrongHintBrief": "`say for secs` gives clean reading timing!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Readers need 2–4 seconds per bubble.",
+          "missionConnection": "Time every speech bubble.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-4-1-1",
+              "stepTitle": "Step 1 · Without `for secs`",
+              "question": "What happens if you stack two plain `say` blocks with no timer?",
+              "clue": "Instant replace!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Line 1 flashes for 0.01s and disappears immediately!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Both wait 5s.",
+                  "isRightDirection": false,
+                  "feedback": "Use `say for secs`!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (`say` vs. `say for secs`), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If a speech bubble has 12 words, is `0.5 seconds` enough time to read it?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—give 3–4 seconds!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes.",
+                "isCorrect": false,
+                "wrongHintBrief": "0.5s is way too fast!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Kind to readers!"
+          }
+        },
+        {
+          "id": "c-4ict7-4-2",
+          "conceptTag": "sound-effect",
+          "conceptLabel": "Adding Sound Safely",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-ani",
+          "oaId": "LO 2",
+          "saberBasico": "Using Scratch sound library",
+          "prompt": "You want to add a cheerful 'pop' or music note from Scratch's Sound Library. Which block plays a sound WITHOUT freezing your animation?",
+          "contextCard": {
+            "badge": "Sound Palette",
+            "title": "Two sound blocks",
+            "body": "`start sound` vs `play sound until done`."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`start sound [...]` starts the audio while your next blocks keep running!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`stop all sounds`.",
+              "isCorrect": false,
+              "wrongHintBrief": "That silences audio!"
+            }
+          ],
+          "positiveFeedback": "Pro tip! `start sound` layers audio smoothly.",
+          "missionConnection": "Keep volume gentle in class (or use headphones).",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-4-2-1",
+              "stepTitle": "Step 1 · Layering audio",
+              "question": "What does `play sound until done` do to the blocks below it?",
+              "clue": "Waits.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Pauses the script until the whole song finishes.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Deletes blocks.",
+                  "isRightDirection": false,
+                  "feedback": "`start sound` keeps moving!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Adding Sound Safely), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you add a sound from Scratch's built-in library, is it safe and copyright-ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Scratch library sounds are safe to use!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great polish!"
+          }
+        },
+        {
+          "id": "c-4ict7-4-3",
+          "conceptTag": "story-arc",
+          "conceptLabel": "3-Part Personal Story",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-ani",
+          "oaId": "LO 2",
+          "saberBasico": "Structuring personal narrative",
+          "prompt": "Which story order makes **The Me Project** clear and fun to watch?",
+          "contextCard": {
+            "badge": "Narrative Flow",
+            "title": "Beginning → Middle → End",
+            "body": "Keep it structured."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Greeting + safe nickname → 2 hobbies/passions with animations → Friendly closing!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Goodbye first, then blank screen.",
+              "isCorrect": false,
+              "wrongHintBrief": "Start with a warm greeting!"
+            }
+          ],
+          "positiveFeedback": "Clear, engaging narrative!",
+          "missionConnection": "Test your full story from Green Flag to End.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-4-3-1",
+              "stepTitle": "Step 1 · Story flow",
+              "question": "What comes first in a personal intro?",
+              "clue": "Greeting.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A warm greeting + who you are (zero PII).",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Closing.",
+                  "isRightDirection": false,
+                  "feedback": "Greeting first!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (3-Part Personal Story), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Dialogue readable and story flowing?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Needs timing tweaks.",
+                "isCorrect": false,
+                "wrongHintBrief": "Tweak `for secs`!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Ready for peer feedback!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Storyteller",
+        "prompt": "What are the 2 hobbies or passions your sprite shares in its dialogue?"
+      },
+      "sessionsRef": "Session 40 · Weeks 19–21",
+      "phase": "Experience CS 4.1 · Session 40",
+      "introStory": "Now give your character a voice! Let's make sure every speech bubble stays on screen long enough to read.",
+      "helperPoster": {
+        "title": "Readable Dialogue",
+        "subtitle": "Tips for `say` blocks:",
+        "items": [
+          {
+            "label": "Use `say [...] for (3) secs`",
+            "detail": "Not plain `say [...]` (which stays stuck forever!)."
+          },
+          {
+            "label": "Reading Time",
+            "detail": "Short sentence = 2–3 secs; longer sentence = 4 secs."
+          },
+          {
+            "label": "Tell a Story",
+            "detail": "Greeting → 2 fun facts/hobbies → Friendly goodbye!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Timed speech bubbles; Using Scratch sound library; Structuring personal narrative"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "Feedback entre iguales",
+      "subtitle": "Test a partner's project and give '2 Stars & 1 Wish' feedback to polish it.",
+      "accentColor": "rose",
+      "icon": "MessageCircle",
+      "criterionIds": [
+        "4.7-fbk"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict7-5-1",
+          "conceptTag": "two-stars-wish",
+          "conceptLabel": "Best '2 Stars & 1 Wish'",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-fbk",
+          "oaId": "LO 3",
+          "saberBasico": "Giving specific constructive feedback",
+          "prompt": "You tested your partner's Me Project. Which feedback card actually helps them improve?",
+          "contextCard": {
+            "badge": "Peer Review",
+            "title": "Compare two cards",
+            "body": "Look for specific, kind details."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Star 1: Loved your soccer sprite costume! Star 2: Smooth glide! Wish: Make Line 3 say for 3 secs instead of 1 sec so I can finish reading.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'It's fine. Nothing to change.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Give specific praise and 1 helpful wish!"
+            }
+          ],
+          "positiveFeedback": "Gold-standard peer feedback! Specific, kind, and actionable.",
+          "missionConnection": "Write 2 Stars & 1 Wish for your partner.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-5-1-1",
+              "stepTitle": "Step 1 · Why a specific Wish?",
+              "question": "Why is '+2 secs on Line 3' better than 'Fix it'?",
+              "clue": "Actionable.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Your partner knows the exact block to improve.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Meaner.",
+                  "isRightDirection": false,
+                  "feedback": "Specific + kind!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Best '2 Stars & 1 Wish'), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Before giving feedback, should you click the **Green Flag** and watch the whole project?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—watch from start to finish!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, guess without watching.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always test first!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Fair reviewer!"
+          }
+        },
+        {
+          "id": "c-4ict7-5-2",
+          "conceptTag": "apply-feedback",
+          "conceptLabel": "Using Feedback Positively",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-fbk",
+          "oaId": "LO 3",
+          "saberBasico": "Iterating based on peer feedback",
+          "prompt": "Your partner says: 'Wish: Your sprite stayed hidden at the start when I clicked Green Flag a second time!' What do you add?",
+          "contextCard": {
+            "badge": "Debug Fix",
+            "title": "Replay bug",
+            "body": "Make sure sprite shows on start."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Add `show` right under `when green flag clicked`!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Delete your partner's comment.",
+              "isCorrect": false,
+              "wrongHintBrief": "Fix the replay bug!"
+            }
+          ],
+          "positiveFeedback": "Nice debug! Peer testing catches replay bugs fast.",
+          "missionConnection": "Test Green Flag twice after editing.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-5-2-1",
+              "stepTitle": "Step 1 · Why `show`?",
+              "question": "If a script ended with `hide`, what happens on replay without `show`?",
+              "clue": "Invisible!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The sprite stays invisible on run #2.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Turns blue.",
+                  "isRightDirection": false,
+                  "feedback": "Add `show` at start!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Using Feedback Positively), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "When a classmate gives you a kind Wish, you should...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Thank them and try out the improvement!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Get angry.",
+                "isCorrect": false,
+                "wrongHintBrief": "Feedback makes projects shine!"
+              }
+            ],
+            "positiveFeedback": "Growth mindset!",
+            "socraticMiniHint": "Awesome!"
+          }
+        },
+        {
+          "id": "c-4ict7-5-3",
+          "conceptTag": "notes-credits",
+          "conceptLabel": "Notes & Credits Check",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-fbk",
+          "oaId": "LO 3",
+          "saberBasico": "Adding instructions and credits",
+          "prompt": "Before sharing your Scratch project with the class, what goes in **Instructions / Notes & Credits**?",
+          "contextCard": {
+            "badge": "Scratch Project Page",
+            "title": "Polish",
+            "body": "Help players and credit helpers."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Click the Green Flag to meet me!' + credit any partner/sound used.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Your home address.",
+              "isCorrect": false,
+              "wrongHintBrief": "Zero PII!"
+            }
+          ],
+          "positiveFeedback": "Clean and ready for showcase!",
+          "missionConnection": "Fill in Notes & Credits.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-5-3-1",
+              "stepTitle": "Step 1 · Why instructions?",
+              "question": "Why write 'Click the Green Flag'?",
+              "clue": "Clarity.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Visitors know how to start right away.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Secret.",
+                  "isRightDirection": false,
+                  "feedback": "Helps visitors!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Notes & Credits Check), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for final presentation + optional 3D tag?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Almost.",
+                "isCorrect": false,
+                "wrongHintBrief": "Polish and present!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Feedback Pro",
+        "prompt": "What 'Wish' did your partner give you, and how did you improve your project?"
+      },
+      "sessionsRef": "Session 41 · Weeks 19–21",
+      "phase": "Experience CS 4.1 · Session 41",
+      "introStory": "Fresh eyes catch things we miss! Let's play each other's Me Projects and share 2 Stars & 1 Wish.",
+      "helperPoster": {
+        "title": "2 Stars & 1 Wish",
+        "subtitle": "How to give awesome peer feedback:",
+        "items": [
+          {
+            "label": "Star 1",
+            "detail": "One cool coding/animation detail you loved."
+          },
+          {
+            "label": "Star 2",
+            "detail": "One creative art/story detail you enjoyed."
+          },
+          {
+            "label": "1 Wish",
+            "detail": "One kind, specific suggestion (e.g. '+1 sec on Line 2')."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Giving specific constructive feedback; Iterating based on peer feedback; Adding instructions and credits"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "Presentación final (+ Etiqueta 3D opcional)",
+      "subtitle": "Present your Me Project to the class and optionally design a 3D Avatar Tag in Tinkercad!",
+      "accentColor": "teal",
+      "icon": "Trophy",
+      "criterionIds": [
+        "4.7-fbk",
+        "4.7-ani"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict7-6-1",
+          "conceptTag": "showcase-present",
+          "conceptLabel": "Presenting Your Code",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-ani",
+          "oaId": "LO 2",
+          "saberBasico": "Explaining Scratch blocks aloud",
+          "prompt": "During your 1-minute class presentation, what is great to share alongside pressing Green Flag?",
+          "contextCard": {
+            "badge": "Class Showcase",
+            "title": "Explain your work",
+            "body": "Show both the Stage AND the Code!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Point out 1 animation loop or custom costume you coded and 1 bug you fixed!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Turn off the screen.",
+              "isCorrect": false,
+              "wrongHintBrief": "Show your awesome project!"
+            }
+          ],
+          "positiveFeedback": "Proud young programmer!",
+          "missionConnection": "Speak clearly and celebrate your work.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-6-1-1",
+              "stepTitle": "Step 1 · What to highlight",
+              "question": "Why show 1 loop in your Code Area?",
+              "clue": "Demonstrates learning.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Shows classmates how your blocks actually work.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To hide it.",
+                  "isRightDirection": false,
+                  "feedback": "Shows your skill!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Presenting Your Code), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Remember to save your **The Me Project** Scratch link for...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Block 8: Your Year 4 Digital Portfolio!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Deleting tomorrow.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep it for Block 8!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Portfolio #1 ready!"
+          }
+        },
+        {
+          "id": "c-4ict7-6-2",
+          "conceptTag": "tinkercad-tag",
+          "conceptLabel": "Optional 3D Avatar Tag",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-fbk",
+          "oaId": "LO 3",
+          "saberBasico": "Tinkercad 3D keychain basics",
+          "prompt": "You finished early and want to design a miniature **3D Avatar / Name Tag** in Tinkercad for our 3D printer (using your nickname, zero PII!). Which rule ensures it prints cleanly?",
+          "contextCard": {
+            "badge": "3D Printer Extension",
+            "title": "Tinkercad CAD",
+            "body": "Flat base + grouped + mm scale."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Keep all shapes flat on Workplane (Z=0), size ~50×25×4 mm, and Group (`Ctrl+G`) before exporting `.stl`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leave letters floating 5 mm above the tag.",
+              "isCorrect": false,
+              "wrongHintBrief": "Floating letters fail on the 3D printer!"
+            }
+          ],
+          "positiveFeedback": "Maker star! Z=0 + 50 mm + `Ctrl+G` = clean print.",
+          "missionConnection": "Export `.stl` if your teacher selects prints!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-6-2-1",
+              "stepTitle": "Step 1 · Why Z=0?",
+              "question": "What happens if letters float above the base?",
+              "clue": "Print fails.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The 3D printer drops melted plastic into mid-air.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Prints faster.",
+                  "isRightDirection": false,
+                  "feedback": "Keep everything touching/Z=0!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Optional 3D Avatar Tag), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which shortcut groups shapes into 1 solid object in Tinkercad?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`Ctrl+G` (Group).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`Ctrl+X`.",
+                "isCorrect": false,
+                "wrongHintBrief": "`Ctrl+G` groups!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "CAD pro!"
+          }
+        },
+        {
+          "id": "c-4ict7-6-3",
+          "conceptTag": "ready-studio-47",
+          "conceptLabel": "Unlocking The Me Project Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Scratch Coding",
+          "criterionId": "4.7-fbk",
+          "oaId": "LO 3",
+          "saberBasico": "Completing Experience CS 4.1",
+          "prompt": "Ready to review **The Me Project** in the Studio before moving to **4-ICT-8 (Digit Dash)**?",
+          "contextCard": {
+            "badge": "Unit 4.1 Complete",
+            "title": "Studio Ready",
+            "body": "Sprite + Animation + Feedback!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's review our Scratch project and self-assess.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's celebrate Unit 4.1!"
+            }
+          ],
+          "positiveFeedback": "Off to The Me Project Studio!",
+          "missionConnection": "Congrats on your first Experience CS project!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict7-6-3-1",
+              "stepTitle": "Step 1 · Next up",
+              "question": "Which Experience CS game comes next in 4-ICT-8?",
+              "clue": "Digit Dash!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A chase game with score variables and multipliers!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Digit Dash!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict7-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking The Me Project Studio), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict7-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for the Studio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Scratch Creator",
+        "prompt": "What are you proudest of in your first Scratch project (The Me Project)?"
+      },
+      "sessionsRef": "Session 42 · Weeks 19–21",
+      "phase": "Experience CS 4.1 · Session 42",
+      "introStory": "Showtime! Present your animated Scratch story, and if you finish early, design a miniature 3D Avatar Keychain in Tinkercad for our 3D printer!",
+      "helperPoster": {
+        "title": "Showcase & 3D Avatar Tag",
+        "subtitle": "Final checklist:",
+        "items": [
+          {
+            "label": "1. Scratch Ready",
+            "detail": "Green Flag resets x/y, costume, and `show`; zero PII."
+          },
+          {
+            "label": "2. Present",
+            "detail": "Share 1 block/loop you're proud of!"
+          },
+          {
+            "label": "3. Optional 3D Tag",
+            "detail": "Tinkercad keychain (~50×25×4 mm, Z=0, `Ctrl+G`, `.stl`)."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Explaining Scratch blocks aloud; Tinkercad 3D keychain basics; Completing Experience CS 4.1"
+    }
+  ],
+  "finalSimulator": {
+    "title": "The Me Project Studio (Experience CS 4.1)",
+    "subtitle": "Choose your project format and theme, and review your 3 Unit 4.1 skills.",
+    "intro": "Welcome to the Experience CS 4.1 Studio! Review your custom sprite & safety, loop animation & dialogue, and peer feedback polish.",
+    "formats": [
+      {
+        "id": "me-scratch",
+        "title": "Scratch Animated Story",
+        "subtitle": "Custom sprite, loops, and timed dialogue",
+        "icon": "Play",
+        "strengths": "Shareable interactive intro."
+      },
+      {
+        "id": "me-3d",
+        "title": "Scratch Story + 3D Avatar Tag",
+        "subtitle": "Scratch project + Tinkercad 50 mm keychain",
+        "icon": "Sparkles",
+        "strengths": "Coding + 3D printer combo!"
+      },
+      {
+        "id": "me-blueprint",
+        "title": "Storyboard & Script Plan",
+        "subtitle": "Costume sketches and dialogue timing sheet",
+        "icon": "FileText",
+        "strengths": "UDL planning view."
+      }
+    ],
+    "topics": [
+      {
+        "id": "u7-sports",
+        "title": "Sports & Active Hobbies",
+        "globalHook": "Movement keeps us healthy and happy.",
+        "personalHook": "Animate kicking/bouncing with 2+ costumes.",
+        "badge": "Active Me",
+        "emoji": "⚽"
+      },
+      {
+        "id": "u7-arts",
+        "title": "Music, Art & Reading",
+        "globalHook": "Creativity expresses who we are.",
+        "personalHook": "Add Scratch library music with `start sound`.",
+        "badge": "Creative Me",
+        "emoji": "🎨"
+      },
+      {
+        "id": "u7-stem",
+        "title": "Science, Nature & Coding",
+        "globalHook": "Curiosity drives discovery.",
+        "personalHook": "Share fun facts safely with zero PII.",
+        "badge": "Curious Me",
+        "emoji": "🔭"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-47-1",
+        "order": 1,
+        "title": "Custom Sprite & PII Safety (S37–S38)",
+        "instruction": "Check your sprite and safety:",
+        "rubricDimensionId": "rub-spr",
+        "criterionId": "4.7-spr",
+        "tip": "Level 4: custom sprite with 2+ costumes, matching backdrop, zero PII.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Custom sprite + 2+ costumes + backdrop + zero PII",
+            "previewText": "I designed a custom sprite with 2+ costumes and a personal backdrop, sharing hobbies and nickname with zero PII.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Creative and PII-safe.",
+            "imageSvgId": "g4-spr",
+            "attribution": "4-ICT-7 Studio · Custom Sprite"
+          },
+          {
+            "id": "s1-3",
+            "label": "Custom sprite + safe hobbies",
+            "previewText": "I customised my sprite and kept PII out.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add a 2nd costume for animation for Level 4.",
+            "imageSvgId": "g4-spr",
+            "attribution": "4-ICT-7 Studio · Safe Sprite"
+          },
+          {
+            "id": "s1-2",
+            "label": "Default cat with tiny colour change",
+            "previewText": "I barely changed the default sprite.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Duplicate a costume and personalise it!",
+            "imageSvgId": "g4-ani",
+            "attribution": "4-ICT-7 Studio · Personalise"
+          },
+          {
+            "id": "s1-1",
+            "label": "Included full name/address or no customisation",
+            "previewText": "I typed my surname/address or left default cat.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Remove PII and customise!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Check PII"
+          }
+        ]
+      },
+      {
+        "id": "sim-47-2",
+        "order": 2,
+        "title": "Animation & Dialogue (S39–S40)",
+        "instruction": "Check your animation and timing:",
+        "rubricDimensionId": "rub-ani",
+        "criterionId": "4.7-ani",
+        "tip": "Level 4: `repeat` + `next costume` + `wait (0.25)`, readable `say for secs`, Green Flag reset.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Smooth loop + readable say for secs + Green Flag reset",
+            "previewText": "Uses `repeat` + `next costume` + `wait (0.25)s`, `say for 3 secs` dialogue, `start sound`, and Green Flag x/y/costume/show reset!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Smooth, polished Scratch coding.",
+            "imageSvgId": "g4-ani",
+            "attribution": "4-ICT-7 Studio · Smooth Code"
+          },
+          {
+            "id": "s2-3",
+            "label": "Working loop animation and readable speech",
+            "previewText": "Animation has `wait` and speech bubbles are easy to read.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add Green Flag position/costume reset for Level 4.",
+            "imageSvgId": "g4-ani",
+            "attribution": "4-ICT-7 Studio · Good Timing"
+          },
+          {
+            "id": "s2-2",
+            "label": "Flickers too fast or speech disappears",
+            "previewText": "Forgot `wait` in loop or used plain `say` without timer.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add `wait (0.25)` and `say for (3) secs`!",
+            "imageSvgId": "g4-spr",
+            "attribution": "4-ICT-7 Studio · Fix timing"
+          },
+          {
+            "id": "s2-1",
+            "label": "No Green Flag or no animation",
+            "previewText": "Nothing runs on Green Flag.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Snap `when green flag clicked` on top!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Missing Green Flag"
+          }
+        ]
+      },
+      {
+        "id": "sim-47-3",
+        "order": 3,
+        "title": "Peer Feedback & 3D Tag (S41–S42)",
+        "instruction": "Check your review and polish:",
+        "rubricDimensionId": "rub-fbk",
+        "criterionId": "4.7-fbk",
+        "tip": "Level 4: 2 Stars & 1 Wish given, applied fix, Notes & Credits (+ optional Z=0 3D tag).",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "2 Stars & 1 Wish + applied fix + credits (+ 3D tag)",
+            "previewText": "Gave actionable peer feedback, applied my partner's Wish, filled Notes & Credits, and optionally modeled a Z=0 3D avatar tag!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Ready for portfolio!",
+            "imageSvgId": "g4-fbk",
+            "attribution": "4-ICT-7 Studio · Showcase Ready"
+          },
+          {
+            "id": "s3-3",
+            "label": "Helpful peer feedback and clean polish",
+            "previewText": "Gave good feedback and polished my project.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Fill Notes & Credits or try the 3D tag for Level 4.",
+            "imageSvgId": "g4-fbk",
+            "attribution": "4-ICT-7 Studio · Polished"
+          },
+          {
+            "id": "s3-2",
+            "label": "Vague 'cool' feedback only",
+            "previewText": "Wrote 'cool' without checking bugs or timing.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Give 2 Stars and 1 specific Wish!",
+            "imageSvgId": "g4-ani",
+            "attribution": "4-ICT-7 Studio · Be specific"
+          },
+          {
+            "id": "s3-1",
+            "label": "Skipped testing and feedback",
+            "previewText": "Didn't test a partner's project or fix replay bugs.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Test Green Flag twice and review with a partner!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Test & review"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 42 · Experience CS 4.1 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 areas of The Me Project:",
+      "dianaAxes": [
+        {
+          "id": "diana-spr",
+          "label": "Custom sprite & PII safety"
+        },
+        {
+          "id": "diana-ani",
+          "label": "Smooth animation & dialogue"
+        },
+        {
+          "id": "diana-fbk",
+          "label": "Peer feedback & polish"
+        }
+      ],
+      "exitTicketPrompt": "Which Scratch habit will you carry into 4-ICT-8 (Digit Dash)?",
+      "exitTicketChoices": [
+        "Always snap `when green flag clicked` + reset position/costume/`show`.",
+        "Put `wait (0.25) secs` inside `repeat` loops so animations don't blur.",
+        "Use `say [...] for (3) secs` so readers have time to read.",
+        "Test with a partner using 2 Stars & 1 Wish."
+      ]
+    }
+  }
+}

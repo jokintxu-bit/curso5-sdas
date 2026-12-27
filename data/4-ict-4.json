@@ -1,0 +1,2446 @@
+{
+  "id": "4-ict-4",
+  "code": "4-ICT-4",
+  "title": "Well-Being & Digital Footprint",
+  "subtitle": "Spot cognitive thinking traps, play Brain Battle with alternative thoughts, and manage your online tracks.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "4.º de Primaria · Year 4",
+  "trimester": "Term 2 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Common Sense · Block 4 · Well-Being & Digital Footprint",
+  "mission": {
+    "badge": "Mission 4-ICT-4 · Mindful & Intentional",
+    "headline": "Beat Thinking Traps & Write Your Digital Footprint Journal!",
+    "contextStory": "Our minds can fall into 'thinking traps' when we see perfect photos or scary headlines online, AND every post leaves 'online tracks'. In Block 4, you will spot thinking traps, battle them with balanced thoughts, and reflect on what footprint you want to leave!",
+    "challengeQuestion": "How can we spot thinking traps in media and take control of the digital tracks we leave behind?",
+    "finalProductTitle": "Reflective Digital Footprint Journal",
+    "finalProductDescription": "A thoughtful reflection pairing 2 balanced responses to thinking traps with intentional choices about what tracks we control online.",
+    "emotionalPause": "Seeing 'everyone else' look perfect online can make anyone feel small. Remember: people mostly post highlights, not everyday messy moments!",
+    "campBaseNote": "Complete all 6 stations (Sessions 19–24) to unlock the Well-Being & Footprint Studio."
+  },
+  "glossary": [
+    {
+      "term": "Thinking Trap",
+      "definition": "An unhelpful mental habit triggered by media—like 'Everyone is better than me' or 'Everything is ruined forever'.",
+      "example": "Seeing one edited photo and thinking 'I'm never good enough'.",
+      "supportNote": "ES: Trampa mental / sesgo cognitivo"
+    },
+    {
+      "term": "Alternative Thought",
+      "definition": "A calmer, fairer, more realistic thought that replaces a thinking trap.",
+      "example": "'That's a filtered highlight; I'm proud of my own progress!'",
+      "supportNote": "ES: Pensamiento alternativo equilibrado"
+    },
+    {
+      "term": "Online Tracks (Digital Footprint)",
+      "definition": "The trail of posts, comments, likes, and searches you leave online—some you control, some others share.",
+      "example": "Positive comments and shared Scratch games build helpful tracks.",
+      "supportNote": "ES: Huella digital / rastros en línea"
+    },
+    {
+      "term": "Highlight Reel",
+      "definition": "Showing only the best, edited 1% of life online while hiding normal mistakes.",
+      "example": "Posting only the trophy, not the 10 messy practice tries.",
+      "supportNote": "ES: Escaparate de mejores momentos"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CS-DC",
+      "code": "CS-DC",
+      "title": "Common Sense · Well-Being & Footprint",
+      "description": "Identify cognitive thinking traps, generate balanced alternatives, and manage digital footprints.",
+      "officialText": "Common Sense Grade 4: Recognise thinking traps and manage online tracks intentionally."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Self-Awareness & Reflection",
+      "description": "Reflect honestly on media comparison traps and personal digital footprint.",
+      "officialText": "IB PYP ATL: Self-awareness, metacognitive reflection, and responsible digital habits."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Digital Identity & Well-Being",
+      "description": "Manage digital reputation and emotional well-being in digital spaces.",
+      "officialText": "LOMLOE CD (4.º Primaria): Manage personal digital footprint consciously."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.4-trap",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · Thinking Traps",
+      "oaTitle": "Spot thinking traps triggered by media",
+      "saberBasico": "Recognising all-or-nothing, comparison, and catastrophising traps.",
+      "block": "Block 4 · S19–20",
+      "descriptors": [
+        "CPSAA1",
+        "CPSAA2"
+      ],
+      "classroomRisk": "Comparing real life to filtered online highlight reels.",
+      "teacherInterventionTip": "Use 'Highlight Reel vs. Behind the Scenes' examples."
+    },
+    {
+      "id": "4.4-alt",
+      "competencyId": "CS-DC",
+      "oaId": "LO 2 · Brain Battle Alternatives",
+      "oaTitle": "Replace thinking traps with realistic alternative thoughts",
+      "saberBasico": "Testing exaggerated media thoughts against real-life facts.",
+      "block": "Block 4 · S21–22",
+      "descriptors": [
+        "CPSAA1",
+        "CCL1"
+      ],
+      "classroomRisk": "Replacing a trap with fake positivity instead of realistic truth.",
+      "teacherInterventionTip": "Aim for 'fair and realistic' thoughts, not 'everything is magic'."
+    },
+    {
+      "id": "4.4-trk",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 3 · Online Tracks & Control",
+      "oaTitle": "Distinguish tracks we control from what others post",
+      "saberBasico": "Choosing intentional posts/comments and reflecting in a Digital Footprint Journal.",
+      "block": "Block 4 · S23–24",
+      "descriptors": [
+        "CD4",
+        "CPSAA5"
+      ],
+      "classroomRisk": "Thinking only posts (not comments or likes) count as footprint.",
+      "teacherInterventionTip": "Show how comments, likes, and searches all leave tracks."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-trap",
+      "criterionId": "4.4-trap",
+      "dimension": "Spotting Thinking Traps (S19–S20)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Accepts media traps as total truth."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Notices bad feelings, unsure of the trap."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Identifies comparison and exaggeration traps in media."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Spots subtle thinking traps early and explains why they happen."
+        }
+      ]
+    },
+    {
+      "id": "rub-alt",
+      "criterionId": "4.4-alt",
+      "dimension": "Brain Battle Alternatives (S21–S22)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Stays stuck in unhelpful thoughts."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Offers vague reassurance."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Creates fair, realistic alternative thoughts."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Crafts strong, evidence-based alternative thoughts for tricky media moments."
+        }
+      ]
+    },
+    {
+      "id": "rub-trk",
+      "criterionId": "4.4-trk",
+      "dimension": "Online Tracks & Journal (S23–S24)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Unaware of digital tracks."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Knows posts stay online, misses comments/likes."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Identifies tracks we control and reflects honestly in journal."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Writes a deep, honest Footprint Journal with concrete positive choices."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Spotting Thinking Traps (Part 1)",
+      "subtitle": "Notice how edited photos and dramatic headlines pull our minds into thinking traps.",
+      "accentColor": "purple",
+      "icon": "Brain",
+      "criterionIds": [
+        "4.4-trap"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict4-1-1",
+          "conceptTag": "comp-trap",
+          "conceptLabel": "The Highlight Reel Trap",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-trap",
+          "oaId": "LO 1",
+          "saberBasico": "Comparison thinking trap",
+          "prompt": "You watch 5 skaters land impossible flips in a 30-second clip and think *'I'm the worst skater ever!'* What did the video hide?",
+          "contextCard": {
+            "badge": "Highlight Reel",
+            "title": "30-second edit",
+            "body": "Think about what got cut out."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It hid the 50 falls and months of practice—comparing your everyday tries to an edited highlight reel is a thinking trap!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "They landed every trick on try #1.",
+              "isCorrect": false,
+              "wrongHintBrief": "Even pros fall hundreds of times!"
+            }
+          ],
+          "positiveFeedback": "Trap spotted! Behind every highlight reel is lots of practice.",
+          "missionConnection": "Remember 'Behind the Scenes'!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-1-1-1",
+              "stepTitle": "Step 1 · What's edited out?",
+              "question": "What don't short highlight videos usually show?",
+              "clue": "Mistakes.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "All the falls, bloopers, and hours of practice.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Their shoes.",
+                  "isRightDirection": false,
+                  "feedback": "Practice and mistakes!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The Highlight Reel Trap), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Seeing filtered photos online and feeling 'not good enough' is an example of...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A comparison thinking trap.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A math formula.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's a thinking trap!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Name the trap!"
+          }
+        },
+        {
+          "id": "c-4ict4-1-2",
+          "conceptTag": "all-nothing",
+          "conceptLabel": "All-or-Nothing Trap",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-trap",
+          "oaId": "LO 1",
+          "saberBasico": "All-or-nothing thinking",
+          "prompt": "Your Scratch sprite didn't move on the first try, and your brain says *'I'm useless at coding!'* Which trap is that?",
+          "contextCard": {
+            "badge": "Coding Moment",
+            "title": "First bug",
+            "body": "One bug ≠ 'useless'!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "All-or-Nothing thinking—one small bug just means you're still learning!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A hardware wire.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's an All-or-Nothing thinking trap!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Learning takes tries, not instant perfection.",
+          "missionConnection": "Be gentle with yourself.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-1-2-1",
+              "stepTitle": "Step 1 · Trap check",
+              "question": "Does one bug mean you're 'useless'?",
+              "clue": "No.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Every coder gets bugs—fixing them is how you learn.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Bugs are normal!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (All-or-Nothing Trap), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "A fairer thought after a bug is:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'I haven't solved this block YET—let's test one step!'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'I quit forever.'",
+                "isCorrect": false,
+                "wrongHintBrief": "Use 'YET'!"
+              }
+            ],
+            "positiveFeedback": "Growth mindset!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-4ict4-1-3",
+          "conceptTag": "carpool-19",
+          "conceptLabel": "Carpool: Thinking Traps",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-trap",
+          "oaId": "LO 1",
+          "saberBasico": "Explaining thinking traps",
+          "prompt": "In tonight's Carpool Conversation, how do you explain a **thinking trap**?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Home chat",
+            "body": "Keep it simple."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "An exaggerated, unfair thought our brain jumps to—especially after seeing media.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A mouse trap in the kitchen.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's a mental habit!"
+            }
+          ],
+          "positiveFeedback": "Clear and relatable!",
+          "missionConnection": "Share at home tonight.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-1-3-1",
+              "stepTitle": "Step 1 · Simple definition",
+              "question": "Are thinking traps always 100% true?",
+              "clue": "No.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "They exaggerate or leave out half the picture.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "They are exaggerated!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Thinking Traps), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "First step to beating a thinking trap?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Notice and name it!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Believe it forever.",
+                "isCorrect": false,
+                "wrongHintBrief": "Name it first!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Trap Spotter",
+        "prompt": "Which thinking trap (Comparison, All-or-Nothing, or Doom) catches you most often?"
+      },
+      "sessionsRef": "Session 19 · Weeks 10–12",
+      "phase": "Block 4 · Session 19",
+      "introStory": "Ever seen a super cool trick shot online and thought 'Everyone is amazing except me'? That's a Thinking Trap!",
+      "helperPoster": {
+        "title": "3 Common Thinking Traps",
+        "subtitle": "Watch out when scrolling:",
+        "items": [
+          {
+            "label": "Comparison Trap",
+            "detail": "'Everyone has better stuff/skills than me.'"
+          },
+          {
+            "label": "All-or-Nothing",
+            "detail": "'If my drawing isn't perfect, I'm terrible!'"
+          },
+          {
+            "label": "Doom Trap",
+            "detail": "'One scary headline means disaster forever!'"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Comparison thinking trap; All-or-nothing thinking; Explaining thinking traps"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Spotting Thinking Traps (Part 2)",
+      "subtitle": "Practice catching doom headlines and algorithm rabbit holes.",
+      "accentColor": "indigo",
+      "icon": "Eye",
+      "criterionIds": [
+        "4.4-trap"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict4-2-1",
+          "conceptTag": "doom-feed",
+          "conceptLabel": "Algorithm Rabbit Hole",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-trap",
+          "oaId": "LO 1",
+          "saberBasico": "How feeds amplify worries",
+          "prompt": "You click one video about giant storms, and suddenly your whole homepage shows 20 scary storm videos! Why?",
+          "contextCard": {
+            "badge": "Recommendation Feed",
+            "title": "20 storm videos",
+            "body": "Algorithms mirror what you click."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "The app's recommendation algorithm thinks you want more storm videos—it doesn't mean 20 storms are hitting today!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "20 storms appeared because you opened the app.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's the recommendation feed repeating your click!"
+            }
+          ],
+          "positiveFeedback": "Huge media insight! Feeds repeat clicks, not reality.",
+          "missionConnection": "Reset your feed with varied topics.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-2-1-1",
+              "stepTitle": "Step 1 · Algorithm clue",
+              "question": "Why did 20 storm videos appear?",
+              "clue": "Your click.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "The app noticed your click and recommended similar videos.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Magic weather.",
+                  "isRightDirection": false,
+                  "feedback": "Algorithms follow clicks!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Algorithm Rabbit Hole), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If your feed starts making you feel anxious, you can...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Close the app and talk to a trusted adult or go play.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Watch 30 more scary clips.",
+                "isCorrect": false,
+                "wrongHintBrief": "Step away and reset!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Take control!"
+          }
+        },
+        {
+          "id": "c-4ict4-2-2",
+          "conceptTag": "filter-check",
+          "conceptLabel": "Photo Filters & Reality",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-trap",
+          "oaId": "LO 1",
+          "saberBasico": "Spotting edited/filtered media",
+          "prompt": "Many photos online use **filters** that smooth skin, brighten colours, or stretch shapes. Why is it helpful to remember that?",
+          "contextCard": {
+            "badge": "Filter Awareness",
+            "title": "Real vs. Edited",
+            "body": "Compare photos to real life."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "So we don't compare our real, normal selves to computer-edited pictures.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "So we delete all cameras.",
+              "isCorrect": false,
+              "wrongHintBrief": "Just remember filters aren't real life!"
+            }
+          ],
+          "positiveFeedback": "Healthy self-esteem! Real life doesn't need a filter.",
+          "missionConnection": "Love real life.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-2-2-1",
+              "stepTitle": "Step 1 · Why filters trick us",
+              "question": "What does remembering filters exist protect?",
+              "clue": "Self-esteem.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Protects us from unfair comparison traps.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Battery.",
+                  "isRightDirection": false,
+                  "feedback": "Protects confidence!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Photo Filters & Reality), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "True or False: Most people look different in everyday life than in filtered photos.",
+            "options": [
+              {
+                "id": "ra",
+                "text": "True!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "False.",
+                "isCorrect": false,
+                "wrongHintBrief": "Filters change photos a lot!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Stay grounded!"
+          }
+        },
+        {
+          "id": "c-4ict4-2-3",
+          "conceptTag": "carpool-20",
+          "conceptLabel": "Carpool: Avoiding Traps",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-trap",
+          "oaId": "LO 1",
+          "saberBasico": "Family conversation",
+          "prompt": "What is a good question to ask when a scary headline pops up?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Calm check",
+            "body": "Combine S.I.F.T. + calm thinking."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Is this exaggerated for clicks? Let's check a trusted source with an adult!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Should I panic immediately?'",
+              "isCorrect": false,
+              "wrongHintBrief": "Pause and verify!"
+            }
+          ],
+          "positiveFeedback": "Calm and smart!",
+          "missionConnection": "Share at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-2-3-1",
+              "stepTitle": "Step 1 · Calm check",
+              "question": "Why ask if a headline is exaggerated?",
+              "clue": "Clickbait.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Many headlines exaggerate to grab clicks.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Beats panic!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Avoiding Traps), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Zooming out helps you...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "See the real bigger picture.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Stay trapped.",
+                "isCorrect": false,
+                "wrongHintBrief": "Zooming out frees you!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Zoom Out",
+        "prompt": "What helps you step out of a thinking trap?"
+      },
+      "sessionsRef": "Session 20 · Weeks 10–12",
+      "phase": "Block 4 · Session 20",
+      "introStory": "Apps show you more of whatever you click—if you click scary stuff, your feed fills with doom! Let's spot how to step out.",
+      "helperPoster": {
+        "title": "Avoid the Trap",
+        "subtitle": "3 quick ways out:",
+        "items": [
+          {
+            "label": "Zoom Out",
+            "detail": "Is this 1 post the whole world? No!"
+          },
+          {
+            "label": "Check Facts",
+            "detail": "Use S.I.F.T. on scary headlines."
+          },
+          {
+            "label": "Switch Feeds",
+            "detail": "Watch/read something calm or go outside."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "How feeds amplify worries; Spotting edited/filtered media; Family conversation"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Brain Battle Game (Part 1)",
+      "subtitle": "Outsmart media tricks by spotting the sneaky claim behind them!",
+      "accentColor": "amber",
+      "icon": "Zap",
+      "criterionIds": [
+        "4.4-alt"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict4-3-1",
+          "conceptTag": "bb-everyone",
+          "conceptLabel": "Battle: 'Everyone Has It!'",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-alt",
+          "oaId": "LO 2",
+          "saberBasico": "Countering 'everyone' exaggerations",
+          "prompt": "An ad says: *'EVERY kid in Year 4 already has the MegaWatch—don't be the only one without it!'* Pick the winning Brain Battle response:",
+          "contextCard": {
+            "badge": "Brain Battle Card #1",
+            "title": "Ad claim",
+            "body": "Test 'EVERY kid' against reality."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'That's an exaggeration! Plenty of kids in my class don't have one, and I'm fine without it.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Oh no, I'm the ONLY one in the world!'",
+              "isCorrect": false,
+              "wrongHintBrief": "That's falling into the trap!"
+            }
+          ],
+          "positiveFeedback": "Brain Battle point! Testing 'EVERY' against real life breaks the trick.",
+          "missionConnection": "Look around your real class!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-3-1-1",
+              "stepTitle": "Step 1 · Fact check",
+              "question": "Does EVERY kid in your class actually have that watch?",
+              "clue": "No.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "No—ads use 'everyone' to pressure you.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Ads exaggerate!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Battle: 'Everyone Has It!'), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Words like **ALWAYS, NEVER, EVERYONE** are clues to...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Check if it's an exaggeration!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Believe it without thinking.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always check extreme words!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Brain Battle +1!"
+          }
+        },
+        {
+          "id": "c-4ict4-3-2",
+          "conceptTag": "bb-perfect",
+          "conceptLabel": "Battle: 'Instant Genius!'",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-alt",
+          "oaId": "LO 2",
+          "saberBasico": "Realistic effort vs. instant magic",
+          "prompt": "A video says *'Learn guitar in 30 seconds or give up!'* What is your realistic Brain Battle thought?",
+          "contextCard": {
+            "badge": "Brain Battle Card #2",
+            "title": "Effort vs. magic",
+            "body": "Skills grow with practice."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Real skills take practice step by step—not 30 seconds!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'If I can't do it in 30 seconds, I'll quit.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Don't let clickbait make you quit!"
+            }
+          ],
+          "positiveFeedback": "Knockout thought! Practice beats 30-second clickbait.",
+          "missionConnection": "Value steady progress.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-3-2-1",
+              "stepTitle": "Step 1 · Real learning",
+              "question": "How do real musicians or coders get good?",
+              "clue": "Practice.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Steady practice over weeks and months.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "30-second tricks.",
+                  "isRightDirection": false,
+                  "feedback": "Steady practice!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Battle: 'Instant Genius!'), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Clickbait titles often promise 'instant' results just to...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Get views/clicks.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Teach you patiently.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's for clicks!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Brain Battle +2!"
+          }
+        },
+        {
+          "id": "c-4ict4-3-3",
+          "conceptTag": "carpool-21",
+          "conceptLabel": "Carpool: Media Tricks",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-alt",
+          "oaId": "LO 2",
+          "saberBasico": "Spotting tricks together",
+          "prompt": "What makes Brain Battle fun to play with family while watching TV or YouTube?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Family game",
+            "body": "Spot ad tricks together!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Pausing ads to guess what trick they're using (FOMO, 'everyone', or filters).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Buying everything in the ads.",
+              "isCorrect": false,
+              "wrongHintBrief": "Spotting tricks saves money and stress!"
+            }
+          ],
+          "positiveFeedback": "Awesome family game!",
+          "missionConnection": "Try it tonight!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-3-3-1",
+              "stepTitle": "Step 1 · Family media literacy",
+              "question": "Why spot ad tricks together?",
+              "clue": "Fun + awareness.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Helps everyone notice persuasion with a smile.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To argue.",
+                  "isRightDirection": false,
+                  "feedback": "Fun learning!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Media Tricks), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for Round 2 of Brain Battle?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Brain Battle",
+        "prompt": "What is one ad trick you spotted recently?"
+      },
+      "sessionsRef": "Session 21 · Weeks 10–12",
+      "phase": "Block 4 · Session 21",
+      "introStory": "Welcome to Brain Battle! Media tricks vs. Your Smart Brain—let's win Round 1!",
+      "helperPoster": {
+        "title": "Brain Battle Round 1",
+        "subtitle": "Spot the sneaky media trick:",
+        "items": [
+          {
+            "label": "Trick 1: 'Everyone has it!'",
+            "detail": "Reality: Lots of kids don't!"
+          },
+          {
+            "label": "Trick 2: 'You're missing out!'",
+            "detail": "Reality: You're having fun right here."
+          },
+          {
+            "label": "Trick 3: 'Instant win!'",
+            "detail": "Reality: Real skills take practice."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Countering 'everyone' exaggerations; Realistic effort vs. instant magic; Spotting tricks together"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "Brain Battle Game (Part 2)",
+      "subtitle": "Write fair, realistic alternative thoughts for tricky real-life moments.",
+      "accentColor": "emerald",
+      "icon": "Lightbulb",
+      "criterionIds": [
+        "4.4-alt"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict4-4-1",
+          "conceptTag": "balanced-thought",
+          "conceptLabel": "Picking a Balanced Thought",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-alt",
+          "oaId": "LO 2",
+          "saberBasico": "Crafting realistic alternative thoughts",
+          "prompt": "You shared a drawing in class and got 1 helpful suggestion to make the sky brighter. Your trap says *'Everyone hated it!'* Which alternative thought is MOST balanced?",
+          "contextCard": {
+            "badge": "Brain Battle Round 2",
+            "title": "Fair & true",
+            "body": "Look at the actual evidence."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'One suggestion means someone cared enough to help me improve—my drawing still has great parts!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Yes, everyone hates me forever.'",
+              "isCorrect": false,
+              "wrongHintBrief": "That's the thinking trap!"
+            },
+            {
+              "id": "c",
+              "text": "'I'm already a world-famous artist who needs zero tips.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Stay realistic and open to tips!"
+            }
+          ],
+          "positiveFeedback": "Master-level balanced thought! Honest, calm, and encouraging.",
+          "missionConnection": "Use evidence to balance your thoughts.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-4-1-1",
+              "stepTitle": "Step 1 · Evidence check",
+              "question": "Does 1 suggestion mean 'everyone hated it'?",
+              "clue": "No.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Suggestions help good work get even better.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "It means they engaged!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Picking a Balanced Thought), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Balanced thoughts should be...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "True, fair, and kind to yourself.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Mean or exaggerated.",
+                "isCorrect": false,
+                "wrongHintBrief": "Fair and true!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Brain Battle Winner!"
+          }
+        },
+        {
+          "id": "c-4ict4-4-2",
+          "conceptTag": "missing-out",
+          "conceptLabel": "Beating FOMO",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-alt",
+          "oaId": "LO 2",
+          "saberBasico": "Alternative thought for FOMO",
+          "prompt": "You see photos of friends at a party you couldn't attend because of a family trip. What's a good alternative thought?",
+          "contextCard": {
+            "badge": "FOMO Moment",
+            "title": "Weekend photos",
+            "body": "Focus on what's real right here."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I'm happy they had fun, AND I'm enjoying my own special weekend with my family!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'I will never be invited anywhere ever again.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Extreme 'never' trap!"
+            }
+          ],
+          "positiveFeedback": "Healthy, mature perspective!",
+          "missionConnection": "Beat FOMO with gratitude.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-4-2-1",
+              "stepTitle": "Step 1 · Spotting 'never'",
+              "question": "Why is 'never invited ever again' a trap?",
+              "clue": "Extreme word.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "'Never' exaggerates one weekend into forever.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It's true.",
+                  "isRightDirection": false,
+                  "feedback": "Just one weekend!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Beating FOMO), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Notice how **balanced thoughts** make you feel...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Calmer and ready to enjoy your day!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "More stressed.",
+                "isCorrect": false,
+                "wrongHintBrief": "They calm you down!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Well done!"
+          }
+        },
+        {
+          "id": "c-4ict4-4-3",
+          "conceptTag": "carpool-22",
+          "conceptLabel": "Carpool: Alternative Thoughts",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-alt",
+          "oaId": "LO 2",
+          "saberBasico": "Practicing balanced self-talk",
+          "prompt": "When a friend is stuck in a thinking trap, how can you help?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Helping friends",
+            "body": "Share balanced perspective."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Listen kindly and gently remind them of the real facts.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Agree that everything is ruined.",
+              "isCorrect": false,
+              "wrongHintBrief": "Offer a calmer, true view!"
+            }
+          ],
+          "positiveFeedback": "Supportive friend!",
+          "missionConnection": "Share at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-4-3-1",
+              "stepTitle": "Step 1 · Gentle reminder",
+              "question": "What helps a friend in a trap?",
+              "clue": "Listening + facts.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Listening first, then sharing a fair, true thought.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Teasing.",
+                  "isRightDirection": false,
+                  "feedback": "Kindness + facts!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Alternative Thoughts), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to look at your Digital Footprint next?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's explore Online Tracks!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Balanced Thinker",
+        "prompt": "Write one balanced alternative thought for a moment when you feel frustrated."
+      },
+      "sessionsRef": "Session 22 · Weeks 10–12",
+      "phase": "Block 4 · Session 22",
+      "introStory": "Round 2! An alternative thought isn't 'everything is perfect'—it's 'what is fair, true, and helpful?'",
+      "helperPoster": {
+        "title": "Alternative Thought Formula",
+        "subtitle": "Make it Fair + True + Helpful:",
+        "items": [
+          {
+            "label": "Trap",
+            "detail": "'Nobody likes my Scratch project!'"
+          },
+          {
+            "label": "Not Helpful",
+            "detail": "'I'm the best coder in history!' (Unrealistic)"
+          },
+          {
+            "label": "Balanced",
+            "detail": "'2 friends liked my idea and gave me 1 tip to make it even better.'"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Crafting realistic alternative thoughts; Alternative thought for FOMO; Practicing balanced self-talk"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "Online Tracks: What Do We Control? (Part 1)",
+      "subtitle": "Separate the digital tracks YOU control from what others post or apps collect.",
+      "accentColor": "sky",
+      "icon": "Footprints",
+      "criterionIds": [
+        "4.4-trk"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict4-5-1",
+          "conceptTag": "tracks-control",
+          "conceptLabel": "What Do You Control?",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-trk",
+          "oaId": "LO 3",
+          "saberBasico": "Controllable vs. external tracks",
+          "prompt": "Which part of your digital footprint do YOU directly control?",
+          "contextCard": {
+            "badge": "Footprint Map",
+            "title": "Control check",
+            "body": "Look at your own actions."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "The comments you write, the projects you share, and the privacy settings you choose.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "What a stranger posts on their own website.",
+              "isCorrect": false,
+              "wrongHintBrief": "You control your own actions!"
+            },
+            {
+              "id": "c",
+              "text": "Nothing at all.",
+              "isCorrect": false,
+              "wrongHintBrief": "You control a lot!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Your words, shares, and settings are in your hands.",
+          "missionConnection": "Make your tracks positive.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-5-1-1",
+              "stepTitle": "Step 1 · Direct control",
+              "question": "Which actions are 100% your choice?",
+              "clue": "Posts & comments.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "What you type, post, like, and share.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Other people's phones.",
+                  "isRightDirection": false,
+                  "feedback": "Your own actions!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (What Do You Control?), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Do **comments and likes** count as part of your digital footprint, not just big posts?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Every comment and like leaves a track.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, only videos count.",
+                "isCorrect": false,
+                "wrongHintBrief": "Comments and likes count too!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Think before liking/commenting!"
+          }
+        },
+        {
+          "id": "c-4ict4-5-2",
+          "conceptTag": "positive-tracks",
+          "conceptLabel": "Positive Digital Footprint",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-trk",
+          "oaId": "LO 3",
+          "saberBasico": "Building a positive footprint",
+          "prompt": "Can a digital footprint be **positive and helpful**?",
+          "contextCard": {
+            "badge": "Future You",
+            "title": "Year 5 & Year 6",
+            "body": "Footprints can show your creativity and kindness!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Shared Scratch games, helpful comments, and credited artwork build a proud footprint.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No, footprints are always bad.",
+              "isCorrect": false,
+              "wrongHintBrief": "Creative, kind work builds a great footprint!"
+            }
+          ],
+          "positiveFeedback": "Yes! Your ICT portfolio is a positive digital footprint!",
+          "missionConnection": "Build tracks you're proud of.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-5-2-1",
+              "stepTitle": "Step 1 · Positive tracks",
+              "question": "Give an example of a positive track.",
+              "clue": "Creative work.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sharing a helpful Scratch project or kind comment.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Mean spam.",
+                  "isRightDirection": false,
+                  "feedback": "Kindness and creativity!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Positive Digital Footprint), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Before posting, ask: 'Would I be proud of this track 2 years from now?'",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Great rule!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Bad rule.",
+                "isCorrect": false,
+                "wrongHintBrief": "Think ahead!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Future-ready!"
+          }
+        },
+        {
+          "id": "c-4ict4-5-3",
+          "conceptTag": "carpool-23",
+          "conceptLabel": "Carpool: Managing My Footprint",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-trk",
+          "oaId": "LO 3",
+          "saberBasico": "Family footprint check",
+          "prompt": "What can you do if someone else posts a photo of you that you don't like?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "What others post",
+            "body": "You still have options!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Politely ask them to take it down, and ask a parent/teacher to help if needed.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Ignore your feelings.",
+              "isCorrect": false,
+              "wrongHintBrief": "Speak up politely and get adult help!"
+            }
+          ],
+          "positiveFeedback": "Smart self-advocacy!",
+          "missionConnection": "Discuss at home tonight.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-5-3-1",
+              "stepTitle": "Step 1 · Taking action",
+              "question": "Who can help if someone won't remove a photo of you?",
+              "clue": "Parents/teachers.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A trusted adult can help report or resolve it.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nobody.",
+                  "isRightDirection": false,
+                  "feedback": "Adults can help!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Managing My Footprint), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Searching your own name with a parent once in a while helps you...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "See what public tracks exist!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Break Google.",
+                "isCorrect": false,
+                "wrongHintBrief": "It checks your public footprint!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great habit!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Footprint",
+        "prompt": "Name 2 positive tracks you want in your digital footprint."
+      },
+      "sessionsRef": "Session 23 · Weeks 10–12",
+      "phase": "Block 4 · Session 23",
+      "introStory": "Every click, comment, and post leaves a footprint in the digital snow—let's see which tracks YOU steer!",
+      "helperPoster": {
+        "title": "Online Tracks",
+        "subtitle": "What leaves a digital footprint?",
+        "items": [
+          {
+            "label": "YOU Control",
+            "detail": "What you post, comment, like, search, and share."
+          },
+          {
+            "label": "OTHERS Post",
+            "detail": "Photos friends take of you (use consent!)."
+          },
+          {
+            "label": "Apps Collect",
+            "detail": "Watch history & clicks (use privacy settings!)."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Controllable vs. external tracks; Building a positive footprint; Family footprint check"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "Online Tracks: What Do We Control? (Part 2)",
+      "subtitle": "Write an honest Digital Footprint Journal entry and unlock the Unit 4 Studio!",
+      "accentColor": "teal",
+      "icon": "BookOpen",
+      "criterionIds": [
+        "4.4-trk",
+        "4.4-alt"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict4-6-1",
+          "conceptTag": "journal-honesty",
+          "conceptLabel": "Writing an Honest Journal",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-trk",
+          "oaId": "LO 3",
+          "saberBasico": "Reflective digital footprint journal",
+          "prompt": "What makes a **Digital Footprint Journal** (Block 4 product) truly meaningful?",
+          "contextCard": {
+            "badge": "Journal Quality",
+            "title": "Qualitative reflection",
+            "body": "Honesty + concrete action."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Being honest about your real online habits, naming what you're proud of, and choosing 1 real change.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Writing 'I am perfect and never use screens.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Honest reflection helps you grow!"
+            }
+          ],
+          "positiveFeedback": "Deep, honest reflection! That's what real growth looks like.",
+          "missionConnection": "Write honestly in your journal.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-6-1-1",
+              "stepTitle": "Step 1 · Why honesty?",
+              "question": "Why is honest reflection better than pretending to be perfect?",
+              "clue": "Real growth.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Only honest reflection helps you spot and improve real habits.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To get in trouble.",
+                  "isRightDirection": false,
+                  "feedback": "For real growth!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Writing an Honest Journal), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Does keeping a private reflection journal help you notice patterns?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Journaling builds self-awareness!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-4ict4-6-2",
+          "conceptTag": "watch-history",
+          "conceptLabel": "Passive Tracks (History)",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-trk",
+          "oaId": "LO 3",
+          "saberBasico": "Understanding search and watch history",
+          "prompt": "Even if you NEVER post a photo, does watching 50 videos on an app still leave tracks?",
+          "contextCard": {
+            "badge": "Hidden Tracks",
+            "title": "Watch & search history",
+            "body": "Apps log what you watch and search."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes—apps track watch history and searches to recommend more content.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No, watching is 100% invisible.",
+              "isCorrect": false,
+              "wrongHintBrief": "Apps record watch history!"
+            }
+          ],
+          "positiveFeedback": "Sharp digital literacy! Both active posts AND passive clicks leave tracks.",
+          "missionConnection": "Be mindful of what you click too.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-6-2-1",
+              "stepTitle": "Step 1 · Active vs. passive",
+              "question": "What is a 'passive' track?",
+              "clue": "History/clicks.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Watch history, searches, and time spent in apps.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Writing a book.",
+                  "isRightDirection": false,
+                  "feedback": "Clicks & history!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Passive Tracks (History)), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Deleting old unused accounts or turning off personalised history with a parent...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Reduces unnecessary online tracks!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Is impossible.",
+                "isCorrect": false,
+                "wrongHintBrief": "Privacy settings give you control!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Stay in control!"
+          }
+        },
+        {
+          "id": "c-4ict4-6-3",
+          "conceptTag": "carpool-24",
+          "conceptLabel": "Carpool: Conscious Sharing",
+          "type": "multiple_choice",
+          "typeLabel": "Well-Being & Footprint",
+          "criterionId": "4.4-alt",
+          "oaId": "LO 2",
+          "saberBasico": "Wrapping up Block 4",
+          "prompt": "Ready to unlock the **Well-Being & Footprint Studio**?",
+          "contextCard": {
+            "badge": "Block 4 Complete",
+            "title": "Studio Ready",
+            "body": "Thinking Traps + Brain Battle + Online Tracks!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's review our journal and thinking-trap shields.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's wrap up Block 4!"
+            }
+          ],
+          "positiveFeedback": "Off to the Studio!",
+          "missionConnection": "Awesome work in 4-ICT-4!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict4-6-3-1",
+              "stepTitle": "Step 1 · Unit 4 trio",
+              "question": "Which 3 skills did you master?",
+              "clue": "Traps, Alternatives, Tracks.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Spotting thinking traps, Brain Battle alternatives, and managing online tracks!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only clicking.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict4-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Conscious Sharing), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict4-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for the Studio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Mindful Creator",
+        "prompt": "What is one positive change you're putting in your Digital Footprint Journal?"
+      },
+      "sessionsRef": "Session 24 · Weeks 10–12",
+      "phase": "Block 4 · Session 24",
+      "introStory": "Time to reflect honestly: what tracks are you leaving right now, and what will you keep or change?",
+      "helperPoster": {
+        "title": "Footprint Journal Guide",
+        "subtitle": "3 honest prompts for your journal:",
+        "items": [
+          {
+            "label": "1. Today's Tracks",
+            "detail": "What games, sites, or comments did I use this week?"
+          },
+          {
+            "label": "2. Proud Of",
+            "detail": "One kind, safe, or creative track I left."
+          },
+          {
+            "label": "3. Next Step",
+            "detail": "One thing I'll pause or change before posting."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Reflective digital footprint journal; Understanding search and watch history; Wrapping up Block 4"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Well-Being & Footprint Studio",
+    "subtitle": "Choose your journal format and theme, and review your 3 Block 4 skills.",
+    "intro": "Welcome to the 4-ICT-4 Studio! Review your Thinking Trap radar, Brain Battle alternatives, and Digital Footprint Journal.",
+    "formats": [
+      {
+        "id": "fp-journal",
+        "title": "Footprint Reflection Journal",
+        "subtitle": "3-part honest reflection on tracks & habits",
+        "icon": "BookOpen",
+        "strengths": "Deep self-awareness."
+      },
+      {
+        "id": "bb-cards",
+        "title": "Brain Battle Card Set",
+        "subtitle": "Media trap vs. balanced alternative thought cards",
+        "icon": "Zap",
+        "strengths": "Practical mental toolkit."
+      },
+      {
+        "id": "fp-slides",
+        "title": "Portfolio Well-Being Slide",
+        "subtitle": "Ready to showcase in Block 8",
+        "icon": "FileText",
+        "strengths": "Connects Term 2 to final showcase."
+      }
+    ],
+    "topics": [
+      {
+        "id": "u4-compare",
+        "title": "Highlight Reels vs. Real Life",
+        "globalHook": "Filters and edits hide everyday practice.",
+        "personalHook": "Beat comparison traps with behind-the-scenes truth.",
+        "badge": "Well-Being",
+        "emoji": "🌟"
+      },
+      {
+        "id": "u4-feeds",
+        "title": "Algorithm & Doom Loops",
+        "globalHook": "Feeds repeat whatever you click.",
+        "personalHook": "Zoom out and switch to calm offline time.",
+        "badge": "Media Habits",
+        "emoji": "🔄"
+      },
+      {
+        "id": "u4-tracks",
+        "title": "My Positive Footprint",
+        "globalHook": "Every click and comment leaves tracks.",
+        "personalHook": "Build proud tracks with Scratch & kindness.",
+        "badge": "Footprint",
+        "emoji": "👣"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-44-1",
+        "order": 1,
+        "title": "Spotting Thinking Traps (S19–S20)",
+        "instruction": "Check your trap radar:",
+        "rubricDimensionId": "rub-trap",
+        "criterionId": "4.4-trap",
+        "tip": "Level 4: spots comparison, all-or-nothing, filters, and algorithm loops early.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Spots comparison, filters & algorithm loops early",
+            "previewText": "I recognise highlight reels, filters, all-or-nothing traps, and how algorithms repeat scary clicks.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Sharp self-awareness.",
+            "imageSvgId": "g4-trap",
+            "attribution": "4-ICT-4 Studio · Trap Radar"
+          },
+          {
+            "id": "s1-3",
+            "label": "Identifies comparison and exaggeration traps",
+            "previewText": "I notice when an ad or photo triggers a thinking trap.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also watch out for algorithm loops for Level 4.",
+            "imageSvgId": "g4-trap",
+            "attribution": "4-ICT-4 Studio · Spot Traps"
+          },
+          {
+            "id": "s1-2",
+            "label": "Feels bad after scrolling without knowing why",
+            "previewText": "I notice sad feelings, though miss the filter/highlight trick.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Ask: 'Is this an edited highlight reel?'",
+            "imageSvgId": "g4-alt",
+            "attribution": "4-ICT-4 Studio · Ask why"
+          },
+          {
+            "id": "s1-1",
+            "label": "Believes filtered highlight reels are 100% real life",
+            "previewText": "I compare myself to edited clips.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Remember behind-the-scenes practice!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Trap alert"
+          }
+        ]
+      },
+      {
+        "id": "sim-44-2",
+        "order": 2,
+        "title": "Brain Battle Alternatives (S21–S22)",
+        "instruction": "Check your alternative thoughts:",
+        "rubricDimensionId": "rub-alt",
+        "criterionId": "4.4-alt",
+        "tip": "Level 4: crafts fair, evidence-based alternative thoughts for ads, bugs, and FOMO.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Evidence-based, balanced alternative thoughts",
+            "previewText": "I test 'everyone/never' claims against real facts and write fair, kind alternative thoughts for coding bugs and FOMO.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Brain Battle Champion.",
+            "imageSvgId": "g4-alt",
+            "attribution": "4-ICT-4 Studio · Brain Battle"
+          },
+          {
+            "id": "s2-3",
+            "label": "Replaces traps with realistic thoughts",
+            "previewText": "I challenge extreme media claims with fairer thoughts.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Use concrete real-life evidence for Level 4.",
+            "imageSvgId": "g4-alt",
+            "attribution": "4-ICT-4 Studio · Balanced Mind"
+          },
+          {
+            "id": "s2-2",
+            "label": "Uses vague reassurance only",
+            "previewText": "I just say 'whatever' without testing the claim.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Test extreme words like 'EVERY' against your real class!",
+            "imageSvgId": "g4-trk",
+            "attribution": "4-ICT-4 Studio · Test claims"
+          },
+          {
+            "id": "s2-1",
+            "label": "Stays stuck in unhelpful thoughts",
+            "previewText": "I give up when a bug or ad makes me feel small.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Practice one 'YET' thought!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Practice Yeti"
+          }
+        ]
+      },
+      {
+        "id": "sim-44-3",
+        "order": 3,
+        "title": "Online Tracks & Journal (S23–S24)",
+        "instruction": "Review your Digital Footprint Journal:",
+        "rubricDimensionId": "rub-trk",
+        "criterionId": "4.4-trk",
+        "tip": "Level 4: knows active + passive tracks, asks removal of unwanted photos, writes honest journal.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Honest journal + understands active & passive tracks",
+            "previewText": "My journal reflects honestly on my tracks (posts, comments, watch history), celebrates positive work, and sets 1 concrete next step.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Deep, intentional reflection.",
+            "imageSvgId": "g4-trk",
+            "attribution": "4-ICT-4 Studio · Footprint Journal"
+          },
+          {
+            "id": "s3-3",
+            "label": "Identifies tracks I control + honest journal",
+            "previewText": "I understand what I control and reflected honestly in my journal.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also note passive watch history for Level 4.",
+            "imageSvgId": "g4-trk",
+            "attribution": "4-ICT-4 Studio · Tracks Control"
+          },
+          {
+            "id": "s3-2",
+            "label": "Thinks only big posts leave tracks",
+            "previewText": "I forget that comments, likes, and searches leave tracks too.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Every comment and click leaves a track!",
+            "imageSvgId": "g4-trap",
+            "attribution": "4-ICT-4 Studio · All tracks count"
+          },
+          {
+            "id": "s3-1",
+            "label": "No reflection or unaware of tracks",
+            "previewText": "I wrote 'I'm perfect' or skipped the journal.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Write 3 honest sentences in your journal!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Reflect honestly"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 24 · 4-ICT-4 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 skills of Unit 4:",
+      "dianaAxes": [
+        {
+          "id": "diana-trap",
+          "label": "Spotting thinking traps"
+        },
+        {
+          "id": "diana-alt",
+          "label": "Brain Battle alternatives"
+        },
+        {
+          "id": "diana-trk",
+          "label": "Managing online tracks"
+        }
+      ],
+      "exitTicketPrompt": "Which Unit 4 habit will you keep in your Footprint Journal?",
+      "exitTicketChoices": [
+        "Remember highlight reels and filters aren't everyday reality.",
+        "Test extreme 'everyone/never' claims with Brain Battle facts.",
+        "Pause before commenting or liking—every action leaves a track.",
+        "Write honest reflections to keep growing."
+      ]
+    }
+  }
+}

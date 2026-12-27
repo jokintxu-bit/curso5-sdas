@@ -40,6 +40,57 @@ export function FreeBankIllustration({
     );
   }
 
+  if (imageId === 'g4-alert') {
+    return (
+      <div className="my-2 overflow-hidden rounded-2xl border-2 border-amber-300 bg-amber-50 p-4 shadow-sm">
+        <div className="flex items-start gap-3">
+          <span className="text-2xl" aria-hidden="true">🧭</span>
+          <div className="space-y-1 text-sm text-amber-950">
+            <p className="font-bold uppercase tracking-wide text-amber-800">
+              Year 4 ICT Check · Pause, Verify &amp; Debug
+            </p>
+            <p>
+              Protect PII, verify sources with S.I.F.T., slice ads with P.I.E., and test your Scratch Green Flag resets twice!
+            </p>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (imageId?.startsWith('g4-')) {
+    const isScratch = ['g4-spr', 'g4-ani', 'g4-fbk', 'g4-mov', 'g4-var', 'g4-dbg', 'g4-stat', 'g4-cond', 'g4-bal'].includes(imageId);
+    return (
+      <div className="my-2 flex justify-center">
+        <svg
+          viewBox="0 0 320 120"
+          className="h-28 w-full max-w-sm rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50 via-white to-indigo-50 p-2 shadow-sm"
+          role="img"
+          aria-label="Year 4 ICT illustration"
+        >
+          <rect x="18" y="22" width="90" height="76" rx="12" fill={isScratch ? '#ECFDF5' : '#E0F2FE'} stroke={isScratch ? '#059669' : '#0284C7'} strokeWidth="2" />
+          <text x="63" y="54" textAnchor="middle" fontSize="11" fontWeight="bold" fill={isScratch ? '#065F46' : '#0369A1'}>
+            {isScratch ? 'SCRATCH 4' : 'YEAR 4 ICT'}
+          </text>
+          <text x="63" y="72" textAnchor="middle" fontSize="9.5" fill="#334155">
+            {isScratch ? 'Loops & Vars' : 'Safe & Kind'}
+          </text>
+          <circle cx="160" cy="60" r="24" fill="#FEF3C7" stroke="#D97706" strokeWidth="2.5" />
+          <text x="160" y="65" textAnchor="middle" fontSize="16" fontWeight="bold" fill="#92400E">
+            {isScratch ? '⚡' : '🛡️'}
+          </text>
+          <rect x="212" y="22" width="90" height="76" rx="12" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="2" />
+          <text x="257" y="54" textAnchor="middle" fontSize="10.5" fontWeight="bold" fill="#312E81">
+            {isScratch ? 'DEBUG & 3D' : 'CHECK & SHARE'}
+          </text>
+          <text x="257" y="72" textAnchor="middle" fontSize="9.5" fill="#4338CA">
+            {isScratch ? 'if / else' : 'SIFT · PIE'}
+          </text>
+        </svg>
+      </div>
+    );
+  }
+
   if (imageId === 'maker-alert') {
     return (
       <div className="my-2 overflow-hidden rounded-2xl border-2 border-teal-300 bg-teal-50 p-4 shadow-sm">

@@ -1,0 +1,2462 @@
+{
+  "id": "4-ict-1",
+  "code": "4-ICT-1",
+  "title": "Healthy Habits & Online Safety",
+  "subtitle": "Protect your personal information (PII), notice how media affects emotions, and communicate kindly online.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "4.º de Primaria · Year 4",
+  "trimester": "Term 1 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Common Sense · Block 1 · Healthy Habits & Online Safety",
+  "mission": {
+    "badge": "Mission 4-ICT-1 · Digital Safety Squad",
+    "headline": "Create your Personal Safety & Positive Messaging Pledge!",
+    "contextStory": "Welcome to Year 4 ICT! On your Chromebook, you explore games, videos, and chats. In this first mission, you will learn what Personally Identifiable Information (PII) is, notice how screens and media make us feel, and practice choosing kind, clear words online.",
+    "challengeQuestion": "How can we protect our personal details, tune into our feelings with media, and communicate clearly online?",
+    "finalProductTitle": "Personal Digital Safety & Kindness Pledge",
+    "finalProductDescription": "A 3-part Year 4 commitment covering PII protection, emotional check-ins after media use, and clear positive online messages.",
+    "emotionalPause": "Screens can make us feel excited, worried, or frustrated. Pausing to name our feeling helps us make smart choices!",
+    "campBaseNote": "Complete all 6 stations (Sessions 1–6) to unlock the Safety & Habits Studio."
+  },
+  "glossary": [
+    {
+      "term": "PII (Personally Identifiable Information)",
+      "definition": "Details that identify who you really are, like your full name, home address, phone number, or school.",
+      "example": "Your street address and birthday are PII—never post them publicly!",
+      "supportNote": "ES: Datos personales identificables (PII)"
+    },
+    {
+      "term": "Safe Username",
+      "definition": "A fun nickname for games or apps that does NOT include your real surname, age, or address.",
+      "example": "`SunnyPanda42` is safe; `LeoGarcia2016Bilbao` reveals PII.",
+      "supportNote": "ES: Nombre de usuario seguro (sin datos reales)"
+    },
+    {
+      "term": "Emotional Check-In",
+      "definition": "Pausing while using a screen to ask: 'How is this video or game making me feel right now?'",
+      "example": "Feeling frustrated after losing 3 times → time for a 5-minute break!",
+      "supportNote": "ES: Pausa para revisar cómo me siento"
+    },
+    {
+      "term": "Tone of Voice (Online)",
+      "definition": "In text messages, people can't see your smile or hear your voice, so words can sound harsher than you meant.",
+      "example": "Adding 'please' or an emoji helps show friendly tone.",
+      "supportNote": "ES: Tono de los mensajes escritos"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CS-DC",
+      "code": "CS-DC",
+      "title": "Common Sense · Safety & Well-Being",
+      "description": "Identify PII, recognise emotional responses to media, and practice respectful communication.",
+      "officialText": "Common Sense Grade 4: Protect PII, manage media emotions, and communicate clearly online."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Self-Management & Communication",
+      "description": "Practice self-awareness with media and empathetic, clear messaging.",
+      "officialText": "IB PYP ATL: Self-awareness, critical thinking, and clear digital communication."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Digital Competence (Year 4)",
+      "description": "Protect personal data and communicate respectfully in digital environments.",
+      "officialText": "LOMLOE CD (4.º Primaria): Protect personal data and communicate politely online."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.1-pii",
+      "competencyId": "CS-DC",
+      "oaId": "LO 1 · PII Protection",
+      "oaTitle": "Distinguish safe sharing from PII",
+      "saberBasico": "Identifying PII (full name, address, school, birthday) and creating safe usernames.",
+      "block": "Block 1 · S1–2",
+      "descriptors": [
+        "CD4",
+        "CPSAA2"
+      ],
+      "classroomRisk": "Students thinking their first name + school badge photo is harmless.",
+      "teacherInterventionTip": "Use the 'Stranger Test': could a stranger find you with this clue?"
+    },
+    {
+      "id": "4.1-emo",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 2 · Media & Emotions",
+      "oaTitle": "Recognise how media affects feelings and when to pause",
+      "saberBasico": "Naming feelings (happy, anxious, frustrated) and choosing healthy offline resets.",
+      "block": "Block 1 · S3–4",
+      "descriptors": [
+        "CPSAA1",
+        "CPSAA2"
+      ],
+      "classroomRisk": "Assuming all screen feelings are bad or ignoring frustration.",
+      "teacherInterventionTip": "Normalise both positive and uncomfortable feelings; teach the 3-breath pause."
+    },
+    {
+      "id": "4.1-com",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 3 · Clear Online Communication",
+      "oaTitle": "Write clear, kind messages without misunderstandings",
+      "saberBasico": "Replacing ALL CAPS or blunt text with clear, respectful wording.",
+      "block": "Block 1 · S5–6",
+      "descriptors": [
+        "CCL1",
+        "CD4"
+      ],
+      "classroomRisk": "Using ALL CAPS or sarcasm that hurts classmates' feelings.",
+      "teacherInterventionTip": "Read messages aloud with a 'robot voice' to check how they sound without facial expressions."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-pii",
+      "criterionId": "4.1-pii",
+      "dimension": "Protecting PII (S1–S2)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Shares PII freely without spotting risks."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Spots obvious PII like address, misses subtle clues like school uniform."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Accurately separates PII from safe fun facts and picks safe usernames."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains why each PII detail is risky and helps peers pick safe nicknames."
+        }
+      ]
+    },
+    {
+      "id": "rub-emo",
+      "criterionId": "4.1-emo",
+      "dimension": "Media & Emotions (S3–S4)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Does not notice how media affects mood."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Names basic happy/sad feelings after prompts."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Identifies emotional triggers in media and chooses a healthy break."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Proactively checks in on feelings and uses balanced offline resets."
+        }
+      ]
+    },
+    {
+      "id": "rub-com",
+      "criterionId": "4.1-com",
+      "dimension": "Clear Communication (S5–S6)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Writes blunt/ALL CAPS messages that cause confusion."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Tries to be polite, though messages can still sound unclear."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Writes clear, friendly messages with good tone."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Adapts tone thoughtfully, avoids ALL CAPS, and repairs misunderstandings kindly."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Personally Identifiable Information (Part 1)",
+      "subtitle": "Learn what PII means and spot private clues on screen.",
+      "accentColor": "sky",
+      "icon": "ShieldAlert",
+      "criterionIds": [
+        "4.1-pii"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict1-1-1",
+          "conceptTag": "pii-def",
+          "conceptLabel": "Spotting PII",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-pii",
+          "oaId": "LO 1",
+          "saberBasico": "Identifying PII",
+          "prompt": "Which detail is **PII** (Personally Identifiable Information) that you should NOT post publicly?",
+          "contextCard": {
+            "badge": "Profile Check",
+            "title": "New game signup",
+            "body": "A game asks you to fill a public bio."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Your home street address and full name.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'I love pizza and blue!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Pizza and blue don't identify who you are."
+            },
+            {
+              "id": "c",
+              "text": "'Cats are cute.'",
+              "isCorrect": false,
+              "wrongHintBrief": "That's a safe general opinion!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Full name + address = PII.",
+          "missionConnection": "Never put PII in public bios.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-1-1-1",
+              "stepTitle": "Step 1 · PII rule",
+              "question": "Which detail lets a stranger find the real you?",
+              "clue": "Think about location and full identity.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Home street address and full name.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Liking pizza.",
+                  "isRightDirection": false,
+                  "feedback": "Millions of kids like pizza!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Spotting PII), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Is your **favourite ice cream flavour** PII?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No, it's safe to share!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, it's top secret PII.",
+                "isCorrect": false,
+                "wrongHintBrief": "Flavours don't identify your address or real name."
+              }
+            ],
+            "positiveFeedback": "Right! Safe fun fact.",
+            "socraticMiniHint": "Easy distinction!"
+          }
+        },
+        {
+          "id": "c-4ict1-1-2",
+          "conceptTag": "photo-pii",
+          "conceptLabel": "Hidden Clues in Photos",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-pii",
+          "oaId": "LO 1",
+          "saberBasico": "Photo background PII",
+          "prompt": "You take a cool photo of your new backpack, but your school logo and house number are visible behind it. Is it safe to post publicly?",
+          "contextCard": {
+            "badge": "Photo Check",
+            "title": "Look at the background",
+            "body": "Sometimes PII hides behind the main object!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "No—blur or crop out the school logo and house number first.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Yes, because it's just a backpack.",
+              "isCorrect": false,
+              "wrongHintBrief": "Background clues still reveal where you live/study!"
+            }
+          ],
+          "positiveFeedback": "Eagle eyes! Always check backgrounds before posting.",
+          "missionConnection": "Keep photos PII-free.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-1-2-1",
+              "stepTitle": "Step 1 · Background scan",
+              "question": "What can a stranger learn from a house number and school logo?",
+              "clue": "Where you live and study!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Your real neighbourhood and school.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Your favourite colour.",
+                  "isRightDirection": false,
+                  "feedback": "It reveals your location!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Hidden Clues in Photos), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What should you do BEFORE posting a photo online?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Ask a parent/teacher and scan the background for PII.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Post immediately.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always scan first!"
+              }
+            ],
+            "positiveFeedback": "Smart habit!",
+            "socraticMiniHint": "Safety first!"
+          }
+        },
+        {
+          "id": "c-4ict1-1-3",
+          "conceptTag": "carpool-1",
+          "conceptLabel": "Carpool: What's PII?",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-pii",
+          "oaId": "LO 1",
+          "saberBasico": "Explaining PII at home",
+          "prompt": "Tonight's Carpool Conversation asks: *'What's PII?'* How would you explain it simply to your family?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Home connection",
+            "body": "Share what you learned today!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Private info like full name, address, birthday, and school that identifies the real me.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Only my favourite video game.",
+              "isCorrect": false,
+              "wrongHintBrief": "Games aren't PII!"
+            }
+          ],
+          "positiveFeedback": "Clear and accurate explanation!",
+          "missionConnection": "Share this at home tonight.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-1-3-1",
+              "stepTitle": "Step 1 · Simple definition",
+              "question": "Which words best sum up PII?",
+              "clue": "Identifies the real you.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Info that identifies who and where you really are.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Info about cartoons.",
+                  "isRightDirection": false,
+                  "feedback": "Cartoons aren't personal info."
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: What's PII?), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Should you share your **birthday + full name** in a public comment?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No, both are PII!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, always.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep birthdays and full names private."
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great start!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · PII Spotter",
+        "prompt": "Name 2 pieces of PII you will always keep private."
+      },
+      "sessionsRef": "Session 1 · Weeks 1–3",
+      "phase": "Block 1 · Session 1",
+      "introStory": "Imagine dropping a clue card on the playground with your full name and street. Online, PII works the same way!",
+      "helperPoster": {
+        "title": "What Is PII?",
+        "subtitle": "Keep these 4 details private:",
+        "items": [
+          {
+            "label": "Full Name",
+            "detail": "First + last name together."
+          },
+          {
+            "label": "Address & School",
+            "detail": "Where you live or study."
+          },
+          {
+            "label": "Phone & Email",
+            "detail": "Direct contact details."
+          },
+          {
+            "label": "Safe Fun Facts",
+            "detail": "Favourite colour, pet's breed, or hobby!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Identifying PII; Photo background PII; Explaining PII at home"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Personally Identifiable Information (Part 2)",
+      "subtitle": "Create safe usernames and know when to ask a trusted adult.",
+      "accentColor": "indigo",
+      "icon": "Lock",
+      "criterionIds": [
+        "4.1-pii"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict1-2-1",
+          "conceptTag": "safe-user",
+          "conceptLabel": "Best Safe Username",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-pii",
+          "oaId": "LO 1",
+          "saberBasico": "Choosing safe usernames",
+          "prompt": "You're joining a safe school math game. Which username is BEST?",
+          "contextCard": {
+            "badge": "Username Picker",
+            "title": "Avoid PII",
+            "body": "Check all 3 options for real name, year, or city."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`CosmicOtter84`",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "`SofiaPerezBilbao2016`",
+              "isCorrect": false,
+              "wrongHintBrief": "Contains full name, city, and birth year!"
+            },
+            {
+              "id": "c",
+              "text": "`CalleMayor12`",
+              "isCorrect": false,
+              "wrongHintBrief": "That looks like a street address!"
+            }
+          ],
+          "positiveFeedback": "Awesome! Fun, memorable, and zero PII.",
+          "missionConnection": "Use safe nicknames on every app.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-2-1-1",
+              "stepTitle": "Step 1 · Checking clues",
+              "question": "Why is `SofiaPerezBilbao2016` unsafe?",
+              "clue": "Count the PII pieces.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It reveals full name, city, and birth year.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because it's too short.",
+                  "isRightDirection": false,
+                  "feedback": "It's unsafe because of PII!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Best Safe Username), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Is `GreenRocket99` a safe username?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Zero PII.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, it reveals your address.",
+                "isCorrect": false,
+                "wrongHintBrief": "Rockets aren't addresses!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Creative and safe!"
+          }
+        },
+        {
+          "id": "c-4ict1-2-2",
+          "conceptTag": "form-ask",
+          "conceptLabel": "When an App Asks for PII",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-pii",
+          "oaId": "LO 1",
+          "saberBasico": "Asking a trusted adult",
+          "prompt": "A new drawing website pops up a box: *'Enter your phone number and home address to win a prize!'* What do you do?",
+          "contextCard": {
+            "badge": "Pop-up Alert",
+            "title": "Unexpected PII request",
+            "body": "Never type PII into unknown sites."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Close the pop-up and ask a teacher or parent immediately.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Type your parents' phone number quickly.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never share family PII without permission!"
+            }
+          ],
+          "positiveFeedback": "Smart move! Trusted adults help check if a site is real.",
+          "missionConnection": "Always pause on PII pop-ups.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-2-2-1",
+              "stepTitle": "Step 1 · Adult check",
+              "question": "Why ask a teacher or parent before entering PII?",
+              "clue": "They can verify if it's safe or a trick.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "To check if the site is trustworthy and safe.",
+                  "isRightDirection": true,
+                  "feedback": "Exactly!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "So they can type faster.",
+                  "isRightDirection": false,
+                  "feedback": "It's about safety verification."
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (When an App Asks for PII), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you're unsure whether a form is safe, you should...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Stop and ask a trusted adult.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Guess and submit.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never guess with PII!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Safe choice!"
+          }
+        },
+        {
+          "id": "c-4ict1-2-3",
+          "conceptTag": "carpool-2",
+          "conceptLabel": "Carpool: Protecting My Info",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-pii",
+          "oaId": "LO 1",
+          "saberBasico": "Daily privacy habits",
+          "prompt": "In a classroom Scratch project, how should you sign your work if it might be shared?",
+          "contextCard": {
+            "badge": "Author Credit",
+            "title": "Safe signing",
+            "body": "Share credit without full PII."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "First name or safe nickname + class (e.g. `Maya · Year 4`).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Full name, home address, and phone.",
+              "isCorrect": false,
+              "wrongHintBrief": "Too much PII!"
+            }
+          ],
+          "positiveFeedback": "Perfect balance of pride and privacy!",
+          "missionConnection": "Use this rule all year.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-2-3-1",
+              "stepTitle": "Step 1 · Safe signature",
+              "question": "Why is first name + class enough?",
+              "clue": "Keeps you safe.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Friends know it's yours without exposing private contact info.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because surnames are illegal.",
+                  "isRightDirection": false,
+                  "feedback": "It's for online privacy!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Protecting My Info), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Who can help you check your privacy settings at home?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Your parents or carers.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A random stranger in a game chat.",
+                "isCorrect": false,
+                "wrongHintBrief": "Only trusted adults!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Team up with family!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Safe Nickname",
+        "prompt": "Invent one fun, PII-free username you could use!"
+      },
+      "sessionsRef": "Session 2 · Weeks 1–3",
+      "phase": "Block 1 · Session 2",
+      "introStory": "A great username is like a superhero mask—creative and fun, while keeping your real identity safe!",
+      "helperPoster": {
+        "title": "Safe Username Rules",
+        "subtitle": "Pick a superhero mask name:",
+        "items": [
+          {
+            "label": "DO Use",
+            "detail": "Animals, colours, hobbies, random numbers (`BlueKoala77`)."
+          },
+          {
+            "label": "DON'T Use",
+            "detail": "Real surname, birth year (`2016`), or city/school."
+          },
+          {
+            "label": "Ask First",
+            "detail": "Before typing PII on any form, ask a parent or teacher."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Choosing safe usernames; Asking a trusted adult; Daily privacy habits"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Media & Our Emotions (Part 1)",
+      "subtitle": "Notice how videos, games, and pop-ups make us feel inside.",
+      "accentColor": "amber",
+      "icon": "Heart",
+      "criterionIds": [
+        "4.1-emo"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict1-3-1",
+          "conceptTag": "emo-clues",
+          "conceptLabel": "Noticing Screen Feelings",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-emo",
+          "oaId": "LO 2",
+          "saberBasico": "Recognising emotional triggers",
+          "prompt": "You've been playing a fast racing game for 20 minutes and lost 4 times in a row. Your hands feel tense and you want to yell. What is your body telling you?",
+          "contextCard": {
+            "badge": "Emotion Check",
+            "title": "Body signals",
+            "body": "Your body sends clues when a screen is frustrating you."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "I'm feeling frustrated—it's a great moment to pause, breathe, and take a short break.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Keep playing angrily for 2 more hours.",
+              "isCorrect": false,
+              "wrongHintBrief": "Playing while angry usually feels worse!"
+            }
+          ],
+          "positiveFeedback": "Great self-awareness! Naming 'frustrated' helps you take control.",
+          "missionConnection": "Listen to your body clues.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-3-1-1",
+              "stepTitle": "Step 1 · Reading body clues",
+              "question": "What do tense hands and wanting to yell signal?",
+              "clue": "Time for a reset.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Frustration—time to pause and reset.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "That you should never take breaks.",
+                  "isRightDirection": false,
+                  "feedback": "Breaks help you feel better!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Noticing Screen Feelings), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Can media also make us feel **positive** emotions like inspired or calm?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Music, nature videos, and creative coding can feel great.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, all screens are bad.",
+                "isCorrect": false,
+                "wrongHintBrief": "It depends on what we use and how we balance it!"
+              }
+            ],
+            "positiveFeedback": "Exactly!",
+            "socraticMiniHint": "Balance is key!"
+          }
+        },
+        {
+          "id": "c-4ict1-3-2",
+          "conceptTag": "scary-vid",
+          "conceptLabel": "When Something Feels Uncomfortable",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-emo",
+          "oaId": "LO 2",
+          "saberBasico": "Handling upsetting media",
+          "prompt": "An autoplay video starts showing something creepy or upsetting that makes your tummy feel weird. What should you do?",
+          "contextCard": {
+            "badge": "Autoplay Surprise",
+            "title": "Unexpected content",
+            "body": "You are always in charge of turning it off."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Close/pause it right away and tell a trusted adult how it made you feel.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Watch the whole thing even if you feel scared.",
+              "isCorrect": false,
+              "wrongHintBrief": "You never have to watch upsetting videos!"
+            }
+          ],
+          "positiveFeedback": "Brave and smart! Closing it and talking to an adult helps right away.",
+          "missionConnection": "Trust your tummy-check!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-3-2-1",
+              "stepTitle": "Step 1 · Taking control",
+              "question": "Who decides whether to keep watching an upsetting video?",
+              "clue": "You + trusted adults.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "You can close it immediately and talk to an adult.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Autoplay forces you to watch.",
+                  "isRightDirection": false,
+                  "feedback": "You can always press close/back!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (When Something Feels Uncomfortable), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Turning off **autoplay** helps because...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "It stops random next videos from playing without your choice.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "It deletes your Chromebook.",
+                "isCorrect": false,
+                "wrongHintBrief": "It just gives you control!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Stay in control!"
+          }
+        },
+        {
+          "id": "c-4ict1-3-3",
+          "conceptTag": "carpool-3",
+          "conceptLabel": "Carpool: Feelings & Media",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-emo",
+          "oaId": "LO 2",
+          "saberBasico": "Naming media emotions",
+          "prompt": "If a game advertisement says *'HURRY! ONLY 10 SECONDS LEFT TO BUY THIS!'*, what emotion is it trying to trigger?",
+          "contextCard": {
+            "badge": "Ad Trick",
+            "title": "Urgency countdown",
+            "body": "Ads often try to rush your feelings."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Urgency / FOMO (fear of missing out) so you tap without thinking.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Calm patience.",
+              "isCorrect": false,
+              "wrongHintBrief": "Countdowns try to rush you, not calm you!"
+            }
+          ],
+          "positiveFeedback": "Sharp media radar! Spotting urgency keeps you calm.",
+          "missionConnection": "Discuss this in your Carpool Conversation.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-3-3-1",
+              "stepTitle": "Step 1 · Why countdowns?",
+              "question": "Why do ads use giant ticking clocks?",
+              "clue": "To rush your decision.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "To make you feel rushed so you click before thinking.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To help you sleep.",
+                  "isRightDirection": false,
+                  "feedback": "Countdowns create artificial urgency!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Feelings & Media), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "When an ad rushes you, the best response is to...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Pause and ask an adult if you even need it.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Click immediately.",
+                "isCorrect": false,
+                "wrongHintBrief": "Pause first!"
+              }
+            ],
+            "positiveFeedback": "Great self-control!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Emotion Check",
+        "prompt": "What is one video or game that makes you feel happy/inspired, and what do you do if a game frustrates you?"
+      },
+      "sessionsRef": "Session 3 · Weeks 1–3",
+      "phase": "Block 1 · Session 3",
+      "introStory": "Have you ever felt super excited, jumpy, or grumpy after watching a video? Let's become emotion detectives!",
+      "helperPoster": {
+        "title": "Media Emotion Radar",
+        "subtitle": "Ask yourself while using a screen:",
+        "items": [
+          {
+            "label": "Body Clues",
+            "detail": "Fast heartbeat? Tight shoulders? Big smile?"
+          },
+          {
+            "label": "Name It",
+            "detail": "Happy, inspired, worried, frustrated, or pressured?"
+          },
+          {
+            "label": "Reset",
+            "detail": "Take 3 deep breaths or switch to something offline!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Recognising emotional triggers; Handling upsetting media; Naming media emotions"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "Media & Our Emotions (Part 2)",
+      "subtitle": "Practice healthy offline resets and empathy when friends feel overwhelmed by media.",
+      "accentColor": "teal",
+      "icon": "Smile",
+      "criterionIds": [
+        "4.1-emo"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict1-4-1",
+          "conceptTag": "friend-scared",
+          "conceptLabel": "Different Reactions",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-emo",
+          "oaId": "LO 2",
+          "saberBasico": "Empathy for others' media feelings",
+          "prompt": "You show a funny monster game to your friend, and they say 'I don't like this, it's too scary for me.' What is the kindest response?",
+          "contextCard": {
+            "badge": "Empathy Check",
+            "title": "Different comfort levels",
+            "body": "What's funny to one person can feel scary to another."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Switch it off right away and say 'No problem, let's play something else!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Laugh at them and call them a baby.",
+              "isCorrect": false,
+              "wrongHintBrief": "Respecting boundaries is part of friendship!"
+            }
+          ],
+          "positiveFeedback": "Awesome friend! Respecting feelings builds trust.",
+          "missionConnection": "Kindness matters offline and online.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-4-1-1",
+              "stepTitle": "Step 1 · Respecting boundaries",
+              "question": "Why switch it off when a friend feels scared?",
+              "clue": "Friendship & empathy.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Because everyone has different comfort levels and good friends respect them.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To force them to like it.",
+                  "isRightDirection": false,
+                  "feedback": "Never force upsetting media on friends."
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Different Reactions), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If a friend feels sad after reading a mean comment, you can...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Listen kindly and help them tell a trusted adult.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Ignore them.",
+                "isCorrect": false,
+                "wrongHintBrief": "Be a supportive friend!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "True empathy!"
+          }
+        },
+        {
+          "id": "c-4ict1-4-2",
+          "conceptTag": "bedtime-screen",
+          "conceptLabel": "Screens Before Sleep",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-emo",
+          "oaId": "LO 2",
+          "saberBasico": "Healthy screen timing",
+          "prompt": "Why do many families keep Chromebooks and tablets outside the bedroom at night?",
+          "contextCard": {
+            "badge": "Healthy Habits",
+            "title": "Sleep & mood",
+            "body": "Bright screens and late alerts affect rest."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "So your brain can wind down and get deep, restful sleep.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because Chromebooks freeze in bedrooms.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's about healthy sleep and mood!"
+            }
+          ],
+          "positiveFeedback": "Yes! Good sleep helps you feel happier and sharper at school.",
+          "missionConnection": "Balance screens and sleep.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-4-2-1",
+              "stepTitle": "Step 1 · Sleep & screens",
+              "question": "How do late-night screens affect tomorrow's mood?",
+              "clue": "Tired brains feel grumpier.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Less rest makes it harder to focus and manage emotions.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "They give you superpowers.",
+                  "isRightDirection": false,
+                  "feedback": "Rest gives you energy!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Screens Before Sleep), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which offline reset helps after 40 minutes on a Chromebook?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Stretching, drinking water, and resting your eyes.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Staring closer at the screen.",
+                "isCorrect": false,
+                "wrongHintBrief": "Rest your eyes and move!"
+              }
+            ],
+            "positiveFeedback": "Great reset!",
+            "socraticMiniHint": "Healthy body, healthy mind!"
+          }
+        },
+        {
+          "id": "c-4ict1-4-3",
+          "conceptTag": "carpool-4",
+          "conceptLabel": "Carpool: Talking About Feelings",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-emo",
+          "oaId": "LO 2",
+          "saberBasico": "Sharing media feelings with family",
+          "prompt": "Who is a great person to talk to if something online makes you feel worried or confused?",
+          "contextCard": {
+            "badge": "Support Circle",
+            "title": "Never carry worries alone",
+            "body": "Talking makes big feelings smaller."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A parent, carer, or teacher.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Keep it a secret forever.",
+              "isCorrect": false,
+              "wrongHintBrief": "Secrets about online worries only make them heavier!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Your support circle is always there.",
+          "missionConnection": "Share your support circle at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-4-3-1",
+              "stepTitle": "Step 1 · Trusted adults",
+              "question": "Why share online worries with a parent or teacher?",
+              "clue": "They can help.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "They listen, help fix the problem, and keep you safe.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "So they get mad at you.",
+                  "isRightDirection": false,
+                  "feedback": "Trusted adults want to help!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Talking About Feelings), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Is it okay to ask for help if you clicked something by mistake?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Always better to tell an adult right away.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, hide it.",
+                "isCorrect": false,
+                "wrongHintBrief": "Tell an adult right away!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Honesty keeps you safe!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Reset Plan",
+        "prompt": "What is your favourite 5-minute offline reset when you need a break from screens?"
+      },
+      "sessionsRef": "Session 4 · Weeks 1–3",
+      "phase": "Block 1 · Session 4",
+      "introStory": "Everyone reacts differently to the same video or game. Let's practice healthy resets and helping friends!",
+      "helperPoster": {
+        "title": "Healthy Reset Menu",
+        "subtitle": "When screen feelings get too big:",
+        "items": [
+          {
+            "label": "Move",
+            "detail": "Stretch, drink water, or walk around."
+          },
+          {
+            "label": "Create",
+            "detail": "Draw, build, or talk to a friend."
+          },
+          {
+            "label": "Empathy",
+            "detail": "Respect that friends may feel scared by things you find fine."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Empathy for others' media feelings; Healthy screen timing; Sharing media feelings with family"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "Communicating Clearly Online (Part 1)",
+      "subtitle": "Discover how text messages can be misunderstood without facial expressions or voice tone.",
+      "accentColor": "rose",
+      "icon": "MessageSquare",
+      "criterionIds": [
+        "4.1-com"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict1-5-1",
+          "conceptTag": "all-caps",
+          "conceptLabel": "The ALL CAPS Trap",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-com",
+          "oaId": "LO 3",
+          "saberBasico": "Avoiding ALL CAPS shouting",
+          "prompt": "You're excited about tomorrow's school trip and type: `WHERE ARE WE GOING???` Your friend thinks you are angry! Why?",
+          "contextCard": {
+            "badge": "Chat Check",
+            "title": "Reading without voice",
+            "body": "People can't hear your excited smile in text."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "ALL CAPS and triple `???` look like shouting or anger on screen.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because `WHERE` is a rude word.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's the ALL CAPS and `???` tone!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Lowercase + one `?` + friendly words show real excitement.",
+          "missionConnection": "Check tone before pressing Send.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-5-1-1",
+              "stepTitle": "Step 1 · Why it looked angry",
+              "question": "How do readers interpret ALL CAPS online?",
+              "clue": "Loud volume.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Like shouting or being upset.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Like whispering.",
+                  "isRightDirection": false,
+                  "feedback": "ALL CAPS reads like shouting!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The ALL CAPS Trap), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which message sounds friendlier?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'Where are we going tomorrow? I'm excited!'",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "'TELL ME NOW!!!'",
+                "isCorrect": false,
+                "wrongHintBrief": "Too shouty!"
+              }
+            ],
+            "positiveFeedback": "Much clearer and kinder!",
+            "socraticMiniHint": "Great rewrite!"
+          }
+        },
+        {
+          "id": "c-4ict1-5-2",
+          "conceptTag": "sarcasm-trap",
+          "conceptLabel": "Missing Facial Expressions",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-com",
+          "oaId": "LO 3",
+          "saberBasico": "Why sarcasm fails in text",
+          "prompt": "In person, you smile and joke 'Nice drop, butterfingers!' when your friend drops a pencil. In a class chat, you type `Nice job.` without context. What could go wrong?",
+          "contextCard": {
+            "badge": "Tone Trap",
+            "title": "Jokes in text",
+            "body": "Without your smile, `Nice job.` might read as mean sarcasm."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Your friend can't see your smile, so they might think you're being mean or sarcastic.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Text automatically plays a laugh track.",
+              "isCorrect": false,
+              "wrongHintBrief": "Text has no sound or smile!"
+            }
+          ],
+          "positiveFeedback": "True communication skill! When joking online, be extra clear—or save jokes for in person.",
+          "missionConnection": "Think before you send.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-5-2-1",
+              "stepTitle": "Step 1 · Missing clues",
+              "question": "What is missing in a text chat compared to talking face-to-face?",
+              "clue": "Voice & face.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Facial expressions, body language, and voice tone.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Spelling.",
+                  "isRightDirection": false,
+                  "feedback": "Non-verbal clues are missing!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Missing Facial Expressions), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you aren't sure how a joke will sound in a chat, what is smartest?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Don't send it—say something clearly kind or wait to joke in person.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Send it with 10 exclamation marks.",
+                "isCorrect": false,
+                "wrongHintBrief": "Save tricky jokes for in person!"
+              }
+            ],
+            "positiveFeedback": "Wise choice!",
+            "socraticMiniHint": "Clear and kind!"
+          }
+        },
+        {
+          "id": "c-4ict1-5-3",
+          "conceptTag": "carpool-5",
+          "conceptLabel": "Carpool: Words & Impact",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-com",
+          "oaId": "LO 3",
+          "saberBasico": "Impact of online words",
+          "prompt": "Before hitting Send in a class doc or chat, what 2-second check prevents misunderstandings?",
+          "contextCard": {
+            "badge": "2-Second Check",
+            "title": "Pause before Send",
+            "body": "Read it as if YOU were receiving it."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Read your message aloud to check if it is **clear, true, and kind**.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Close your eyes and press Enter.",
+              "isCorrect": false,
+              "wrongHintBrief": "Always read before sending!"
+            }
+          ],
+          "positiveFeedback": "Gold-standard rule: Clear, True, and Kind!",
+          "missionConnection": "Share this at home tonight.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-5-3-1",
+              "stepTitle": "Step 1 · Reading aloud",
+              "question": "Why read a message aloud before sending?",
+              "clue": "Hear the tone.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "You hear how it might sound to the other person.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To make it louder.",
+                  "isRightDirection": false,
+                  "feedback": "To check clarity and kindness!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Words & Impact), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Can a single kind message make a classmate's day better?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Encouraging words have a huge positive impact.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, words don't matter online.",
+                "isCorrect": false,
+                "wrongHintBrief": "Words matter everywhere!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Spread kindness!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Tone Check",
+        "prompt": "Rewrite `WHY DIDNT YOU ANSWER?!` into a clear, friendly message."
+      },
+      "sessionsRef": "Session 5 · Weeks 1–3",
+      "phase": "Block 1 · Session 5",
+      "introStory": "Compare 'OK.' vs 'OK! Sounds good 😊'—same two letters, totally different feeling!",
+      "helperPoster": {
+        "title": "Why Text Tone Matters",
+        "subtitle": "In writing, readers can't see your face:",
+        "items": [
+          {
+            "label": "ALL CAPS",
+            "detail": "`STOP DOING THAT` looks like shouting!"
+          },
+          {
+            "label": "Too Short",
+            "detail": "`Whatever.` or `K.` can sound annoyed."
+          },
+          {
+            "label": "Clear & Kind",
+            "detail": "Use full words, polite phrasing, and check before sending."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Avoiding ALL CAPS shouting; Why sarcasm fails in text; Impact of online words"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "Communicating Clearly Online (Part 2)",
+      "subtitle": "Practice repairing misunderstandings and complete your Unit 1 Safety & Kindness Pledge!",
+      "accentColor": "emerald",
+      "icon": "CheckCircle2",
+      "criterionIds": [
+        "4.1-com",
+        "4.1-pii"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict1-6-1",
+          "conceptTag": "fix-misunderstanding",
+          "conceptLabel": "Fixing a Text Mix-Up",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-com",
+          "oaId": "LO 3",
+          "saberBasico": "Repairing misunderstandings",
+          "prompt": "You wrote `No.` quickly because you were busy, and your classmate thinks you're mad at them. What is the best way to fix it?",
+          "contextCard": {
+            "badge": "Role-Play",
+            "title": "Clearing up confusion",
+            "body": "Don't leave a friend wondering!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Sorry! My message was too short—I wasn't mad at all, I just meant I can't play right now. See you at break!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Block them forever.",
+              "isCorrect": false,
+              "wrongHintBrief": "Blocking over a tiny mix-up makes it worse!"
+            },
+            {
+              "id": "c",
+              "text": "Type `WHATEVER`.",
+              "isCorrect": false,
+              "wrongHintBrief": "That sounds even angrier!"
+            }
+          ],
+          "positiveFeedback": "Awesome repair! A quick, warm clarification fixes most text mix-ups.",
+          "missionConnection": "Use clear words to repair misunderstandings.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-6-1-1",
+              "stepTitle": "Step 1 · Why clarify?",
+              "question": "What does a warm follow-up message do?",
+              "clue": "Rebuilds clarity.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Explains what you really meant so your friend feels reassured.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Starts an argument.",
+                  "isRightDirection": false,
+                  "feedback": "It calms things down!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Fixing a Text Mix-Up), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If someone's text sounds grumpy to you, what's a good first step?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Assume it might just be rushed text and ask politely—or talk in person.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Send 5 angry texts back.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ask calmly first!"
+              }
+            ],
+            "positiveFeedback": "Mature communicator!",
+            "socraticMiniHint": "Great habit!"
+          }
+        },
+        {
+          "id": "c-4ict1-6-2",
+          "conceptTag": "kind-feedback",
+          "conceptLabel": "Helpful Classroom Comments",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-com",
+          "oaId": "LO 3",
+          "saberBasico": "Positive peer feedback",
+          "prompt": "You're commenting on a classmate's slide in Google Classroom. Which comment is clearest and kindest?",
+          "contextCard": {
+            "badge": "Classroom Comment",
+            "title": "Peer feedback",
+            "body": "Be specific and encouraging."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I love your colours on slide 2! On slide 3, bigger text would make it easier to read.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Bad slide.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Not kind and not helpful!"
+            },
+            {
+              "id": "c",
+              "text": "'asdfghjkl'",
+              "isCorrect": false,
+              "wrongHintBrief": "Spam clutters class docs!"
+            }
+          ],
+          "positiveFeedback": "Kind, specific, and helpful!",
+          "missionConnection": "Use this style all year in Classroom.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-6-2-1",
+              "stepTitle": "Step 1 · Specific praise + tip",
+              "question": "Why is naming slide 2 and slide 3 helpful?",
+              "clue": "Actionable.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Your classmate knows exactly what worked and what to improve.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because it's rude.",
+                  "isRightDirection": false,
+                  "feedback": "It's polite and helpful!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Helpful Classroom Comments), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Should you post random spam (`hahaha`, `lolol`) in Google Classroom comments?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—keep Classroom comments clear and on-topic.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, 50 times.",
+                "isCorrect": false,
+                "wrongHintBrief": "Keep Classroom tidy!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great digital citizen!"
+          }
+        },
+        {
+          "id": "c-4ict1-6-3",
+          "conceptTag": "ready-studio-41",
+          "conceptLabel": "Unlocking the Unit 1 Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Digital Citizenship",
+          "criterionId": "4.1-pii",
+          "oaId": "LO 1",
+          "saberBasico": "Synthesising Block 1",
+          "prompt": "Ready to lock in your **Personal Digital Safety & Kindness Pledge** in the Unit 1 Studio?",
+          "contextCard": {
+            "badge": "Mission Complete",
+            "title": "Block 1 Review",
+            "body": "PII + Emotions + Clear Messaging!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's review our 3 habits and self-assess.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No, share my PII everywhere.",
+              "isCorrect": false,
+              "wrongHintBrief": "Keep PII safe!"
+            }
+          ],
+          "positiveFeedback": "Let's enter the Unit 1 Studio!",
+          "missionConnection": "Awesome start to Year 4 ICT!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict1-6-3-1",
+              "stepTitle": "Step 1 · Unit 1 trio",
+              "question": "Which 3 skills did you master in 4-ICT-1?",
+              "clue": "PII, Emotions, Communication.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Protecting PII, checking media emotions, and communicating clearly.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only typing fast.",
+                  "isRightDirection": false,
+                  "feedback": "Safety, empathy, and clarity!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict1-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking the Unit 1 Studio), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict1-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Will we revisit these pledges in Block 8 at the end of Year 4?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes, in our final Digital Portfolio!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, forget them tomorrow.",
+                "isCorrect": false,
+                "wrongHintBrief": "These habits last all year!"
+              }
+            ],
+            "positiveFeedback": "Let's go to the Studio!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Unit 1 Pledge",
+        "prompt": "What is your #1 promise from Unit 1 (PII, Emotions, or Clear Messaging)?"
+      },
+      "sessionsRef": "Session 6 · Weeks 1–3",
+      "phase": "Block 1 · Session 6",
+      "introStory": "Even careful communicators make a mistake sometimes—knowing how to clarify and apologize kindly is a superpower!",
+      "helperPoster": {
+        "title": "Unit 1 Pledge Ready",
+        "subtitle": "Combine all 3 Block 1 skills:",
+        "items": [
+          {
+            "label": "Protect PII",
+            "detail": "Safe nicknames + zero private details."
+          },
+          {
+            "label": "Check Emotions",
+            "detail": "Pause + offline reset when needed."
+          },
+          {
+            "label": "Clear & Kind",
+            "detail": "No ALL CAPS, clarify mistakes fast."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Repairing misunderstandings; Positive peer feedback; Synthesising Block 1"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Year 4 Safety & Habits Studio",
+    "subtitle": "Choose your pledge format and focus, and review your 3 Block 1 commitments.",
+    "intro": "Welcome to the 4-ICT-1 Studio! Review your Digital Safety & Kindness Pledge across PII Protection, Media Emotions, and Clear Communication.",
+    "formats": [
+      {
+        "id": "pledge-poster",
+        "title": "Classroom Safety Poster",
+        "subtitle": "Visual 3-rule poster for your Chromebook/desk",
+        "icon": "ShieldCheck",
+        "strengths": "Quick daily visual reminder."
+      },
+      {
+        "id": "pledge-slides",
+        "title": "Digital Pledge Card",
+        "subtitle": "Google Slide ready for your Year 4 portfolio",
+        "icon": "FileText",
+        "strengths": "Easy to revisit in Block 8."
+      },
+      {
+        "id": "pledge-family",
+        "title": "Carpool Family Agreement",
+        "subtitle": "Shared checklist to discuss at home",
+        "icon": "Heart",
+        "strengths": "Connects school and home habits."
+      }
+    ],
+    "topics": [
+      {
+        "id": "u1-gaming",
+        "title": "Safe Gaming & Chats",
+        "globalHook": "Online games are fun when players stay safe and kind.",
+        "personalHook": "Safe nickname + calm breaks when losing.",
+        "badge": "Gaming",
+        "emoji": "🎮"
+      },
+      {
+        "id": "u1-videos",
+        "title": "Smart Video Watching",
+        "globalHook": "Videos can inspire or rush our feelings.",
+        "personalHook": "Autoplay off + tummy-check when unsure.",
+        "badge": "Media",
+        "emoji": "📺"
+      },
+      {
+        "id": "u1-classroom",
+        "title": "Kind Classroom Comments",
+        "globalHook": "Clear words build a welcoming class community.",
+        "personalHook": "No ALL CAPS + specific kind feedback.",
+        "badge": "Classroom",
+        "emoji": "💬"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-41-1",
+        "order": 1,
+        "title": "Protecting PII (S1–S2)",
+        "instruction": "Choose your PII safety habit:",
+        "rubricDimensionId": "rub-pii",
+        "criterionId": "4.1-pii",
+        "tip": "Level 4: safe nickname, background photo scan, asks trusted adult before sharing.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Safe nickname + photo scan + asks adult first",
+            "previewText": "I use a PII-free nickname like `CosmicOtter84`, scan photo backgrounds for school logos/addresses, and always ask an adult before entering info.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Rock-solid PII protection.",
+            "imageSvgId": "g4-pii",
+            "attribution": "4-ICT-1 Studio · PII Shield"
+          },
+          {
+            "id": "s1-3",
+            "label": "Keeps address/full name private and uses safe nickname",
+            "previewText": "I avoid sharing my name/address and pick a safe username.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great; also scan photo backgrounds for Level 4.",
+            "imageSvgId": "g4-pii",
+            "attribution": "4-ICT-1 Studio · Safe Nickname"
+          },
+          {
+            "id": "s1-2",
+            "label": "Hides address but forgets photo clues",
+            "previewText": "I don't type my address, though I forget to check photo backgrounds.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Remember to scan behind objects in photos!",
+            "imageSvgId": "g4-emo",
+            "attribution": "4-ICT-1 Studio · Check photos"
+          },
+          {
+            "id": "s1-1",
+            "label": "Uses real full name and birth year",
+            "previewText": "My username has my surname and birth year.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Switch to a PII-free nickname!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Remove PII"
+          }
+        ]
+      },
+      {
+        "id": "sim-41-2",
+        "order": 2,
+        "title": "Media & Emotions (S3–S4)",
+        "instruction": "Choose how you manage screen feelings:",
+        "rubricDimensionId": "rub-emo",
+        "criterionId": "4.1-emo",
+        "tip": "Level 4: names feelings, pauses on frustration/upset, respects friends' boundaries.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Emotion check-in + healthy offline reset + friend empathy",
+            "previewText": "I notice when a game frustrates me, take a 5-min offline break, close upsetting autoplay videos, and respect friends' comfort levels.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! High emotional intelligence.",
+            "imageSvgId": "g4-emo",
+            "attribution": "4-ICT-1 Studio · Emotion Radar"
+          },
+          {
+            "id": "s2-3",
+            "label": "Notices frustration and takes a break",
+            "previewText": "I pause when a screen makes me feel frustrated or worried.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add empathy for friends' feelings for Level 4.",
+            "imageSvgId": "g4-emo",
+            "attribution": "4-ICT-1 Studio · Healthy Break"
+          },
+          {
+            "id": "s2-2",
+            "label": "Keeps playing even when upset",
+            "previewText": "I notice I'm grumpy, though I keep staring at the screen.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Try a 5-minute stretch or water break!",
+            "imageSvgId": "g4-com",
+            "attribution": "4-ICT-1 Studio · Try a reset"
+          },
+          {
+            "id": "s2-1",
+            "label": "Ignores feelings and leaves upsetting autoplay on",
+            "previewText": "I never pause or talk to an adult about weird videos.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Close upsetting content and tell an adult!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Check feelings"
+          }
+        ]
+      },
+      {
+        "id": "sim-41-3",
+        "order": 3,
+        "title": "Clear Online Communication (S5–S6)",
+        "instruction": "Choose your messaging standard:",
+        "rubricDimensionId": "rub-com",
+        "criterionId": "4.1-com",
+        "tip": "Level 4: avoids ALL CAPS, reads aloud before sending, clarifies mix-ups warmly.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Clear, true, kind + no ALL CAPS + repairs mix-ups",
+            "previewText": "I read messages aloud before sending, avoid ALL CAPS/blunt replies, and clarify warmly if a text sounds confusing.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Thoughtful communicator.",
+            "imageSvgId": "g4-com",
+            "attribution": "4-ICT-1 Studio · Clear Messaging"
+          },
+          {
+            "id": "s3-3",
+            "label": "Writes polite messages without ALL CAPS",
+            "previewText": "I write friendly, clear comments in Google Classroom.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Great; also practice clarifying rushed mix-ups for Level 4.",
+            "imageSvgId": "g4-com",
+            "attribution": "4-ICT-1 Studio · Kind Tone"
+          },
+          {
+            "id": "s3-2",
+            "label": "Short blunt replies (`K.`, `WHATEVER`)",
+            "previewText": "My texts are so short that friends sometimes think I'm mad.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add a friendly word so tone is clear!",
+            "imageSvgId": "g4-pii",
+            "attribution": "4-ICT-1 Studio · Check tone"
+          },
+          {
+            "id": "s3-1",
+            "label": "Uses ALL CAPS or sarcastic jokes in chat",
+            "previewText": "I type in ALL CAPS and send sarcasm without thinking.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Pause 2 seconds and read aloud first!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Fix tone"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 6 · 4-ICT-1 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 skills of Unit 1:",
+      "dianaAxes": [
+        {
+          "id": "diana-pii",
+          "label": "Protecting my PII"
+        },
+        {
+          "id": "diana-emo",
+          "label": "Checking media emotions"
+        },
+        {
+          "id": "diana-com",
+          "label": "Clear & kind messaging"
+        }
+      ],
+      "exitTicketPrompt": "Which Unit 1 habit will you practice every day on your Chromebook?",
+      "exitTicketChoices": [
+        "Use safe nicknames and keep full name, address, and school private.",
+        "Pause and take an offline break if a game or video feels frustrating.",
+        "Read messages aloud before sending and avoid ALL CAPS.",
+        "Talk to a trusted adult whenever something online feels weird."
+      ]
+    }
+  }
+}

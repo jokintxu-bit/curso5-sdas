@@ -1,0 +1,2466 @@
+{
+  "id": "4-ict-2",
+  "code": "4-ICT-2",
+  "title": "Privacy & Safety",
+  "subtitle": "Assess sharing risks, S.T.A.N.D. up to cyberbullying, and verify online sources with S.I.F.T.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "4.º de Primaria · Year 4",
+  "trimester": "Term 1 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Common Sense · Block 2 · Privacy & Safety",
+  "mission": {
+    "badge": "Mission 4-ICT-2 · Risk, Kindness & Truth",
+    "headline": "Apply the S.I.F.T. Source Checklist & S.T.A.N.D. Up Action Plan!",
+    "contextStory": "Now that you know what PII is, let's level up! In Block 2 you will judge whether sharing a post is safe or risky, practice the S.T.A.N.D. steps against cyberbullying, and use the S.I.F.T. method to check if a website or claim is actually true.",
+    "challengeQuestion": "How do we weigh sharing risks, support targets of cyberbullying, and fact-check sources with S.I.F.T.?",
+    "finalProductTitle": "S.I.F.T. Source Checklist & S.T.A.N.D. Up Card",
+    "finalProductDescription": "A real-case S.I.F.T. verification checklist paired with a personal S.T.A.N.D. Up response card for safe, kind digital spaces.",
+    "emotionalPause": "Seeing mean messages or fake news can feel stressful. Remember: pause, don't react fast, and use S.T.A.N.D. or S.I.F.T.!",
+    "campBaseNote": "Complete all 6 stations (Sessions 7–12) to unlock the Privacy & S.I.F.T. Studio."
+  },
+  "glossary": [
+    {
+      "term": "Risk Factor",
+      "definition": "Checking WHO can see what you share, WHAT it reveals, and whether it can be undone.",
+      "example": "Posting a vacation photo while away tells strangers your house is empty.",
+      "supportNote": "ES: Factor de riesgo al compartir"
+    },
+    {
+      "term": "S.T.A.N.D. Up",
+      "definition": "Support the target, Tell an adult, Avoid joining in, Notice & save evidence, Don't reply to trolls.",
+      "example": "Sending a kind note to a bullied classmate and telling the teacher.",
+      "supportNote": "ES: Pasos S.T.A.N.D. frente al ciberacoso"
+    },
+    {
+      "term": "S.I.F.T.",
+      "definition": "Stop, Investigate the source, Find better coverage, Trace claims back to the original.",
+      "example": "Checking if a 'purple banana' news post comes from a real science museum or a joke blog.",
+      "supportNote": "ES: Método S.I.F.T. para verificar fuentes"
+    },
+    {
+      "term": "Credible Source",
+      "definition": "An author or organisation with real expertise and evidence (e.g. NASA, museums, encyclopedias).",
+      "example": "NASA.gov is credible for space facts; an anonymous rumor post is not.",
+      "supportNote": "ES: Fuente fiable / creíble"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CS-DC",
+      "code": "CS-DC",
+      "title": "Common Sense · Risk & Cyberbullying",
+      "description": "Evaluate online sharing risks and act as an upstander against cyberbullying.",
+      "officialText": "Common Sense Grade 4: Assess sharing risks and stand up to cyberbullying."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Research & Information Literacy",
+      "description": "Apply S.I.F.T. to evaluate source credibility before trusting or sharing.",
+      "officialText": "IB PYP ATL: Research skills and critical evaluation of digital sources."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Information & Safety Competence",
+      "description": "Verify online information and protect digital well-being.",
+      "officialText": "LOMLOE CD (4.º Primaria): Contrast information sources and respond safely to cyberbullying."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.2-risk",
+      "competencyId": "CS-DC",
+      "oaId": "LO 1 · Sharing Risk",
+      "oaTitle": "Evaluate safe vs. risky online sharing",
+      "saberBasico": "Checking audience, location clues, and permanence before posting.",
+      "block": "Block 2 · S7–8",
+      "descriptors": [
+        "CD4",
+        "CPSAA2"
+      ],
+      "classroomRisk": "Thinking 'private account' means screenshots are impossible.",
+      "teacherInterventionTip": "Remind students: anything shared can be screenshotted."
+    },
+    {
+      "id": "4.2-stand",
+      "competencyId": "CS-DC",
+      "oaId": "LO 2 · S.T.A.N.D. Up",
+      "oaTitle": "Apply upstander actions against cyberbullying",
+      "saberBasico": "Supporting targets, saving evidence, not feeding trolls, telling trusted adults.",
+      "block": "Block 2 · S9–10",
+      "descriptors": [
+        "CC1",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Encouraging students to 'fight back' with insults.",
+      "teacherInterventionTip": "Emphasise: support the target + tell an adult; never fight back with meanness."
+    },
+    {
+      "id": "4.2-sift",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 3 · S.I.F.T. Verification",
+      "oaTitle": "Check source credibility using S.I.F.T.",
+      "saberBasico": "Stop, Investigate source, Find better coverage, Trace original claim.",
+      "block": "Block 2 · S11–12",
+      "descriptors": [
+        "CD1",
+        "STEM3"
+      ],
+      "classroomRisk": "Trusting a website just because it looks colourful or is #1 on Google.",
+      "teacherInterventionTip": "Model opening a second tab to search the author/site name."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-risk",
+      "criterionId": "4.2-risk",
+      "dimension": "Risk Assessment (S7–S8)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Posts risky info without thinking."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Spots obvious dangers, misses indirect risks."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Checks audience, location, and permanence before sharing."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains risk factors clearly and chooses safe alternatives."
+        }
+      ]
+    },
+    {
+      "id": "rub-stand",
+      "criterionId": "4.2-stand",
+      "dimension": "S.T.A.N.D. Up Action (S9–S10)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Joins in or ignores cyberbullying."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Knows bullying is wrong, unsure how to help."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Applies S.T.A.N.D. steps: supports target and tells an adult."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Creates supportive upstander messages and preserves evidence safely."
+        }
+      ]
+    },
+    {
+      "id": "rub-sift",
+      "criterionId": "4.2-sift",
+      "dimension": "S.I.F.T. Source Check (S11–S12)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Believes any site without checking."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Checks the title only."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Uses S.I.F.T. (Stop, Investigate, Find better coverage) on real cases."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Applies all 4 S.I.F.T. steps independently and justifies why a source is credible."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "What's the Risk Factor? (Part 1)",
+      "subtitle": "Spot hidden risks when sharing photos, locations, or plans online.",
+      "accentColor": "sky",
+      "icon": "AlertTriangle",
+      "criterionIds": [
+        "4.2-risk"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict2-1-1",
+          "conceptTag": "live-location",
+          "conceptLabel": "Live Location Risk",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-risk",
+          "oaId": "LO 1",
+          "saberBasico": "Live location sharing",
+          "prompt": "Your family is away on holiday and you want to post 'At the beach all week! Nobody is at our house!' Why is this risky?",
+          "contextCard": {
+            "badge": "Sharing Check",
+            "title": "Public post",
+            "body": "Think about what strangers learn."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It tells strangers your house is empty AND reveals where you are right now.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because beaches don't allow photos.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's a home security risk!"
+            }
+          ],
+          "positiveFeedback": "Sharp risk radar! Wait until you're home and never announce an empty house.",
+          "missionConnection": "Keep real-time locations private.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-1-1-1",
+              "stepTitle": "Step 1 · Location risk",
+              "question": "What does 'nobody is at our house' tell strangers?",
+              "clue": "Security.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "That your home is unattended right now.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Your favourite beach.",
+                  "isRightDirection": false,
+                  "feedback": "It's a safety risk!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Live Location Risk), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Can a 'disappearing' photo still be saved by someone else?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—anyone can take a screenshot!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, screenshots are impossible.",
+                "isCorrect": false,
+                "wrongHintBrief": "Screenshots always exist!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Think before sending!"
+          }
+        },
+        {
+          "id": "c-4ict2-1-2",
+          "conceptTag": "friends-photo",
+          "conceptLabel": "Posting Photos of Friends",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-risk",
+          "oaId": "LO 1",
+          "saberBasico": "Asking consent before posting",
+          "prompt": "You took a silly photo of your classmate eating lunch. What should you do before posting it?",
+          "contextCard": {
+            "badge": "Consent Check",
+            "title": "Respecting others",
+            "body": "It's their face too!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Ask their permission first—if they say no, don't post it!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Post it anyway because it's funny.",
+              "isCorrect": false,
+              "wrongHintBrief": "Always ask consent!"
+            }
+          ],
+          "positiveFeedback": "Respectful friend! Always get consent.",
+          "missionConnection": "Consent = respect.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-1-2-1",
+              "stepTitle": "Step 1 · Why ask?",
+              "question": "Why ask before posting a friend's photo?",
+              "clue": "Their privacy.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Because they have the right to decide what's shared about them.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To get more likes.",
+                  "isRightDirection": false,
+                  "feedback": "It's about respect!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Posting Photos of Friends), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If a friend asks you to delete an embarrassing photo of them, you should...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Delete it right away.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Keep it up.",
+                "isCorrect": false,
+                "wrongHintBrief": "Respect their request!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great friend!"
+          }
+        },
+        {
+          "id": "c-4ict2-1-3",
+          "conceptTag": "carpool-7",
+          "conceptLabel": "Carpool: When Is Info Risky?",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-risk",
+          "oaId": "LO 1",
+          "saberBasico": "Risky vs. safe sharing",
+          "prompt": "Which post is **LOW risk** and safe for a school showcase?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Safe vs. Risky",
+            "body": "Compare the two."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A photo of your Scratch game or LEGO model with no faces or PII.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A photo of your house key and front door.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never post keys or addresses!"
+            }
+          ],
+          "positiveFeedback": "Safe and proud!",
+          "missionConnection": "Share this rule at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-1-3-1",
+              "stepTitle": "Step 1 · Low risk",
+              "question": "Why is a Scratch game screenshot low risk?",
+              "clue": "No PII.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It shows your learning without revealing private info.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because nobody likes games.",
+                  "isRightDirection": false,
+                  "feedback": "It's safe and cool!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: When Is Info Risky?), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Is sharing your **school schedule + walk-home route** safe publicly?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—high risk!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, totally safe.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never share daily routes publicly!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Safety first!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Risk Radar",
+        "prompt": "Name 1 thing that is SAFE to share and 1 thing that is RISKY to share."
+      },
+      "sessionsRef": "Session 7 · Weeks 4–6",
+      "phase": "Block 2 · Session 7",
+      "introStory": "Before posting anything, ask: 'Who could see this, and what could go wrong?'",
+      "helperPoster": {
+        "title": "3 Risk Questions",
+        "subtitle": "Check before you share:",
+        "items": [
+          {
+            "label": "1. Who sees it?",
+            "detail": "Public = anyone in the world."
+          },
+          {
+            "label": "2. Location clue?",
+            "detail": "Does it show where you are RIGHT NOW?"
+          },
+          {
+            "label": "3. Forever?",
+            "detail": "Once posted, someone can screenshot it."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Live location sharing; Asking consent before posting; Risky vs. safe sharing"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "What's the Risk Factor? (Part 2)",
+      "subtitle": "Weigh green, yellow, and red sharing choices in everyday apps.",
+      "accentColor": "amber",
+      "icon": "TrafficCone",
+      "criterionIds": [
+        "4.2-risk"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict2-2-1",
+          "conceptTag": "traffic-yellow",
+          "conceptLabel": "Yellow Light Choice",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-risk",
+          "oaId": "LO 1",
+          "saberBasico": "Traffic light sharing model",
+          "prompt": "A cool new coding app asks you to create an account using your email. Which Traffic Light colour is this?",
+          "contextCard": {
+            "badge": "Traffic Light",
+            "title": "Green / Yellow / Red",
+            "body": "You need an adult to check it first."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "YELLOW — pause and ask a parent or teacher before signing up.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "GREEN — sign up alone immediately.",
+              "isCorrect": false,
+              "wrongHintBrief": "New accounts need adult approval!"
+            },
+            {
+              "id": "c",
+              "text": "BLUE.",
+              "isCorrect": false,
+              "wrongHintBrief": "Use Green, Yellow, or Red!"
+            }
+          ],
+          "positiveFeedback": "Spot on! New accounts = Yellow Light = Ask an adult.",
+          "missionConnection": "Use the Traffic Light every day.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-2-1-1",
+              "stepTitle": "Step 1 · Why Yellow?",
+              "question": "Why check with an adult before making a new account?",
+              "clue": "Safety & privacy.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Adults check age rules and privacy settings.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Because kids can't type emails.",
+                  "isRightDirection": false,
+                  "feedback": "It's for safety!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Yellow Light Choice), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Sharing your **password** with a friend is...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "RED — STOP! Never share passwords.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "GREEN.",
+                "isCorrect": false,
+                "wrongHintBrief": "Passwords are always RED!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Keep passwords secret!"
+          }
+        },
+        {
+          "id": "c-4ict2-2-2",
+          "conceptTag": "private-acct",
+          "conceptLabel": "Private Account Myth",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-risk",
+          "oaId": "LO 1",
+          "saberBasico": "Limitations of private accounts",
+          "prompt": "True or False: 'If my account is set to Private, nothing I post can ever spread beyond my friends.'",
+          "contextCard": {
+            "badge": "Myth Buster",
+            "title": "Private settings",
+            "body": "Think about screenshots and forwarding."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "FALSE — a friend could still screenshot or forward it, so never post anything hurtful or risky.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "TRUE — private locks the screen forever.",
+              "isCorrect": false,
+              "wrongHintBrief": "Screenshots still work!"
+            }
+          ],
+          "positiveFeedback": "Myth busted! Private settings help, but smart choices matter most.",
+          "missionConnection": "Post only what you'd stand by.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-2-2-1",
+              "stepTitle": "Step 1 · Why false?",
+              "question": "How can a 'private' post still spread?",
+              "clue": "Screenshots.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Anyone viewing it can screenshot or copy it.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "By magic.",
+                  "isRightDirection": false,
+                  "feedback": "Screenshots make copies!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Private Account Myth), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you wouldn't want your **teacher or grandma** to see a post...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Don't post it!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Post it anyway.",
+                "isCorrect": false,
+                "wrongHintBrief": "Pause and skip posting!"
+              }
+            ],
+            "positiveFeedback": "Golden rule!",
+            "socraticMiniHint": "Smart thinking!"
+          }
+        },
+        {
+          "id": "c-4ict2-2-3",
+          "conceptTag": "carpool-8",
+          "conceptLabel": "Carpool: Safe vs. Risky",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-risk",
+          "oaId": "LO 1",
+          "saberBasico": "Family sharing rules",
+          "prompt": "Which sharing habit keeps everyone in your family safer?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Family rule",
+            "body": "Agree on rules together."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Always ask permission before posting photos of family or friends.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Post everyone's birthdays and phone numbers.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never post family PII!"
+            }
+          ],
+          "positiveFeedback": "Great family rule!",
+          "missionConnection": "Discuss at home tonight.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-2-3-1",
+              "stepTitle": "Step 1 · Family safety",
+              "question": "Why ask before posting family photos?",
+              "clue": "Respect & safety.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Everyone has a say in their privacy.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Respect + privacy!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Safe vs. Risky), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Green Light sharing includes...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Sharing a drawing of your pet with no address.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Sharing your home address.",
+                "isCorrect": false,
+                "wrongHintBrief": "Addresses are RED!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Green Light!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Traffic Light",
+        "prompt": "Give one GREEN, one YELLOW, and one RED sharing example."
+      },
+      "sessionsRef": "Session 8 · Weeks 4–6",
+      "phase": "Block 2 · Session 8",
+      "introStory": "Let's use a Traffic Light (Green = Safe, Yellow = Ask Adult, Red = Stop!) for sharing decisions.",
+      "helperPoster": {
+        "title": "Sharing Traffic Light",
+        "subtitle": "Pause and colour-code:",
+        "items": [
+          {
+            "label": "GREEN",
+            "detail": "Safe ideas, hobbies, school work (no PII)."
+          },
+          {
+            "label": "YELLOW",
+            "detail": "Photos with friends, joining a new site → Ask an adult!"
+          },
+          {
+            "label": "RED",
+            "detail": "Passwords, PII, mean rumours, private routes → STOP!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Traffic light sharing model; Limitations of private accounts; Family sharing rules"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "S.T.A.N.D. Up to Cyberbullying (Part 1)",
+      "subtitle": "Learn the S.T.A.N.D. steps to support targets and stop cyberbullying safely.",
+      "accentColor": "rose",
+      "icon": "Users",
+      "criterionIds": [
+        "4.2-stand"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict2-3-1",
+          "conceptTag": "stand-meaning",
+          "conceptLabel": "What Does S.T.A.N.D. Mean?",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-stand",
+          "oaId": "LO 2",
+          "saberBasico": "S.T.A.N.D. upstander framework",
+          "prompt": "You see a mean meme mocking a classmate in a group chat. Using **S.T.A.N.D.**, what should you do FIRST?",
+          "contextCard": {
+            "badge": "Group Chat",
+            "title": "Witnessing meanness",
+            "body": "Be an upstander, not a bystander."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Don't laugh or forward it; support your classmate kindly, save a screenshot, and tell a trusted adult.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Reply with a meaner meme back.",
+              "isCorrect": false,
+              "wrongHintBrief": "Fighting meanness with meanness escalates it!"
+            },
+            {
+              "id": "c",
+              "text": "Forward it to 5 more chats.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never forward mean posts!"
+            }
+          ],
+          "positiveFeedback": "Heroic upstander! Support + evidence + tell an adult.",
+          "missionConnection": "S.T.A.N.D. stops bullying fast.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-3-1-1",
+              "stepTitle": "Step 1 · Why not reply meanly?",
+              "question": "What happens if you insult the bully back?",
+              "clue": "Escalation.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It turns into a bigger fight and hurts more people.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It stops immediately.",
+                  "isRightDirection": false,
+                  "feedback": "Insults escalate!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (What Does S.T.A.N.D. Mean?), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you laugh at or 'like' a mean post, you are...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Making the bullying worse.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Helping the target.",
+                "isCorrect": false,
+                "wrongHintBrief": "Liking encourages the bully!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Never 'like' meanness!"
+          }
+        },
+        {
+          "id": "c-4ict2-3-2",
+          "conceptTag": "save-evidence",
+          "conceptLabel": "Notice & Save Evidence",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-stand",
+          "oaId": "LO 2",
+          "saberBasico": "Preserving evidence safely",
+          "prompt": "Why does the **N** in S.T.A.N.D. recommend taking a screenshot before blocking a bully?",
+          "contextCard": {
+            "badge": "Evidence Tip",
+            "title": "Before blocking",
+            "body": "Adults need proof to help stop it."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "So a trusted adult or school has proof of what happened, even if the bully deletes it.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "To post the screenshot publicly for drama.",
+              "isCorrect": false,
+              "wrongHintBrief": "Only show evidence to a trusted adult!"
+            }
+          ],
+          "positiveFeedback": "Smart! Show evidence privately to an adult, never publicly.",
+          "missionConnection": "Evidence helps adults act.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-3-2-1",
+              "stepTitle": "Step 1 · Who sees the screenshot?",
+              "question": "Who should you show the cyberbullying screenshot to?",
+              "clue": "Trusted adults.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A parent, carer, or teacher.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Everyone on Instagram.",
+                  "isRightDirection": false,
+                  "feedback": "Keep it private with an adult!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Notice & Save Evidence), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "After saving evidence, using the **Block / Report** button...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Stops the bully from messaging you again.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Makes them your friend.",
+                "isCorrect": false,
+                "wrongHintBrief": "Blocking protects your space!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Use Block & Report!"
+          }
+        },
+        {
+          "id": "c-4ict2-3-3",
+          "conceptTag": "carpool-9",
+          "conceptLabel": "Carpool: Standing Against Bullying",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-stand",
+          "oaId": "LO 2",
+          "saberBasico": "Upstander courage",
+          "prompt": "Why is **Support the target** (`S`) so powerful?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Empathy",
+            "body": "Think of how lonely bullying feels."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It shows the person they are not alone and that classmates care.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because it makes the bully famous.",
+              "isCorrect": false,
+              "wrongHintBrief": "It comforts the target!"
+            }
+          ],
+          "positiveFeedback": "Kindness changes everything!",
+          "missionConnection": "Share S.T.A.N.D. at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-3-3-1",
+              "stepTitle": "Step 1 · Power of support",
+              "question": "How does one kind message help a targeted friend?",
+              "clue": "Belonging.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Reminds them they have allies and aren't alone.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It doesn't help.",
+                  "isRightDirection": false,
+                  "feedback": "Kindness helps hugely!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Standing Against Bullying), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Is cyberbullying EVER the target's fault?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—never!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes.",
+                "isCorrect": false,
+                "wrongHintBrief": "Bullying is never the target's fault!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Stand together!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · S.T.A.N.D. Up",
+        "prompt": "Which letter of S.T.A.N.D. do you think is most important, and why?"
+      },
+      "sessionsRef": "Session 9 · Weeks 4–6",
+      "phase": "Block 2 · Session 9",
+      "introStory": "When someone is bullied online, staying silent makes them feel alone. Let's learn how to S.T.A.N.D. up!",
+      "helperPoster": {
+        "title": "S.T.A.N.D. Up Steps",
+        "subtitle": "What to do when you see cyberbullying:",
+        "items": [
+          {
+            "label": "S · Support",
+            "detail": "Send a kind message to the person being targeted."
+          },
+          {
+            "label": "T · Tell",
+            "detail": "Tell a trusted adult (teacher, parent)."
+          },
+          {
+            "label": "A · Avoid",
+            "detail": "Avoid laughing, liking, or forwarding mean posts."
+          },
+          {
+            "label": "N · Notice / D · Don't reply",
+            "detail": "Save evidence (screenshot) & don't feed the troll!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "S.T.A.N.D. upstander framework; Preserving evidence safely; Upstander courage"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "S.T.A.N.D. Up to Cyberbullying (Part 2)",
+      "subtitle": "Craft supportive upstander messages that actually help a friend.",
+      "accentColor": "purple",
+      "icon": "HeartHandshake",
+      "criterionIds": [
+        "4.2-stand"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict2-4-1",
+          "conceptTag": "support-msg",
+          "conceptLabel": "Best Supportive Message",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-stand",
+          "oaId": "LO 2",
+          "saberBasico": "Writing supportive messages",
+          "prompt": "Your friend was left out and mocked in a game chat. Which private message is MOST supportive?",
+          "contextCard": {
+            "badge": "Upstander Lab",
+            "title": "Choose your words",
+            "body": "Make them feel valued and safe."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Hey, what they said wasn't okay. You're awesome—want to team up with me tomorrow? Let's tell Mr/Ms ___ together.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Just ignore it, you're too sensitive.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Dismissing feelings doesn't help!"
+            },
+            {
+              "id": "c",
+              "text": "'Why did you join that chat?'",
+              "isCorrect": false,
+              "wrongHintBrief": "Don't blame the target!"
+            }
+          ],
+          "positiveFeedback": "Warm, loyal, and helpful! Every classmate deserves a friend like that.",
+          "missionConnection": "Words can heal.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-4-1-1",
+              "stepTitle": "Step 1 · Why avoid blaming?",
+              "question": "Why is 'Why did you join?' unhelpful?",
+              "clue": "Blame hurts.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It makes the target feel at fault instead of supported.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It's too long.",
+                  "isRightDirection": false,
+                  "feedback": "Support first, never blame!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Best Supportive Message), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Including someone at break time after online meanness...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Shows real-world kindness and support!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Makes things worse.",
+                "isCorrect": false,
+                "wrongHintBrief": "Inclusion heals!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Offline kindness too!"
+          }
+        },
+        {
+          "id": "c-4ict2-4-2",
+          "conceptTag": "dont-feed",
+          "conceptLabel": "Don't Feed the Troll",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-stand",
+          "oaId": "LO 2",
+          "saberBasico": "Not replying to trolls",
+          "prompt": "Why does the **D** in S.T.A.N.D. say *Don't reply to trolls*?",
+          "contextCard": {
+            "badge": "Troll Behaviour",
+            "title": "Attention seekers",
+            "body": "Trolls want an angry reaction."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Arguing with a troll gives them the attention they want and keeps the fight going.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because keyboards break when you reply.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's about starving them of drama!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Ignore/block trolls, support the target, tell an adult.",
+          "missionConnection": "Stay calm and smart.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-4-2-1",
+              "stepTitle": "Step 1 · What trolls want",
+              "question": "What happens when you argue back with a troll?",
+              "clue": "More drama.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "They get attention and keep posting meaner things.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "They apologize immediately.",
+                  "isRightDirection": false,
+                  "feedback": "They usually escalate!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Don't Feed the Troll), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Instead of arguing with a troll, you should...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Screenshot, block/report, and tell an adult.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Send 20 angry replies.",
+                "isCorrect": false,
+                "wrongHintBrief": "Don't feed the troll!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Smart move!"
+          }
+        },
+        {
+          "id": "c-4ict2-4-3",
+          "conceptTag": "carpool-10",
+          "conceptLabel": "Carpool: How Can We Support?",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-stand",
+          "oaId": "LO 2",
+          "saberBasico": "School community care",
+          "prompt": "How can a whole Year 4 class make online chats kinder?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Class culture",
+            "body": "Everyone sets the tone."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Agree on kind chat rules and speak up when someone is left out.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Never talk to each other.",
+              "isCorrect": false,
+              "wrongHintBrief": "Kind rules build community!"
+            }
+          ],
+          "positiveFeedback": "Awesome class spirit!",
+          "missionConnection": "Share at home tonight.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-4-3-1",
+              "stepTitle": "Step 1 · Class culture",
+              "question": "Who creates a kind classroom?",
+              "clue": "Everyone.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Every student choosing kindness and upstander action.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only robots.",
+                  "isRightDirection": false,
+                  "feedback": "We all do!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: How Can We Support?), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Are you ready to be a Year 4 Upstander?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—S.T.A.N.D. up with kindness!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Every kind action counts!"
+              }
+            ],
+            "positiveFeedback": "Way to go!",
+            "socraticMiniHint": "Upstander certified!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Kind Words",
+        "prompt": "Write a 1-sentence supportive message you could send to a friend having a tough day."
+      },
+      "sessionsRef": "Session 10 · Weeks 4–6",
+      "phase": "Block 2 · Session 10",
+      "introStory": "Today we practice writing real messages of support—because knowing WHAT to say makes it easier to help!",
+      "helperPoster": {
+        "title": "Supportive Message Formula",
+        "subtitle": "3 ways to support a targeted friend:",
+        "items": [
+          {
+            "label": "1. Validate",
+            "detail": "'That wasn't fair and it's not your fault.'"
+          },
+          {
+            "label": "2. Include",
+            "detail": "'Come sit/play with us at break!'"
+          },
+          {
+            "label": "3. Help",
+            "detail": "'Let's show a teacher together.'"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Writing supportive messages; Not replying to trolls; School community care"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "S.I.F.T. for Sources (Part 1)",
+      "subtitle": "Use Stop, Investigate, Find better coverage, and Trace to spot fake news!",
+      "accentColor": "emerald",
+      "icon": "SearchCheck",
+      "criterionIds": [
+        "4.2-sift"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict2-5-1",
+          "conceptTag": "sift-stop",
+          "conceptLabel": "S = Stop & Investigate",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-sift",
+          "oaId": "LO 3",
+          "saberBasico": "S.I.F.T. Stop and Investigate",
+          "prompt": "You see a flashy site called `SuperCrazyFactsNow.biz` claiming *'Sharks live in school swimming pools!'* What is step **I (Investigate the source)**?",
+          "contextCard": {
+            "badge": "Fact-Check Lab",
+            "title": "Weird claim",
+            "body": "Don't just read the headline—check WHO runs the site."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Open a new tab and check who runs `SuperCrazyFactsNow.biz`—is it a real science group or a prank site?",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Believe it because the font is huge and colourful.",
+              "isCorrect": false,
+              "wrongHintBrief": "Pretty colours don't make facts true!"
+            },
+            {
+              "id": "c",
+              "text": "Share it to scare your friends.",
+              "isCorrect": false,
+              "wrongHintBrief": "Always check first!"
+            }
+          ],
+          "positiveFeedback": "Ace fact-checker! Investigating the author exposes prank sites fast.",
+          "missionConnection": "Open a new tab to check the source.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-5-1-1",
+              "stepTitle": "Step 1 · Investigate step",
+              "question": "How do you investigate an unknown website?",
+              "clue": "Check About / search the site.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Search who made the site and whether they are real experts.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Click every ad on the page.",
+                  "isRightDirection": false,
+                  "feedback": "Search the site name in a new tab!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (S = Stop & Investigate), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What is the very first letter of **S.I.F.T.**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "S = Stop (pause before trusting or sharing)!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "S = Share immediately.",
+                "isCorrect": false,
+                "wrongHintBrief": "Stop first, never share first!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Pause is power!"
+          }
+        },
+        {
+          "id": "c-4ict2-5-2",
+          "conceptTag": "sift-find",
+          "conceptLabel": "F = Find Better Coverage",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-sift",
+          "oaId": "LO 3",
+          "saberBasico": "Checking multiple reliable sources",
+          "prompt": "One random blog says *'Mars turned green today!'* You check NASA, National Geographic Kids, and BBC—none of them mention it. What does **Find better coverage** tell you?",
+          "contextCard": {
+            "badge": "Cross-Check",
+            "title": "3 reliable sites vs. 1 blog",
+            "body": "Real big news appears on trusted sources too."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It's almost certainly fake or a joke, because trusted science/news sites don't report it.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "NASA forgot to look at Mars today.",
+              "isCorrect": false,
+              "wrongHintBrief": "Trusted sources verify real events!"
+            }
+          ],
+          "positiveFeedback": "Brilliant cross-check! 2–3 credible sources beat 1 random blog.",
+          "missionConnection": "Always cross-check big claims.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-5-2-1",
+              "stepTitle": "Step 1 · Cross-checking",
+              "question": "Why check 2 other reliable sources?",
+              "clue": "Verify truth.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "If real experts all report it, it's far more likely to be true.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To waste battery.",
+                  "isRightDirection": false,
+                  "feedback": "Verification builds truth!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (F = Find Better Coverage), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which source is MORE credible for a Science report on volcanoes?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "National Geographic Kids or a Geological Museum.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "An anonymous comment on a video game.",
+                "isCorrect": false,
+                "wrongHintBrief": "Use expert sources!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Credible source!"
+          }
+        },
+        {
+          "id": "c-4ict2-5-3",
+          "conceptTag": "carpool-11",
+          "conceptLabel": "Carpool: Checking Sources",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-sift",
+          "oaId": "LO 3",
+          "saberBasico": "Questioning online claims",
+          "prompt": "Why shouldn't we trust the **#1 search result** automatically without checking?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Search literacy",
+            "body": "Ads and popular jokes can rank high too."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Because sponsored ads or clickbait can appear at the top—we still need to S.I.F.T.!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because #1 is always fake.",
+              "isCorrect": false,
+              "wrongHintBrief": "It might be good OR an ad—so check it!"
+            }
+          ],
+          "positiveFeedback": "Critical thinker! Always check who wrote the link.",
+          "missionConnection": "Share S.I.F.T. at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-5-3-1",
+              "stepTitle": "Step 1 · Search results",
+              "question": "What often sits at the very top of search results?",
+              "clue": "Sponsored ads.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Paid ads or popular pages that still need checking.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only truth.",
+                  "isRightDirection": false,
+                  "feedback": "Always check the source!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Checking Sources), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Does `.edu` or a real museum site usually mean higher credibility than a random pop-up?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—though we still check date and author!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, pop-ups are best.",
+                "isCorrect": false,
+                "wrongHintBrief": "Museums and `.edu` are much stronger!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "S.I.F.T. pro!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · S.I.F.T.",
+        "prompt": "What do the 4 letters S-I-F-T stand for?"
+      },
+      "sessionsRef": "Session 11 · Weeks 4–6",
+      "phase": "Block 2 · Session 11",
+      "introStory": "Did you hear they found a purple, chocolate-flavoured banana in Antarctica?! Wait... let's S.I.F.T. it before believing!",
+      "helperPoster": {
+        "title": "The S.I.F.T. Method",
+        "subtitle": "4 steps before trusting a website:",
+        "items": [
+          {
+            "label": "S · Stop",
+            "detail": "Pause! Don't believe or share yet."
+          },
+          {
+            "label": "I · Investigate",
+            "detail": "Who wrote it? Is it a science site or a joke blog?"
+          },
+          {
+            "label": "F · Find better coverage",
+            "detail": "Do 2 reliable sources (BBC, NASA, museum) agree?"
+          },
+          {
+            "label": "T · Trace",
+            "detail": "Find the original photo or study."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "S.I.F.T. Stop and Investigate; Checking multiple reliable sources; Questioning online claims"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "S.I.F.T. for Sources (Part 2)",
+      "subtitle": "Trace photos and claims back to the original and complete your Block 2 Checklist!",
+      "accentColor": "teal",
+      "icon": "CheckSquare",
+      "criterionIds": [
+        "4.2-sift",
+        "4.2-risk"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict2-6-1",
+          "conceptTag": "sift-trace",
+          "conceptLabel": "T = Trace the Original",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-sift",
+          "oaId": "LO 3",
+          "saberBasico": "Tracing claims to original source",
+          "prompt": "A post shows a photo of a giant iceberg and says *'Taken yesterday in Bilbao harbour!'* You **Trace** the photo and find it was actually taken in Greenland in 2015. What did you catch?",
+          "contextCard": {
+            "badge": "Trace Test",
+            "title": "Out-of-context photo",
+            "body": "Real photos can have false captions!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A real photo used out of context with a fake location/date caption.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "The photo is invisible.",
+              "isCorrect": false,
+              "wrongHintBrief": "The photo is real, the caption is fake!"
+            }
+          ],
+          "positiveFeedback": "Master fact-checker! Tracing catches misleading captions.",
+          "missionConnection": "Always trace viral photos.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-6-1-1",
+              "stepTitle": "Step 1 · Out-of-context",
+              "question": "Can a real photo still tell a false story?",
+              "clue": "Check the caption.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Yes, if someone puts a fake place or date on it.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No, photos never mislead.",
+                  "isRightDirection": false,
+                  "feedback": "Captions can mislead!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (T = Trace the Original), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If an article says *'Scientists say...'* with NO link or scientist name...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Be skeptical and trace if a real study exists!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Trust it 100%.",
+                "isCorrect": false,
+                "wrongHintBrief": "Vague 'scientists say' needs tracing!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great detective work!"
+          }
+        },
+        {
+          "id": "c-4ict2-6-2",
+          "conceptTag": "real-case-sift",
+          "conceptLabel": "S.I.F.T. Checklist Complete",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-sift",
+          "oaId": "LO 3",
+          "saberBasico": "Applying S.I.F.T. to a real case",
+          "prompt": "Which checklist proves a classmate really used **S.I.F.T.** on a claim?",
+          "contextCard": {
+            "badge": "Checklist Review",
+            "title": "Block 2 Product",
+            "body": "Check all 4 steps."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Named the author/site (I), compared 2 trusted sites (F), and traced the original source (T) before deciding.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Wrote 'Looks cool so it's true.'",
+              "isCorrect": false,
+              "wrongHintBrief": "That's guessing, not S.I.F.T.!"
+            }
+          ],
+          "positiveFeedback": "100% S.I.F.T. mastery!",
+          "missionConnection": "Use this for your Block 2 product.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-6-2-1",
+              "stepTitle": "Step 1 · Proof of S.I.F.T.",
+              "question": "What proves you didn't just guess?",
+              "clue": "Evidence.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Showing the author check and 2 other reliable sources.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Liking the colours.",
+                  "isRightDirection": false,
+                  "feedback": "Evidence proves it!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (S.I.F.T. Checklist Complete), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Should you share a rumor if you haven't S.I.F.T.ed it yet?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—Stop first!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, share fast.",
+                "isCorrect": false,
+                "wrongHintBrief": "Stop before sharing!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Responsible sharer!"
+          }
+        },
+        {
+          "id": "c-4ict2-6-3",
+          "conceptTag": "carpool-12",
+          "conceptLabel": "Carpool: Credible Info",
+          "type": "multiple_choice",
+          "typeLabel": "Privacy & Info",
+          "criterionId": "4.2-risk",
+          "oaId": "LO 1",
+          "saberBasico": "Combining safety and truth",
+          "prompt": "Ready to unlock the **Privacy & S.I.F.T. Studio**?",
+          "contextCard": {
+            "badge": "Block 2 Complete",
+            "title": "Studio Ready",
+            "body": "Risk + S.T.A.N.D. + S.I.F.T."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's review our S.I.F.T. checklist and S.T.A.N.D. card.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No, share fake news.",
+              "isCorrect": false,
+              "wrongHintBrief": "Stick to truth and safety!"
+            }
+          ],
+          "positiveFeedback": "Off to the Studio!",
+          "missionConnection": "Awesome work in 4-ICT-2!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict2-6-3-1",
+              "stepTitle": "Step 1 · Unit 2 trio",
+              "question": "Which 3 tools did you master?",
+              "clue": "Traffic Light, S.T.A.N.D., S.I.F.T.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Risk Traffic Light, S.T.A.N.D. Up, and S.I.F.T.!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only guessing.",
+                  "isRightDirection": false,
+                  "feedback": "All 3 tools!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict2-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Credible Info), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict2-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Everything checked for Block 2?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes, let's self-assess in the Studio!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's review!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Truth Seeker",
+        "prompt": "What is one fake claim or trick you'll watch out for using S.I.F.T.?"
+      },
+      "sessionsRef": "Session 12 · Weeks 4–6",
+      "phase": "Block 2 · Session 12",
+      "introStory": "Sometimes a real photo from 2012 gets reused with a fake caption today. Let's learn **T = Trace**!",
+      "helperPoster": {
+        "title": "Unit 2 Ready!",
+        "subtitle": "Lock in your Block 2 toolkit:",
+        "items": [
+          {
+            "label": "Risk Check",
+            "detail": "Traffic Light + Consent before posting."
+          },
+          {
+            "label": "S.T.A.N.D.",
+            "detail": "Support, Tell, Avoid, Notice, Don't reply."
+          },
+          {
+            "label": "S.I.F.T.",
+            "detail": "Stop, Investigate, Find coverage, Trace original."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Tracing claims to original source; Applying S.I.F.T. to a real case; Combining safety and truth"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Privacy, S.T.A.N.D. & S.I.F.T. Studio",
+    "subtitle": "Choose your checklist format and topic, and review your 3 Block 2 skills.",
+    "intro": "Welcome to the 4-ICT-2 Studio! Review your Risk Assessment, S.T.A.N.D. Up response, and S.I.F.T. Source Checklist.",
+    "formats": [
+      {
+        "id": "sift-card",
+        "title": "S.I.F.T. & S.T.A.N.D. Card",
+        "subtitle": "Side-by-side safety and fact-checking card",
+        "icon": "CheckSquare",
+        "strengths": "Handy reference for research."
+      },
+      {
+        "id": "sift-slides",
+        "title": "Case Study Slide",
+        "subtitle": "Real claim tested with all 4 S.I.F.T. steps",
+        "icon": "FileText",
+        "strengths": "Portfolio-ready evidence."
+      },
+      {
+        "id": "sift-poster",
+        "title": "Upstander Class Poster",
+        "subtitle": "Visual S.T.A.N.D. guide for the classroom",
+        "icon": "Users",
+        "strengths": "Builds class empathy."
+      }
+    ],
+    "topics": [
+      {
+        "id": "u2-science",
+        "title": "Weird Science Claim",
+        "globalHook": "Viral science hoaxes spread fast online.",
+        "personalHook": "Test an unusual animal/space claim with S.I.F.T.",
+        "badge": "Fact-Check",
+        "emoji": "🔬"
+      },
+      {
+        "id": "u2-chat",
+        "title": "Kind Group Chats",
+        "globalHook": "Upstanders keep chats welcoming.",
+        "personalHook": "Practice S.T.A.N.D. + consent before posting.",
+        "badge": "Upstander",
+        "emoji": "🤝"
+      },
+      {
+        "id": "u2-photos",
+        "title": "Smart Photo Sharing",
+        "globalHook": "Photos carry hidden location clues.",
+        "personalHook": "Use the Traffic Light + consent check.",
+        "badge": "Privacy",
+        "emoji": "📸"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-42-1",
+        "order": 1,
+        "title": "Sharing Risk Assessment (S7–S8)",
+        "instruction": "Check your sharing rules:",
+        "rubricDimensionId": "rub-risk",
+        "criterionId": "4.2-risk",
+        "tip": "Level 4: Traffic Light check, consent for friends' photos, knows screenshots exist.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Traffic Light + consent + no live location",
+            "previewText": "I use Green/Yellow/Red, never post live locations or friends' photos without consent, and know private posts can be screenshotted.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Smart risk awareness.",
+            "imageSvgId": "g4-risk",
+            "attribution": "4-ICT-2 Studio · Risk Shield"
+          },
+          {
+            "id": "s1-3",
+            "label": "Checks audience and asks consent",
+            "previewText": "I ask friends before posting and avoid live locations.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Remember private accounts still allow screenshots for Level 4.",
+            "imageSvgId": "g4-risk",
+            "attribution": "4-ICT-2 Studio · Safe Sharing"
+          },
+          {
+            "id": "s1-2",
+            "label": "Thinks private accounts block screenshots",
+            "previewText": "I assume private settings make everything 100% permanent-free.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Screenshots can still be taken!",
+            "imageSvgId": "g4-sift",
+            "attribution": "4-ICT-2 Studio · Myth check"
+          },
+          {
+            "id": "s1-1",
+            "label": "Posts live locations and friends without asking",
+            "previewText": "I post where we are and share embarrassing photos.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Use the Traffic Light!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · High risk"
+          }
+        ]
+      },
+      {
+        "id": "sim-42-2",
+        "order": 2,
+        "title": "S.T.A.N.D. Up to Cyberbullying (S9–S10)",
+        "instruction": "Choose your upstander plan:",
+        "rubricDimensionId": "rub-stand",
+        "criterionId": "4.2-stand",
+        "tip": "Level 4: Support target, Tell adult, Avoid joining, Notice/screenshot, Don't reply to trolls.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Full S.T.A.N.D. plan + supportive message",
+            "previewText": "I support the target warmly, save a screenshot for a trusted adult, don't forward/like meanness, and ignore trolls.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! True upstander.",
+            "imageSvgId": "g4-stand",
+            "attribution": "4-ICT-2 Studio · S.T.A.N.D. Up"
+          },
+          {
+            "id": "s2-3",
+            "label": "Supports friend and tells an adult",
+            "previewText": "I comfort my friend and tell a teacher/parent.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also save evidence before blocking for Level 4.",
+            "imageSvgId": "g4-stand",
+            "attribution": "4-ICT-2 Studio · Upstander"
+          },
+          {
+            "id": "s2-2",
+            "label": "Says nothing (bystander)",
+            "previewText": "I don't join in, though I don't help or tell anyone.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Try sending one kind message to the target!",
+            "imageSvgId": "g4-risk",
+            "attribution": "4-ICT-2 Studio · Step up"
+          },
+          {
+            "id": "s2-1",
+            "label": "Fights back with insults or forwards meme",
+            "previewText": "I insult the bully back or share the meme.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Never escalate—use S.T.A.N.D.!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Escalation"
+          }
+        ]
+      },
+      {
+        "id": "sim-42-3",
+        "order": 3,
+        "title": "S.I.F.T. Source Check (S11–S12)",
+        "instruction": "Verify your fact-checking habit:",
+        "rubricDimensionId": "rub-sift",
+        "criterionId": "4.2-sift",
+        "tip": "Level 4: Stop, Investigate author, Find 2+ credible sources, Trace original photo/study.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Applies all 4 S.I.F.T. steps + traces originals",
+            "previewText": "I Stop, Investigate the site in a new tab, Find 2+ credible sources (NASA/BBC/museum), and Trace photos/claims to their original context.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Ace fact-checker.",
+            "imageSvgId": "g4-sift",
+            "attribution": "4-ICT-2 Studio · S.I.F.T. Master"
+          },
+          {
+            "id": "s3-3",
+            "label": "Checks author and cross-checks 2 sources",
+            "previewText": "I check who wrote it and compare with reliable sites.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also trace reused photos for Level 4.",
+            "imageSvgId": "g4-sift",
+            "attribution": "4-ICT-2 Studio · Source Check"
+          },
+          {
+            "id": "s3-2",
+            "label": "Judges by website colours or #1 Google rank",
+            "previewText": "If it looks nice or is first on Google, I trust it.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Ads can rank #1—open a new tab to Investigate!",
+            "imageSvgId": "g4-stand",
+            "attribution": "4-ICT-2 Studio · Dig deeper"
+          },
+          {
+            "id": "s3-1",
+            "label": "Shares viral headlines without checking",
+            "previewText": "I share shocking claims immediately.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Always Stop first!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Unverified"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 12 · 4-ICT-2 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 skills of Unit 2:",
+      "dianaAxes": [
+        {
+          "id": "diana-risk",
+          "label": "Risk Traffic Light & consent"
+        },
+        {
+          "id": "diana-stand",
+          "label": "S.T.A.N.D. Up actions"
+        },
+        {
+          "id": "diana-sift",
+          "label": "S.I.F.T. fact-checking"
+        }
+      ],
+      "exitTicketPrompt": "Which Block 2 tool will you use most this term?",
+      "exitTicketChoices": [
+        "Traffic Light check before posting photos or locations.",
+        "S.T.A.N.D. Up: support the target and tell a trusted adult.",
+        "S.I.F.T.: Stop, Investigate, Find better coverage, Trace.",
+        "Ask consent before posting any photo of a friend."
+      ]
+    }
+  }
+}

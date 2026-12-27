@@ -302,7 +302,18 @@ export type IllustrationSvgId =
   | 'port-curate'
   | 'port-audit'
   | 'port-stage'
-  | 'port-alert';
+  | 'port-alert'
+  | 'g4-pii' | 'g4-emo' | 'g4-com'
+  | 'g4-risk' | 'g4-stand' | 'g4-sift'
+  | 'g4-inf' | 'g4-phi' | 'g4-grp'
+  | 'g4-trap' | 'g4-alt' | 'g4-trk'
+  | 'g4-pie' | 'g4-peer' | 'g4-esc'
+  | 'g4-mend' | 'g4-rep' | 'g4-hab'
+  | 'g4-spr' | 'g4-ani' | 'g4-fbk'
+  | 'g4-mov' | 'g4-var' | 'g4-dbg'
+  | 'g4-stat' | 'g4-cond' | 'g4-bal'
+  | 'g4-cur' | 'g4-aud' | 'g4-pre'
+  | 'g4-alert';
 
 export interface SimulatorDecisionOption {
   id: string;

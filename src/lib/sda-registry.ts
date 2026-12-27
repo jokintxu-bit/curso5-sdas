@@ -5,6 +5,16 @@ import ict8Data from '@data/ict-8.json';
 import ict9Data from '@data/ict-9.json';
 import ict10Data from '@data/ict-10.json';
 import ict11Data from '@data/ict-11.json';
+import g4Ict1Data from '@data/4-ict-1.json';
+import g4Ict2Data from '@data/4-ict-2.json';
+import g4Ict3Data from '@data/4-ict-3.json';
+import g4Ict4Data from '@data/4-ict-4.json';
+import g4Ict5Data from '@data/4-ict-5.json';
+import g4Ict6Data from '@data/4-ict-6.json';
+import g4Ict7Data from '@data/4-ict-7.json';
+import g4Ict8Data from '@data/4-ict-8.json';
+import g4Ict9Data from '@data/4-ict-9.json';
+import g4Ict10Data from '@data/4-ict-10.json';
 import ict5Data from '@data/ict-5.json';
 import ict2Data from '@data/ict-2.json';
 import ict3Data from '@data/ict-3.json';
@@ -85,6 +95,16 @@ export const SDA_REGISTRY: Record<string, SdaDefinition> = {
   'ict-9': ict9Data as SdaDefinition,
   'ict-10': ict10Data as SdaDefinition,
   'ict-11': ict11Data as SdaDefinition,
+  '4-ict-1': g4Ict1Data as SdaDefinition,
+  '4-ict-2': g4Ict2Data as SdaDefinition,
+  '4-ict-3': g4Ict3Data as SdaDefinition,
+  '4-ict-4': g4Ict4Data as SdaDefinition,
+  '4-ict-5': g4Ict5Data as SdaDefinition,
+  '4-ict-6': g4Ict6Data as SdaDefinition,
+  '4-ict-7': g4Ict7Data as SdaDefinition,
+  '4-ict-8': g4Ict8Data as SdaDefinition,
+  '4-ict-9': g4Ict9Data as SdaDefinition,
+  '4-ict-10': g4Ict10Data as SdaDefinition,
 };
 
 export const DEFAULT_SDA_ID = 'sa4';

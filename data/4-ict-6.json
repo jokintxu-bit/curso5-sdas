@@ -1,0 +1,2432 @@
+{
+  "id": "4-ict-6",
+  "code": "4-ICT-6",
+  "title": "Digital Relationships",
+  "subtitle": "M.E.N.D. friendships after mistakes, protect online reputations, and build a personal healthy tech habits plan.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "4.º de Primaria · Year 4",
+  "trimester": "Term 2 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Common Sense · Block 6 · Digital Relationships",
+  "mission": {
+    "badge": "Mission 4-ICT-6 · M.E.N.D., Reputation & Balance",
+    "headline": "Build Your Personal Healthy Tech Habits Plan (Revisited in Block 8!)",
+    "contextStory": "Everyone makes mistakes in friendships sometimes—online and offline! In Block 6, you will learn how to M.E.N.D. a friendship after an online hurt, protect your digital reputation, and design a Personal Tech Habits Plan that you will review at the end of Year 4!",
+    "challengeQuestion": "How do we repair friendships with M.E.N.D., care for our online reputation, and set healthy tech limits?",
+    "finalProductTitle": "Personal Healthy Tech Habits Plan & M.E.N.D. Card",
+    "finalProductDescription": "A concrete personal plan with 3 healthy screen limits (checked again in Block 8!) paired with M.E.N.D. friendship repair steps.",
+    "emotionalPause": "Admitting 'I messed up, I'm sorry' takes real bravery—and setting screen limits helps your brain and mood feel great!",
+    "campBaseNote": "Complete all 6 stations (Sessions 31–36) to unlock the Relationships & Balance Studio."
+  },
+  "glossary": [
+    {
+      "term": "M.E.N.D.",
+      "definition": "Make a pause, Express sorry sincerely, Notice their feelings, Do better next time.",
+      "example": "Apologising sincerely in person after sending a hasty, hurtful comment.",
+      "supportNote": "ES: Pasos M.E.N.D. para reparar una amistad"
+    },
+    {
+      "term": "Online Reputation",
+      "definition": "How people view your character based on what you say, share, and do online.",
+      "example": "Being known as a helpful, respectful teammate in class chats.",
+      "supportNote": "ES: Reputación digital (cómo nos ven por nuestras acciones)"
+    },
+    {
+      "term": "Healthy Tech Habit",
+      "definition": "A realistic daily rule you set for yourself—like no screens 30 min before bed or pausing after 30 min.",
+      "example": "Charging Chromebooks outside the bedroom overnight.",
+      "supportNote": "ES: Hábito tecnológico saludable"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CS-DC",
+      "code": "CS-DC",
+      "title": "Common Sense · Relationships & Balance",
+      "description": "Repair digital friendships, act responsibly for online reputation, and set healthy tech limits.",
+      "officialText": "Common Sense Grade 4: M.E.N.D. friendships, care for online reputation, and build healthy tech habits."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Ethics & Self-Management",
+      "description": "Take responsibility for mistakes and self-regulate screen time.",
+      "officialText": "IB PYP ATL: Ethical reflection, empathy, and self-management of technology."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Digital Well-Being & Citizenship",
+      "description": "Maintain respectful digital relationships and healthy screen balance.",
+      "officialText": "LOMLOE CD (4.º Primaria): Repair digital conflicts respectfully and balance screen use."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.6-mend",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · M.E.N.D.ing Friendships",
+      "oaTitle": "Use M.E.N.D. steps to rebuild trust after online hurts",
+      "saberBasico": "Sincere apology without excuses, listening to feelings, and changing behaviour.",
+      "block": "Block 6 · S31–32",
+      "descriptors": [
+        "CPSAA3",
+        "CC1"
+      ],
+      "classroomRisk": "Giving fake 'Sorry IF you got mad' apologies.",
+      "teacherInterventionTip": "Contrast 'Sorry you felt bad' with 'I'm sorry I wrote that—it was unkind'."
+    },
+    {
+      "id": "4.6-rep",
+      "competencyId": "CS-DC",
+      "oaId": "LO 2 · Online Reputation",
+      "oaTitle": "Understand how online choices shape reputation",
+      "saberBasico": "Connecting daily digital kindness/responsibility to how others trust us.",
+      "block": "Block 6 · S33–34",
+      "descriptors": [
+        "CD4",
+        "CC1"
+      ],
+      "classroomRisk": "Thinking 'just a joke' doesn't affect reputation.",
+      "teacherInterventionTip": "Ask: 'What 3 words would your posts make someone think of you?'"
+    },
+    {
+      "id": "4.6-hab",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 3 · Healthy Tech Plan",
+      "oaTitle": "Create a realistic personal tech habits plan",
+      "saberBasico": "Setting 2–3 specific, measurable screen limits to review in Block 8.",
+      "block": "Block 6 · S35–36",
+      "descriptors": [
+        "CPSAA1",
+        "CPSAA2"
+      ],
+      "classroomRisk": "Writing impossible plans like '0 minutes of screens ever'.",
+      "teacherInterventionTip": "Guide students to realistic rules (e.g. '20-20-20 eye break', 'off before sleep')."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-mend",
+      "criterionId": "4.6-mend",
+      "dimension": "M.E.N.D.ing Friendships (S31–S32)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Blames others after mistakes."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Says quick 'sorry' with excuses."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Applies M.E.N.D. sincerely without excuses."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Listens empathetically, owns the mistake, and shows real change."
+        }
+      ]
+    },
+    {
+      "id": "rub-rep",
+      "criterionId": "4.6-rep",
+      "dimension": "Online Reputation (S33–S34)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Ignores how actions affect trust."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Knows big posts matter, misses comments."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Acts responsibly to build a kind, trustworthy reputation."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Models digital responsibility and helps peers protect reputations."
+        }
+      ]
+    },
+    {
+      "id": "rub-hab",
+      "criterionId": "4.6-hab",
+      "dimension": "Healthy Tech Plan (S35–S36)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "No limits or unrealistic plan."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Vague wish ('use less')."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Sets 2–3 realistic daily tech habits."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Creates a specific, balanced tech plan ready to track into Block 8."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "M.E.N.D.ing Friendships (Part 1)",
+      "subtitle": "Learn how to rebuild trust with M.E.N.D. after an online mistake.",
+      "accentColor": "rose",
+      "icon": "HeartHandshake",
+      "criterionIds": [
+        "4.6-mend"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict6-1-1",
+          "conceptTag": "sincere-apology",
+          "conceptLabel": "Real Apology vs. Excuse",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-mend",
+          "oaId": "LO 1",
+          "saberBasico": "Sincere apology without blame",
+          "prompt": "You left your friend out of a game squad and wrote something snappy. Which M.E.N.D. apology is sincere?",
+          "contextCard": {
+            "badge": "Making Amends",
+            "title": "Compare two apologies",
+            "body": "Spot the blame in one of them."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I'm really sorry I snapped at you and left you out—that wasn't fair. I'll include you next time.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Sorry IF you got mad, you're just too dramatic.'",
+              "isCorrect": false,
+              "wrongHintBrief": "'Sorry IF' + 'too dramatic' blames the friend!"
+            }
+          ],
+          "positiveFeedback": "Sincere and brave! Owning your part rebuilds trust.",
+          "missionConnection": "Drop excuses when apologising.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-1-1-1",
+              "stepTitle": "Step 1 · No blame",
+              "question": "Why doesn't 'Sorry IF you got mad' work?",
+              "clue": "Blames friend.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It shifts blame instead of owning what you did.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Too short.",
+                  "isRightDirection": false,
+                  "feedback": "Own your action!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Real Apology vs. Excuse), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "In **M.E.N.D.**, **D** stands for...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Do better next time (actions match words)!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Delete the friend.",
+                "isCorrect": false,
+                "wrongHintBrief": "Do better next time!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Trust rebuilt!"
+          }
+        },
+        {
+          "id": "c-4ict6-1-2",
+          "conceptTag": "listen-feelings",
+          "conceptLabel": "Notice Their Feelings",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-mend",
+          "oaId": "LO 1",
+          "saberBasico": "Listening empathetically",
+          "prompt": "After you apologise, your friend says 'I just felt really lonely when everyone played without me.' What is the **N (Notice feelings)** response?",
+          "contextCard": {
+            "badge": "Listening",
+            "title": "Friend shares hurt",
+            "body": "Validate their feeling."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I get why you felt lonely—I'd feel the same. Thanks for telling me.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Ugh, get over it already!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Listen with empathy!"
+            }
+          ],
+          "positiveFeedback": "True empathy! Listening heals friendships.",
+          "missionConnection": "Listen before defending yourself.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-1-2-1",
+              "stepTitle": "Step 1 · Empathy",
+              "question": "Why validate your friend's feeling?",
+              "clue": "Shows care.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Shows you genuinely care about how they felt.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To win.",
+                  "isRightDirection": false,
+                  "feedback": "Builds trust!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Notice Their Feelings), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Can apologising **in person** often feel even warmer than a quick text?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Voice and eye contact show you really mean it.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "In person is often best!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great friend!"
+          }
+        },
+        {
+          "id": "c-4ict6-1-3",
+          "conceptTag": "carpool-31",
+          "conceptLabel": "Carpool: Rebuilding Trust",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-mend",
+          "oaId": "LO 1",
+          "saberBasico": "Consistency after apology",
+          "prompt": "If you say 'I'm sorry' on Monday, then do the exact same mean thing on Tuesday, what happens to trust?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Words + Actions",
+            "body": "Actions speak loudest."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Trust breaks again—real M.E.N.D.ing means changing behaviour too!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Trust doubles.",
+              "isCorrect": false,
+              "wrongHintBrief": "Actions must match words!"
+            }
+          ],
+          "positiveFeedback": "Spot on!",
+          "missionConnection": "Share M.E.N.D. at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-1-3-1",
+              "stepTitle": "Step 1 · Words + actions",
+              "question": "What completes an apology?",
+              "clue": "Action.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Doing better next time!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "More excuses.",
+                  "isRightDirection": false,
+                  "feedback": "Do better!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Rebuilding Trust), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Is it brave to say 'I messed up, I'm sorry'?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—very brave!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Takes real courage!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · M.E.N.D.",
+        "prompt": "What is the difference between a real apology and an excuse?"
+      },
+      "sessionsRef": "Session 31 · Weeks 16–18",
+      "phase": "Block 6 · Session 31",
+      "introStory": "We all say or send something hasty sometimes. What matters next is how we M.E.N.D. it!",
+      "helperPoster": {
+        "title": "M.E.N.D. Steps",
+        "subtitle": "How to repair trust:",
+        "items": [
+          {
+            "label": "M · Make a pause",
+            "detail": "Cool down and reflect on what happened."
+          },
+          {
+            "label": "E · Express sorry",
+            "detail": "Own YOUR action without blaming ('I'm sorry I...')."
+          },
+          {
+            "label": "N · Notice feelings",
+            "detail": "Listen to how your friend felt."
+          },
+          {
+            "label": "D · Do better",
+            "detail": "Show real change next time!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Sincere apology without blame; Listening empathetically; Consistency after apology"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "M.E.N.D.ing Friendships (Part 2)",
+      "subtitle": "Practice M.E.N.D. role-plays for tricky chat and gaming mix-ups.",
+      "accentColor": "purple",
+      "icon": "MessageCircleHeart",
+      "criterionIds": [
+        "4.6-mend"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict6-2-1",
+          "conceptTag": "fix-forward",
+          "conceptLabel": "Fixing a Forward Mistake",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-mend",
+          "oaId": "LO 1",
+          "saberBasico": "Repairing a forwarding mistake",
+          "prompt": "You laughed and forwarded an embarrassing meme of a classmate, then realised it hurt them. What is the **M.E.N.D.** action?",
+          "contextCard": {
+            "badge": "Role-Play",
+            "title": "After forwarding",
+            "body": "Action + apology."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Delete it, ask others to stop sharing, apologise sincerely to your classmate, and tell a teacher if it spread.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Laugh louder so nobody notices.",
+              "isCorrect": false,
+              "wrongHintBrief": "Take responsibility and fix it!"
+            }
+          ],
+          "positiveFeedback": "Brave and responsible! Fixing harm stops it from spreading.",
+          "missionConnection": "Own and fix mistakes fast.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-2-1-1",
+              "stepTitle": "Step 1 · Why delete + apologise?",
+              "question": "Why do both?",
+              "clue": "Action + care.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Deleting stops harm; apologising repairs trust.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Neither.",
+                  "isRightDirection": false,
+                  "feedback": "Both matter!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Fixing a Forward Mistake), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If someone apologises sincerely to you and changes their behaviour, forgiving when ready...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Helps friendships heal!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Is forbidden.",
+                "isCorrect": false,
+                "wrongHintBrief": "Healing helps both friends!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Kind & strong!"
+          }
+        },
+        {
+          "id": "c-4ict6-2-2",
+          "conceptTag": "repair-team",
+          "conceptLabel": "Gaming Team Mix-Up",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-mend",
+          "oaId": "LO 1",
+          "saberBasico": "M.E.N.D. in gaming",
+          "prompt": "You blamed your teammate in chat when your squad lost, even though everyone tried hard. How do you M.E.N.D. it?",
+          "contextCard": {
+            "badge": "Squad Chat",
+            "title": "Post-game",
+            "body": "Good sports own mistakes."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Hey, I got frustrated and blamed you—sorry! You played well, good game!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'You STILL stink!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Apologise warmly!"
+            }
+          ],
+          "positiveFeedback": "True sportsmanship!",
+          "missionConnection": "Keep games fun for everyone.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-2-2-1",
+              "stepTitle": "Step 1 · Sportsmanship",
+              "question": "What makes a great teammate?",
+              "clue": "Respect.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Encouraging teammates even after a loss.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Blaming.",
+                  "isRightDirection": false,
+                  "feedback": "Respect!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Gaming Team Mix-Up), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Real friends can talk through mistakes calmly?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Yes—with M.E.N.D.!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-4ict6-2-3",
+          "conceptTag": "carpool-32",
+          "conceptLabel": "Carpool: Making Amends",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-mend",
+          "oaId": "LO 1",
+          "saberBasico": "Family reflection on apologies",
+          "prompt": "Why is **'Making amends'** (fixing what you broke) part of apologising?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Making amends",
+            "body": "Actions heal."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Because fixing the problem shows you truly care about the other person.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No reason.",
+              "isCorrect": false,
+              "wrongHintBrief": "Actions prove care!"
+            }
+          ],
+          "positiveFeedback": "Wise!",
+          "missionConnection": "Share at home tonight.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-2-3-1",
+              "stepTitle": "Step 1 · Amends",
+              "question": "What does making amends mean?",
+              "clue": "Fixing harm.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Doing something helpful to repair the hurt.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Ignoring.",
+                  "isRightDirection": false,
+                  "feedback": "Repairing!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Making Amends), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "M.E.N.D. mastered?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "You've got it!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Onward!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Making Amends",
+        "prompt": "How can you show 'Do better next time' after a mistake?"
+      },
+      "sessionsRef": "Session 32 · Weeks 16–18",
+      "phase": "Block 6 · Session 32",
+      "introStory": "Let's test M.E.N.D. in real Year 4 scenarios!",
+      "helperPoster": {
+        "title": "M.E.N.D. Role-Play",
+        "subtitle": "3 steps in action:",
+        "items": [
+          {
+            "label": "1. Own It",
+            "detail": "'I shouldn't have forwarded that.'"
+          },
+          {
+            "label": "2. Fix It",
+            "detail": "Delete the post and clarify kindly."
+          },
+          {
+            "label": "3. Follow Through",
+            "detail": "Be a reliable friend tomorrow."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Repairing a forwarding mistake; M.E.N.D. in gaming; Family reflection on apologies"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Online Reputations & Our Responsibilities (Part 1)",
+      "subtitle": "See how every online choice builds how others see and trust you.",
+      "accentColor": "indigo",
+      "icon": "Award",
+      "criterionIds": [
+        "4.6-rep"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict6-3-1",
+          "conceptTag": "rep-def",
+          "conceptLabel": "What Shapes Reputation?",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-rep",
+          "oaId": "LO 2",
+          "saberBasico": "Understanding online reputation",
+          "prompt": "Which online habit builds a **strong, positive reputation** in Year 4?",
+          "contextCard": {
+            "badge": "Reputation Check",
+            "title": "Daily actions",
+            "body": "Consistency matters."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Leaving kind, helpful feedback in Classroom, crediting classmates, and keeping promises.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Trolling comments when nobody is looking.",
+              "isCorrect": false,
+              "wrongHintBrief": "Trolling damages trust and reputation!"
+            }
+          ],
+          "positiveFeedback": "Gold-standard reputation! Small kind choices add up.",
+          "missionConnection": "Build trust every day.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-3-1-1",
+              "stepTitle": "Step 1 · Reputation builders",
+              "question": "How do people judge our digital reputation?",
+              "clue": "Consistent actions.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "By how we consistently treat others and share work.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "By hair colour.",
+                  "isRightDirection": false,
+                  "feedback": "By our actions!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (What Shapes Reputation?), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Can one cruel post hurt a positive reputation you took months to build?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—so always pause before posting!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Think before posting!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Protect your reputation!"
+          }
+        },
+        {
+          "id": "c-4ict6-3-2",
+          "conceptTag": "rep-friend",
+          "conceptLabel": "Protecting Others' Reputations",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-rep",
+          "oaId": "LO 2",
+          "saberBasico": "Responsibility toward peers",
+          "prompt": "Why is protecting a **friend's** online reputation part of our responsibility too?",
+          "contextCard": {
+            "badge": "Shared Community",
+            "title": "Mutual care",
+            "body": "We look out for each other."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Because posting embarrassing things about a friend hurts them unfairly—good friends protect each other.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "It's not our problem.",
+              "isCorrect": false,
+              "wrongHintBrief": "Community means caring for others!"
+            }
+          ],
+          "positiveFeedback": "Responsible digital citizen!",
+          "missionConnection": "Look out for friends.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-3-2-1",
+              "stepTitle": "Step 1 · Shared care",
+              "question": "How do we protect a friend's reputation?",
+              "clue": "Consent & kindness.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Not posting embarrassing clips and asking consent.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Posting secrets.",
+                  "isRightDirection": false,
+                  "feedback": "Consent & kindness!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Protecting Others' Reputations), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Crediting a teammate's work in Scratch builds...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Trust and fairness!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Confusion.",
+                "isCorrect": false,
+                "wrongHintBrief": "Trust!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Fair & kind!"
+          }
+        },
+        {
+          "id": "c-4ict6-3-3",
+          "conceptTag": "carpool-33",
+          "conceptLabel": "Carpool: How Others See Us",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-rep",
+          "oaId": "LO 2",
+          "saberBasico": "Reputation reflection",
+          "prompt": "What 3 words would you WANT your online reputation to say about you?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "3 words",
+            "body": "Choose your values."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Kind, Creative, and Trustworthy!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Mean, Spammy, and Rude.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Aim for kind and trustworthy!"
+            }
+          ],
+          "positiveFeedback": "Awesome values!",
+          "missionConnection": "Share your 3 words at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-3-3-1",
+              "stepTitle": "Step 1 · Values",
+              "question": "Why pick 3 reputation words?",
+              "clue": "Compass.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "They guide what you post and say.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "A great compass!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: How Others See Us), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Online reputation = how others experience you online?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Yes!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Reputation",
+        "prompt": "Write 3 words you want your digital reputation to represent."
+      },
+      "sessionsRef": "Session 33 · Weeks 16–18",
+      "phase": "Block 6 · Session 33",
+      "introStory": "If a stranger only saw your online comments and projects, what 3 words would they use to describe you?",
+      "helperPoster": {
+        "title": "Online Reputation",
+        "subtitle": "What shapes how others see you?",
+        "items": [
+          {
+            "label": "Kindness",
+            "detail": "Helpful comments and encouraging teammates."
+          },
+          {
+            "label": "Honesty",
+            "detail": "Crediting sources and not copying."
+          },
+          {
+            "label": "Responsibility",
+            "detail": "Protecting your own AND friends' privacy."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Understanding online reputation; Responsibility toward peers; Reputation reflection"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "Online Reputations & Our Responsibilities (Part 2)",
+      "subtitle": "Practice responsible choices in tricky digital dilemmas.",
+      "accentColor": "sky",
+      "icon": "ShieldCheck",
+      "criterionIds": [
+        "4.6-rep"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict6-4-1",
+          "conceptTag": "dilemma-copy",
+          "conceptLabel": "Digital Responsibility Dilemma",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-rep",
+          "oaId": "LO 2",
+          "saberBasico": "Integrity in digital work",
+          "prompt": "You find a cool sprite someone else drew on Scratch. What is the **responsible** choice?",
+          "contextCard": {
+            "badge": "Creator Integrity",
+            "title": "Using others' art",
+            "body": "Honour their effort."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Click Remix (or credit them clearly in Notes & Credits) and add your own creative ideas!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Erase their name and say you drew it.",
+              "isCorrect": false,
+              "wrongHintBrief": "Give credit!"
+            }
+          ],
+          "positiveFeedback": "Honest creator! Crediting builds a fair community.",
+          "missionConnection": "Always credit creators.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-4-1-1",
+              "stepTitle": "Step 1 · Why credit?",
+              "question": "Why thank/credit the original artist?",
+              "clue": "Respect.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Respects their effort and follows Scratch rules.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Respect!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Digital Responsibility Dilemma), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Doing the right thing online even when nobody is watching is called...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Digital integrity / responsibility!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Cheating.",
+                "isCorrect": false,
+                "wrongHintBrief": "Integrity!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "True character!"
+          }
+        },
+        {
+          "id": "c-4ict6-4-2",
+          "conceptTag": "dilemma-rumor",
+          "conceptLabel": "Stopping a Rumour",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-rep",
+          "oaId": "LO 2",
+          "saberBasico": "Not spreading rumours",
+          "prompt": "Someone sends you an unverified rumour about a classmate. What is your responsibility?",
+          "contextCard": {
+            "badge": "Rumour Check",
+            "title": "Stop it at you",
+            "body": "Don't pass hurt along."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Don't forward it, say 'Let's not spread rumours', and tell an adult if someone is being targeted.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Send it to 5 friends 'just in case'.",
+              "isCorrect": false,
+              "wrongHintBrief": "Stop rumours at your screen!"
+            }
+          ],
+          "positiveFeedback": "Rumour stopper! Every rumour dies when you refuse to forward it.",
+          "missionConnection": "Stop rumours at you.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-4-2-1",
+              "stepTitle": "Step 1 · Stopping rumours",
+              "question": "What happens when nobody forwards a rumour?",
+              "clue": "It ends.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It stops spreading and protects classmates.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It grows.",
+                  "isRightDirection": false,
+                  "feedback": "It ends!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Stopping a Rumour), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you accidentally shared something untrue, owning and correcting it...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Shows maturity and responsibility!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Is embarrassing.",
+                "isCorrect": false,
+                "wrongHintBrief": "Correcting mistakes builds trust!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Well done!"
+          }
+        },
+        {
+          "id": "c-4ict6-4-3",
+          "conceptTag": "carpool-34",
+          "conceptLabel": "Carpool: Acting Responsibly",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-rep",
+          "oaId": "LO 2",
+          "saberBasico": "Family values online",
+          "prompt": "Are our **real-life values** (kindness, honesty, respect) the same online?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "One set of values",
+            "body": "Online = real life!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes—online spaces are real communities with real people's feelings!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No, anything goes online.",
+              "isCorrect": false,
+              "wrongHintBrief": "Real people are behind every screen!"
+            }
+          ],
+          "positiveFeedback": "100% true!",
+          "missionConnection": "Share at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-4-3-1",
+              "stepTitle": "Step 1 · Real people",
+              "question": "Who is behind every username?",
+              "clue": "A real person.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A real person with real feelings.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only bots.",
+                  "isRightDirection": false,
+                  "feedback": "Real people!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Acting Responsibly), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to build your Healthy Tech Habits Plan?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Integrity",
+        "prompt": "What is one digital responsibility you're proud of keeping?"
+      },
+      "sessionsRef": "Session 34 · Weeks 16–18",
+      "phase": "Block 6 · Session 34",
+      "introStory": "Being responsible online means doing the right thing even when no teacher is looking over your shoulder!",
+      "helperPoster": {
+        "title": "Digital Responsibility",
+        "subtitle": "3 daily responsibilities:",
+        "items": [
+          {
+            "label": "1. Respect Work",
+            "detail": "Don't copy—credit creators."
+          },
+          {
+            "label": "2. Respect Privacy",
+            "detail": "Ask before sharing others' photos."
+          },
+          {
+            "label": "3. Respect Truth",
+            "detail": "S.I.F.T. before forwarding."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Integrity in digital work; Not spreading rumours; Family values online"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "Healthy Tech Habits & Our Feelings (Part 1)",
+      "subtitle": "Connect screen habits to energy, focus, and mood—and spot when it's time to unplug.",
+      "accentColor": "emerald",
+      "icon": "Clock",
+      "criterionIds": [
+        "4.6-hab"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict6-5-1",
+          "conceptTag": "20-20-20",
+          "conceptLabel": "The 20-20-20 Eye Rule",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-hab",
+          "oaId": "LO 3",
+          "saberBasico": "Physical screen breaks",
+          "prompt": "What is the healthy **20-20-20 rule** when working on your Chromebook?",
+          "contextCard": {
+            "badge": "Eye Health",
+            "title": "Healthy tech habit",
+            "body": "Give eyes a break!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Every 20 minutes, look at something 20 feet (6 m) away for 20 seconds.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Play 20 games for 20 hours.",
+              "isCorrect": false,
+              "wrongHintBrief": "Rest your eyes every 20 minutes!"
+            }
+          ],
+          "positiveFeedback": "Eye-saver! Quick 20-second breaks keep focus sharp.",
+          "missionConnection": "Try 20-20-20 today.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-5-1-1",
+              "stepTitle": "Step 1 · Why look far away?",
+              "question": "What does looking across the room for 20 seconds do?",
+              "clue": "Relaxes eyes.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Relaxes eye muscles strained by close screens.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Turns off Wi-Fi.",
+                  "isRightDirection": false,
+                  "feedback": "Relaxes eyes!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The 20-20-20 Eye Rule), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Endless 'bored-scrolling' (clicking random videos even when not enjoying them) is a sign to...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Put the device down and do something active or creative!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Scroll faster.",
+                "isCorrect": false,
+                "wrongHintBrief": "Unplug and recharge!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Smart self-check!"
+          }
+        },
+        {
+          "id": "c-4ict6-5-2",
+          "conceptTag": "realistic-habit",
+          "conceptLabel": "Picking Realistic Habits",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-hab",
+          "oaId": "LO 3",
+          "saberBasico": "Setting realistic tech limits",
+          "prompt": "You want to write a **Personal Tech Habits Plan** you can actually keep until Block 8 (end of Year 4). Which goal is MOST realistic?",
+          "contextCard": {
+            "badge": "Goal Setting",
+            "title": "Block 6 Product",
+            "body": "Specific + doable beats impossible!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Turn off screens 30 min before bed and take a 5-min stretch break after every 30 min of gaming.'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Never touch a computer or TV ever again for 10 years.'",
+              "isCorrect": false,
+              "wrongHintBrief": "You use Chromebooks at school—set realistic balance!"
+            }
+          ],
+          "positiveFeedback": "SMART goal! Realistic habits actually stick.",
+          "missionConnection": "We'll check this goal in Block 8!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-5-2-1",
+              "stepTitle": "Step 1 · Why realistic?",
+              "question": "Why avoid '0 screens for 10 years'?",
+              "clue": "Impossible.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Impossible goals get broken on Day 1; realistic habits stick!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Too easy.",
+                  "isRightDirection": false,
+                  "feedback": "Realistic = sustainable!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Picking Realistic Habits), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Device-free family meals help everyone...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Connect, talk, and enjoy food together!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Feel bored.",
+                "isCorrect": false,
+                "wrongHintBrief": "Great connection time!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Balance wins!"
+          }
+        },
+        {
+          "id": "c-4ict6-5-3",
+          "conceptTag": "carpool-35",
+          "conceptLabel": "Carpool: Media and Feelings",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-hab",
+          "oaId": "LO 3",
+          "saberBasico": "Connecting habits to mood",
+          "prompt": "How do you usually feel after an hour of outdoor play compared to an hour of non-stop scrolling?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Mood check",
+            "body": "Notice the difference!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "More energised and refreshed after moving/playing outside!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Exactly the same.",
+              "isCorrect": false,
+              "wrongHintBrief": "Movement boosts mood and energy!"
+            }
+          ],
+          "positiveFeedback": "Listen to that energy boost!",
+          "missionConnection": "Share at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-5-3-1",
+              "stepTitle": "Step 1 · Movement + mood",
+              "question": "Why does outdoor play boost mood?",
+              "clue": "Fresh air & movement.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Physical movement and fresh air recharge your brain.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Recharges your brain!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Media and Feelings), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Tech is best when YOU control it, not when it controls you?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "You're in charge!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "In charge!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Balance",
+        "prompt": "What signal tells YOUR body it's time for a screen break?"
+      },
+      "sessionsRef": "Session 35 · Weeks 16–18",
+      "phase": "Block 6 · Session 35",
+      "introStory": "Notice how your eyes, brain, and mood feel after 20 minutes vs. 2 hours on a screen. Let's design habits that feel great!",
+      "helperPoster": {
+        "title": "Screen Balance Clues",
+        "subtitle": "Signals it's time to unplug:",
+        "items": [
+          {
+            "label": "Eyes",
+            "detail": "Tired or dry eyes → 20-20-20 rule!"
+          },
+          {
+            "label": "Mood",
+            "detail": "Irritable or bored-scrolling → move outside!"
+          },
+          {
+            "label": "Sleep",
+            "detail": "Screens off 30–60 min before bed."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Physical screen breaks; Setting realistic tech limits; Connecting habits to mood"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "Healthy Tech Habits & Our Feelings (Part 2)",
+      "subtitle": "Finalise your Personal Healthy Tech Habits Plan (to revisit in Block 8) and unlock the Studio!",
+      "accentColor": "teal",
+      "icon": "CheckCircle2",
+      "criterionIds": [
+        "4.6-hab",
+        "4.6-rep"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict6-6-1",
+          "conceptTag": "tech-plan-check",
+          "conceptLabel": "Checking Your Plan",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-hab",
+          "oaId": "LO 3",
+          "saberBasico": "Finalising personal tech plan",
+          "prompt": "Which Personal Tech Habits Plan is ready for your Year 4 portfolio (and Block 8 review)?",
+          "contextCard": {
+            "badge": "Plan Review",
+            "title": "Block 6 Product",
+            "body": "Specific, balanced, and checkable."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "3 specific habits (eye breaks, no screens before bed, outdoor time first) with a way to check weekly.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'I will think about maybe doing something.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Make it specific and checkable!"
+            }
+          ],
+          "positiveFeedback": "Clear, checkable, and healthy! Future-you in Block 8 will be proud.",
+          "missionConnection": "Save your plan for Block 8.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-6-1-1",
+              "stepTitle": "Step 1 · Checkable habits",
+              "question": "Why make habits specific (e.g. '30 min before bed')?",
+              "clue": "Easy to check.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "In Block 8 you can honestly answer Yes or No!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Harder to read.",
+                  "isRightDirection": false,
+                  "feedback": "Specific = checkable!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Checking Your Plan), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you slip up on your plan one day, what should you do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Notice it kindly and restart tomorrow!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Quit forever.",
+                "isCorrect": false,
+                "wrongHintBrief": "Just restart!"
+              }
+            ],
+            "positiveFeedback": "Growth mindset!",
+            "socraticMiniHint": "Keep going!"
+          }
+        },
+        {
+          "id": "c-4ict6-6-2",
+          "conceptTag": "block6-recap",
+          "conceptLabel": "Relationships & Balance Recap",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-rep",
+          "oaId": "LO 2",
+          "saberBasico": "Synthesising Block 6",
+          "prompt": "How do M.E.N.D., Online Reputation, and Healthy Tech Habits work together?",
+          "contextCard": {
+            "badge": "Block 6 Complete",
+            "title": "Full picture",
+            "body": "Citizenship + Coding next!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "They help us repair friendships, earn trust, and stay balanced before we start Scratch coding in Block 7!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "They don't connect.",
+              "isCorrect": false,
+              "wrongHintBrief": "All 3 build healthy digital life!"
+            }
+          ],
+          "positiveFeedback": "Woohoo! Citizenship Blocks 1–6 complete—Experience CS Scratch coding is next!",
+          "missionConnection": "Ready for the Studio!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-6-2-1",
+              "stepTitle": "Step 1 · Looking ahead",
+              "question": "What exciting unit comes next after Block 6?",
+              "clue": "Experience CS!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Block 7: Experience CS (The Me Project, Digit Dash, Logic and Lore)!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Scratch coding!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Relationships & Balance Recap), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to unlock the **Relationships & Balance Studio**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's review!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Awesome!"
+          }
+        },
+        {
+          "id": "c-4ict6-6-3",
+          "conceptTag": "carpool-36",
+          "conceptLabel": "Carpool: Setting Limits",
+          "type": "multiple_choice",
+          "typeLabel": "Relationships & Balance",
+          "criterionId": "4.6-hab",
+          "oaId": "LO 3",
+          "saberBasico": "Sharing tech plan at home",
+          "prompt": "Why is sharing your Personal Tech Habits Plan with your family helpful?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Family support",
+            "body": "Teamwork at home."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Family can cheer you on and practice device-free times together!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "So they laugh at you.",
+              "isCorrect": false,
+              "wrongHintBrief": "Family supports healthy habits!"
+            }
+          ],
+          "positiveFeedback": "Great family teamwork!",
+          "missionConnection": "Share your plan tonight!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict6-6-3-1",
+              "stepTitle": "Step 1 · Family team",
+              "question": "How does family help with screen limits?",
+              "clue": "Support.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Everyone doing device-free dinner makes it easy and fun.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Doesn't help.",
+                  "isRightDirection": false,
+                  "feedback": "Teamwork!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict6-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Setting Limits), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict6-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "All set for Block 6?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Tech Balance",
+        "prompt": "Write your #1 Healthy Tech Habit that you will check again in Block 8!"
+      },
+      "sessionsRef": "Session 36 · Weeks 16–18",
+      "phase": "Block 6 · Session 36",
+      "introStory": "Lock in 3 realistic habits today—in Block 8 (Sessions 55–60), YOU will check whether you kept them!",
+      "helperPoster": {
+        "title": "My Tech Habits Plan",
+        "subtitle": "Pick 3 concrete habits for Term 3:",
+        "items": [
+          {
+            "label": "1. Time Limit",
+            "detail": "e.g. Max ___ min of games on school days."
+          },
+          {
+            "label": "2. Sleep & Meals",
+            "detail": "No screens at dinner / 30 min before bed."
+          },
+          {
+            "label": "3. Active Break",
+            "detail": "20-20-20 eye breaks + outdoor play daily."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Finalising personal tech plan; Synthesising Block 6; Sharing tech plan at home"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Digital Relationships & Balance Studio",
+    "subtitle": "Choose your plan format and focus, and review your 3 Block 6 skills.",
+    "intro": "Welcome to the 4-ICT-6 Studio! Review your M.E.N.D. repair steps, Online Reputation, and Personal Healthy Tech Habits Plan.",
+    "formats": [
+      {
+        "id": "tech-plan",
+        "title": "Personal Tech Habits Plan",
+        "subtitle": "3 measurable habits to check in Block 8",
+        "icon": "Clock",
+        "strengths": "Trackable self-management."
+      },
+      {
+        "id": "mend-card",
+        "title": "M.E.N.D. & Reputation Card",
+        "subtitle": "Sincere apology & responsibility guide",
+        "icon": "HeartHandshake",
+        "strengths": "Supports kind friendships."
+      },
+      {
+        "id": "family-plan",
+        "title": "Family Balance Agreement",
+        "subtitle": "Shared device-free meals & bedtime rules",
+        "icon": "Users",
+        "strengths": "Great Carpool link."
+      }
+    ],
+    "topics": [
+      {
+        "id": "u6-mend",
+        "title": "M.E.N.D.ing Online Hurts",
+        "globalHook": "Mistakes happen; sincere repair builds trust.",
+        "personalHook": "Apologise without excuses and do better.",
+        "badge": "Friendships",
+        "emoji": "🩹"
+      },
+      {
+        "id": "u6-rep",
+        "title": "My Trustworthy Reputation",
+        "globalHook": "Daily kindness shapes how peers see us.",
+        "personalHook": "Credit creators and stop rumours.",
+        "badge": "Reputation",
+        "emoji": "⭐"
+      },
+      {
+        "id": "u6-hab",
+        "title": "My 3 Healthy Tech Habits",
+        "globalHook": "Balanced screens protect sleep and mood.",
+        "personalHook": "20-20-20 eye breaks + screens off before bed.",
+        "badge": "Balance",
+        "emoji": "⚖️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-46-1",
+        "order": 1,
+        "title": "M.E.N.D.ing Friendships (S31–S32)",
+        "instruction": "Check your repair approach:",
+        "rubricDimensionId": "rub-mend",
+        "criterionId": "4.6-mend",
+        "tip": "Level 4: pauses, apologises sincerely without excuses, listens, and changes behaviour.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Full M.E.N.D.: sincere apology + listens + changes behaviour",
+            "previewText": "I pause, own my mistake without 'sorry IF' excuses, listen to my friend's feelings, and do better next time.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Mature friendship repair.",
+            "imageSvgId": "g4-mend",
+            "attribution": "4-ICT-6 Studio · M.E.N.D. Pro"
+          },
+          {
+            "id": "s1-3",
+            "label": "Apologises sincerely without blame",
+            "previewText": "I say sorry directly and avoid blaming my friend.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also follow through with action for Level 4.",
+            "imageSvgId": "g4-mend",
+            "attribution": "4-ICT-6 Studio · Sincere Sorry"
+          },
+          {
+            "id": "s1-2",
+            "label": "Gives quick 'Sorry IF' excuses",
+            "previewText": "I say 'Sorry if you got mad' while making excuses.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Drop 'if' and own your action!",
+            "imageSvgId": "g4-rep",
+            "attribution": "4-ICT-6 Studio · Drop excuses"
+          },
+          {
+            "id": "s1-1",
+            "label": "Blames others or refuses to apologise",
+            "previewText": "I blame my friend when I mess up.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Practice M.E.N.D.!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Practice M.E.N.D."
+          }
+        ]
+      },
+      {
+        "id": "sim-46-2",
+        "order": 2,
+        "title": "Online Reputation (S33–S34)",
+        "instruction": "Check your digital integrity:",
+        "rubricDimensionId": "rub-rep",
+        "criterionId": "4.6-rep",
+        "tip": "Level 4: kind daily comments, credits creators, refuses rumours, protects friends' reputations.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Kind + credits creators + stops rumours + protects friends",
+            "previewText": "I leave kind comments, credit sprites/art, refuse to forward rumours, and protect friends' privacy.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Trusted digital citizen.",
+            "imageSvgId": "g4-rep",
+            "attribution": "4-ICT-6 Studio · Reputation"
+          },
+          {
+            "id": "s2-3",
+            "label": "Acts responsibly and avoids rumours",
+            "previewText": "I treat people kindly online and don't spread rumours.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also credit creators consistently for Level 4.",
+            "imageSvgId": "g4-rep",
+            "attribution": "4-ICT-6 Studio · Responsible"
+          },
+          {
+            "id": "s2-2",
+            "label": "Thinks comments don't affect reputation",
+            "previewText": "I am careful with big posts, though careless in comments.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Comments shape reputation too!",
+            "imageSvgId": "g4-hab",
+            "attribution": "4-ICT-6 Studio · Check comments"
+          },
+          {
+            "id": "s2-1",
+            "label": "Copies without credit or forwards rumours",
+            "previewText": "I erase names or forward gossip.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Credit creators and stop rumours!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Integrity"
+          }
+        ]
+      },
+      {
+        "id": "sim-46-3",
+        "order": 3,
+        "title": "Healthy Tech Habits Plan (S35–S36)",
+        "instruction": "Check your personal tech plan:",
+        "rubricDimensionId": "rub-hab",
+        "criterionId": "4.6-hab",
+        "tip": "Level 4: 3 specific, realistic habits (20-20-20, bedtime, outdoor play) ready to review in Block 8.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "3 specific, realistic habits ready for Block 8 check-in",
+            "previewText": "My plan sets 3 clear habits (20-20-20 breaks, screens off 30 min before bed, outdoor play first) that I'll review in Block 8!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Balanced and trackable.",
+            "imageSvgId": "g4-hab",
+            "attribution": "4-ICT-6 Studio · Tech Plan"
+          },
+          {
+            "id": "s3-3",
+            "label": "2–3 realistic daily habits",
+            "previewText": "I set realistic screen limits for school days.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Make them weekly-checkable for Block 8 for Level 4.",
+            "imageSvgId": "g4-hab",
+            "attribution": "4-ICT-6 Studio · Healthy Limits"
+          },
+          {
+            "id": "s3-2",
+            "label": "Vague wish ('use screens less')",
+            "previewText": "My plan has no specific time or rule.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add specific rules like '30 min before bed'!",
+            "imageSvgId": "g4-mend",
+            "attribution": "4-ICT-6 Studio · Be specific"
+          },
+          {
+            "id": "s3-1",
+            "label": "No limits or impossible rule",
+            "previewText": "I have no plan or wrote '0 screens for 10 years'.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Pick 2–3 realistic habits!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Set realistic plan"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 36 · 4-ICT-6 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 skills of Unit 6:",
+      "dianaAxes": [
+        {
+          "id": "diana-mend",
+          "label": "M.E.N.D.ing friendships"
+        },
+        {
+          "id": "diana-rep",
+          "label": "Online reputation & integrity"
+        },
+        {
+          "id": "diana-hab",
+          "label": "Personal tech habits plan"
+        }
+      ],
+      "exitTicketPrompt": "Which habit from your Tech Plan will you check again in Block 8?",
+      "exitTicketChoices": [
+        "Take 20-20-20 eye breaks and stretch during Chromebook/screen time.",
+        "Turn off screens 30 minutes before sleep.",
+        "Keep family meals device-free.",
+        "Apologise sincerely with M.E.N.D. if I ever hurt a friend online."
+      ]
+    }
+  }
+}

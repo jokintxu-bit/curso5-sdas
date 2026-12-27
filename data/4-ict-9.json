@@ -1,0 +1,2435 @@
+{
+  "id": "4-ict-9",
+  "code": "4-ICT-9",
+  "title": "Logic and Lore (Experience CS 4.3)",
+  "subtitle": "Code a hero survival adventure with stats (`health`), power-ups, `if / else` fate conditionals—and an optional 3D hero token!",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "4.º de Primaria · Year 4",
+  "trimester": "Term 3 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Experience CS (Raspberry Pi Foundation) · Conditionals & Stats",
+  "mission": {
+    "badge": "Mission 4-ICT-9 · Experience CS 4.3",
+    "headline": "Build 'Logic and Lore'—a Survival Adventure with Stats & `if / else` Fate (+ Optional 3D Hero Token)!",
+    "contextStory": "Welcome to Experience CS 4.3! Combine storytelling (Lore) with programming logic (Logic): design a Hero sprite, track `health` and `energy` variables, code collectible Power-Ups and Hazards, use `if / else` conditionals to decide your hero's ending, balance the game—and optionally model a 3D Hero Token in Tinkercad for our 3D printer!",
+    "challengeQuestion": "How do stat variables, power-ups, and `if / else` conditionals work together to decide the ending of a survival story?",
+    "finalProductTitle": "Playable Scratch 'Logic and Lore' Survival Game (+ Optional 3D Hero Token)",
+    "finalProductDescription": "A story-driven Scratch survival game with `health`/`energy` stats, positive & negative power-ups, `if/else` win/lose endings, balanced difficulty, and an optional 3D-printed Tinkercad hero token.",
+    "emotionalPause": "Testing survival stories means losing sometimes during playtesting! Use bugs and 'Game Over' tests to tune your story's balance.",
+    "campBaseNote": "Complete all 6 stations (Sessions 49–54) to unlock the Logic and Lore Studio."
+  },
+  "glossary": [
+    {
+      "term": "Stats (`health` / `energy`)",
+      "definition": "Variables representing your hero's condition (e.g. `health` starts at `100`).",
+      "example": "`set [health v] to (100)` at Green Flag.",
+      "supportNote": "ES: Estadísticas del personaje (`vida` / `energía`)"
+    },
+    {
+      "term": "Power-Up",
+      "definition": "An item (potion, shield, apple) that boosts a hero's stats when collected.",
+      "example": "Touching `Apple` runs `change [health v] by (20)` and hides the apple.",
+      "supportNote": "ES: Objeto potenciador (Power-up)"
+    },
+    {
+      "term": "Conditional (`if / else`)",
+      "definition": "A Selection block that checks a condition (`health > 0`) and picks ONE of two outcomes.",
+      "example": "`if <(health) > (0)> then broadcast [Win v] else broadcast [GameOver v]`.",
+      "supportNote": "ES: Condicional (`Si / Si no`)"
+    },
+    {
+      "term": "Game Balance",
+      "definition": "Making sure there are enough power-ups vs. hazards so the hero has a fair chance to survive!",
+      "example": "If hazards deal -50 and there are 0 healing potions, the game is unfair.",
+      "supportNote": "ES: Equilibrio del juego"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "EXP-CS",
+      "code": "EXP-CS",
+      "title": "Experience CS · Selection & Variables",
+      "description": "Use stat variables, power-ups, and `if/else` selection to drive branching game outcomes.",
+      "officialText": "Experience CS 4.3 (Raspberry Pi Foundation): Build Logic and Lore using stats and conditionals."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Narrative & Systems Thinking",
+      "description": "Connect hero lore to balanced stat mechanics and fair outcomes.",
+      "officialText": "IB PYP ATL: Systems thinking, narrative creativity, and iterative debugging."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Programming & 3D Maker Extension",
+      "description": "Debug conditional survival games and optionally model a 3D hero token in Tinkercad.",
+      "officialText": "LOMLOE CD (4.º Primaria): Program conditional logic and create optional 3D CAD tokens."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.9-stat",
+      "competencyId": "EXP-CS",
+      "oaId": "LO 1 · Hero Lore & Stats",
+      "oaTitle": "Design a hero story and manage `health`/`energy` variables",
+      "saberBasico": "Hero sprite + lore intro, resetting `health=100` (and `energy`) on Green Flag, and power-ups.",
+      "block": "Experience CS 4.3 · S49–51",
+      "descriptors": [
+        "STEM1",
+        "CD3"
+      ],
+      "classroomRisk": "Forgetting to `show` collected power-ups again on Green Flag or resetting `health` to 0.",
+      "teacherInterventionTip": "Check Green Flag resets: `health=100` AND `show` on every power-up!"
+    },
+    {
+      "id": "4.9-cond",
+      "competencyId": "EXP-CS",
+      "oaId": "LO 2 · Conditional Fate (`if / else`)",
+      "oaTitle": "Use `if / else` to determine win/lose endings from stats",
+      "saberBasico": "Checking `<(health) > (0)>` (or `<= 0`) with `if/else` to trigger distinct endings.",
+      "block": "Experience CS 4.3 · S52",
+      "descriptors": [
+        "STEM1",
+        "STEM2"
+      ],
+      "classroomRisk": "Checking `if <(health) = (0)>` when health drops from 10 by -20 to `-10` (skips 0!).",
+      "teacherInterventionTip": "Always use `<(health) < (1)>` or `<(health) > (0)>` instead of `= 0`!"
+    },
+    {
+      "id": "4.9-bal",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 3 · Narrative Polish, Balance & 3D Token",
+      "oaTitle": "Debug & balance survival odds (+ optional 3D hero token)",
+      "saberBasico": "Playtesting power-up vs. hazard balance, clear endings, and optional Z=0 3D hero token.",
+      "block": "Experience CS 4.3 · S53–54",
+      "descriptors": [
+        "CD3",
+        "CPSAA4",
+        "CCEC3"
+      ],
+      "classroomRisk": "Too many hazards so every player loses in 3 seconds.",
+      "teacherInterventionTip": "Playtest twice: can a careful player reach the Good Ending?"
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-stat",
+      "criterionId": "4.9-stat",
+      "dimension": "Hero Lore, Stats & Power-Ups (S49–S51)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "No hero story or no working stat variable."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Stats exist, though power-ups or Green Flag resets miss."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Clear hero lore, `health` resets cleanly, and power-ups modify stats."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Rich lore, 2 stats (`health` + `energy`), clean power-up hide/show resets."
+        }
+      ]
+    },
+    {
+      "id": "rub-cond",
+      "criterionId": "4.9-cond",
+      "dimension": "Conditional Fate `if / else` (S52)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "No conditional ending."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Checks `= 0` (breaks on negative health) or misses `else`."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Uses `if <(health) > (0)> then ... else ...` cleanly."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Smart `< 1` / `> 0` conditional logic triggering dramatic Win and Try-Again endings."
+        }
+      ]
+    },
+    {
+      "id": "rub-bal",
+      "criterionId": "4.9-bal",
+      "dimension": "Balance, Debugging & 3D Token (S53–S54)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Impossible to win or unfixed replay bugs."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Playable, though stats feel unbalanced."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Balanced survival odds, debugged replay, and clear showcase."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Polished narrative + fair balance + saved for Block 8 (+ optional 3D hero token)!"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Diseño del héroe",
+      "subtitle": "Create your Hero sprite, setting, and opening lore before coding stats.",
+      "accentColor": "indigo",
+      "icon": "Shield",
+      "criterionIds": [
+        "4.9-stat"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict9-1-1",
+          "conceptTag": "hero-lore",
+          "conceptLabel": "Connecting Lore to Gameplay",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-stat",
+          "oaId": "LO 1",
+          "saberBasico": "Designing hero and quest lore",
+          "prompt": "Which opening lore sets up a clear **survival** quest in Scratch?",
+          "contextCard": {
+            "badge": "Story Intro",
+            "title": "Session 49",
+            "body": "Give the player a clear goal."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Help Astra the Explorer cross the Volcano Valley! Grab Water Flasks (+20 health) and dodge Lava Rocks (-25)!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Hi, here is a cat sitting on a white screen.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Give the hero a world and a quest!"
+            }
+          ],
+          "positiveFeedback": "Awesome quest hook! Players immediately know what to collect and dodge.",
+          "missionConnection": "Write a 2-line intro for your hero.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-1-1-1",
+              "stepTitle": "Step 1 · Clear quest",
+              "question": "What makes Astra's intro engaging?",
+              "clue": "Goal + stakes.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Tells you who the hero is, where they are, and how to survive.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "White screen.",
+                  "isRightDirection": false,
+                  "feedback": "Give clear stakes!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Connecting Lore to Gameplay), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Which backdrop fits a space survival quest best?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Stars / Nebula / Moon backdrop!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Blank white screen.",
+                "isCorrect": false,
+                "wrongHintBrief": "Pick a matching backdrop!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "World-building!"
+          }
+        },
+        {
+          "id": "c-4ict9-1-2",
+          "conceptTag": "hero-costumes",
+          "conceptLabel": "Visual Hero States",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-stat",
+          "oaId": "LO 1",
+          "saberBasico": "Using costumes to show hero state",
+          "prompt": "How can costumes make your hero's `health` feel alive on Stage?",
+          "contextCard": {
+            "badge": "Visual Feedback",
+            "title": "Hero costumes",
+            "body": "Show don't just tell!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Give the Hero a confident costume when `health > 50` and a tired/dizzy costume when low!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Never change anything.",
+              "isCorrect": false,
+              "wrongHintBrief": "Costumes add awesome feedback!"
+            }
+          ],
+          "positiveFeedback": "Creative game polish!",
+          "missionConnection": "Add 2 hero costumes if you'd like.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-1-2-1",
+              "stepTitle": "Step 1 · Why 2 costumes?",
+              "question": "What does a tired costume show the player?",
+              "clue": "Low health!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Instant visual warning to grab a healing power-up!",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Visual warning!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Visual Hero States), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Remember to reset your Hero's starting costume and position under...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`when green flag clicked`!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nowhere.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always reset on Green Flag!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Clean start!"
+          }
+        },
+        {
+          "id": "c-4ict9-1-3",
+          "conceptTag": "controls-reuse",
+          "conceptLabel": "Reusing Skills from Digit Dash",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-stat",
+          "oaId": "LO 1",
+          "saberBasico": "Transferring Scratch skills",
+          "prompt": "In **4-ICT-8**, you learned arrow-key movement. Can you reuse that exact pattern for your Hero in **Logic and Lore**?",
+          "contextCard": {
+            "badge": "Skill Transfer",
+            "title": "Building on 4.2",
+            "body": "Real coders reuse patterns!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! `change x/y by (10)` works great for moving your Hero.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No, arrow keys stopped working.",
+              "isCorrect": false,
+              "wrongHintBrief": "Reuse your clean movement code!"
+            }
+          ],
+          "positiveFeedback": "Smart coder! Skills stack unit by unit.",
+          "missionConnection": "Wire up your Hero's controls.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-1-3-1",
+              "stepTitle": "Step 1 · Reusing patterns",
+              "question": "Why is reusing movement patterns smart?",
+              "clue": "Faster & reliable.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Saves time and lets you focus on new stats and conditionals.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Cheating.",
+                  "isRightDirection": false,
+                  "feedback": "Every programmer reuses patterns!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Reusing Skills from Digit Dash), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Hero sprite + quest ready?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Designing now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Have fun!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Let's add stats!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Hero Lore",
+        "prompt": "Who is your hero, and what quest are they trying to survive?"
+      },
+      "sessionsRef": "Session 49 · Weeks 25–27",
+      "phase": "Experience CS 4.3 · Session 49",
+      "introStory": "Every legend begins with a hero and a quest! Is your hero crossing a frozen mountain, a coral reef, or a space station?",
+      "helperPoster": {
+        "title": "Hero & Lore Blueprint",
+        "subtitle": "Plan 3 things for your hero:",
+        "items": [
+          {
+            "label": "1. Hero Sprite",
+            "detail": "Custom character + 2 poses (healthy vs. tired)."
+          },
+          {
+            "label": "2. Quest Goal",
+            "detail": "What must the hero survive or reach?"
+          },
+          {
+            "label": "3. Setting",
+            "detail": "Matching Backdrop + short 2-line intro!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Designing hero and quest lore; Using costumes to show hero state; Transferring Scratch skills"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Estadísticas del personaje",
+      "subtitle": "Use variables for `health` (and `energy`) and reset them cleanly at the start.",
+      "accentColor": "emerald",
+      "icon": "Heart",
+      "criterionIds": [
+        "4.9-stat"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict9-2-1",
+          "conceptTag": "health-100",
+          "conceptLabel": "Starting Health = 100",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-stat",
+          "oaId": "LO 1",
+          "saberBasico": "Initialising health variable to 100",
+          "prompt": "You set `health` to `0` under `when green flag clicked`, and your Hero dies in 0.1 seconds! Why?",
+          "contextCard": {
+            "badge": "Bug Report",
+            "title": "Instant Game Over",
+            "body": "Survival stats start FULL, not empty!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`health` should start at `100` (`set [health v] to (100)`), not `0`!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because `health` must start at `-50`.",
+              "isCorrect": false,
+              "wrongHintBrief": "Start at `100`!"
+            }
+          ],
+          "positiveFeedback": "Spot on! `score` starts at `0`; `health` starts at `100`.",
+          "missionConnection": "Check your Green Flag stat reset.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-2-1-1",
+              "stepTitle": "Step 1 · Score vs. Health",
+              "question": "Why does `score` start at 0 while `health` starts at 100?",
+              "clue": "Empty vs. full.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "You earn score from 0 up; you protect health from 100 down.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No difference.",
+                  "isRightDirection": false,
+                  "feedback": "Starts full at 100!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Starting Health = 100), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If a Lava Rock hits your Hero, which block reduces `health` by 25?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "`change [health v] by (-25)`.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "`set [health v] to (25)`.",
+                "isCorrect": false,
+                "wrongHintBrief": "`change by (-25)` subtracts 25!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Clean stat math!"
+          }
+        },
+        {
+          "id": "c-4ict9-2-2",
+          "conceptTag": "max-cap",
+          "conceptLabel": "Optional Max Health Cap",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-stat",
+          "oaId": "LO 1",
+          "saberBasico": "Preventing health > 100",
+          "prompt": "Suppose `health` is `95` and your Hero grabs a `+20` healing potion (`health` becomes `115`). How can you cap `health` at `100`?",
+          "contextCard": {
+            "badge": "Pro Polish",
+            "title": "Capping at 100",
+            "body": "One tiny `if` block keeps stats tidy!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`if <(health) > (100)> then set [health v] to (100)`!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Delete the potion.",
+              "isCorrect": false,
+              "wrongHintBrief": "Just cap it at 100!"
+            }
+          ],
+          "positiveFeedback": "Pro RPG designer move!",
+          "missionConnection": "Try capping `health` at 100 if you want extra polish.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-2-2-1",
+              "stepTitle": "Step 1 · How the cap works",
+              "question": "When `health` reaches 115, is `<(health) > (100)>` true?",
+              "clue": "Yes!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "So Scratch sets it neatly back to `100`.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No.",
+                  "isRightDirection": false,
+                  "feedback": "Yes—115 > 100!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Optional Max Health Cap), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Keeping `health` visible on Stage helps players...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Plan when to dodge or grab a power-up!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Lose faster.",
+                "isCorrect": false,
+                "wrongHintBrief": "Players need to see their health!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great!"
+          }
+        },
+        {
+          "id": "c-4ict9-2-3",
+          "conceptTag": "two-stats",
+          "conceptLabel": "Using Two Stats",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-stat",
+          "oaId": "LO 1",
+          "saberBasico": "Managing health and energy",
+          "prompt": "If your Hero has `health` AND `energy`, what could `energy` control?",
+          "contextCard": {
+            "badge": "Dual Stats",
+            "title": "Design idea",
+            "body": "Give `energy` a real role."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Sprinting fast or activating a temporary shield when `energy > 10`!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Nothing at all.",
+              "isCorrect": false,
+              "wrongHintBrief": "Give every variable a job!"
+            }
+          ],
+          "positiveFeedback": "Awesome RPG mechanics!",
+          "missionConnection": "Keep variables purposeful.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-2-3-1",
+              "stepTitle": "Step 1 · Purposeful stats",
+              "question": "Why only add variables you actually use?",
+              "clue": "Clean code.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Unused variables clutter the Stage.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To look busy.",
+                  "isRightDirection": false,
+                  "feedback": "Every stat needs a job!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Using Two Stats), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Stats resetting cleanly on Green Flag?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Checking now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Test twice!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Power-ups next!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Stats",
+        "prompt": "What starting value did you choose for `health` (and `energy` if used)?"
+      },
+      "sessionsRef": "Session 50 · Weeks 25–27",
+      "phase": "Experience CS 4.3 · Session 50",
+      "introStory": "In Digit Dash, `score` started at 0 and went UP. In Logic and Lore, `health` starts at `100`!",
+      "helperPoster": {
+        "title": "Hero Stats Setup",
+        "subtitle": "Different from `score`!",
+        "items": [
+          {
+            "label": "Reset `health`",
+            "detail": "`set [health v] to (100)` under Green Flag!"
+          },
+          {
+            "label": "Optional `energy`",
+            "detail": "`set [energy v] to (50)` for special moves!"
+          },
+          {
+            "label": "Hazard Hit",
+            "detail": "`change [health v] by (-25)` when touching danger."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Initialising health variable to 100; Preventing health > 100; Managing health and energy"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Power-ups",
+      "subtitle": "Program collectible Power-Ups that heal/boost stats, hide when grabbed, and reappear on Green Flag!",
+      "accentColor": "amber",
+      "icon": "Zap",
+      "criterionIds": [
+        "4.9-stat"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict9-3-1",
+          "conceptTag": "powerup-show",
+          "conceptLabel": "The Disappearing Power-Up Bug",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-stat",
+          "oaId": "LO 1",
+          "saberBasico": "Showing hidden power-ups on replay",
+          "prompt": "You ate the Healing Apple (`hide`) in Game #1. In Game #2, you click Green Flag, and the Apple is GONE forever! Why?",
+          "contextCard": {
+            "badge": "Bug Report",
+            "title": "Missing power-up on replay",
+            "body": "Hidden sprites stay hidden unless told to `show`."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "You forgot to put `show` under `when green flag clicked` on the Apple sprite!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because apples expire in Scratch.",
+              "isCorrect": false,
+              "wrongHintBrief": "Add `show` under Green Flag!"
+            }
+          ],
+          "positiveFeedback": "Replay bug squashed! Every `hide` needs a matching `show` at start.",
+          "missionConnection": "Test collecting + replaying!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-3-1-1",
+              "stepTitle": "Step 1 · `hide` needs `show`",
+              "question": "What happens to a hidden sprite on the second Green Flag click?",
+              "clue": "Stays hidden!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Until a `show` block runs, it stays invisible.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Auto-shows.",
+                  "isRightDirection": false,
+                  "feedback": "Always add `show` at start!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The Disappearing Power-Up Bug), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Why is `hide` after touching a single-use Potion better than leaving it visible?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "So the Hero can't stand on one potion and heal to 10,000!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "To break the game.",
+                "isCorrect": false,
+                "wrongHintBrief": "`hide` makes it single-use!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Clean power-up!"
+          }
+        },
+        {
+          "id": "c-4ict9-3-2",
+          "conceptTag": "powerup-variety",
+          "conceptLabel": "Creative Power-Ups",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-stat",
+          "oaId": "LO 1",
+          "saberBasico": "Positive vs. tricky power-ups",
+          "prompt": "Which power-up adds fun strategy to Logic and Lore?",
+          "contextCard": {
+            "badge": "Game Design",
+            "title": "Power-up ideas",
+            "body": "Think risk vs. reward."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A Speed Berry (`energy +20`) or Healing Flask (`health +25`) placed near a hazard!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A rock that does nothing.",
+              "isCorrect": false,
+              "wrongHintBrief": "Make power-ups exciting!"
+            }
+          ],
+          "positiveFeedback": "Risk vs. reward—true game design!",
+          "missionConnection": "Place power-ups thoughtfully.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-3-2-1",
+              "stepTitle": "Step 1 · Risk vs. reward",
+              "question": "Why put a healing potion near a hazard?",
+              "clue": "Exciting choice!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Player decides whether to risk the hazard for the heal.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Makes choices fun!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Creative Power-Ups), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If a hidden sprite is invisible, can it still be touched in Scratch?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—hidden sprites don't trigger `touching`!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes.",
+                "isCorrect": false,
+                "wrongHintBrief": "Hidden sprites stop colliding!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Super clean!"
+          }
+        },
+        {
+          "id": "c-4ict9-3-3",
+          "conceptTag": "hazard-cooldown",
+          "conceptLabel": "Hazard Touch Cooldown",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-stat",
+          "oaId": "LO 1",
+          "saberBasico": "Preventing instant-death hazard loops",
+          "prompt": "If your Hero touches a Lava Rock and loses `-25` health, why should you add `wait (1) secs` (or bounce back) after `change [health v] by (-25)`?",
+          "contextCard": {
+            "badge": "Hazard Bug",
+            "title": "Instant -100 death!",
+            "body": "Without a pause, `forever` subtracts -25 every frame!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "So one bump subtracts `-25` once instead of draining all 100 health in 0.2 seconds!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "To heal the Hero.",
+              "isCorrect": false,
+              "wrongHintBrief": "It prevents instant 4× damage!"
+            }
+          ],
+          "positiveFeedback": "Huge survival-game tip! `wait (1) secs` = fair invincibility frames.",
+          "missionConnection": "Add a short cooldown on hazards.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-3-3-1",
+              "stepTitle": "Step 1 · Why cooldown?",
+              "question": "Without `wait (1) secs`, how fast does `-25` drain `100`?",
+              "clue": "4 frames (~0.13s)!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "4 frames of overlap = instant Game Over!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "10 minutes.",
+                  "isRightDirection": false,
+                  "feedback": "Add `wait (1) secs`!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Hazard Touch Cooldown), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Power-ups and hazards working fairly?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Adding cooldown now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Great fix!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Conditionals next!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Power-Ups",
+        "prompt": "What power-up did you create, and how much does it change `health` or `energy`?"
+      },
+      "sessionsRef": "Session 51 · Weeks 25–27",
+      "phase": "Experience CS 4.3 · Session 51",
+      "introStory": "Watch out: if a healing apple hides when grabbed, will it come back when you click Green Flag to play again?",
+      "helperPoster": {
+        "title": "Power-Up Pattern",
+        "subtitle": "Put this on your Potion/Apple sprite:",
+        "items": [
+          {
+            "label": "1. Reset!",
+            "detail": "`when green flag clicked` → `show`!"
+          },
+          {
+            "label": "2. Wait/Check",
+            "detail": "`forever` → `if <touching [Hero v]?> then`"
+          },
+          {
+            "label": "3. Boost + Hide",
+            "detail": "`change [health v] by (20)` → `start sound` → `hide`!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Showing hidden power-ups on replay; Positive vs. tricky power-ups; Preventing instant-death hazard loops"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "Condicionales: decidir el destino",
+      "subtitle": "Use `if / else` conditionals (`health > 0` or `health < 1`) to trigger Win or Game Over endings!",
+      "accentColor": "rose",
+      "icon": "GitBranch",
+      "criterionIds": [
+        "4.9-cond"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict9-4-1",
+          "conceptTag": "lt1-vs-eq0",
+          "conceptLabel": "The `= 0` Conditional Trap",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-cond",
+          "oaId": "LO 2",
+          "saberBasico": "Using < 1 instead of = 0 for health",
+          "prompt": "Your Hero has `health = 10` and hits a `-25` Lava Rock, so `health` becomes `-15`. You coded `if <(health) = (0)> then broadcast [GameOver v]`. Why didn't Game Over trigger?!",
+          "contextCard": {
+            "badge": "Logic Bug",
+            "title": "`health = -15`, game keeps going!",
+            "body": "Compare `-15 = 0` vs `-15 < 1`."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`-15` does NOT equal `0`! Use `<(health) < (1)>` (or `not <(health) > (0)>`) so `0` AND negative numbers trigger Game Over!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because Scratch doesn't know negative numbers.",
+              "isCorrect": false,
+              "wrongHintBrief": "Scratch knows `-15`—it just isn't equal to `0`!"
+            }
+          ],
+          "positiveFeedback": "Master-level CS debugging! `< 1` catches `0` AND all negative numbers.",
+          "missionConnection": "Never use `= 0` for health checks!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-4-1-1",
+              "stepTitle": "Step 1 · Testing -15",
+              "question": "Is `-15 = 0` true or false?",
+              "clue": "False!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Is `-15 < 1` true or false? TRUE! So `< 1` catches it.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "True.",
+                  "isRightDirection": false,
+                  "feedback": "`-15 < 1` is TRUE!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The `= 0` Conditional Trap), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If `health` is `15` at the finish portal, is `<(health) > (0)>` true?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—Hero survives and wins!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "15 > 0 is TRUE!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Smart logic!"
+          }
+        },
+        {
+          "id": "c-4ict9-4-2",
+          "conceptTag": "if-else-fate",
+          "conceptLabel": "Two Endings with `if / else`",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-cond",
+          "oaId": "LO 2",
+          "saberBasico": "if/else branching endings",
+          "prompt": "When the Hero reaches the Castle Gate (or timer ends), `if <(health) > (0)> then broadcast [Win v] else broadcast [Lose v]`. What happens if `health` is `0`?",
+          "contextCard": {
+            "badge": "Trace `if / else`",
+            "title": "`health = 0`",
+            "body": "Check `<(0) > (0)>`."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`<0 > 0>` is FALSE, so Scratch runs the `else` branch (`broadcast [Lose v]`).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Hero wins anyway.",
+              "isCorrect": false,
+              "wrongHintBrief": "`0` is NOT greater than `0`!"
+            }
+          ],
+          "positiveFeedback": "Exact trace! `if / else` guarantees a clear ending.",
+          "missionConnection": "Give both endings a custom backdrop/message.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-4-2-1",
+              "stepTitle": "Step 1 · Boundary check",
+              "question": "Is `0 > 0` true?",
+              "clue": "False.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "0 equals 0, it is not greater than 0.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "True.",
+                  "isRightDirection": false,
+                  "feedback": "0 is not > 0!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Two Endings with `if / else`), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Can you combine TWO conditions with green **`and`** (e.g. `health > 0` AND `keys = 3`)?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! `and` makes awesome multi-condition endings.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Green `and` / `or` blocks work great!"
+              }
+            ],
+            "positiveFeedback": "Pro coder!",
+            "socraticMiniHint": "Level up!"
+          }
+        },
+        {
+          "id": "c-4ict9-4-3",
+          "conceptTag": "stop-end",
+          "conceptLabel": "Stopping Gameplay on Ending",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-cond",
+          "oaId": "LO 2",
+          "saberBasico": "Cleanly stopping scripts on Game Over",
+          "prompt": "When `GameOver` happens, what stops the hazards from keeping on chasing the Hero?",
+          "contextCard": {
+            "badge": "Ending Cleanly",
+            "title": "Stage / Hero",
+            "body": "Clean stop."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Switch to the Game Over backdrop, say the ending message, and run `stop [all v]`.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Leave all hazards running forever.",
+              "isCorrect": false,
+              "wrongHintBrief": "Stop cleanly on ending!"
+            }
+          ],
+          "positiveFeedback": "Polished game flow!",
+          "missionConnection": "Test both Win and Game Over paths.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-4-3-1",
+              "stepTitle": "Step 1 · Clean finish",
+              "question": "Which block stops all scripts once the ending message finishes?",
+              "clue": "`stop [all v]`.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Stops gameplay cleanly until Green Flag is clicked again.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "`forever`.",
+                  "isRightDirection": false,
+                  "feedback": "`stop all`!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Stopping Gameplay on Ending), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "`if / else` fate logic working for both endings?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Testing both now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Test Win and Lose!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Balance & polish next!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Logic",
+        "prompt": "Why is `<(health) < (1)>` safer than `<(health) = (0)>` for Game Over?"
+      },
+      "sessionsRef": "Session 52 · Weeks 25–27",
+      "phase": "Experience CS 4.3 · Session 52",
+      "introStory": "Now comes the 'Logic' in Logic and Lore: at the end (or when health runs out), `if / else` decides your Hero's fate!",
+      "helperPoster": {
+        "title": "Conditional Fate (`if / else`)",
+        "subtitle": "Avoid the `= 0` trap!",
+        "items": [
+          {
+            "label": "TRAP!",
+            "detail": "`if <(health) = (0)>` FAILS if health drops from 10 to `-15`!"
+          },
+          {
+            "label": "SAFE!",
+            "detail": "Use `if <(health) < (1)>` (for Game Over) or `<(health) > (0)>` (for Win)!"
+          },
+          {
+            "label": "2 Endings",
+            "detail": "`then` → Victory! | `else` → Try Again!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Using < 1 instead of = 0 for health; if/else branching endings; Cleanly stopping scripts on Game Over"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "Depuración y narrativa final",
+      "subtitle": "Balance power-ups vs. hazards and polish the narrative flow of Logic and Lore.",
+      "accentColor": "sky",
+      "icon": "Wrench",
+      "criterionIds": [
+        "4.9-bal"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict9-5-1",
+          "conceptTag": "balance-odds",
+          "conceptLabel": "Balancing Survival Odds",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-bal",
+          "oaId": "LO 3",
+          "saberBasico": "Tuning hazards vs. power-ups",
+          "prompt": "Playtesters lose in 3 seconds because there are 5 fast `-50` hazards and ZERO healing potions! What balances the game?",
+          "contextCard": {
+            "badge": "Playtest Report",
+            "title": "Impossible survival",
+            "body": "Compare damage vs. healing."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Reduce hazards to 2–3 slower ones (e.g. `-20` damage) and add 2 healing potions (`+25` health)!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Make hazards deal `-100` damage.",
+              "isCorrect": false,
+              "wrongHintBrief": "That makes it even more impossible!"
+            }
+          ],
+          "positiveFeedback": "Balanced designer! Challenging yet winnable = fun.",
+          "missionConnection": "Tune numbers after peer testing.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-5-1-1",
+              "stepTitle": "Step 1 · Fair challenge",
+              "question": "What makes a survival game exciting?",
+              "clue": "Winnable challenge.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Hard enough to be tense, fair enough to win with skill.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Instant death.",
+                  "isRightDirection": false,
+                  "feedback": "Fair challenge!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Balancing Survival Odds), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If the game is WAY too easy (nobody ever loses health), you can...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Slightly speed up 1 hazard or add 1 more obstacle.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Delete all hazards.",
+                "isCorrect": false,
+                "wrongHintBrief": "Add gentle challenge!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great balance!"
+          }
+        },
+        {
+          "id": "c-4ict9-5-2",
+          "conceptTag": "lore-polish",
+          "conceptLabel": "Polishing Ending Narratives",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-bal",
+          "oaId": "LO 3",
+          "saberBasico": "Connecting story endings to lore",
+          "prompt": "Which Win / Game Over messages fit **Logic and Lore** best?",
+          "contextCard": {
+            "badge": "Story Polish",
+            "title": "Narrative endings",
+            "body": "Match your hero's quest!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Win: 'Astra crossed Volcano Valley with `health` to spare!' | Lose: 'Astra ran out of strength—click Green Flag to try again!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Win: 'ok' | Lose: 'bye'",
+              "isCorrect": false,
+              "wrongHintBrief": "Match your lore!"
+            }
+          ],
+          "positiveFeedback": "Immersive storytelling! Logic and Lore united.",
+          "missionConnection": "Polish both ending screens.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-5-2-1",
+              "stepTitle": "Step 1 · Why story endings?",
+              "question": "Why write story-themed endings instead of 'ok'?",
+              "clue": "Immersion.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Completes the hero's journey and invites replay.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Shorter.",
+                  "isRightDirection": false,
+                  "feedback": "Completes the lore!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Polishing Ending Narratives), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Remember to test BOTH the Win ending AND the Game Over ending before showcase!",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—test every branch!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Only test Win.",
+                "isCorrect": false,
+                "wrongHintBrief": "Test both!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "QA pro!"
+          }
+        },
+        {
+          "id": "c-4ict9-5-3",
+          "conceptTag": "carpool-53",
+          "conceptLabel": "Replay Reset Check",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-bal",
+          "oaId": "LO 3",
+          "saberBasico": "Full replay verification",
+          "prompt": "After winning once, you click Green Flag. What 4 things MUST reset?",
+          "contextCard": {
+            "badge": "Replay Checklist",
+            "title": "2nd run test",
+            "body": "Check everything."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "`health = 100`, Start backdrop, Hero position/costume, and `show` on all Power-Ups!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Only the backdrop.",
+              "isCorrect": false,
+              "wrongHintBrief": "Reset all 4!"
+            }
+          ],
+          "positiveFeedback": "100% bug-free replay!",
+          "missionConnection": "Save your project!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-5-3-1",
+              "stepTitle": "Step 1 · 4 resets",
+              "question": "If Power-Ups don't `show` on run #2, can the player heal?",
+              "clue": "No!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "They'd stay hidden forever!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Reset all 4!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Replay Reset Check), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for final showcase (+ optional 3D Hero Token)?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Polishing now.",
+                "isCorrect": false,
+                "wrongHintBrief": "Almost there!"
+              }
+            ],
+            "positiveFeedback": "Onward!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Balancer",
+        "prompt": "How did you tune your game so it's neither too easy nor impossible?"
+      },
+      "sessionsRef": "Session 53 · Weeks 25–27",
+      "phase": "Experience CS 4.3 · Session 53",
+      "introStory": "If a player loses in 2 seconds with zero healing potions, the lore feels unfair! Let's balance and debug.",
+      "helperPoster": {
+        "title": "Survival Balance Check",
+        "subtitle": "Test these 3 things:",
+        "items": [
+          {
+            "label": "1. Fair Odds",
+            "detail": "Enough healing power-ups to survive if you play carefully."
+          },
+          {
+            "label": "2. Story Flow",
+            "detail": "Intro lore → Action → Clear Win / Try-Again ending."
+          },
+          {
+            "label": "3. 2× Replay",
+            "detail": "Green Flag resets `health=100`, backdrop, and `show`s power-ups!"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Tuning hazards vs. power-ups; Connecting story endings to lore; Full replay verification"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "Presentación del juego (+ Tótem 3D opcional)",
+      "subtitle": "Showcase Logic and Lore, save all 3 Experience CS links, and optionally model a 3D Hero Token!",
+      "accentColor": "teal",
+      "icon": "Trophy",
+      "criterionIds": [
+        "4.9-bal",
+        "4.9-cond"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict9-6-1",
+          "conceptTag": "3d-hero-token",
+          "conceptLabel": "Optional 3D Hero Token",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-bal",
+          "oaId": "LO 3",
+          "saberBasico": "Tinkercad 3D hero token design",
+          "prompt": "You finished early and want to design a miniature **3D Hero Token / Shield** in Tinkercad for our classroom 3D printer. Which setup prints cleanly?",
+          "contextCard": {
+            "badge": "3D Printer Extension",
+            "title": "Tinkercad CAD",
+            "body": "Flat base + grouped + mm scale."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Flat shield base on Z=0, emblem raised on top, sized ~45×45×5 mm, and Grouped (`Ctrl+G`) before `.stl` export.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Floating sword 8 mm in mid-air and 400 mm wide.",
+              "isCorrect": false,
+              "wrongHintBrief": "Keep Z=0, ≤60 mm, and grouped!"
+            }
+          ],
+          "positiveFeedback": "Maker pro! Ready for the 3D printer.",
+          "missionConnection": "Name your `.stl` clearly.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-6-1-1",
+              "stepTitle": "Step 1 · Clean 3D print",
+              "question": "Why keep size around 45 mm and Z=0?",
+              "clue": "Printable.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Fits print bed, prints fast, and sticks flat to the bed.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Clean print!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Optional 3D Hero Token), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "With 4-ICT-9 finished, how many Experience CS Scratch projects do you have for **4-ICT-10 (Portfolio)**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "All 3: The Me Project (4.1), Digit Dash (4.2), and Logic and Lore (4.3)!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Zero.",
+                "isCorrect": false,
+                "wrongHintBrief": "All 3 are ready!"
+              }
+            ],
+            "positiveFeedback": "Woohoo!",
+            "socraticMiniHint": "Trio complete!"
+          }
+        },
+        {
+          "id": "c-4ict9-6-2",
+          "conceptTag": "explain-cond",
+          "conceptLabel": "Explaining `if / else` Simply",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-cond",
+          "oaId": "LO 2",
+          "saberBasico": "Explaining conditionals to classmates",
+          "prompt": "During the showcase, how do you explain your `if / else` ending block to a visitor?",
+          "contextCard": {
+            "badge": "Showcase Pitch",
+            "title": "Plain English",
+            "body": "Keep it simple."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'My game checks if `health` is above 0—if YES, my hero wins; if NO, it shows the Try Again ending!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'It's magic.'",
+              "isCorrect": false,
+              "wrongHintBrief": "Explain the condition clearly!"
+            }
+          ],
+          "positiveFeedback": "Crystal clear explanation!",
+          "missionConnection": "Practice it for 4-ICT-10.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-6-2-1",
+              "stepTitle": "Step 1 · Clear pitch",
+              "question": "What 2 parts does `if / else` have?",
+              "clue": "Condition + 2 paths.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A true/false check and two different outcomes.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "1 path.",
+                  "isRightDirection": false,
+                  "feedback": "2 paths!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Explaining `if / else` Simply), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Leave kind, specific feedback on 2 classmates' games today!",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Will do!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Kind feedback helps everyone!"
+              }
+            ],
+            "positiveFeedback": "Great spirit!",
+            "socraticMiniHint": "Awesome!"
+          }
+        },
+        {
+          "id": "c-4ict9-6-3",
+          "conceptTag": "ready-studio-49",
+          "conceptLabel": "Unlocking Logic and Lore Studio",
+          "type": "multiple_choice",
+          "typeLabel": "Logic & Lore",
+          "criterionId": "4.9-bal",
+          "oaId": "LO 3",
+          "saberBasico": "Completing Experience CS 4.3",
+          "prompt": "Ready to review **Logic and Lore** in the Studio before our Grand Finale **4-ICT-10 (Digital Portfolio & Showcase)**?",
+          "contextCard": {
+            "badge": "Unit 4.3 Complete",
+            "title": "Studio Ready",
+            "body": "Stats + Conditionals + Balance!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's self-assess in the Studio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's celebrate!"
+            }
+          ],
+          "positiveFeedback": "Let's enter the Logic and Lore Studio!",
+          "missionConnection": "Congrats on finishing all 3 Experience CS units!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict9-6-3-1",
+              "stepTitle": "Step 1 · Next up",
+              "question": "What is our final unit in Year 4 ICT?",
+              "clue": "4-ICT-10!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Block 8: Digital Portfolio & Community Showcase!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Portfolio & Showcase!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict9-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Unlocking Logic and Lore Studio), which answer above fits best?",
+              "clue": "Re-read the Scratch blocks and game logic carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict9-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for the Studio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Hero Coder",
+        "prompt": "Which of the 3 Experience CS projects (Me Project, Digit Dash, Logic and Lore) was your favourite, and why?"
+      },
+      "sessionsRef": "Session 54 · Weeks 25–27",
+      "phase": "Experience CS 4.3 · Session 54",
+      "introStory": "Experience CS 4.3 Showcase! Share your survival adventure, and optionally design a 3D Hero Token in Tinkercad for our 3D printer!",
+      "helperPoster": {
+        "title": "Showcase & 3D Hero Token",
+        "subtitle": "Final checklist:",
+        "items": [
+          {
+            "label": "1. Scratch Ready",
+            "detail": "Both Win & Lose endings tested; Notes & Credits filled."
+          },
+          {
+            "label": "2. Experience CS Trio",
+            "detail": "Save links for 4-ICT-7, 4-ICT-8, and 4-ICT-9 for 4-ICT-10!"
+          },
+          {
+            "label": "3. Optional 3D Token",
+            "detail": "Tinkercad hero badge/shield (~45×45×5 mm, Z=0, `Ctrl+G`, `.stl`)."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Tinkercad 3D hero token design; Explaining conditionals to classmates; Completing Experience CS 4.3"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Logic and Lore Studio (Experience CS 4.3)",
+    "subtitle": "Choose your adventure format and setting, and review your 3 Unit 4.3 skills.",
+    "intro": "Welcome to the Experience CS 4.3 Studio! Review your hero stats & power-ups, `if/else` fate logic, and survival balance (+ optional 3D token).",
+    "formats": [
+      {
+        "id": "lore-scratch",
+        "title": "Scratch Survival Adventure",
+        "subtitle": "Hero stats, power-ups, hazards, and `if/else` endings",
+        "icon": "Shield",
+        "strengths": "Full interactive narrative game."
+      },
+      {
+        "id": "lore-3d",
+        "title": "Survival Game + 3D Hero Token",
+        "subtitle": "Scratch adventure + Tinkercad 45 mm hero shield",
+        "icon": "Sparkles",
+        "strengths": "Coding + 3D printer showcase!"
+      },
+      {
+        "id": "lore-map",
+        "title": "Lore & Logic Blueprint",
+        "subtitle": "Stat table, power-up math, and ending flowchart",
+        "icon": "FileText",
+        "strengths": "UDL planning view."
+      }
+    ],
+    "topics": [
+      {
+        "id": "u9-volcano",
+        "title": "Volcano Valley Quest",
+        "globalHook": "Explorers plan resources carefully.",
+        "personalHook": "Collect Water Flasks (+25) and dodge Lava Rocks (-20).",
+        "badge": "Adventure",
+        "emoji": "🌋"
+      },
+      {
+        "id": "u9-forest",
+        "title": "Enchanted Forest Lore",
+        "globalHook": "Stories test courage and choices.",
+        "personalHook": "Gather Magic Berries and Energy Stars to reach the gate.",
+        "badge": "Fantasy",
+        "emoji": "🌲"
+      },
+      {
+        "id": "u9-space",
+        "title": "Mars Rover Survival",
+        "globalHook": "Space missions manage battery and shields.",
+        "personalHook": "Keep `health` & `energy` > 0 until reaching Base.",
+        "badge": "Sci-Fi",
+        "emoji": "🪐"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-49-1",
+        "order": 1,
+        "title": "Hero Lore, Stats & Power-Ups (S49–S51)",
+        "instruction": "Check your stats and power-ups:",
+        "rubricDimensionId": "rub-stat",
+        "criterionId": "4.9-stat",
+        "tip": "Level 4: clear lore, `health=100` reset, `show` on power-ups, hazard cooldown.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Rich lore + health/energy + power-up show reset + cooldown",
+            "previewText": "Hero lore sets the quest; `health=100` (and `energy`) reset on Green Flag; power-ups `show` on start & `hide` on collect; hazards have `wait 1s` cooldown!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Solid RPG mechanics.",
+            "imageSvgId": "g4-stat",
+            "attribution": "4-ICT-9 Studio · Stats & Power-Ups"
+          },
+          {
+            "id": "s1-3",
+            "label": "Working health reset and power-ups",
+            "previewText": "Hero has lore, `health=100` resets, and power-ups modify stats.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Add hazard cooldown and `show` check for Level 4.",
+            "imageSvgId": "g4-stat",
+            "attribution": "4-ICT-9 Studio · Working Stats"
+          },
+          {
+            "id": "s1-2",
+            "label": "Power-ups don't `show` on replay or instant -100 bug",
+            "previewText": "Forgot `show` on Green Flag or no hazard cooldown.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Add `show` at start and `wait (1) secs` on hazards!",
+            "imageSvgId": "g4-cond",
+            "attribution": "4-ICT-9 Studio · Fix replay"
+          },
+          {
+            "id": "s1-1",
+            "label": "Health starts at 0 or no power-ups",
+            "previewText": "Hero dies instantly at `health=0`.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Set `health` to `100` at Green Flag!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Set health=100"
+          }
+        ]
+      },
+      {
+        "id": "sim-49-2",
+        "order": 2,
+        "title": "Conditional Fate `if / else` (S52)",
+        "instruction": "Check your ending conditional:",
+        "rubricDimensionId": "rub-cond",
+        "criterionId": "4.9-cond",
+        "tip": "Level 4: uses `<(health) > (0)>` or `<(health) < (1)>` (not `= 0`), triggers Win & Lose + `stop all`.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Smart > 0 / < 1 conditional + Win & Lose endings + stop all",
+            "previewText": "Uses `if <(health) > (0)> then` (catching negative health cleanly!) to trigger themed Win and Try-Again endings + `stop all`.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Bug-free selection logic.",
+            "imageSvgId": "g4-cond",
+            "attribution": "4-ICT-9 Studio · Conditional Logic"
+          },
+          {
+            "id": "s2-3",
+            "label": "Working if/else endings",
+            "previewText": "`if/else` checks health and triggers Win or Lose.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Verify negative health (`< 1`) and `stop all` for Level 4.",
+            "imageSvgId": "g4-cond",
+            "attribution": "4-ICT-9 Studio · Working Endings"
+          },
+          {
+            "id": "s2-2",
+            "label": "Uses `= 0` (breaks on -15) or misses `else`",
+            "previewText": "Checks `health = 0`, so `-15` skips Game Over!",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Switch `= 0` to `<(health) < (1)>`!",
+            "imageSvgId": "g4-bal",
+            "attribution": "4-ICT-9 Studio · Fix = 0 bug"
+          },
+          {
+            "id": "s2-1",
+            "label": "No conditional ending",
+            "previewText": "Game never checks stats to end.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Add `if/else` on `health`!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Add if/else"
+          }
+        ]
+      },
+      {
+        "id": "sim-49-3",
+        "order": 3,
+        "title": "Balance, Debugging & 3D Token (S53–S54)",
+        "instruction": "Check your balance and showcase prep:",
+        "rubricDimensionId": "rub-bal",
+        "criterionId": "4.9-bal",
+        "tip": "Level 4: balanced power-ups vs. hazards, both endings tested, saved for Block 8 (+ optional 3D token).",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Balanced odds + 2 endings tested + saved (+ 3D Hero Token)",
+            "previewText": "Tuned hazards vs. healing potions after playtesting, tested both Win & Lose, saved URL for Block 8, and optionally modeled a Z=0 3D Hero Token!",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Experience CS Trio complete!",
+            "imageSvgId": "g4-bal",
+            "attribution": "4-ICT-9 Studio · Balanced & 3D"
+          },
+          {
+            "id": "s3-3",
+            "label": "Fair balance and debugged replay",
+            "previewText": "Playtested, balanced hazards, and tested replay cleanly.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Test both endings twice or try the 3D token for Level 4.",
+            "imageSvgId": "g4-bal",
+            "attribution": "4-ICT-9 Studio · Balanced"
+          },
+          {
+            "id": "s3-2",
+            "label": "Too hard/easy or only 1 ending tested",
+            "previewText": "Players lose in 2 seconds or didn't test Game Over.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Balance damage vs. potions and test both endings!",
+            "imageSvgId": "g4-stat",
+            "attribution": "4-ICT-9 Studio · Tune balance"
+          },
+          {
+            "id": "s3-1",
+            "label": "Unplayable bugs on replay",
+            "previewText": "Broken on second Green Flag click.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Test Green Flag twice!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Replay check"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 54 · Experience CS 4.3 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 areas of Logic and Lore:",
+      "dianaAxes": [
+        {
+          "id": "diana-stat",
+          "label": "Hero lore, stats & power-ups"
+        },
+        {
+          "id": "diana-cond",
+          "label": "`if / else` fate conditionals"
+        },
+        {
+          "id": "diana-bal",
+          "label": "Balance, debug & 3D token"
+        }
+      ],
+      "exitTicketPrompt": "Which Experience CS habit will you highlight in 4-ICT-10 (Portfolio)?",
+      "exitTicketChoices": [
+        "Reset `health = 100` and `show` all power-ups under `when green flag clicked`.",
+        "Use `<(health) < (1)>` or `<(health) > (0)>` instead of `= 0` so negative stats work.",
+        "Add `wait (1) secs` cooldowns on hazards and balance damage vs. healing.",
+        "Test both Win and Lose endings twice before showcase."
+      ]
+    }
+  }
+}

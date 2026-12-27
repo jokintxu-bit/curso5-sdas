@@ -1,0 +1,2442 @@
+{
+  "id": "4-ict-3",
+  "code": "4-ICT-3",
+  "title": "Media & Influence",
+  "subtitle": "Decode how influencers persuade us, guard against phishing scams, and keep group chats respectful.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "4.º de Primaria · Year 4",
+  "trimester": "Term 1 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Common Sense · Block 3 · Media & Influence",
+  "mission": {
+    "badge": "Mission 4-ICT-3 · Smart Consumers & Chat Leaders",
+    "headline": "Analyse an Influencer Technique & Build a Phishing/Group-Chat Shield!",
+    "contextStory": "Online creators and group chats are everywhere! In Block 3, you will uncover how influencers advertise products, spot sneaky phishing scams before clicking, and set healthy norms for group chats.",
+    "challengeQuestion": "How do influencers persuade us, how do phishing traps work, and how do we keep group chats kind?",
+    "finalProductTitle": "Influencer Analysis Drawing + Anti-Phishing & Chat Shield",
+    "finalProductDescription": "An annotated influencer analysis showing persuasion/sponsorship clues, paired with phishing red-flag and group-chat etiquette rules.",
+    "emotionalPause": "Group chats can move fast with 20 messages a minute, and phishing pop-ups try to scare or excite you. Slow down—you set your own pace!",
+    "campBaseNote": "Complete all 6 stations (Sessions 13–18) to unlock the Media & Influence Studio."
+  },
+  "glossary": [
+    {
+      "term": "Influencer & Sponsorship",
+      "definition": "An online creator with many followers who may be paid (#ad / Paid Partnership) to promote a toy, snack, or game.",
+      "example": "A gamer praising headphones with `#sponsored` in the caption.",
+      "supportNote": "ES: Influencer y contenido patrocinado (#ad)"
+    },
+    {
+      "term": "Phishing",
+      "definition": "A fake message, email, or pop-up pretending to be a trusted company/friend to steal your password or PII.",
+      "example": "'FREE 10,000 ROBUX! Click here and type your password!'",
+      "supportNote": "ES: Phishing (suplantación / estafa para robar datos)"
+    },
+    {
+      "term": "Red Flag (Scam Clue)",
+      "definition": "Warning signs like 'too good to be true', urgent threats, weird links, or asking for passwords.",
+      "example": "Misspelled link like `g00gle-prize.xyz`.",
+      "supportNote": "ES: Señal de alerta de estafa"
+    },
+    {
+      "term": "Group Chat Norms",
+      "definition": "Shared rules for multi-person chats: include everyone, mute notifications when busy, no piling on.",
+      "example": "Asking before adding someone to a group chat.",
+      "supportNote": "ES: Normas de respeto en chats grupales"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CS-DC",
+      "code": "CS-DC",
+      "title": "Common Sense · Influence & Scams",
+      "description": "Recognise influencer persuasion, detect phishing attempts, and navigate group chats respectfully.",
+      "officialText": "Common Sense Grade 4: Analyse influencer persuasion, guard against phishing, and practice group chat etiquette."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Critical Thinking & Social Skills",
+      "description": "Question commercial motives and maintain healthy group dynamics.",
+      "officialText": "IB PYP ATL: Critical thinking on media influence and social responsibility in group chats."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Security & Digital Citizenship",
+      "description": "Protect accounts from phishing and communicate respectfully in groups.",
+      "officialText": "LOMLOE CD (4.º Primaria): Detect online scams and respect digital coexistence norms."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.3-inf",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · Influencer Literacy",
+      "oaTitle": "Identify influencer persuasion techniques and sponsorships",
+      "saberBasico": "Spotting `#ad`, emotional appeal, unboxing hype, and asking 'are they paid to say this?'.",
+      "block": "Block 3 · S13–14",
+      "descriptors": [
+        "CD1",
+        "CPSAA1"
+      ],
+      "classroomRisk": "Believing favourite YouTubers only recommend things out of friendship.",
+      "teacherInterventionTip": "Show `#ad` / `Includes paid promotion` tags in kid-friendly examples."
+    },
+    {
+      "id": "4.3-phi",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 2 · Phishing Defence",
+      "oaTitle": "Spot phishing red flags and protect accounts",
+      "saberBasico": "Checking sender/URL, ignoring 'free prize' bait, never entering passwords from pop-ups.",
+      "block": "Block 3 · S15–16",
+      "descriptors": [
+        "CD4",
+        "STEM3"
+      ],
+      "classroomRisk": "Clicking 'free game coins' links out of excitement.",
+      "teacherInterventionTip": "Rule: Real companies NEVER ask for your password via a pop-up or prize link."
+    },
+    {
+      "id": "4.3-grp",
+      "competencyId": "CS-DC",
+      "oaId": "LO 3 · Group Chat Dynamics",
+      "oaTitle": "Maintain inclusion and calm in group chats",
+      "saberBasico": "Asking before adding people, muting busy chats, stopping pile-ons.",
+      "block": "Block 3 · S17–18",
+      "descriptors": [
+        "CC1",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Leaving classmates out or spamming 30 messages during homework.",
+      "teacherInterventionTip": "Practice how to mute notifications and leave a chat politely."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-inf",
+      "criterionId": "4.3-inf",
+      "dimension": "Understanding Influencers (S13–S14)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Treats influencer ads as neutral advice."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Notices ads sometimes, misses persuasion tricks."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Identifies sponsorship tags and explains 1–2 persuasion techniques."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Analyses influencer tricks clearly in drawing/notes with strong reasoning."
+        }
+      ]
+    },
+    {
+      "id": "rub-phi",
+      "criterionId": "4.3-phi",
+      "dimension": "Guarding Against Phishing (S15–S16)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Clicks prize links or shares passwords."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Avoids obvious scams, misses fake URLs."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Spots phishing red flags (urgency, fake URL, password ask) and stays safe."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Explains how scams work, protects accounts, and alerts adults promptly."
+        }
+      ]
+    },
+    {
+      "id": "rub-grp",
+      "criterionId": "4.3-grp",
+      "dimension": "Group Chat Dynamics (S17–S18)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Spams, excludes, or joins pile-ons."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Follows rules with reminders."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Practices inclusive, calm group chat habits."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Models respectful chat leadership, mutes wisely, and stops pile-ons."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Understanding Influencers (Part 1)",
+      "subtitle": "Spot who influences our choices and how sponsorships (#ad) work.",
+      "accentColor": "indigo",
+      "icon": "Sparkles",
+      "criterionIds": [
+        "4.3-inf"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict3-1-1",
+          "conceptTag": "inf-ad",
+          "conceptLabel": "Spotting Sponsorships",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-inf",
+          "oaId": "LO 1",
+          "saberBasico": "Identifying #ad sponsorships",
+          "prompt": "A creator unboxes shiny new sneakers and puts tiny `#ad` at the bottom of the description. What does `#ad` mean?",
+          "contextCard": {
+            "badge": "Creator Post",
+            "title": "Unboxing video",
+            "body": "Look at the tiny hashtag."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A company paid them (or sent free shoes) to promote the product.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "It means 'amazing day'.",
+              "isCorrect": false,
+              "wrongHintBrief": "`#ad` stands for advertisement!"
+            }
+          ],
+          "positiveFeedback": "Spot on! `#ad` = paid promotion.",
+          "missionConnection": "Always check descriptions for `#ad`.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-1-1-1",
+              "stepTitle": "Step 1 · Hashtag check",
+              "question": "What is `#ad` short for?",
+              "clue": "Advertisement.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Advertisement / paid promotion.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Adventure.",
+                  "isRightDirection": false,
+                  "feedback": "`#ad` means advertisement!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Spotting Sponsorships), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Are all influencer videos bad?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—just know when you're watching an ad so you decide smartly!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, ban all videos.",
+                "isCorrect": false,
+                "wrongHintBrief": "Just be a smart viewer!"
+              }
+            ],
+            "positiveFeedback": "Balanced view!",
+            "socraticMiniHint": "Smart consumer!"
+          }
+        },
+        {
+          "id": "c-4ict3-1-2",
+          "conceptTag": "inf-trick",
+          "conceptLabel": "Persuasion Techniques",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-inf",
+          "oaId": "LO 1",
+          "saberBasico": "Emotional appeal in creator ads",
+          "prompt": "Why do toy/game influencers use upbeat music, bright lights, and 'ONLY MY TRUE FANS GET THIS!'?",
+          "contextCard": {
+            "badge": "Persuasion Lab",
+            "title": "Creator tricks",
+            "body": "Think about emotions and belonging."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "To create excitement and FOMO (fear of missing out) so viewers want to buy it.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because their microphone broke.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's a deliberate persuasion technique!"
+            }
+          ],
+          "positiveFeedback": "Sharp analysis! Excitement + belonging = classic ad hook.",
+          "missionConnection": "Name the trick before buying.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-1-2-1",
+              "stepTitle": "Step 1 · Belonging hook",
+              "question": "What feeling does 'ONLY MY TRUE FANS' target?",
+              "clue": "Belonging.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Wanting to belong to the fan group.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sleepiness.",
+                  "isRightDirection": false,
+                  "feedback": "It triggers FOMO!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Persuasion Techniques), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If an influencer says a game is '100% the best ever', you should...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Check independent reviews too before deciding.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Believe it blindly.",
+                "isCorrect": false,
+                "wrongHintBrief": "Check independent reviews!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Think for yourself!"
+          }
+        },
+        {
+          "id": "c-4ict3-1-3",
+          "conceptTag": "carpool-13",
+          "conceptLabel": "Carpool: Who Influences Us?",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-inf",
+          "oaId": "LO 1",
+          "saberBasico": "Everyday influence",
+          "prompt": "Who can influence what we want to buy, wear, or play?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Real life + online",
+            "body": "Think broadly."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Online creators, TV ads, friends, and even packaging in shops!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Only robots.",
+              "isCorrect": false,
+              "wrongHintBrief": "Many people and ads influence us!"
+            }
+          ],
+          "positiveFeedback": "Great awareness!",
+          "missionConnection": "Chat about this at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-1-3-1",
+              "stepTitle": "Step 1 · Sources of influence",
+              "question": "Do friends and ads both influence choices?",
+              "clue": "Yes.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Both offline peers and online creators shape our choices.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Neither.",
+                  "isRightDirection": false,
+                  "feedback": "Awareness helps us choose!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Who Influences Us?), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Knowing how influence works makes you...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "More in control of your own choices!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Easily tricked.",
+                "isCorrect": false,
+                "wrongHintBrief": "Knowledge gives you control!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great start!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · Influencer Radar",
+        "prompt": "Name 1 persuasion trick influencers use."
+      },
+      "sessionsRef": "Session 13 · Weeks 7–9",
+      "phase": "Block 3 · Session 13",
+      "introStory": "When your favourite gamer says 'BEST DRINK EVER!!', are they just sharing—or were they paid?",
+      "helperPoster": {
+        "title": "Influencer Clues",
+        "subtitle": "Look closely at creator posts:",
+        "items": [
+          {
+            "label": "#ad / Paid",
+            "detail": "A brand paid or gave free gear to show it."
+          },
+          {
+            "label": "Lifestyle Hook",
+            "detail": "'Use this and be cool/win more!'"
+          },
+          {
+            "label": "Ask Yourself",
+            "detail": "'Do I really need it, or is it an ad?'"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Identifying #ad sponsorships; Emotional appeal in creator ads; Everyday influence"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Understanding Influencers (Part 2)",
+      "subtitle": "Design & annotate an influencer analysis showing the ad, target audience, and persuasion trick.",
+      "accentColor": "purple",
+      "icon": "Palette",
+      "criterionIds": [
+        "4.3-inf"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict3-2-1",
+          "conceptTag": "inf-draw",
+          "conceptLabel": "Analysing an Influencer Ad",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-inf",
+          "oaId": "LO 1",
+          "saberBasico": "Analysing target audience and technique",
+          "prompt": "In your influencer drawing, a skater holds a neon water bottle saying 'Drink NeonSplash to land every trick!' What is the persuasion trick?",
+          "contextCard": {
+            "badge": "Product Analysis",
+            "title": "Drawing labels",
+            "body": "Connect the bottle to the skate trick."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Associating the product with skill/coolness (implying a drink makes you skate better).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Giving clear nutrition facts.",
+              "isCorrect": false,
+              "wrongHintBrief": "A drink doesn't teach skate tricks!"
+            }
+          ],
+          "positiveFeedback": "Ace media analysis! Ads sell a feeling/skill, not just a bottle.",
+          "missionConnection": "Label this clearly in your drawing.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-2-1-1",
+              "stepTitle": "Step 1 · What's the promise?",
+              "question": "Does NeonSplash actually teach skateboarding?",
+              "clue": "No.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It falsely links drinking it to being a better skater.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Practice teaches skating, not soda!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Analysing an Influencer Ad), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If the `#ad` tag is hidden in tiny grey letters, is that fair to viewers?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No—honest creators make `#ad` clear and easy to see.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, hiding it is great.",
+                "isCorrect": false,
+                "wrongHintBrief": "Transparency matters!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Honesty first!"
+          }
+        },
+        {
+          "id": "c-4ict3-2-2",
+          "conceptTag": "inf-audience",
+          "conceptLabel": "Who Is the Target Audience?",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-inf",
+          "oaId": "LO 1",
+          "saberBasico": "Identifying target audience",
+          "prompt": "A bright cartoon video reviews sugary cereal with a free sticker inside. Who is the **target audience**?",
+          "contextCard": {
+            "badge": "Audience Check",
+            "title": "Cartoon + sticker",
+            "body": "Match the clues to the viewer."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Kids (primary school age).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Airline pilots.",
+              "isCorrect": false,
+              "wrongHintBrief": "Cartoons and stickers target kids!"
+            }
+          ],
+          "positiveFeedback": "Spot on!",
+          "missionConnection": "Notice how ads tailor colours and prizes.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-2-2-1",
+              "stepTitle": "Step 1 · Clues",
+              "question": "Which clues point to kids?",
+              "clue": "Cartoon + sticker.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Cartoon style and free toy/sticker prizes.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Tax forms.",
+                  "isRightDirection": false,
+                  "feedback": "Definitely kids!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Who Is the Target Audience?), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "When you spot an ad aimed at kids, remember:",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Ads are designed to make you want things—pause and check if you really need it.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Buy everything immediately.",
+                "isCorrect": false,
+                "wrongHintBrief": "Pause first!"
+              }
+            ],
+            "positiveFeedback": "Smart consumer!",
+            "socraticMiniHint": "Well done!"
+          }
+        },
+        {
+          "id": "c-4ict3-2-3",
+          "conceptTag": "carpool-14",
+          "conceptLabel": "Carpool: Drawing Influencers",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-inf",
+          "oaId": "LO 1",
+          "saberBasico": "Explaining ad tricks at home",
+          "prompt": "What makes an influencer analysis rubric score **Advanced**?",
+          "contextCard": {
+            "badge": "Rubric Check",
+            "title": "Block 3 Product",
+            "body": "Clear labels + clear argument."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Clearly identifying the persuasion technique AND explaining how it tries to influence the viewer.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Drawing a stick figure with no labels.",
+              "isCorrect": false,
+              "wrongHintBrief": "Labels and argument show understanding!"
+            }
+          ],
+          "positiveFeedback": "Crystal clear!",
+          "missionConnection": "Finish your annotated drawing proudly.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-2-3-1",
+              "stepTitle": "Step 1 · Rubric goal",
+              "question": "What two things does the rubric look for?",
+              "clue": "Technique + argument.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Spot the technique and argue clearly how it works.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only colouring.",
+                  "isRightDirection": false,
+                  "feedback": "Explanation matters most!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Drawing Influencers), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Can YOU be a positive influencer by encouraging kindness and truth?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Everyone has positive influence!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Positive influence!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · Media Detective",
+        "prompt": "What persuasion technique did you label in your influencer analysis?"
+      },
+      "sessionsRef": "Session 14 · Weeks 7–9",
+      "phase": "Block 3 · Session 14",
+      "introStory": "Today you draw or map an imaginary influencer post—and label every hidden trick like a media detective!",
+      "helperPoster": {
+        "title": "Influencer Analysis Labels",
+        "subtitle": "Include these 3 labels in your drawing:",
+        "items": [
+          {
+            "label": "1. Product & #ad",
+            "detail": "What is being sold and is the `#ad` tag visible?"
+          },
+          {
+            "label": "2. Target Audience",
+            "detail": "Who is it aimed at (kids, gamers, sports fans)?"
+          },
+          {
+            "label": "3. Persuasion Trick",
+            "detail": "Music, celebrity, urgency, or 'be cool' hook."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Analysing target audience and technique; Identifying target audience; Explaining ad tricks at home"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Guarding Against Phishing (Part 1)",
+      "subtitle": "Spot fake prize pop-ups and phishing tricks before clicking.",
+      "accentColor": "rose",
+      "icon": "Fish",
+      "criterionIds": [
+        "4.3-phi"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict3-3-1",
+          "conceptTag": "phish-flags",
+          "conceptLabel": "Spotting a Phishing Trap",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-phi",
+          "oaId": "LO 2",
+          "saberBasico": "Detecting phishing emails/pop-ups",
+          "prompt": "You get a message: *'URGENT! Your school account will close in 1 hour! Click `school-l0gin-fix.net` and enter your password!'* What is this?",
+          "contextCard": {
+            "badge": "Inbox Alert",
+            "title": "Urgent threat + weird link",
+            "body": "Notice the `0` in `l0gin` and the password request."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A **phishing scam**—do NOT click; tell a teacher or parent immediately.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A helpful urgent fix—type your password fast!",
+              "isCorrect": false,
+              "wrongHintBrief": "Real schools never ask for passwords via weird links!"
+            }
+          ],
+          "positiveFeedback": "Phish dodged! Misspelled URLs + urgent threats = classic phishing.",
+          "missionConnection": "Never enter passwords from pop-up links.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-3-1-1",
+              "stepTitle": "Step 1 · 2 red flags",
+              "question": "Spot 2 red flags in `school-l0gin-fix.net` + 'close in 1 hour'.",
+              "clue": "Link + urgency.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Fake spelling (`l0gin`) and panic threat.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nice font.",
+                  "isRightDirection": false,
+                  "feedback": "Fake URL + panic!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Spotting a Phishing Trap), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If something sounds **too good to be true** (like free 10,000 coins for your password), it is...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Almost certainly a scam!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "A guaranteed gift.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's a trap!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Stay alert!"
+          }
+        },
+        {
+          "id": "c-4ict3-3-2",
+          "conceptTag": "phish-friend",
+          "conceptLabel": "Fake Friend Messages",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-phi",
+          "oaId": "LO 2",
+          "saberBasico": "Account takeover phishing",
+          "prompt": "Even a friend's account can get hacked and send: *'OMG look at this funny video of you [weird-link.ru]'*. What should you do?",
+          "contextCard": {
+            "badge": "Suspicious Link",
+            "title": "From a friend's account",
+            "body": "Does it sound like how your friend normally talks?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Don't click the weird link—ask your friend in person if they actually sent it!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Click it right away because it has your friend's name.",
+              "isCorrect": false,
+              "wrongHintBrief": "Hacked accounts send phishing links too!"
+            }
+          ],
+          "positiveFeedback": "Pro security move! Verify with your friend in person first.",
+          "missionConnection": "Verify weird links.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-3-2-1",
+              "stepTitle": "Step 1 · Why verify?",
+              "question": "Why might a friend's account send a weird link?",
+              "clue": "Hacked.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Their account might be hacked by a scammer.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Friends love sending `.ru` spam.",
+                  "isRightDirection": false,
+                  "feedback": "Verify in person!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Fake Friend Messages), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Real companies (like Scratch, Google, or Roblox) will...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "NEVER ask you to email or reply with your password.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Always ask for your password in chat.",
+                "isCorrect": false,
+                "wrongHintBrief": "Real companies never ask for passwords!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Golden rule!"
+          }
+        },
+        {
+          "id": "c-4ict3-3-3",
+          "conceptTag": "carpool-15",
+          "conceptLabel": "Carpool: How Scams Work",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-phi",
+          "oaId": "LO 2",
+          "saberBasico": "Explaining phishing at home",
+          "prompt": "Why is it called **phishing** (pronounced 'fishing')?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Word origin",
+            "body": "Think of bait on a hook."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Because scammers throw out fake 'bait' (free prizes or scary threats) hoping someone bites and gives away data!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because scammers love aquariums.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's a metaphor for baiting a hook!"
+            }
+          ],
+          "positiveFeedback": "Great explanation to share at home!",
+          "missionConnection": "Teach your family the 4 red flags.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-3-3-1",
+              "stepTitle": "Step 1 · Fishing metaphor",
+              "question": "What is the 'bait' in phishing?",
+              "clue": "Fake prizes/threats.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Exciting prizes or scary warnings that trick you into clicking.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Real fish.",
+                  "isRightDirection": false,
+                  "feedback": "Digital bait!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: How Scams Work), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you accidentally clicked a suspicious link, what should you do?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Tell a parent/teacher right away so they can help change passwords.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Hide it.",
+                "isCorrect": false,
+                "wrongHintBrief": "Tell an adult right away!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Fast action protects accounts!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Phish Spotter",
+        "prompt": "List 2 phishing red flags you will always watch out for."
+      },
+      "sessionsRef": "Session 15 · Weeks 7–9",
+      "phase": "Block 3 · Session 15",
+      "introStory": "If an email says 'CONGRATS! YOU WON A FREE TABLET—ENTER YOUR PASSWORD!', it's fishing for your data—**phishing**!",
+      "helperPoster": {
+        "title": "4 Phishing Red Flags",
+        "subtitle": "Stop if you see ANY of these:",
+        "items": [
+          {
+            "label": "1. Too Good",
+            "detail": "'Free 10,000 game coins / free iPad!'"
+          },
+          {
+            "label": "2. Urgent Threat",
+            "detail": "'Account deleted in 10 minutes unless you click!'"
+          },
+          {
+            "label": "3. Weird Link",
+            "detail": "`rooblox-free-login.xyz` instead of the real site."
+          },
+          {
+            "label": "4. Password Ask",
+            "detail": "Asks for your password or parents' bank card."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Detecting phishing emails/pop-ups; Account takeover phishing; Explaining phishing at home"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "Guarding Against Phishing (Part 2)",
+      "subtitle": "Protect accounts with strong passphrases, 2FA, and safe URL habits.",
+      "accentColor": "emerald",
+      "icon": "KeyRound",
+      "criterionIds": [
+        "4.3-phi"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict3-4-1",
+          "conceptTag": "direct-url",
+          "conceptLabel": "Typing the Real Site",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-phi",
+          "oaId": "LO 2",
+          "saberBasico": "Navigating directly instead of clicking links",
+          "prompt": "You get an email saying 'Reset your Scratch password here: `scratcch-help.com`'. How should you safely check your Scratch account?",
+          "contextCard": {
+            "badge": "Safe Navigation",
+            "title": "Check the spelling",
+            "body": "Notice the extra `c` in `scratcch`!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Ignore the link, open a new tab, and go directly to the real `scratch.mit.edu` (or ask an adult).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Click the email link to check.",
+              "isCorrect": false,
+              "wrongHintBrief": "Never click suspicious links!"
+            }
+          ],
+          "positiveFeedback": "Pro security habit! Always go straight to the real site.",
+          "missionConnection": "Don't trust email links blindly.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-4-1-1",
+              "stepTitle": "Step 1 · Fake spelling",
+              "question": "What is wrong with `scratcch-help.com`?",
+              "clue": "Typo.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It has a fake extra `c` to trick people!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Look closely at `scratcch`!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Typing the Real Site), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Using the **same password** on every game and school site is...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Risky—if one site leaks, hackers can open all your accounts!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "The safest habit.",
+                "isCorrect": false,
+                "wrongHintBrief": "Use unique passphrases!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Unique passphrases!"
+          }
+        },
+        {
+          "id": "c-4ict3-4-2",
+          "conceptTag": "download-trap",
+          "conceptLabel": "Free Game Download Trap",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-phi",
+          "oaId": "LO 2",
+          "saberBasico": "Avoiding unsafe downloads",
+          "prompt": "A pop-up says: *'Download `SuperCheats.exe` to unlock every level!'* What should you do?",
+          "contextCard": {
+            "badge": "Download Alert",
+            "title": "Unknown file",
+            "body": "Strange downloads can hide malware."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Close the tab immediately—never download unknown files without adult permission.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Download and run it quickly.",
+              "isCorrect": false,
+              "wrongHintBrief": "Malware can damage devices and steal data!"
+            }
+          ],
+          "positiveFeedback": "Safe choice! Keep your Chromebook clean.",
+          "missionConnection": "Ask an adult before any download.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-4-2-1",
+              "stepTitle": "Step 1 · Why skip?",
+              "question": "What danger hides in random `.exe` or cheat files?",
+              "clue": "Malware.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Viruses or spyware that steal data.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Extra battery.",
+                  "isRightDirection": false,
+                  "feedback": "It's malware risk!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Free Game Download Trap), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "What makes a **passphrase** stronger than `123456`?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Length + 3–4 random words (e.g. `Purple!Turtle#Moon9`).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Using your own name.",
+                "isCorrect": false,
+                "wrongHintBrief": "Long random phrases are strongest!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Account shielded!"
+          }
+        },
+        {
+          "id": "c-4ict3-4-3",
+          "conceptTag": "carpool-16",
+          "conceptLabel": "Carpool: Protecting Accounts",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-phi",
+          "oaId": "LO 2",
+          "saberBasico": "Family account safety",
+          "prompt": "What is **2FA (Two-Factor Authentication)** that parents use on important accounts?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Extra lock",
+            "body": "Password + a second code on a phone."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A second lock (like a temporary code) so even if someone steals a password, they still can't get in.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Having 2 usernames.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's a second verification step!"
+            }
+          ],
+          "positiveFeedback": "Great security knowledge!",
+          "missionConnection": "Ask your family if they use 2FA.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-4-3-1",
+              "stepTitle": "Step 1 · Second lock",
+              "question": "Why is 2FA like having 2 locks on a door?",
+              "clue": "Extra barrier.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A thief needs both your password AND your second code.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It makes typing slower for fun.",
+                  "isRightDirection": false,
+                  "feedback": "Extra security!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Protecting Accounts), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to protect your accounts from phishing?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—red flags + real URLs + strong passphrases!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "You've got this!"
+              }
+            ],
+            "positiveFeedback": "Awesome!",
+            "socraticMiniHint": "Shields up!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Account Shield",
+        "prompt": "What will you do next time you see a 'FREE PRIZE!' pop-up?"
+      },
+      "sessionsRef": "Session 16 · Weeks 7–9",
+      "phase": "Block 3 · Session 16",
+      "introStory": "Spot the trap AND lock the door! Let's pair phishing awareness with strong account shields.",
+      "helperPoster": {
+        "title": "Account Shield",
+        "subtitle": "3 ways to lock out scammers:",
+        "items": [
+          {
+            "label": "1. Long Passphrase",
+            "detail": "3+ random words + numbers, unique per account."
+          },
+          {
+            "label": "2. Type Real URLs",
+            "detail": "Go directly to `scratch.mit.edu` instead of clicking weird links."
+          },
+          {
+            "label": "3. Tell an Adult",
+            "detail": "Never download unknown files or extensions."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Navigating directly instead of clicking links; Avoiding unsafe downloads; Family account safety"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "Group Chat Dynamics (Part 1)",
+      "subtitle": "Understand how group chats work and why notifications and pile-ons can feel overwhelming.",
+      "accentColor": "sky",
+      "icon": "MessagesSquare",
+      "criterionIds": [
+        "4.3-grp"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict3-5-1",
+          "conceptTag": "chat-mute",
+          "conceptLabel": "Managing Non-Stop Pings",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-grp",
+          "oaId": "LO 3",
+          "saberBasico": "Muting busy group chats",
+          "prompt": "You're trying to finish reading or go to sleep, and a class group chat keeps pinging every 5 seconds. What is the healthiest move?",
+          "contextCard": {
+            "badge": "Notification Storm",
+            "title": "45 unread messages",
+            "body": "You don't have to reply to every ping immediately!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Put the chat on **Mute / Do Not Disturb** (or leave devices outside the bedroom) and check it later.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Stay awake until midnight replying to every emoji.",
+              "isCorrect": false,
+              "wrongHintBrief": "Rest and focus come first!"
+            }
+          ],
+          "positiveFeedback": "Healthy boundary! Muting isn't rude—it protects your focus and sleep.",
+          "missionConnection": "Use Mute whenever you need calm.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-5-1-1",
+              "stepTitle": "Step 1 · Why Mute helps",
+              "question": "Does muting a chat delete your friends?",
+              "clue": "No.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It just silences pings until you're ready to check calmly.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes, forever.",
+                  "isRightDirection": false,
+                  "feedback": "Just pauses notifications!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Managing Non-Stop Pings), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Are you required to reply within 2 seconds in a group chat?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No! Real friends understand when you're busy or offline.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Yes, always.",
+                "isCorrect": false,
+                "wrongHintBrief": "Take your time!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Healthy pace!"
+          }
+        },
+        {
+          "id": "c-4ict3-5-2",
+          "conceptTag": "chat-exclude",
+          "conceptLabel": "Secret Side Chats",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-grp",
+          "oaId": "LO 3",
+          "saberBasico": "Preventing exclusion in group chats",
+          "prompt": "Someone starts a second group chat called *'Cool Kids (NO LEO)'* to leave Leo out. How does that affect the class?",
+          "contextCard": {
+            "badge": "Inclusion Check",
+            "title": "Side chats",
+            "body": "Think of empathy."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It hurts Leo's feelings and creates drama—true friends include people or keep groups welcoming.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "It's harmless fun.",
+              "isCorrect": false,
+              "wrongHintBrief": "Intentional exclusion hurts deeply!"
+            }
+          ],
+          "positiveFeedback": "Kind and inclusive! Refuse to join exclusion chats.",
+          "missionConnection": "Speak up for inclusion.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-5-2-1",
+              "stepTitle": "Step 1 · Impact of exclusion",
+              "question": "How would you feel seeing a chat named '(NO YOU)'?",
+              "clue": "Hurt.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Left out and hurt—so don't do it to others.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Happy.",
+                  "isRightDirection": false,
+                  "feedback": "Nobody likes being excluded!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Secret Side Chats), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Before adding someone new to a group chat, it's polite to...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Ask them first if they want to join!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Add them without asking.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ask first!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Good manners!"
+          }
+        },
+        {
+          "id": "c-4ict3-5-3",
+          "conceptTag": "carpool-17",
+          "conceptLabel": "Carpool: How Group Chats Work",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-grp",
+          "oaId": "LO 3",
+          "saberBasico": "Managing group chat pace",
+          "prompt": "Why do misunderstandings happen MORE in group chats than 1-on-1?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Many voices at once",
+            "body": "Messages overlap fast."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Because 10 people type at once, so replies cross over and jokes get misread.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because group chats erase every vowel.",
+              "isCorrect": false,
+              "wrongHintBrief": "Speed and overlapping replies cause confusion!"
+            }
+          ],
+          "positiveFeedback": "Spot on!",
+          "missionConnection": "Share this insight at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-5-3-1",
+              "stepTitle": "Step 1 · Overlapping replies",
+              "question": "What happens when 6 people reply at the exact same second?",
+              "clue": "Mixed order.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Answers appear out of order and cause confusion.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Messages cross over!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: How Group Chats Work), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If a group chat gets messy, switching to a calm 1-on-1 talk or in person...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Clears things up much faster!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Makes it harder.",
+                "isCorrect": false,
+                "wrongHintBrief": "1-on-1 is much clearer!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great tip!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Chat Balance",
+        "prompt": "When is a good time to mute a busy group chat?"
+      },
+      "sessionsRef": "Session 17 · Weeks 7–9",
+      "phase": "Block 3 · Session 17",
+      "introStory": "One person sends a joke, 10 people reply at once, and your tablet pings 40 times! Let's learn healthy group chat skills.",
+      "helperPoster": {
+        "title": "Group Chat Reality",
+        "subtitle": "Why group chats feel tricky:",
+        "items": [
+          {
+            "label": "Speed",
+            "detail": "20 messages arrive in 1 minute—easy to miss context."
+          },
+          {
+            "label": "Exclusion",
+            "detail": "Creating secret side chats to leave someone out hurts."
+          },
+          {
+            "label": "Mute Power",
+            "detail": "Using Mute / Do Not Disturb keeps homework & sleep calm."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Muting busy group chats; Preventing exclusion in group chats; Managing group chat pace"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "Group Chat Dynamics (Part 2)",
+      "subtitle": "Stop pile-ons, set respectful group chat norms, and unlock the Unit 3 Studio!",
+      "accentColor": "teal",
+      "icon": "ShieldCheck",
+      "criterionIds": [
+        "4.3-grp",
+        "4.3-inf"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict3-6-1",
+          "conceptTag": "pile-on",
+          "conceptLabel": "Stopping a Pile-On",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-grp",
+          "oaId": "LO 3",
+          "saberBasico": "De-escalating group chat pile-ons",
+          "prompt": "Three kids start teasing Sam in a group chat for making a typo. What is the best **upstander** move?",
+          "contextCard": {
+            "badge": "Group Chat Crisis",
+            "title": "Pile-on starting",
+            "body": "Stop it before it grows."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Say calmly 'Hey, typos happen—let's drop it and be kind,' support Sam, and tell an adult if it continues.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Add 3 laughing emojis to fit in.",
+              "isCorrect": false,
+              "wrongHintBrief": "Laughing fuels a pile-on!"
+            }
+          ],
+          "positiveFeedback": "Brave leadership! One calm voice breaks a pile-on.",
+          "missionConnection": "Be the calm voice.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-6-1-1",
+              "stepTitle": "Step 1 · Breaking the pile-on",
+              "question": "Why does one calm 'let's drop it' help?",
+              "clue": "Breaks momentum.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Shows others that teasing isn't cool and supports Sam.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Makes it louder.",
+                  "isRightDirection": false,
+                  "feedback": "Calms the chat!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Stopping a Pile-On), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If a group chat stays mean even after you ask them to stop, you should...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Screenshot, leave/mute the chat, and tell a trusted adult.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Stay in it and argue all night.",
+                "isCorrect": false,
+                "wrongHintBrief": "Leave and tell an adult!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Protect your peace!"
+          }
+        },
+        {
+          "id": "c-4ict3-6-2",
+          "conceptTag": "spam-rule",
+          "conceptLabel": "No Spamming!",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-grp",
+          "oaId": "LO 3",
+          "saberBasico": "Respecting everyone's time",
+          "prompt": "Why is sending 25 'HELLOOOOO' stickers in a row annoying in a class chat?",
+          "contextCard": {
+            "badge": "Chat Etiquette",
+            "title": "Respecting time",
+            "body": "Think of everyone else's screen."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It buries important messages and floods everyone's notifications.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "It makes the Wi-Fi faster.",
+              "isCorrect": false,
+              "wrongHintBrief": "It just clutters the chat!"
+            }
+          ],
+          "positiveFeedback": "Considerate communicator! One clear message beats 25 stickers.",
+          "missionConnection": "Keep chats tidy.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-6-2-1",
+              "stepTitle": "Step 1 · Flooding chats",
+              "question": "What happens to a homework question when someone sends 25 stickers?",
+              "clue": "Lost!",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It scrolls off screen and gets missed.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "It turns gold.",
+                  "isRightDirection": false,
+                  "feedback": "It gets buried!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (No Spamming!), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Before adding a classmate's photo to a group chat, you should...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Ask their permission first.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Post it anyway.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always ask first!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Consent always!"
+          }
+        },
+        {
+          "id": "c-4ict3-6-3",
+          "conceptTag": "carpool-18",
+          "conceptLabel": "Carpool: Respect Online",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Security",
+          "criterionId": "4.3-inf",
+          "oaId": "LO 1",
+          "saberBasico": "Wrapping up Block 3",
+          "prompt": "Ready to review your Influencer Analysis, Phishing Shield, and Group Chat Charter in the Unit 3 Studio?",
+          "contextCard": {
+            "badge": "Block 3 Complete",
+            "title": "Studio Ready",
+            "body": "Influence + Phishing + Group Chats!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes! Let's self-assess in the Studio.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No.",
+              "isCorrect": false,
+              "wrongHintBrief": "Let's wrap up Block 3!"
+            }
+          ],
+          "positiveFeedback": "Let's enter the Media & Influence Studio!",
+          "missionConnection": "Awesome work in 4-ICT-3!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict3-6-3-1",
+              "stepTitle": "Step 1 · Unit 3 trio",
+              "question": "Which 3 skills did you master?",
+              "clue": "Influencers, Phishing, Group Chats.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Decoding influencers, spotting phishing, and leading kind group chats!",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only stickers.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict3-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Respect Online), which answer above fits best?",
+              "clue": "Re-read the scenario and digital citizenship rule carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact safety/citizenship rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict3-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for the Studio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Chat Leader",
+        "prompt": "What is your #1 rule for a great group chat?"
+      },
+      "sessionsRef": "Session 18 · Weeks 7–9",
+      "phase": "Block 3 · Session 18",
+      "introStory": "Sometimes one mean joke turns into 5 people piling on. One brave voice saying 'Hey, let's stop' changes everything!",
+      "helperPoster": {
+        "title": "Our Group Chat Charter",
+        "subtitle": "4 rules for respectful group chats:",
+        "items": [
+          {
+            "label": "Ask First",
+            "detail": "Ask before adding people or sharing photos."
+          },
+          {
+            "label": "No Pile-Ons",
+            "detail": "Never gang up on one person."
+          },
+          {
+            "label": "Keep It Calm",
+            "detail": "No spam or 30 pings in a row."
+          },
+          {
+            "label": "Exit Safely",
+            "detail": "Leave or mute + tell an adult if a chat turns mean."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "De-escalating group chat pile-ons; Respecting everyone's time; Wrapping up Block 3"
+    }
+  ],
+  "finalSimulator": {
+    "title": "Media, Phishing & Group Chat Studio",
+    "subtitle": "Choose your shield format and topic, and review your 3 Block 3 skills.",
+    "intro": "Welcome to the 4-ICT-3 Studio! Review your Influencer Analysis, Anti-Phishing Shield, and Group Chat Charter.",
+    "formats": [
+      {
+        "id": "shield-poster",
+        "title": "Annotated Influencer + Shield",
+        "subtitle": "Drawing with persuasion labels + 4 phishing red flags",
+        "icon": "Sparkles",
+        "strengths": "Visual media & security guide."
+      },
+      {
+        "id": "chat-charter",
+        "title": "Group Chat Charter",
+        "subtitle": "4-rule class agreement for kind chats",
+        "icon": "MessagesSquare",
+        "strengths": "Great for class norms."
+      },
+      {
+        "id": "phish-deck",
+        "title": "Scam Spotter Card",
+        "subtitle": "Real vs. fake link examples for family",
+        "icon": "ShieldAlert",
+        "strengths": "Useful Carpool takeaway."
+      }
+    ],
+    "topics": [
+      {
+        "id": "u3-creators",
+        "title": "Creator & Toy Ads",
+        "globalHook": "Creators often promote products.",
+        "personalHook": "Spot `#ad` and lifestyle promises.",
+        "badge": "Influencers",
+        "emoji": "🎬"
+      },
+      {
+        "id": "u3-scams",
+        "title": "Gaming Coin Scams",
+        "globalHook": "Free prize pop-ups target young gamers.",
+        "personalHook": "Spot fake URLs and password traps.",
+        "badge": "Anti-Phishing",
+        "emoji": "🎣"
+      },
+      {
+        "id": "u3-chats",
+        "title": "Kind Class Chats",
+        "globalHook": "Fast chats need clear norms.",
+        "personalHook": "Mute wisely and stop pile-ons.",
+        "badge": "Group Chats",
+        "emoji": "💬"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-43-1",
+        "order": 1,
+        "title": "Understanding Influencers (S13–S14)",
+        "instruction": "Check your influencer analysis:",
+        "rubricDimensionId": "rub-inf",
+        "criterionId": "4.3-inf",
+        "tip": "Level 4: identifies `#ad`, target audience, and persuasion technique with clear reasoning.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Identifies #ad, target audience & persuasion trick clearly",
+            "previewText": "My drawing labels `#ad`, explains who the ad targets, and argues how the creator uses FOMO or skill-promises to persuade.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Sharp media literacy.",
+            "imageSvgId": "g4-inf",
+            "attribution": "4-ICT-3 Studio · Influencer Analysis"
+          },
+          {
+            "id": "s1-3",
+            "label": "Spots #ad and 1 persuasion technique",
+            "previewText": "I notice `#ad` tags and know creators are paid to promote.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Explain HOW the trick works for Level 4.",
+            "imageSvgId": "g4-inf",
+            "attribution": "4-ICT-3 Studio · Ad Spotter"
+          },
+          {
+            "id": "s1-2",
+            "label": "Sometimes notices ads, misses persuasion",
+            "previewText": "I see obvious commercials, though miss `#ad` tags.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Check descriptions for `#ad`!",
+            "imageSvgId": "g4-phi",
+            "attribution": "4-ICT-3 Studio · Check tags"
+          },
+          {
+            "id": "s1-1",
+            "label": "Treats all influencer praise as neutral",
+            "previewText": "I believe every creator recommendation automatically.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Ask: 'Were they paid?'",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Check #ad"
+          }
+        ]
+      },
+      {
+        "id": "sim-43-2",
+        "order": 2,
+        "title": "Guarding Against Phishing (S15–S16)",
+        "instruction": "Check your anti-phishing habits:",
+        "rubricDimensionId": "rub-phi",
+        "criterionId": "4.3-phi",
+        "tip": "Level 4: spots all 4 red flags, types real URLs directly, uses unique passphrases, alerts adults.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Spots red flags + types real URLs + unique passphrases",
+            "previewText": "I spot free-prize bait, urgent threats, and fake URLs like `scratcch`, type real sites directly, use unique passphrases, and tell an adult.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Phishing-proof.",
+            "imageSvgId": "g4-phi",
+            "attribution": "4-ICT-3 Studio · Phishing Shield"
+          },
+          {
+            "id": "s2-3",
+            "label": "Avoids prize pop-ups and password asks",
+            "previewText": "I ignore suspicious links and don't share passwords.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also verify misspelled URLs for Level 4.",
+            "imageSvgId": "g4-phi",
+            "attribution": "4-ICT-3 Studio · Safe Habits"
+          },
+          {
+            "id": "s2-2",
+            "label": "Avoids obvious prizes, clicks fake friend links",
+            "previewText": "I might click a weird link if it comes from a friend's account.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Ask your friend in person first!",
+            "imageSvgId": "g4-grp",
+            "attribution": "4-ICT-3 Studio · Verify links"
+          },
+          {
+            "id": "s2-1",
+            "label": "Clicks free-coin links or enters passwords",
+            "previewText": "I click pop-ups to get free game coins.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Never enter passwords from pop-ups!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Scam risk"
+          }
+        ]
+      },
+      {
+        "id": "sim-43-3",
+        "order": 3,
+        "title": "Group Chat Dynamics (S17–S18)",
+        "instruction": "Check your group chat habits:",
+        "rubricDimensionId": "rub-grp",
+        "criterionId": "4.3-grp",
+        "tip": "Level 4: asks before adding, mutes when busy, refuses exclusion chats, stops pile-ons.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "Inclusive + mutes wisely + stops pile-ons",
+            "previewText": "I ask before adding people, mute chats during homework/sleep, refuse exclusion chats, and calmly speak up against pile-ons.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! True chat leader.",
+            "imageSvgId": "g4-grp",
+            "attribution": "4-ICT-3 Studio · Chat Leader"
+          },
+          {
+            "id": "s3-3",
+            "label": "Respectful, avoids spam and exclusion",
+            "previewText": "I don't spam and treat classmates kindly in group chats.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also practice muting & stopping pile-ons for Level 4.",
+            "imageSvgId": "g4-grp",
+            "attribution": "4-ICT-3 Studio · Kind Chat"
+          },
+          {
+            "id": "s3-2",
+            "label": "Stays quiet during pile-ons or forgets Mute",
+            "previewText": "I stay up reading pings or stay silent when someone is teased.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Use Mute and support targeted classmates!",
+            "imageSvgId": "g4-inf",
+            "attribution": "4-ICT-3 Studio · Use Mute"
+          },
+          {
+            "id": "s3-1",
+            "label": "Spams stickers or joins exclusion chats",
+            "previewText": "I flood chats and leave people out.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Follow our 4-rule Chat Charter!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Chat norms"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 18 · 4-ICT-3 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 skills of Unit 3:",
+      "dianaAxes": [
+        {
+          "id": "diana-inf",
+          "label": "Spotting influencer #ads"
+        },
+        {
+          "id": "diana-phi",
+          "label": "Guarding against phishing"
+        },
+        {
+          "id": "diana-grp",
+          "label": "Respectful group chats"
+        }
+      ],
+      "exitTicketPrompt": "Which Unit 3 habit will you use first?",
+      "exitTicketChoices": [
+        "Look for `#ad` and ask what persuasion trick an influencer is using.",
+        "Never click prize links or weird URLs—type the real site and tell an adult.",
+        "Mute busy group chats when doing homework or sleeping.",
+        "Speak up calmly to stop pile-ons and include everyone."
+      ]
+    }
+  }
+}

@@ -1,0 +1,2438 @@
+{
+  "id": "4-ict-5",
+  "code": "4-ICT-5",
+  "title": "Media Literacy & Digital Identity",
+  "subtitle": "Slice media with P.I.E. (Persuade, Inform, Entertain), resist peer pressure, and stop online meanness from escalating.",
+  "subject": "ICT & Digital Literacy",
+  "stage": "Primary Education",
+  "grade": "4.º de Primaria · Year 4",
+  "trimester": "Term 2 · 6 sessions",
+  "sessionsCount": 6,
+  "thread": "Common Sense · Block 5 · Media Literacy & Digital Identity",
+  "mission": {
+    "badge": "Mission 4-ICT-5 · P.I.E. & Conflict Solvers",
+    "headline": "Slice Any Ad with P.I.E. & De-Escalate Online Peer Pressure!",
+    "contextStory": "Every video, ad, and post has a purpose—like slices of a P.I.E. (Persuade, Inform, Entertain)! In Block 5, you will slice media with P.I.E., practice saying NO to online peer pressure, and learn how to cool down conflicts before meanness escalates.",
+    "challengeQuestion": "How do we identify whether media aims to Persuade, Inform, or Entertain, resist peer pressure, and de-escalate online meanness?",
+    "finalProductTitle": "P.I.E. Ad Analysis & De-Escalation Playbook",
+    "finalProductDescription": "A P.I.E. checklist applied to a real ad/video paired with practical scripts to say no to peer pressure and cool down digital conflicts.",
+    "emotionalPause": "When peers pressure you or comments get heated, take 10 seconds to breathe before tapping Reply!",
+    "campBaseNote": "Complete all 6 stations (Sessions 25–30) to unlock the Media & De-Escalation Studio."
+  },
+  "glossary": [
+    {
+      "term": "P.I.E. (Persuade, Inform, Entertain)",
+      "definition": "The 3 main purposes of media: Persuade (convince/sell), Inform (teach facts), Entertain (make you laugh/enjoy).",
+      "example": "A toy commercial wants to Persuade; a museum video Informs.",
+      "supportNote": "ES: P.I.E. (Persuadir, Informar, Entretener)"
+    },
+    {
+      "term": "Peer Pressure (Online)",
+      "definition": "When friends or classmates push you to do something online you're uncomfortable with.",
+      "example": "'Come on, everyone is commenting on his photo—just post one!'",
+      "supportNote": "ES: Presión de grupo en línea"
+    },
+    {
+      "term": "Escalation vs. De-escalation",
+      "definition": "Escalation makes a fight bigger and hotter; De-escalation cools it down peacefully.",
+      "example": "Replying with insults escalates; stepping away or talking 1-on-1 de-escalates.",
+      "supportNote": "ES: Escalada frente a desescalada del conflicto"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CS-DC",
+      "code": "CS-DC",
+      "title": "Common Sense · P.I.E. & Peer Dynamics",
+      "description": "Classify media purposes with P.I.E., resist peer pressure, and de-escalate online conflicts.",
+      "officialText": "Common Sense Grade 4: Analyse media with P.I.E., resist peer pressure, and de-escalate online meanness."
+    },
+    {
+      "id": "IB-ATL",
+      "code": "IB-ATL",
+      "title": "Thinking & Social Empathy",
+      "description": "Evaluate persuasive media and choose constructive conflict resolution.",
+      "officialText": "IB PYP ATL: Critical thinking and empathetic conflict resolution."
+    },
+    {
+      "id": "LOMLOE-CD",
+      "code": "LOMLOE-CD",
+      "title": "Media & Coexistence Competence",
+      "description": "Identify persuasive intent and foster peaceful digital coexistence.",
+      "officialText": "LOMLOE CD (4.º Primaria): Distinguish media intent and resolve digital conflicts peacefully."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "4.5-pie",
+      "competencyId": "IB-ATL",
+      "oaId": "LO 1 · P.I.E. Media Analysis",
+      "oaTitle": "Classify media using Persuade, Inform, Entertain",
+      "saberBasico": "Distinguishing Persuade, Inform, and Entertain in ads, news, and cartoons.",
+      "block": "Block 5 · S25–26",
+      "descriptors": [
+        "CD1",
+        "CCL2"
+      ],
+      "classroomRisk": "Thinking a funny ad is ONLY 'Entertain' when its real goal is 'Persuade'.",
+      "teacherInterventionTip": "Ask: 'Did a brand pay for this to make you buy something?'"
+    },
+    {
+      "id": "4.5-peer",
+      "competencyId": "CS-DC",
+      "oaId": "LO 2 · Resisting Peer Pressure",
+      "oaTitle": "Say no kindly and firmly to online peer pressure",
+      "saberBasico": "Recognising pressure tactics and using firm, calm refusal scripts.",
+      "block": "Block 5 · S27–28",
+      "descriptors": [
+        "CPSAA3",
+        "CC1"
+      ],
+      "classroomRisk": "Going along with risky dares or mean jokes to fit in.",
+      "teacherInterventionTip": "Practice 3 short refusal lines aloud in role-play."
+    },
+    {
+      "id": "4.5-esc",
+      "competencyId": "LOMLOE-CD",
+      "oaId": "LO 3 · De-Escalating Meanness",
+      "oaTitle": "Prevent online meanness from escalating",
+      "saberBasico": "Spotting escalation triggers and choosing cooling-down moves.",
+      "block": "Block 5 · S29–30",
+      "descriptors": [
+        "CC1",
+        "CPSAA3"
+      ],
+      "classroomRisk": "Replying publicly in anger, turning a small misunderstanding into a huge fight.",
+      "teacherInterventionTip": "Compare 'fuel on fire' vs. 'water on fire' responses."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rub-pie",
+      "criterionId": "4.5-pie",
+      "dimension": "Slicing Media with P.I.E. (S25–S26)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Cannot tell ads from facts."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Identifies obvious commercials."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Applies Persuade, Inform, Entertain accurately."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Spots blended P.I.E. (funny ad = Entertain + Persuade) with clear reasoning."
+        }
+      ]
+    },
+    {
+      "id": "rub-peer",
+      "criterionId": "4.5-peer",
+      "dimension": "Resisting Peer Pressure (S27–S28)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Gives in to pressure."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Feels unsure how to say no."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Uses clear, respectful 'No' scripts."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Stands firm with confidence and supports peers in saying no."
+        }
+      ]
+    },
+    {
+      "id": "rub-esc",
+      "criterionId": "4.5-esc",
+      "dimension": "De-Escalating Meanness (S29–S30)",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Beginning",
+          "range": "1-4.9",
+          "descriptor": "Adds fuel to online arguments."
+        },
+        {
+          "level": 2,
+          "label": "Developing",
+          "range": "5-6.4",
+          "descriptor": "Watches arguments grow."
+        },
+        {
+          "level": 3,
+          "label": "Consolidated",
+          "range": "6.5-8.4",
+          "descriptor": "Chooses de-escalation steps (pause, 1-on-1, adult)."
+        },
+        {
+          "level": 4,
+          "label": "Advanced",
+          "range": "8.5-10",
+          "descriptor": "Models calm conflict resolution and explains why escalation happens."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-1",
+      "order": 1,
+      "title": "Slicing Up Media with P.I.E. (Part 1)",
+      "subtitle": "Learn the 3 slices of P.I.E.: Persuade, Inform, and Entertain.",
+      "accentColor": "amber",
+      "icon": "PieChart",
+      "criterionIds": [
+        "4.5-pie"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict5-1-1",
+          "conceptTag": "pie-inform",
+          "conceptLabel": "Spot the 'Inform' Slice",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-pie",
+          "oaId": "LO 1",
+          "saberBasico": "Identifying Inform media",
+          "prompt": "A short video from a Science Museum explains how volcanoes erupt using real diagrams. Which P.I.E. slice is its MAIN purpose?",
+          "contextCard": {
+            "badge": "Video #1",
+            "title": "Museum science clip",
+            "body": "Teaches real facts."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Inform",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Persuade you to buy a volcano",
+              "isCorrect": false,
+              "wrongHintBrief": "It's teaching science facts!"
+            },
+            {
+              "id": "c",
+              "text": "Only a joke",
+              "isCorrect": false,
+              "wrongHintBrief": "It's educational!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Teaching facts = Inform.",
+          "missionConnection": "Use P.I.E. on every video.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-1-1-1",
+              "stepTitle": "Step 1 · Main goal",
+              "question": "What does a museum diagram video aim to do?",
+              "clue": "Teach.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Inform viewers with facts.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Sell toys.",
+                  "isRightDirection": false,
+                  "feedback": "Inform!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-1-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Spot the 'Inform' Slice), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-1-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "A funny cartoon with zero products for sale is mainly...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Entertain!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Persuade.",
+                "isCorrect": false,
+                "wrongHintBrief": "Cartoons entertain!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "P.I.E. pro!"
+          }
+        },
+        {
+          "id": "c-4ict5-1-2",
+          "conceptTag": "pie-blend",
+          "conceptLabel": "Funny Ads = Persuade!",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-pie",
+          "oaId": "LO 1",
+          "saberBasico": "Blended Entertain + Persuade ads",
+          "prompt": "A hilarious 20-second video shows a dancing puppy wearing Brand X sunglasses, ending with *'Buy Brand X today!'* What is its MAIN goal?",
+          "contextCard": {
+            "badge": "Video #2",
+            "title": "Funny puppy ad",
+            "body": "Don't get fooled by the laugh!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Persuade (it uses Entertainment to persuade you to buy sunglasses!).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Only Inform.",
+              "isCorrect": false,
+              "wrongHintBrief": "No facts—it's selling sunglasses!"
+            }
+          ],
+          "positiveFeedback": "Sharp! Funny ads use E to deliver P (Persuade).",
+          "missionConnection": "Look past the laughs to the goal.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-1-2-1",
+              "stepTitle": "Step 1 · Hidden goal",
+              "question": "Why did Brand X put a dancing puppy in the ad?",
+              "clue": "To sell.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "To entertain you so you remember and buy Brand X.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Just to be nice.",
+                  "isRightDirection": false,
+                  "feedback": "It's an ad!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-1-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Funny Ads = Persuade!), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-1-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "In **P.I.E.**, **P** stands for...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Persuade!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Pizza.",
+                "isCorrect": false,
+                "wrongHintBrief": "Persuade!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Deliciously smart!"
+          }
+        },
+        {
+          "id": "c-4ict5-1-3",
+          "conceptTag": "carpool-25",
+          "conceptLabel": "Carpool: Persuasive Ads",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-pie",
+          "oaId": "LO 1",
+          "saberBasico": "Spotting persuasive ads",
+          "prompt": "How can you spot an ad whose purpose is **Persuade**?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Ad clues",
+            "body": "Look for calls to action."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It shows a brand logo, price, `#ad`, or says 'Buy / Download / Ask your parents!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "It has no words or products.",
+              "isCorrect": false,
+              "wrongHintBrief": "Look for brand + call to action!"
+            }
+          ],
+          "positiveFeedback": "Clear clues!",
+          "missionConnection": "Play P.I.E. at home tonight.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-1-3-1",
+              "stepTitle": "Step 1 · Call to action",
+              "question": "What is 'Buy / Download now!'?",
+              "clue": "Persuasion.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "A direct push to persuade you.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Science fact.",
+                  "isRightDirection": false,
+                  "feedback": "Persuasion!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-1-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Persuasive Ads), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-1-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Can a single video mix two slices of P.I.E.?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes—like Entertain + Persuade!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Ads often mix E + P!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Well done!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 1 Star · P.I.E.",
+        "prompt": "Name one video you watched recently and its P.I.E. slice!"
+      },
+      "sessionsRef": "Session 25 · Weeks 13–15",
+      "phase": "Block 5 · Session 25",
+      "introStory": "Every video or poster was made for a reason! Let's slice it with P.I.E.!",
+      "helperPoster": {
+        "title": "P.I.E. Media Slices",
+        "subtitle": "Ask: Why was this made?",
+        "items": [
+          {
+            "label": "P · Persuade",
+            "detail": "Convince you to buy, click, or believe an opinion."
+          },
+          {
+            "label": "I · Inform",
+            "detail": "Teach true facts and explain how things work."
+          },
+          {
+            "label": "E · Entertain",
+            "detail": "Make you laugh, smile, or enjoy a story."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Identifying Inform media; Blended Entertain + Persuade ads; Spotting persuasive ads"
+    },
+    {
+      "id": "st-2",
+      "order": 2,
+      "title": "Slicing Up Media with P.I.E. (Part 2)",
+      "subtitle": "Complete your P.I.E. checklist on persuasive ads and hidden marketing.",
+      "accentColor": "indigo",
+      "icon": "CheckSquare",
+      "criterionIds": [
+        "4.5-pie"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict5-2-1",
+          "conceptTag": "pie-checklist",
+          "conceptLabel": "Applying the P.I.E. Checklist",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-pie",
+          "oaId": "LO 1",
+          "saberBasico": "Evaluating ads with P.I.E.",
+          "prompt": "An ad for 'TurboJuice' uses loud rock music and claims *'Drink TurboJuice to get A+ in Maths!'* What does your P.I.E. checklist spot?",
+          "contextCard": {
+            "badge": "P.I.E. Case",
+            "title": "TurboJuice ad",
+            "body": "Test the claim!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Purpose: Persuade; Technique: exciting music + impossible claim (juice doesn't do maths!).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Purpose: Inform; completely true.",
+              "isCorrect": false,
+              "wrongHintBrief": "Juice can't do maths!"
+            }
+          ],
+          "positiveFeedback": "100% P.I.E. mastery!",
+          "missionConnection": "Test impossible ad claims.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-2-1-1",
+              "stepTitle": "Step 1 · Impossible claim",
+              "question": "Does juice improve maths grades?",
+              "clue": "No.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Studying improves maths—the ad exaggerates to persuade.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Exaggeration!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-2-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Applying the P.I.E. Checklist), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-2-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If an app ad looks like a playable mini-game, its P.I.E. slice is still...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Persuade (convincing you to download the app).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Inform.",
+                "isCorrect": false,
+                "wrongHintBrief": "It's persuading you to install!"
+              }
+            ],
+            "positiveFeedback": "Sharp!",
+            "socraticMiniHint": "Great catch!"
+          }
+        },
+        {
+          "id": "c-4ict5-2-2",
+          "conceptTag": "pie-news",
+          "conceptLabel": "News vs. Opinion",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-pie",
+          "oaId": "LO 1",
+          "saberBasico": "Inform vs. Persuade in articles",
+          "prompt": "Article A gives weather temperatures for Bilbao. Article B says *'Summer is the BEST season and everyone should agree!'* Which is Inform vs. Persuade?",
+          "contextCard": {
+            "badge": "Two Articles",
+            "title": "Facts vs. Opinion",
+            "body": "Compare them."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Article A = Inform (facts); Article B = Persuade (opinion).",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Both are Inform.",
+              "isCorrect": false,
+              "wrongHintBrief": "Article B is an opinion trying to persuade!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Facts inform; opinions persuade.",
+          "missionConnection": "Tell facts from opinions.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-2-2-1",
+              "stepTitle": "Step 1 · Facts vs. opinions",
+              "question": "Can temperatures be measured?",
+              "clue": "Yes.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Facts can be checked; opinions are personal.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No.",
+                  "isRightDirection": false,
+                  "feedback": "Facts inform!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-2-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (News vs. Opinion), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-2-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Knowing an article's P.I.E. purpose helps you...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Read smarter and not confuse ads/opinions with facts.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Read slower.",
+                "isCorrect": false,
+                "wrongHintBrief": "Read smarter!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Media literacy pro!"
+          }
+        },
+        {
+          "id": "c-4ict5-2-3",
+          "conceptTag": "carpool-26",
+          "conceptLabel": "Carpool: Ads That Persuade",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-pie",
+          "oaId": "LO 1",
+          "saberBasico": "Discussing persuasive ads",
+          "prompt": "What's the best thing to do when an ad persuades you strongly?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Cool-down rule",
+            "body": "Pause before asking to buy."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Wait a day, check if you really need it, and talk with a parent.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Demand it immediately.",
+              "isCorrect": false,
+              "wrongHintBrief": "Waiting cools down impulse!"
+            }
+          ],
+          "positiveFeedback": "Smart consumer!",
+          "missionConnection": "Share at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-2-3-1",
+              "stepTitle": "Step 1 · Cooling down",
+              "question": "Why wait a day?",
+              "clue": "Impulse fades.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Excitement cools down so you decide wisely.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "No reason.",
+                  "isRightDirection": false,
+                  "feedback": "Beats impulse!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-2-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Ads That Persuade), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-2-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to tackle Peer Pressure next?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Onward!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 2 Star · P.I.E. Checklist",
+        "prompt": "Why do ads often try to make you laugh (Entertain)?"
+      },
+      "sessionsRef": "Session 26 · Weeks 13–15",
+      "phase": "Block 5 · Session 26",
+      "introStory": "Let's test our P.I.E. checklist on tricky real-world ads!",
+      "helperPoster": {
+        "title": "P.I.E. Checklist",
+        "subtitle": "3 questions for any ad:",
+        "items": [
+          {
+            "label": "1. Slice?",
+            "detail": "Persuade, Inform, or Entertain?"
+          },
+          {
+            "label": "2. Technique?",
+            "detail": "Music, humour, urgency, or celebrity?"
+          },
+          {
+            "label": "3. True?",
+            "detail": "Are the claims honest or exaggerated?"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1"
+      ],
+      "saberBasicoSummary": "Evaluating ads with P.I.E.; Inform vs. Persuade in articles; Discussing persuasive ads"
+    },
+    {
+      "id": "st-3",
+      "order": 3,
+      "title": "Peer Pressure Online (Part 1)",
+      "subtitle": "Recognise how online peer pressure feels and why 'everyone is doing it' isn't a reason.",
+      "accentColor": "rose",
+      "icon": "Users",
+      "criterionIds": [
+        "4.5-peer"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict5-3-1",
+          "conceptTag": "pressure-clue",
+          "conceptLabel": "Spotting Pressure Clues",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-peer",
+          "oaId": "LO 2",
+          "saberBasico": "Recognising online peer pressure",
+          "prompt": "In a chat, a classmate says: *'Send me a funny photo of Noah sleeping, come on, EVERYONE in the group wants to see!'* What is happening?",
+          "contextCard": {
+            "badge": "Chat Dare",
+            "title": "Pressure tactics",
+            "body": "Notice 'everyone' + guilt."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Online peer pressure—pushing you to cross Noah's privacy boundary.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "A friendly homework reminder.",
+              "isCorrect": false,
+              "wrongHintBrief": "It's peer pressure to share someone's private photo!"
+            }
+          ],
+          "positiveFeedback": "Spot on! Real friends don't pressure you to hurt someone.",
+          "missionConnection": "Listen to your gut when pressured.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-3-1-1",
+              "stepTitle": "Step 1 · Why it's wrong",
+              "question": "Did Noah consent to that photo?",
+              "clue": "No.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Sharing it violates Noah's privacy and hurts him.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Never share without consent!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-3-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Spotting Pressure Clues), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-3-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Can peer pressure happen in **online games** too (e.g. 'Buy this or leave our squad')?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes! Gaming squads can pressure players too.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No, only at school.",
+                "isCorrect": false,
+                "wrongHintBrief": "It happens online too!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Stay strong!"
+          }
+        },
+        {
+          "id": "c-4ict5-3-2",
+          "conceptTag": "gut-check",
+          "conceptLabel": "The Gut Check",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-peer",
+          "oaId": "LO 2",
+          "saberBasico": "Trusting discomfort signals",
+          "prompt": "If a dare in a chat gives you a knot in your stomach, what does that mean?",
+          "contextCard": {
+            "badge": "Body Signal",
+            "title": "Knot in stomach",
+            "body": "Your instincts are warning you."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "It's a warning sign to say NO and step back.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Do it faster.",
+              "isCorrect": false,
+              "wrongHintBrief": "Listen to that warning!"
+            }
+          ],
+          "positiveFeedback": "Trust your gut! Discomfort is a helpful alarm bell.",
+          "missionConnection": "Pause when unsure.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-3-2-1",
+              "stepTitle": "Step 1 · Warning bell",
+              "question": "Why listen to a knot in your stomach?",
+              "clue": "Safety.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It warns you something crosses your values or safety.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Ignore it.",
+                  "isRightDirection": false,
+                  "feedback": "Trust it!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-3-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The Gut Check), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-3-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "True friends respect your...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "'No' and your boundaries!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Only if you say 'Yes' to dares.",
+                "isCorrect": false,
+                "wrongHintBrief": "Real friends respect 'No'!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "True friendship!"
+          }
+        },
+        {
+          "id": "c-4ict5-3-3",
+          "conceptTag": "carpool-27",
+          "conceptLabel": "Carpool: How Peers Influence Us",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-peer",
+          "oaId": "LO 2",
+          "saberBasico": "Positive vs. negative peer influence",
+          "prompt": "Can peer influence also be **positive**?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Positive influence",
+            "body": "Friends can inspire good things too!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes—like friends encouraging you to practice Scratch, play fair, or be kind!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "No, friends are only bad.",
+              "isCorrect": false,
+              "wrongHintBrief": "Positive peer influence is awesome!"
+            }
+          ],
+          "positiveFeedback": "Great distinction!",
+          "missionConnection": "Share at home.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-3-3-1",
+              "stepTitle": "Step 1 · Positive peers",
+              "question": "Give an example of positive peer influence.",
+              "clue": "Kindness.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Friends cheering you on or inviting you to do something safe and fun.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Dares.",
+                  "isRightDirection": false,
+                  "feedback": "Positive encouragement!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-3-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: How Peers Influence Us), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-3-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Saying no to negative pressure keeps you...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Safe and proud of yourself!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Weak.",
+                "isCorrect": false,
+                "wrongHintBrief": "Saying no takes real courage!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Courageous!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 3 Star · Courage",
+        "prompt": "What are 2 phrases peers use when pressuring someone?"
+      },
+      "sessionsRef": "Session 27 · Weeks 13–15",
+      "phase": "Block 5 · Session 27",
+      "introStory": "Sometimes friends dare you to send a mean comment or join a sketchy site. How do you spot peer pressure?",
+      "helperPoster": {
+        "title": "Spotting Peer Pressure",
+        "subtitle": "Clues someone is pressuring you:",
+        "items": [
+          {
+            "label": "Guilt",
+            "detail": "'If you were a real friend, you'd do it!'"
+          },
+          {
+            "label": "Teasing",
+            "detail": "'Are you scared?!'"
+          },
+          {
+            "label": "Bandwagon",
+            "detail": "'Everyone else already did!'"
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Recognising online peer pressure; Trusting discomfort signals; Positive vs. negative peer influence"
+    },
+    {
+      "id": "st-4",
+      "order": 4,
+      "title": "Peer Pressure Online (Part 2)",
+      "subtitle": "Practice 3 firm, friendly ways to say NO to online peer pressure.",
+      "accentColor": "emerald",
+      "icon": "Shield",
+      "criterionIds": [
+        "4.5-peer"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict5-4-1",
+          "conceptTag": "refusal-script",
+          "conceptLabel": "Best 'No' Script",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-peer",
+          "oaId": "LO 2",
+          "saberBasico": "Using firm refusal scripts",
+          "prompt": "A friend pushes you to share your school password so they can 'check something'. Which response is BEST?",
+          "contextCard": {
+            "badge": "Role-Play",
+            "title": "Password pressure",
+            "body": "Firm, polite, zero guilt."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'Sorry, I never share passwords—even with best friends. Ask the teacher if you need help!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'Fine, here's my password, don't tell!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Never share passwords!"
+            }
+          ],
+          "positiveFeedback": "Firm, friendly, and 100% safe!",
+          "missionConnection": "Keep your refusal scripts handy.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-4-1-1",
+              "stepTitle": "Step 1 · Why firm + friendly?",
+              "question": "Does saying no politely ruin a real friendship?",
+              "clue": "No.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Real friends respect boundaries and safety rules.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Yes.",
+                  "isRightDirection": false,
+                  "feedback": "Respect builds friendship!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-4-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Best 'No' Script), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-4-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Another smart move when pressured in a chat is to...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Change the subject or leave the chat!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Stay and get argued into it.",
+                "isCorrect": false,
+                "wrongHintBrief": "Switch or exit!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Great boundary!"
+          }
+        },
+        {
+          "id": "c-4ict5-4-2",
+          "conceptTag": "ally-no",
+          "conceptLabel": "Helping a Friend Say No",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-peer",
+          "oaId": "LO 2",
+          "saberBasico": "Supporting others under pressure",
+          "prompt": "Your group is pressuring Maya to post an embarrassing video, and Maya looks unsure. How can you help?",
+          "contextCard": {
+            "badge": "Being an Ally",
+            "title": "2 voices > 1",
+            "body": "Backing Maya up breaks the pressure!"
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I agree with Maya—let's not do that. Let's do something fun instead!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Join the crowd.",
+              "isCorrect": false,
+              "wrongHintBrief": "Be Maya's ally!"
+            }
+          ],
+          "positiveFeedback": "Awesome ally! One friend backing you up makes saying no easy.",
+          "missionConnection": "Stand with friends.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-4-2-1",
+              "stepTitle": "Step 1 · Ally power",
+              "question": "Why does one ally help Maya so much?",
+              "clue": "Not alone.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "She sees she isn't alone, and the group backs down.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Doesn't help.",
+                  "isRightDirection": false,
+                  "feedback": "Allies change everything!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-4-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Helping a Friend Say No), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-4-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If pressure keeps happening after you say no, tell...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "A trusted adult (parent or teacher).",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Nobody.",
+                "isCorrect": false,
+                "wrongHintBrief": "Adults can help!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Safe & supported!"
+          }
+        },
+        {
+          "id": "c-4ict5-4-3",
+          "conceptTag": "carpool-28",
+          "conceptLabel": "Carpool: Saying No Online",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-peer",
+          "oaId": "LO 2",
+          "saberBasico": "Practicing refusal at home",
+          "prompt": "Which refusal line sounds confident without starting a fight?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Refusal practice",
+            "body": "Calm and clear."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'I'm not into that—catch you later!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'YOU'RE ALL TERRIBLE!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Calm works best!"
+            }
+          ],
+          "positiveFeedback": "Smooth and confident!",
+          "missionConnection": "Practice with family tonight.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-4-3-1",
+              "stepTitle": "Step 1 · Calm tone",
+              "question": "Why keep your tone calm when saying no?",
+              "clue": "No drama.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It shows confidence without escalating a fight.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "To look scared.",
+                  "isRightDirection": false,
+                  "feedback": "Calm = confident!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-4-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Saying No Online), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-4-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready to learn how to cool down online meanness?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Onward!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 4 Star · Say No Script",
+        "prompt": "Write your favourite 1-sentence script for saying NO to peer pressure."
+      },
+      "sessionsRef": "Session 28 · Weeks 13–15",
+      "phase": "Block 5 · Session 28",
+      "introStory": "Saying 'No' is way easier when you already have a ready-made script in your pocket!",
+      "helperPoster": {
+        "title": "3 Ways to Say NO",
+        "subtitle": "Keep these scripts ready:",
+        "items": [
+          {
+            "label": "1. Direct & Calm",
+            "detail": "'No thanks, I'm not comfortable with that.'"
+          },
+          {
+            "label": "2. Switch Topic",
+            "detail": "'Nah, let's play something else instead!'"
+          },
+          {
+            "label": "3. Exit & Tell",
+            "detail": "Leave/mute the chat and talk to a trusted adult."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 2"
+      ],
+      "saberBasicoSummary": "Using firm refusal scripts; Supporting others under pressure; Practicing refusal at home"
+    },
+    {
+      "id": "st-5",
+      "order": 5,
+      "title": "How Online Meanness Escalates (Part 1)",
+      "subtitle": "See how small mean comments turn into big online fights—and where to stop the spark!",
+      "accentColor": "sky",
+      "icon": "Flame",
+      "criterionIds": [
+        "4.5-esc"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict5-5-1",
+          "conceptTag": "spark-fire",
+          "conceptLabel": "Adding Fuel vs. Cooling Down",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-esc",
+          "oaId": "LO 3",
+          "saberBasico": "Identifying escalation triggers",
+          "prompt": "Alex posts 'Your drawing looks weird.' Sam replies 'YOUR FACE IS WEIRD!!' Then 4 kids comment 'OOOOOH 🔥'. What just happened?",
+          "contextCard": {
+            "badge": "Chat Timeline",
+            "title": "3 messages in 30 seconds",
+            "body": "Watch how it grew."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Escalation—angry reply + audience cheering turned a 1-line comment into a big fight.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "De-escalation.",
+              "isCorrect": false,
+              "wrongHintBrief": "It got hotter and bigger—that's escalation!"
+            }
+          ],
+          "positiveFeedback": "Sharp! Audience cheering + instant angry replies = fast escalation.",
+          "missionConnection": "Don't add fuel to sparks.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-5-1-1",
+              "stepTitle": "Step 1 · Fuel on the fire",
+              "question": "What did 'OOOOOH 🔥' comments do?",
+              "clue": "Added fuel.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Encouraged the fight instead of calming it.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Calmed it down.",
+                  "isRightDirection": false,
+                  "feedback": "Added fuel!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-5-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Adding Fuel vs. Cooling Down), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-5-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Why do fights escalate faster online than in person?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "No facial expressions + instant public replies + large audience.",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Because keyboards are hot.",
+                "isCorrect": false,
+                "wrongHintBrief": "Speed, audience, and missing tone!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great insight!"
+          }
+        },
+        {
+          "id": "c-4ict5-5-2",
+          "conceptTag": "cool-down",
+          "conceptLabel": "The 10-Second Cool-Down",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-esc",
+          "oaId": "LO 3",
+          "saberBasico": "Pausing before replying",
+          "prompt": "Someone leaves a rude comment on your project and your heart starts racing. What stops escalation right away?",
+          "contextCard": {
+            "badge": "Self-Control",
+            "title": "Heart racing",
+            "body": "Pause before typing."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Step away from the keyboard, take 3 deep breaths, and talk to a trusted adult before replying.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Type 5 angry messages in ALL CAPS immediately.",
+              "isCorrect": false,
+              "wrongHintBrief": "Instant angry replies escalate!"
+            }
+          ],
+          "positiveFeedback": "Cool-headed pro! Stepping away starves the fight.",
+          "missionConnection": "Pause before replying.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-5-2-1",
+              "stepTitle": "Step 1 · Why step away?",
+              "question": "What happens when you pause 5 minutes before reacting?",
+              "clue": "Calmer brain.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Your anger cools so you can make a smart choice.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "You forget how to read.",
+                  "isRightDirection": false,
+                  "feedback": "Calm choices win!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-5-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (The 10-Second Cool-Down), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-5-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "If you see two classmates fighting in a chat, posting 'FIGHT! FIGHT!' is...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Escalating—never cheer on drama!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Helping.",
+                "isCorrect": false,
+                "wrongHintBrief": "Never cheer on fights!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Be a peacemaker!"
+          }
+        },
+        {
+          "id": "c-4ict5-5-3",
+          "conceptTag": "carpool-29",
+          "conceptLabel": "Carpool: Conflict Online",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-esc",
+          "oaId": "LO 3",
+          "saberBasico": "Discussing conflict triggers",
+          "prompt": "Why is talking **face-to-face** (or with a teacher) better for solving a real disagreement than texting?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Solving disagreements",
+            "body": "Compare text vs. in person."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "In person you see faces, hear calm voices, and fix misunderstandings without an audience!",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Because texting costs €100.",
+              "isCorrect": false,
+              "wrongHintBrief": "Voice, face, and privacy help solve conflicts!"
+            }
+          ],
+          "positiveFeedback": "Wise!",
+          "missionConnection": "Share at home tonight.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-5-3-1",
+              "stepTitle": "Step 1 · In-person advantage",
+              "question": "What helps in person?",
+              "clue": "Tone & face.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Facial expressions, calm voice, and no public audience.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Nothing.",
+                  "isRightDirection": false,
+                  "feedback": "Voice & face!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-5-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Conflict Online), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-5-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Private 1-on-1 problem solving beats public chat drama?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes, every time!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Always!"
+              }
+            ],
+            "positiveFeedback": "Spot on!",
+            "socraticMiniHint": "Great!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 5 Star · Cool Head",
+        "prompt": "Name 1 thing that makes online fights escalate fast."
+      },
+      "sessionsRef": "Session 29 · Weeks 13–15",
+      "phase": "Block 5 · Session 29",
+      "introStory": "A small spark in a chat can become a wildfire in 60 seconds if people keep adding fuel. Let's spot the sparks!",
+      "helperPoster": {
+        "title": "Why Conflicts Escalate",
+        "subtitle": "3 sparks that make fights bigger:",
+        "items": [
+          {
+            "label": "1. Public Audience",
+            "detail": "Everyone watches and takes sides."
+          },
+          {
+            "label": "2. Fast Angry Replies",
+            "detail": "Typing before cooling down."
+          },
+          {
+            "label": "3. Screenshots/Forwards",
+            "detail": "Spreading drama to other chats."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Identifying escalation triggers; Pausing before replying; Discussing conflict triggers"
+    },
+    {
+      "id": "st-6",
+      "order": 6,
+      "title": "How Online Meanness Escalates (Part 2)",
+      "subtitle": "Practice constructive de-escalation moves and unlock the Block 5 Studio!",
+      "accentColor": "teal",
+      "icon": "CheckCircle2",
+      "criterionIds": [
+        "4.5-esc",
+        "4.5-pie"
+      ],
+      "challenges": [
+        {
+          "id": "c-4ict5-6-1",
+          "conceptTag": "deescalate-move",
+          "conceptLabel": "Best De-Escalation Move",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-esc",
+          "oaId": "LO 3",
+          "saberBasico": "Choosing constructive de-escalation",
+          "prompt": "A misunderstanding starts in a group project chat over who forgot to save slide 4. Which message **de-escalates** it?",
+          "contextCard": {
+            "badge": "Project Chat",
+            "title": "Tense moment",
+            "body": "Cool down and solve the task."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "'No worries! Let's fix slide 4 together tomorrow in class—see you then!'",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "'IT WAS ALL YOUR FAULT YOU RUINED EVERYTHING!!'",
+              "isCorrect": false,
+              "wrongHintBrief": "Blame and ALL CAPS escalate!"
+            }
+          ],
+          "positiveFeedback": "Peacemaker pro! Focusing on solutions cools drama fast.",
+          "missionConnection": "Solve problems, don't attack people.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-6-1-1",
+              "stepTitle": "Step 1 · Solution focus",
+              "question": "Why does 'Let's fix slide 4 tomorrow' work?",
+              "clue": "Calm + solution.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "It drops blame and moves to a calm fix.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Starts a fight.",
+                  "isRightDirection": false,
+                  "feedback": "Cools it down!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-6-1-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Best De-Escalation Move), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-6-1",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Forwarding a mean screenshot to other friends to laugh...",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Escalates hurt—never forward drama!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "De-escalates.",
+                "isCorrect": false,
+                "wrongHintBrief": "It spreads hurt!"
+              }
+            ],
+            "positiveFeedback": "Right!",
+            "socraticMiniHint": "Stop the spread!"
+          }
+        },
+        {
+          "id": "c-4ict5-6-2",
+          "conceptTag": "pie-recap-6",
+          "conceptLabel": "P.I.E. + Peace Review",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-pie",
+          "oaId": "LO 1",
+          "saberBasico": "Combining media & social skills",
+          "prompt": "Which summary captures **4-ICT-5** accurately?",
+          "contextCard": {
+            "badge": "Block 5 Review",
+            "title": "P.I.E. + Peer Pressure + De-Escalation",
+            "body": "Check all 3."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "Slice media with P.I.E., say no calmly to peer pressure, and de-escalate meanness.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "Buy every ad and argue in chats.",
+              "isCorrect": false,
+              "wrongHintBrief": "The exact opposite!"
+            }
+          ],
+          "positiveFeedback": "100% Block 5 ready!",
+          "missionConnection": "Head into the Studio.",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-6-2-1",
+              "stepTitle": "Step 1 · 3 pillars",
+              "question": "What are the 3 pillars of 4-ICT-5?",
+              "clue": "P.I.E., Say No, De-escalate.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "P.I.E. analysis, resisting peer pressure, and de-escalating meanness.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Only gaming.",
+                  "isRightDirection": false,
+                  "feedback": "All 3!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-6-2-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (P.I.E. + Peace Review), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-6-2",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Ready for the Block 5 Studio?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "Skip.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's review!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Well done!"
+          }
+        },
+        {
+          "id": "c-4ict5-6-3",
+          "conceptTag": "carpool-30",
+          "conceptLabel": "Carpool: Solving Problems",
+          "type": "multiple_choice",
+          "typeLabel": "Media & Conflict",
+          "criterionId": "4.5-esc",
+          "oaId": "LO 3",
+          "saberBasico": "Closing Block 5",
+          "prompt": "If a conflict online feels too big to solve alone, who should you involve?",
+          "contextCard": {
+            "badge": "Carpool Conversation",
+            "title": "Support",
+            "body": "Adults help."
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "A parent, carer, or teacher.",
+              "isCorrect": true,
+              "wrongHintBrief": ""
+            },
+            {
+              "id": "b",
+              "text": "20 strangers online.",
+              "isCorrect": false,
+              "wrongHintBrief": "Trusted adults!"
+            }
+          ],
+          "positiveFeedback": "Spot on!",
+          "missionConnection": "Off to the Studio!",
+          "points": 100,
+          "socraticTree": [
+            {
+              "id": "s-4ict5-6-3-1",
+              "stepTitle": "Step 1 · Trusted help",
+              "question": "Who helps solve big online conflicts?",
+              "clue": "Trusted adults.",
+              "options": [
+                {
+                  "id": "s1a",
+                  "text": "Parents and teachers.",
+                  "isRightDirection": true,
+                  "feedback": "Yes!"
+                },
+                {
+                  "id": "s1b",
+                  "text": "Trolls.",
+                  "isRightDirection": false,
+                  "feedback": "Trusted adults!"
+                }
+              ]
+            },
+            {
+              "id": "s-4ict5-6-3-2",
+              "stepTitle": "Step 2 · Apply your clue",
+              "question": "Now that you spotted the key idea (Carpool: Solving Problems), which answer above fits best?",
+              "clue": "Re-read the scenario and rules carefully.",
+              "options": [
+                {
+                  "id": "s2a",
+                  "text": "The option that applies this exact rule.",
+                  "isRightDirection": true,
+                  "feedback": "Spot on! Select that answer now."
+                },
+                {
+                  "id": "s2b",
+                  "text": "An option that ignores this clue.",
+                  "isRightDirection": false,
+                  "feedback": "Look back at Step 1 and pick the matching option."
+                }
+              ]
+            }
+          ],
+          "reinforcementChallenge": {
+            "id": "r-4ict5-6-3",
+            "type": "multiple_choice",
+            "typeLabel": "Quick Check",
+            "prompt": "Unlock the **Media & De-Escalation Studio**?",
+            "options": [
+              {
+                "id": "ra",
+                "text": "Yes!",
+                "isCorrect": true,
+                "wrongHintBrief": ""
+              },
+              {
+                "id": "rb",
+                "text": "No.",
+                "isCorrect": false,
+                "wrongHintBrief": "Let's go!"
+              }
+            ],
+            "positiveFeedback": "Let's go!",
+            "socraticMiniHint": "Awesome!"
+          }
+        }
+      ],
+      "starReflection": {
+        "title": "Station 6 Star · Peacemaker",
+        "prompt": "What is your go-to move to cool down an online argument?"
+      },
+      "sessionsRef": "Session 30 · Weeks 13–15",
+      "phase": "Block 5 · Session 30",
+      "introStory": "Now let's put out the fire! Practice calm de-escalation moves and complete your Block 5 Playbook.",
+      "helperPoster": {
+        "title": "De-Escalation Playbook",
+        "subtitle": "4 ways to cool down online meanness:",
+        "items": [
+          {
+            "label": "1. Pause",
+            "detail": "Wait 10+ seconds before typing."
+          },
+          {
+            "label": "2. Don't Forward",
+            "detail": "Never screenshot/share drama for laughs."
+          },
+          {
+            "label": "3. Take It Offline",
+            "detail": "'Let's talk calmly in person tomorrow.'"
+          },
+          {
+            "label": "4. Get Help",
+            "detail": "Block/report and tell a trusted adult."
+          }
+        ]
+      },
+      "oaIds": [
+        "LO 1",
+        "LO 3"
+      ],
+      "saberBasicoSummary": "Choosing constructive de-escalation; Combining media & social skills; Closing Block 5"
+    }
+  ],
+  "finalSimulator": {
+    "title": "P.I.E. & De-Escalation Studio",
+    "subtitle": "Choose your playbook format and focus, and review your 3 Block 5 skills.",
+    "intro": "Welcome to the 4-ICT-5 Studio! Review your P.I.E. analysis, Peer Pressure refusal scripts, and De-Escalation playbook.",
+    "formats": [
+      {
+        "id": "pie-playbook",
+        "title": "P.I.E. & Peace Playbook",
+        "subtitle": "Ad analysis + 3 'Say No' scripts + 4 cool-down moves",
+        "icon": "PieChart",
+        "strengths": "Complete Term 2 toolkit."
+      },
+      {
+        "id": "pie-poster",
+        "title": "Classroom P.I.E. Chart",
+        "subtitle": "Visual Persuade / Inform / Entertain examples",
+        "icon": "FileText",
+        "strengths": "Great wall reference."
+      },
+      {
+        "id": "peace-cards",
+        "title": "Conflict Cool-Down Cards",
+        "subtitle": "Role-play cards for peer pressure & chats",
+        "icon": "Shield",
+        "strengths": "Ready for group work."
+      }
+    ],
+    "topics": [
+      {
+        "id": "u5-ads",
+        "title": "Funny Toy & App Ads",
+        "globalHook": "Ads often hide Persuade inside Entertain.",
+        "personalHook": "Slice ads with P.I.E. before wanting to buy.",
+        "badge": "P.I.E.",
+        "emoji": "🥧"
+      },
+      {
+        "id": "u5-dares",
+        "title": "Resisting Squad Dares",
+        "globalHook": "Peer pressure tests our boundaries.",
+        "personalHook": "Use calm 'No' scripts and back up friends.",
+        "badge": "Peer Pressure",
+        "emoji": "✋"
+      },
+      {
+        "id": "u5-calm",
+        "title": "Cooling Down Group Chats",
+        "globalHook": "Public replies escalate sparks fast.",
+        "personalHook": "Pause, don't forward, solve in person.",
+        "badge": "De-Escalation",
+        "emoji": "🕊️"
+      }
+    ],
+    "steps": [
+      {
+        "id": "sim-45-1",
+        "order": 1,
+        "title": "Slicing Media with P.I.E. (S25–S26)",
+        "instruction": "Check your P.I.E. analysis:",
+        "rubricDimensionId": "rub-pie",
+        "criterionId": "4.5-pie",
+        "tip": "Level 4: spots Persuade, Inform, Entertain—including funny ads that mix E + P.",
+        "options": [
+          {
+            "id": "s1-4",
+            "label": "Spots Persuade, Inform, Entertain + blended E+P ads",
+            "previewText": "I classify ads, facts, and stories with P.I.E. and spot when funny ads use Entertainment to Persuade.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Sharp P.I.E. analysis.",
+            "imageSvgId": "g4-pie",
+            "attribution": "4-ICT-5 Studio · P.I.E. Master"
+          },
+          {
+            "id": "s1-3",
+            "label": "Applies P, I, E accurately to main examples",
+            "previewText": "I can tell Persuade, Inform, and Entertain apart.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also spot blended E+P ads for Level 4.",
+            "imageSvgId": "g4-pie",
+            "attribution": "4-ICT-5 Studio · P.I.E. Check"
+          },
+          {
+            "id": "s1-2",
+            "label": "Thinks funny ads are only Entertain",
+            "previewText": "If an ad makes me laugh, I miss that it's trying to sell something.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Ask: 'Is there a brand/buy hook?'",
+            "imageSvgId": "g4-peer",
+            "attribution": "4-ICT-5 Studio · Look deeper"
+          },
+          {
+            "id": "s1-1",
+            "label": "Confuses ads with factual news",
+            "previewText": "I can't tell ads from science facts.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Use the 3 P.I.E. questions!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Check P.I.E."
+          }
+        ]
+      },
+      {
+        "id": "sim-45-2",
+        "order": 2,
+        "title": "Resisting Peer Pressure (S27–S28)",
+        "instruction": "Check your refusal skills:",
+        "rubricDimensionId": "rub-peer",
+        "criterionId": "4.5-peer",
+        "tip": "Level 4: spots pressure tactics, uses calm 'No' scripts, and backs up friends.",
+        "options": [
+          {
+            "id": "s2-4",
+            "label": "Calm 'No' scripts + backs up friends + tells adult",
+            "previewText": "I spot guilt/'everyone' pressure, use calm 'No' scripts, switch topics or exit, and back up classmates under pressure.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! Courageous ally.",
+            "imageSvgId": "g4-peer",
+            "attribution": "4-ICT-5 Studio · Say No"
+          },
+          {
+            "id": "s2-3",
+            "label": "Uses clear, polite 'No' scripts",
+            "previewText": "I say no calmly when pressured online.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also back up friends under pressure for Level 4.",
+            "imageSvgId": "g4-peer",
+            "attribution": "4-ICT-5 Studio · Firm Boundary"
+          },
+          {
+            "id": "s2-2",
+            "label": "Unsure how to refuse without drama",
+            "previewText": "I feel uncomfortable, though don't know what to say.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Practice: 'No thanks, let's play something else!'",
+            "imageSvgId": "g4-esc",
+            "attribution": "4-ICT-5 Studio · Practice script"
+          },
+          {
+            "id": "s2-1",
+            "label": "Gives in to dares or shares passwords",
+            "previewText": "I go along with dares to fit in.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Trust your gut and say no!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Stay safe"
+          }
+        ]
+      },
+      {
+        "id": "sim-45-3",
+        "order": 3,
+        "title": "De-Escalating Meanness (S29–S30)",
+        "instruction": "Check your conflict cool-down plan:",
+        "rubricDimensionId": "rub-esc",
+        "criterionId": "4.5-esc",
+        "tip": "Level 4: pauses 10s, never forwards drama, suggests calm 1-on-1 or adult help.",
+        "options": [
+          {
+            "id": "s3-4",
+            "label": "10s pause + zero forwarding + calm offline solution",
+            "previewText": "I pause before replying, never forward mean screenshots, focus on solutions, and get adult help when needed.",
+            "score": 4,
+            "feedback": "Level 4 (Advanced)! True peacemaker.",
+            "imageSvgId": "g4-esc",
+            "attribution": "4-ICT-5 Studio · Peacemaker"
+          },
+          {
+            "id": "s3-3",
+            "label": "Chooses calm de-escalation moves",
+            "previewText": "I step back instead of arguing in public chats.",
+            "score": 3,
+            "feedback": "Level 3 (Consolidated). Also explain why audience/speed escalate fights for Level 4.",
+            "imageSvgId": "g4-esc",
+            "attribution": "4-ICT-5 Studio · Cool Down"
+          },
+          {
+            "id": "s3-2",
+            "label": "Watches fights grow without stepping away",
+            "previewText": "I stay in dramatic chats watching.",
+            "score": 2,
+            "feedback": "Level 2 (Developing). Mute/leave drama and support targets!",
+            "imageSvgId": "g4-pie",
+            "attribution": "4-ICT-5 Studio · Step away"
+          },
+          {
+            "id": "s3-1",
+            "label": "Replies in ALL CAPS or forwards drama",
+            "previewText": "I cheer on fights or forward screenshots.",
+            "score": 1,
+            "feedback": "Level 1 (Beginning). Never add fuel to sparks!",
+            "imageSvgId": "g4-alert",
+            "attribution": "Studio Alert · Escalation"
+          }
+        ]
+      }
+    ],
+    "metacognition": {
+      "title": "Session 30 · 4-ICT-5 Self-Assessment",
+      "dianaPrompt": "Rate yourself on the 3 skills of Unit 5:",
+      "dianaAxes": [
+        {
+          "id": "diana-pie",
+          "label": "Slicing media with P.I.E."
+        },
+        {
+          "id": "diana-peer",
+          "label": "Resisting peer pressure"
+        },
+        {
+          "id": "diana-esc",
+          "label": "De-escalating meanness"
+        }
+      ],
+      "exitTicketPrompt": "Which Unit 5 skill will help you most?",
+      "exitTicketChoices": [
+        "Checking if a funny video is really trying to Persuade me.",
+        "Using a calm 'No thanks' script when peers pressure me.",
+        "Pausing 10 seconds before replying when upset.",
+        "Never forwarding mean screenshots or cheering on fights."
+      ]
+    }
+  }
+}
