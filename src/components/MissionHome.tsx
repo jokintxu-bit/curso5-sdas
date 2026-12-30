@@ -7,10 +7,12 @@ import {
   ChevronDown,
   ChevronUp,
   Compass,
+  FolderOpen,
   Heart,
   Lock,
   MapPin,
   Play,
+  Printer,
   Sparkles,
   Star,
   User,
@@ -26,6 +28,7 @@ interface MissionHomeProps {
   onUpdateAlias: (alias: string) => void;
   onSelectStation: (stationId: string) => void;
   onOpenSimulator: () => void;
+  onOpenResourcePack: () => void;
 }
 
 const ACCENT_MAP = {
@@ -74,9 +77,17 @@ export function MissionHome({
   onUpdateAlias,
   onSelectStation,
   onOpenSimulator,
+  onOpenResourcePack,
 }: MissionHomeProps) {
   const [showRubric, setShowRubric] = useState(false);
   const isEn = lang === 'en';
+
+  const stationResourcesCount = sda.stations.reduce(
+    (sum, st) => sum + (st.classroomResources?.length ?? 0),
+    0
+  );
+  const extraPrintablesCount = sda.extraPrintables?.length ?? 0;
+  const totalClassroomSheets = stationResourcesCount + extraPrintablesCount + 2; // + Rúbrica + Glosario
 
   const allStationsDone = sda.stations.every((s) =>
     progress.completedStationIds.includes(s.id)
@@ -174,6 +185,58 @@ export function MissionHome({
             </div>
           </div>
         </div>
+      </section>
+
+      {/* CAJA DE RECURSOS DE AULA E IMPRESIÓN (MODELOS DEL GÉNERO, FICHAS, TARJETAS Y RÚBRICA) */}
+      <section className="rounded-3xl border-2 border-indigo-200 bg-gradient-to-r from-indigo-50/90 via-white to-sky-50/80 p-5 sm:p-6 shadow-card flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div className="flex items-start gap-3.5">
+          <div className="w-12 h-12 rounded-2xl bg-indigo-700 text-white flex items-center justify-center shrink-0 shadow-sm">
+            <FolderOpen className="w-6 h-6" />
+          </div>
+          <div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-900 border border-indigo-200">
+                {isEn
+                  ? `Classroom Resource Kit · ${sda.code}`
+                  : `Caja de Recursos de Aula · ${sda.code}`}
+              </span>
+              {stationResourcesCount > 0 && (
+                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 border border-emerald-200">
+                  {isEn
+                    ? `Full pack ready (${totalClassroomSheets} sheets)`
+                    : `Pack completo A1–A10 listo (${totalClassroomSheets} documentos)`}
+                </span>
+              )}
+            </div>
+            <h3 className="font-display font-extrabold text-lg text-slate-900 mt-1">
+              {stationResourcesCount > 0
+                ? isEn
+                  ? 'Model texts, audio, cut-out cards, printable worksheets & rubric'
+                  : 'Modelos del género, audio, tarjetas recortables, fichas imprimibles y rúbrica'
+                : isEn
+                ? 'Official rubric and multilingual UDL glossary ready to print'
+                : 'Rúbrica oficial y glosario multilingüe DUA listos para imprimir'}
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-600 mt-0.5 max-w-2xl">
+              {stationResourcesCount > 0
+                ? isEn
+                  ? 'All classroom materials ready to project, listen to, or print cleanly in A4 without leaving the platform.'
+                  : 'Todo el material necesario para dar las 10 sesiones sin salir de la plataforma: debate modelo con audio, modo pizarra, cronómetro de turnos, fichas A1–A10, refuerzo, ampliación y prueba breve.'
+                : isEn
+                ? 'Open the viewer to inspect or print a clean PDF of the final product rubric and multilingual glossary.'
+                : 'Abre el visor para consultar o imprimir en PDF limpio la rúbrica oficial del producto final y el glosario multilingüe DUA.'}
+            </p>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          onClick={onOpenResourcePack}
+          className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-indigo-700 hover:bg-indigo-800 text-white font-display font-bold text-sm shadow-sm transition-colors shrink-0"
+        >
+          <Printer className="w-4 h-4" />
+          <span>{isEn ? 'Open Resource Kit' : 'Abrir Caja de Recursos'}</span>
+        </button>
       </section>
 
       {/* MAPA VISUAL DE ESTACIONES DE APRENDIZAJE */}

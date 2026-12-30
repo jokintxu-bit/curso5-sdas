@@ -20,19 +20,24 @@ import {
   ChallengeAttemptRecord,
   ChallengeItem,
   ChallengeOption,
+  SdaDefinition,
   StationDefinition,
 } from '@/types/sda';
 import { DynamicIcon } from './Icons';
 import { SocraticDialogCard } from './SocraticDialogCard';
 import { UiLang } from '@/lib/course';
 import { speakText, stopSpeaking } from '@/lib/speech';
+import { ClassroomPrintJob } from './ClassroomPrintSheet';
+import { ClassroomResourcePanel } from './ClassroomResourcePanel';
 
 interface StationWorkspaceProps {
+  sda: SdaDefinition;
   station: StationDefinition;
   nextStationTitle?: string;
   lang?: UiLang;
   onRecordAttempt: (attempt: ChallengeAttemptRecord) => void;
   onCompleteStation: (stationId: string) => void;
+  onPrintJob: (job: ClassroomPrintJob) => void;
   onBackToMap: () => void;
   onGoNext?: () => void;
 }
@@ -40,11 +45,13 @@ interface StationWorkspaceProps {
 type StageMode = 'main' | 'reinforcement' | 'summary';
 
 export function StationWorkspace({
+  sda,
   station,
   nextStationTitle,
   lang = 'es',
   onRecordAttempt,
   onCompleteStation,
+  onPrintJob,
   onBackToMap,
   onGoNext,
 }: StationWorkspaceProps) {
@@ -300,6 +307,18 @@ export function StationWorkspace({
           </div>
         </div>
       </div>
+
+      {/* CAJA DE RECURSOS DE AULA DE LA ESTACIÓN (MODELO DEL GÉNERO, AUDIO, PIZARRA, FICHAS) */}
+      {stageMode !== 'summary' &&
+        station.classroomResources &&
+        station.classroomResources.length > 0 && (
+          <ClassroomResourcePanel
+            sda={sda}
+            resources={station.classroomResources}
+            defaultOpen
+            onPrintJob={onPrintJob}
+          />
+        )}
 
       {/* CARTEL DE AULA VISIBLE (DUA: andamiaje siempre disponible) */}
       {stageMode !== 'summary' && (

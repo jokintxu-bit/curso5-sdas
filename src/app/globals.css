@@ -42,3 +42,43 @@
 .animate-fadeIn {
   animation: fadeIn 0.28s ease-out forwards;
 }
+
+/* Impresión limpia de Recursos y Fichas de Aula (PDF / fotocopia directa) */
+.classroom-print-root {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm 14mm 16mm 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  body.printing-classroom-pack .app-screen-shell {
+    display: none !important;
+  }
+
+  body.printing-classroom-pack .classroom-print-root {
+    display: block !important;
+  }
+
+  .print-sheet {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .print-sheet:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

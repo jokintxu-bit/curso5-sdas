@@ -711,7 +711,201 @@
       "starReflection": {
         "title": "Estrella de cierre · Estación 1",
         "prompt": "Piensa en una opinión que tengas sobre tu colegio y transfórmala mentalmente en un argumento añadiendo una razón real."
-      }
+      },
+      "classroomResources": [
+        {
+          "id": "res-4sa4-a1",
+          "sessionBadge": "Sesión 1 · A1",
+          "title": "Debate modelo: «El Ring de las Ideas»",
+          "subtitle": "Charla dramatizable y reproducible en audio para descubrir por qué unas intervenciones convencen y otras no.",
+          "kind": "dialogue",
+          "durationRef": "15' proyección/audio + 20' análisis · Ficha A1",
+          "grouping": "Gran grupo",
+          "classroomPurpose": "Proyecta este debate modelo en la pizarra o reprodúcelo con el botón de audio antes de iniciar los retos de la Estación 1. También pueden leerlo en voz alta 5 voluntarios (Moderadora + 2 del Equipo A + 2 del Equipo B). Ambos equipos defienden una postura, pero el Equipo A solo usa opiniones sueltas y tono brusco, mientras el Equipo B argumenta con datos, conectores y escucha activa.",
+          "openingQuestions": [
+            "¿Qué equipo te ha convencido más aunque los dos hablaron con seguridad? ¿Por qué?",
+            "¿En qué momento el Equipo A sube el tono pero NO da ninguna razón real?",
+            "¿Qué palabras concretas usa el Equipo B para conectar su idea con un motivo o responder con respeto?"
+          ],
+          "teacherTip": "Riesgo de la Sesión 1: que el grupo se fije en quién habla más alto o más rápido. Reconduce siempre hacia «quién da razones comprobables y escucha al otro equipo». Reparte hoy mismo la Rúbrica del producto final (incluida en el Pack Imprimible).",
+          "dialogue": {
+            "topic": "Moción del debate modelo: ¿Debemos abrir la biblioteca escolar durante dos recreos a la semana?",
+            "setting": "Aula de 4.º de Primaria · Dos equipos frente a frente, una moderadora con cronómetro y la clase como jurado.",
+            "turns": [
+              {
+                "speaker": "Moderadora (Lucía)",
+                "roleBadge": "Moderación · Apertura",
+                "tone": "neutral",
+                "text": "¡Bienvenidos al Ring de las Ideas! Hoy debatimos una propuesta real para nuestro colegio: ¿debemos abrir la biblioteca durante dos recreos a la semana? Recordad la regla de oro: se debate la idea, nunca a la persona. Empieza el Equipo A.",
+                "teacherNote": "Marca el encuadre del torneo: tema real del centro y norma de respeto desde el segundo 1."
+              },
+              {
+                "speaker": "Mateo (Equipo A)",
+                "roleBadge": "Equipo A · Opinión sin razón",
+                "tone": "weak",
+                "text": "¡Pues claro que NO hay que abrirla! A mí me parece una idea aburridísima. El recreo es para jugar al balón sí o sí porque lo digo yo y punto. ¡Todo el mundo sabe que leer en el recreo es un rollo!",
+                "teacherNote": "Ejemplo claro de «opinión firme sin razón»: habla con mucha seguridad y generaliza («todo el mundo»), pero no aporta ni un dato ni un motivo real."
+              },
+              {
+                "speaker": "Nora (Equipo B)",
+                "roleBadge": "Equipo B · Argumento + Conector causal",
+                "tone": "strong",
+                "text": "Nosotros proponemos abrir la biblioteca los martes y jueves porque en una encuesta de 4.º dieciocho compañeros dijeron que buscan un rincón tranquilo para leer o descansar. Además, abrirla dos días es viable ya que podemos organizar turnos rotativos de ayudantes con la bibliotecaria.",
+                "teacherNote": "Une propuesta concreta + conector causal («porque», «ya que») + dato real + solución práctica."
+              },
+              {
+                "speaker": "Sofía (Equipo A)",
+                "roleBadge": "Equipo A · Réplica brusca sin escucha",
+                "tone": "weak",
+                "text": "¡Eso no tiene ningún sentido, Nora! No tenéis ni idea. Si abrís la biblioteca nadie va a salir al patio y el recreo se va a estropear por vuestra culpa.",
+                "teacherNote": "Descalificación personal («no tenéis ni idea», «por vuestra culpa») y exageración sin escuchar que solo eran dos días."
+              },
+              {
+                "speaker": "Iker (Equipo B)",
+                "roleBadge": "Equipo B · Escucha activa + «Sin embargo»",
+                "tone": "strong",
+                "text": "Si te he entendido bien, Sofía, os preocupa que el patio se quede vacío y se pierda el tiempo de juego. Entendemos que el movimiento es muy necesario; sin embargo, la biblioteca solo abriría dos días y de forma voluntaria, debido a que así quien quiera correr sigue teniendo el patio y quien necesite calma también tiene su espacio.",
+                "teacherNote": "Reformula primero («Si te he entendido bien...»), valida al otro y rebate con cortesía usando «sin embargo» y «debido a que»."
+              },
+              {
+                "speaker": "Mateo (Equipo A)",
+                "roleBadge": "Equipo A · Cierre circular",
+                "tone": "weak",
+                "text": "Da igual lo que digáis: a nosotros no nos gusta y creemos que es mejor dejarlo todo como está porque sí.",
+                "teacherNote": "Vuelve al error frecuente «opinión sin razón» («porque sí»)."
+              },
+              {
+                "speaker": "Nora (Equipo B)",
+                "roleBadge": "Equipo B · Cierre con síntesis y cortesía",
+                "tone": "strong",
+                "text": "Gracias al Equipo A por compartir su preocupación por el juego activo. Para cerrar, pedimos probar esta medida durante un mes: primero, porque atiende a compañeros que buscan calma; y segundo, porque convive sin quitar espacio al patio. ¡Muchas gracias por escucharnos!",
+                "teacherNote": "Agradece al rival, resume dos razones concretas y cierra mirando al jurado."
+              },
+              {
+                "speaker": "Moderadora (Lucía)",
+                "roleBadge": "Moderación · Pregunta al jurado",
+                "tone": "highlight",
+                "text": "¡Tiempo! Ahora decide el jurado de la clase: ¿qué intervenciones os han convencido más y qué pistas concretas lo demuestran?",
+                "teacherNote": "Cierra el audio y abre los 20 minutos de análisis con la Ficha A1."
+              }
+            ],
+            "closingQuestion": "En tu opinión como jurado, ¿cuál es el secreto que ha hecho al Equipo B mucho más convincente que el Equipo A?"
+          },
+          "worksheet": {
+            "instructions": "Ficha A1 · Tras ver o escuchar el debate modelo, analiza en equipo por qué unas intervenciones convencen más que otras.",
+            "sections": [
+              {
+                "label": "1. ¿Qué equipo te ha convencido más y por qué?",
+                "hint": "Explica al menos dos razones observadas en el debate.",
+                "lines": 3
+              },
+              {
+                "label": "2. Copia una frase del Equipo A que NO convenció y explica qué le faltaba:",
+                "hint": "Fíjate en si gritó, atacó a la persona o dijo «porque sí».",
+                "lines": 3
+              },
+              {
+                "label": "3. Copia una frase del Equipo B que SÍ convenció y rodea las palabras clave que usó:",
+                "hint": "Busca conectores («porque», «ya que», «sin embargo») y fórmulas de cortesía.",
+                "lines": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "res-4sa4-a2",
+          "sessionBadge": "Sesión 2 · A2",
+          "title": "Baraja de 8 tarjetas: «Yo creo» vs. «Yo sé»",
+          "subtitle": "Tarjetas recortables para clasificar en tríos qué mensajes son opiniones sueltas y cuáles son argumentos reales.",
+          "kind": "cards",
+          "durationRef": "25' clasificación en tríos + 10' puesta en común · Ficha A2",
+          "grouping": "Tríos",
+          "classroomPurpose": "Reparte un juego de 8 tarjetas por trío (o proyéctalas en pizarra). Cada trío debe clasificarlas en dos montones («Opinión suelta» vs. «Argumento con razón»), justificar su decisión y transformar 2 opiniones en argumentos sólidos.",
+          "openingQuestions": [
+            "¿Una frase dicha con signos de exclamación y mucha seguridad se convierte automáticamente en un argumento?",
+            "¿Qué necesita una opinión para pasar al montón de «Argumento»?"
+          ],
+          "teacherTip": "Riesgo de la Sesión 2: confundir una opinión muy firme («¡Es la mejor idea del mundo!») con un argumento. Mantén oculta la clave docente mientras clasifican y actívala solo para la corrección en gran grupo.",
+          "cards": {
+            "instructions": "Recorta las 8 tarjetas por la línea discontinua. Clasifícalas en «Opinión suelta» o «Argumento fundamentado» y explica por qué.",
+            "items": [
+              {
+                "id": "t-a2-1",
+                "tag": "Tarjeta 1",
+                "front": "«Los viernes deberían tener una hora de lectura libre porque mejora nuestra comprensión y nos relaja antes del fin de semana.»",
+                "backHint": "ARGUMENTO · Une la propuesta con dos beneficios concretos mediante «porque»."
+              },
+              {
+                "id": "t-a2-2",
+                "tag": "Tarjeta 2",
+                "front": "«¡El fútbol es mil veces mejor que cualquier otro deporte y nadie me va a hacer cambiar de idea!»",
+                "backHint": "OPINIÓN SUELTA · Habla con mucha firmeza, pero no da ninguna razón comprobable."
+              },
+              {
+                "id": "t-a2-3",
+                "tag": "Tarjeta 3",
+                "front": "«Conviene colocar más fuentes de agua en el patio, ya que en primavera se forman colas de diez minutos tras Educación Física.»",
+                "backHint": "ARGUMENTO · Aporta una observación real del colegio con el conector «ya que»."
+              },
+              {
+                "id": "t-a2-4",
+                "tag": "Tarjeta 4",
+                "front": "«A mí me parece que las excursiones al campo son aburridas y prefiero quedarme en casa.»",
+                "backHint": "OPINIÓN SUELTA · Expresa una preferencia personal sin fundamentarla."
+              },
+              {
+                "id": "t-a2-5",
+                "tag": "Tarjeta 5",
+                "front": "«Debemos reducir el papel de aluminio en el almuerzo debido a que genera más de cuarenta bolsas de residuo cada semana en el centro.»",
+                "backHint": "ARGUMENTO · Sostiene la propuesta con un dato medible y «debido a que»."
+              },
+              {
+                "id": "t-a2-6",
+                "tag": "Tarjeta 6",
+                "front": "«No debería haber deberes nunca jamás porque sí y porque no me apetece hacerlos.»",
+                "backHint": "OPINIÓN SUELTA (trampa) · Aunque aparece «porque», la causa («porque sí / no me apetece») no es un argumento sólido."
+              },
+              {
+                "id": "t-a2-7",
+                "tag": "Tarjeta 7",
+                "front": "«Crear un rincón de juegos de mesa en días de lluvia ayuda a la convivencia, ya que permite jugar juntos a alumnos de distintas clases.»",
+                "backHint": "ARGUMENTO · Explica un beneficio real para la convivencia."
+              },
+              {
+                "id": "t-a2-8",
+                "tag": "Tarjeta 8",
+                "front": "«El color azul para el mural del pasillo es súper guay y el verde es feísimo.»",
+                "backHint": "OPINIÓN SUELTA · Valoración estética personal sin criterios ni razones."
+              }
+            ]
+          },
+          "worksheet": {
+            "instructions": "Ficha A2 · Tras clasificar las 8 tarjetas en tu trío, elige DOS opiniones sueltas y transfórmalas en argumentos reales.",
+            "sections": [
+              {
+                "label": "Tarjetas que hemos clasificado como OPINIÓN SUELTA (números):",
+                "hint": "Anota los números y explica en una frase qué tenían en común.",
+                "lines": 2
+              },
+              {
+                "label": "Tarjetas que hemos clasificado como ARGUMENTO (números):",
+                "hint": "Anota los números y señala qué prueba o motivo ofrecían.",
+                "lines": 2
+              },
+              {
+                "label": "Transformación 1 · Convierte una opinión en argumento sólido:",
+                "hint": "Estructura: Opinión + porque / ya que + razón real.",
+                "lines": 2
+              },
+              {
+                "label": "Transformación 2 · Convierte otra opinión en argumento sólido:",
+                "hint": "Comprueba que la razón convencería a alguien que piensa distinto.",
+                "lines": 2
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "st4-2",
@@ -1098,7 +1292,145 @@
       "starReflection": {
         "title": "Estrella de cierre · Estación 2",
         "prompt": "Construye una frase defendiendo tu actividad favorita del colegio usando «ya que» o «debido a» con una razón real."
-      }
+      },
+      "classroomResources": [
+        {
+          "id": "res-4sa4-a3",
+          "sessionBadge": "Sesión 3 · A3",
+          "title": "Taller manipulativo: «Mecánicos de Frases»",
+          "subtitle": "Piezas recortables de opinión, conectores causales y razones reales (con piezas trampa) + Ficha A3.",
+          "kind": "cards",
+          "durationRef": "10' mural conectores + 30' montaje en parejas · Ficha A3",
+          "grouping": "Parejas",
+          "classroomPurpose": "Usa estas piezas recortables (o proyéctalas) para que cada pareja ensamble argumentos completos uniendo una pieza de OPINIÓN + un CONECTOR CAUSAL («porque», «ya que», «debido a») + una RAZÓN REAL, descartando las dos piezas trampa.",
+          "openingQuestions": [
+            "¿Qué diferencia hay entre usar «porque / ya que» (seguidos de verbo) y «debido a» (seguido de un nombre/sustantivo)?",
+            "¿Por qué una pieza que dice «porque a mí me gusta» no sirve para hacer arrancar el motor del argumento?"
+          ],
+          "teacherTip": "Riesgo de la Sesión 3: pegar un conector causal de forma mecánica sin que la causa sostenga la opinión. Revisa en especial el uso correcto de «debido a + sustantivo» («debido a la falta de sombra»).",
+          "cards": {
+            "instructions": "Recorta las piezas y forma 4 argumentos sólidos (Opinión + Conector causal + Razón real). ¡Cuidado: hay 2 piezas trampa sin razón real!",
+            "items": [
+              {
+                "id": "t-a3-o1",
+                "tag": "OPINIÓN 1",
+                "category": "Pieza de Opinión",
+                "front": "Proponemos plantar tres árboles en el patio sur..."
+              },
+              {
+                "id": "t-a3-o2",
+                "tag": "OPINIÓN 2",
+                "category": "Pieza de Opinión",
+                "front": "Conviene establecer un turno de préstamo semanal en la biblioteca de aula..."
+              },
+              {
+                "id": "t-a3-o3",
+                "tag": "OPINIÓN 3",
+                "category": "Pieza de Opinión",
+                "front": "Sería útil instalar un aparcamiento para bicicletas en la entrada..."
+              },
+              {
+                "id": "t-a3-o4",
+                "tag": "OPINIÓN 4",
+                "category": "Pieza de Opinión",
+                "front": "Debemos bajar el volumen al cambiar de clase por el pasillo..."
+              },
+              {
+                "id": "t-a3-c1",
+                "tag": "CONECTOR",
+                "category": "Conector Causal",
+                "front": "PORQUE (+ verbo / oración completa)",
+                "backHint": "Introduce la causa directa de la opinión."
+              },
+              {
+                "id": "t-a3-c2",
+                "tag": "CONECTOR",
+                "category": "Conector Causal",
+                "front": "YA QUE (+ verbo / oración completa)",
+                "backHint": "Ideal para no repetir siempre «porque»."
+              },
+              {
+                "id": "t-a3-c3",
+                "tag": "CONECTOR",
+                "category": "Conector Causal",
+                "front": "DEBIDO A (+ sustantivo / grupo nominal)",
+                "backHint": "Ejemplo: «debido a las altas temperaturas en junio»."
+              },
+              {
+                "id": "t-a3-c4",
+                "tag": "CONECTOR",
+                "category": "Conector Causal",
+                "front": "PUESTO QUE (+ verbo / oración completa)",
+                "backHint": "Conector causal formal excelente para el debate."
+              },
+              {
+                "id": "t-a3-r1",
+                "tag": "RAZÓN A",
+                "category": "Pieza de Razón",
+                "front": "...las altas temperaturas y la falta de sombra en mayo y junio.",
+                "backHint": "Encaja con OPINIÓN 1 + DEBIDO A."
+              },
+              {
+                "id": "t-a3-r2",
+                "tag": "RAZÓN B",
+                "category": "Pieza de Razón",
+                "front": "...así todos los compañeros pueden leer los libros nuevos sin esperar meses.",
+                "backHint": "Encaja con OPINIÓN 2 + PORQUE / YA QUE."
+              },
+              {
+                "id": "t-a3-r3",
+                "tag": "RAZÓN C",
+                "category": "Pieza de Razón",
+                "front": "...quince alumnos ya vienen pedaleando y necesitan aparcar con seguridad.",
+                "backHint": "Encaja con OPINIÓN 3 + YA QUE / PUESTO QUE."
+              },
+              {
+                "id": "t-a3-r4",
+                "tag": "RAZÓN D",
+                "category": "Pieza de Razón",
+                "front": "...otras clases siguen trabajando en silencio al otro lado de la puerta.",
+                "backHint": "Encaja con OPINIÓN 4 + PORQUE / YA QUE."
+              },
+              {
+                "id": "t-a3-t1",
+                "tag": "PIEZA TRAMPA",
+                "category": "Descartar",
+                "front": "...a mí me apetece muchísimo y sería lo más chulo del mundo.",
+                "backHint": "TRAMPA · No aporta ninguna razón objetiva; solo gusto personal."
+              },
+              {
+                "id": "t-a3-t2",
+                "tag": "PIEZA TRAMPA",
+                "category": "Descartar",
+                "front": "...sí y ya está, no hace falta explicarlo más.",
+                "backHint": "TRAMPA · Causa circular («porque sí»)."
+              }
+            ]
+          },
+          "worksheet": {
+            "instructions": "Ficha A3 · Escribe aquí 3 argumentos completos ensamblados por vuestra pareja (usando tres conectores causales distintos) e inventa 1 argumento propio sobre el colegio.",
+            "sections": [
+              {
+                "label": "Argumento 1 (con «porque»):",
+                "lines": 2
+              },
+              {
+                "label": "Argumento 2 (con «ya que» o «puesto que»):",
+                "lines": 2
+              },
+              {
+                "label": "Argumento 3 (con «debido a» + sustantivo):",
+                "hint": "Ejemplo: «...debido a la falta de sombra...»",
+                "lines": 2
+              },
+              {
+                "label": "Argumento propio de vuestra pareja sobre una mejora del centro:",
+                "lines": 3
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "st4-3",
@@ -1485,7 +1817,76 @@
       "starReflection": {
         "title": "Estrella de cierre · Estación 3",
         "prompt": "Imagina que un amigo defiende lo contrario que tú sobre los deberes: piensa cómo empezarías tu respuesta usando «Entiendo que...; sin embargo, ...»."
-      }
+      },
+      "classroomResources": [
+        {
+          "id": "res-4sa4-a4",
+          "sessionBadge": "Sesión 4 · A4",
+          "title": "El Laboratorio del «Sin Embargo»: brusco vs. cortés",
+          "subtitle": "Diálogo comparativo reproducible en audio + Ficha A4 con 5 réplicas para transformar en contraargumentos corteses.",
+          "kind": "dialogue",
+          "durationRef": "15' contraste en gran grupo + 25' parejas · Ficha A4",
+          "grouping": "Parejas",
+          "classroomPurpose": "Escucha o dramatiza las dos versiones de una misma réplica para comprobar cómo el conector de contraste («sin embargo», «no obstante», «aunque») permite mantener tu postura con firmeza sin atacar a la persona. Después, las parejas completan la Ficha A4.",
+          "openingQuestions": [
+            "¿En la versión cortés el Equipo 2 ha cedido su opinión o la sigue defendiendo con la misma fuerza?",
+            "¿Qué efecto tiene empezar reconociendo algo del otro («Entiendo tu idea...») antes del «sin embargo»?"
+          ],
+          "teacherTip": "Riesgo de la Sesión 4: rebatir con brusquedad («estás equivocado») o quedarse sin contraargumento real tras el «sin embargo». Recuerda la fórmula: Reconocer + punto y coma + sin embargo, + razón alternativa.",
+          "dialogue": {
+            "topic": "Experimento de laboratorio: ¿Cómo cambia el clima del debate al usar un conector de contraste cortés?",
+            "setting": "Tema de prueba: «¿Debemos tener deberes escritos los fines de semana?»",
+            "turns": [
+              {
+                "speaker": "Orador inicial",
+                "roleBadge": "Intervención a rebatir",
+                "tone": "neutral",
+                "text": "Creemos que conviene mandar deberes el fin de semana porque así practicamos lo aprendido y no se nos olvida el lunes."
+              },
+              {
+                "speaker": "Réplica 1 (Brusca — A evitar)",
+                "roleBadge": "Versión sin cortesía",
+                "tone": "weak",
+                "text": "¡Qué tontería acabas de decir! No tienes razón en nada, los deberes son horribles y nadie quiere hacerlos.",
+                "teacherNote": "Ataca a la persona («qué tontería»), genera enfado y no ofrece ningún contraargumento."
+              },
+              {
+                "speaker": "Réplica 2 (Cortés — Modelo del Laboratorio)",
+                "roleBadge": "Fórmula con «sin embargo»",
+                "tone": "strong",
+                "text": "Entiendo que repasar ayuda a no olvidar lo aprendido; sin embargo, el fin de semana también es necesario para descansar y leer por placer, ya que así llegamos el lunes con más atención a clase.",
+                "teacherNote": "Reconoce el valor del otro + «; sin embargo,» + razón sólida que sostiene la postura contraria."
+              }
+            ],
+            "closingQuestion": "¿Qué diferencia notas en la reacción del público entre la Réplica 1 y la Réplica 2?"
+          },
+          "worksheet": {
+            "instructions": "Ficha A4 · Transforma cada postura en un contraargumento cortés usando la fórmula: [Reconozco tu punto] + ; sin embargo / no obstante / aunque + [tu razón].",
+            "sections": [
+              {
+                "label": "1. Rival: «Deberíamos usar tabletas en todas las clases porque son muy rápidas.»",
+                "hint": "Responde con cortesía usando «sin embargo».",
+                "lines": 2
+              },
+              {
+                "label": "2. Rival: «Todo el patio debería ser pista de fútbol porque es el deporte más popular.»",
+                "hint": "Responde con cortesía usando «no obstante».",
+                "lines": 2
+              },
+              {
+                "label": "3. Rival: «No hace falta reciclar en clase porque ya limpian por la tarde.»",
+                "hint": "Responde con cortesía usando «aunque» o «sin embargo».",
+                "lines": 2
+              },
+              {
+                "label": "4. Rival: «Los trabajos en equipo siempre tardan más que trabajar solo.»",
+                "hint": "Responde reconociendo la dificultad y aportando una ventaja del equipo.",
+                "lines": 2
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "st4-4",
@@ -1872,7 +2273,100 @@
       "starReflection": {
         "title": "Estrella de cierre · Estación 4",
         "prompt": "Elige una fórmula de cortesía («Gracias por tu aportación...», «Si te he entendido bien...») que te comprometas a usar en el torneo."
-      }
+      },
+      "classroomResources": [
+        {
+          "id": "res-4sa4-a5",
+          "sessionBadge": "Sesión 5 · A5",
+          "title": "«La Escucha de Hierro»: Tarjetas de Cortesía y Entrenamiento Reglado",
+          "subtitle": "8 tarjetas recortables de fórmulas de cortesía + dinámica cronometrada en parejas + autoevaluación (Ficha A5).",
+          "kind": "cards",
+          "durationRef": "15' normas + 25' práctica reglada + 5' autoevaluación · Ficha A5",
+          "grouping": "Parejas / Gran grupo",
+          "classroomPurpose": "Reparte las tarjetas de cortesía sobre las mesas y utiliza el cronómetro integrado para entrenar la Escucha de Hierro en 3 pasos: (1) Persona A expone 45 s; (2) Persona B reformula en 20 s lo que ha dicho A sin añadir aún su idea; (3) Persona B rebate usando una tarjeta de cortesía (30 s).",
+          "openingQuestions": [
+            "¿Qué pasa si mientras habla tu compañero estás pensando solo en tu propia respuesta?",
+            "¿Cómo comprueba la persona que habló que de verdad la has escuchado?"
+          ],
+          "teacherTip": "Riesgo de la Sesión 5: preparar la respuesta propia sin escuchar. Exige siempre la regla de oro: nadie puede rebatir hasta que el otro confirme «sí, eso es lo que he dicho» tras la reformulación.",
+          "hasTimer": true,
+          "cards": {
+            "instructions": "Recorta y coloca estas 8 tarjetas boca arriba en el centro de la mesa. En cada intervención debes utilizar al menos una.",
+            "items": [
+              {
+                "id": "t-a5-1",
+                "tag": "Reformular",
+                "category": "Escucha activa",
+                "front": "«Si te he entendido bien, lo que propones es...»"
+              },
+              {
+                "id": "t-a5-2",
+                "tag": "Reformular",
+                "category": "Escucha activa",
+                "front": "«Dices que esto conviene porque..., ¿es así?»"
+              },
+              {
+                "id": "t-a5-3",
+                "tag": "Validar y matizar",
+                "category": "Cortesía",
+                "front": "«Entiendo tu preocupación; sin embargo, creo que...»"
+              },
+              {
+                "id": "t-a5-4",
+                "tag": "Validar y matizar",
+                "category": "Cortesía",
+                "front": "«Respeto tu punto de vista; no obstante, conviene pensar en...»"
+              },
+              {
+                "id": "t-a5-5",
+                "tag": "Sumar idea",
+                "category": "Cooperación",
+                "front": "«Me gustaría añadir una razón a lo que ha explicado...»"
+              },
+              {
+                "id": "t-a5-6",
+                "tag": "Pedir aclaración",
+                "category": "Escucha activa",
+                "front": "«¿Podrías ponernos un ejemplo de eso que comentas?»"
+              },
+              {
+                "id": "t-a5-7",
+                "tag": "Ceder turno",
+                "category": "Turnos",
+                "front": "«Gracias por escucharme; cedo la palabra al otro equipo.»"
+              },
+              {
+                "id": "t-a5-8",
+                "tag": "Bajar tensión",
+                "category": "Convivencia",
+                "front": "«Estamos de acuerdo en cuidar el colegio, aunque proponemos caminos distintos.»"
+              }
+            ]
+          },
+          "worksheet": {
+            "instructions": "Ficha A5 · Practica 2 rondas con tu pareja (tema: «¿Huerto escolar o club de juegos de mesa en el recreo?») y completa la autoevaluación de escucha.",
+            "sections": [
+              {
+                "label": "Idea principal que escuché de mi pareja (reformulada con mis palabras):",
+                "lines": 2
+              },
+              {
+                "label": "Fórmula de cortesía que utilicé antes de responder:",
+                "lines": 2
+              },
+              {
+                "label": "Autoevaluación rápida de mi Escucha de Hierro (marca lo que has logrado):",
+                "checklist": [
+                  "Miré a mi pareja mientras hablaba sin distraerme ni preparar mi respuesta antes de tiempo.",
+                  "Respeté su turno completo sin interrumpir.",
+                  "Reformulé su idea correctamente antes de empezar mi respuesta.",
+                  "Utilicé una fórmula de cortesía para discrepar con respeto."
+                ]
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "st4-5",
@@ -2267,7 +2761,106 @@
       "starReflection": {
         "title": "Estrella de cierre · Estación 5",
         "prompt": "Recuerda los tres pilares del guion de equipo: postura clara, mínimo tres argumentos conectados y un contraargumento cortés."
-      }
+      },
+      "classroomResources": [
+        {
+          "id": "res-4sa4-a6",
+          "sessionBadge": "Sesión 6 · A6",
+          "title": "«Arquitectos del Guion»: Banco de Mociones y Plantilla de Equipo",
+          "subtitle": "6 temas reales del centro para sortear + plantilla estructurada (opinión → conector → razón, mínimo 3 argumentos).",
+          "kind": "worksheet",
+          "durationRef": "10' explicación estructura + 35' planificación en equipo · Ficha A6",
+          "grouping": "Equipos de 4–5",
+          "classroomPurpose": "Sortea o asigna una de las 6 mociones de centro a cada pareja de equipos enfrentados (A favor vs. En contra). Cada equipo reparte roles y completa esta plantilla por metas cortas (ideal para TDAH: primero roles, luego Argumento 1, luego 2 y 3, finalmente contraargumento y cierre).",
+          "openingQuestions": [
+            "¿Cada uno de vuestros 3 argumentos tiene una razón distinta y un conector causal diferente?",
+            "¿Qué creéis que va a decir el equipo contrario y cómo vais a responderle con cortesía?"
+          ],
+          "teacherTip": "Riesgo de la Sesión 6: quedarse en un solo argumento repetido con otras palabras. Exige al menos TRES razones distintas y comprueba que todos los miembros del equipo tienen un rol activo en el turno oral.",
+          "worksheet": {
+            "instructions": "Ficha A6 · Plantilla oficial del guion argumentativo del equipo para el Torneo de Debate Cooperativo.",
+            "topicsBank": [
+              "Moción 1: ¿Debería haber deberes escritos los fines de semana en 4.º de Primaria?",
+              "Moción 2: ¿Conviene reservar una zona del patio sin balón durante todos los recreos?",
+              "Moción 3: ¿Debemos abrir la biblioteca escolar dos recreos a la semana con alumnado ayudante?",
+              "Moción 4: ¿Es mejor limitar el uso de pantallas/tabletas en el aula a tareas concretas o usarlas a diario?",
+              "Moción 5: ¿Deberíamos impulsar un huerto escolar cuidado por turnos entre todas las clases?",
+              "Moción 6: ¿Conviene elegir los libros de lectura de clase por votación o que los elija el profesorado?"
+            ],
+            "sections": [
+              {
+                "label": "Moción elegida y Postura del equipo (A FAVOR / EN CONTRA) + Reparto de roles:",
+                "hint": "Roles sugeridos: 1) Apertura · 2) Argumento 1 · 3) Argumento 2 · 4) Argumento 3 · 5) Réplica cortés y Cierre.",
+                "lines": 3
+              },
+              {
+                "label": "Argumento 1 (Opinión + conector causal «porque» + razón o dato real):",
+                "lines": 2
+              },
+              {
+                "label": "Argumento 2 (Opinión + conector causal «ya que» / «puesto que» + segunda razón distinta):",
+                "lines": 2
+              },
+              {
+                "label": "Argumento 3 (Opinión + conector «debido a» + sustantivo / tercera razón):",
+                "lines": 2
+              },
+              {
+                "label": "Contraargumento previsto (¿qué dirá el otro equipo? + nuestra respuesta con «sin embargo»):",
+                "hint": "Ej.: «Entendemos que...; sin embargo, ...»",
+                "lines": 3
+              },
+              {
+                "label": "Frase de cierre memorable y agradecimiento al equipo contrario:",
+                "lines": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "res-4sa4-a7",
+          "sessionBadge": "Sesión 7 · A7",
+          "title": "«Inyección de Conectores»: Lista de Cotejo «Críticos Amigos»",
+          "subtitle": "Instrumento de coevaluación entre equipos para detectar argumentos sueltos e inyectar conectores y cortesía.",
+          "kind": "worksheet",
+          "durationRef": "10' repaso lista + 30' revisión entre equipos + 5' mejoras · Ficha A7",
+          "grouping": "Coevaluación entre equipos",
+          "classroomPurpose": "Los equipos intercambian su borrador de la Ficha A6 y actúan como «Críticos Amigos». No basta con decir «está bien»: deben marcar los 6 puntos de control y devolver 1 fortaleza concreta y 1 «inyección» específica de conector o razón.",
+          "openingQuestions": [
+            "Si tapas el conector de un argumento del otro equipo, ¿la razón sigue respondiendo de verdad al porqué?",
+            "¿Qué mejora concreta podéis proponer para que su guion pase de nivel 3 a nivel 4?"
+          ],
+          "teacherTip": "Riesgo de la Sesión 7: coevaluación vaga («muy bien todo»). La escalera de retroalimentación obliga a señalar exactamente qué conector falta o qué opinión ha quedado sin respaldo.",
+          "worksheet": {
+            "instructions": "Ficha A7 · Lista de cotejo «Críticos Amigos». Revisa el guion del equipo compañero con rigor y amabilidad.",
+            "sections": [
+              {
+                "label": "Comprobación de los 6 imprescindibles del guion:",
+                "checklist": [
+                  "La postura del equipo (a favor o en contra) queda clarísima desde la introducción.",
+                  "Hay al menos TRES argumentos distintos (no es la misma idea repetida).",
+                  "Cada opinión está respaldada por una razón o dato real (cero «porque sí»).",
+                  "Usan al menos dos conectores causales variados («porque», «ya que», «debido a»).",
+                  "Incluyen al menos un contraargumento cortés con «sin embargo» o «no obstante».",
+                  "Todos los integrantes del equipo tienen su turno asignado y el tono es respetuoso."
+                ]
+              },
+              {
+                "label": "1. VALORO (una fortaleza concreta que convence mucho en su guion):",
+                "lines": 2
+              },
+              {
+                "label": "2. PREGUNTO (una duda que podría plantear el equipo contrario):",
+                "lines": 2
+              },
+              {
+                "label": "3. INYECTO MEJORA (un conector o razón concreta que recomendamos añadir):",
+                "lines": 2
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "st4-6",
@@ -2656,7 +3249,92 @@
       "starReflection": {
         "title": "Estrella de cierre · Estación 6",
         "prompt": "¡Enhorabuena! Has completado las 6 estaciones del Ring de las Ideas. Ya tienes desbloqueado el Simulador del Torneo de Debate Cooperativo."
-      }
+      },
+      "classroomResources": [
+        {
+          "id": "res-4sa4-a8",
+          "sessionBadge": "Sesión 8 · A8",
+          "title": "«Taller de Prosodia»: Cronómetro de Ensayo y Tarjeta de Palabras Clave",
+          "subtitle": "Cronómetro de debate integrado + ficha para hablar mirando al público sin leer el folio de corrido (Ficha A8).",
+          "kind": "protocol",
+          "durationRef": "10' claves prosodia + 30' ensayo cronometrado + 5' marca mejora · Ficha A8",
+          "grouping": "Equipos de 4–5",
+          "classroomPurpose": "Proyecta el cronómetro integrado durante los ensayos por equipos (45 s apertura / 60 s argumentos / 30 s cierre). Cada participante resume su intervención en una Tarjeta de Palabras Clave (máx. 5 palabras por argumento) para poder hablar mirando al equipo contrario y al jurado.",
+          "openingQuestions": [
+            "¿Qué pasa con el volumen y la mirada cuando alguien lee el folio pegado a la cara?",
+            "¿En qué palabra clave conviene hacer una pausa breve antes de decir «porque» o «sin embargo»?"
+          ],
+          "teacherTip": "Riesgo de la Sesión 8: leer el guion de corrido con voz monótona. Retira el guion largo en la segunda vuelta de ensayo y deja únicamente la tarjeta de palabras clave.",
+          "hasTimer": true,
+          "worksheet": {
+            "instructions": "Ficha A8 · Prepara tu tarjeta de palabras clave (¡sin frases largas!) y anota tu registro de ensayo de prosodia.",
+            "sections": [
+              {
+                "label": "Mi Tarjeta de Palabras Clave (solo 4–5 palabras guía + mi conector):",
+                "hint": "Ejemplo: «Encuesta 18 alumnos · PORQUE calma · turnos ayudantes».",
+                "lines": 3
+              },
+              {
+                "label": "Observación de mi ensayo (marca con ayuda de tu equipo):",
+                "checklist": [
+                  "Volumen adecuado: se me escucha con claridad desde la última fila sin gritar.",
+                  "Ritmo y pausas: hago una pausa breve antes del conector y no corro.",
+                  "Contacto visual: miro al equipo contrario y al jurado en vez de leer el papel.",
+                  "Postura y tiempo: respeto el cronómetro y cedo el turno con cortesía."
+                ]
+              },
+              {
+                "label": "MI MARCA DE MEJORA (un único ajuste concreto que aplicaré en la Gala):",
+                "lines": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "res-4sa4-a9",
+          "sessionBadge": "Sesión 9 · A9",
+          "title": "«Gala del Debate Cooperativo»: Reglas del Torneo, Turnos y Hoja del Jurado",
+          "subtitle": "Panel proyectable oficial del Torneo con cronómetro en vivo y hoja de escucha para el alumnado espectador (Ficha A9).",
+          "kind": "protocol",
+          "durationRef": "10' reglas y turnos + 35' rondas de debate · Ficha A9",
+          "grouping": "Gran grupo / Equipos",
+          "classroomPurpose": "Proyecta este panel en la pizarra durante toda la Gala del Debate Cooperativo para mantener visibles las 5 reglas de oro, el orden de rondas y el cronómetro de turnos. Mientras dos equipos debaten, el resto de la clase escucha activamente con la Hoja del Jurado.",
+          "openingQuestions": [
+            "¿Recordamos la regla número 1 antes de empezar? Se rebate la idea, NUNCA a la persona.",
+            "Público jurado: ¿qué argumento con conector y qué gesto de escucha activa os han llamado más la atención?"
+          ],
+          "teacherTip": "Riesgo de la Sesión 9: que se caliente el tono en la réplica. Si ocurre, detén el cronómetro 10 segundos, haz pausa emocional y pide retomar con una tarjeta de cortesía («Entiendo tu idea; sin embargo...»).",
+          "hasTimer": true,
+          "readingText": {
+            "headline": "Reglamento Oficial · Torneo de Debate Cooperativo (4.º Primaria)",
+            "body": [
+              "1. Regla de oro: se rebate la IDEA con razones, nunca se ataca ni se interrumpe a la PERSONA.",
+              "2. Ronda 1 · Apertura (45 s por equipo): presenta vuestra postura con claridad mirando al público.",
+              "3. Ronda 2 · Argumentación (60 s por equipo): expón vuestros 3 argumentos conectados («porque», «ya que», «debido a»).",
+              "4. Ronda 3 · Escucha y Réplica cortés (60 s por equipo): reformula primero una idea del rival y rebate con «sin embargo» o «no obstante».",
+              "5. Ronda 4 · Cierre (30 s por equipo): sintetiza vuestra razón más fuerte y agradece el debate al otro equipo."
+            ],
+            "sourceNote": "Consejo: la Rúbrica analítica completa de 4 niveles está lista en el Pack Imprimible de esta SdA."
+          },
+          "worksheet": {
+            "instructions": "Ficha A9 · Hoja de Escucha del Jurado (para los equipos que observan cada debate de la Gala).",
+            "sections": [
+              {
+                "label": "Moción del debate observado y equipos participantes:",
+                "lines": 1
+              },
+              {
+                "label": "El argumento más sólido que he escuchado (anota la razón y el conector usado):",
+                "lines": 2
+              },
+              {
+                "label": "Un momento ejemplar de escucha activa o cortesía que quiero felicitar:",
+                "lines": 2
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
   "finalSimulator": {
@@ -2946,5 +3624,109 @@
         "Cuando ensayé con tarjetas de palabras clave y logré hablar mirando a mis compañeros, preparándome ya para opinar por escrito en la SA5."
       ]
     }
-  }
+  },
+  "extraPrintables": [
+    {
+      "id": "extra-4sa4-a10",
+      "badge": "Sesión 10 · Ficha A10",
+      "title": "El Espejo del Aprendizaje: Diana, Ticket de Salida y Cierre de Porfolio",
+      "subtitle": "Reflexión individual sobre cómo argumenté y cómo gestioné el desacuerdo + puente a la SA5.",
+      "instructions": "Valora del 1 (en inicio) al 4 (¡lo domino!) cada aspecto de tu aprendizaje en SA4 y completa tu ticket de salida con un ejemplo real del debate.",
+      "sections": [
+        {
+          "label": "1. Diana de autoevaluación (rodea tu nivel del 1 al 4 en cada eje):",
+          "checklist": [
+            "Distingo opinión de argumento y respaldo mis ideas con razones reales.  [ 1 ]  [ 2 ]  [ 3 ]  [ 4 ]",
+            "Uso conectores causales («porque», «ya que», «debido a») y de contraste («sin embargo»).  [ 1 ]  [ 2 ]  [ 3 ]  [ 4 ]",
+            "Practico la escucha activa reglada y rebato con cortesía sin interrumpir.  [ 1 ]  [ 2 ]  [ 3 ]  [ 4 ]",
+            "Hablo mirando al público con buena prosodia y coopero con mi equipo.  [ 1 ]  [ 2 ]  [ 3 ]  [ 4 ]"
+          ]
+        },
+        {
+          "label": "2. Momento concreto del debate en el que escuché bien o me hizo pensar la idea del otro equipo:",
+          "hint": "Evita frases vacías como «me gustó todo»: cuenta qué ocurrió exactamente.",
+          "lines": 3
+        },
+        {
+          "label": "3. Ticket de salida · Puente a la SA5 (opinar por escrito):",
+          "hint": "Escribe una herramienta de SA4 (un conector o truco de argumento) que te llevarás para escribir tu reseña en la SA5.",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "extra-4sa4-refuerzo",
+      "badge": "DUA · Cuadernillo de Refuerzo",
+      "title": "Refuerzo paso a paso: «Caza la Opinión sin Razón»",
+      "subtitle": "Apoyo estructurado con metas cortas y sentence starters para consolidar el error frecuente de la unidad.",
+      "instructions": "Realiza cada paso con calma (meta corta de 5 minutos por ejercicio). Usa los inicios de frase como apoyo.",
+      "sections": [
+        {
+          "label": "Paso 1 · Añade una razón real a estas dos opiniones (NO vale «porque sí» ni «porque mola»):",
+          "hint": "a) «Conviene tener más bancos en el patio porque...»  |  b) «Es útil cuidar los libros de la biblioteca ya que...»",
+          "lines": 4
+        },
+        {
+          "label": "Paso 2 · Suaviza esta réplica brusca usando la plantilla cortés:",
+          "hint": "Brusco: «¡Estás equivocado, jugar a cartas es aburrido!» → Cortés: «Entiendo que prefieras correr; sin embargo, jugar a cartas ayuda porque...»",
+          "lines": 3
+        },
+        {
+          "label": "Paso 3 · Mi esquema visual para no perderme en el turno oral:",
+          "checklist": [
+            "1. Digo mi idea en una frase corta.",
+            "2. Digo «porque» o «ya que» y doy UNA razón real.",
+            "3. Cuando habla el otro equipo, escucho mirando y no interrumpo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra-4sa4-ampliacion",
+      "badge": "DUA · Retos de Ampliación",
+      "title": "Retos Abiertos: «Empatía Intelectual y Periodista del Debate»",
+      "subtitle": "Disponible desde el día 1 para alumnado con altas capacidades o cualquier alumno/a con interés en profundizar.",
+      "instructions": "Elige uno de estos dos retos abiertos (o ambos) para llevar tu argumentación y tu pensamiento crítico un nivel más allá.",
+      "sections": [
+        {
+          "label": "Reto 1 · Cambia de silla (Empatía intelectual):",
+          "hint": "Elige un tema sobre el que tengas una opinión muy clara y escribe DOS argumentos sólidos defendiendo la postura CONTRARIA a la tuya usando «ya que» y «debido a».",
+          "lines": 4
+        },
+        {
+          "label": "Reto 2 · Pregunta de contrarréplica en directo:",
+          "hint": "Redacta una pregunta respetuosa pero exigente para poner a prueba el argumento más fuerte del equipo contrario durante la Gala, empezando por «Si te he entendido bien...».",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "extra-4sa4-prueba",
+      "badge": "Evaluación · Prueba Escrita Breve",
+      "title": "Prueba Escrita Breve de Seguimiento · SA4 (15–20 min)",
+      "subtitle": "Instrumento individual corto alineado a los criterios 7.2, 9.1 y 3.2 (complementario a la rúbrica oral).",
+      "instructions": "Lee con calma cada pregunta y responde con buena presentación. Tiempo orientativo: 15–20 minutos.",
+      "sections": [
+        {
+          "label": "1. (Criterio 7.2) Indica cuál es OPINIÓN y cuál es ARGUMENTO y explica por qué:",
+          "hint": "A) «¡El recreo tendría que durar una hora porque sería genial!»  |  B) «Alargar el recreo cinco minutos ayuda a volver más concentrados porque permite almorzar sin prisas.»",
+          "lines": 3
+        },
+        {
+          "label": "2. (Criterio 9.1) Completa con un conector causal adecuado («porque», «ya que» o «debido a») y una razón real:",
+          "hint": "«Proponemos crear un buzón de sugerencias en 4.º _______________ ...»",
+          "lines": 2
+        },
+        {
+          "label": "3. (Criterio 9.1) Rebate con cortesía esta frase usando «sin embargo» o «no obstante»:",
+          "hint": "«No hace falta ensayar en voz alta antes de un debate si ya tenemos el texto escrito.»",
+          "lines": 3
+        },
+        {
+          "label": "4. (Criterio 3.2) Escribe dos normas imprescindibles de la Escucha de Hierro durante un debate:",
+          "lines": 2
+        }
+      ]
+    }
+  ]
 }

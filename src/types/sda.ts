@@ -112,6 +112,79 @@ export interface HelperPoster {
   }[];
 }
 
+export type ClassroomResourceKind =
+  | 'dialogue'
+  | 'cards'
+  | 'worksheet'
+  | 'reading'
+  | 'protocol';
+
+export interface DialogueTurn {
+  speaker: string;
+  roleBadge?: string;
+  tone?: 'neutral' | 'weak' | 'strong' | 'highlight';
+  text: string;
+  teacherNote?: string;
+}
+
+export interface PrintableCardItem {
+  id: string;
+  tag?: string;
+  category?: string;
+  front: string;
+  backHint?: string;
+}
+
+export interface WorksheetField {
+  label: string;
+  hint?: string;
+  lines?: number;
+  checklist?: string[];
+}
+
+export interface ClassroomResource {
+  id: string;
+  sessionBadge: string;
+  title: string;
+  subtitle: string;
+  kind: ClassroomResourceKind;
+  durationRef?: string;
+  grouping?: string;
+  classroomPurpose: string;
+  openingQuestions?: string[];
+  teacherTip?: string;
+  hasTimer?: boolean;
+  dialogue?: {
+    topic: string;
+    setting: string;
+    turns: DialogueTurn[];
+    closingQuestion?: string;
+  };
+  readingText?: {
+    headline: string;
+    body: string[];
+    sourceNote?: string;
+  };
+  cards?: {
+    instructions: string;
+    items: PrintableCardItem[];
+  };
+  worksheet?: {
+    instructions: string;
+    topicsBank?: string[];
+    sections: WorksheetField[];
+  };
+}
+
+export interface SdaExtraPrintable {
+  id: string;
+  badge: string;
+  title: string;
+  subtitle: string;
+  instructions: string;
+  sections: WorksheetField[];
+}
+
 export interface StationDefinition {
   id: string;
   order: number;
@@ -126,6 +199,7 @@ export interface StationDefinition {
   saberBasicoSummary: string;
   introStory: string;
   helperPoster: HelperPoster;
+  classroomResources?: ClassroomResource[];
   challenges: ChallengeItem[];
   starReflection?: {
     title: string;
@@ -392,6 +466,7 @@ export interface SdaDefinition {
   rubric: RubricDimension[];
   stations: StationDefinition[];
   finalSimulator: FinalSimulatorDefinition;
+  extraPrintables?: SdaExtraPrintable[];
 }
 
 // --- Progress & Evaluation Models (localStorage now, Firebase-ready) ---

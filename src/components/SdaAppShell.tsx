@@ -26,6 +26,12 @@ import { MissionHome } from './MissionHome';
 import { StationWorkspace } from './StationWorkspace';
 import { FinalSimulator } from './FinalSimulator';
 import { TeacherPanel } from './TeacherPanel';
+import {
+  ClassroomPrintJob,
+  ClassroomPrintSheet,
+  triggerClassroomPrint,
+} from './ClassroomPrintSheet';
+import { ClassroomResourcePackModal } from './ClassroomResourcePackModal';
 
 interface SdaAppShellProps {
   catalogEntries: SdaCatalogEntry[];
@@ -44,6 +50,13 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
   const [activeStationId, setActiveStationId] = useState<string | null>(null);
   const [easyRead, setEasyRead] = useState(false);
   const [glossaryOpen, setGlossaryOpen] = useState(false);
+  const [resourcePackOpen, setResourcePackOpen] = useState(false);
+  const [printJob, setPrintJob] = useState<ClassroomPrintJob | null>(null);
+
+  function handlePrintJob(job: ClassroomPrintJob) {
+    setPrintJob(job);
+    triggerClassroomPrint();
+  }
 
   // Hidrata progreso de todas las SdA activas y respeta enlaces de Classroom:
   // /?curso=4, /?curso=5, /?materia=ict&curso=5, /?sda=<id> y /?sda=<id>&modo=aula
@@ -218,156 +231,173 @@ export function SdaAppShell({ catalogEntries }: SdaAppShellProps) {
       : null;
 
   return (
-    <div
-      className={`min-h-screen bg-parchment-50 text-slate-900 transition-all ${
-        easyRead ? 'easy-read-mode' : ''
-      }`}
-    >
-      <Header
-        sda={activeSda}
-        progress={activeProgress}
-        activeView={activeView}
-        easyRead={easyRead}
-        classroomMode={classroomMode}
-        activeCourse={selectedCourse !== 'all' ? selectedCourse : null}
-        lang={activeLang}
-        onToggleEasyRead={() => setEasyRead((v) => !v)}
-        onOpenGlossary={() => setGlossaryOpen(true)}
-        onGoCatalog={handleGoCatalog}
-        onGoHome={() => {
-          setActiveView('home');
-          setActiveStationId(null);
-        }}
-        onOpenTeacher={() => setActiveView('teacher')}
-      />
+    <>
+      <div
+        className={`app-screen-shell min-h-screen bg-parchment-50 text-slate-900 transition-all ${
+          easyRead ? 'easy-read-mode' : ''
+        }`}
+      >
+        <Header
+          sda={activeSda}
+          progress={activeProgress}
+          activeView={activeView}
+          easyRead={easyRead}
+          classroomMode={classroomMode}
+          activeCourse={selectedCourse !== 'all' ? selectedCourse : null}
+          lang={activeLang}
+          onToggleEasyRead={() => setEasyRead((v) => !v)}
+          onOpenGlossary={() => setGlossaryOpen(true)}
+          onGoCatalog={handleGoCatalog}
+          onGoHome={() => {
+            setActiveView('home');
+            setActiveStationId(null);
+          }}
+          onOpenTeacher={() => setActiveView('teacher')}
+        />
 
-      <main className="mx-auto max-w-6xl px-4 sm:px-6 pt-6">
-        {!hydrated ? (
-          <div className="py-20 text-center text-sm font-semibold text-slate-500">
-            {activeLang === 'en'
-              ? 'Loading Learning Situations Library...'
-              : 'Cargando Biblioteca de Situaciones de Aprendizaje...'}
-          </div>
-        ) : activeView === 'catalog' || !activeSda || !activeProgress ? (
-          <SdaCatalogView
-            entries={catalogEntries}
-            progressBySda={progressBySda}
-            selectedCourse={selectedCourse}
-            selectedSubject={selectedSubject}
-            onSelectCourse={handleSelectCourse}
-            onSelectSubject={handleSelectSubject}
-            onSelectSda={handleSelectSda}
-          />
-        ) : activeView === 'home' ? (
-          <MissionHome
-            sda={activeSda}
-            progress={activeProgress}
-            lang={activeLang}
-            onUpdateAlias={handleUpdateAlias}
-            onSelectStation={(stId) => {
-              setActiveStationId(stId);
-              setActiveView('station');
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            }}
-            onOpenSimulator={() => {
-              setActiveView('simulator');
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            }}
-          />
-        ) : activeView === 'station' && activeStation ? (
-          <StationWorkspace
-            key={`${activeSda.id}-${activeStation.id}`}
-            station={activeStation}
-            lang={activeLang}
-            nextStationTitle={
-              nextStation
-                ? `${activeLang === 'en' ? 'Station' : 'Estación'} ${nextStation.order}: ${nextStation.title}`
-                : activeSda.finalSimulator.title
-            }
-            onRecordAttempt={handleRecordAttempt}
-            onCompleteStation={handleCompleteStation}
-            onBackToMap={() => {
-              setActiveView('home');
-              setActiveStationId(null);
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            }}
-            onGoNext={() => {
-              if (nextStation) {
-                setActiveStationId(nextStation.id);
-              } else {
+        <main className="mx-auto max-w-6xl px-4 sm:px-6 pt-6">
+          {!hydrated ? (
+            <div className="py-20 text-center text-sm font-semibold text-slate-500">
+              {activeLang === 'en'
+                ? 'Loading Learning Situations Library...'
+                : 'Cargando Biblioteca de Situaciones de Aprendizaje...'}
+            </div>
+          ) : activeView === 'catalog' || !activeSda || !activeProgress ? (
+            <SdaCatalogView
+              entries={catalogEntries}
+              progressBySda={progressBySda}
+              selectedCourse={selectedCourse}
+              selectedSubject={selectedSubject}
+              onSelectCourse={handleSelectCourse}
+              onSelectSubject={handleSelectSubject}
+              onSelectSda={handleSelectSda}
+            />
+          ) : activeView === 'home' ? (
+            <MissionHome
+              sda={activeSda}
+              progress={activeProgress}
+              lang={activeLang}
+              onUpdateAlias={handleUpdateAlias}
+              onSelectStation={(stId) => {
+                setActiveStationId(stId);
+                setActiveView('station');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              onOpenSimulator={() => {
                 setActiveView('simulator');
-                setActiveStationId(null);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              onOpenResourcePack={() => setResourcePackOpen(true)}
+            />
+          ) : activeView === 'station' && activeStation ? (
+            <StationWorkspace
+              key={`${activeSda.id}-${activeStation.id}`}
+              sda={activeSda}
+              station={activeStation}
+              lang={activeLang}
+              nextStationTitle={
+                nextStation
+                  ? `${activeLang === 'en' ? 'Station' : 'Estación'} ${nextStation.order}: ${nextStation.title}`
+                  : activeSda.finalSimulator.title
               }
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            }}
-          />
-        ) : activeView === 'simulator' ? (
-          <FinalSimulator
-            key={activeSda.id}
-            sda={activeSda}
+              onRecordAttempt={handleRecordAttempt}
+              onCompleteStation={handleCompleteStation}
+              onPrintJob={handlePrintJob}
+              onBackToMap={() => {
+                setActiveView('home');
+                setActiveStationId(null);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              onGoNext={() => {
+                if (nextStation) {
+                  setActiveStationId(nextStation.id);
+                } else {
+                  setActiveView('simulator');
+                  setActiveStationId(null);
+                }
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+            />
+          ) : activeView === 'simulator' ? (
+            <FinalSimulator
+              key={activeSda.id}
+              sda={activeSda}
+              lang={activeLang}
+              studentAlias={activeProgress.studentAlias}
+              initialResult={activeProgress.simulatorResult}
+              onSaveResult={handleSaveSimulator}
+              onBackToMap={() => {
+                setActiveView('home');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+            />
+          ) : (
+            <TeacherPanel
+              key={activeSda.id}
+              sda={activeSda}
+              progress={activeProgress}
+              lang={activeLang}
+              onLoadDemo={handleLoadDemo}
+              onResetProgress={handleResetProgress}
+              onBackToMap={() => {
+                setActiveView('home');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+            />
+          )}
+        </main>
+
+        <footer className="border-t border-amber-200/70 bg-parchment-100/70 py-5 mt-8">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+            <p>
+              {activeSda ? (
+                <>
+                  <strong>
+                    {activeSda.code} · {activeSda.title}
+                  </strong>{' '}
+                  — {activeSda.subject} ({activeSda.grade}) ·{' '}
+                  {activeLang === 'en' ? 'IB PYP / LOMLOE' : 'Marco LOMLOE'}
+                </>
+              ) : activeLang === 'en' ? (
+                <>
+                  <strong>Learning Situations Platform · IB PYP / LOMLOE</strong> — Primary Education
+                </>
+              ) : (
+                <>
+                  <strong>Plataforma de Situaciones de Aprendizaje · LOMLOE</strong> — Educación
+                  Primaria
+                </>
+              )}
+            </p>
+            <p>
+              {activeLang === 'en'
+                ? 'Deterministic Socratic Engine · 100% free of live generative AI · Local data'
+                : 'Motor Socrático Determinista · 100% libre de IA generativa en tiempo real · Datos locales'}
+            </p>
+          </div>
+        </footer>
+
+        {activeSda && (
+          <GlossaryModal
+            open={glossaryOpen}
+            items={activeSda.glossary}
             lang={activeLang}
-            studentAlias={activeProgress.studentAlias}
-            initialResult={activeProgress.simulatorResult}
-            onSaveResult={handleSaveSimulator}
-            onBackToMap={() => {
-              setActiveView('home');
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            }}
-          />
-        ) : (
-          <TeacherPanel
-            key={activeSda.id}
-            sda={activeSda}
-            progress={activeProgress}
-            lang={activeLang}
-            onLoadDemo={handleLoadDemo}
-            onResetProgress={handleResetProgress}
-            onBackToMap={() => {
-              setActiveView('home');
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            }}
+            onClose={() => setGlossaryOpen(false)}
           />
         )}
-      </main>
 
-      <footer className="border-t border-amber-200/70 bg-parchment-100/70 py-5 mt-8">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
-          <p>
-            {activeSda ? (
-              <>
-                <strong>
-                  {activeSda.code} · {activeSda.title}
-                </strong>{' '}
-                — {activeSda.subject} ({activeSda.grade}) ·{' '}
-                {activeLang === 'en' ? 'IB PYP / LOMLOE' : 'Marco LOMLOE'}
-              </>
-            ) : activeLang === 'en' ? (
-              <>
-                <strong>Learning Situations Platform · IB PYP / LOMLOE</strong> — Primary Education
-              </>
-            ) : (
-              <>
-                <strong>Plataforma de Situaciones de Aprendizaje · LOMLOE</strong> — Educación
-                Primaria
-              </>
-            )}
-          </p>
-          <p>
-            {activeLang === 'en'
-              ? 'Deterministic Socratic Engine · 100% free of live generative AI · Local data'
-              : 'Motor Socrático Determinista · 100% libre de IA generativa en tiempo real · Datos locales'}
-          </p>
-        </div>
-      </footer>
+        {activeSda && (
+          <ClassroomResourcePackModal
+            sda={activeSda}
+            open={resourcePackOpen}
+            onClose={() => setResourcePackOpen(false)}
+            onPrintJob={handlePrintJob}
+          />
+        )}
+      </div>
 
-      {activeSda && (
-        <GlossaryModal
-          open={glossaryOpen}
-          items={activeSda.glossary}
-          lang={activeLang}
-          onClose={() => setGlossaryOpen(false)}
-        />
-      )}
-    </div>
+      {/* Contenedor exclusivo para impresión limpia A4 (oculto en pantalla) */}
+      <ClassroomPrintSheet job={printJob} />
+    </>
   );
 }
