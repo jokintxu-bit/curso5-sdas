@@ -193,7 +193,7 @@ export interface StationDefinition {
   phase: string;
   sessionsRef: string;
   icon: string;
-  accentColor: 'amber' | 'teal' | 'indigo' | 'rose' | 'emerald' | 'sky';
+  accentColor: 'amber' | 'teal' | 'indigo' | 'rose' | 'emerald' | 'sky' | 'purple';
   criterionIds: string[];
   oaIds: string[];
   saberBasicoSummary: string;
@@ -526,7 +526,7 @@ export interface SdaCatalogEntry {
   thread: string;
   sessionsCount: number;
   icon: string;
-  accentColor: 'amber' | 'teal' | 'indigo' | 'rose' | 'emerald' | 'sky';
+  accentColor: 'amber' | 'teal' | 'indigo' | 'rose' | 'emerald' | 'sky' | 'purple';
   status: 'available' | 'coming_soon';
   expectedFile: string;
   sda?: SdaDefinition;

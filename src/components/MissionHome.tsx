@@ -68,6 +68,12 @@ const ACCENT_MAP = {
     badge: 'bg-sky-100 text-sky-900',
     btn: 'bg-sky-600 hover:bg-sky-700 text-white',
   },
+  purple: {
+    ring: 'border-purple-300 hover:border-purple-500',
+    iconBg: 'bg-purple-100 text-purple-800',
+    badge: 'bg-purple-100 text-purple-900',
+    btn: 'bg-purple-600 hover:bg-purple-700 text-white',
+  },
 };
 
 export function MissionHome({
@@ -264,7 +270,7 @@ export function MissionHome({
             const isCompleted = progress.completedStationIds.includes(station.id);
             const isUnlocked = index <= progress.unlockedStationIndex || isCompleted;
             const isCurrent = isUnlocked && !isCompleted;
-            const palette = ACCENT_MAP[station.accentColor];
+            const palette = ACCENT_MAP[station.accentColor] ?? ACCENT_MAP.amber;
 
             const stationAttempts = station.challenges
               .map((c) => progress.attempts[c.id])

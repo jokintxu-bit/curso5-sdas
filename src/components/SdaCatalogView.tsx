@@ -80,6 +80,12 @@ const ACCENT_STYLES: Record<
     badge: 'bg-sky-50 text-sky-900 border-sky-200',
     btn: 'bg-sky-600 hover:bg-sky-700 text-white',
   },
+  purple: {
+    border: 'border-purple-200 hover:border-purple-400',
+    iconBg: 'bg-purple-100 text-purple-800',
+    badge: 'bg-purple-50 text-purple-900 border-purple-200',
+    btn: 'bg-purple-600 hover:bg-purple-700 text-white',
+  },
 };
 
 export function SdaCatalogView({
@@ -498,7 +504,7 @@ export function SdaCatalogView({
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             {filteredEntries.map((entry) => {
-              const palette = ACCENT_STYLES[entry.accentColor];
+              const palette = ACCENT_STYLES[entry.accentColor] ?? ACCENT_STYLES.amber;
               const isAvailable = entry.status === 'available' && entry.sda;
               const prog = progressBySda[entry.id];
               const totalStations = entry.sda?.stations.length ?? 0;
